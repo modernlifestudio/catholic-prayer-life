@@ -7,6 +7,11 @@
     "ios": {
       "bundleIdentifier": "com.modernlife.catholicPrayer",
       "buildNumber": "6"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "d01c7dba-0920-4ec5-95fb-9394ea82ec37"
+      }
     }
   }
 }
