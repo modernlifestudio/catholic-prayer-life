@@ -1,0 +1,38 @@
+build:
+  name: Flutter iOS App Store build (Catholic Prayer Life)
+  steps:
+    - eas/checkout
+    - run:
+        name: Install Flutter 3.47.9 (version the 1.0.1 tests passed on)
+        command: |
+          set -euo pipefail
+          if [ "$(uname -m)" = "arm64" ]; then F=flutter_macos_arm64_3.47.9-stable.zip; else F=flutter_macos_3.47.9-stable.zip; fi
+          curl -sSfL -o /tmp/flutter.zip "https://storage.googleapis.com/flutter_infra_release/releases/stable/macos/$F"
+          mkdir -p "$HOME/flutter-sdk"
+          unzip -q /tmp/flutter.zip -d "$HOME/flutter-sdk"
+          rm /tmp/flutter.zip
+          set-env PATH "$HOME/flutter-sdk/flutter/bin:$PATH"
+    - run:
+        name: Flutter pub get and Xcode config (version from pubspec)
+        command: |
+          set -euo pipefail
+          flutter config --no-analytics >/dev/null
+          flutter --version
+          grep '^version:' pubspec.yaml
+          flutter pub get
+          flutter precache --ios
+          flutter build ios --release --no-codesign --config-only
+          grep -E 'FLUTTER_BUILD_(NAME|NUMBER)' ios/Flutter/Generated.xcconfig
+    - run:
+        name: Install pods
+        working_directory: ./ios
+        command: pod install
+    - eas/resolve_apple_team_id_from_credentials
+    - eas/configure_ios_credentials
+    - eas/generate_gymfile_from_template:
+        inputs:
+          credentials: ${ eas.job.secrets.buildCredentials }
+          scheme: Runner
+          build_configuration: Release
+    - eas/run_fastlane
+    - eas/find_and_upload_build_artifacts

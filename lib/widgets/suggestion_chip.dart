@@ -1,0 +1,45 @@
+import 'package:flutter/material.dart';
+
+import '../core/app_colors.dart';
+import '../core/app_text_styles.dart';
+
+class SuggestionChip extends StatelessWidget {
+  const SuggestionChip(this.label, {super.key, this.onTap});
+
+  final String label;
+  final VoidCallback? onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final BorderRadius radius = BorderRadius.circular(AppSpacing.radiusChip);
+
+    return SizedBox(
+      height: AppSpacing.hitTarget,
+      child: Material(
+        color: Colors.transparent,
+        borderRadius: radius,
+        child: InkWell(
+          onTap: onTap,
+          borderRadius: radius,
+          child: Center(
+            child: Container(
+              height: AppSpacing.chipHeight,
+              padding: const EdgeInsets.symmetric(
+                horizontal: AppSpacing.chipPaddingH,
+              ),
+              alignment: Alignment.center,
+              decoration: BoxDecoration(
+                borderRadius: radius,
+                border: Border.all(
+                  color: AppColors.hairline,
+                  width: AppSpacing.hairlineWidth,
+                ),
+              ),
+              child: Text(label, style: AppTextStyles.suggestionChip),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}

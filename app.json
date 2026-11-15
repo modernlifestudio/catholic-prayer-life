@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Catholic Prayer Life",
+    "slug": "catholic-prayer-life",
+    "owner": "modern-life-studio",
+    "version": "1.0.1",
+    "ios": {
+      "bundleIdentifier": "com.modernlife.catholicPrayer",
+      "buildNumber": "6"
+    }
+  }
+}

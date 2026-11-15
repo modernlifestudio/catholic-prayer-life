@@ -1,0 +1,6 @@
+{
+  "name": "catholic-prayer-life",
+  "version": "1.0.1",
+  "private": true,
+  "description": "EAS cloud-build wrapper for the Flutter app. The app itself is built by Flutter; see .eas/build/ios-flutter.yml."
+}
