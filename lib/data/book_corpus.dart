@@ -5,6 +5,7 @@ import 'package:flutter/services.dart';
 import '../models/need.dart';
 import '../models/prayer.dart';
 import '../models/section.dart';
+import 'library_text.dart';
 
 /// Turns the manuscript JSON into the app's section/need/prayer model.
 ///
@@ -77,7 +78,11 @@ class BookCorpus {
   }
 
   static Prayer _prayer(Map<String, dynamic> row, {required String category}) {
-    final String text = ((row['text'] as String?) ?? '').trim();
+    final String title = ((row['title'] as String?) ?? 'Untitled prayer').trim();
+    final String text = LibraryText.stripLeadingTitleHeading(
+      ((row['text'] as String?) ?? '').trim(),
+      title,
+    );
     final List<String> paragraphs = text
         .split(RegExp(r'\n\s*\n'))
         .map((String p) => p.trim())
@@ -90,7 +95,7 @@ class BookCorpus {
       if (about.isNotEmpty) about,
     ].join('\n\n');
     return Prayer(
-      title: ((row['title'] as String?) ?? 'Untitled prayer').trim(),
+      title: title,
       attribution: 'Catholic Prayers: A Prayer for Every Need',
       paragraphs: paragraphs.isEmpty ? <String>[text] : paragraphs,
       aboutText: aboutText,
