@@ -3,15 +3,18 @@ import 'package:flutter/material.dart';
 import '../core/app_colors.dart';
 import '../core/app_strings.dart';
 import '../core/app_text_styles.dart';
+import '../data/advent_christmas.dart';
 import '../data/liturgical_calendar.dart';
 import '../data/prayer_repository.dart';
 import '../models/need.dart';
 import '../models/prayer.dart';
+import '../models/section.dart';
 import '../widgets/app_card.dart';
 import '../widgets/eyebrow_label.dart';
 import '../widgets/need_chip.dart';
 import '../widgets/season_ribbon.dart';
 import '../core/ui_copy.dart';
+import 'advent_christmas_screen.dart';
 import 'candle_screen.dart';
 import 'main_shell.dart';
 import 'prayer_detail_screen.dart';
@@ -19,20 +22,24 @@ import 'search_screen.dart';
 import 'settings_screen.dart';
 
 class TodayScreen extends StatefulWidget {
-  const TodayScreen({super.key});
+  const TodayScreen({super.key, this.now});
+
+  /// Injected in tests and screenshots so the seasonal card can be shown
+  /// on a fixed calendar day.
+  final DateTime? now;
 
   @override
   State<TodayScreen> createState() => _TodayScreenState();
 }
 
 class _TodayScreenState extends State<TodayScreen> {
-  final DateTime _now = DateTime.now();
+  DateTime get _now => widget.now ?? DateTime.now();
 
-  late final LiturgicalSeason _season = LiturgicalCalendar.seasonFor(_now);
+  LiturgicalSeason get _season => LiturgicalCalendar.seasonFor(_now);
 
   Color get _seasonColor => AppColors.seasonColor(_season.key);
 
-  late final Prayer? _prayerOfDay = PrayerRepository.prayerForDay(_now);
+  Prayer? get _prayerOfDay => PrayerRepository.prayerForDay(_now);
 
   @override
   Widget build(BuildContext context) {
@@ -57,10 +64,16 @@ class _TodayScreenState extends State<TodayScreen> {
                       children: <Widget>[
                         _header(),
                         const SizedBox(height: AppSpacing.gap24),
-                        if (_prayerOfDay != null) ...<Widget>[
+                        if (_prayerOfDay case final Prayer prayer) ...<Widget>[
                           const EyebrowLabel(AppStrings.secPotd),
                           const SizedBox(height: AppSpacing.gap8),
-                          _prayerOfTheDay(_prayerOfDay),
+                          _prayerOfTheDay(prayer),
+                          const SizedBox(height: AppSpacing.gap16),
+                        ],
+                        if (AdventChristmas.isInSeason(_now)) ...<Widget>[
+                          const EyebrowLabel(AppStrings.eyebrowSeason),
+                          const SizedBox(height: AppSpacing.gap8),
+                          _adventCard(),
                           const SizedBox(height: AppSpacing.gap16),
                         ],
                         SizedBox(
@@ -221,6 +234,50 @@ class _TodayScreenState extends State<TodayScreen> {
             ),
           ],
         ),
+      ),
+    );
+  }
+
+
+  void _openAdventChristmas() {
+    final Section? section = AdventChristmas.section();
+    if (section == null) return;
+    Navigator.of(context, rootNavigator: true).push(
+      AdventChristmasScreen.route(originLabel: AppStrings.backToday),
+    );
+  }
+
+  Widget _adventCard() {
+    return AppCard(
+      onTap: _openAdventChristmas,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: <Widget>[
+          EyebrowLabel(AppStrings.eyebrowSeason, color: _seasonColor),
+          const SizedBox(height: AppSpacing.gap6),
+          Text(AppStrings.adventChristmasTitle, style: AppTextStyles.heading),
+          const SizedBox(height: AppSpacing.gap6),
+          Text(
+            AppStrings.adventChristmasCardMeta,
+            style: AppTextStyles.excerpt,
+          ),
+          const SizedBox(height: AppSpacing.gap12),
+          Container(
+            padding: const EdgeInsets.only(top: AppSpacing.gap8),
+            decoration: BoxDecoration(
+              border: Border(
+                top: BorderSide(
+                  color: AppColors.hairline,
+                  width: AppSpacing.hairlineWidth,
+                ),
+              ),
+            ),
+            child: Text(
+              AppStrings.adventChristmasAction,
+              style: AppTextStyles.labelStrong.copyWith(color: AppColors.gilt),
+            ),
+          ),
+        ],
       ),
     );
   }

@@ -55,6 +55,12 @@ class AppStrings {
   static const String seasonPentecost = 'Pentecost';
   static const String seasonOrdinary = 'Ordinary Time';
 
+  static const String adventChristmasTitle = 'Advent & Christmas';
+  static const String adventChristmasAction = 'Open';
+  static const String fromTheBook = 'From the book';
+  static const String adventChristmasCardMeta =
+      'Prayer for Advent · Prayer for Christmas';
+
   static const String secPotd = 'PRAYER OF THE DAY';
   static const String potdAction = 'Pray now';
 
