@@ -153,4 +153,15 @@ void main() {
     expect(find.text('Advent & Christmas'), findsOneWidget);
     expect(find.text('Prayer for Advent · Prayer for Christmas'), findsOneWidget);
   });
+
+  test('prayer counter does not repeat Prayer for', () {
+    expect(
+      AppStrings.prayerCounter('Prayer for Advent', 1, 3),
+      'PRAYER FOR ADVENT · 1 OF 3',
+    );
+    expect(
+      AppStrings.prayerCounter('Anxiety', 1, 2),
+      'PRAYER FOR ANXIETY · 1 OF 2',
+    );
+  });
 }

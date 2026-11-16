@@ -162,8 +162,14 @@ class AppStrings {
 
   static const String reminderFailed = 'That reminder could not be set.';
 
-  static String prayerCounter(String need, int index, int total) =>
-      'PRAYER FOR ${need.toUpperCase()} · $index OF $total';
+  static String prayerCounter(String need, int index, int total) {
+    String label = need.trim();
+    final RegExp prefix = RegExp(r'^prayer\s+for\s+', caseSensitive: false);
+    if (prefix.hasMatch(label)) {
+      label = label.replaceFirst(prefix, '');
+    }
+    return 'PRAYER FOR ${label.toUpperCase()} · $index OF $total';
+  }
 
   static const String backToday = 'Today';
   static const String settingsTitle = 'Settings';
