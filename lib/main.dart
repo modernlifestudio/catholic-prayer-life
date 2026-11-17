@@ -23,7 +23,12 @@ final GlobalKey<NavigatorState> navigatorKey = GlobalKey<NavigatorState>();
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  await AppBootstrap.prepare();
+  try {
+    await AppBootstrap.prepare();
+  } catch (_) {
+    // prepare() already guards each step; this is a last resort so the app
+    // always starts.
+  }
   runApp(const CatholicPrayerApp());
 }
 

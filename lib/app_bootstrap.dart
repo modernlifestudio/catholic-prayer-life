@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'data/app_storage.dart';
 import 'data/book_corpus.dart';
 import 'data/notification_service.dart';
@@ -8,10 +10,23 @@ import 'data/prayer_repository.dart';
 class AppBootstrap {
   const AppBootstrap._();
 
+  /// Never throws: each step is guarded and time-limited so the app always
+  /// reaches runApp, falling back to defaults if a step fails.
   static Future<void> prepare() async {
-    await AppStorage.init();
-    await NotificationService.instance.init();
-    await installManuscript();
+    await _guard(AppStorage.init);
+    await _guard(NotificationService.instance.init);
+    await _guard(installManuscript, timeout: const Duration(seconds: 20));
+  }
+
+  static Future<void> _guard(
+    Future<void> Function() step, {
+    Duration timeout = const Duration(seconds: 5),
+  }) async {
+    try {
+      await step().timeout(timeout);
+    } catch (_) {
+      // Start with defaults rather than fail to launch.
+    }
   }
 
   static Future<void> installManuscript() async {

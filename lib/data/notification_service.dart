@@ -94,6 +94,9 @@ class NotificationService {
       _ready = true;
     } on MissingPluginException {
       _ready = false;
+    } catch (_) {
+      // Reminders are optional; never let their setup stop the app starting.
+      _ready = false;
     }
   }
 
