@@ -11,7 +11,10 @@
         "config": "ios-flutter.yml",
         "resourceClass": "medium",
         "image": "latest",
-        "applicationArchivePath": "ios/build/*.ipa"
+        "applicationArchivePath": "ios/build/*.ipa",
+        "buildArtifactPaths": [
+          "ios/build/smoke/*"
+        ]
       }
     }
   },

@@ -35,4 +35,32 @@ build:
           scheme: Runner
           build_configuration: Release
     - eas/run_fastlane
+    - run:
+        name: Launch smoke test on iOS simulators (iPhone and iPad)
+        command: |
+          set +e
+          xcodebuild -version
+          mkdir -p ios/build/smoke
+          flutter build ios --simulator --debug > ios/build/smoke/sim-build.log 2>&1
+          echo "simulator build exit: $?"; tail -5 ios/build/smoke/sim-build.log
+          APP=build/ios/iphonesimulator/Runner.app
+          /usr/libexec/PlistBuddy -c 'Print :UIApplicationSceneManifest' "$APP/Info.plist"
+          for KIND in iPhone iPad; do
+            UDID=$(xcrun simctl list devices available -j | python3 -c "import json,sys;d=json.load(sys.stdin)['devices'];c=[x['udid'] for k,v in sorted(d.items(),reverse=True) if 'iOS' in k for x in v if x['name'].startswith('$KIND')];print(c[0] if c else '')")
+            echo "== $KIND $UDID"; [ -z "$UDID" ] && { echo "SMOKE $KIND SKIPPED (no simulator)"; continue; }
+            xcrun simctl list devices | grep "$UDID"
+            xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID" -b > /dev/null
+            xcrun simctl install "$UDID" "$APP"
+            xcrun simctl launch "$UDID" com.modernlife.catholicPrayer
+            sleep 25
+            if xcrun simctl spawn "$UDID" launchctl list | grep -q 'UIKitApplication:com.modernlife.catholicPrayer'; then
+              echo "SMOKE $KIND PASS: app still running 25s after launch"
+            else
+              echo "SMOKE $KIND FAIL: app not running"
+              ls -t ~/Library/Logs/DiagnosticReports 2>/dev/null | head -5
+            fi
+            xcrun simctl io "$UDID" screenshot "ios/build/smoke/$KIND.png"
+            xcrun simctl shutdown "$UDID"
+          done
+          true
     - eas/find_and_upload_build_artifacts
