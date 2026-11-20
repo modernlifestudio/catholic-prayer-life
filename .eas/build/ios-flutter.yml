@@ -60,6 +60,15 @@ build:
               ls -t ~/Library/Logs/DiagnosticReports 2>/dev/null | head -5
             fi
             xcrun simctl io "$UDID" screenshot "ios/build/smoke/$KIND.png"
+            for LINK in catholicprayerlife://need/healing catholicprayerlife://lent catholicprayerlife://intentions catholicprayerlife://nowhere; do
+              xcrun simctl openurl "$UDID" "$LINK"; sleep 4
+              if xcrun simctl spawn "$UDID" launchctl list | grep -q 'UIKitApplication:com.modernlife.catholicPrayer'; then
+                echo "SMOKE $KIND LINK $LINK PASS"
+              else
+                echo "SMOKE $KIND LINK $LINK FAIL: app not running"
+              fi
+            done
+            xcrun simctl io "$UDID" screenshot "ios/build/smoke/$KIND-healing-link.png"
             xcrun simctl shutdown "$UDID"
           done
           true

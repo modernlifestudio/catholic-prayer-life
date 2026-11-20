@@ -10,6 +10,11 @@ import 'core/intentions_controller.dart';
 import 'core/saved_prayers_controller.dart';
 import 'core/text_scale_controller.dart';
 import 'data/advent_christmas.dart';
+import 'data/deep_links.dart';
+import 'data/lent_easter.dart';
+import 'models/section.dart';
+import 'screens/saved_screen.dart';
+import 'screens/section_detail_screen.dart';
 import 'data/app_storage.dart';
 import 'data/notification_service.dart';
 import 'data/prayer_repository.dart';
@@ -80,27 +85,83 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
   Future<bool> didPushRouteInformation(
     RouteInformation routeInformation,
   ) async {
-    if (AdventChristmas.matchesUri(routeInformation.uri)) {
-      _openAdventChristmas();
-      return true;
-    }
-    return false;
+    final DeepLink? link = DeepLinks.parseUri(routeInformation.uri);
+    // Our own scheme is always handled here: an unknown path keeps the app
+    // where it is (home on launch) and never reaches the Navigator.
+    if (link == null) return DeepLinks.isOwnLink(routeInformation.uri);
+    _openLink(link);
+    return true;
   }
 
   @override
   Future<bool> didPushRoute(String route) async {
-    if (AdventChristmas.matchesRoute(route)) {
-      _openAdventChristmas();
-      return true;
-    }
-    return false;
+    final DeepLink? link = DeepLinks.parseRoute(route);
+    if (link == null) return DeepLinks.isOwnLink(Uri.tryParse(route));
+    _openLink(link);
+    return true;
   }
 
-  void _openAdventChristmas() {
+  /// Opens a link while the app is running (warm start).
+  void _openLink(DeepLink link) {
     final NavigatorState? navigator = navigatorKey.currentState;
     if (navigator == null) return;
-    if (AdventChristmas.section() == null) return;
-    navigator.push(AdventChristmasScreen.route());
+    final Route<void>? route = _routeFor(link);
+    if (route != null) {
+      navigator.popUntil((Route<dynamic> r) => r.isFirst);
+      navigator.push(route);
+      return;
+    }
+    navigator.popUntil((Route<dynamic> r) => r.isFirst);
+    _requestTab(link);
+  }
+
+  /// Screen routes for links that open a page; null for tab links.
+  static Route<void>? _routeFor(DeepLink link) {
+    switch (link.kind) {
+      case LinkKind.advent:
+        if (AdventChristmas.section() == null) return null;
+        return AdventChristmasScreen.route();
+      case LinkKind.lent:
+        final Section? lent = LentEaster.section();
+        if (lent == null) return null;
+        return AdventChristmasScreen.sectionRoute(
+          lent,
+          name: LentEaster.routeName,
+        );
+      case LinkKind.need:
+        final Section? section = DeepLinks.sectionFor(link.slug ?? '');
+        if (section == null) return null;
+        return MaterialPageRoute<void>(
+          settings: RouteSettings(name: '/need/${link.slug}'),
+          builder: (_) => SectionDetailScreen(section: section),
+        );
+      case LinkKind.intentions:
+      case LinkKind.saved:
+      case LinkKind.today:
+        return null;
+    }
+  }
+
+  /// Tab changes are applied after the current frame, never during build.
+  static void _requestTab(DeepLink link) {
+    WidgetsBinding.instance.addPostFrameCallback((_) => _applyTab(link));
+  }
+
+  static void _applyTab(DeepLink link) {
+    switch (link.kind) {
+      case LinkKind.intentions:
+        SavedScreen.segmentRequest.value = 1;
+        MainShell.tabRequest.value = MainShell.savedTab;
+      case LinkKind.saved:
+        SavedScreen.segmentRequest.value = 0;
+        MainShell.tabRequest.value = MainShell.savedTab;
+      case LinkKind.today:
+        MainShell.tabRequest.value = MainShell.todayTab;
+      case LinkKind.advent:
+      case LinkKind.lent:
+      case LinkKind.need:
+        break;
+    }
   }
 
   Future<void> _topUpSchedule() async {
@@ -176,18 +237,27 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
                       builder: (_) => const MainShell(),
                     ),
                   ];
-                  if (AdventChristmas.matchesRoute(initialRoute) &&
-                      AdventChristmas.section() != null) {
-                    routes.add(AdventChristmasScreen.route());
+                  final DeepLink? link = DeepLinks.parseRoute(initialRoute);
+                  if (link != null) {
+                    final Route<void>? route = _routeFor(link);
+                    if (route != null) {
+                      routes.add(route);
+                    } else {
+                      _requestTab(link);
+                    }
                   }
                   return routes;
                 },
                 onGenerateRoute: (RouteSettings settings) {
-                  if (AdventChristmas.matchesRoute(settings.name) &&
-                      AdventChristmas.section() != null) {
-                    return AdventChristmasScreen.route(settings: settings);
-                  }
-                  return null;
+                  final DeepLink? link = DeepLinks.parseRoute(settings.name);
+                  if (link == null) return null;
+                  final Route<void>? route = _routeFor(link);
+                  if (route != null) return route;
+                  _requestTab(link);
+                  return MaterialPageRoute<void>(
+                    settings: const RouteSettings(name: '/'),
+                    builder: (_) => const MainShell(),
+                  );
                 },
               ),
             ),

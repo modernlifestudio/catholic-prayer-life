@@ -1,5 +1,6 @@
 import 'package:in_app_review/in_app_review.dart';
 
+import '../core/entitlement.dart';
 import 'app_storage.dart';
 
 /// A native review prompt is only appropriate after real use.
@@ -26,6 +27,8 @@ bool recordPrayerFinished(DateTime now, {required bool speaking}) {
   AppStorage.setReviewDays(days.length > 14 ? days.sublist(days.length - 14) : days);
   final int completed = AppStorage.reviewCompleted + 1;
   AppStorage.setReviewCompleted(completed);
+  // Never in the same session as a paywall view or a purchase.
+  if (Entitlement.instance.paywallSeenThisSession) return false;
   return reviewShouldAsk(
     completedPrayers: completed,
     distinctDays: days.toSet().length,

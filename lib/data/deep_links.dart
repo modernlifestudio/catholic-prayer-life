@@ -1,0 +1,134 @@
+import '../models/section.dart';
+import 'prayer_repository.dart';
+
+enum LinkKind { advent, lent, need, intentions, saved, today }
+
+/// A parsed app link, e.g. catholicprayerlife://need/healing.
+class DeepLink {
+  const DeepLink(this.kind, [this.slug]);
+
+  final LinkKind kind;
+
+  /// For [LinkKind.need]: one of [DeepLinks.needSlugs].
+  final String? slug;
+
+  @override
+  bool operator ==(Object other) =>
+      other is DeepLink && other.kind == kind && other.slug == slug;
+
+  @override
+  int get hashCode => Object.hash(kind, slug);
+
+  @override
+  String toString() => 'DeepLink($kind${slug == null ? '' : ', $slug'})';
+}
+
+/// Routes for App Store links (custom product pages, in-app events):
+/// `catholicprayerlife://advent`, `/lent`, `/need/{slug}`, `/intentions`, `/saved`,
+/// /today. Anything else returns null, and the app simply opens home.
+class DeepLinks {
+  const DeepLinks._();
+
+  static const String scheme = 'catholicprayerlife';
+
+  /// Slug -> words that identify the book chapter (lower case).
+  static const Map<String, String> needSlugs = <String, String>{
+    'healing': 'healing',
+    'sick': 'healing',
+    'grief': 'loss',
+    'loss': 'loss',
+    'anxiety': 'mental',
+    'strength': 'strength',
+    'protection': 'protection',
+    'family': 'family',
+    'work': 'work',
+    'mary': 'essential',
+    'hope': 'hope',
+    'forgiveness': 'forgiveness',
+    'gratitude': 'gratitude',
+    'guidance': 'guidance',
+    'faith': 'faith',
+  };
+
+  static DeepLink? parseUri(Uri uri) {
+    final String s = uri.scheme.toLowerCase();
+    List<String> segments;
+    if (s == scheme) {
+      segments = <String>[
+        if (uri.host.isNotEmpty) uri.host,
+        ...uri.pathSegments,
+      ];
+    } else if (s == 'https' || s == 'http') {
+      const Set<String> sites = <String>{
+        'modernlife.studio',
+        'www.modernlife.studio',
+      };
+      if (!sites.contains(uri.host.toLowerCase())) return null;
+      segments = uri.pathSegments;
+    } else if (s.isEmpty) {
+      segments = uri.pathSegments;
+    } else {
+      return null;
+    }
+    return _match(segments);
+  }
+
+  /// A link in the app's own URL scheme (handled even if the path is unknown).
+  static bool isOwnLink(Uri? uri) =>
+      uri != null && uri.scheme.toLowerCase() == scheme;
+
+  static DeepLink? parseRoute(String? route) {
+    if (route == null) return null;
+    final String trimmed = route.trim();
+    if (trimmed.isEmpty || trimmed == '/') return null;
+    final Uri? uri = Uri.tryParse(trimmed);
+    if (uri == null) return null;
+    return parseUri(uri);
+  }
+
+  static DeepLink? _match(List<String> raw) {
+    final List<String> seg = <String>[
+      for (final String p in raw)
+        if (p.trim().isNotEmpty) p.trim().toLowerCase(),
+    ];
+    if (seg.isNotEmpty && seg.first == 'open') seg.removeAt(0);
+    if (seg.isEmpty) return null;
+    final String head = seg.first;
+    switch (head) {
+      case 'advent':
+      case 'christmas':
+        return const DeepLink(LinkKind.advent);
+      case 'lent':
+      case 'easter':
+        return const DeepLink(LinkKind.lent);
+      case 'intentions':
+      case 'candles':
+        return const DeepLink(LinkKind.intentions);
+      case 'saved':
+      case 'favourites':
+      case 'favorites':
+        return const DeepLink(LinkKind.saved);
+      case 'today':
+        return const DeepLink(LinkKind.today);
+      case 'need':
+        if (seg.length >= 2 && needSlugs.containsKey(seg[1])) {
+          return DeepLink(LinkKind.need, seg[1]);
+        }
+        return null;
+    }
+    if (seg.length == 1 && needSlugs.containsKey(head)) {
+      return DeepLink(LinkKind.need, head);
+    }
+    return null;
+  }
+
+  /// The book chapter for a need slug, or null.
+  static Section? sectionFor(String slug, [List<Section>? library]) {
+    final String? key = needSlugs[slug];
+    if (key == null) return null;
+    for (final Section s in library ?? PrayerRepository.activeSections) {
+      if (s.name.toLowerCase().contains(key)) return s;
+    }
+    return null;
+  }
+}

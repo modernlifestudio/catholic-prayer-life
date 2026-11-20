@@ -1,5 +1,6 @@
 import 'dart:async';
 
+import 'core/entitlement.dart';
 import 'data/app_storage.dart';
 import 'data/book_corpus.dart';
 import 'data/notification_service.dart';
@@ -16,6 +17,7 @@ class AppBootstrap {
     await _guard(AppStorage.init);
     await _guard(NotificationService.instance.init);
     await _guard(installManuscript, timeout: const Duration(seconds: 20));
+    await _guard(Entitlement.instance.init);
   }
 
   static Future<void> _guard(

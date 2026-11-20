@@ -5,6 +5,10 @@ import 'package:share_plus/share_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../core/app_colors.dart';
+import '../core/entitlement.dart';
+import '../widgets/app_card.dart';
+import '../widgets/app_snack_bar.dart';
+import '../widgets/paywall_sheet.dart';
 import '../core/app_refresh.dart';
 import '../core/app_strings.dart';
 import '../core/app_text_styles.dart';
@@ -40,6 +44,85 @@ class _SettingsScreenState extends State<SettingsScreen> {
   void initState() {
     super.initState();
     _readPermission();
+    Entitlement.instance.addListener(_onEntitlement);
+  }
+
+  @override
+  void dispose() {
+    Entitlement.instance.removeListener(_onEntitlement);
+    super.dispose();
+  }
+
+  void _onEntitlement() {
+    if (mounted) setState(() {});
+  }
+
+  bool _restoring = false;
+
+  Future<void> _restore() async {
+    if (_restoring) return;
+    setState(() => _restoring = true);
+    final bool ok = await Entitlement.instance.restore();
+    if (!mounted) return;
+    setState(() => _restoring = false);
+    if (ok) {
+      showAppSnackBar(context, AppStrings.restoreSuccess);
+    } else {
+      await showDialog<void>(
+        context: context,
+        builder: (BuildContext context) => AlertDialog(
+          content: const Text(AppStrings.restoreNothing),
+          actions: <Widget>[
+            TextButton(
+              onPressed: () => Navigator.of(context).pop(),
+              child: const Text('OK'),
+            ),
+          ],
+        ),
+      );
+    }
+  }
+
+  List<Widget> _completeGroup() {
+    final Entitlement entitlement = Entitlement.instance;
+    final String? price = entitlement.displayPrice;
+    return <Widget>[
+      const EyebrowLabel(AppStrings.groupComplete),
+      const SizedBox(height: AppSpacing.gap8),
+      if (entitlement.isComplete)
+        SettingsRow(
+          AppStrings.completeTitle,
+          trailing: Text(
+            AppStrings.completeUnlocked,
+            style: AppTextStyles.settingsValue,
+          ),
+        )
+      else
+        AppCard(
+          key: const Key('settings-complete-card'),
+          onTap: () => PaywallSheet.show(context),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: <Widget>[
+              Text(AppStrings.settingsCardTitle, style: AppTextStyles.heading),
+              const SizedBox(height: AppSpacing.gap6),
+              Text(
+                price == null
+                    ? AppStrings.settingsCardBodyNoPrice
+                    : AppStrings.settingsCardBody(price),
+                style: AppTextStyles.secondary,
+              ),
+            ],
+          ),
+        ),
+      SettingsRow(
+        AppStrings.restorePurchases,
+        key: const Key('settings-restore'),
+        enabled: !_restoring,
+        onTap: _restore,
+      ),
+      const SizedBox(height: AppSpacing.gap32),
+    ];
   }
 
   Future<void> _readPermission() async {
@@ -122,6 +205,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   children: <Widget>[
                     Text(AppStrings.settingsTitle, style: AppTextStyles.title),
                     const SizedBox(height: AppSpacing.gap24),
+                    ..._completeGroup(),
                     const EyebrowLabel(AppStrings.groupReading),
                     const SizedBox(height: AppSpacing.gap4),
                     SettingsRow(

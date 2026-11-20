@@ -3,6 +3,10 @@ import 'package:share_plus/share_plus.dart';
 
 import '../core/app_assets.dart';
 import '../core/app_colors.dart';
+import '../core/entitlement.dart';
+import '../data/free_tier.dart';
+import '../widgets/paywall_sheet.dart';
+import '../widgets/primary_button.dart';
 import '../core/app_strings.dart';
 import '../core/ui_copy.dart';
 import '../data/app_storage.dart';
@@ -88,6 +92,7 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
       value: 1,
     );
     WidgetsBinding.instance.addObserver(this);
+    Entitlement.instance.addListener(_onEntitlementChanged);
     _speech.speaking.addListener(_onSpeakingChanged);
     _speech.spokenOffset.addListener(_onSpokenOffsetChanged);
     _speech.init();
@@ -119,8 +124,27 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
     if (mounted) showAppSnackBar(context, AppStrings.speechUnavailable);
   }
 
+  void _onEntitlementChanged() {
+    if (mounted) setState(() {});
+  }
+
+  bool _isLocked(Prayer prayer) =>
+      !Entitlement.instance.isComplete && !FreeTier.isFree(prayer);
+
+  bool get _currentLocked => !_isEmpty && _isLocked(_current);
+
+  Future<void> _unlock() async {
+    _speech.stop();
+    await PaywallSheet.show(
+      context,
+      leadTitle: AppStrings.lockedSheetTitle,
+      leadBody: AppStrings.lockedSheetBody,
+    );
+  }
+
   @override
   void dispose() {
+    Entitlement.instance.removeListener(_onEntitlementChanged);
     _listeningToSaved?.removeListener(_onSavedChanged);
     _speech.speaking.removeListener(_onSpeakingChanged);
     _speech.spokenOffset.removeListener(_onSpokenOffsetChanged);
@@ -137,7 +161,17 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
 
   bool get _isSaved => _savedStore.isSavedPrayer(_current);
 
-  void _toggleSaved() => _savedStore.toggle(_current);
+  Future<void> _toggleSaved() async {
+    if (!_isSaved &&
+        !FreeTier.canAddFavourite(
+          current: _savedStore.saved.length,
+          complete: Entitlement.instance.isComplete,
+        )) {
+      await PaywallSheet.show(context, leadBody: AppStrings.moreFavouritesPrompt);
+      if (!mounted || !Entitlement.instance.isComplete) return;
+    }
+    _savedStore.toggle(_current);
+  }
 
   SavedPrayersController get _savedStore => SavedPrayersScope.of(context);
 
@@ -298,7 +332,7 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
                           ),
                         ),
                 ),
-                if (!_isEmpty)
+                if (!_isEmpty && !_currentLocked)
                   AppActionBar(<AppAction>[
                     AppAction(
                       glyph: AppAssets.speakerGlyph,
@@ -382,7 +416,8 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
                     ),
                   ),
                   const SizedBox(width: AppSpacing.gap8),
-                  SaveHeartButton(isSaved: _isSaved, onTap: _toggleSaved),
+                  if (!_currentLocked)
+                    SaveHeartButton(isSaved: _isSaved, onTap: _toggleSaved),
                 ],
               ),
             ),
@@ -465,7 +500,60 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
     await _fade.forward();
   }
 
+  Widget _lockedPage(Prayer prayer, int index) {
+    final TextScaleController scale = TextScaleScope.of(context);
+    final String? price = Entitlement.instance.displayPrice;
+    return SingleChildScrollView(
+      key: ValueKey<String>('locked-${prayer.bookId ?? prayer.title}'),
+      padding: const EdgeInsets.fromLTRB(
+        AppSpacing.pagePadding,
+        AppSpacing.pagePadding,
+        AppSpacing.pagePadding,
+        0,
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: <Widget>[
+          _counterRow(index),
+          const SizedBox(height: AppSpacing.gap8),
+          Text(prayer.title, style: scale.scaled(AppTextStyles.title)),
+          const SizedBox(height: AppSpacing.gap6),
+          Text(
+            prayer.attribution,
+            style: scale.scaled(AppTextStyles.attribution),
+          ),
+          const SizedBox(height: AppSpacing.gap24),
+          Row(
+            children: <Widget>[
+              Icon(Icons.lock_outline, size: 18, color: AppColors.gilt),
+              const SizedBox(width: AppSpacing.gap8),
+              Expanded(
+                child: Text(
+                  AppStrings.lockedSheetTitle,
+                  style: AppTextStyles.heading,
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: AppSpacing.gap8),
+          Text(AppStrings.lockedSheetBody, style: AppTextStyles.body),
+          const SizedBox(height: AppSpacing.gap24),
+          PrimaryButton(
+            key: const Key('locked-unlock'),
+            expand: true,
+            label: price == null
+                ? AppStrings.paywallBuyLoading
+                : AppStrings.paywallBuy(price),
+            onPressed: _unlock,
+          ),
+          const SizedBox(height: AppSpacing.gap24),
+        ],
+      ),
+    );
+  }
+
   Widget _page(Prayer prayer, int index) {
+    if (_isLocked(prayer)) return _lockedPage(prayer, index);
     final TextScaleController scale = TextScaleScope.of(context);
     return SingleChildScrollView(
       padding: const EdgeInsets.fromLTRB(

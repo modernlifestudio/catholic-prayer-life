@@ -1,8 +1,12 @@
 import Flutter
+import Security
+import StoreKit
 import UIKit
 
 @main
 @objc class AppDelegate: FlutterAppDelegate, FlutterImplicitEngineDelegate {
+  private var entitlementBridge: EntitlementBridge?
+
   override func application(
     _ application: UIApplication,
     didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?
@@ -17,5 +21,227 @@ import UIKit
 
   func didInitializeImplicitFlutterEngine(_ engineBridge: FlutterImplicitEngineBridge) {
     GeneratedPluginRegistrant.register(with: engineBridge.pluginRegistry)
+    if let registrar = engineBridge.pluginRegistry.registrar(forPlugin: "PrayerLifeEntitlementBridge") {
+      entitlementBridge = EntitlementBridge(messenger: registrar.messenger())
+    }
+  }
+}
+
+/// StoreKit 2 bridge for Prayer Life Complete (channel "prayerlife/entitlement").
+/// The grant rules live in Dart (lib/core/entitlement.dart, unit-tested);
+/// this side only reports what StoreKit says and keeps a small Keychain cache.
+final class EntitlementBridge: NSObject {
+  static let productID = "com.modernlife.catholicPrayer.complete"
+
+  private let channel: FlutterMethodChannel
+  private var updates: Task<Void, Never>?
+
+  init(messenger: FlutterBinaryMessenger) {
+    channel = FlutterMethodChannel(name: "prayerlife/entitlement", binaryMessenger: messenger)
+    super.init()
+    channel.setMethodCallHandler { [weak self] call, result in
+      guard let bridge = self else {
+        result(FlutterMethodNotImplemented)
+        return
+      }
+      bridge.handle(call, result: result)
+    }
+    // Purchases completed outside the app (Ask to Buy, refunds, Family
+    // Sharing, other devices) arrive here.
+    let channel = self.channel
+    updates = Task { @MainActor in
+      for await update in Transaction.updates {
+        if case .verified(let transaction) = update {
+          await transaction.finish()
+        }
+        channel.invokeMethod("entitlementsChanged", arguments: nil)
+      }
+    }
+  }
+
+  deinit {
+    updates?.cancel()
+  }
+
+  private func handle(_ call: FlutterMethodCall, result: @escaping FlutterResult) {
+    let args = call.arguments as? [String: Any]
+    switch call.method {
+    case "cacheGet":
+      let key = args?["key"] as? String ?? ""
+      result(EntitlementKeychain.get(key))
+    case "cacheSet":
+      let key = args?["key"] as? String ?? ""
+      let value = args?["value"] as? Bool ?? false
+      EntitlementKeychain.set(key, value)
+      result(nil)
+    case "appTransaction":
+      let refresh = args?["refresh"] as? Bool ?? false
+      Task { @MainActor in
+        let info = await EntitlementBridge.appTransaction(refresh: refresh)
+        result(info)
+      }
+    case "ownership":
+      Task { @MainActor in
+        let info = await EntitlementBridge.ownership()
+        result(info)
+      }
+    case "product":
+      Task { @MainActor in
+        let info = await EntitlementBridge.product()
+        result(info)
+      }
+    case "purchase":
+      Task { @MainActor in
+        let outcome = await EntitlementBridge.purchase()
+        result(outcome)
+      }
+    case "sync":
+      Task { @MainActor in
+        do {
+          try await AppStore.sync()
+        } catch {
+          // The user may cancel the sign-in; the checks run anyway.
+        }
+        result(nil)
+      }
+    default:
+      result(FlutterMethodNotImplemented)
+    }
+  }
+
+  /// Raw AppTransaction facts, or nil if StoreKit could not tell (offline,
+  /// error). On iOS, originalAppVersion is the CFBundleVersion (build number).
+  static func appTransaction(refresh: Bool) async -> [String: Any]? {
+    do {
+      let verification: VerificationResult<AppTransaction>
+      if refresh {
+        verification = try await AppTransaction.refresh()
+      } else {
+        verification = try await AppTransaction.shared
+      }
+      switch verification {
+      case .verified(let transaction):
+        return [
+          "verified": true,
+          "originalAppVersion": transaction.originalAppVersion,
+          "originalPurchaseDateMs": transaction.originalPurchaseDate.timeIntervalSince1970 * 1000,
+          "environment": transaction.environment.rawValue,
+        ]
+      case .unverified(let transaction, _):
+        return [
+          "verified": false,
+          "originalAppVersion": transaction.originalAppVersion,
+          "originalPurchaseDateMs": transaction.originalPurchaseDate.timeIntervalSince1970 * 1000,
+          "environment": transaction.environment.rawValue,
+        ]
+      }
+    } catch {
+      return nil
+    }
+  }
+
+  /// Whether a verified, non-revoked purchase is in currentEntitlements, and
+  /// whether the latest transaction for the product was verifiably revoked.
+  static func ownership() async -> [String: Any] {
+    var owns = false
+    for await entitlement in Transaction.currentEntitlements {
+      if case .verified(let transaction) = entitlement,
+        transaction.productID == productID,
+        transaction.revocationDate == nil
+      {
+        owns = true
+      }
+    }
+    var revoked = false
+    if let latest = await Transaction.latest(for: productID) {
+      if case .verified(let transaction) = latest, transaction.revocationDate != nil {
+        revoked = true
+      }
+    }
+    return ["owns": owns, "revoked": revoked]
+  }
+
+  static func product() async -> [String: Any]? {
+    do {
+      let products = try await Product.products(for: [productID])
+      guard let product = products.first else { return nil }
+      return ["id": product.id, "displayPrice": product.displayPrice]
+    } catch {
+      return nil
+    }
+  }
+
+  @MainActor
+  static func purchase() async -> String {
+    do {
+      let products = try await Product.products(for: [productID])
+      guard let product = products.first else { return "failed" }
+      var outcome: Product.PurchaseResult
+      if #available(iOS 17.0, *) {
+        if let scene = activeScene() {
+          outcome = try await product.purchase(confirmIn: scene)
+        } else {
+          outcome = try await product.purchase()
+        }
+      } else {
+        outcome = try await product.purchase()
+      }
+      switch outcome {
+      case .success(let verification):
+        switch verification {
+        case .verified(let transaction):
+          await transaction.finish()
+          return transaction.revocationDate == nil ? "success" : "failed"
+        case .unverified:
+          return "failed"
+        }
+      case .pending:
+        return "pending"
+      case .userCancelled:
+        return "cancelled"
+      @unknown default:
+        return "failed"
+      }
+    } catch {
+      return "failed"
+    }
+  }
+
+  @MainActor
+  private static func activeScene() -> UIScene? {
+    let scenes = UIApplication.shared.connectedScenes
+    return scenes.first(where: { $0.activationState == .foregroundActive }) ?? scenes.first
+  }
+}
+
+/// A tiny Keychain store for cached grants (true/false per key).
+enum EntitlementKeychain {
+  private static let service = "com.modernlife.catholicPrayer.entitlement"
+
+  private static func baseQuery(_ key: String) -> [String: Any] {
+    return [
+      kSecClass as String: kSecClassGenericPassword,
+      kSecAttrService as String: service,
+      kSecAttrAccount as String: key,
+    ]
+  }
+
+  static func get(_ key: String) -> Bool {
+    var query = baseQuery(key)
+    query[kSecReturnData as String] = true
+    query[kSecMatchLimit as String] = kSecMatchLimitOne
+    var item: CFTypeRef?
+    let status = SecItemCopyMatching(query as CFDictionary, &item)
+    guard status == errSecSuccess, let data = item as? Data else { return false }
+    return data.first == 1
+  }
+
+  static func set(_ key: String, _ value: Bool) {
+    let query = baseQuery(key)
+    SecItemDelete(query as CFDictionary)
+    var add = query
+    add[kSecValueData as String] = Data([value ? 1 : 0])
+    add[kSecAttrAccessible as String] = kSecAttrAccessibleAfterFirstUnlock
+    SecItemAdd(add as CFDictionary, nil)
   }
 }

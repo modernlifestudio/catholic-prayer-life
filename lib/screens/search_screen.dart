@@ -1,5 +1,8 @@
 import 'package:flutter/material.dart';
 
+import '../core/entitlement.dart';
+import '../data/free_tier.dart';
+
 import '../core/app_colors.dart';
 import '../core/app_strings.dart';
 import '../core/app_text_styles.dart';
@@ -107,6 +110,7 @@ class _SearchScreenState extends State<SearchScreen> {
           title: r.title,
           description: r.description,
           query: _controller.text,
+          locked: !Entitlement.instance.isComplete && !FreeTier.isFree(r.prayer),
           onTap: () => _openResult(r),
         ),
       ),

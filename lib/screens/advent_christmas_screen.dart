@@ -39,6 +39,19 @@ class AdventChristmasScreen extends StatelessWidget {
     );
   }
 
+  /// The same seasonal layout for another book collection (Lent & Easter).
+  static MaterialPageRoute<void> sectionRoute(
+    Section section, {
+    required String name,
+    String? originLabel,
+  }) {
+    return MaterialPageRoute<void>(
+      settings: RouteSettings(name: name),
+      builder: (_) =>
+          AdventChristmasScreen(section: section, originLabel: originLabel),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(

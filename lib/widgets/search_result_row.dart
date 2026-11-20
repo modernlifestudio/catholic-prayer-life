@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../core/app_colors.dart';
+import '../core/app_strings.dart';
 import '../core/app_text_styles.dart';
 import '../data/prayer_repository.dart';
 import 'eyebrow_label.dart';
@@ -14,7 +15,11 @@ class SearchResultRow extends StatelessWidget {
     required this.query,
     this.onTap,
     this.showDivider = true,
+    this.locked = false,
   });
+
+  /// Shows a small lock: the prayer is part of Prayer Life Complete.
+  final bool locked;
 
   final String category;
   final String title;
@@ -44,7 +49,20 @@ class SearchResultRow extends StatelessWidget {
               children: <Widget>[
                 EyebrowLabel(category),
                 const SizedBox(height: AppSpacing.gap4),
-                Text(title, style: AppTextStyles.rowTitle),
+                Row(
+                  children: <Widget>[
+                    Expanded(child: Text(title, style: AppTextStyles.rowTitle)),
+                    if (locked)
+                      Semantics(
+                        label: AppStrings.lockedLabel,
+                        child: Icon(
+                          Icons.lock_outline,
+                          size: 16,
+                          color: AppColors.greyWarm,
+                        ),
+                      ),
+                  ],
+                ),
                 const SizedBox(height: AppSpacing.gap2),
                 Text.rich(
                   TextSpan(children: _describe()),

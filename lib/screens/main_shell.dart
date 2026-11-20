@@ -34,12 +34,36 @@ class MainShell extends StatefulWidget {
   static const int findTab = 1;
   static const int savedTab = 2;
 
+  /// Deep links ask for a tab here (e.g. catholicprayerlife://saved).
+  static final ValueNotifier<int?> tabRequest = ValueNotifier<int?>(null);
+
   @override
   State<MainShell> createState() => _MainShellState();
 }
 
 class _MainShellState extends State<MainShell> {
   int _index = MainShell.todayTab;
+
+  @override
+  void initState() {
+    super.initState();
+    MainShell.tabRequest.addListener(_onTabRequest);
+    WidgetsBinding.instance.addPostFrameCallback((_) => _onTabRequest());
+  }
+
+  @override
+  void dispose() {
+    MainShell.tabRequest.removeListener(_onTabRequest);
+    super.dispose();
+  }
+
+  void _onTabRequest() {
+    final int? tab = MainShell.tabRequest.value;
+    if (tab == null || !mounted) return;
+    MainShell.tabRequest.value = null;
+    _navigators[tab].currentState?.popUntil((Route<void> r) => r.isFirst);
+    if (tab != _index) setState(() => _index = tab);
+  }
 
   final List<GlobalKey<NavigatorState>> _navigators =
       List<GlobalKey<NavigatorState>>.generate(

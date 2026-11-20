@@ -3,7 +3,9 @@ import 'package:flutter/material.dart';
 import '../core/app_colors.dart';
 import '../core/app_strings.dart';
 import '../core/app_text_styles.dart';
+import '../core/entitlement.dart';
 import '../data/advent_christmas.dart';
+import '../data/lent_easter.dart';
 import '../data/liturgical_calendar.dart';
 import '../data/prayer_repository.dart';
 import '../models/need.dart';
@@ -33,6 +35,47 @@ class TodayScreen extends StatefulWidget {
 }
 
 class _TodayScreenState extends State<TodayScreen> {
+  bool _checkingNote = false;
+
+  @override
+  void initState() {
+    super.initState();
+    Entitlement.instance.addListener(_maybeShowLegacyNote);
+    WidgetsBinding.instance.addPostFrameCallback((_) => _maybeShowLegacyNote());
+  }
+
+  @override
+  void dispose() {
+    Entitlement.instance.removeListener(_maybeShowLegacyNote);
+    super.dispose();
+  }
+
+  /// The one-time thank-you for people who bought the app while it was paid.
+  Future<void> _maybeShowLegacyNote() async {
+    if (_checkingNote || !mounted) return;
+    _checkingNote = true;
+    try {
+      final Entitlement entitlement = Entitlement.instance;
+      if (!await entitlement.shouldShowLegacyNote() || !mounted) return;
+      await entitlement.markLegacyNoteShown();
+      if (!mounted) return;
+      await showDialog<void>(
+        context: context,
+        builder: (BuildContext context) => AlertDialog(
+          title: const Text(AppStrings.completeTitle),
+          content: const Text(AppStrings.legacyNote),
+          actions: <Widget>[
+            TextButton(
+              onPressed: () => Navigator.of(context).pop(),
+              child: const Text('Thank you'),
+            ),
+          ],
+        ),
+      );
+    } finally {
+      _checkingNote = false;
+    }
+  }
   DateTime get _now => widget.now ?? DateTime.now();
 
   LiturgicalSeason get _season => LiturgicalCalendar.seasonFor(_now);
@@ -74,6 +117,13 @@ class _TodayScreenState extends State<TodayScreen> {
                           const EyebrowLabel(AppStrings.eyebrowSeason),
                           const SizedBox(height: AppSpacing.gap8),
                           _adventCard(),
+                          const SizedBox(height: AppSpacing.gap16),
+                        ],
+                        if (LentEaster.isInSeason(_now) &&
+                            LentEaster.section() != null) ...<Widget>[
+                          const EyebrowLabel(AppStrings.eyebrowSeason),
+                          const SizedBox(height: AppSpacing.gap8),
+                          _lentCard(),
                           const SizedBox(height: AppSpacing.gap16),
                         ],
                         SizedBox(
@@ -261,6 +311,51 @@ class _TodayScreenState extends State<TodayScreen> {
             AppStrings.adventChristmasCardMeta,
             style: AppTextStyles.excerpt,
           ),
+          const SizedBox(height: AppSpacing.gap12),
+          Container(
+            padding: const EdgeInsets.only(top: AppSpacing.gap8),
+            decoration: BoxDecoration(
+              border: Border(
+                top: BorderSide(
+                  color: AppColors.hairline,
+                  width: AppSpacing.hairlineWidth,
+                ),
+              ),
+            ),
+            child: Text(
+              AppStrings.adventChristmasAction,
+              style: AppTextStyles.labelStrong.copyWith(color: AppColors.gilt),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  void _openLent() {
+    final Section? section = LentEaster.section();
+    if (section == null) return;
+    Navigator.of(context, rootNavigator: true).push(
+      AdventChristmasScreen.sectionRoute(
+        section,
+        name: LentEaster.routeName,
+        originLabel: AppStrings.backToday,
+      ),
+    );
+  }
+
+  Widget _lentCard() {
+    return AppCard(
+      key: const Key('lent-card'),
+      onTap: _openLent,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: <Widget>[
+          EyebrowLabel(AppStrings.eyebrowSeason, color: _seasonColor),
+          const SizedBox(height: AppSpacing.gap6),
+          Text(AppStrings.lentEasterTitle, style: AppTextStyles.heading),
+          const SizedBox(height: AppSpacing.gap6),
+          Text(AppStrings.lentEasterCardMeta, style: AppTextStyles.excerpt),
           const SizedBox(height: AppSpacing.gap12),
           Container(
             padding: const EdgeInsets.only(top: AppSpacing.gap8),

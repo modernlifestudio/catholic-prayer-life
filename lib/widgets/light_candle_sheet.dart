@@ -3,7 +3,10 @@ import 'package:flutter/material.dart';
 import '../core/app_colors.dart';
 import '../core/app_strings.dart';
 import '../core/app_text_styles.dart';
+import '../core/entitlement.dart';
 import '../core/intentions_controller.dart';
+import '../data/free_tier.dart';
+import 'paywall_sheet.dart';
 import '../models/intention.dart';
 import 'add_intention_dialog.dart';
 
@@ -30,6 +33,13 @@ class LightCandleSheet extends StatelessWidget {
   }
 
   Future<void> _addNew(BuildContext context) async {
+    if (!FreeTier.canAddIntention(
+      current: store.items.length,
+      complete: Entitlement.instance.isComplete,
+    )) {
+      await PaywallSheet.show(context, leadBody: AppStrings.secondIntentionPrompt);
+      if (!context.mounted || !Entitlement.instance.isComplete) return;
+    }
     final String? typed = await AddIntentionDialog.show(context);
     if (typed == null) return;
     final String? name = store.add(typed);

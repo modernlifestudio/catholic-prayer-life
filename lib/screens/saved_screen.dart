@@ -1,5 +1,9 @@
 import 'package:flutter/material.dart';
 
+import '../core/entitlement.dart';
+import '../data/free_tier.dart';
+import '../widgets/paywall_sheet.dart';
+
 import '../core/app_colors.dart';
 import '../core/app_strings.dart';
 import '../core/app_text_styles.dart';
@@ -25,6 +29,9 @@ import 'prayer_detail_screen.dart';
 class SavedScreen extends StatefulWidget {
   const SavedScreen({super.key});
 
+  /// Deep links ask for a segment here: 0 prayers, 1 intentions.
+  static final ValueNotifier<int?> segmentRequest = ValueNotifier<int?>(null);
+
   @override
   State<SavedScreen> createState() => _SavedScreenState();
 }
@@ -33,6 +40,20 @@ class _SavedScreenState extends State<SavedScreen> {
   static const int _segPrayers = 0;
 
   int _segment = _segPrayers;
+
+  @override
+  void initState() {
+    super.initState();
+    SavedScreen.segmentRequest.addListener(_onSegmentRequest);
+    _onSegmentRequest();
+  }
+
+  void _onSegmentRequest() {
+    final int? seg = SavedScreen.segmentRequest.value;
+    if (seg == null) return;
+    SavedScreen.segmentRequest.value = null;
+    if (mounted && seg != _segment) setState(() => _segment = seg);
+  }
 
   List<SavedPrayer> get _prayers => _store.saved;
 
@@ -61,6 +82,7 @@ class _SavedScreenState extends State<SavedScreen> {
 
   @override
   void dispose() {
+    SavedScreen.segmentRequest.removeListener(_onSegmentRequest);
     _listening?.removeListener(_onSavedChanged);
     _listeningIntentions?.removeListener(_onSavedChanged);
     super.dispose();
@@ -75,6 +97,13 @@ class _SavedScreenState extends State<SavedScreen> {
   bool get _onPrayers => _segment == _segPrayers;
 
   Future<void> _addIntention() async {
+    if (!FreeTier.canAddIntention(
+      current: _intentions.length,
+      complete: Entitlement.instance.isComplete,
+    )) {
+      await PaywallSheet.show(context, leadBody: AppStrings.secondIntentionPrompt);
+      if (!mounted || !Entitlement.instance.isComplete) return;
+    }
     final String? typed = await AddIntentionDialog.show(context);
     if (typed == null || !mounted) return;
     _intentionStore.add(typed);

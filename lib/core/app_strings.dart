@@ -61,6 +61,56 @@ class AppStrings {
   static const String adventChristmasCardMeta =
       'Prayer for Advent · Prayer for Christmas';
 
+  static const String lentEasterTitle = 'Lent & Easter';
+  static const String lentEasterCardMeta =
+      'Lent · Holy Week · Easter, from the book';
+
+  // Prayer Life Complete (paywall copy as approved, exact).
+  static const String completeTitle = 'Prayer Life Complete';
+  static const String paywallHeadline =
+      'Free to start. One purchase unlocks everything. No subscription, ever.';
+  static const List<String> paywallBullets = <String>[
+    'Every prayer from the book, in every need',
+    'Unlimited intentions, candles and favourites',
+    'Everything we add later, at no extra cost',
+    'Shared with your family through Family Sharing',
+  ];
+  static String paywallBuy(String displayPrice) =>
+      'Unlock everything for $displayPrice';
+  static const String paywallBuyLoading = 'Unlock everything';
+  static const String paywallUnavailable =
+      'The App Store is not available right now. Please try again later.';
+  static const String restorePurchases = 'Restore Purchases';
+  static const String paywallDismiss = 'Not now';
+  static const String paywallFooter =
+      'One-time purchase, charged to your Apple Account. No subscription and no renewal.';
+  static const String lockedSheetTitle =
+      'This prayer is part of Prayer Life Complete';
+  static const String lockedSheetBody =
+      "You can still read today's prayer and the free prayers in every need.";
+  static const String secondIntentionPrompt =
+      'Keep more than one intention with Prayer Life Complete.';
+  static const String moreFavouritesPrompt =
+      'Keep more than five favourites with Prayer Life Complete.';
+  static const String settingsCardTitle = 'Unlock everything, once';
+  static String settingsCardBody(String displayPrice) =>
+      'Every prayer, unlimited intentions and candles. $displayPrice, one time.';
+  static const String settingsCardBodyNoPrice =
+      'Every prayer, unlimited intentions and candles. One time.';
+  static const String completeUnlocked = 'Unlocked';
+  static const String legacyNote =
+      'Thank you for supporting Catholic Prayer Life from the start. You have Prayer Life Complete, for good.';
+  static const String restoreSuccess =
+      'Prayer Life Complete is unlocked on this iPhone.';
+  static const String restoreNothing =
+      'No purchase found for this Apple Account. If you bought the app before it was free, email hello@modernlife.studio and we will sort it.';
+  static const String purchasePending =
+      'Your purchase is waiting for approval. It will unlock as soon as it is approved.';
+  static const String purchaseFailed =
+      'The purchase did not go through. You have not been charged.';
+  static const String lockedLabel = 'Part of Prayer Life Complete';
+  static const String groupComplete = 'PRAYER LIFE COMPLETE';
+
   static const String secPotd = 'PRAYER OF THE DAY';
   static const String potdAction = 'Pray now';
 
