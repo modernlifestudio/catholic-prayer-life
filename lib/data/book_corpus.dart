@@ -67,7 +67,9 @@ class BookCorpus {
             for (final String name in needOrder)
               Need(
                 name: name,
-                description: 'Manuscript text. Human collation is still outstanding.',
+                description: needs[name]!.length == 1
+                    ? '1 prayer from the book'
+                    : '${needs[name]!.length} prayers from the book',
                 prayers: needs[name]!,
               ),
           ],
