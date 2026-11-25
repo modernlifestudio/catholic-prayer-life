@@ -1,0 +1,137 @@
+# Catholic Prayer Life 1.2.0: store text drafts (NOT applied to App Store Connect)
+
+Status: drafts only. Version 1.2.0 must not be created in ASC until 1.1.1 (review submission 5a9afc46) is live.
+Every line below matches the 1.2.0 build on branch release/1.2 (updated 25 Nov 2026 for the 1.2.0 additions at commit cfb64d0, and earlier for the Apple Watch companion, the widget, the devotions, the replacement texts and 686 machine-translated prayers per language). Translations are in-house; native review: no.
+
+## What's New
+
+### English (en-GB / en-US)
+New in 1.2:
+• Daily prayer: choose about 2, 5, 10 or 15 minutes and pray step by step with prayers from the book, your own intentions and a short time of silence. No streaks, nothing to keep up.
+• Guided Rosary: one prayer at a time with the mysteries for each day and a quiet bead counter.
+• Today in the Church: the day's celebration from the General Roman Calendar or your country's calendar.
+• Gentle reminders for evening prayer and for great feasts, both off unless you turn them on.
+• Copy a prayer, see related prayers, and (with Prayer Life Complete) keep private notes and a prayer journal on your iPhone.
+• Intentions can have a category and a private reflection; a candle for someone who has died shows the Eternal Rest prayer.
+• Search understands more words, such as grief, anxiety or surgery, and common Spanish, French, Portuguese and Italian words.
+• Apple Watch: the prayer of the day, your intentions and a Rosary bead counter, sent from your iPhone and kept on your watch.
+• A home-screen and lock-screen widget with the Morning Offering until 3 pm, then the Evening Offering.
+• Devotions in English (with Prayer Life Complete): litanies, the Stations of the Cross and novenas.
+• Some prayers now use public-domain or newly translated wording, with a new Acknowledgements screen.
+• In Spanish, French, Portuguese and Italian, over 650 more prayers are now shown in a machine translation, marked as such in the app. A few prayers stay in English for now.
+• Today is simpler: four places to go — Pray, Confession and Mass, Family, and Those who have died.
+• Scripture for today from the Douay-Rheims Bible, with a link to the day's Mass readings. The saint or feast of the day with a traditional prayer, and the Pope's prayer intention for the month with a link.
+• Confession and Mass: an examination of conscience, how to go to Confession, coming back to the Church, and before and after Mass. Written in our own words from the Catechism, Vatican documents and bishops' conferences, with a link to each source.
+• A moment with Jesus: a lit candle and a quiet 5-minute timer (longer times and gentle music with Prayer Life Complete). A breath prayer for busy days.
+• Family (with Prayer Life Complete): spin to choose who leads tonight, then gentle prompts. Names stay on your phone.
+• Those who have died: what the Church teaches, what to say, prayers, and your loved ones by name.
+• A nine-day novena companion with an optional evening reminder (with Prayer Life Complete), and Scripture for every need (with Prayer Life Complete).
+• Apple Watch also gets a lit candle, a short prayer timer and a daily reminder.
+• Cleaner headings throughout.
+
+### Spanish (es-ES / es-MX)
+Novedades de la 1.2:
+• Oración diaria: elige unos 2, 5, 10 o 15 minutos y reza paso a paso con oraciones del libro, tus intenciones y un breve silencio. Sin rachas ni obligaciones.
+• Rosario guiado: una oración cada vez, con los misterios de cada día y un contador de cuentas discreto.
+• Hoy en la Iglesia: la celebración del día según el Calendario Romano General o el de tu país.
+• Avisos suaves para la oración de la noche y las grandes fiestas, desactivados salvo que los actives.
+• Copia una oración, descubre oraciones relacionadas y (con Prayer Life Complete) guarda notas privadas y un diario de oración en tu iPhone.
+• Las intenciones pueden tener categoría y una reflexión privada; la vela por un difunto muestra la oración del descanso eterno.
+• La búsqueda entiende más palabras, como duelo, ansiedad o cirugía.
+• Apple Watch: la oración del día, tus intenciones y un contador del Rosario, enviados desde tu iPhone y guardados en tu reloj.
+• Un widget para la pantalla de inicio y la pantalla bloqueada con el ofrecimiento de la mañana hasta las 15:00 y después el de la noche.
+• Devociones en inglés (con Prayer Life Complete): letanías, el viacrucis y novenas.
+• Algunas oraciones usan ahora textos de dominio público o traducciones nuevas, con una nueva pantalla de agradecimientos.
+• Más de 650 oraciones nuevas en español en traducción automática, indicada en la app. Algunas oraciones siguen en inglés por ahora.
+• Hoy es más sencillo: cuatro apartados — Rezar, Confesión y Misa, Familia y Los difuntos.
+• La Escritura del día (Biblia Douay-Rheims, en inglés), con enlace a las lecturas de la Misa. El santo o la fiesta del día con una oración tradicional, y la intención de oración del Papa para el mes, con enlace.
+• Confesión y Misa: examen de conciencia, cómo confesarse, volver a la Iglesia, y antes y después de Misa (en inglés). Con nuestras palabras, a partir del Catecismo, documentos del Vaticano y conferencias episcopales, con enlace a cada fuente.
+• Un momento con Jesús: una vela encendida y 5 minutos de silencio (más tiempo y música suave con Prayer Life Complete). Una oración de respiración para los días ajetreados.
+• Familia (con Prayer Life Complete): gira para elegir quién dirige hoy y recibe sugerencias. Los nombres se quedan en tu teléfono.
+• Los difuntos: lo que enseña la Iglesia, qué decir, oraciones y tus seres queridos por su nombre.
+• Acompañamiento de novenas de nueve días con recordatorio opcional por la tarde, y la Escritura para cada necesidad (con Prayer Life Complete).
+• En el Apple Watch: una vela encendida, un breve temporizador de oración y un recordatorio diario.
+• Títulos más limpios en toda la app.
+
+### French (fr-FR)
+Nouveautés de la 1.2 :
+• Prière quotidienne : choisissez environ 2, 5, 10 ou 15 minutes et priez pas à pas avec les prières du livre, vos intentions et un court silence. Sans séries ni obligation.
+• Chapelet guidé : une prière à la fois, avec les mystères du jour et un compteur de grains discret.
+• Aujourd’hui dans l’Église : la célébration du jour selon le calendrier romain général ou celui de votre pays.
+• Rappels discrets pour la prière du soir et les grandes fêtes, désactivés sauf si vous les activez.
+• Copiez une prière, découvrez des prières proches et (avec Prayer Life Complete) gardez des notes privées et un journal de prière sur votre iPhone.
+• Les intentions peuvent avoir une catégorie et une réflexion privée ; la bougie pour un défunt affiche la prière du repos éternel.
+• La recherche comprend davantage de mots, comme deuil, anxiété ou opération.
+• Apple Watch : la prière du jour, vos intentions et un compteur de chapelet, envoyés depuis votre iPhone et conservés sur votre montre.
+• Un widget pour l’écran d’accueil et l’écran verrouillé : l’offrande du matin jusqu’à 15 h, puis l’offrande du soir.
+• Dévotions en anglais (avec Prayer Life Complete) : litanies, chemin de croix et neuvaines.
+• Certaines prières utilisent désormais un texte du domaine public ou une nouvelle traduction, avec un nouvel écran de remerciements.
+• Plus de 650 prières supplémentaires en français en traduction automatique, signalée dans l’app. Quelques prières restent en anglais pour l’instant.
+• Aujourd'hui est plus simple : quatre rubriques — Prier, Confession et messe, Famille, et Les défunts.
+• L'Écriture du jour (Bible Douay-Rheims, en anglais), avec un lien vers les lectures de la messe. Le saint ou la fête du jour avec une prière traditionnelle, et l'intention de prière du Pape pour le mois, avec un lien.
+• Confession et messe : examen de conscience, comment se confesser, revenir à l'Église, avant et après la messe (en anglais). Rédigé avec nos mots à partir du Catéchisme, de documents du Vatican et de conférences épiscopales, avec un lien vers chaque source.
+• Un moment avec Jésus : une bougie allumée et 5 minutes de silence (durées plus longues et musique douce avec Prayer Life Complete). Une prière du souffle pour les journées chargées.
+• Famille (avec Prayer Life Complete) : tournez la roue pour choisir qui guide ce soir, puis quelques idées. Les prénoms restent sur votre téléphone.
+• Les défunts : ce que l'Église enseigne, que dire, des prières et vos proches par leur nom.
+• Un compagnon de neuvaine sur neuf jours avec rappel du soir facultatif, et l'Écriture pour chaque besoin (avec Prayer Life Complete).
+• Sur l'Apple Watch : une bougie allumée, un court minuteur de prière et un rappel quotidien.
+• Des titres plus clairs partout.
+
+### Portuguese (pt-BR)
+Novidades da 1.2:
+• Oração diária: escolha cerca de 2, 5, 10 ou 15 minutos e reze passo a passo com orações do livro, as suas intenções e um breve silêncio. Sem sequências nem obrigações.
+• Terço guiado: uma oração de cada vez, com os mistérios de cada dia e um contador de contas discreto.
+• Hoje na Igreja: a celebração do dia pelo Calendário Romano Geral ou pelo do seu país.
+• Lembretes suaves para a oração da noite e para as grandes festas, desligados até que os ative.
+• Copie uma oração, veja orações relacionadas e (com o Prayer Life Complete) guarde notas privadas e um diário de oração no seu iPhone.
+• As intenções podem ter categoria e uma reflexão privada; a vela por um falecido mostra a oração do eterno descanso.
+• A busca entende mais palavras, como luto, ansiedade ou cirurgia.
+• Apple Watch: a oração do dia, as suas intenções e um contador do terço, enviados do seu iPhone e guardados no seu relógio.
+• Um widget para a tela inicial e a tela bloqueada com o oferecimento da manhã até as 15h e depois o da noite.
+• Devoções em inglês (com o Prayer Life Complete): ladainhas, a via-sacra e novenas.
+• Algumas orações agora usam textos de domínio público ou traduções novas, com uma nova tela de agradecimentos.
+• Mais de 650 novas orações em português em tradução automática, indicada no app. Algumas orações continuam em inglês por enquanto.
+• O Hoje ficou mais simples: quatro áreas — Rezar, Confissão e Missa, Família e Os falecidos.
+• A Escritura do dia (Bíblia Douay-Rheims, em inglês), com link para as leituras da Missa. O santo ou a festa do dia com uma oração tradicional, e a intenção de oração do Papa para o mês, com link.
+• Confissão e Missa: exame de consciência, como se confessar, voltar à Igreja, e antes e depois da Missa (em inglês). Com nossas palavras, a partir do Catecismo, de documentos do Vaticano e de conferências episcopais, com link para cada fonte.
+• Um momento com Jesus: uma vela acesa e 5 minutos de silêncio (mais tempo e música suave com o Prayer Life Complete). Uma oração da respiração para dias corridos.
+• Família (com o Prayer Life Complete): gire para escolher quem conduz hoje e receba sugestões. Os nomes ficam no seu telefone.
+• Os falecidos: o que a Igreja ensina, o que dizer, orações e seus entes queridos pelo nome.
+• Acompanhamento de novenas de nove dias com lembrete opcional à noite, e a Escritura para cada necessidade (com o Prayer Life Complete).
+• No Apple Watch: uma vela acesa, um breve cronômetro de oração e um lembrete diário.
+• Títulos mais limpos em todo o app.
+
+### Italian (it)
+Novità della 1.2:
+• Preghiera quotidiana: scegli circa 2, 5, 10 o 15 minuti e prega passo dopo passo con le preghiere del libro, le tue intenzioni e un breve silenzio. Niente serie da mantenere.
+• Rosario guidato: una preghiera alla volta, con i misteri del giorno e un contagrani discreto.
+• Oggi nella Chiesa: la celebrazione del giorno secondo il Calendario Romano Generale o quello del tuo paese.
+• Promemoria delicati per la preghiera della sera e per le grandi feste, disattivati finché non li attivi.
+• Copia una preghiera, scopri preghiere correlate e (con Prayer Life Complete) tieni note private e un diario di preghiera sul tuo iPhone.
+• Le intenzioni possono avere una categoria e una riflessione privata; la candela per un defunto mostra l’Eterno riposo.
+• La ricerca capisce più parole, come lutto, ansia o intervento.
+• Apple Watch: la preghiera del giorno, le tue intenzioni e un contagrani del Rosario, inviati dal tuo iPhone e conservati sull’orologio.
+• Un widget per la schermata Home e la schermata di blocco con l’offerta del mattino fino alle 15, poi quella della sera.
+• Devozioni in inglese (con Prayer Life Complete): litanie, la Via Crucis e novene.
+• Alcune preghiere usano ora testi di pubblico dominio o traduzioni nuove, con una nuova schermata di ringraziamenti.
+• Oltre 650 nuove preghiere in italiano in traduzione automatica, indicata nell’app. Alcune preghiere restano in inglese per ora.
+• Oggi è più semplice: quattro sezioni — Pregare, Confessione e Messa, Famiglia e I defunti.
+• La Scrittura del giorno (Bibbia Douay-Rheims, in inglese), con un link alle letture della Messa. Il santo o la festa del giorno con una preghiera tradizionale, e l'intenzione di preghiera del Papa per il mese, con un link.
+• Confessione e Messa: esame di coscienza, come confessarsi, tornare alla Chiesa, prima e dopo la Messa (in inglese). Con parole nostre, dal Catechismo, da documenti vaticani e conferenze episcopali, con un link a ogni fonte.
+• Un momento con Gesù: una candela accesa e 5 minuti di silenzio (tempi più lunghi e musica dolce con Prayer Life Complete). Una preghiera del respiro per le giornate piene.
+• Famiglia (con Prayer Life Complete): gira la ruota per scegliere chi guida stasera, poi qualche spunto. I nomi restano sul telefono.
+• I defunti: cosa insegna la Chiesa, cosa dire, preghiere e i tuoi cari per nome.
+• Un accompagnamento per novene di nove giorni con promemoria serale facoltativo, e la Scrittura per ogni necessità (con Prayer Life Complete).
+• Su Apple Watch: una candela accesa, un breve timer di preghiera e un promemoria quotidiano.
+• Titoli più puliti in tutta l'app.
+
+## Description: paragraph to add (all locales, after the existing feature list)
+
+EN: "Pray for as long as you have: a daily prayer of about 2, 5, 10 or 15 minutes, a guided Rosary with the mysteries of the day, and Today in the Church with the day's feast or saint from the General Roman Calendar or your country's calendar."
+(Translate with the What's New wording above. Updated 25 Nov 2026 14:30 GMT for the additions (Tom, 13:46 and 13:50): the examination and teaching pages are now ON and sourced from the Catechism, Vatican and bishops' conferences. Still do not claim audio narration, saints' biographies, the Mass readings text (linked only), the Pope's full intention text (linked only) or a community. The widget and devotions are in the build. Devotions are part of Prayer Life Complete (requiresComplete = true, Tom's free-tier rule), so every locale's line must keep the Prayer Life Complete mention.)
+Translation claim must stay exact: 686 non-Essential prayers per language are machine-translated (as of commit dfac233; all chapters done; 25 of the 729 book prayers stay in English: 19 with text garbled by PDF extraction or failing the checks, and 6 traditional-form or Latin items on the do-not-translate list) (log: /workspace/aso/localisation-review-log.md), plus the 18 Essential prayers in traditional forms. Do not say "fully translated" or "the whole book". Update the count if more batches are merged.
+
+Apple Watch: App Store Connect needs Apple Watch screenshots once the build contains a watch app; none exist yet (no Mac or watch available here). The watch app is untested on a real watch. The widget is also untested (never compiled in Xcode); widget screenshots are optional.
+
+## Keywords (proposal only; needs search-term evidence before use)
+Candidates to test in the 100-character field once 1.2.0 is live: rosary, saint of the day, liturgical calendar, daily prayer, evening prayer. No search-volume data has been gathered for these yet (Apple Search Ads keyword volume needs an account with a campaign; not used: no spending).
