@@ -464,7 +464,7 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
               style: AppTextStyles.excerpt,
             ),
           ],
-          if (ChurchDayPrayer.invocation(c) case final String inv) ...<Widget>[
+          if (ChurchDayPrayer.invocation(ChurchDayPrayer.focus(_now) ?? c) case final String inv) ...<Widget>[
             const SizedBox(height: AppSpacing.gap8),
             Text(inv, key: const Key('church-invocation'), style: AppTextStyles.prayerBody),
           ],
@@ -476,7 +476,7 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
                 onTap: () => openPrayers(
                   context,
                   c.name,
-                  bookPrayers(<String>[ChurchDayPrayer.prayerIdFor(c)]),
+                  bookPrayers(<String>[ChurchDayPrayer.prayerIdFor(ChurchDayPrayer.focus(_now) ?? c)]),
                 ),
                 child: Text(
                   V12.t('churchPrayer'),

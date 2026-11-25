@@ -143,6 +143,7 @@ class NotificationService {
     debugOneOffs.clear();
     debugEvening.clear();
     debugFeasts.clear();
+    debugNovena.clear();
     debugCancelCount = 0;
     debugOpenedSettings = 0;
     _declinedThisSession = false;

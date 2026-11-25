@@ -215,9 +215,19 @@ class ChurchDayPrayer {
   /// The prayer id that is free today because it belongs to Today in the
   /// Church (a 1.2.0 free item).
   static String? freeIdFor(DateTime day) {
-    final Celebration? c = ChurchCalendar.principal(day);
+    final Celebration? c = focus(day);
     if (c == null) return null;
     return prayerIdFor(c);
+  }
+
+  /// The celebration the prayer is for: the day's principal celebration, or
+  /// on a plain weekday the first optional memorial (so the saint of the day
+  /// still gets a prayer).
+  static Celebration? focus(DateTime day) {
+    final Celebration? c = ChurchCalendar.principal(day);
+    if (c == null || c.rank != CelebrationRank.weekday) return c;
+    final List<Celebration> optional = ChurchCalendar.optionalOn(day);
+    return optional.isEmpty ? c : optional.first;
   }
 }
 
