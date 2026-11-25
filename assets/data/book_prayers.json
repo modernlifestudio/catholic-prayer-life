@@ -4301,14 +4301,14 @@
     },
     {
       "id": "cpl-0191",
-      "title": "Prayer of Thomas Merton for Discernment",
+      "title": "Prayer for Discernment from the Psalms",
       "book_number": "2",
       "chapter": "GUIDANCE AND WISDOM PRAYERS",
       "section": "Prayer for Discernment",
       "category": "Prayer for Discernment",
-      "text": "My Lord God, I have no idea where I am going. I do not see the road ahead of me. I cannot know for certain where it will end. Nor do I really know myself, and the fact that I think that I am following Your will does not mean that I am actually doing so. But I believe that the desire to please You does in fact please You. And I hope I have that desire in all that I am doing. I hope that I will never do anything apart from that desire. And I know that if I do this, You will lead me by the right road, though I may know nothing about it. Therefore I will trust You always, though I may seem to be lost and in the shadow of death. I will not fear, for You are ever with me, and You will never leave me to face my perils alone. Amen.",
+      "text": "Shew, O Lord, thy ways to me, and teach me thy paths. Direct me in thy truth, and teach me; for thou art God my Saviour; and on thee have I waited all the day long. Make the way known to me, wherein I should walk: for I have lifted up my soul to thee. Teach me to do thy will, for thou art my God. Thy good spirit shall lead me into the right land. For though I should walk in the midst of the shadow of death, I will fear no evils, for thou art with me. Amen.",
       "rubric": null,
-      "about": "Composed by the Trappist monk Thomas Merton (1915– 1968), this honest prayer has been widely adopted in Catholic spiritual direction and retreat settings. It expresses the humble recognition that discernment is often unclear, while placing full trust in God’s guidance— echoing the Psalmist’s confidence that “the Lord is my shepherd” even in darkness.",
+      "about": "The book prints a well-known prayer by Thomas Merton here; it is still under copyright and has no older original to translate. The app gives instead the Psalms’ own prayer for guidance on an uncertain road, in the public-domain Douay-Rheims version: “Shew, O Lord, thy ways to me”, and the trust that God is with us even in the shadow of death.",
       "pdf_page_start": 179,
       "pdf_page_end": 180,
       "printed_page_start": 169,
@@ -4318,8 +4318,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "3939c78880ac8813f7f5856494bf941b1ed9e61cf0c6c7f8146264953c5608fa",
-      "also_placed_as": []
+      "text_sha256": "18c34b7ee30aa857a69eaa6f8227c3530b341c6391feef9130b7d89cf5f86512",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer of Thomas Merton for Discernment",
+        "printed_sha256": "3939c78880ac8813f7f5856494bf941b1ed9e61cf0c6c7f8146264953c5608fa",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "Psalms 24:4–5, 142:8, 142:10 and 22:4, Douay-Rheims (Challoner), public domain",
+        "replaced": "Thomas Merton, Thoughts in Solitude © 1958 Abbey of Our Lady of Gethsemani (copyrighted English original; found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0192",
@@ -5410,7 +5418,7 @@
       "chapter": "GUIDANCE AND WISDOM PRAYERS",
       "section": "Prayer for Understanding",
       "category": "Prayer for Understanding",
-      "text": "Lord, give me understanding that I may keep Your law and observe it with my whole heart. Open my eyes that I may behold the wondrous things of Your law. Amen.",
+      "text": "Lord, give me understanding, and I will search thy law; and I will keep it with my whole heart. Open thou my eyes: and I will consider the wondrous things of thy law. Amen.",
       "rubric": null,
       "about": "Drawn from Psalm 119 (verses 34 and 18), this prayer asks for the interior understanding needed to live according to God’s commandments. It has been prayed by the Church for centuries as part of the Liturgy of the Hours and private devotion.",
       "pdf_page_start": 202,
@@ -5422,8 +5430,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "22e83d656f1ffed3476ea0a72a5d26a8331686d42175138be468e19c9cb7ddd4",
-      "also_placed_as": []
+      "text_sha256": "deb8bb8fd17c4ef14e1bdccd3a9faec16983934ee1e1716285ff03687bf87158",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer for Clarity of Mind",
+        "printed_sha256": "22e83d656f1ffed3476ea0a72a5d26a8331686d42175138be468e19c9cb7ddd4",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Psalm 118:34 and 118:18 (Vulgate numbering), with “Lord,” added, Douay-Rheims (Challoner), public domain",
+        "replaced": "RSV © NCC (Psalm 119:34, 18; the audit had listed it as short Scripture lines) (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0240",

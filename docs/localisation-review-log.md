@@ -125,7 +125,7 @@ Any prayer that failed stays in English and keeps the existing "shown in English
 Standard prayers use the traditional public-domain vernacular wording where one exists (Eternal Rest, We adore you O Christ, the Jesus, Mary and Joseph invocations).
 Never translated: the Nicene Creed (cpl-0015), every Act of Contrition, Latin items, and every text the copyright audit marks as ICEL, third-party or a modern Bible version (/workspace/aso/copyright-audit/do_not_translate.json, which includes cpl-0181).
 
-Passed: 1680 (prayer × language). Failed and kept in English: 40.
+Passed: 1880 (prayer × language). Failed and kept in English: 48.
 
 | Language | Prayer | Title shown | Source | Machine | Reviewed |
 |---|---|---|---|---|---|
@@ -180,8 +180,58 @@ Passed: 1680 (prayer × language). Failed and kept in English: 40.
 | Spanish (es) | cpl-0184 Prayer for Those Who Care for the Sick | Oración por quienes cuidan a los enfermos | machine translation of the book's English (back-translation recall 0.83) | machine | no |
 | Spanish (es) | cpl-0185 Prayer to St. Camillus for Caregivers | Oración a san Camilo por los cuidadores | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0186 Prayer for Strength for Caregivers | Oración para dar fuerza a los cuidadores | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Spanish (es) | cpl-0187 Prayer of St. Thomas Aquinas for Wisdom and Understanding | Oración de santo Tomás de Aquino para pedir sabiduría y entendimiento | machine translation of the book's English (back-translation recall 0.86) | machine | no |
+| Spanish (es) | cpl-0188 Prayer to the Holy Spirit for the Gift of Wisdom | Oración al Espíritu Santo por el don de sabiduría | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0190 Prayer of St. Francis of Assisi to Discern God’s Will | Oración de san Francisco de Asís para discernir la voluntad de Dios | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0191 Prayer for Discernment from the Psalms | Oración de los Salmos para el discernimiento | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Spanish (es) | cpl-0192 Prayer to the Holy Spirit for Discernment | Oración al Espíritu Santo para el discernimiento | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0193 Prayer for Light Before a Decision | Oración pidiendo luz antes de una decisión | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0194 Prayer of Surrender Before Deciding | Oración de abandono antes de decidir | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0195 Prayer to St. Joseph Before a Decision | Oración a san José antes de una decisión | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0196 Prayer to Know and Do God’s Will | Oración para conocer y hacer la voluntad de Dios | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0197 Short Act of Desire for God’s Will | Breve acto de deseo de la voluntad de Dios | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0198 Prayer for Conformity to God’s Will | Oración por la conformidad con la voluntad de Dios | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0199 Prayer for Guidance and Peace Before an Interview | Oración por guía y paz antes de una entrevista | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0200 Prayer to St. Joseph Before an Interview | Oración a san José antes de una entrevista | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0201 Prayer Based on James 1:5 | Oración basada en Santiago 1:5 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0202 Prayer of Dedication at the Beginning of a New Job | Oración de ofrecimiento al comenzar un nuevo trabajo | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| Spanish (es) | cpl-0204 Prayer for Grace in New Work | Oración por la gracia en un nuevo trabajo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0205 Prayer of Thanksgiving and Entrustment at Retirement | Oración de acción de gracias y entrega al jubilarse | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0206 Prayer for a Fruitful Retirement | Oración por una jubilación fecunda | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0207 Prayer to St. Joseph for the Retired | Oración a san José por los jubilados | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Spanish (es) | cpl-0208 Prayer of St. Thomas Aquinas for Students | Oración de santo Tomás de Aquino por los estudiantes | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Spanish (es) | cpl-0209 Prayer for a New University Student | Oración de un nuevo estudiante universitario | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0210 Prayer to Mary, Seat of Wisdom, Before University | Oración a María, Trono de la Sabiduría, antes de la universidad | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Spanish (es) | cpl-0211 Traditional Prayer to St. Joseph of Cupertino for Examinations | Oración tradicional a san José de Cupertino para los exámenes | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| Spanish (es) | cpl-0212 Prayer for Clarity and Peace Before an Exam | Oración por claridad y paz antes de un examen | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0213 Short Invocation Before an Exam | Breve invocación antes de un examen | machine translation of the book's English (back-translation recall 0.92) | machine | no |
 | Spanish (es) | cpl-0214 Blessing of a Home (Roman Ritual) | Bendición de un hogar (Ritual Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0215 Prayer of Entrustment When Moving | Oración de entrega al mudarse | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0216 Prayer to St. Joseph Before Moving | Oración a san José antes de una mudanza | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0217 Prayer to St. Joseph for Finding a Home | Oración a san José para encontrar casa | machine translation of the book's English (back-translation recall 0.97) | machine | no |
+| Spanish (es) | cpl-0218 Prayer for Wisdom in Buying a House | Oración pidiendo sabiduría al comprar una casa | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0219 Prayer of Trust Before Purchasing a Home | Oración de confianza antes de comprar una casa | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0220 Prayer to St. Joseph for the Sale of a House | Oración a san José por la venta de una casa | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| Spanish (es) | cpl-0221 Prayer for a Smooth Sale and Right Buyer | Oración por una venta tranquila y el comprador adecuado | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Spanish (es) | cpl-0222 Prayer of Thanksgiving and Release | Oración de acción de gracias y desprendimiento | machine translation of the book's English (back-translation recall 0.95) | machine | no |
 | Spanish (es) | cpl-0223 Prayer Based on the Canticle of Zechariah | Oración basada en el Cántico de Zacarías | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| Spanish (es) | cpl-0224 Prayer Based on Genesis 24:7 | Oración basada en Génesis 24:7 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0225 Prayer Based on Tobit 5:17 | Oración basada en Tobías 5:17 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0226 Prayer for Guidance in Difficult Speech | Oración pidiendo guía en una conversación difícil | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0227 Prayer for Peace and Wisdom Before Speaking | Oración por paz y sabiduría antes de hablar | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0228 Prayer of Trust Before a Hard Conversation | Oración de confianza antes de una conversación difícil | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0229 Prayer of St. Anselm Before Speaking or Preaching | Oración de san Anselmo antes de hablar o predicar | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0230 Prayer to the Holy Spirit Before Public Speaking | Oración al Espíritu Santo antes de hablar en público | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0231 Traditional Prayer Before Speaking | Oración tradicional antes de hablar | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| Spanish (es) | cpl-0232 Prayer for the Gift of Counsel | Oración por el don de consejo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0233 Prayer for Prudence | Oración por la prudencia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0234 Traditional Prayer for Right Judgment | Oración tradicional por el recto juicio | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0235 Prayer for the Gift of Knowledge | Oración por el don de ciencia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0236 Prayer for Growth in Knowledge of God | Oración para crecer en el conocimiento de Dios | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0237 Prayer Before Study or Learning | Oración antes de estudiar o aprender | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Spanish (es) | cpl-0238 Prayer for the Gift of Understanding | Oración por el don de entendimiento | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0239 Prayer for Clarity of Mind | Oración por la claridad de mente | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0240 Prayer for Deeper Insight | Oración por una comprensión más profunda | machine translation of the book's English (back-translation recall 0.94) | machine | no |
 | Spanish (es) | cpl-0241 The Miserere (Psalm 51) | El Miserere (Salmo 51) | machine translation of the book's English (back-translation recall 0.95) | machine | no |
 | Spanish (es) | cpl-0242 Prayer for Sincere Repentance | Oración por un arrepentimiento sincero | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0245 Prayer to the Holy Spirit Before Confession | Oración al Espíritu Santo antes de la confesión | machine translation of the book's English (back-translation recall 0.88) | machine | no |
@@ -600,8 +650,58 @@ Passed: 1680 (prayer × language). Failed and kept in English: 40.
 | French (fr) | cpl-0184 Prayer for Those Who Care for the Sick | Prière pour ceux qui soignent les malades | machine translation of the book's English (back-translation recall 0.92) | machine | no |
 | French (fr) | cpl-0185 Prayer to St. Camillus for Caregivers | Prière à saint Camille pour les aidants | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0186 Prayer for Strength for Caregivers | Prière pour fortifier les aidants | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| French (fr) | cpl-0187 Prayer of St. Thomas Aquinas for Wisdom and Understanding | Prière de saint Thomas d’Aquin pour la sagesse et l’intelligence | machine translation of the book's English (back-translation recall 0.86) | machine | no |
+| French (fr) | cpl-0188 Prayer to the Holy Spirit for the Gift of Wisdom | Prière à l’Esprit Saint pour le don de sagesse | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0190 Prayer of St. Francis of Assisi to Discern God’s Will | Prière de saint François d’Assise pour discerner la volonté de Dieu | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0191 Prayer for Discernment from the Psalms | Prière des Psaumes pour le discernement | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| French (fr) | cpl-0192 Prayer to the Holy Spirit for Discernment | Prière à l’Esprit Saint pour le discernement | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0193 Prayer for Light Before a Decision | Prière pour la lumière avant une décision | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0194 Prayer of Surrender Before Deciding | Prière d’abandon avant de décider | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0195 Prayer to St. Joseph Before a Decision | Prière à saint Joseph avant une décision | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0196 Prayer to Know and Do God’s Will | Prière pour connaître et faire la volonté de Dieu | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0197 Short Act of Desire for God’s Will | Bref acte de désir de la volonté de Dieu | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0198 Prayer for Conformity to God’s Will | Prière pour la conformité à la volonté de Dieu | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0199 Prayer for Guidance and Peace Before an Interview | Prière pour être guidé et en paix avant un entretien | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0200 Prayer to St. Joseph Before an Interview | Prière à saint Joseph avant un entretien | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0201 Prayer Based on James 1:5 | Prière d’après Jacques 1:5 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0202 Prayer of Dedication at the Beginning of a New Job | Prière d’offrande au début d’un nouvel emploi | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| French (fr) | cpl-0204 Prayer for Grace in New Work | Prière pour la grâce dans un nouveau travail | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0205 Prayer of Thanksgiving and Entrustment at Retirement | Prière d’action de grâce et de remise à Dieu au moment de la retraite | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0206 Prayer for a Fruitful Retirement | Prière pour une retraite féconde | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0207 Prayer to St. Joseph for the Retired | Prière à saint Joseph pour les retraités | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| French (fr) | cpl-0208 Prayer of St. Thomas Aquinas for Students | Prière de saint Thomas d’Aquin pour les étudiants | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| French (fr) | cpl-0209 Prayer for a New University Student | Prière d’un nouvel étudiant à l’université | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0210 Prayer to Mary, Seat of Wisdom, Before University | Prière à Marie, Trône de la Sagesse, avant l’université | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| French (fr) | cpl-0211 Traditional Prayer to St. Joseph of Cupertino for Examinations | Prière traditionnelle à saint Joseph de Cupertino pour les examens | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| French (fr) | cpl-0212 Prayer for Clarity and Peace Before an Exam | Prière pour la clarté et la paix avant un examen | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0213 Short Invocation Before an Exam | Courte invocation avant un examen | machine translation of the book's English (back-translation recall 0.92) | machine | no |
 | French (fr) | cpl-0214 Blessing of a Home (Roman Ritual) | Bénédiction d’une maison (Rituel romain) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0215 Prayer of Entrustment When Moving | Prière de remise à Dieu lors d’un déménagement | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0216 Prayer to St. Joseph Before Moving | Prière à saint Joseph avant un déménagement | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0217 Prayer to St. Joseph for Finding a Home | Prière à saint Joseph pour trouver un logement | machine translation of the book's English (back-translation recall 0.97) | machine | no |
+| French (fr) | cpl-0218 Prayer for Wisdom in Buying a House | Prière pour la sagesse dans l’achat d’une maison | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0219 Prayer of Trust Before Purchasing a Home | Prière de confiance avant l’achat d’une maison | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0220 Prayer to St. Joseph for the Sale of a House | Prière à saint Joseph pour la vente d’une maison | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| French (fr) | cpl-0221 Prayer for a Smooth Sale and Right Buyer | Prière pour une vente sereine et le bon acheteur | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| French (fr) | cpl-0222 Prayer of Thanksgiving and Release | Prière d’action de grâce et de détachement | machine translation of the book's English (back-translation recall 0.95) | machine | no |
 | French (fr) | cpl-0223 Prayer Based on the Canticle of Zechariah | Prière d’après le Cantique de Zacharie | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| French (fr) | cpl-0224 Prayer Based on Genesis 24:7 | Prière d’après Genèse 24:7 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0225 Prayer Based on Tobit 5:17 | Prière d’après Tobie 5:17 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0226 Prayer for Guidance in Difficult Speech | Prière pour être guidé dans une parole difficile | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0227 Prayer for Peace and Wisdom Before Speaking | Prière pour la paix et la sagesse avant de parler | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0228 Prayer of Trust Before a Hard Conversation | Prière de confiance avant une conversation difficile | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0229 Prayer of St. Anselm Before Speaking or Preaching | Prière de saint Anselme avant de parler ou de prêcher | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0230 Prayer to the Holy Spirit Before Public Speaking | Prière à l’Esprit Saint avant de parler en public | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0231 Traditional Prayer Before Speaking | Prière traditionnelle avant de parler | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| French (fr) | cpl-0232 Prayer for the Gift of Counsel | Prière pour le don de conseil | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0233 Prayer for Prudence | Prière pour la prudence | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0234 Traditional Prayer for Right Judgment | Prière traditionnelle pour un jugement droit | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0235 Prayer for the Gift of Knowledge | Prière pour le don de science | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0236 Prayer for Growth in Knowledge of God | Prière pour grandir dans la connaissance de Dieu | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0237 Prayer Before Study or Learning | Prière avant l’étude | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| French (fr) | cpl-0238 Prayer for the Gift of Understanding | Prière pour le don d’intelligence | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0239 Prayer for Clarity of Mind | Prière pour la clarté d’esprit | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0240 Prayer for Deeper Insight | Prière pour une compréhension plus profonde | machine translation of the book's English (back-translation recall 0.94) | machine | no |
 | French (fr) | cpl-0241 The Miserere (Psalm 51) | Le Miserere (Psaume 51) | machine translation of the book's English (back-translation recall 0.95) | machine | no |
 | French (fr) | cpl-0242 Prayer for Sincere Repentance | Prière pour un repentir sincère | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0245 Prayer to the Holy Spirit Before Confession | Prière à l’Esprit Saint avant la confession | machine translation of the book's English (back-translation recall 0.88) | machine | no |
@@ -1020,8 +1120,58 @@ Passed: 1680 (prayer × language). Failed and kept in English: 40.
 | Portuguese (pt) | cpl-0184 Prayer for Those Who Care for the Sick | Oração por quem cuida dos doentes | machine translation of the book's English (back-translation recall 0.83) | machine | no |
 | Portuguese (pt) | cpl-0185 Prayer to St. Camillus for Caregivers | Oração a São Camilo pelos cuidadores | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0186 Prayer for Strength for Caregivers | Oração por força para os cuidadores | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0187 Prayer of St. Thomas Aquinas for Wisdom and Understanding | Oração de São Tomás de Aquino pela sabedoria e o entendimento | machine translation of the book's English (back-translation recall 0.86) | machine | no |
+| Portuguese (pt) | cpl-0188 Prayer to the Holy Spirit for the Gift of Wisdom | Oração ao Espírito Santo pelo dom da sabedoria | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0190 Prayer of St. Francis of Assisi to Discern God’s Will | Oração de São Francisco de Assis para discernir a vontade de Deus | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0191 Prayer for Discernment from the Psalms | Oração dos Salmos para o discernimento | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Portuguese (pt) | cpl-0192 Prayer to the Holy Spirit for Discernment | Oração ao Espírito Santo para o discernimento | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0193 Prayer for Light Before a Decision | Oração pedindo luz antes de uma decisão | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0194 Prayer of Surrender Before Deciding | Oração de entrega antes de decidir | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0195 Prayer to St. Joseph Before a Decision | Oração a São José antes de uma decisão | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0196 Prayer to Know and Do God’s Will | Oração para conhecer e fazer a vontade de Deus | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0197 Short Act of Desire for God’s Will | Breve ato de desejo da vontade de Deus | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0198 Prayer for Conformity to God’s Will | Oração pela conformidade com a vontade de Deus | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0199 Prayer for Guidance and Peace Before an Interview | Oração por orientação e paz antes de uma entrevista | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0200 Prayer to St. Joseph Before an Interview | Oração a São José antes de uma entrevista | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0201 Prayer Based on James 1:5 | Oração baseada em Tiago 1:5 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0202 Prayer of Dedication at the Beginning of a New Job | Oração de oferecimento ao começar um novo trabalho | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| Portuguese (pt) | cpl-0204 Prayer for Grace in New Work | Oração pela graça num novo trabalho | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0205 Prayer of Thanksgiving and Entrustment at Retirement | Oração de ação de graças e entrega na aposentadoria | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0206 Prayer for a Fruitful Retirement | Oração por uma aposentadoria fecunda | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0207 Prayer to St. Joseph for the Retired | Oração a São José pelos aposentados | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Portuguese (pt) | cpl-0208 Prayer of St. Thomas Aquinas for Students | Oração de São Tomás de Aquino pelos estudantes | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Portuguese (pt) | cpl-0209 Prayer for a New University Student | Oração de um novo estudante universitário | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0210 Prayer to Mary, Seat of Wisdom, Before University | Oração a Maria, Sede da Sabedoria, antes da universidade | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Portuguese (pt) | cpl-0211 Traditional Prayer to St. Joseph of Cupertino for Examinations | Oração tradicional a São José de Cupertino para os exames | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| Portuguese (pt) | cpl-0212 Prayer for Clarity and Peace Before an Exam | Oração por clareza e paz antes de um exame | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0213 Short Invocation Before an Exam | Breve invocação antes de um exame | machine translation of the book's English (back-translation recall 0.92) | machine | no |
 | Portuguese (pt) | cpl-0214 Blessing of a Home (Roman Ritual) | Bênção de uma casa (Ritual Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0215 Prayer of Entrustment When Moving | Oração de entrega ao mudar de casa | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0216 Prayer to St. Joseph Before Moving | Oração a São José antes de uma mudança | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0217 Prayer to St. Joseph for Finding a Home | Oração a São José para encontrar casa | machine translation of the book's English (back-translation recall 0.97) | machine | no |
+| Portuguese (pt) | cpl-0218 Prayer for Wisdom in Buying a House | Oração pedindo sabedoria na compra de uma casa | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0219 Prayer of Trust Before Purchasing a Home | Oração de confiança antes de comprar uma casa | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0220 Prayer to St. Joseph for the Sale of a House | Oração a São José pela venda de uma casa | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| Portuguese (pt) | cpl-0221 Prayer for a Smooth Sale and Right Buyer | Oração por uma venda tranquila e o comprador certo | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Portuguese (pt) | cpl-0222 Prayer of Thanksgiving and Release | Oração de ação de graças e desprendimento | machine translation of the book's English (back-translation recall 0.95) | machine | no |
 | Portuguese (pt) | cpl-0223 Prayer Based on the Canticle of Zechariah | Oração baseada no Cântico de Zacarias | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| Portuguese (pt) | cpl-0224 Prayer Based on Genesis 24:7 | Oração baseada em Génesis 24:7 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0225 Prayer Based on Tobit 5:17 | Oração baseada em Tobias 5:17 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0226 Prayer for Guidance in Difficult Speech | Oração pedindo orientação numa conversa difícil | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0227 Prayer for Peace and Wisdom Before Speaking | Oração por paz e sabedoria antes de falar | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0228 Prayer of Trust Before a Hard Conversation | Oração de confiança antes de uma conversa difícil | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0229 Prayer of St. Anselm Before Speaking or Preaching | Oração de Santo Anselmo antes de falar ou pregar | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0230 Prayer to the Holy Spirit Before Public Speaking | Oração ao Espírito Santo antes de falar em público | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0231 Traditional Prayer Before Speaking | Oração tradicional antes de falar | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| Portuguese (pt) | cpl-0232 Prayer for the Gift of Counsel | Oração pelo dom de conselho | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0233 Prayer for Prudence | Oração pela prudência | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0234 Traditional Prayer for Right Judgment | Oração tradicional pelo reto juízo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0235 Prayer for the Gift of Knowledge | Oração pelo dom de ciência | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0236 Prayer for Growth in Knowledge of God | Oração para crescer no conhecimento de Deus | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0237 Prayer Before Study or Learning | Oração antes de estudar ou aprender | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Portuguese (pt) | cpl-0238 Prayer for the Gift of Understanding | Oração pelo dom de entendimento | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0239 Prayer for Clarity of Mind | Oração pela clareza de mente | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0240 Prayer for Deeper Insight | Oração por uma compreensão mais profunda | machine translation of the book's English (back-translation recall 0.94) | machine | no |
 | Portuguese (pt) | cpl-0241 The Miserere (Psalm 51) | O Miserere (Salmo 51) | machine translation of the book's English (back-translation recall 0.95) | machine | no |
 | Portuguese (pt) | cpl-0242 Prayer for Sincere Repentance | Oração por um arrependimento sincero | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0245 Prayer to the Holy Spirit Before Confession | Oração ao Espírito Santo antes da confissão | machine translation of the book's English (back-translation recall 0.88) | machine | no |
@@ -1440,8 +1590,58 @@ Passed: 1680 (prayer × language). Failed and kept in English: 40.
 | Italian (it) | cpl-0184 Prayer for Those Who Care for the Sick | Preghiera per chi assiste i malati | machine translation of the book's English (back-translation recall 0.83) | machine | no |
 | Italian (it) | cpl-0185 Prayer to St. Camillus for Caregivers | Preghiera a san Camillo per chi assiste | machine translation of the book's English (back-translation recall 0.94) | machine | no |
 | Italian (it) | cpl-0186 Prayer for Strength for Caregivers | Preghiera per dare forza a chi assiste | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0187 Prayer of St. Thomas Aquinas for Wisdom and Understanding | Preghiera di san Tommaso d’Aquino per la sapienza e l’intelligenza | machine translation of the book's English (back-translation recall 0.86) | machine | no |
+| Italian (it) | cpl-0188 Prayer to the Holy Spirit for the Gift of Wisdom | Preghiera allo Spirito Santo per il dono della sapienza | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0190 Prayer of St. Francis of Assisi to Discern God’s Will | Preghiera di san Francesco d’Assisi per discernere la volontà di Dio | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0191 Prayer for Discernment from the Psalms | Preghiera dai Salmi per il discernimento | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Italian (it) | cpl-0192 Prayer to the Holy Spirit for Discernment | Preghiera allo Spirito Santo per il discernimento | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0193 Prayer for Light Before a Decision | Preghiera per avere luce prima di una decisione | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0194 Prayer of Surrender Before Deciding | Preghiera di abbandono prima di decidere | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0195 Prayer to St. Joseph Before a Decision | Preghiera a san Giuseppe prima di una decisione | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0196 Prayer to Know and Do God’s Will | Preghiera per conoscere e compiere la volontà di Dio | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0197 Short Act of Desire for God’s Will | Breve atto di desiderio della volontà di Dio | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0198 Prayer for Conformity to God’s Will | Preghiera per la conformità alla volontà di Dio | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0199 Prayer for Guidance and Peace Before an Interview | Preghiera per guida e pace prima di un colloquio | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0200 Prayer to St. Joseph Before an Interview | Preghiera a san Giuseppe prima di un colloquio | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0201 Prayer Based on James 1:5 | Preghiera da Giacomo 1:5 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0202 Prayer of Dedication at the Beginning of a New Job | Preghiera di offerta all’inizio di un nuovo lavoro | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| Italian (it) | cpl-0204 Prayer for Grace in New Work | Preghiera per la grazia in un nuovo lavoro | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0205 Prayer of Thanksgiving and Entrustment at Retirement | Preghiera di ringraziamento e di affidamento al pensionamento | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0206 Prayer for a Fruitful Retirement | Preghiera per un pensionamento fecondo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0207 Prayer to St. Joseph for the Retired | Preghiera a san Giuseppe per i pensionati | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Italian (it) | cpl-0208 Prayer of St. Thomas Aquinas for Students | Preghiera di san Tommaso d’Aquino per gli studenti | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Italian (it) | cpl-0209 Prayer for a New University Student | Preghiera di un nuovo studente universitario | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0210 Prayer to Mary, Seat of Wisdom, Before University | Preghiera a Maria, Sede della Sapienza, prima dell’università | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Italian (it) | cpl-0211 Traditional Prayer to St. Joseph of Cupertino for Examinations | Preghiera tradizionale a san Giuseppe da Copertino per gli esami | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| Italian (it) | cpl-0212 Prayer for Clarity and Peace Before an Exam | Preghiera per chiarezza e pace prima di un esame | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0213 Short Invocation Before an Exam | Breve invocazione prima di un esame | machine translation of the book's English (back-translation recall 0.92) | machine | no |
 | Italian (it) | cpl-0214 Blessing of a Home (Roman Ritual) | Benedizione di una casa (Rituale Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0215 Prayer of Entrustment When Moving | Preghiera di affidamento durante un trasloco | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0216 Prayer to St. Joseph Before Moving | Preghiera a san Giuseppe prima di un trasloco | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0217 Prayer to St. Joseph for Finding a Home | Preghiera a san Giuseppe per trovare casa | machine translation of the book's English (back-translation recall 0.97) | machine | no |
+| Italian (it) | cpl-0218 Prayer for Wisdom in Buying a House | Preghiera per la saggezza nell’acquisto di una casa | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0219 Prayer of Trust Before Purchasing a Home | Preghiera di fiducia prima di acquistare una casa | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0220 Prayer to St. Joseph for the Sale of a House | Preghiera a san Giuseppe per la vendita di una casa | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| Italian (it) | cpl-0221 Prayer for a Smooth Sale and Right Buyer | Preghiera per una vendita serena e l’acquirente giusto | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Italian (it) | cpl-0222 Prayer of Thanksgiving and Release | Preghiera di ringraziamento e di distacco | machine translation of the book's English (back-translation recall 0.95) | machine | no |
 | Italian (it) | cpl-0223 Prayer Based on the Canticle of Zechariah | Preghiera dal Cantico di Zaccaria | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| Italian (it) | cpl-0224 Prayer Based on Genesis 24:7 | Preghiera da Genesi 24:7 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0225 Prayer Based on Tobit 5:17 | Preghiera da Tobia 5:17 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0226 Prayer for Guidance in Difficult Speech | Preghiera per essere guidato in una conversazione difficile | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0227 Prayer for Peace and Wisdom Before Speaking | Preghiera per pace e saggezza prima di parlare | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0228 Prayer of Trust Before a Hard Conversation | Preghiera di fiducia prima di una conversazione difficile | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0229 Prayer of St. Anselm Before Speaking or Preaching | Preghiera di sant’Anselmo prima di parlare o predicare | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0230 Prayer to the Holy Spirit Before Public Speaking | Preghiera allo Spirito Santo prima di parlare in pubblico | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0231 Traditional Prayer Before Speaking | Preghiera tradizionale prima di parlare | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| Italian (it) | cpl-0232 Prayer for the Gift of Counsel | Preghiera per il dono del consiglio | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0233 Prayer for Prudence | Preghiera per la prudenza | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0234 Traditional Prayer for Right Judgment | Preghiera tradizionale per il retto giudizio | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0235 Prayer for the Gift of Knowledge | Preghiera per il dono della scienza | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0236 Prayer for Growth in Knowledge of God | Preghiera per crescere nella conoscenza di Dio | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0237 Prayer Before Study or Learning | Preghiera prima dello studio | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Italian (it) | cpl-0238 Prayer for the Gift of Understanding | Preghiera per il dono dell’intelletto | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0239 Prayer for Clarity of Mind | Preghiera per la chiarezza della mente | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0240 Prayer for Deeper Insight | Preghiera per una comprensione più profonda | machine translation of the book's English (back-translation recall 0.94) | machine | no |
 | Italian (it) | cpl-0241 The Miserere (Psalm 51) | Il Miserere (Salmo 51) | machine translation of the book's English (back-translation recall 0.95) | machine | no |
 | Italian (it) | cpl-0242 Prayer for Sincere Repentance | Preghiera per un sincero pentimento | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0245 Prayer to the Holy Spirit Before Confession | Preghiera allo Spirito Santo prima della confessione | machine translation of the book's English (back-translation recall 0.88) | machine | no |
@@ -1815,6 +2015,8 @@ Failures (kept in English):
 | Language | Prayer | Reason |
 |---|---|---|
 | Spanish (es) | cpl-0157 St. John of God (1495–1550) founded the Brothers | sentences 5≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (biographical note and a second prayer merged into one); kept in English |
+| Spanish (es) | cpl-0189 Prayer for Wisdom | sentences 5≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (commentary and a heading merged into the prayer); kept in English |
+| Spanish (es) | cpl-0203 Prayer Before Starting a New Job | lines 3≠1; sentences 3≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading merged into the prayer); kept in English |
 | Spanish (es) | cpl-0301 Traditional Prayer to the Guardian Angel | back-translation recall 0.31 |
 | Spanish (es) | cpl-0335 Prayer of General Thanksgiving | sentences 3≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain copyright: Book of Common Prayer (1662) General Thanksgiving, Crown rights in the UK; kept in English |
 | Spanish (es) | cpl-0393 Words of St. Thérèse of Lisieux on Providence | sentences 1≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain source: quotation attributed to St Thérèse of Lisieux whose English follows a modern copyrighted translation and whose original could not be confirmed; kept in English |
@@ -1825,6 +2027,8 @@ Failures (kept in English):
 | Spanish (es) | cpl-0629 From St. Augustine’s The City of God (Book 21) and On | sentences 6≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
 | Spanish (es) | cpl-0633 Psalm 130 (De Profundis), one of the seven Penitential | sentences 5≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
 | French (fr) | cpl-0157 St. John of God (1495–1550) founded the Brothers | sentences 5≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (biographical note and a second prayer merged into one); kept in English |
+| French (fr) | cpl-0189 Prayer for Wisdom | sentences 5≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (commentary and a heading merged into the prayer); kept in English |
+| French (fr) | cpl-0203 Prayer Before Starting a New Job | lines 3≠1; sentences 3≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading merged into the prayer); kept in English |
 | French (fr) | cpl-0301 Traditional Prayer to the Guardian Angel | back-translation recall 0.23 |
 | French (fr) | cpl-0335 Prayer of General Thanksgiving | sentences 3≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain copyright: Book of Common Prayer (1662) General Thanksgiving, Crown rights in the UK; kept in English |
 | French (fr) | cpl-0393 Words of St. Thérèse of Lisieux on Providence | sentences 1≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain source: quotation attributed to St Thérèse of Lisieux whose English follows a modern copyrighted translation and whose original could not be confirmed; kept in English |
@@ -1835,6 +2039,8 @@ Failures (kept in English):
 | French (fr) | cpl-0629 From St. Augustine’s The City of God (Book 21) and On | sentences 6≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
 | French (fr) | cpl-0633 Psalm 130 (De Profundis), one of the seven Penitential | sentences 5≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
 | Portuguese (pt) | cpl-0157 St. John of God (1495–1550) founded the Brothers | sentences 5≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (biographical note and a second prayer merged into one); kept in English |
+| Portuguese (pt) | cpl-0189 Prayer for Wisdom | sentences 5≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (commentary and a heading merged into the prayer); kept in English |
+| Portuguese (pt) | cpl-0203 Prayer Before Starting a New Job | lines 3≠1; sentences 3≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading merged into the prayer); kept in English |
 | Portuguese (pt) | cpl-0301 Traditional Prayer to the Guardian Angel | back-translation recall 0.23 |
 | Portuguese (pt) | cpl-0335 Prayer of General Thanksgiving | sentences 3≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain copyright: Book of Common Prayer (1662) General Thanksgiving, Crown rights in the UK; kept in English |
 | Portuguese (pt) | cpl-0393 Words of St. Thérèse of Lisieux on Providence | sentences 1≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain source: quotation attributed to St Thérèse of Lisieux whose English follows a modern copyrighted translation and whose original could not be confirmed; kept in English |
@@ -1845,6 +2051,8 @@ Failures (kept in English):
 | Portuguese (pt) | cpl-0629 From St. Augustine’s The City of God (Book 21) and On | sentences 6≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
 | Portuguese (pt) | cpl-0633 Psalm 130 (De Profundis), one of the seven Penitential | sentences 5≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
 | Italian (it) | cpl-0157 St. John of God (1495–1550) founded the Brothers | sentences 5≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (biographical note and a second prayer merged into one); kept in English |
+| Italian (it) | cpl-0189 Prayer for Wisdom | sentences 5≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (commentary and a heading merged into the prayer); kept in English |
+| Italian (it) | cpl-0203 Prayer Before Starting a New Job | lines 3≠1; sentences 3≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading merged into the prayer); kept in English |
 | Italian (it) | cpl-0301 Traditional Prayer to the Guardian Angel | back-translation recall 0.31 |
 | Italian (it) | cpl-0335 Prayer of General Thanksgiving | sentences 3≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain copyright: Book of Common Prayer (1662) General Thanksgiving, Crown rights in the UK; kept in English |
 | Italian (it) | cpl-0393 Words of St. Thérèse of Lisieux on Providence | sentences 1≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain source: quotation attributed to St Thérèse of Lisieux whose English follows a modern copyrighted translation and whose original could not be confirmed; kept in English |

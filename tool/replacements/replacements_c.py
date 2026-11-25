@@ -77,9 +77,16 @@ C=[
 ('cpl-0475','(Matthew 25:21)\nWell done, good and faithful servant, because thou hast been faithful over a few things, I will place thee over many things: enter thou into the joy of thy lord.','Lord, help me to be a faithful steward of every talent You have entrusted to me, that I may one day hear these words from You. Amen.','Matthew 25:21','RSV © NCC'),
 ('cpl-0477','For every man that eateth and drinketh, and seeth good of his labour, this is the gift of God.','Lord, let me receive my daily work as Your gift, and find in it honest satisfaction and thanksgiving. Amen.','Ecclesiastes 3:13','RSV © NCC'),
 ('cpl-0483','Lord, grant that I may serve with a good will, as to the Lord, and not to men: knowing that whatsoever good thing any man shall do, the same shall he receive from the Lord.','Amen.','Ephesians 6:7–8','RSV © NCC (adapted)'),
+('cpl-0239','Lord, give me understanding, and I will search thy law; and I will keep it with my whole heart. Open thou my eyes: and I will consider the wondrous things of thy law.','Amen.','Psalm 118:34 and 118:18 (Vulgate numbering), with “Lord,” added','RSV © NCC (Psalm 119:34, 18; the audit had listed it as short Scripture lines)'),
 ]
 for i,scr,own,ref,rep in C:
     if own.startswith('\n'): text=scr+own
     elif own: text=scr+' '+own
     else: text=scr
     add(i,text,DRC,ref+', Douay-Rheims (Challoner), public domain'+('; the rest is the book’s own wording' if own.strip() and own.strip()!='Amen.' else ''),'PD',rep+' (found while translating the remaining chapters)')
+
+add('cpl-0191','Shew, O Lord, thy ways to me, and teach me thy paths. Direct me in thy truth, and teach me; for thou art God my Saviour; and on thee have I waited all the day long. Make the way known to me, wherein I should walk: for I have lifted up my soul to thee. Teach me to do thy will, for thou art my God. Thy good spirit shall lead me into the right land. For though I should walk in the midst of the shadow of death, I will fear no evils, for thou art with me. Amen.',
+ 'Douay-Rheims Bible (public domain)','Psalms 24:4–5, 142:8, 142:10 and 22:4, Douay-Rheims (Challoner), public domain','PD',
+ 'Thomas Merton, Thoughts in Solitude © 1958 Abbey of Our Lady of Gethsemani (copyrighted English original; found while translating the remaining chapters)',
+ title='Prayer for Discernment from the Psalms',
+ about='The book prints a well-known prayer by Thomas Merton here; it is still under copyright and has no older original to translate. The app gives instead the Psalms\u2019 own prayer for guidance on an uncertain road, in the public-domain Douay-Rheims version: \u201cShew, O Lord, thy ways to me\u201d, and the trust that God is with us even in the shadow of death.')

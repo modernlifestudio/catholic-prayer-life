@@ -13916,6 +13916,1922 @@
 "back": "Greater love than this no man has, that a man lay down his life for his friends. Lord, bless all who are ready to risk their lives for the safety of others, and grant them the reward of their selfless love. Amen."
 },
 {
+"id": "cpl-0187",
+"lang": "es",
+"ok": true,
+"recall": 0.86,
+"problems": [],
+"title": "Oración de santo Tomás de Aquino para pedir sabiduría y entendimiento",
+"back": "Creator of all things, true source of light and wisdom, origin of all being, graciously let a ray of Your light pierce the darkness of my understanding. Take from me the double darkness in which I was born, the darkness of sin and of ignorance. Give me a keen understanding, a retentive memory, and the ability to grasp things correctly and fundamentally. Grant me the gift of being exact in my explanations and the ability to express myself with thoroughness and charm. Show the beginning, direct the progress, and help in the completion. I ask this through Jesus Christ our Lord. Amen."
+},
+{
+"id": "cpl-0187",
+"lang": "fr",
+"ok": true,
+"recall": 0.86,
+"problems": [],
+"title": "Prière de saint Thomas d’Aquin pour la sagesse et l’intelligence",
+"back": "Creator of all things, true source of light and wisdom, origin of all being, graciously let a ray of Your light pierce the darkness of my understanding. Take from me the double darkness in which I was born, the darkness of sin and of ignorance. Give me a keen understanding, a retentive memory, and the ability to grasp things correctly and fundamentally. Grant me the gift of being exact in my explanations and the ability to express myself with thoroughness and charm. Show the beginning, direct the progress, and help in the completion. I ask this through Jesus Christ our Lord. Amen."
+},
+{
+"id": "cpl-0187",
+"lang": "pt",
+"ok": true,
+"recall": 0.86,
+"problems": [],
+"title": "Oração de São Tomás de Aquino pela sabedoria e o entendimento",
+"back": "Creator of all things, true source of light and wisdom, origin of all being, graciously let a ray of Your light pierce the darkness of my understanding. Take from me the double darkness in which I was born, the darkness of sin and of ignorance. Give me a keen understanding, a retentive memory, and the ability to grasp things correctly and fundamentally. Grant me the gift of being exact in my explanations and the ability to express myself with thoroughness and charm. Show the beginning, direct the progress, and help in the completion. I ask this through Jesus Christ our Lord. Amen."
+},
+{
+"id": "cpl-0187",
+"lang": "it",
+"ok": true,
+"recall": 0.86,
+"problems": [],
+"title": "Preghiera di san Tommaso d’Aquino per la sapienza e l’intelligenza",
+"back": "Creator of all things, true source of light and wisdom, origin of all being, graciously let a ray of Your light pierce the darkness of my understanding. Take from me the double darkness in which I was born, the darkness of sin and of ignorance. Give me a keen understanding, a retentive memory, and the ability to grasp things correctly and fundamentally. Grant me the gift of being exact in my explanations and the ability to express myself with thoroughness and charm. Show the beginning, direct the progress, and help in the completion. I ask this through Jesus Christ our Lord. Amen."
+},
+{
+"id": "cpl-0188",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración al Espíritu Santo por el don de sabiduría",
+"back": "Holy and divine Spirit! Through the intercession of the\nBlessed Virgin Mary, Your spouse, bring the fullness of\nYour gifts into our hearts. Comforted and strengthened by You, may we live according to Your will and may we die praising Your infinite mercy. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0188",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière à l’Esprit Saint pour le don de sagesse",
+"back": "Holy and divine Spirit! Through the intercession of the\nBlessed Virgin Mary, Your spouse, bring the fullness of\nYour gifts into our hearts. Comforted and strengthened by You, may we live according to Your will and may we die praising Your infinite mercy. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0188",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração ao Espírito Santo pelo dom da sabedoria",
+"back": "Holy and divine Spirit! Through the intercession of the\nBlessed Virgin Mary, Your spouse, bring the fullness of\nYour gifts into our hearts. Comforted and strengthened by You, may we live according to Your will and may we die praising Your infinite mercy. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0188",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera allo Spirito Santo per il dono della sapienza",
+"back": "Holy and divine Spirit! Through the intercession of the\nBlessed Virgin Mary, Your spouse, bring the fullness of\nYour gifts into our hearts. Comforted and strengthened by You, may we live according to Your will and may we die praising Your infinite mercy. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0189",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"numbers differ",
+"brackets differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (commentary and a heading merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0189",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"numbers differ",
+"brackets differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (commentary and a heading merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0189",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"numbers differ",
+"brackets differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (commentary and a heading merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0189",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"numbers differ",
+"brackets differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (commentary and a heading merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0190",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de san Francisco de Asís para discernir la voluntad de Dios",
+"back": "Most High, glorious God, enlighten the darkness of my heart and give me true faith, certain hope, and perfect charity, sense and knowledge, Lord, that I may carry out Your holy and true command. Amen."
+},
+{
+"id": "cpl-0190",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière de saint François d’Assise pour discerner la volonté de Dieu",
+"back": "Most High, glorious God, enlighten the darkness of my heart and give me true faith, certain hope, and perfect charity, sense and knowledge, Lord, that I may carry out Your holy and true command. Amen."
+},
+{
+"id": "cpl-0190",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de São Francisco de Assis para discernir a vontade de Deus",
+"back": "Most High, glorious God, enlighten the darkness of my heart and give me true faith, certain hope, and perfect charity, sense and knowledge, Lord, that I may carry out Your holy and true command. Amen."
+},
+{
+"id": "cpl-0190",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di san Francesco d’Assisi per discernere la volontà di Dio",
+"back": "Most High, glorious God, enlighten the darkness of my heart and give me true faith, certain hope, and perfect charity, sense and knowledge, Lord, that I may carry out Your holy and true command. Amen."
+},
+{
+"id": "cpl-0191",
+"lang": "es",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oración de los Salmos para el discernimiento",
+"back": "Show me, O Lord, your ways, and teach me your paths. Direct me in your truth, and teach me; for you are God my Saviour; and on you I have waited all the day long. Make known to me the way in which I should walk: for I have lifted up my soul to you. Teach me to do your will, for you are my God. Your good spirit shall lead me into the right land. For though I should walk in the midst of the shadow of death, I will fear no evils, for you are with me. Amen."
+},
+{
+"id": "cpl-0191",
+"lang": "fr",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Prière des Psaumes pour le discernement",
+"back": "Show me, O Lord, your ways, and teach me your paths. Direct me in your truth, and teach me; for you are God my Saviour; and on you I have waited all the day long. Make known to me the way in which I should walk: for I have lifted up my soul to you. Teach me to do your will, for you are my God. Your good spirit shall lead me into the right land. For though I should walk in the midst of the shadow of death, I will fear no evils, for you are with me. Amen."
+},
+{
+"id": "cpl-0191",
+"lang": "pt",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oração dos Salmos para o discernimento",
+"back": "Show me, O Lord, your ways, and teach me your paths. Direct me in your truth, and teach me; for you are God my Saviour; and on you I have waited all the day long. Make known to me the way in which I should walk: for I have lifted up my soul to you. Teach me to do your will, for you are my God. Your good spirit shall lead me into the right land. For though I should walk in the midst of the shadow of death, I will fear no evils, for you are with me. Amen."
+},
+{
+"id": "cpl-0191",
+"lang": "it",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Preghiera dai Salmi per il discernimento",
+"back": "Show me, O Lord, your ways, and teach me your paths. Direct me in your truth, and teach me; for you are God my Saviour; and on you I have waited all the day long. Make known to me the way in which I should walk: for I have lifted up my soul to you. Teach me to do your will, for you are my God. Your good spirit shall lead me into the right land. For though I should walk in the midst of the shadow of death, I will fear no evils, for you are with me. Amen."
+},
+{
+"id": "cpl-0192",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración al Espíritu Santo para el discernimiento",
+"back": "Holy Spirit, You, light of our understanding, gentle breath that guides our decisions, grant me the grace to listen attentively to Your voice and to discern the hidden paths of my heart, so that I may grasp what truly matters to You and free my heart from its troubles. Amen."
+},
+{
+"id": "cpl-0192",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière à l’Esprit Saint pour le discernement",
+"back": "Holy Spirit, You, light of our understanding, gentle breath that guides our decisions, grant me the grace to listen attentively to Your voice and to discern the hidden paths of my heart, so that I may grasp what truly matters to You and free my heart from its troubles. Amen."
+},
+{
+"id": "cpl-0192",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração ao Espírito Santo para o discernimento",
+"back": "Holy Spirit, You, light of our understanding, gentle breath that guides our decisions, grant me the grace to listen attentively to Your voice and to discern the hidden paths of my heart, so that I may grasp what truly matters to You and free my heart from its troubles. Amen."
+},
+{
+"id": "cpl-0192",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera allo Spirito Santo per il discernimento",
+"back": "Holy Spirit, You, light of our understanding, gentle breath that guides our decisions, grant me the grace to listen attentively to Your voice and to discern the hidden paths of my heart, so that I may grasp what truly matters to You and free my heart from its troubles. Amen."
+},
+{
+"id": "cpl-0193",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración pidiendo luz antes de una decisión",
+"back": "Lord, I place this decision before You. Keep me from rushing ahead or freezing in fear. Give me discernment to choose what is true, wise, and pleasing in Your sight. Quiet what is driven by fear, pride, or hurry, and let Your peace be the sign of Your will. Amen."
+},
+{
+"id": "cpl-0193",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour la lumière avant une décision",
+"back": "Lord, I place this decision before You. Keep me from rushing ahead or freezing in fear. Give me discernment to choose what is true, wise, and pleasing in Your sight. Quiet what is driven by fear, pride, or hurry, and let Your peace be the sign of Your will. Amen."
+},
+{
+"id": "cpl-0193",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pedindo luz antes de uma decisão",
+"back": "Lord, I place this decision before You. Keep me from rushing ahead or freezing in fear. Give me discernment to choose what is true, wise, and pleasing in Your sight. Quiet what is driven by fear, pride, or hurry, and let Your peace be the sign of Your will. Amen."
+},
+{
+"id": "cpl-0193",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per avere luce prima di una decisione",
+"back": "Lord, I place this decision before You. Keep me from rushing ahead or freezing in fear. Give me discernment to choose what is true, wise, and pleasing in Your sight. Quiet what is driven by fear, pride, or hurry, and let Your peace be the sign of Your will. Amen."
+},
+{
+"id": "cpl-0194",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de abandono antes de decidir",
+"back": "Eternal Wisdom, guide my steps. I do not ask to see the distant scene—one step is enough for me. Show me what You will for this moment, and give me the courage to follow it. Amen."
+},
+{
+"id": "cpl-0194",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière d’abandon avant de décider",
+"back": "Eternal Wisdom, guide my steps. I do not ask to see the distant scene—one step is enough for me. Show me what You will for this moment, and give me the courage to follow it. Amen."
+},
+{
+"id": "cpl-0194",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de entrega antes de decidir",
+"back": "Eternal Wisdom, guide my steps. I do not ask to see the distant scene—one step is enough for me. Show me what You will for this moment, and give me the courage to follow it. Amen."
+},
+{
+"id": "cpl-0194",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di abbandono prima di decidere",
+"back": "Eternal Wisdom, guide my steps. I do not ask to see the distant scene—one step is enough for me. Show me what You will for this moment, and give me the courage to follow it. Amen."
+},
+{
+"id": "cpl-0195",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración a san José antes de una decisión",
+"back": "St. Joseph, guardian of the Holy Family and model of quiet obedience, intercede for me as I face this decision. Obtain for me the light to know God’s will and the strength to do it promptly and peacefully, as you did. Amen."
+},
+{
+"id": "cpl-0195",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière à saint Joseph avant une décision",
+"back": "St. Joseph, guardian of the Holy Family and model of quiet obedience, intercede for me as I face this decision. Obtain for me the light to know God’s will and the strength to do it promptly and peacefully, as you did. Amen."
+},
+{
+"id": "cpl-0195",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração a São José antes de uma decisão",
+"back": "St. Joseph, guardian of the Holy Family and model of quiet obedience, intercede for me as I face this decision. Obtain for me the light to know God’s will and the strength to do it promptly and peacefully, as you did. Amen."
+},
+{
+"id": "cpl-0195",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera a san Giuseppe prima di una decisione",
+"back": "St. Joseph, guardian of the Holy Family and model of quiet obedience, intercede for me as I face this decision. Obtain for me the light to know God’s will and the strength to do it promptly and peacefully, as you did. Amen."
+},
+{
+"id": "cpl-0196",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración para conocer y hacer la voluntad de Dios",
+"back": "Most High, glorious God, enlighten the darkness of my heart. Give me right faith, certain hope, and perfect charity. Give me true insight and wisdom, so that I may always discern Your holy and true will. Amen."
+},
+{
+"id": "cpl-0196",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour connaître et faire la volonté de Dieu",
+"back": "Most High, glorious God, enlighten the darkness of my heart. Give me right faith, certain hope, and perfect charity. Give me true insight and wisdom, so that I may always discern Your holy and true will. Amen."
+},
+{
+"id": "cpl-0196",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração para conhecer e fazer a vontade de Deus",
+"back": "Most High, glorious God, enlighten the darkness of my heart. Give me right faith, certain hope, and perfect charity. Give me true insight and wisdom, so that I may always discern Your holy and true will. Amen."
+},
+{
+"id": "cpl-0196",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per conoscere e compiere la volontà di Dio",
+"back": "Most High, glorious God, enlighten the darkness of my heart. Give me right faith, certain hope, and perfect charity. Give me true insight and wisdom, so that I may always discern Your holy and true will. Amen."
+},
+{
+"id": "cpl-0197",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve acto de deseo de la voluntad de Dios",
+"back": "Father, I want what You want. Not my will but Yours be done. Teach me to desire only what is pleasing to You, and give me the grace to do it. Amen."
+},
+{
+"id": "cpl-0197",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Bref acte de désir de la volonté de Dieu",
+"back": "Father, I want what You want. Not my will but Yours be done. Teach me to desire only what is pleasing to You, and give me the grace to do it. Amen."
+},
+{
+"id": "cpl-0197",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve ato de desejo da vontade de Deus",
+"back": "Father, I want what You want. Not my will but Yours be done. Teach me to desire only what is pleasing to You, and give me the grace to do it. Amen."
+},
+{
+"id": "cpl-0197",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve atto di desiderio della volontà di Dio",
+"back": "Father, I want what You want. Not my will but Yours be done. Teach me to desire only what is pleasing to You, and give me the grace to do it. Amen."
+},
+{
+"id": "cpl-0198",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por la conformidad con la voluntad de Dios",
+"back": "Lord, grant that I may always desire and will that which is most acceptable and pleasing to You. Let Your will be mine. Let my will always follow Yours and agree perfectly with it. Amen."
+},
+{
+"id": "cpl-0198",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour la conformité à la volonté de Dieu",
+"back": "Lord, grant that I may always desire and will that which is most acceptable and pleasing to You. Let Your will be mine. Let my will always follow Yours and agree perfectly with it. Amen."
+},
+{
+"id": "cpl-0198",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pela conformidade com a vontade de Deus",
+"back": "Lord, grant that I may always desire and will that which is most acceptable and pleasing to You. Let Your will be mine. Let my will always follow Yours and agree perfectly with it. Amen."
+},
+{
+"id": "cpl-0198",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per la conformità alla volontà di Dio",
+"back": "Lord, grant that I may always desire and will that which is most acceptable and pleasing to You. Let Your will be mine. Let my will always follow Yours and agree perfectly with it. Amen."
+},
+{
+"id": "cpl-0199",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por guía y paz antes de una entrevista",
+"back": "Heavenly Father, I place this interview in Your hands.\nCalm my nerves, clarify my thoughts, and help me speak with honesty and composure. Whether the outcome is the position I hope for or another path You have prepared, let me trust that You are directing my steps. Amen."
+},
+{
+"id": "cpl-0199",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour être guidé et en paix avant un entretien",
+"back": "Heavenly Father, I place this interview in Your hands.\nCalm my nerves, clarify my thoughts, and help me speak with honesty and composure. Whether the outcome is the position I hope for or another path You have prepared, let me trust that You are directing my steps. Amen."
+},
+{
+"id": "cpl-0199",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração por orientação e paz antes de uma entrevista",
+"back": "Heavenly Father, I place this interview in Your hands.\nCalm my nerves, clarify my thoughts, and help me speak with honesty and composure. Whether the outcome is the position I hope for or another path You have prepared, let me trust that You are directing my steps. Amen."
+},
+{
+"id": "cpl-0199",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per guida e pace prima di un colloquio",
+"back": "Heavenly Father, I place this interview in Your hands.\nCalm my nerves, clarify my thoughts, and help me speak with honesty and composure. Whether the outcome is the position I hope for or another path You have prepared, let me trust that You are directing my steps. Amen."
+},
+{
+"id": "cpl-0200",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración a san José antes de una entrevista",
+"back": "St. Joseph, patron of workers and those seeking employment, intercede for me as I go to this interview. Help me to present myself with integrity and confidence, and obtain for me the work that will allow me to serve God and provide for those entrusted to me. Amen."
+},
+{
+"id": "cpl-0200",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière à saint Joseph avant un entretien",
+"back": "St. Joseph, patron of workers and those seeking employment, intercede for me as I go to this interview. Help me to present myself with integrity and confidence, and obtain for me the work that will allow me to serve God and provide for those entrusted to me. Amen."
+},
+{
+"id": "cpl-0200",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração a São José antes de uma entrevista",
+"back": "St. Joseph, patron of workers and those seeking employment, intercede for me as I go to this interview. Help me to present myself with integrity and confidence, and obtain for me the work that will allow me to serve God and provide for those entrusted to me. Amen."
+},
+{
+"id": "cpl-0200",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera a san Giuseppe prima di un colloquio",
+"back": "St. Joseph, patron of workers and those seeking employment, intercede for me as I go to this interview. Help me to present myself with integrity and confidence, and obtain for me the work that will allow me to serve God and provide for those entrusted to me. Amen."
+},
+{
+"id": "cpl-0201",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en Santiago 1:5",
+"back": "If I lack wisdom for this interview, let me ask You, O God, who gives generously to all without reproach, and it will be given me. Grant me clarity of mind and calm of heart, that I may answer with honesty and confidence."
+},
+{
+"id": "cpl-0201",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière d’après Jacques 1:5",
+"back": "If I lack wisdom for this interview, let me ask You, O God, who gives generously to all without reproach, and it will be given me. Grant me clarity of mind and calm of heart, that I may answer with honesty and confidence."
+},
+{
+"id": "cpl-0201",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada em Tiago 1:5",
+"back": "If I lack wisdom for this interview, let me ask You, O God, who gives generously to all without reproach, and it will be given me. Grant me clarity of mind and calm of heart, that I may answer with honesty and confidence."
+},
+{
+"id": "cpl-0201",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera da Giacomo 1:5",
+"back": "If I lack wisdom for this interview, let me ask You, O God, who gives generously to all without reproach, and it will be given me. Grant me clarity of mind and calm of heart, that I may answer with honesty and confidence."
+},
+{
+"id": "cpl-0202",
+"lang": "es",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Oración de ofrecimiento al comenzar un nuevo trabajo",
+"back": "Lord, as I begin this new work, I offer it to You. Bless the tasks I will do, the people I will serve and work with, and the fruits of my labour. Help me to work with diligence, honesty, and charity, so that all I do may give You glory. Amen."
+},
+{
+"id": "cpl-0202",
+"lang": "fr",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Prière d’offrande au début d’un nouvel emploi",
+"back": "Lord, as I begin this new work, I offer it to You. Bless the tasks I will do, the people I will serve and work with, and the fruits of my labour. Help me to work with diligence, honesty, and charity, so that all I do may give You glory. Amen."
+},
+{
+"id": "cpl-0202",
+"lang": "pt",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Oração de oferecimento ao começar um novo trabalho",
+"back": "Lord, as I begin this new work, I offer it to You. Bless the tasks I will do, the people I will serve and work with, and the fruits of my labour. Help me to work with diligence, honesty, and charity, so that all I do may give You glory. Amen."
+},
+{
+"id": "cpl-0202",
+"lang": "it",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Preghiera di offerta all’inizio di un nuovo lavoro",
+"back": "Lord, as I begin this new work, I offer it to You. Bless the tasks I will do, the people I will serve and work with, and the fruits of my labour. Help me to work with diligence, honesty, and charity, so that all I do may give You glory. Amen."
+},
+{
+"id": "cpl-0203",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 3≠1",
+"sentences 3≠0",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (a heading merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0203",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 3≠1",
+"sentences 3≠0",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (a heading merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0203",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 3≠1",
+"sentences 3≠0",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (a heading merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0203",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 3≠1",
+"sentences 3≠0",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (a heading merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0204",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por la gracia en un nuevo trabajo",
+"back": "Come, Holy Spirit, and fill me with the gifts I need for this new responsibility. Give me wisdom in decisions, patience with others, and the strength to persevere. May this work draw me closer to You. Amen."
+},
+{
+"id": "cpl-0204",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour la grâce dans un nouveau travail",
+"back": "Come, Holy Spirit, and fill me with the gifts I need for this new responsibility. Give me wisdom in decisions, patience with others, and the strength to persevere. May this work draw me closer to You. Amen."
+},
+{
+"id": "cpl-0204",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pela graça num novo trabalho",
+"back": "Come, Holy Spirit, and fill me with the gifts I need for this new responsibility. Give me wisdom in decisions, patience with others, and the strength to persevere. May this work draw me closer to You. Amen."
+},
+{
+"id": "cpl-0204",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per la grazia in un nuovo lavoro",
+"back": "Come, Holy Spirit, and fill me with the gifts I need for this new responsibility. Give me wisdom in decisions, patience with others, and the strength to persevere. May this work draw me closer to You. Amen."
+},
+{
+"id": "cpl-0205",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de acción de gracias y entrega al jubilarse",
+"back": "Heavenly Father, I thank You for the years of work You have given me and for every person I have served and been served by. As I enter this new season, I entrust my days to You. Grant me peace, purpose, and the grace to use my remaining years for Your glory and the good of others. Amen."
+},
+{
+"id": "cpl-0205",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière d’action de grâce et de remise à Dieu au moment de la retraite",
+"back": "Heavenly Father, I thank You for the years of work You have given me and for every person I have served and been served by. As I enter this new season, I entrust my days to You. Grant me peace, purpose, and the grace to use my remaining years for Your glory and the good of others. Amen."
+},
+{
+"id": "cpl-0205",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de ação de graças e entrega na aposentadoria",
+"back": "Heavenly Father, I thank You for the years of work You have given me and for every person I have served and been served by. As I enter this new season, I entrust my days to You. Grant me peace, purpose, and the grace to use my remaining years for Your glory and the good of others. Amen."
+},
+{
+"id": "cpl-0205",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di ringraziamento e di affidamento al pensionamento",
+"back": "Heavenly Father, I thank You for the years of work You have given me and for every person I have served and been served by. As I enter this new season, I entrust my days to You. Grant me peace, purpose, and the grace to use my remaining years for Your glory and the good of others. Amen."
+},
+{
+"id": "cpl-0206",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por una jubilación fecunda",
+"back": "Lord Jesus, You invited the weary to come to You and find rest. As I lay down the responsibilities of full-time work, help me to rest in You without becoming idle. Show me how to serve in new ways and to grow in prayer and charity. Amen."
+},
+{
+"id": "cpl-0206",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour une retraite féconde",
+"back": "Lord Jesus, You invited the weary to come to You and find rest. As I lay down the responsibilities of full-time work, help me to rest in You without becoming idle. Show me how to serve in new ways and to grow in prayer and charity. Amen."
+},
+{
+"id": "cpl-0206",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração por uma aposentadoria fecunda",
+"back": "Lord Jesus, You invited the weary to come to You and find rest. As I lay down the responsibilities of full-time work, help me to rest in You without becoming idle. Show me how to serve in new ways and to grow in prayer and charity. Amen."
+},
+{
+"id": "cpl-0206",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per un pensionamento fecondo",
+"back": "Lord Jesus, You invited the weary to come to You and find rest. As I lay down the responsibilities of full-time work, help me to rest in You without becoming idle. Show me how to serve in new ways and to grow in prayer and charity. Amen."
+},
+{
+"id": "cpl-0207",
+"lang": "es",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oración a san José por los jubilados",
+"back": "St. Joseph, who laboured faithfully and then rested in the\nLord, intercede for me as I retire from daily work. Obtain for me a peaceful heart, good health, and the grace to prepare well for eternity. Amen."
+},
+{
+"id": "cpl-0207",
+"lang": "fr",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Prière à saint Joseph pour les retraités",
+"back": "St. Joseph, who laboured faithfully and then rested in the\nLord, intercede for me as I retire from daily work. Obtain for me a peaceful heart, good health, and the grace to prepare well for eternity. Amen."
+},
+{
+"id": "cpl-0207",
+"lang": "pt",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oração a São José pelos aposentados",
+"back": "St. Joseph, who laboured faithfully and then rested in the\nLord, intercede for me as I retire from daily work. Obtain for me a peaceful heart, good health, and the grace to prepare well for eternity. Amen."
+},
+{
+"id": "cpl-0207",
+"lang": "it",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Preghiera a san Giuseppe per i pensionati",
+"back": "St. Joseph, who laboured faithfully and then rested in the\nLord, intercede for me as I retire from daily work. Obtain for me a peaceful heart, good health, and the grace to prepare well for eternity. Amen."
+},
+{
+"id": "cpl-0208",
+"lang": "es",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oración de santo Tomás de Aquino por los estudiantes",
+"back": "Come, Holy Spirit, Divine Creator, true source of light and fountain of wisdom! Pour forth Your brilliance upon my dense intellect, dispel the darkness which covers me—that of sin and of ignorance. Grant me a penetrating mind to understand, a retentive memory, method and ease in learning, the clarity to comprehend, and abundant grace in expressing myself. Guide the beginning of my work, direct its progress, and bring it to successful completion. This I ask through Jesus Christ our Lord. Amen."
+},
+{
+"id": "cpl-0208",
+"lang": "fr",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Prière de saint Thomas d’Aquin pour les étudiants",
+"back": "Come, Holy Spirit, Divine Creator, true source of light and fountain of wisdom! Pour forth Your brilliance upon my dense intellect, dispel the darkness which covers me—that of sin and of ignorance. Grant me a penetrating mind to understand, a retentive memory, method and ease in learning, the clarity to comprehend, and abundant grace in expressing myself. Guide the beginning of my work, direct its progress, and bring it to successful completion. This I ask through Jesus Christ our Lord. Amen."
+},
+{
+"id": "cpl-0208",
+"lang": "pt",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oração de São Tomás de Aquino pelos estudantes",
+"back": "Come, Holy Spirit, Divine Creator, true source of light and fountain of wisdom! Pour forth Your brilliance upon my dense intellect, dispel the darkness which covers me—that of sin and of ignorance. Grant me a penetrating mind to understand, a retentive memory, method and ease in learning, the clarity to comprehend, and abundant grace in expressing myself. Guide the beginning of my work, direct its progress, and bring it to successful completion. This I ask through Jesus Christ our Lord. Amen."
+},
+{
+"id": "cpl-0208",
+"lang": "it",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Preghiera di san Tommaso d’Aquino per gli studenti",
+"back": "Come, Holy Spirit, Divine Creator, true source of light and fountain of wisdom! Pour forth Your brilliance upon my dense intellect, dispel the darkness which covers me—that of sin and of ignorance. Grant me a penetrating mind to understand, a retentive memory, method and ease in learning, the clarity to comprehend, and abundant grace in expressing myself. Guide the beginning of my work, direct its progress, and bring it to successful completion. This I ask through Jesus Christ our Lord. Amen."
+},
+{
+"id": "cpl-0209",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de un nuevo estudiante universitario",
+"back": "Lord, as I begin university, I place my studies, friendships, and future in Your hands. Protect me from whatever would harm my faith or my character. Give me wisdom in my choices, diligence in my work, and friends who will help me grow closer to You. Amen."
+},
+{
+"id": "cpl-0209",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière d’un nouvel étudiant à l’université",
+"back": "Lord, as I begin university, I place my studies, friendships, and future in Your hands. Protect me from whatever would harm my faith or my character. Give me wisdom in my choices, diligence in my work, and friends who will help me grow closer to You. Amen."
+},
+{
+"id": "cpl-0209",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de um novo estudante universitário",
+"back": "Lord, as I begin university, I place my studies, friendships, and future in Your hands. Protect me from whatever would harm my faith or my character. Give me wisdom in my choices, diligence in my work, and friends who will help me grow closer to You. Amen."
+},
+{
+"id": "cpl-0209",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di un nuovo studente universitario",
+"back": "Lord, as I begin university, I place my studies, friendships, and future in Your hands. Protect me from whatever would harm my faith or my character. Give me wisdom in my choices, diligence in my work, and friends who will help me grow closer to You. Amen."
+},
+{
+"id": "cpl-0210",
+"lang": "es",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oración a María, Trono de la Sabiduría, antes de la universidad",
+"back": "Mary, Seat of Wisdom, I entrust my university years to your motherly care. Obtain for me a clear mind, a pure heart, and the grace to use my education in the service of God and neighbour. Amen."
+},
+{
+"id": "cpl-0210",
+"lang": "fr",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Prière à Marie, Trône de la Sagesse, avant l’université",
+"back": "Mary, Seat of Wisdom, I entrust my university years to your motherly care. Obtain for me a clear mind, a pure heart, and the grace to use my education in the service of God and neighbour. Amen."
+},
+{
+"id": "cpl-0210",
+"lang": "pt",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oração a Maria, Sede da Sabedoria, antes da universidade",
+"back": "Mary, Seat of Wisdom, I entrust my university years to your motherly care. Obtain for me a clear mind, a pure heart, and the grace to use my education in the service of God and neighbour. Amen."
+},
+{
+"id": "cpl-0210",
+"lang": "it",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Preghiera a Maria, Sede della Sapienza, prima dell’università",
+"back": "Mary, Seat of Wisdom, I entrust my university years to your motherly care. Obtain for me a clear mind, a pure heart, and the grace to use my education in the service of God and neighbour. Amen."
+},
+{
+"id": "cpl-0211",
+"lang": "es",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Oración tradicional a san José de Cupertino para los exámenes",
+"back": "O great St. Joseph of Cupertino, who while on earth obtained from God the grace to be asked at your examination only the questions you knew, obtain for me a like favour in the examinations for which I am now preparing. In return I promise to make you known and to have you invoked. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0211",
+"lang": "fr",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Prière traditionnelle à saint Joseph de Cupertino pour les examens",
+"back": "O great St. Joseph of Cupertino, who while on earth obtained from God the grace to be asked at your examination only the questions you knew, obtain for me a like favour in the examinations for which I am now preparing. In return I promise to make you known and to have you invoked. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0211",
+"lang": "pt",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Oração tradicional a São José de Cupertino para os exames",
+"back": "O great St. Joseph of Cupertino, who while on earth obtained from God the grace to be asked at your examination only the questions you knew, obtain for me a like favour in the examinations for which I am now preparing. In return I promise to make you known and to have you invoked. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0211",
+"lang": "it",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Preghiera tradizionale a san Giuseppe da Copertino per gli esami",
+"back": "O great St. Joseph of Cupertino, who while on earth obtained from God the grace to be asked at your examination only the questions you knew, obtain for me a like favour in the examinations for which I am now preparing. In return I promise to make you known and to have you invoked. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0212",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por claridad y paz antes de un examen",
+"back": "Lord, source of all wisdom, calm my mind and steady my nerves as I face this examination. Help me to recall what I have studied, to think clearly, and to write accurately. Whatever the result, may I accept it with trust in Your providence. Amen."
+},
+{
+"id": "cpl-0212",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour la clarté et la paix avant un examen",
+"back": "Lord, source of all wisdom, calm my mind and steady my nerves as I face this examination. Help me to recall what I have studied, to think clearly, and to write accurately. Whatever the result, may I accept it with trust in Your providence. Amen."
+},
+{
+"id": "cpl-0212",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração por clareza e paz antes de um exame",
+"back": "Lord, source of all wisdom, calm my mind and steady my nerves as I face this examination. Help me to recall what I have studied, to think clearly, and to write accurately. Whatever the result, may I accept it with trust in Your providence. Amen."
+},
+{
+"id": "cpl-0212",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per chiarezza e pace prima di un esame",
+"back": "Lord, source of all wisdom, calm my mind and steady my nerves as I face this examination. Help me to recall what I have studied, to think clearly, and to write accurately. Whatever the result, may I accept it with trust in Your providence. Amen."
+},
+{
+"id": "cpl-0213",
+"lang": "es",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Breve invocación antes de un examen",
+"back": "Come, Holy Spirit, enlighten my mind. Mary, Seat of\nWisdom, pray for me. St. Joseph of Cupertino, help me.\nAmen."
+},
+{
+"id": "cpl-0213",
+"lang": "fr",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Courte invocation avant un examen",
+"back": "Come, Holy Spirit, enlighten my mind. Mary, Seat of\nWisdom, pray for me. St. Joseph of Cupertino, help me.\nAmen."
+},
+{
+"id": "cpl-0213",
+"lang": "pt",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Breve invocação antes de um exame",
+"back": "Come, Holy Spirit, enlighten my mind. Mary, Seat of\nWisdom, pray for me. St. Joseph of Cupertino, help me.\nAmen."
+},
+{
+"id": "cpl-0213",
+"lang": "it",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Breve invocazione prima di un esame",
+"back": "Come, Holy Spirit, enlighten my mind. Mary, Seat of\nWisdom, pray for me. St. Joseph of Cupertino, help me.\nAmen."
+},
+{
+"id": "cpl-0215",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de entrega al mudarse",
+"back": "Heavenly Father, as we leave this home and prepare to enter another, we thank You for the memories and graces of the past and entrust the future to Your care. Guide our steps, protect our journey, and make our new house a place of peace, faith, and charity. Amen."
+},
+{
+"id": "cpl-0215",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière de remise à Dieu lors d’un déménagement",
+"back": "Heavenly Father, as we leave this home and prepare to enter another, we thank You for the memories and graces of the past and entrust the future to Your care. Guide our steps, protect our journey, and make our new house a place of peace, faith, and charity. Amen."
+},
+{
+"id": "cpl-0215",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de entrega ao mudar de casa",
+"back": "Heavenly Father, as we leave this home and prepare to enter another, we thank You for the memories and graces of the past and entrust the future to Your care. Guide our steps, protect our journey, and make our new house a place of peace, faith, and charity. Amen."
+},
+{
+"id": "cpl-0215",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di affidamento durante un trasloco",
+"back": "Heavenly Father, as we leave this home and prepare to enter another, we thank You for the memories and graces of the past and entrust the future to Your care. Guide our steps, protect our journey, and make our new house a place of peace, faith, and charity. Amen."
+},
+{
+"id": "cpl-0216",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración a san José antes de una mudanza",
+"back": "St. Joseph, guardian of the Holy Family, you who protected Jesus and Mary on their journeys and provided a home for them, intercede for us as we move. Obtain for us a safe transition and a dwelling filled with the presence of God. Amen."
+},
+{
+"id": "cpl-0216",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière à saint Joseph avant un déménagement",
+"back": "St. Joseph, guardian of the Holy Family, you who protected Jesus and Mary on their journeys and provided a home for them, intercede for us as we move. Obtain for us a safe transition and a dwelling filled with the presence of God. Amen."
+},
+{
+"id": "cpl-0216",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração a São José antes de uma mudança",
+"back": "St. Joseph, guardian of the Holy Family, you who protected Jesus and Mary on their journeys and provided a home for them, intercede for us as we move. Obtain for us a safe transition and a dwelling filled with the presence of God. Amen."
+},
+{
+"id": "cpl-0216",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera a san Giuseppe prima di un trasloco",
+"back": "St. Joseph, guardian of the Holy Family, you who protected Jesus and Mary on their journeys and provided a home for them, intercede for us as we move. Obtain for us a safe transition and a dwelling filled with the presence of God. Amen."
+},
+{
+"id": "cpl-0217",
+"lang": "es",
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "Oración a san José para encontrar casa",
+"back": "O Saint Joseph, you who taught our Lord the carpenter’s trade and saw to it that He was always properly housed, hear my earnest plea. Help me now as you helped your foster-child Jesus and as you have helped many others in the matter of housing. Guide me to a home that will serve my family’s needs and be a place where God is honoured. Amen."
+},
+{
+"id": "cpl-0217",
+"lang": "fr",
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "Prière à saint Joseph pour trouver un logement",
+"back": "O Saint Joseph, you who taught our Lord the carpenter’s trade and saw to it that He was always properly housed, hear my earnest plea. Help me now as you helped your foster-child Jesus and as you have helped many others in the matter of housing. Guide me to a home that will serve my family’s needs and be a place where God is honoured. Amen."
+},
+{
+"id": "cpl-0217",
+"lang": "pt",
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "Oração a São José para encontrar casa",
+"back": "O Saint Joseph, you who taught our Lord the carpenter’s trade and saw to it that He was always properly housed, hear my earnest plea. Help me now as you helped your foster-child Jesus and as you have helped many others in the matter of housing. Guide me to a home that will serve my family’s needs and be a place where God is honoured. Amen."
+},
+{
+"id": "cpl-0217",
+"lang": "it",
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "Preghiera a san Giuseppe per trovare casa",
+"back": "O Saint Joseph, you who taught our Lord the carpenter’s trade and saw to it that He was always properly housed, hear my earnest plea. Help me now as you helped your foster-child Jesus and as you have helped many others in the matter of housing. Guide me to a home that will serve my family’s needs and be a place where God is honoured. Amen."
+},
+{
+"id": "cpl-0218",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración pidiendo sabiduría al comprar una casa",
+"back": "Lord, grant me prudence and good judgment as I consider this purchase. Help me to see clearly the advantages and risks, to act with honesty, and to choose a dwelling that will foster family life and faith. May Your will be done. Amen."
+},
+{
+"id": "cpl-0218",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour la sagesse dans l’achat d’une maison",
+"back": "Lord, grant me prudence and good judgment as I consider this purchase. Help me to see clearly the advantages and risks, to act with honesty, and to choose a dwelling that will foster family life and faith. May Your will be done. Amen."
+},
+{
+"id": "cpl-0218",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pedindo sabedoria na compra de uma casa",
+"back": "Lord, grant me prudence and good judgment as I consider this purchase. Help me to see clearly the advantages and risks, to act with honesty, and to choose a dwelling that will foster family life and faith. May Your will be done. Amen."
+},
+{
+"id": "cpl-0218",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per la saggezza nell’acquisto di una casa",
+"back": "Lord, grant me prudence and good judgment as I consider this purchase. Help me to see clearly the advantages and risks, to act with honesty, and to choose a dwelling that will foster family life and faith. May Your will be done. Amen."
+},
+{
+"id": "cpl-0219",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de confianza antes de comprar una casa",
+"back": "Father, I place this decision in Your hands. If this house is according to Your will, open the way; if not, close it gently and lead me to what is better. Give me peace in the process and gratitude for Your care. Amen."
+},
+{
+"id": "cpl-0219",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière de confiance avant l’achat d’une maison",
+"back": "Father, I place this decision in Your hands. If this house is according to Your will, open the way; if not, close it gently and lead me to what is better. Give me peace in the process and gratitude for Your care. Amen."
+},
+{
+"id": "cpl-0219",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de confiança antes de comprar uma casa",
+"back": "Father, I place this decision in Your hands. If this house is according to Your will, open the way; if not, close it gently and lead me to what is better. Give me peace in the process and gratitude for Your care. Amen."
+},
+{
+"id": "cpl-0219",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di fiducia prima di acquistare una casa",
+"back": "Father, I place this decision in Your hands. If this house is according to Your will, open the way; if not, close it gently and lead me to what is better. Give me peace in the process and gratitude for Your care. Amen."
+},
+{
+"id": "cpl-0220",
+"lang": "es",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Oración a san José por la venta de una casa",
+"back": "O Saint Joseph, you who taught our Lord the carpenter’s trade and saw to it that He was always properly housed, hear my earnest plea. I wish to sell this house quickly, easily, and profitably. Bring me a good buyer, one who is honest and eager, and let nothing hinder the quick conclusion of the sale. Amen."
+},
+{
+"id": "cpl-0220",
+"lang": "fr",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Prière à saint Joseph pour la vente d’une maison",
+"back": "O Saint Joseph, you who taught our Lord the carpenter’s trade and saw to it that He was always properly housed, hear my earnest plea. I wish to sell this house quickly, easily, and profitably. Bring me a good buyer, one who is honest and eager, and let nothing hinder the quick conclusion of the sale. Amen."
+},
+{
+"id": "cpl-0220",
+"lang": "pt",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Oração a São José pela venda de uma casa",
+"back": "O Saint Joseph, you who taught our Lord the carpenter’s trade and saw to it that He was always properly housed, hear my earnest plea. I wish to sell this house quickly, easily, and profitably. Bring me a good buyer, one who is honest and eager, and let nothing hinder the quick conclusion of the sale. Amen."
+},
+{
+"id": "cpl-0220",
+"lang": "it",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Preghiera a san Giuseppe per la vendita di una casa",
+"back": "O Saint Joseph, you who taught our Lord the carpenter’s trade and saw to it that He was always properly housed, hear my earnest plea. I wish to sell this house quickly, easily, and profitably. Bring me a good buyer, one who is honest and eager, and let nothing hinder the quick conclusion of the sale. Amen."
+},
+{
+"id": "cpl-0221",
+"lang": "es",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oración por una venta tranquila y el comprador adecuado",
+"back": "Lord, we entrust the sale of this home to Your providence. Send a buyer who will cherish it and use it well. Guide every step of the process with honesty and peace, and help us to let go of this place with gratitude for the years spent here. Amen."
+},
+{
+"id": "cpl-0221",
+"lang": "fr",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Prière pour une vente sereine et le bon acheteur",
+"back": "Lord, we entrust the sale of this home to Your providence. Send a buyer who will cherish it and use it well. Guide every step of the process with honesty and peace, and help us to let go of this place with gratitude for the years spent here. Amen."
+},
+{
+"id": "cpl-0221",
+"lang": "pt",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oração por uma venda tranquila e o comprador certo",
+"back": "Lord, we entrust the sale of this home to Your providence. Send a buyer who will cherish it and use it well. Guide every step of the process with honesty and peace, and help us to let go of this place with gratitude for the years spent here. Amen."
+},
+{
+"id": "cpl-0221",
+"lang": "it",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Preghiera per una vendita serena e l’acquirente giusto",
+"back": "Lord, we entrust the sale of this home to Your providence. Send a buyer who will cherish it and use it well. Guide every step of the process with honesty and peace, and help us to let go of this place with gratitude for the years spent here. Amen."
+},
+{
+"id": "cpl-0222",
+"lang": "es",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oración de acción de gracias y desprendimiento",
+"back": "Heavenly Father, thank You for the shelter and memories this house has given. As we prepare to sell it, we release it into Your hands. Bless the future owners and lead us to the next place You have prepared for us. Amen."
+},
+{
+"id": "cpl-0222",
+"lang": "fr",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Prière d’action de grâce et de détachement",
+"back": "Heavenly Father, thank You for the shelter and memories this house has given. As we prepare to sell it, we release it into Your hands. Bless the future owners and lead us to the next place You have prepared for us. Amen."
+},
+{
+"id": "cpl-0222",
+"lang": "pt",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oração de ação de graças e desprendimento",
+"back": "Heavenly Father, thank You for the shelter and memories this house has given. As we prepare to sell it, we release it into Your hands. Bless the future owners and lead us to the next place You have prepared for us. Amen."
+},
+{
+"id": "cpl-0222",
+"lang": "it",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Preghiera di ringraziamento e di distacco",
+"back": "Heavenly Father, thank You for the shelter and memories this house has given. As we prepare to sell it, we release it into Your hands. Bless the future owners and lead us to the next place You have prepared for us. Amen."
+},
+{
+"id": "cpl-0224",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en Génesis 24:7",
+"back": "The Lord God of heaven… will send his angel before you. Lord, go before us and clear our path."
+},
+{
+"id": "cpl-0224",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière d’après Genèse 24:7",
+"back": "The Lord God of heaven… will send his angel before you. Lord, go before us and clear our path."
+},
+{
+"id": "cpl-0224",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada em Génesis 24:7",
+"back": "The Lord God of heaven… will send his angel before you. Lord, go before us and clear our path."
+},
+{
+"id": "cpl-0224",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera da Genesi 24:7",
+"back": "The Lord God of heaven… will send his angel before you. Lord, go before us and clear our path."
+},
+{
+"id": "cpl-0225",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en Tobías 5:17",
+"back": "May you have a good journey, and God be with you in your way, and his angel accompany you. Lord, bless this journey as You blessed the road of Tobias."
+},
+{
+"id": "cpl-0225",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière d’après Tobie 5:17",
+"back": "May you have a good journey, and God be with you in your way, and his angel accompany you. Lord, bless this journey as You blessed the road of Tobias."
+},
+{
+"id": "cpl-0225",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada em Tobias 5:17",
+"back": "May you have a good journey, and God be with you in your way, and his angel accompany you. Lord, bless this journey as You blessed the road of Tobias."
+},
+{
+"id": "cpl-0225",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera da Tobia 5:17",
+"back": "May you have a good journey, and God be with you in your way, and his angel accompany you. Lord, bless this journey as You blessed the road of Tobias."
+},
+{
+"id": "cpl-0226",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración pidiendo guía en una conversación difícil",
+"back": "Set a watch, O Lord, before my mouth: and a door round about my lips. Help me to speak the truth in love, with clarity, humility, and charity. Give me the right words and the right silence. Amen."
+},
+{
+"id": "cpl-0226",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour être guidé dans une parole difficile",
+"back": "Set a watch, O Lord, before my mouth: and a door round about my lips. Help me to speak the truth in love, with clarity, humility, and charity. Give me the right words and the right silence. Amen."
+},
+{
+"id": "cpl-0226",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pedindo orientação numa conversa difícil",
+"back": "Set a watch, O Lord, before my mouth: and a door round about my lips. Help me to speak the truth in love, with clarity, humility, and charity. Give me the right words and the right silence. Amen."
+},
+{
+"id": "cpl-0226",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per essere guidato in una conversazione difficile",
+"back": "Set a watch, O Lord, before my mouth: and a door round about my lips. Help me to speak the truth in love, with clarity, humility, and charity. Give me the right words and the right silence. Amen."
+},
+{
+"id": "cpl-0227",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por paz y sabiduría antes de hablar",
+"back": "Holy Spirit, guide my thoughts and my words in this conversation. Remove from me all defensiveness, anger, or fear. Help me to listen carefully, to speak gently, and to seek understanding rather than victory. Amen."
+},
+{
+"id": "cpl-0227",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour la paix et la sagesse avant de parler",
+"back": "Holy Spirit, guide my thoughts and my words in this conversation. Remove from me all defensiveness, anger, or fear. Help me to listen carefully, to speak gently, and to seek understanding rather than victory. Amen."
+},
+{
+"id": "cpl-0227",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração por paz e sabedoria antes de falar",
+"back": "Holy Spirit, guide my thoughts and my words in this conversation. Remove from me all defensiveness, anger, or fear. Help me to listen carefully, to speak gently, and to seek understanding rather than victory. Amen."
+},
+{
+"id": "cpl-0227",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per pace e saggezza prima di parlare",
+"back": "Holy Spirit, guide my thoughts and my words in this conversation. Remove from me all defensiveness, anger, or fear. Help me to listen carefully, to speak gently, and to seek understanding rather than victory. Amen."
+},
+{
+"id": "cpl-0228",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de confianza antes de una conversación difícil",
+"back": "Lord Jesus, You always spoke the truth with love. Be with me in this conversation. Give me courage to say what needs to be said and the grace to accept the outcome with peace. Amen."
+},
+{
+"id": "cpl-0228",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière de confiance avant une conversation difficile",
+"back": "Lord Jesus, You always spoke the truth with love. Be with me in this conversation. Give me courage to say what needs to be said and the grace to accept the outcome with peace. Amen."
+},
+{
+"id": "cpl-0228",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de confiança antes de uma conversa difícil",
+"back": "Lord Jesus, You always spoke the truth with love. Be with me in this conversation. Give me courage to say what needs to be said and the grace to accept the outcome with peace. Amen."
+},
+{
+"id": "cpl-0228",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di fiducia prima di una conversazione difficile",
+"back": "Lord Jesus, You always spoke the truth with love. Be with me in this conversation. Give me courage to say what needs to be said and the grace to accept the outcome with peace. Amen."
+},
+{
+"id": "cpl-0229",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de san Anselmo antes de hablar o predicar",
+"back": "Grant to me, O Lord, an eloquence most gentle and wise, that I may not be puffed up by Your good gifts. Place in my mouth, through Your Holy Spirit, words of consolation, edification, and exhortation, that I may encourage the good and bring back those who walk apart from You. Amen."
+},
+{
+"id": "cpl-0229",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière de saint Anselme avant de parler ou de prêcher",
+"back": "Grant to me, O Lord, an eloquence most gentle and wise, that I may not be puffed up by Your good gifts. Place in my mouth, through Your Holy Spirit, words of consolation, edification, and exhortation, that I may encourage the good and bring back those who walk apart from You. Amen."
+},
+{
+"id": "cpl-0229",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de Santo Anselmo antes de falar ou pregar",
+"back": "Grant to me, O Lord, an eloquence most gentle and wise, that I may not be puffed up by Your good gifts. Place in my mouth, through Your Holy Spirit, words of consolation, edification, and exhortation, that I may encourage the good and bring back those who walk apart from You. Amen."
+},
+{
+"id": "cpl-0229",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di sant’Anselmo prima di parlare o predicare",
+"back": "Grant to me, O Lord, an eloquence most gentle and wise, that I may not be puffed up by Your good gifts. Place in my mouth, through Your Holy Spirit, words of consolation, edification, and exhortation, that I may encourage the good and bring back those who walk apart from You. Amen."
+},
+{
+"id": "cpl-0230",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración al Espíritu Santo antes de hablar en público",
+"back": "Come, Holy Spirit, and teach me what I am to say. Calm my nerves, clarify my thoughts, and let my words be guided by Your wisdom and charity. May everything I say give glory to God and help those who hear. Amen."
+},
+{
+"id": "cpl-0230",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière à l’Esprit Saint avant de parler en public",
+"back": "Come, Holy Spirit, and teach me what I am to say. Calm my nerves, clarify my thoughts, and let my words be guided by Your wisdom and charity. May everything I say give glory to God and help those who hear. Amen."
+},
+{
+"id": "cpl-0230",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração ao Espírito Santo antes de falar em público",
+"back": "Come, Holy Spirit, and teach me what I am to say. Calm my nerves, clarify my thoughts, and let my words be guided by Your wisdom and charity. May everything I say give glory to God and help those who hear. Amen."
+},
+{
+"id": "cpl-0230",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera allo Spirito Santo prima di parlare in pubblico",
+"back": "Come, Holy Spirit, and teach me what I am to say. Calm my nerves, clarify my thoughts, and let my words be guided by Your wisdom and charity. May everything I say give glory to God and help those who hear. Amen."
+},
+{
+"id": "cpl-0231",
+"lang": "es",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Oración tradicional antes de hablar",
+"back": "O Lord, you will open my lips: and my mouth shall declare your praise. (Psalm 50:17) Set a watch, O Lord, before my mouth: and a door round about my lips. (Psalm 140:3) Amen."
+},
+{
+"id": "cpl-0231",
+"lang": "fr",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Prière traditionnelle avant de parler",
+"back": "O Lord, you will open my lips: and my mouth shall declare your praise. (Psalm 50:17) Set a watch, O Lord, before my mouth: and a door round about my lips. (Psalm 140:3) Amen."
+},
+{
+"id": "cpl-0231",
+"lang": "pt",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Oração tradicional antes de falar",
+"back": "O Lord, you will open my lips: and my mouth shall declare your praise. (Psalm 50:17) Set a watch, O Lord, before my mouth: and a door round about my lips. (Psalm 140:3) Amen."
+},
+{
+"id": "cpl-0231",
+"lang": "it",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Preghiera tradizionale prima di parlare",
+"back": "O Lord, you will open my lips: and my mouth shall declare your praise. (Psalm 50:17) Set a watch, O Lord, before my mouth: and a door round about my lips. (Psalm 140:3) Amen."
+},
+{
+"id": "cpl-0232",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por el don de consejo",
+"back": "Holy Spirit, gift of Counsel, guide my judgments. Help me to see situations clearly, to weigh what is true and good, and to choose the path that leads to God and the good of others. Protect me from rashness and from excessive hesitation. Amen."
+},
+{
+"id": "cpl-0232",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour le don de conseil",
+"back": "Holy Spirit, gift of Counsel, guide my judgments. Help me to see situations clearly, to weigh what is true and good, and to choose the path that leads to God and the good of others. Protect me from rashness and from excessive hesitation. Amen."
+},
+{
+"id": "cpl-0232",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pelo dom de conselho",
+"back": "Holy Spirit, gift of Counsel, guide my judgments. Help me to see situations clearly, to weigh what is true and good, and to choose the path that leads to God and the good of others. Protect me from rashness and from excessive hesitation. Amen."
+},
+{
+"id": "cpl-0232",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per il dono del consiglio",
+"back": "Holy Spirit, gift of Counsel, guide my judgments. Help me to see situations clearly, to weigh what is true and good, and to choose the path that leads to God and the good of others. Protect me from rashness and from excessive hesitation. Amen."
+},
+{
+"id": "cpl-0233",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por la prudencia",
+"back": "Lord, grant me the virtue of prudence. Teach me to deliberate carefully, to judge rightly, and to act decisively according to Your will. Keep me from the extremes of impulsiveness and indecision. Amen."
+},
+{
+"id": "cpl-0233",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour la prudence",
+"back": "Lord, grant me the virtue of prudence. Teach me to deliberate carefully, to judge rightly, and to act decisively according to Your will. Keep me from the extremes of impulsiveness and indecision. Amen."
+},
+{
+"id": "cpl-0233",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pela prudência",
+"back": "Lord, grant me the virtue of prudence. Teach me to deliberate carefully, to judge rightly, and to act decisively according to Your will. Keep me from the extremes of impulsiveness and indecision. Amen."
+},
+{
+"id": "cpl-0233",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per la prudenza",
+"back": "Lord, grant me the virtue of prudence. Teach me to deliberate carefully, to judge rightly, and to act decisively according to Your will. Keep me from the extremes of impulsiveness and indecision. Amen."
+},
+{
+"id": "cpl-0234",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración tradicional por el recto juicio",
+"back": "Come, Holy Spirit, and grant me a right judgment in all things. Guide my thoughts and decisions according to Your holy will. Amen."
+},
+{
+"id": "cpl-0234",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière traditionnelle pour un jugement droit",
+"back": "Come, Holy Spirit, and grant me a right judgment in all things. Guide my thoughts and decisions according to Your holy will. Amen."
+},
+{
+"id": "cpl-0234",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração tradicional pelo reto juízo",
+"back": "Come, Holy Spirit, and grant me a right judgment in all things. Guide my thoughts and decisions according to Your holy will. Amen."
+},
+{
+"id": "cpl-0234",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera tradizionale per il retto giudizio",
+"back": "Come, Holy Spirit, and grant me a right judgment in all things. Guide my thoughts and decisions according to Your holy will. Amen."
+},
+{
+"id": "cpl-0235",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por el don de ciencia",
+"back": "Holy Spirit, gift of Knowledge, teach me to know the things of God and to see the world in their light. Help me to recognise the true value of creatures and to use them according to Your will. Amen."
+},
+{
+"id": "cpl-0235",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour le don de science",
+"back": "Holy Spirit, gift of Knowledge, teach me to know the things of God and to see the world in their light. Help me to recognise the true value of creatures and to use them according to Your will. Amen."
+},
+{
+"id": "cpl-0235",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pelo dom de ciência",
+"back": "Holy Spirit, gift of Knowledge, teach me to know the things of God and to see the world in their light. Help me to recognise the true value of creatures and to use them according to Your will. Amen."
+},
+{
+"id": "cpl-0235",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per il dono della scienza",
+"back": "Holy Spirit, gift of Knowledge, teach me to know the things of God and to see the world in their light. Help me to recognise the true value of creatures and to use them according to Your will. Amen."
+},
+{
+"id": "cpl-0236",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración para crecer en el conocimiento de Dios",
+"back": "Lord, increase in me the knowledge of Your truth. Let me know You more clearly, love You more dearly, and follow You more nearly, day by day. Amen."
+},
+{
+"id": "cpl-0236",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour grandir dans la connaissance de Dieu",
+"back": "Lord, increase in me the knowledge of Your truth. Let me know You more clearly, love You more dearly, and follow You more nearly, day by day. Amen."
+},
+{
+"id": "cpl-0236",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração para crescer no conhecimento de Deus",
+"back": "Lord, increase in me the knowledge of Your truth. Let me know You more clearly, love You more dearly, and follow You more nearly, day by day. Amen."
+},
+{
+"id": "cpl-0236",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per crescere nella conoscenza di Dio",
+"back": "Lord, increase in me the knowledge of Your truth. Let me know You more clearly, love You more dearly, and follow You more nearly, day by day. Amen."
+},
+{
+"id": "cpl-0237",
+"lang": "es",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oración antes de estudiar o aprender",
+"back": "Creator of all things, true source of light and wisdom, let a ray of Your brightness pierce the darkness of my mind. Grant me the ability to learn, to remember, and to understand what is true. Amen."
+},
+{
+"id": "cpl-0237",
+"lang": "fr",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Prière avant l’étude",
+"back": "Creator of all things, true source of light and wisdom, let a ray of Your brightness pierce the darkness of my mind. Grant me the ability to learn, to remember, and to understand what is true. Amen."
+},
+{
+"id": "cpl-0237",
+"lang": "pt",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oração antes de estudar ou aprender",
+"back": "Creator of all things, true source of light and wisdom, let a ray of Your brightness pierce the darkness of my mind. Grant me the ability to learn, to remember, and to understand what is true. Amen."
+},
+{
+"id": "cpl-0237",
+"lang": "it",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Preghiera prima dello studio",
+"back": "Creator of all things, true source of light and wisdom, let a ray of Your brightness pierce the darkness of my mind. Grant me the ability to learn, to remember, and to understand what is true. Amen."
+},
+{
+"id": "cpl-0238",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por el don de entendimiento",
+"back": "Holy Spirit, gift of Understanding, open the eyes of my heart to grasp the mysteries of faith and the meaning of Your Word. Help me to penetrate the truths You have revealed and to live by them. Amen."
+},
+{
+"id": "cpl-0238",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour le don d’intelligence",
+"back": "Holy Spirit, gift of Understanding, open the eyes of my heart to grasp the mysteries of faith and the meaning of Your Word. Help me to penetrate the truths You have revealed and to live by them. Amen."
+},
+{
+"id": "cpl-0238",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pelo dom de entendimento",
+"back": "Holy Spirit, gift of Understanding, open the eyes of my heart to grasp the mysteries of faith and the meaning of Your Word. Help me to penetrate the truths You have revealed and to live by them. Amen."
+},
+{
+"id": "cpl-0238",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per il dono dell’intelletto",
+"back": "Holy Spirit, gift of Understanding, open the eyes of my heart to grasp the mysteries of faith and the meaning of Your Word. Help me to penetrate the truths You have revealed and to live by them. Amen."
+},
+{
+"id": "cpl-0239",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por la claridad de mente",
+"back": "Lord, give me understanding, and I will search your law; and I will keep it with my whole heart. Open my eyes: and I will consider the wondrous things of your law. Amen."
+},
+{
+"id": "cpl-0239",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour la clarté d’esprit",
+"back": "Lord, give me understanding, and I will search your law; and I will keep it with my whole heart. Open my eyes: and I will consider the wondrous things of your law. Amen."
+},
+{
+"id": "cpl-0239",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pela clareza de mente",
+"back": "Lord, give me understanding, and I will search your law; and I will keep it with my whole heart. Open my eyes: and I will consider the wondrous things of your law. Amen."
+},
+{
+"id": "cpl-0239",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per la chiarezza della mente",
+"back": "Lord, give me understanding, and I will search your law; and I will keep it with my whole heart. Open my eyes: and I will consider the wondrous things of your law. Amen."
+},
+{
+"id": "cpl-0240",
+"lang": "es",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oración por una comprensión más profunda",
+"back": "Come, Holy Spirit, and grant me a penetrating understanding of the truths I study and the situations I face. Dispel confusion, light up what is obscure, and lead me into all truth. Amen."
+},
+{
+"id": "cpl-0240",
+"lang": "fr",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Prière pour une compréhension plus profonde",
+"back": "Come, Holy Spirit, and grant me a penetrating understanding of the truths I study and the situations I face. Dispel confusion, light up what is obscure, and lead me into all truth. Amen."
+},
+{
+"id": "cpl-0240",
+"lang": "pt",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oração por uma compreensão mais profunda",
+"back": "Come, Holy Spirit, and grant me a penetrating understanding of the truths I study and the situations I face. Dispel confusion, light up what is obscure, and lead me into all truth. Amen."
+},
+{
+"id": "cpl-0240",
+"lang": "it",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Preghiera per una comprensione più profonda",
+"back": "Come, Holy Spirit, and grant me a penetrating understanding of the truths I study and the situations I face. Dispel confusion, light up what is obscure, and lead me into all truth. Amen."
+},
+{
 "id": "cpl-0135",
 "lang": "es",
 "ok": true,

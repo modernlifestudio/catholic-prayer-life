@@ -7,7 +7,7 @@ Written Wed 25 Nov 2026, Europe/London (GMT), on branch release/1.2. Tom’s dec
 **Caveats (please read):**
 - Fresh translations were made by us from the Latin (or Polish, Spanish, Umbrian) original as I know it; I did not check each Latin text against a printed edition today. A Latin-literate reviewer should compare them with the Missale Romanum (2002/1962), Liturgia Horarum and Rituale Romanum before the book goes to print.
 - Short liturgical formulas translate almost the same way whoever translates them; resemblance to the ICEL wording in a few phrases is unavoidable and is not copying.
-- Where the printed prayer was written in English by a publisher and has no Latin original (several Book of Blessings prayers, Catholic Charities, Pope Francis, Pope Leo XIV, the bishops’ conference prayer, the Faustina Diary 950 prayer), I could not translate an original, so the replacement is a different traditional prayer or Scripture passage for the same need. Each note says so, and the titles were changed where the old title no longer fits.
+- Where the printed prayer was written in English by a publisher and has no Latin original (several Book of Blessings prayers, Catholic Charities, Pope Francis, Pope Leo XIV, the bishops’ conference prayer, the Faustina Diary 950 prayer, Thomas Merton), I could not translate an original, so the replacement is a different traditional prayer or Scripture passage for the same need. Each note says so, and the titles were changed where the old title no longer fits.
 - Douay-Rheims quotations in the Scripture section were checked word for word against the 1899 American edition (eBible.org engDRA, public domain); entries found in the second pass (part C) were taken directly from that text, and gaps inside a verse are marked with “…”.
 - Other traditional public-domain wording (the pre-1970 Creed, the traditional Act of Contrition, old missal prayers) is quoted from memory of the standard texts and should be proofread against a printed copy.
 - Not legal advice.
@@ -501,7 +501,21 @@ Graciously hear our prayers, O Lord, we beseech You, that as our faith in Your S
 ```
 
 
-## Other publishers (Marian Fathers, ICS, Vatican/LEV, Catholic Charities USA, bishops’ conference) (11)
+## Other publishers (Marian Fathers, ICS, Vatican/LEV, Catholic Charities USA, bishops’ conference, Thomas Merton) (12)
+
+### cpl-0191 · printed p. 169 (PDF p. 179) · GUIDANCE AND WISDOM PRAYERS › Prayer for Discernment
+
+- **Printed title:** Prayer of Thomas Merton for Discernment
+- **New title:** Prayer for Discernment from the Psalms
+- **Printed text was:** Thomas Merton, Thoughts in Solitude © 1958 Abbey of Our Lady of Gethsemani (copyrighted English original; found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Psalms 24:4–5, 142:8, 142:10 and 22:4, Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+Shew, O Lord, thy ways to me, and teach me thy paths. Direct me in thy truth, and teach me; for thou art God my Saviour; and on thee have I waited all the day long. Make the way known to me, wherein I should walk: for I have lifted up my soul to thee. Teach me to do thy will, for thou art my God. Thy good spirit shall lead me into the right land. For though I should walk in the midst of the shadow of death, I will fear no evils, for thou art with me. Amen.
+```
+
+**New note (“About this prayer”):** The book prints a well-known prayer by Thomas Merton here; it is still under copyright and has no older original to translate. The app gives instead the Psalms’ own prayer for guidance on an uncertain road, in the public-domain Douay-Rheims version: “Shew, O Lord, thy ways to me”, and the trust that God is with us even in the shadow of death.
 
 ### cpl-0258 · printed p. 202 (PDF p. 212) · FORGIVENESS AND MERCY PRAYERS › Prayer to Forgive Yourself
 
@@ -638,7 +652,7 @@ All ye works of the Lord, bless the Lord: praise and exalt him above all for eve
 **New note (“About this prayer”):** Verses from the Canticle of the Three Young Men (Daniel 3), which the Church prays at Morning Prayer on Sundays and feasts. Every creature is called to bless its Creator. The book prints a 2025 prayer of Pope Leo XIV here; its text belongs to the Vatican publisher, so the app gives these public-domain verses instead.
 
 
-## Modern copyrighted Bible translations (83)
+## Modern copyrighted Bible translations (84)
 
 ### cpl-0101 · printed p. 114 (PDF p. 124) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer for Emotional Healing
 
@@ -750,6 +764,17 @@ Set a watch, O Lord, before my mouth: and a door round about my lips. Help me to
 
 ```text
 O Lord, thou wilt open my lips: and my mouth shall declare thy praise. (Psalm 50:17) Set a watch, O Lord, before my mouth: and a door round about my lips. (Psalm 140:3) Amen.
+```
+
+### cpl-0239 · printed p. 192 (PDF p. 202) · GUIDANCE AND WISDOM PRAYERS › Prayer for Understanding
+
+- **Printed title:** Prayer for Clarity of Mind
+- **Printed text was:** RSV © NCC (Psalm 119:34, 18; the audit had listed it as short Scripture lines) (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Psalm 118:34 and 118:18 (Vulgate numbering), with “Lord,” added, Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Lord, give me understanding, and I will search thy law; and I will keep it with my whole heart. Open thou my eyes: and I will consider the wondrous things of thy law. Amen.
 ```
 
 ### cpl-0241 · printed p. 194 (PDF p. 204) · FORGIVENESS AND MERCY PRAYERS › FORGIVENESS AND MERCY PRAYERS
