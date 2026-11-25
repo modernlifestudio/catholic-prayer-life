@@ -209,6 +209,66 @@
 "src": "M",
 "title": "Oración tradicional en un aniversario de muerte",
 "text": "Dale, Señor, a N. el descanso eterno, y brille para él/ella la luz perpetua. Descanse en paz. Amén. Que su alma y las almas de todos los fieles difuntos, por la misericordia de Dios, descansen en paz. Amén."
+},
+"cpl-0698": {
+"src": "M",
+"title": "Oración de san Efrén el Sirio (oración de Cuaresma)",
+"text": "Señor y Dueño de mi vida, aparta de mí el espíritu de pereza, desaliento, ambición de poder y palabrería. Concede más bien a tu siervo el espíritu de castidad, humildad, paciencia y amor. Sí, Señor y Rey, concédeme ver mis propias faltas y no juzgar a mi hermano, porque tú eres bendito por los siglos de los siglos. Amén."
+},
+"cpl-0699": {
+"src": "M",
+"title": "Breve jaculatoria de Cuaresma",
+"text": "Jesús, me arrepiento; conviérteme cada vez más. Amén."
+},
+"cpl-0700": {
+"src": "M",
+"title": "Oración para la Semana Santa",
+"text": "Señor Jesucristo, entraste en Jerusalén entre gritos de\n«Hosanna» y saliste de ella cargando la Cruz. Al acompañarte en esta Semana Santa, concédenos la gracia de permanecer contigo en tu Pasión, para que también compartamos la alegría de tu Resurrección. Amén."
+},
+"cpl-0701": {
+"src": "M",
+"title": "Oración para acompañar a Jesús en su Pasión",
+"text": "Jesús, no te dejaré solo en tu sufrimiento. Uno mis pequeñas pruebas a las tuyas y pido la fuerza para velar y orar contigo. Amén."
+},
+"cpl-0702": {
+"src": "M",
+"title": "Breve jaculatoria basada en Filipenses 2:8",
+"text": "Cristo se humilló a sí mismo, haciéndose obediente hasta la muerte, y muerte de cruz. Señor, que te siga en humilde obediencia en esta Semana Santa."
+},
+"cpl-0704": {
+"src": "M",
+"title": "Oración con los ramos",
+"text": "Señor Jesús, como la multitud te recibió con ramos y hosannas, también yo te acojo como mi Rey. Ayúdame a seguirte no solo en los momentos de alegría, sino también por el camino de la Cruz. Amén."
+},
+"cpl-0705": {
+"src": "M",
+"title": "Breve jaculatoria del Domingo de Ramos",
+"text": "¡Hosanna al Hijo de David! Bendito el que viene en nombre del Señor. Amén."
+},
+"cpl-0707": {
+"src": "M",
+"title": "Oración ante el Santísimo Sacramento el Jueves Santo",
+"text": "Señor Jesús, en esta noche nos diste el don de ti mismo en la Eucaristía. Mientras velo contigo, aumenta mi amor por este sacramento y por el sacerdocio que lo hace posible. Amén."
+},
+"cpl-0708": {
+"src": "M",
+"title": "Breve jaculatoria del Jueves Santo",
+"text": "Jesús, Señor mío y Dios mío, presente en el Santísimo\nSacramento, te adoro. Amén."
+},
+"cpl-0710": {
+"src": "M",
+"title": "Oración al pie de la Cruz",
+"text": "Mírame, oh bueno y dulcísimo Jesús, postrado de rodillas en tu presencia; y con el más ferviente deseo de mi alma te pido y suplico que imprimas en mi corazón vivos sentimientos de fe, esperanza y caridad, verdadero arrepentimiento de mis pecados y firme propósito de enmienda. Amén."
+},
+"cpl-0711": {
+"src": "M",
+"title": "Breve jaculatoria del Viernes Santo",
+"text": "Te adoramos, oh Cristo, y te bendecimos, porque por\ntu santa Cruz redimiste al mundo. Amén."
+},
+"cpl-0713": {
+"src": "M",
+"title": "Oración de espera en el Sábado Santo",
+"text": "Señor Jesús, como tú reposaste en el sepulcro, enséñame a esperar en silencio y confianza. Que este día de quietud prepare mi corazón para la alegría de tu Resurrección. Amén."
 }
 },
 "fr": {
@@ -421,6 +481,66 @@
 "src": "M",
 "title": "Prière pour l’anniversaire d’un défunt",
 "text": "Ô Dieu de toute consolation, en cet anniversaire de la mort de N., nous nous souvenons avec amour et gratitude du don de sa vie parmi nous. Tu nous l’as donné/donnée comme parent et ami/amie ; tu le/la tiens maintenant dans ton étreinte éternelle. Regarde son âme avec miséricorde. S’il/si elle attend encore la pleine vision de ta face, purifie-le/purifie-la de toute trace de péché par le Sang sauveur de ton Fils. Accueille-le/accueille-la bientôt dans la joie du ciel… Console tous ceux qui pleurent encore son absence, et remplis nos cœurs d’espérance en la résurrection promise à tous ceux qui croient. Amen."
+},
+"cpl-0698": {
+"src": "M",
+"title": "Prière de saint Éphrem le Syrien (prière de Carême)",
+"text": "Seigneur et Maître de ma vie, éloigne de moi l’esprit de paresse, de découragement, de domination et de vaines paroles. Accorde plutôt à ton serviteur l’esprit de chasteté, d’humilité, de patience et d’amour. Oui, Seigneur et Roi, donne-moi de voir mes propres fautes et de ne pas juger mon frère, car tu es béni pour les siècles des siècles. Amen."
+},
+"cpl-0699": {
+"src": "M",
+"title": "Courte invocation de Carême",
+"text": "Jésus, je me repens ; convertis-moi toujours davantage. Amen."
+},
+"cpl-0700": {
+"src": "M",
+"title": "Prière pour la Semaine sainte",
+"text": "Seigneur Jésus-Christ, tu es entré dans Jérusalem sous les cris de\n« Hosanna » et tu en es sorti en portant la Croix. Alors que nous t’accompagnons en cette Semaine sainte, accorde-nous la grâce de rester avec toi dans ta Passion, afin de partager aussi la joie de ta Résurrection. Amen."
+},
+"cpl-0701": {
+"src": "M",
+"title": "Prière pour accompagner Jésus dans sa Passion",
+"text": "Jésus, je ne te laisserai pas seul dans ta souffrance. J’unis mes petites épreuves aux tiennes et je demande la force de veiller et de prier avec toi. Amen."
+},
+"cpl-0702": {
+"src": "M",
+"title": "Courte invocation d’après Philippiens 2, 8",
+"text": "Le Christ s’est abaissé, devenant obéissant jusqu’à la mort, et la mort de la croix. Seigneur, que je te suive dans une humble obéissance en cette Semaine sainte."
+},
+"cpl-0704": {
+"src": "M",
+"title": "Prière avec les rameaux",
+"text": "Seigneur Jésus, comme la foule t’a accueilli avec des rameaux et des hosannas, moi aussi je t’accueille comme mon Roi. Aide-moi à te suivre non seulement dans les moments de joie, mais aussi sur le chemin de la Croix. Amen."
+},
+"cpl-0705": {
+"src": "M",
+"title": "Courte invocation du dimanche des Rameaux",
+"text": "Hosanna au Fils de David ! Béni soit celui qui vient au nom du Seigneur. Amen."
+},
+"cpl-0707": {
+"src": "M",
+"title": "Prière devant le Saint-Sacrement le Jeudi saint",
+"text": "Seigneur Jésus, en cette nuit tu nous as fait le don de toi-même dans l’Eucharistie. Tandis que je veille avec toi, approfondis mon amour pour ce sacrement et pour le sacerdoce qui le rend possible. Amen."
+},
+"cpl-0708": {
+"src": "M",
+"title": "Courte invocation du Jeudi saint",
+"text": "Jésus, mon Seigneur et mon Dieu, présent dans le Saint-\nSacrement, je t’adore. Amen."
+},
+"cpl-0710": {
+"src": "M",
+"title": "Prière au pied de la Croix",
+"text": "Me voici, ô bon et très doux Jésus, prosterné à genoux en ta présence ; et, avec le plus ardent désir de mon âme, je te prie et te supplie d’imprimer dans mon cœur de vifs sentiments de foi, d’espérance et de charité, un vrai repentir de mes péchés et une ferme volonté de m’en corriger. Amen."
+},
+"cpl-0711": {
+"src": "M",
+"title": "Courte invocation du Vendredi saint",
+"text": "Nous t’adorons, ô Christ, et nous te bénissons, parce que par\nta sainte Croix tu as racheté le monde. Amen."
+},
+"cpl-0713": {
+"src": "M",
+"title": "Prière d’attente le Samedi saint",
+"text": "Seigneur Jésus, toi qui as reposé dans le tombeau, apprends-moi à attendre dans le silence et la confiance. Que ce jour de calme prépare mon cœur à la joie de ta Résurrection. Amen."
 }
 },
 "pt": {
@@ -633,6 +753,66 @@
 "src": "M",
 "title": "Breve jaculatória de Ano Novo",
 "text": "Jesus, sê o Senhor deste novo ano. Amém."
+},
+"cpl-0698": {
+"src": "M",
+"title": "Oração de Santo Efrém, o Sírio (oração da Quaresma)",
+"text": "Senhor e Mestre da minha vida, afasta de mim o espírito de preguiça, desânimo, ambição de poder e palavras vãs. Concede antes ao Teu servo o espírito de castidade, humildade, paciência e amor. Sim, Senhor e Rei, concede-me ver as minhas próprias transgressões e não julgar o meu irmão, pois Tu és bendito pelos séculos dos séculos. Amém."
+},
+"cpl-0699": {
+"src": "M",
+"title": "Breve jaculatória da Quaresma",
+"text": "Jesus, eu me arrependo; converte-me cada vez mais. Amém."
+},
+"cpl-0700": {
+"src": "M",
+"title": "Oração para a Semana Santa",
+"text": "Senhor Jesus Cristo, entraste em Jerusalém entre gritos de\n“Hosana” e dela saíste carregando a Cruz. Ao acompanhar-Te nesta Semana Santa, concede-nos a graça de permanecer contigo na Tua Paixão, para que também participemos da alegria da Tua Ressurreição. Amém."
+},
+"cpl-0701": {
+"src": "M",
+"title": "Oração para acompanhar Jesus na Paixão",
+"text": "Jesus, não Te deixarei sozinho no Teu sofrimento. Uno as minhas pequenas provações às Tuas e peço a força para vigiar e rezar contigo. Amém."
+},
+"cpl-0702": {
+"src": "M",
+"title": "Breve jaculatória baseada em Filipenses 2,8",
+"text": "Cristo humilhou-se a si mesmo, fazendo-se obediente até à morte, e morte de cruz. Senhor, que eu Te siga em humilde obediência nesta Semana Santa."
+},
+"cpl-0704": {
+"src": "M",
+"title": "Oração com os ramos",
+"text": "Senhor Jesus, assim como a multidão Te saudou com ramos e hosanas, também eu Te acolho como meu Rei. Ajuda-me a seguir-Te não só nos momentos de alegria, mas também no caminho da Cruz. Amém."
+},
+"cpl-0705": {
+"src": "M",
+"title": "Breve jaculatória do Domingo de Ramos",
+"text": "Hosana ao Filho de David! Bendito o que vem em nome do Senhor. Amém."
+},
+"cpl-0707": {
+"src": "M",
+"title": "Oração diante do Santíssimo Sacramento na Quinta-feira Santa",
+"text": "Senhor Jesus, nesta noite deste-nos o dom de Ti mesmo na Eucaristia. Enquanto vigio contigo, aprofunda o meu amor por este sacramento e pelo sacerdócio que o torna possível. Amém."
+},
+"cpl-0708": {
+"src": "M",
+"title": "Breve jaculatória da Quinta-feira Santa",
+"text": "Jesus, meu Senhor e meu Deus, presente no Santíssimo\nSacramento, eu Te adoro. Amém."
+},
+"cpl-0710": {
+"src": "M",
+"title": "Oração aos pés da Cruz",
+"text": "Eis-me aqui, ó bom e dulcíssimo Jesus, de joelhos na Vossa presença; e com o mais ardente desejo da minha alma Vos peço e suplico que imprimais no meu coração vivos sentimentos de fé, esperança e caridade, verdadeiro arrependimento dos meus pecados e firme propósito de emenda. Amém."
+},
+"cpl-0711": {
+"src": "M",
+"title": "Breve jaculatória da Sexta-feira Santa",
+"text": "Nós Vos adoramos, ó Cristo, e Vos bendizemos, porque pela\nVossa santa Cruz remistes o mundo. Amém."
+},
+"cpl-0713": {
+"src": "M",
+"title": "Oração de espera no Sábado Santo",
+"text": "Senhor Jesus, assim como repousaste no sepulcro, ensina-me a esperar em silêncio e confiança. Que este dia de quietude prepare o meu coração para a alegria da Tua Ressurreição. Amém."
 }
 },
 "it": {
@@ -845,6 +1025,66 @@
 "src": "M",
 "title": "Breve giaculatoria per il nuovo anno",
 "text": "Gesù, sii il Signore di questo nuovo anno. Amen."
+},
+"cpl-0698": {
+"src": "M",
+"title": "Preghiera di sant’Efrem il Siro (preghiera di Quaresima)",
+"text": "Signore e Sovrano della mia vita, allontana da me lo spirito di pigrizia, di scoraggiamento, di bramosia di potere e di vane parole. Concedi invece al tuo servo lo spirito di castità, di umiltà, di pazienza e di amore. Sì, Signore e Re, concedimi di vedere le mie colpe e di non giudicare mio fratello, poiché tu sei benedetto nei secoli dei secoli. Amen."
+},
+"cpl-0699": {
+"src": "M",
+"title": "Breve giaculatoria di Quaresima",
+"text": "Gesù, mi pento; convertimi sempre di più. Amen."
+},
+"cpl-0700": {
+"src": "M",
+"title": "Preghiera per la Settimana Santa",
+"text": "Signore Gesù Cristo, sei entrato in Gerusalemme tra le grida di\n«Osanna» e ne sei uscito portando la Croce. Mentre ti accompagniamo in questa Settimana Santa, donaci la grazia di restare con te nella tua Passione, perché possiamo condividere anche la gioia della tua Risurrezione. Amen."
+},
+"cpl-0701": {
+"src": "M",
+"title": "Preghiera per accompagnare Gesù nella Passione",
+"text": "Gesù, non ti lascerò solo nella tua sofferenza. Unisco le mie piccole prove alle tue e chiedo la forza di vegliare e pregare con te. Amen."
+},
+"cpl-0702": {
+"src": "M",
+"title": "Breve giaculatoria da Filippesi 2,8",
+"text": "Cristo umiliò se stesso, facendosi obbediente fino alla morte, e alla morte di croce. Signore, che io ti segua in umile obbedienza in questa Settimana Santa."
+},
+"cpl-0704": {
+"src": "M",
+"title": "Preghiera con le palme",
+"text": "Signore Gesù, come la folla ti accolse con palme e osanna, anch’io ti accolgo come mio Re. Aiutami a seguirti non solo nei momenti di gioia, ma anche lungo la via della Croce. Amen."
+},
+"cpl-0705": {
+"src": "M",
+"title": "Breve giaculatoria della Domenica delle Palme",
+"text": "Osanna al Figlio di Davide! Benedetto colui che viene nel nome del Signore. Amen."
+},
+"cpl-0707": {
+"src": "M",
+"title": "Preghiera davanti al Santissimo Sacramento il Giovedì Santo",
+"text": "Signore Gesù, in questa notte ci hai fatto dono di te stesso nell’Eucaristia. Mentre veglio con te, accresci il mio amore per questo sacramento e per il sacerdozio che lo rende possibile. Amen."
+},
+"cpl-0708": {
+"src": "M",
+"title": "Breve giaculatoria del Giovedì Santo",
+"text": "Gesù, mio Signore e mio Dio, presente nel Santissimo\nSacramento, ti adoro. Amen."
+},
+"cpl-0711": {
+"src": "M",
+"title": "Breve giaculatoria del Venerdì Santo",
+"text": "Ti adoriamo, o Cristo, e ti benediciamo, perché con\nla tua santa Croce hai redento il mondo. Amen."
+},
+"cpl-0713": {
+"src": "M",
+"title": "Preghiera dell’attesa il Sabato Santo",
+"text": "Signore Gesù, come tu hai riposato nel sepolcro, insegnami ad attendere nel silenzio e nella fiducia. Questo giorno di quiete prepari il mio cuore alla gioia della tua Risurrezione. Amen."
+},
+"cpl-0710": {
+"src": "M",
+"title": "Preghiera ai piedi della Croce",
+"text": "Eccomi, o buono e dolcissimo Gesù, prostrato in ginocchio alla tua presenza; e con il più fervido desiderio dell’anima mia ti prego e ti supplico di imprimere nel mio cuore vivi sentimenti di fede, speranza e carità, vero pentimento dei miei peccati e fermo proposito di emendarmi. Amen."
 }
 }
 }
