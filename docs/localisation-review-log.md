@@ -125,7 +125,7 @@ Any prayer that failed stays in English and keeps the existing "shown in English
 Standard prayers use the traditional public-domain vernacular wording where one exists (Eternal Rest, We adore you O Christ, the Jesus, Mary and Joseph invocations).
 Never translated: the Nicene Creed (cpl-0015), every Act of Contrition, Latin items, and every text the copyright audit marks as ICEL, third-party or a modern Bible version (/workspace/aso/copyright-audit/do_not_translate.json, which includes cpl-0181).
 
-Passed: 1488 (prayer × language). Failed and kept in English: 40.
+Passed: 1680 (prayer × language). Failed and kept in English: 40.
 
 | Language | Prayer | Title shown | Source | Machine | Reviewed |
 |---|---|---|---|---|---|
@@ -382,6 +382,54 @@ Passed: 1488 (prayer × language). Failed and kept in English: 40.
 | Spanish (es) | cpl-0445 Prayer based on Sirach 6:14–16 | Oración basada en Sirácida 6:14–16 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0446 Prayer based on John 15:13–15 | Oración basada en Juan 15:13–15 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0447 3. Prayer for Friends | 3. Oración por los amigos | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0448 Prayer to St. Joseph for Employment | Oración a san José para encontrar trabajo | machine translation of the book's English (back-translation recall 0.97) | machine | no |
+| Spanish (es) | cpl-0449 Prayer to St. Cajetan for Employment | Oración a san Cayetano para encontrar trabajo | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Spanish (es) | cpl-0450 Prayer based on Psalm 90:17 | Oración basada en el Salmo 90:17 | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| Spanish (es) | cpl-0451 Prayer to St. Joseph in Time of Unemployment | Oración a san José en tiempo de desempleo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0452 Prayer of Trust in Divine Providence | Oración de confianza en la divina Providencia | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Spanish (es) | cpl-0453 Prayer based on Philippians 4:19 | Oración basada en Filipenses 4:19 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0454 Prayer to St. Joseph before Work (Pope St. Pius X) | Oración a san José antes del trabajo (san Pío X) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0455 2. Prayer before Work | 2. Oración antes del trabajo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0456 Prayer based on Colossians 3:23 | Oración basada en Colosenses 3:23 | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| Spanish (es) | cpl-0457 Thanksgiving after Work | Acción de gracias después del trabajo | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Spanish (es) | cpl-0458 Prayer to St. Joseph after Work | Oración a san José después del trabajo | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Spanish (es) | cpl-0459 Prayer based on Psalm 128 | Oración basada en el Salmo 128 | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Spanish (es) | cpl-0460 Prayer for Those Engaged in Business | Oración por los que se dedican a los negocios | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0461 Prayer to St. Homobonus | Oración a san Homobono | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0462 Prayer based on Proverbs 16:11 | Oración basada en Proverbios 16:11 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0463 Prayer for Success according to God’s Will | Oración por el éxito según la voluntad de Dios | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0464 Prayer Based on 1 Corinthians 10:31 | Oración basada en 1 Corintios 10:31 | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| Spanish (es) | cpl-0465 Prayer based on Psalm 90:17 | Oración basada en el Salmo 90:17 | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Spanish (es) | cpl-0466 Prayer for the Right Use of Money | Oración por el buen uso del dinero | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0467 Prayer Based on 1 Timothy 6:17–19 | Oración basada en 1 Timoteo 6:17–19 | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Spanish (es) | cpl-0468 Prayer based on Proverbs 3:9–10 | Oración basada en Proverbios 3:9–10 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0469 Prayer in Time of Debt | Oración en tiempo de deudas | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0470 Prayer to St. Joseph in Financial Difficulty | Oración a san José en dificultades económicas | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0471 Prayer based on Romans 13:8 | Oración basada en Romanos 13:8 | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Spanish (es) | cpl-0472 Prayer for Generosity (St. Ignatius of Loyola) | Oración por la generosidad (san Ignacio de Loyola) | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Spanish (es) | cpl-0473 Prayer of St. Ignatius (Suscipe) | Oración de san Ignacio (Tomad, Señor) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0474 Prayer based on 2 Corinthians 9:7 | Oración basada en 2 Corintios 9:7 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0475 Prayer Based on the Parable of the Talents | Oración basada en la parábola de los talentos | machine translation of the book's English (back-translation recall 0.97) | machine | no |
+| Spanish (es) | cpl-0476 Prayer for the Sanctification of Work | Oración por la santificación del trabajo | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Spanish (es) | cpl-0477 Prayer Based on Ecclesiastes 3:13 | Oración basada en Eclesiastés 3:13 | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| Spanish (es) | cpl-0478 Prayer for Those Who Employ Others | Oración por los que dan trabajo | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Spanish (es) | cpl-0479 Prayer invoking St. Joseph | Oración invocando a san José | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Spanish (es) | cpl-0480 Prayer based on James 5:4 | Oración basada en Santiago 5:4 | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Spanish (es) | cpl-0481 Prayer for Workers | Oración por los trabajadores | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Spanish (es) | cpl-0482 Prayer to St. Joseph the Worker | Oración a san José Obrero | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0483 Prayer based on Ephesians 6:7 | Oración basada en Efesios 6:7 | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| Spanish (es) | cpl-0484 Prayer to St. Isidore the Farmer | Oración a san Isidro Labrador | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0485 Prayer for the Fruits of the Earth | Oración por los frutos de la tierra | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| Spanish (es) | cpl-0486 Prayer based on Psalm 104 | Oración basada en el Salmo 104 | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| Spanish (es) | cpl-0487 1. Prayer for Teachers | 1. Oración por los maestros | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0488 Prayer invoking St. John Baptist de La Salle | Oración invocando a san Juan Bautista de La Salle | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0489 Prayer based on James 3:1 | Oración basada en Santiago 3:1 | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Spanish (es) | cpl-0490 Prayer for Those Who Care for the Sick | Oración por los que cuidan a los enfermos | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0491 Prayer to St. Damien of Molokai for Healthcare Workers | Oración a san Damián de Molokai por los trabajadores sanitarios | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0492 Prayer based on Matthew 25:36 | Oración basada en Mateo 25:36 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0493 Prayer for Those Who Protect and Rescue | Oración por los que protegen y rescatan | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0494 Prayer invoking St. Michael the Archangel | Oración invocando a san Miguel Arcángel | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0495 Prayer based on John 15:13 | Oración basada en Juan 15:13 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0516 Prayer before Mass (traditional) | Oración antes de la Misa (tradicional) | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | Spanish (es) | cpl-0527 Act of Humility | Acto de humildad | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0543 Collect for a Deceased Bishop (Roman Missal) | Colecta por un obispo difunto (Misal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
@@ -754,6 +802,54 @@ Passed: 1488 (prayer × language). Failed and kept in English: 40.
 | French (fr) | cpl-0445 Prayer based on Sirach 6:14–16 | Prière d’après Siracide 6:14–16 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0446 Prayer based on John 15:13–15 | Prière d’après Jean 15:13–15 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0447 3. Prayer for Friends | 3. Prière pour ses amis | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0448 Prayer to St. Joseph for Employment | Prière à saint Joseph pour trouver un emploi | machine translation of the book's English (back-translation recall 0.97) | machine | no |
+| French (fr) | cpl-0449 Prayer to St. Cajetan for Employment | Prière à saint Gaëtan pour trouver un emploi | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| French (fr) | cpl-0450 Prayer based on Psalm 90:17 | Prière d’après le Psaume 90:17 | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| French (fr) | cpl-0451 Prayer to St. Joseph in Time of Unemployment | Prière à saint Joseph en temps de chômage | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0452 Prayer of Trust in Divine Providence | Prière de confiance en la divine Providence | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| French (fr) | cpl-0453 Prayer based on Philippians 4:19 | Prière d’après Philippiens 4:19 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0454 Prayer to St. Joseph before Work (Pope St. Pius X) | Prière à saint Joseph avant le travail (saint Pie X) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0455 2. Prayer before Work | 2. Prière avant le travail | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0456 Prayer based on Colossians 3:23 | Prière d’après Colossiens 3:23 | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| French (fr) | cpl-0457 Thanksgiving after Work | Action de grâce après le travail | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| French (fr) | cpl-0458 Prayer to St. Joseph after Work | Prière à saint Joseph après le travail | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| French (fr) | cpl-0459 Prayer based on Psalm 128 | Prière d’après le Psaume 128 | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| French (fr) | cpl-0460 Prayer for Those Engaged in Business | Prière pour ceux qui travaillent dans les affaires | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0461 Prayer to St. Homobonus | Prière à saint Homobon | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0462 Prayer based on Proverbs 16:11 | Prière d’après Proverbes 16:11 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0463 Prayer for Success according to God’s Will | Prière pour la réussite selon la volonté de Dieu | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0464 Prayer Based on 1 Corinthians 10:31 | Prière d’après 1 Corinthiens 10:31 | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| French (fr) | cpl-0465 Prayer based on Psalm 90:17 | Prière d’après le Psaume 90:17 | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| French (fr) | cpl-0466 Prayer for the Right Use of Money | Prière pour le bon usage de l’argent | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0467 Prayer Based on 1 Timothy 6:17–19 | Prière d’après 1 Timothée 6:17–19 | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| French (fr) | cpl-0468 Prayer based on Proverbs 3:9–10 | Prière d’après Proverbes 3:9–10 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0469 Prayer in Time of Debt | Prière en temps de dettes | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0470 Prayer to St. Joseph in Financial Difficulty | Prière à saint Joseph dans les difficultés financières | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0471 Prayer based on Romans 13:8 | Prière d’après Romains 13:8 | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| French (fr) | cpl-0472 Prayer for Generosity (St. Ignatius of Loyola) | Prière pour la générosité (saint Ignace de Loyola) | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| French (fr) | cpl-0473 Prayer of St. Ignatius (Suscipe) | Prière de saint Ignace (Suscipe) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0474 Prayer based on 2 Corinthians 9:7 | Prière d’après 2 Corinthiens 9:7 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0475 Prayer Based on the Parable of the Talents | Prière d’après la parabole des talents | machine translation of the book's English (back-translation recall 0.97) | machine | no |
+| French (fr) | cpl-0476 Prayer for the Sanctification of Work | Prière pour la sanctification du travail | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| French (fr) | cpl-0477 Prayer Based on Ecclesiastes 3:13 | Prière d’après l’Ecclésiaste 3:13 | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| French (fr) | cpl-0478 Prayer for Those Who Employ Others | Prière pour les employeurs | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| French (fr) | cpl-0479 Prayer invoking St. Joseph | Prière à saint Joseph | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| French (fr) | cpl-0480 Prayer based on James 5:4 | Prière d’après Jacques 5:4 | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| French (fr) | cpl-0481 Prayer for Workers | Prière pour les travailleurs | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| French (fr) | cpl-0482 Prayer to St. Joseph the Worker | Prière à saint Joseph artisan | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0483 Prayer based on Ephesians 6:7 | Prière d’après Éphésiens 6:7 | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| French (fr) | cpl-0484 Prayer to St. Isidore the Farmer | Prière à saint Isidore le laboureur | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0485 Prayer for the Fruits of the Earth | Prière pour les fruits de la terre | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| French (fr) | cpl-0486 Prayer based on Psalm 104 | Prière d’après le Psaume 104 | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| French (fr) | cpl-0487 1. Prayer for Teachers | 1. Prière pour les enseignants | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0488 Prayer invoking St. John Baptist de La Salle | Prière à saint Jean-Baptiste de La Salle | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0489 Prayer based on James 3:1 | Prière d’après Jacques 3:1 | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| French (fr) | cpl-0490 Prayer for Those Who Care for the Sick | Prière pour ceux qui soignent les malades | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0491 Prayer to St. Damien of Molokai for Healthcare Workers | Prière à saint Damien de Molokai pour les soignants | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0492 Prayer based on Matthew 25:36 | Prière d’après Matthieu 25:36 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0493 Prayer for Those Who Protect and Rescue | Prière pour ceux qui protègent et secourent | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0494 Prayer invoking St. Michael the Archangel | Prière à saint Michel Archange | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0495 Prayer based on John 15:13 | Prière d’après Jean 15:13 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0516 Prayer before Mass (traditional) | Prière avant la messe (traditionnelle) | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | French (fr) | cpl-0527 Act of Humility | Acte d’humilité | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0543 Collect for a Deceased Bishop (Roman Missal) | Collecte pour un évêque défunt (Missel romain) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
@@ -1126,6 +1222,54 @@ Passed: 1488 (prayer × language). Failed and kept in English: 40.
 | Portuguese (pt) | cpl-0445 Prayer based on Sirach 6:14–16 | Oração baseada em Ben Sira 6:14–16 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0446 Prayer based on John 15:13–15 | Oração baseada em João 15:13–15 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0447 3. Prayer for Friends | 3. Oração pelos amigos | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0448 Prayer to St. Joseph for Employment | Oração a São José para encontrar trabalho | machine translation of the book's English (back-translation recall 0.97) | machine | no |
+| Portuguese (pt) | cpl-0449 Prayer to St. Cajetan for Employment | Oração a São Caetano para encontrar trabalho | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Portuguese (pt) | cpl-0450 Prayer based on Psalm 90:17 | Oração baseada no Salmo 90:17 | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| Portuguese (pt) | cpl-0451 Prayer to St. Joseph in Time of Unemployment | Oração a São José em tempo de desemprego | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0452 Prayer of Trust in Divine Providence | Oração de confiança na divina Providência | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Portuguese (pt) | cpl-0453 Prayer based on Philippians 4:19 | Oração baseada em Filipenses 4:19 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0454 Prayer to St. Joseph before Work (Pope St. Pius X) | Oração a São José antes do trabalho (São Pio X) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0455 2. Prayer before Work | 2. Oração antes do trabalho | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0456 Prayer based on Colossians 3:23 | Oração baseada em Colossenses 3:23 | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| Portuguese (pt) | cpl-0457 Thanksgiving after Work | Ação de graças depois do trabalho | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Portuguese (pt) | cpl-0458 Prayer to St. Joseph after Work | Oração a São José depois do trabalho | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Portuguese (pt) | cpl-0459 Prayer based on Psalm 128 | Oração baseada no Salmo 128 | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Portuguese (pt) | cpl-0460 Prayer for Those Engaged in Business | Oração pelos que se dedicam aos negócios | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0461 Prayer to St. Homobonus | Oração a Santo Homobono | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0462 Prayer based on Proverbs 16:11 | Oração baseada em Provérbios 16:11 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0463 Prayer for Success according to God’s Will | Oração pelo êxito segundo a vontade de Deus | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0464 Prayer Based on 1 Corinthians 10:31 | Oração baseada em 1 Coríntios 10:31 | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| Portuguese (pt) | cpl-0465 Prayer based on Psalm 90:17 | Oração baseada no Salmo 90:17 | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Portuguese (pt) | cpl-0466 Prayer for the Right Use of Money | Oração pelo bom uso do dinheiro | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0467 Prayer Based on 1 Timothy 6:17–19 | Oração baseada em 1 Timóteo 6:17–19 | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Portuguese (pt) | cpl-0468 Prayer based on Proverbs 3:9–10 | Oração baseada em Provérbios 3:9–10 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0469 Prayer in Time of Debt | Oração em tempo de dívidas | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0470 Prayer to St. Joseph in Financial Difficulty | Oração a São José nas dificuldades financeiras | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0471 Prayer based on Romans 13:8 | Oração baseada em Romanos 13:8 | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Portuguese (pt) | cpl-0472 Prayer for Generosity (St. Ignatius of Loyola) | Oração pela generosidade (Santo Inácio de Loyola) | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Portuguese (pt) | cpl-0473 Prayer of St. Ignatius (Suscipe) | Oração de Santo Inácio (Tomai, Senhor) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0474 Prayer based on 2 Corinthians 9:7 | Oração baseada em 2 Coríntios 9:7 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0475 Prayer Based on the Parable of the Talents | Oração baseada na parábola dos talentos | machine translation of the book's English (back-translation recall 0.97) | machine | no |
+| Portuguese (pt) | cpl-0476 Prayer for the Sanctification of Work | Oração pela santificação do trabalho | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Portuguese (pt) | cpl-0477 Prayer Based on Ecclesiastes 3:13 | Oração baseada em Eclesiastes 3:13 | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| Portuguese (pt) | cpl-0478 Prayer for Those Who Employ Others | Oração pelos empregadores | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Portuguese (pt) | cpl-0479 Prayer invoking St. Joseph | Oração invocando São José | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Portuguese (pt) | cpl-0480 Prayer based on James 5:4 | Oração baseada em Tiago 5:4 | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Portuguese (pt) | cpl-0481 Prayer for Workers | Oração pelos trabalhadores | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Portuguese (pt) | cpl-0482 Prayer to St. Joseph the Worker | Oração a São José Operário | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0483 Prayer based on Ephesians 6:7 | Oração baseada em Efésios 6:7 | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| Portuguese (pt) | cpl-0484 Prayer to St. Isidore the Farmer | Oração a Santo Isidro Lavrador | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0485 Prayer for the Fruits of the Earth | Oração pelos frutos da terra | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| Portuguese (pt) | cpl-0486 Prayer based on Psalm 104 | Oração baseada no Salmo 104 | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| Portuguese (pt) | cpl-0487 1. Prayer for Teachers | 1. Oração pelos professores | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0488 Prayer invoking St. John Baptist de La Salle | Oração invocando São João Batista de La Salle | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0489 Prayer based on James 3:1 | Oração baseada em Tiago 3:1 | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Portuguese (pt) | cpl-0490 Prayer for Those Who Care for the Sick | Oração pelos que cuidam dos doentes | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0491 Prayer to St. Damien of Molokai for Healthcare Workers | Oração a São Damião de Molokai pelos profissionais de saúde | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0492 Prayer based on Matthew 25:36 | Oração baseada em Mateus 25:36 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0493 Prayer for Those Who Protect and Rescue | Oração pelos que protegem e socorrem | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0494 Prayer invoking St. Michael the Archangel | Oração invocando São Miguel Arcanjo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0495 Prayer based on John 15:13 | Oração baseada em João 15:13 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0516 Prayer before Mass (traditional) | Oração antes da Missa (tradicional) | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | Portuguese (pt) | cpl-0527 Act of Humility | Ato de humildade | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0543 Collect for a Deceased Bishop (Roman Missal) | Coleta por um bispo defunto (Missal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
@@ -1498,6 +1642,54 @@ Passed: 1488 (prayer × language). Failed and kept in English: 40.
 | Italian (it) | cpl-0445 Prayer based on Sirach 6:14–16 | Preghiera dal Siracide 6:14–16 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0446 Prayer based on John 15:13–15 | Preghiera da Giovanni 15:13–15 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0447 3. Prayer for Friends | 3. Preghiera per gli amici | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0448 Prayer to St. Joseph for Employment | Preghiera a san Giuseppe per trovare lavoro | machine translation of the book's English (back-translation recall 0.97) | machine | no |
+| Italian (it) | cpl-0449 Prayer to St. Cajetan for Employment | Preghiera a san Gaetano per trovare lavoro | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Italian (it) | cpl-0450 Prayer based on Psalm 90:17 | Preghiera dal Salmo 90:17 | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| Italian (it) | cpl-0451 Prayer to St. Joseph in Time of Unemployment | Preghiera a san Giuseppe nella disoccupazione | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0452 Prayer of Trust in Divine Providence | Preghiera di fiducia nella divina Provvidenza | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Italian (it) | cpl-0453 Prayer based on Philippians 4:19 | Preghiera da Filippesi 4:19 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0454 Prayer to St. Joseph before Work (Pope St. Pius X) | Preghiera a san Giuseppe prima del lavoro (san Pio X) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0455 2. Prayer before Work | 2. Preghiera prima del lavoro | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0456 Prayer based on Colossians 3:23 | Preghiera da Colossesi 3:23 | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| Italian (it) | cpl-0457 Thanksgiving after Work | Ringraziamento dopo il lavoro | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Italian (it) | cpl-0458 Prayer to St. Joseph after Work | Preghiera a san Giuseppe dopo il lavoro | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Italian (it) | cpl-0459 Prayer based on Psalm 128 | Preghiera dal Salmo 128 | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Italian (it) | cpl-0460 Prayer for Those Engaged in Business | Preghiera per chi lavora negli affari | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0461 Prayer to St. Homobonus | Preghiera a sant’Omobono | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0462 Prayer based on Proverbs 16:11 | Preghiera da Proverbi 16:11 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0463 Prayer for Success according to God’s Will | Preghiera per il successo secondo la volontà di Dio | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0464 Prayer Based on 1 Corinthians 10:31 | Preghiera da 1 Corinzi 10:31 | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| Italian (it) | cpl-0465 Prayer based on Psalm 90:17 | Preghiera dal Salmo 90:17 | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Italian (it) | cpl-0466 Prayer for the Right Use of Money | Preghiera per il buon uso del denaro | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0467 Prayer Based on 1 Timothy 6:17–19 | Preghiera da 1 Timoteo 6:17–19 | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Italian (it) | cpl-0468 Prayer based on Proverbs 3:9–10 | Preghiera da Proverbi 3:9–10 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0469 Prayer in Time of Debt | Preghiera nel tempo dei debiti | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0470 Prayer to St. Joseph in Financial Difficulty | Preghiera a san Giuseppe nelle difficoltà economiche | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0471 Prayer based on Romans 13:8 | Preghiera da Romani 13:8 | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Italian (it) | cpl-0472 Prayer for Generosity (St. Ignatius of Loyola) | Preghiera per la generosità (sant’Ignazio di Loyola) | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Italian (it) | cpl-0473 Prayer of St. Ignatius (Suscipe) | Preghiera di sant’Ignazio (Prendi, Signore) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0474 Prayer based on 2 Corinthians 9:7 | Preghiera da 2 Corinzi 9:7 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0475 Prayer Based on the Parable of the Talents | Preghiera dalla parabola dei talenti | machine translation of the book's English (back-translation recall 0.97) | machine | no |
+| Italian (it) | cpl-0476 Prayer for the Sanctification of Work | Preghiera per la santificazione del lavoro | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Italian (it) | cpl-0477 Prayer Based on Ecclesiastes 3:13 | Preghiera da Qoèlet 3:13 | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| Italian (it) | cpl-0478 Prayer for Those Who Employ Others | Preghiera per i datori di lavoro | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Italian (it) | cpl-0479 Prayer invoking St. Joseph | Preghiera a san Giuseppe | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Italian (it) | cpl-0480 Prayer based on James 5:4 | Preghiera da Giacomo 5:4 | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Italian (it) | cpl-0481 Prayer for Workers | Preghiera per i lavoratori | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Italian (it) | cpl-0482 Prayer to St. Joseph the Worker | Preghiera a san Giuseppe lavoratore | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0483 Prayer based on Ephesians 6:7 | Preghiera da Efesini 6:7 | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| Italian (it) | cpl-0484 Prayer to St. Isidore the Farmer | Preghiera a sant’Isidoro agricoltore | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0485 Prayer for the Fruits of the Earth | Preghiera per i frutti della terra | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| Italian (it) | cpl-0486 Prayer based on Psalm 104 | Preghiera dal Salmo 104 | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| Italian (it) | cpl-0487 1. Prayer for Teachers | 1. Preghiera per gli insegnanti | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0488 Prayer invoking St. John Baptist de La Salle | Preghiera a san Giovanni Battista de La Salle | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0489 Prayer based on James 3:1 | Preghiera da Giacomo 3:1 | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Italian (it) | cpl-0490 Prayer for Those Who Care for the Sick | Preghiera per chi cura i malati | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0491 Prayer to St. Damien of Molokai for Healthcare Workers | Preghiera a san Damiano di Molokai per gli operatori sanitari | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0492 Prayer based on Matthew 25:36 | Preghiera da Matteo 25:36 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0493 Prayer for Those Who Protect and Rescue | Preghiera per chi protegge e soccorre | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0494 Prayer invoking St. Michael the Archangel | Preghiera a san Michele Arcangelo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0495 Prayer based on John 15:13 | Preghiera da Giovanni 15:13 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0516 Prayer before Mass (traditional) | Preghiera prima della Messa (tradizionale) | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | Italian (it) | cpl-0527 Act of Humility | Atto di umiltà | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0543 Collect for a Deceased Bishop (Roman Missal) | Colletta per un vescovo defunto (Messale Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |

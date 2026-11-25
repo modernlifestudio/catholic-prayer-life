@@ -638,7 +638,7 @@ All ye works of the Lord, bless the Lord: praise and exalt him above all for eve
 **New note (“About this prayer”):** Verses from the Canticle of the Three Young Men (Daniel 3), which the Church prays at Morning Prayer on Sundays and feasts. Every creature is called to bless its Creator. The book prints a 2025 prayer of Pope Leo XIV here; its text belongs to the Vatican publisher, so the app gives these public-domain verses instead.
 
 
-## Modern copyrighted Bible translations (76)
+## Modern copyrighted Bible translations (83)
 
 ### cpl-0101 · printed p. 114 (PDF p. 124) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer for Emotional Healing
 
@@ -1190,6 +1190,17 @@ and his justice, and all these things shall be added unto you.” In this time w
 And may my God supply all your want, according to his riches in glory in Christ Jesus. Lord, in this time of unemployment, I trust that You will provide what is necessary for me and for those entrusted to my care. Amen.
 ```
 
+### cpl-0456 · printed p. 300 (PDF p. 310) · WORK AND FINANCES PRAYERS › 2. Prayer before Work
+
+- **Printed title:** Prayer based on Colossians 3:23
+- **Printed text was:** RSV © NCC (adapted) (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Colossians 3:23–24, put in the first person, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Whatsoever I do, may I do it from the heart, as to the Lord, and not to men: knowing that I shall receive of the Lord the reward of inheritance. Lord, help me to begin this work in Your presence. Amen.
+```
+
 ### cpl-0459 · printed p. 301 (PDF p. 311) · WORK AND FINANCES PRAYERS › Prayer After Work
 
 - **Printed title:** Prayer based on Psalm 128
@@ -1213,6 +1224,39 @@ For thou shalt eat the labours of thy hands: blessed art thou, and it shall be w
 Weight and balance are judgments of the Lord: and his work all the weights of the bag. Lord, grant that all business dealings may be conducted with honesty and justice, as in Your sight. Amen.
 ```
 
+### cpl-0464 · printed p. 304 (PDF p. 314) · WORK AND FINANCES PRAYERS › Prayer for Success
+
+- **Printed title:** Prayer Based on 1 Corinthians 10:31
+- **Printed text was:** RSV © NCC (adapted) (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. 1 Corinthians 10:31, put in the first person, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Whether I eat or drink, or whatsoever else I do, let me do all to the glory of God. May every success be ordered to Your praise, and every effort be an offering to You.
+```
+
+### cpl-0465 · printed p. 305 (PDF p. 315) · WORK AND FINANCES PRAYERS › Prayer for Success
+
+- **Printed title:** Prayer based on Psalm 90:17
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Psalm 89:17 (Hebrew numbering 90:17), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+And let the brightness of the Lord our God be upon us: and direct thou the works of our hands over us; yea, the work of our hands do thou direct. Lord, bless and prosper the work You have given me to do, according to Your holy will. Amen.
+```
+
+### cpl-0467 · printed p. 306 (PDF p. 316) · WORK AND FINANCES PRAYERS › Prayer for Financial Wisdom
+
+- **Printed title:** Prayer Based on 1 Timothy 6:17–19
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. 1 Timothy 6:17, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Charge the rich of this world not to be highminded, nor to trust in the uncertainty of riches, but in the living God, who giveth us abundantly all things to enjoy. Lord, teach me to be rich in good works, generous, and ready to share. Amen.
+```
+
 ### cpl-0468 · printed p. 306 (PDF p. 316) · WORK AND FINANCES PRAYERS › Prayer for Financial Wisdom
 
 - **Printed title:** Prayer based on Proverbs 3:9–10
@@ -1234,6 +1278,40 @@ Honour the Lord with thy substance, and give him of the first of all thy fruits:
 ```text
 Owe no man any thing, but to love one another.
 Lord, help me to discharge my debts as soon as I am able, and grant that in all things I may walk in justice and charity. Amen.
+```
+
+### cpl-0475 · printed p. 310 (PDF p. 320) · WORK AND FINANCES PRAYERS › Prayer for Honest Work
+
+- **Printed title:** Prayer Based on the Parable of the Talents
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Matthew 25:21, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+(Matthew 25:21)
+Well done, good and faithful servant, because thou hast been faithful over a few things, I will place thee over many things: enter thou into the joy of thy lord. Lord, help me to be a faithful steward of every talent You have entrusted to me, that I may one day hear these words from You. Amen.
+```
+
+### cpl-0477 · printed p. 311 (PDF p. 321) · WORK AND FINANCES PRAYERS › Prayer for Honest Work
+
+- **Printed title:** Prayer Based on Ecclesiastes 3:13
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Ecclesiastes 3:13, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+For every man that eateth and drinketh, and seeth good of his labour, this is the gift of God. Lord, let me receive my daily work as Your gift, and find in it honest satisfaction and thanksgiving. Amen.
+```
+
+### cpl-0483 · printed p. 314 (PDF p. 324) · WORK AND FINANCES PRAYERS › Prayer for Employees
+
+- **Printed title:** Prayer based on Ephesians 6:7
+- **Printed text was:** RSV © NCC (adapted) (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Ephesians 6:7–8, Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Lord, grant that I may serve with a good will, as to the Lord, and not to men: knowing that whatsoever good thing any man shall do, the same shall he receive from the Lord. Amen.
 ```
 
 ### cpl-0486 · printed p. 316 (PDF p. 326) · WORK AND FINANCES PRAYERS › Prayer for Farmers

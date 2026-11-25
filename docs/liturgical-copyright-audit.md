@@ -207,10 +207,17 @@ On release/1.2 (not built or released) the app now shows the texts below instead
 | cpl-0450 | RSV © NCC (found while translating the remaining chapters) | public domain | Psalm 89:17 (Hebrew numbering 90:17), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
 | cpl-0452 | RSV © NCC (found while translating the remaining chapters) | public domain | Matthew 6:33, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
 | cpl-0453 | RSV © NCC (found while translating the remaining chapters) | public domain | Philippians 4:19, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0456 | RSV © NCC (adapted) (found while translating the remaining chapters) | public domain | Colossians 3:23–24, put in the first person, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
 | cpl-0459 | RSV © NCC (found while translating the remaining chapters) | public domain | Psalm 127:1–2 (Hebrew numbering 128:1–2), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
 | cpl-0462 | RSV © NCC (found while translating the remaining chapters) | public domain | Proverbs 16:11, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0464 | RSV © NCC (adapted) (found while translating the remaining chapters) | public domain | 1 Corinthians 10:31, put in the first person, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0465 | RSV © NCC (found while translating the remaining chapters) | public domain | Psalm 89:17 (Hebrew numbering 90:17), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0467 | RSV © NCC (found while translating the remaining chapters) | public domain | 1 Timothy 6:17, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
 | cpl-0468 | RSV © NCC (found while translating the remaining chapters) | public domain | Proverbs 3:9–10, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
 | cpl-0471 | RSV © NCC (found while translating the remaining chapters) | public domain | Romans 13:8, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0475 | RSV © NCC (found while translating the remaining chapters) | public domain | Matthew 25:21, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0477 | RSV © NCC (found while translating the remaining chapters) | public domain | Ecclesiastes 3:13, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0483 | RSV © NCC (adapted) (found while translating the remaining chapters) | public domain | Ephesians 6:7–8, Douay-Rheims (Challoner), public domain |
 | cpl-0486 | RSV © NCC (found while translating the remaining chapters) | public domain | Psalm 103:14 (Hebrew numbering 104:14), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
 | cpl-0495 | RSV © NCC (found while translating the remaining chapters) | public domain | John 15:13, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
 | cpl-0501 | RSV © NCC (found while translating the remaining chapters) | public domain | 1 John 4:19, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |

@@ -10594,7 +10594,7 @@
       "chapter": "WORK AND FINANCES PRAYERS",
       "section": "2. Prayer before Work",
       "category": "2. Prayer before Work",
-      "text": "Whatever I do, may I work heartily, as for the Lord and not for men, knowing that from the Lord I will receive the inheritance as my reward. Lord, help me to begin this work in Your presence. Amen.",
+      "text": "Whatsoever I do, may I do it from the heart, as to the Lord, and not to men: knowing that I shall receive of the Lord the reward of inheritance. Lord, help me to begin this work in Your presence. Amen.",
       "rubric": null,
       "about": "Drawn from St. Paul’s instruction in Colossians 3:23–24.\nThe Church has long recommended this verse as a prayer before work, transforming ordinary labor into an act offered to God.",
       "pdf_page_start": 310,
@@ -10606,8 +10606,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "849a445fd17009d4bb2845818660553cc19e4425c32f3ae2077db28a538041cc",
-      "also_placed_as": []
+      "text_sha256": "77d538ef45676981ebce1d3b6b8ea383938440467e9d918668c5164a15593f95",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer based on Colossians 3:23",
+        "printed_sha256": "849a445fd17009d4bb2845818660553cc19e4425c32f3ae2077db28a538041cc",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Colossians 3:23–24, put in the first person, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (adapted) (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0457",
@@ -10786,7 +10794,7 @@
       "chapter": "WORK AND FINANCES PRAYERS",
       "section": "Prayer for Success",
       "category": "Prayer for Success",
-      "text": "So, whether I eat or drink, or whatever I do, let me do all to the glory of God. May every success be ordered to Your praise, and every effort be an offering to You.",
+      "text": "Whether I eat or drink, or whatsoever else I do, let me do all to the glory of God. May every success be ordered to Your praise, and every effort be an offering to You.",
       "rubric": null,
       "about": "Drawn from St. Paul's teaching in 1 Corinthians 10:31, this verse directs even the most ordinary undertakings toward the glory of God. The Church has long recommended this text as a prayer for those seeking success, reminding the faithful that achievement is only truly fruitful when it is offered back to God.",
       "pdf_page_start": 314,
@@ -10798,8 +10806,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "149a11e15c07ba226dd8a364d4ad512f2392abbd23f44ed53f75ef5aa8ba96ee",
-      "also_placed_as": []
+      "text_sha256": "224e5a254311e300aa2d3c4393d734a15b122a622d10570928d22b5c28e7fa1b",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer Based on 1 Corinthians 10:31",
+        "printed_sha256": "149a11e15c07ba226dd8a364d4ad512f2392abbd23f44ed53f75ef5aa8ba96ee",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "1 Corinthians 10:31, put in the first person, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (adapted) (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0465",
@@ -10808,7 +10824,7 @@
       "chapter": "WORK AND FINANCES PRAYERS",
       "section": "Prayer for Success",
       "category": "Prayer for Success",
-      "text": "Let the favor of the Lord our God be upon us, and establish the work of our hands upon us; yes, establish the work of our hands! Lord, bless and prosper the work You have given me to do, according to Your holy will. Amen.",
+      "text": "And let the brightness of the Lord our God be upon us: and direct thou the works of our hands over us; yea, the work of our hands do thou direct. Lord, bless and prosper the work You have given me to do, according to Your holy will. Amen.",
       "rubric": null,
       "about": "Taken from Psalm 90:17. The Church traditionally uses this verse when asking God to bless and establish the work of one’s hands.",
       "pdf_page_start": 315,
@@ -10820,8 +10836,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "2093fcf5bfb2c81b7559659ae50334e17e3b70189d69251f40dd58673d6e8201",
-      "also_placed_as": []
+      "text_sha256": "b6a3eabd27ac72b4e9ac88208f6af7ec8781d820b4b0281b2c9622d0537704c5",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer based on Psalm 90:17",
+        "printed_sha256": "2093fcf5bfb2c81b7559659ae50334e17e3b70189d69251f40dd58673d6e8201",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Psalm 89:17 (Hebrew numbering 90:17), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0466",
@@ -10852,7 +10876,7 @@
       "chapter": "WORK AND FINANCES PRAYERS",
       "section": "Prayer for Financial Wisdom",
       "category": "Prayer for Financial Wisdom",
-      "text": "Charge the rich in this world not to be haughty, nor to set their hopes on the uncertainty of riches, but on God, who richly furnishes us with everything to enjoy. Lord, teach me to be rich in good works, generous, and ready to share. Amen.",
+      "text": "Charge the rich of this world not to be highminded, nor to trust in the uncertainty of riches, but in the living God, who giveth us abundantly all things to enjoy. Lord, teach me to be rich in good works, generous, and ready to share. Amen.",
       "rubric": null,
       "about": "Drawn from St. Paul's charge to Timothy (1 Timothy 6:17– 19), this passage has long guided Christian teaching on wealth, warning against placing hope in riches while encouraging generosity. The Church has used this text as a prayer for wisdom in the stewardship of financial resources.",
       "pdf_page_start": 316,
@@ -10864,8 +10888,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "a29bb7821fae309beaecbeaee30ab957f76465c611be1b642f0469c4f30aa36a",
-      "also_placed_as": []
+      "text_sha256": "da5c76961c557e1a93234b28f553bc4e326630d35befd9f5295044655dc65dec",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer Based on 1 Timothy 6:17–19",
+        "printed_sha256": "a29bb7821fae309beaecbeaee30ab957f76465c611be1b642f0469c4f30aa36a",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "1 Timothy 6:17, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0468",
@@ -11044,7 +11076,7 @@
       "chapter": "WORK AND FINANCES PRAYERS",
       "section": "Prayer for Honest Work",
       "category": "Prayer for Honest Work",
-      "text": "(Matthew 25:21)\nWell done, good and faithful servant; you have been faithful over a little, I will set you over much; enter into the joy of your master. Lord, help me to be a faithful steward of every talent You have entrusted to me, that I may one day hear these words from You. Amen.",
+      "text": "(Matthew 25:21)\nWell done, good and faithful servant, because thou hast been faithful over a few things, I will place thee over many things: enter thou into the joy of thy lord. Lord, help me to be a faithful steward of every talent You have entrusted to me, that I may one day hear these words from You. Amen.",
       "rubric": null,
       "about": "Drawn from Christ's parable of the talents (Matthew 25:14–23), this prayer reflects the Church's teaching that all honest labor is a stewardship of gifts received from God, to be invested faithfully rather than buried in fear, and returned to Him with increase.",
       "pdf_page_start": 320,
@@ -11056,8 +11088,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "2a189383f13ace331b9dfb876b7c082bb6144aca9486387bf8313b132c5badbd",
-      "also_placed_as": []
+      "text_sha256": "eff4ea8bed6d2544301f9ea1e4da2df1961de8f58d00c5697acd95c6336d5738",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer Based on the Parable of the Talents",
+        "printed_sha256": "2a189383f13ace331b9dfb876b7c082bb6144aca9486387bf8313b132c5badbd",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Matthew 25:21, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0476",
@@ -11088,7 +11128,7 @@
       "chapter": "WORK AND FINANCES PRAYERS",
       "section": "Prayer for Honest Work",
       "category": "Prayer for Honest Work",
-      "text": "That everyone should eat and drink and find enjoyment in all his toil— this is God's gift to man. Lord, let me receive my daily work as Your gift, and find in it honest satisfaction and thanksgiving. Amen.",
+      "text": "For every man that eateth and drinketh, and seeth good of his labour, this is the gift of God. Lord, let me receive my daily work as Your gift, and find in it honest satisfaction and thanksgiving. Amen.",
       "rubric": null,
       "about": "Taken from Ecclesiastes 3:13, this verse reflects the\nWisdom tradition's teaching that ordinary labor, received with gratitude, is itself a gift from God rather than mere drudgery. The Church has long used this text as a prayer for finding contentment and honesty in one's daily toil.",
       "pdf_page_start": 321,
@@ -11100,8 +11140,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "9326285346098305c1d8deaec66e9475c067fabf2c4b857885e6da5f0c1ba1be",
-      "also_placed_as": []
+      "text_sha256": "daafc0a4dd97158883e230abb9e3e8eee759a0f580604eb8d55806104edac7f7",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer Based on Ecclesiastes 3:13",
+        "printed_sha256": "9326285346098305c1d8deaec66e9475c067fabf2c4b857885e6da5f0c1ba1be",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Ecclesiastes 3:13, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0478",
@@ -11220,7 +11268,7 @@
       "chapter": "WORK AND FINANCES PRAYERS",
       "section": "Prayer for Employees",
       "category": "Prayer for Employees",
-      "text": "Lord, grant that I may render service with a good will as to the Lord and not to men, knowing that whatever good I do, I will receive the same again from the Lord. Amen.",
+      "text": "Lord, grant that I may serve with a good will, as to the Lord, and not to men: knowing that whatsoever good thing any man shall do, the same shall he receive from the Lord. Amen.",
       "rubric": null,
       "about": "Drawn from St. Paul’s instruction to servants and workers in Ephesians 6:7–8. The Church has used this text for centuries as a prayer for those who labor under the authority of others.",
       "pdf_page_start": 324,
@@ -11232,8 +11280,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "2e03f88e8fdc6eed1d798af2144c1e792f014362bd816ae0aead0167a18df688",
-      "also_placed_as": []
+      "text_sha256": "8ca6dc55881aa09e6f60723ae6aa462bf42f2117593e55db18f19889495f1038",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer based on Ephesians 6:7",
+        "printed_sha256": "2e03f88e8fdc6eed1d798af2144c1e792f014362bd816ae0aead0167a18df688",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Ephesians 6:7–8, Douay-Rheims (Challoner), public domain",
+        "replaced": "RSV © NCC (adapted) (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0484",

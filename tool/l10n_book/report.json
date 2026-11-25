@@ -12188,6 +12188,1734 @@
 "back": "Lord, bless those you have given me as friends. Keep them in your grace, protect them from evil, and grant that our friendship may help us both to grow in holiness and to reach eternal life. Amen."
 },
 {
+"id": "cpl-0448",
+"lang": "es",
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "Oración a san José para encontrar trabajo",
+"back": "Glorious Saint Joseph, model and protector of all who labour, I turn to you in this time of need. You who provided for the Holy Family by the work of your hands, intercede for me before God that I may soon obtain dignified and stable work. Open the doors that seem closed, inspire those who can help me, and grant me the grace to use the fruits of my labour in the service of God and neighbour. Amen."
+},
+{
+"id": "cpl-0448",
+"lang": "fr",
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "Prière à saint Joseph pour trouver un emploi",
+"back": "Glorious Saint Joseph, model and protector of all who labour, I turn to you in this time of need. You who provided for the Holy Family by the work of your hands, intercede for me before God that I may soon obtain dignified and stable work. Open the doors that seem closed, inspire those who can help me, and grant me the grace to use the fruits of my labour in the service of God and neighbour. Amen."
+},
+{
+"id": "cpl-0448",
+"lang": "pt",
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "Oração a São José para encontrar trabalho",
+"back": "Glorious Saint Joseph, model and protector of all who labour, I turn to you in this time of need. You who provided for the Holy Family by the work of your hands, intercede for me before God that I may soon obtain dignified and stable work. Open the doors that seem closed, inspire those who can help me, and grant me the grace to use the fruits of my labour in the service of God and neighbour. Amen."
+},
+{
+"id": "cpl-0448",
+"lang": "it",
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "Preghiera a san Giuseppe per trovare lavoro",
+"back": "Glorious Saint Joseph, model and protector of all who labour, I turn to you in this time of need. You who provided for the Holy Family by the work of your hands, intercede for me before God that I may soon obtain dignified and stable work. Open the doors that seem closed, inspire those who can help me, and grant me the grace to use the fruits of my labour in the service of God and neighbour. Amen."
+},
+{
+"id": "cpl-0449",
+"lang": "es",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oración a san Cayetano para encontrar trabajo",
+"back": "O St Cajetan, you who trusted so completely in God’s providence that you became known as a helper of workers and the unemployed, look with compassion upon my present need. Through your intercession, obtain for me suitable employment, that I may support myself and those who depend on me, and offer my labour to the glory of God. Amen."
+},
+{
+"id": "cpl-0449",
+"lang": "fr",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Prière à saint Gaëtan pour trouver un emploi",
+"back": "O St Cajetan, you who trusted so completely in God’s providence that you became known as a helper of workers and the unemployed, look with compassion upon my present need. Through your intercession, obtain for me suitable employment, that I may support myself and those who depend on me, and offer my labour to the glory of God. Amen."
+},
+{
+"id": "cpl-0449",
+"lang": "pt",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oração a São Caetano para encontrar trabalho",
+"back": "O St Cajetan, you who trusted so completely in God’s providence that you became known as a helper of workers and the unemployed, look with compassion upon my present need. Through your intercession, obtain for me suitable employment, that I may support myself and those who depend on me, and offer my labour to the glory of God. Amen."
+},
+{
+"id": "cpl-0449",
+"lang": "it",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Preghiera a san Gaetano per trovare lavoro",
+"back": "O St Cajetan, you who trusted so completely in God’s providence that you became known as a helper of workers and the unemployed, look with compassion upon my present need. Through your intercession, obtain for me suitable employment, that I may support myself and those who depend on me, and offer my labour to the glory of God. Amen."
+},
+{
+"id": "cpl-0450",
+"lang": "es",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Oración basada en el Salmo 90:17",
+"back": "And let the brightness of the Lord our God be upon us: and direct the works of our hands over us; yes, direct the work of our hands. Lord, grant me suitable employment and bless the work you entrust to me. Amen."
+},
+{
+"id": "cpl-0450",
+"lang": "fr",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Prière d’après le Psaume 90:17",
+"back": "And let the brightness of the Lord our God be upon us: and direct the works of our hands over us; yes, direct the work of our hands. Lord, grant me suitable employment and bless the work you entrust to me. Amen."
+},
+{
+"id": "cpl-0450",
+"lang": "pt",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Oração baseada no Salmo 90:17",
+"back": "And let the brightness of the Lord our God be upon us: and direct the works of our hands over us; yes, direct the work of our hands. Lord, grant me suitable employment and bless the work you entrust to me. Amen."
+},
+{
+"id": "cpl-0450",
+"lang": "it",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Preghiera dal Salmo 90:17",
+"back": "And let the brightness of the Lord our God be upon us: and direct the works of our hands over us; yes, direct the work of our hands. Lord, grant me suitable employment and bless the work you entrust to me. Amen."
+},
+{
+"id": "cpl-0451",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración a san José en tiempo de desempleo",
+"back": "Dear Saint Joseph, by the work of your hands and the sweat of your brow you supported Jesus and Mary. In this time of unemployment and uncertainty, I turn to you with confidence. Teach me to wait with patience and trust, to offer my present difficulties in reparation for sin, and to believe that God will provide in his good time. Amen."
+},
+{
+"id": "cpl-0451",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière à saint Joseph en temps de chômage",
+"back": "Dear Saint Joseph, by the work of your hands and the sweat of your brow you supported Jesus and Mary. In this time of unemployment and uncertainty, I turn to you with confidence. Teach me to wait with patience and trust, to offer my present difficulties in reparation for sin, and to believe that God will provide in his good time. Amen."
+},
+{
+"id": "cpl-0451",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração a São José em tempo de desemprego",
+"back": "Dear Saint Joseph, by the work of your hands and the sweat of your brow you supported Jesus and Mary. In this time of unemployment and uncertainty, I turn to you with confidence. Teach me to wait with patience and trust, to offer my present difficulties in reparation for sin, and to believe that God will provide in his good time. Amen."
+},
+{
+"id": "cpl-0451",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera a san Giuseppe nella disoccupazione",
+"back": "Dear Saint Joseph, by the work of your hands and the sweat of your brow you supported Jesus and Mary. In this time of unemployment and uncertainty, I turn to you with confidence. Teach me to wait with patience and trust, to offer my present difficulties in reparation for sin, and to believe that God will provide in his good time. Amen."
+},
+{
+"id": "cpl-0452",
+"lang": "es",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oración de confianza en la divina Providencia",
+"back": "Lord, you have said: “Seek first the kingdom of God, and his justice, and all these things shall be added unto you.” In this time without work, I place my needs and the needs of those who depend on me into your hands. Strengthen my faith and keep me from anxiety. Amen."
+},
+{
+"id": "cpl-0452",
+"lang": "fr",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Prière de confiance en la divine Providence",
+"back": "Lord, you have said: “Seek first the kingdom of God, and his justice, and all these things shall be added unto you.” In this time without work, I place my needs and the needs of those who depend on me into your hands. Strengthen my faith and keep me from anxiety. Amen."
+},
+{
+"id": "cpl-0452",
+"lang": "pt",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oração de confiança na divina Providência",
+"back": "Lord, you have said: “Seek first the kingdom of God, and his justice, and all these things shall be added unto you.” In this time without work, I place my needs and the needs of those who depend on me into your hands. Strengthen my faith and keep me from anxiety. Amen."
+},
+{
+"id": "cpl-0452",
+"lang": "it",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Preghiera di fiducia nella divina Provvidenza",
+"back": "Lord, you have said: “Seek first the kingdom of God, and his justice, and all these things shall be added unto you.” In this time without work, I place my needs and the needs of those who depend on me into your hands. Strengthen my faith and keep me from anxiety. Amen."
+},
+{
+"id": "cpl-0453",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en Filipenses 4:19",
+"back": "And may my God supply all your want, according to his riches in glory in Christ Jesus. Lord, in this time of unemployment, I trust that you will provide what is necessary for me and for those entrusted to my care. Amen."
+},
+{
+"id": "cpl-0453",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière d’après Philippiens 4:19",
+"back": "And may my God supply all your want, according to his riches in glory in Christ Jesus. Lord, in this time of unemployment, I trust that you will provide what is necessary for me and for those entrusted to my care. Amen."
+},
+{
+"id": "cpl-0453",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada em Filipenses 4:19",
+"back": "And may my God supply all your want, according to his riches in glory in Christ Jesus. Lord, in this time of unemployment, I trust that you will provide what is necessary for me and for those entrusted to my care. Amen."
+},
+{
+"id": "cpl-0453",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera da Filippesi 4:19",
+"back": "And may my God supply all your want, according to his riches in glory in Christ Jesus. Lord, in this time of unemployment, I trust that you will provide what is necessary for me and for those entrusted to my care. Amen."
+},
+{
+"id": "cpl-0454",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración a san José antes del trabajo (san Pío X)",
+"back": "O glorious Saint Joseph, model of all those who are devoted to labour, obtain for me the grace to work in a spirit of penance for the expiation of my many sins; to work conscientiously, putting the call of duty above my natural inclinations; to work with thankfulness and joy… to work above all with purity of intention and detachment from self. All for Jesus, all through Mary, all after your example, O Patriarch Joseph. Amen."
+},
+{
+"id": "cpl-0454",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière à saint Joseph avant le travail (saint Pie X)",
+"back": "O glorious Saint Joseph, model of all those who are devoted to labour, obtain for me the grace to work in a spirit of penance for the expiation of my many sins; to work conscientiously, putting the call of duty above my natural inclinations; to work with thankfulness and joy… to work above all with purity of intention and detachment from self. All for Jesus, all through Mary, all after your example, O Patriarch Joseph. Amen."
+},
+{
+"id": "cpl-0454",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração a São José antes do trabalho (São Pio X)",
+"back": "O glorious Saint Joseph, model of all those who are devoted to labour, obtain for me the grace to work in a spirit of penance for the expiation of my many sins; to work conscientiously, putting the call of duty above my natural inclinations; to work with thankfulness and joy… to work above all with purity of intention and detachment from self. All for Jesus, all through Mary, all after your example, O Patriarch Joseph. Amen."
+},
+{
+"id": "cpl-0454",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera a san Giuseppe prima del lavoro (san Pio X)",
+"back": "O glorious Saint Joseph, model of all those who are devoted to labour, obtain for me the grace to work in a spirit of penance for the expiation of my many sins; to work conscientiously, putting the call of duty above my natural inclinations; to work with thankfulness and joy… to work above all with purity of intention and detachment from self. All for Jesus, all through Mary, all after your example, O Patriarch Joseph. Amen."
+},
+{
+"id": "cpl-0455",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "2. Oración antes del trabajo",
+"back": "Lord, bless the work I am about to begin. Grant me diligence, honesty and patience. May I perform it as service to you and for the good of my neighbour. Keep me from idleness, distraction and self-seeking. Amen."
+},
+{
+"id": "cpl-0455",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "2. Prière avant le travail",
+"back": "Lord, bless the work I am about to begin. Grant me diligence, honesty and patience. May I perform it as service to you and for the good of my neighbour. Keep me from idleness, distraction and self-seeking. Amen."
+},
+{
+"id": "cpl-0455",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "2. Oração antes do trabalho",
+"back": "Lord, bless the work I am about to begin. Grant me diligence, honesty and patience. May I perform it as service to you and for the good of my neighbour. Keep me from idleness, distraction and self-seeking. Amen."
+},
+{
+"id": "cpl-0455",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "2. Preghiera prima del lavoro",
+"back": "Lord, bless the work I am about to begin. Grant me diligence, honesty and patience. May I perform it as service to you and for the good of my neighbour. Keep me from idleness, distraction and self-seeking. Amen."
+},
+{
+"id": "cpl-0456",
+"lang": "es",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Oración basada en Colosenses 3:23",
+"back": "Whatever I do, may I do it from the heart, as to the Lord, and not to men: knowing that I shall receive of the Lord the reward of inheritance. Lord, help me to begin this work in your presence. Amen."
+},
+{
+"id": "cpl-0456",
+"lang": "fr",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Prière d’après Colossiens 3:23",
+"back": "Whatever I do, may I do it from the heart, as to the Lord, and not to men: knowing that I shall receive of the Lord the reward of inheritance. Lord, help me to begin this work in your presence. Amen."
+},
+{
+"id": "cpl-0456",
+"lang": "pt",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Oração baseada em Colossenses 3:23",
+"back": "Whatever I do, may I do it from the heart, as to the Lord, and not to men: knowing that I shall receive of the Lord the reward of inheritance. Lord, help me to begin this work in your presence. Amen."
+},
+{
+"id": "cpl-0456",
+"lang": "it",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Preghiera da Colossesi 3:23",
+"back": "Whatever I do, may I do it from the heart, as to the Lord, and not to men: knowing that I shall receive of the Lord the reward of inheritance. Lord, help me to begin this work in your presence. Amen."
+},
+{
+"id": "cpl-0457",
+"lang": "es",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Acción de gracias después del trabajo",
+"back": "I give you thanks, O Lord, for the work of this day and for the strength you have given me. Pardon whatever has been imperfect or selfish in my labour, and accept what has been done for your glory and the good of others. Amen."
+},
+{
+"id": "cpl-0457",
+"lang": "fr",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Action de grâce après le travail",
+"back": "I give you thanks, O Lord, for the work of this day and for the strength you have given me. Pardon whatever has been imperfect or selfish in my labour, and accept what has been done for your glory and the good of others. Amen."
+},
+{
+"id": "cpl-0457",
+"lang": "pt",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Ação de graças depois do trabalho",
+"back": "I give you thanks, O Lord, for the work of this day and for the strength you have given me. Pardon whatever has been imperfect or selfish in my labour, and accept what has been done for your glory and the good of others. Amen."
+},
+{
+"id": "cpl-0457",
+"lang": "it",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Ringraziamento dopo il lavoro",
+"back": "I give you thanks, O Lord, for the work of this day and for the strength you have given me. Pardon whatever has been imperfect or selfish in my labour, and accept what has been done for your glory and the good of others. Amen."
+},
+{
+"id": "cpl-0458",
+"lang": "es",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oración a san José después del trabajo",
+"back": "St Joseph, I thank you for your intercession during this day’s work. Help me to offer to God both the successes and the failures of my labour, and teach me to rest in the peace of those who have done their duty for the love of God. Amen."
+},
+{
+"id": "cpl-0458",
+"lang": "fr",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Prière à saint Joseph après le travail",
+"back": "St Joseph, I thank you for your intercession during this day’s work. Help me to offer to God both the successes and the failures of my labour, and teach me to rest in the peace of those who have done their duty for the love of God. Amen."
+},
+{
+"id": "cpl-0458",
+"lang": "pt",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oração a São José depois do trabalho",
+"back": "St Joseph, I thank you for your intercession during this day’s work. Help me to offer to God both the successes and the failures of my labour, and teach me to rest in the peace of those who have done their duty for the love of God. Amen."
+},
+{
+"id": "cpl-0458",
+"lang": "it",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Preghiera a san Giuseppe dopo il lavoro",
+"back": "St Joseph, I thank you for your intercession during this day’s work. Help me to offer to God both the successes and the failures of my labour, and teach me to rest in the peace of those who have done their duty for the love of God. Amen."
+},
+{
+"id": "cpl-0459",
+"lang": "es",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oración basada en el Salmo 128",
+"back": "Blessed are all they that fear the Lord: that walk in his ways. For you shall eat the labours of your hands: blessed are you, and it shall be well with you. Lord, grant that the work of this day may bear good fruit for time and for eternity. Amen."
+},
+{
+"id": "cpl-0459",
+"lang": "fr",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Prière d’après le Psaume 128",
+"back": "Blessed are all they that fear the Lord: that walk in his ways. For you shall eat the labours of your hands: blessed are you, and it shall be well with you. Lord, grant that the work of this day may bear good fruit for time and for eternity. Amen."
+},
+{
+"id": "cpl-0459",
+"lang": "pt",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oração baseada no Salmo 128",
+"back": "Blessed are all they that fear the Lord: that walk in his ways. For you shall eat the labours of your hands: blessed are you, and it shall be well with you. Lord, grant that the work of this day may bear good fruit for time and for eternity. Amen."
+},
+{
+"id": "cpl-0459",
+"lang": "it",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Preghiera dal Salmo 128",
+"back": "Blessed are all they that fear the Lord: that walk in his ways. For you shall eat the labours of your hands: blessed are you, and it shall be well with you. Lord, grant that the work of this day may bear good fruit for time and for eternity. Amen."
+},
+{
+"id": "cpl-0460",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por los que se dedican a los negocios",
+"back": "Lord Jesus Christ, who called Matthew from the tax office and Zacchaeus from his dealings, bless all who are engaged in business. Grant them honesty in their dealings, justice towards employees and customers, and detachment from the love of money. Amen."
+},
+{
+"id": "cpl-0460",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour ceux qui travaillent dans les affaires",
+"back": "Lord Jesus Christ, who called Matthew from the tax office and Zacchaeus from his dealings, bless all who are engaged in business. Grant them honesty in their dealings, justice towards employees and customers, and detachment from the love of money. Amen."
+},
+{
+"id": "cpl-0460",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pelos que se dedicam aos negócios",
+"back": "Lord Jesus Christ, who called Matthew from the tax office and Zacchaeus from his dealings, bless all who are engaged in business. Grant them honesty in their dealings, justice towards employees and customers, and detachment from the love of money. Amen."
+},
+{
+"id": "cpl-0460",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per chi lavora negli affari",
+"back": "Lord Jesus Christ, who called Matthew from the tax office and Zacchaeus from his dealings, bless all who are engaged in business. Grant them honesty in their dealings, justice towards employees and customers, and detachment from the love of money. Amen."
+},
+{
+"id": "cpl-0461",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración a san Homobono",
+"back": "St Homobonus, patron of business people and cloth merchants, you who conducted your affairs with perfect honesty and charity, intercede for all who engage in trade and commerce. Obtain for them integrity, fairness, and the grace to use their profits for the glory of God and the good of the poor. Amen."
+},
+{
+"id": "cpl-0461",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière à saint Homobon",
+"back": "St Homobonus, patron of business people and cloth merchants, you who conducted your affairs with perfect honesty and charity, intercede for all who engage in trade and commerce. Obtain for them integrity, fairness, and the grace to use their profits for the glory of God and the good of the poor. Amen."
+},
+{
+"id": "cpl-0461",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração a Santo Homobono",
+"back": "St Homobonus, patron of business people and cloth merchants, you who conducted your affairs with perfect honesty and charity, intercede for all who engage in trade and commerce. Obtain for them integrity, fairness, and the grace to use their profits for the glory of God and the good of the poor. Amen."
+},
+{
+"id": "cpl-0461",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera a sant’Omobono",
+"back": "St Homobonus, patron of business people and cloth merchants, you who conducted your affairs with perfect honesty and charity, intercede for all who engage in trade and commerce. Obtain for them integrity, fairness, and the grace to use their profits for the glory of God and the good of the poor. Amen."
+},
+{
+"id": "cpl-0462",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en Proverbios 16:11",
+"back": "Weight and balance are judgments of the Lord: and all the weights of the bag are his work. Lord, grant that all business dealings may be conducted with honesty and justice, as in your sight. Amen."
+},
+{
+"id": "cpl-0462",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière d’après Proverbes 16:11",
+"back": "Weight and balance are judgments of the Lord: and all the weights of the bag are his work. Lord, grant that all business dealings may be conducted with honesty and justice, as in your sight. Amen."
+},
+{
+"id": "cpl-0462",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada em Provérbios 16:11",
+"back": "Weight and balance are judgments of the Lord: and all the weights of the bag are his work. Lord, grant that all business dealings may be conducted with honesty and justice, as in your sight. Amen."
+},
+{
+"id": "cpl-0462",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera da Proverbi 16:11",
+"back": "Weight and balance are judgments of the Lord: and all the weights of the bag are his work. Lord, grant that all business dealings may be conducted with honesty and justice, as in your sight. Amen."
+},
+{
+"id": "cpl-0463",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por el éxito según la voluntad de Dios",
+"back": "Lord, if it be your will, grant success to the work of my hands. Yet not my will, but yours be done. Whether you give success or allow failure, may I accept all from your hand and seek only your greater glory. Amen."
+},
+{
+"id": "cpl-0463",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour la réussite selon la volonté de Dieu",
+"back": "Lord, if it be your will, grant success to the work of my hands. Yet not my will, but yours be done. Whether you give success or allow failure, may I accept all from your hand and seek only your greater glory. Amen."
+},
+{
+"id": "cpl-0463",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pelo êxito segundo a vontade de Deus",
+"back": "Lord, if it be your will, grant success to the work of my hands. Yet not my will, but yours be done. Whether you give success or allow failure, may I accept all from your hand and seek only your greater glory. Amen."
+},
+{
+"id": "cpl-0463",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per il successo secondo la volontà di Dio",
+"back": "Lord, if it be your will, grant success to the work of my hands. Yet not my will, but yours be done. Whether you give success or allow failure, may I accept all from your hand and seek only your greater glory. Amen."
+},
+{
+"id": "cpl-0464",
+"lang": "es",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Oración basada en 1 Corintios 10:31",
+"back": "Whether I eat or drink, or whatever else I do, let me do all to the glory of God. May every success be ordered to your praise, and every effort be an offering to you."
+},
+{
+"id": "cpl-0464",
+"lang": "fr",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Prière d’après 1 Corinthiens 10:31",
+"back": "Whether I eat or drink, or whatever else I do, let me do all to the glory of God. May every success be ordered to your praise, and every effort be an offering to you."
+},
+{
+"id": "cpl-0464",
+"lang": "pt",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Oração baseada em 1 Coríntios 10:31",
+"back": "Whether I eat or drink, or whatever else I do, let me do all to the glory of God. May every success be ordered to your praise, and every effort be an offering to you."
+},
+{
+"id": "cpl-0464",
+"lang": "it",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Preghiera da 1 Corinzi 10:31",
+"back": "Whether I eat or drink, or whatever else I do, let me do all to the glory of God. May every success be ordered to your praise, and every effort be an offering to you."
+},
+{
+"id": "cpl-0465",
+"lang": "es",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oración basada en el Salmo 90:17",
+"back": "And let the brightness of the Lord our God be upon us: and direct the works of our hands over us; yes, direct the work of our hands. Lord, bless and prosper the work you have given me to do, according to your holy will. Amen."
+},
+{
+"id": "cpl-0465",
+"lang": "fr",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Prière d’après le Psaume 90:17",
+"back": "And let the brightness of the Lord our God be upon us: and direct the works of our hands over us; yes, direct the work of our hands. Lord, bless and prosper the work you have given me to do, according to your holy will. Amen."
+},
+{
+"id": "cpl-0465",
+"lang": "pt",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oração baseada no Salmo 90:17",
+"back": "And let the brightness of the Lord our God be upon us: and direct the works of our hands over us; yes, direct the work of our hands. Lord, bless and prosper the work you have given me to do, according to your holy will. Amen."
+},
+{
+"id": "cpl-0465",
+"lang": "it",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Preghiera dal Salmo 90:17",
+"back": "And let the brightness of the Lord our God be upon us: and direct the works of our hands over us; yes, direct the work of our hands. Lord, bless and prosper the work you have given me to do, according to your holy will. Amen."
+},
+{
+"id": "cpl-0466",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por el buen uso del dinero",
+"back": "Lord, you have said that we cannot serve both God and mammon. Grant me the wisdom to use material goods rightly, to be generous to the poor, to avoid both greed and waste, and to seek first your kingdom. Amen."
+},
+{
+"id": "cpl-0466",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour le bon usage de l’argent",
+"back": "Lord, you have said that we cannot serve both God and mammon. Grant me the wisdom to use material goods rightly, to be generous to the poor, to avoid both greed and waste, and to seek first your kingdom. Amen."
+},
+{
+"id": "cpl-0466",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pelo bom uso do dinheiro",
+"back": "Lord, you have said that we cannot serve both God and mammon. Grant me the wisdom to use material goods rightly, to be generous to the poor, to avoid both greed and waste, and to seek first your kingdom. Amen."
+},
+{
+"id": "cpl-0466",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per il buon uso del denaro",
+"back": "Lord, you have said that we cannot serve both God and mammon. Grant me the wisdom to use material goods rightly, to be generous to the poor, to avoid both greed and waste, and to seek first your kingdom. Amen."
+},
+{
+"id": "cpl-0467",
+"lang": "es",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Oración basada en 1 Timoteo 6:17–19",
+"back": "Charge the rich of this world not to be high-minded, nor to trust in the uncertainty of riches, but in the living God, who gives us abundantly all things to enjoy. Lord, teach me to be rich in good works, generous and ready to share. Amen."
+},
+{
+"id": "cpl-0467",
+"lang": "fr",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Prière d’après 1 Timothée 6:17–19",
+"back": "Charge the rich of this world not to be high-minded, nor to trust in the uncertainty of riches, but in the living God, who gives us abundantly all things to enjoy. Lord, teach me to be rich in good works, generous and ready to share. Amen."
+},
+{
+"id": "cpl-0467",
+"lang": "pt",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Oração baseada em 1 Timóteo 6:17–19",
+"back": "Charge the rich of this world not to be high-minded, nor to trust in the uncertainty of riches, but in the living God, who gives us abundantly all things to enjoy. Lord, teach me to be rich in good works, generous and ready to share. Amen."
+},
+{
+"id": "cpl-0467",
+"lang": "it",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Preghiera da 1 Timoteo 6:17–19",
+"back": "Charge the rich of this world not to be high-minded, nor to trust in the uncertainty of riches, but in the living God, who gives us abundantly all things to enjoy. Lord, teach me to be rich in good works, generous and ready to share. Amen."
+},
+{
+"id": "cpl-0468",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en Proverbios 3:9–10",
+"back": "Honour the Lord with your substance, and give him of the first of all your fruits: and your barns shall be filled with abundance. Lord, grant me the wisdom to put you first in the use of all that you have given me. Amen."
+},
+{
+"id": "cpl-0468",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière d’après Proverbes 3:9–10",
+"back": "Honour the Lord with your substance, and give him of the first of all your fruits: and your barns shall be filled with abundance. Lord, grant me the wisdom to put you first in the use of all that you have given me. Amen."
+},
+{
+"id": "cpl-0468",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada em Provérbios 3:9–10",
+"back": "Honour the Lord with your substance, and give him of the first of all your fruits: and your barns shall be filled with abundance. Lord, grant me the wisdom to put you first in the use of all that you have given me. Amen."
+},
+{
+"id": "cpl-0468",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera da Proverbi 3:9–10",
+"back": "Honour the Lord with your substance, and give him of the first of all your fruits: and your barns shall be filled with abundance. Lord, grant me the wisdom to put you first in the use of all that you have given me. Amen."
+},
+{
+"id": "cpl-0469",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración en tiempo de deudas",
+"back": "Lord, you know the burden of debt that weighs upon me. Grant me patience, prudence and perseverance in working to pay what I owe. Protect me from discouragement and from further injustice, and help me to trust in your providence. Amen."
+},
+{
+"id": "cpl-0469",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière en temps de dettes",
+"back": "Lord, you know the burden of debt that weighs upon me. Grant me patience, prudence and perseverance in working to pay what I owe. Protect me from discouragement and from further injustice, and help me to trust in your providence. Amen."
+},
+{
+"id": "cpl-0469",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração em tempo de dívidas",
+"back": "Lord, you know the burden of debt that weighs upon me. Grant me patience, prudence and perseverance in working to pay what I owe. Protect me from discouragement and from further injustice, and help me to trust in your providence. Amen."
+},
+{
+"id": "cpl-0469",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera nel tempo dei debiti",
+"back": "Lord, you know the burden of debt that weighs upon me. Grant me patience, prudence and perseverance in working to pay what I owe. Protect me from discouragement and from further injustice, and help me to trust in your providence. Amen."
+},
+{
+"id": "cpl-0470",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración a san José en dificultades económicas",
+"back": "St Joseph, who knew the trials of providing for the Holy Family, I turn to you in this time of debt and financial pressure. Obtain for me the grace to meet my obligations honestly, to avoid all injustice, and to trust that God will not abandon those who call upon him. Amen."
+},
+{
+"id": "cpl-0470",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière à saint Joseph dans les difficultés financières",
+"back": "St Joseph, who knew the trials of providing for the Holy Family, I turn to you in this time of debt and financial pressure. Obtain for me the grace to meet my obligations honestly, to avoid all injustice, and to trust that God will not abandon those who call upon him. Amen."
+},
+{
+"id": "cpl-0470",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração a São José nas dificuldades financeiras",
+"back": "St Joseph, who knew the trials of providing for the Holy Family, I turn to you in this time of debt and financial pressure. Obtain for me the grace to meet my obligations honestly, to avoid all injustice, and to trust that God will not abandon those who call upon him. Amen."
+},
+{
+"id": "cpl-0470",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera a san Giuseppe nelle difficoltà economiche",
+"back": "St Joseph, who knew the trials of providing for the Holy Family, I turn to you in this time of debt and financial pressure. Obtain for me the grace to meet my obligations honestly, to avoid all injustice, and to trust that God will not abandon those who call upon him. Amen."
+},
+{
+"id": "cpl-0471",
+"lang": "es",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oración basada en Romanos 13:8",
+"back": "Owe no man anything, but to love one another. Lord, help me to discharge my debts as soon as I am able, and grant that in all things I may walk in justice and charity. Amen."
+},
+{
+"id": "cpl-0471",
+"lang": "fr",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Prière d’après Romains 13:8",
+"back": "Owe no man anything, but to love one another. Lord, help me to discharge my debts as soon as I am able, and grant that in all things I may walk in justice and charity. Amen."
+},
+{
+"id": "cpl-0471",
+"lang": "pt",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oração baseada em Romanos 13:8",
+"back": "Owe no man anything, but to love one another. Lord, help me to discharge my debts as soon as I am able, and grant that in all things I may walk in justice and charity. Amen."
+},
+{
+"id": "cpl-0471",
+"lang": "it",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Preghiera da Romani 13:8",
+"back": "Owe no man anything, but to love one another. Lord, help me to discharge my debts as soon as I am able, and grant that in all things I may walk in justice and charity. Amen."
+},
+{
+"id": "cpl-0472",
+"lang": "es",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oración por la generosidad (san Ignacio de Loyola)",
+"back": "Dearest Lord, teach me to be generous. Teach me to serve you as you deserve: to give and not to count the cost; to fight and not to heed the wounds; to toil and not to seek for rest; to labour and not to ask for reward, except to know that I am doing your will. Amen."
+},
+{
+"id": "cpl-0472",
+"lang": "fr",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Prière pour la générosité (saint Ignace de Loyola)",
+"back": "Dearest Lord, teach me to be generous. Teach me to serve you as you deserve: to give and not to count the cost; to fight and not to heed the wounds; to toil and not to seek for rest; to labour and not to ask for reward, except to know that I am doing your will. Amen."
+},
+{
+"id": "cpl-0472",
+"lang": "pt",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oração pela generosidade (Santo Inácio de Loyola)",
+"back": "Dearest Lord, teach me to be generous. Teach me to serve you as you deserve: to give and not to count the cost; to fight and not to heed the wounds; to toil and not to seek for rest; to labour and not to ask for reward, except to know that I am doing your will. Amen."
+},
+{
+"id": "cpl-0472",
+"lang": "it",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Preghiera per la generosità (sant’Ignazio di Loyola)",
+"back": "Dearest Lord, teach me to be generous. Teach me to serve you as you deserve: to give and not to count the cost; to fight and not to heed the wounds; to toil and not to seek for rest; to labour and not to ask for reward, except to know that I am doing your will. Amen."
+},
+{
+"id": "cpl-0473",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de san Ignacio (Tomad, Señor)",
+"back": "Take, Lord, and receive all my liberty, my memory, my understanding and my entire will, all that I have and possess. You have given all to me. To you, O Lord, I return it. All is yours; dispose of it wholly according to your will. Give me only your love and your grace, for this is enough for me. Amen."
+},
+{
+"id": "cpl-0473",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière de saint Ignace (Suscipe)",
+"back": "Take, Lord, and receive all my liberty, my memory, my understanding and my entire will, all that I have and possess. You have given all to me. To you, O Lord, I return it. All is yours; dispose of it wholly according to your will. Give me only your love and your grace, for this is enough for me. Amen."
+},
+{
+"id": "cpl-0473",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de Santo Inácio (Tomai, Senhor)",
+"back": "Take, Lord, and receive all my liberty, my memory, my understanding and my entire will, all that I have and possess. You have given all to me. To you, O Lord, I return it. All is yours; dispose of it wholly according to your will. Give me only your love and your grace, for this is enough for me. Amen."
+},
+{
+"id": "cpl-0473",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di sant’Ignazio (Prendi, Signore)",
+"back": "Take, Lord, and receive all my liberty, my memory, my understanding and my entire will, all that I have and possess. You have given all to me. To you, O Lord, I return it. All is yours; dispose of it wholly according to your will. Give me only your love and your grace, for this is enough for me. Amen."
+},
+{
+"id": "cpl-0474",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en 2 Corintios 9:7",
+"back": "Lord, make me a cheerful giver, for you love a cheerful giver. Grant that I may give freely, not reluctantly or under compulsion, but with a joyful heart that trusts in your providence. Amen."
+},
+{
+"id": "cpl-0474",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière d’après 2 Corinthiens 9:7",
+"back": "Lord, make me a cheerful giver, for you love a cheerful giver. Grant that I may give freely, not reluctantly or under compulsion, but with a joyful heart that trusts in your providence. Amen."
+},
+{
+"id": "cpl-0474",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada em 2 Coríntios 9:7",
+"back": "Lord, make me a cheerful giver, for you love a cheerful giver. Grant that I may give freely, not reluctantly or under compulsion, but with a joyful heart that trusts in your providence. Amen."
+},
+{
+"id": "cpl-0474",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera da 2 Corinzi 9:7",
+"back": "Lord, make me a cheerful giver, for you love a cheerful giver. Grant that I may give freely, not reluctantly or under compulsion, but with a joyful heart that trusts in your providence. Amen."
+},
+{
+"id": "cpl-0475",
+"lang": "es",
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "Oración basada en la parábola de los talentos",
+"back": "(Matthew 25:21) Well done, good and faithful servant, because you have been faithful over a few things, I will place you over many things: enter into the joy of your lord. Lord, help me to be a faithful steward of every talent you have entrusted to me, that I may one day hear these words from you. Amen."
+},
+{
+"id": "cpl-0475",
+"lang": "fr",
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "Prière d’après la parabole des talents",
+"back": "(Matthew 25:21) Well done, good and faithful servant, because you have been faithful over a few things, I will place you over many things: enter into the joy of your lord. Lord, help me to be a faithful steward of every talent you have entrusted to me, that I may one day hear these words from you. Amen."
+},
+{
+"id": "cpl-0475",
+"lang": "pt",
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "Oração baseada na parábola dos talentos",
+"back": "(Matthew 25:21) Well done, good and faithful servant, because you have been faithful over a few things, I will place you over many things: enter into the joy of your lord. Lord, help me to be a faithful steward of every talent you have entrusted to me, that I may one day hear these words from you. Amen."
+},
+{
+"id": "cpl-0475",
+"lang": "it",
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "Preghiera dalla parabola dei talenti",
+"back": "(Matthew 25:21) Well done, good and faithful servant, because you have been faithful over a few things, I will place you over many things: enter into the joy of your lord. Lord, help me to be a faithful steward of every talent you have entrusted to me, that I may one day hear these words from you. Amen."
+},
+{
+"id": "cpl-0476",
+"lang": "es",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oración por la santificación del trabajo",
+"back": "O God, who through the labour of human hands sustain and enrich the world, grant that all who work may do so honestly and justly, offering their daily toil in union with the work of Christ, who laboured as a carpenter in Nazareth. Amen."
+},
+{
+"id": "cpl-0476",
+"lang": "fr",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Prière pour la sanctification du travail",
+"back": "O God, who through the labour of human hands sustain and enrich the world, grant that all who work may do so honestly and justly, offering their daily toil in union with the work of Christ, who laboured as a carpenter in Nazareth. Amen."
+},
+{
+"id": "cpl-0476",
+"lang": "pt",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oração pela santificação do trabalho",
+"back": "O God, who through the labour of human hands sustain and enrich the world, grant that all who work may do so honestly and justly, offering their daily toil in union with the work of Christ, who laboured as a carpenter in Nazareth. Amen."
+},
+{
+"id": "cpl-0476",
+"lang": "it",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Preghiera per la santificazione del lavoro",
+"back": "O God, who through the labour of human hands sustain and enrich the world, grant that all who work may do so honestly and justly, offering their daily toil in union with the work of Christ, who laboured as a carpenter in Nazareth. Amen."
+},
+{
+"id": "cpl-0477",
+"lang": "es",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Oración basada en Eclesiastés 3:13",
+"back": "For every man who eats and drinks and sees good in his labour, this is the gift of God. Lord, let me receive my daily work as your gift, and find in it honest satisfaction and thanksgiving. Amen."
+},
+{
+"id": "cpl-0477",
+"lang": "fr",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Prière d’après l’Ecclésiaste 3:13",
+"back": "For every man who eats and drinks and sees good in his labour, this is the gift of God. Lord, let me receive my daily work as your gift, and find in it honest satisfaction and thanksgiving. Amen."
+},
+{
+"id": "cpl-0477",
+"lang": "pt",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Oração baseada em Eclesiastes 3:13",
+"back": "For every man who eats and drinks and sees good in his labour, this is the gift of God. Lord, let me receive my daily work as your gift, and find in it honest satisfaction and thanksgiving. Amen."
+},
+{
+"id": "cpl-0477",
+"lang": "it",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Preghiera da Qoèlet 3:13",
+"back": "For every man who eats and drinks and sees good in his labour, this is the gift of God. Lord, let me receive my daily work as your gift, and find in it honest satisfaction and thanksgiving. Amen."
+},
+{
+"id": "cpl-0478",
+"lang": "es",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oración por los que dan trabajo",
+"back": "Lord Jesus Christ, who worked with your hands in the workshop of Nazareth, grant to all employers the grace to treat those who work under them with justice, respect and charity. May they never exploit the labour of others, but rather seek the true good of their workers and the glory of your Name. Amen."
+},
+{
+"id": "cpl-0478",
+"lang": "fr",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Prière pour les employeurs",
+"back": "Lord Jesus Christ, who worked with your hands in the workshop of Nazareth, grant to all employers the grace to treat those who work under them with justice, respect and charity. May they never exploit the labour of others, but rather seek the true good of their workers and the glory of your Name. Amen."
+},
+{
+"id": "cpl-0478",
+"lang": "pt",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oração pelos empregadores",
+"back": "Lord Jesus Christ, who worked with your hands in the workshop of Nazareth, grant to all employers the grace to treat those who work under them with justice, respect and charity. May they never exploit the labour of others, but rather seek the true good of their workers and the glory of your Name. Amen."
+},
+{
+"id": "cpl-0478",
+"lang": "it",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Preghiera per i datori di lavoro",
+"back": "Lord Jesus Christ, who worked with your hands in the workshop of Nazareth, grant to all employers the grace to treat those who work under them with justice, respect and charity. May they never exploit the labour of others, but rather seek the true good of their workers and the glory of your Name. Amen."
+},
+{
+"id": "cpl-0479",
+"lang": "es",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oración invocando a san José",
+"back": "St Joseph, guardian of the Holy Family and model of just labour, intercede for all who employ others. Obtain for them the wisdom to provide just wages, safe conditions, and respect for the dignity of every worker. Amen."
+},
+{
+"id": "cpl-0479",
+"lang": "fr",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Prière à saint Joseph",
+"back": "St Joseph, guardian of the Holy Family and model of just labour, intercede for all who employ others. Obtain for them the wisdom to provide just wages, safe conditions, and respect for the dignity of every worker. Amen."
+},
+{
+"id": "cpl-0479",
+"lang": "pt",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oração invocando São José",
+"back": "St Joseph, guardian of the Holy Family and model of just labour, intercede for all who employ others. Obtain for them the wisdom to provide just wages, safe conditions, and respect for the dignity of every worker. Amen."
+},
+{
+"id": "cpl-0479",
+"lang": "it",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Preghiera a san Giuseppe",
+"back": "St Joseph, guardian of the Holy Family and model of just labour, intercede for all who employ others. Obtain for them the wisdom to provide just wages, safe conditions, and respect for the dignity of every worker. Amen."
+},
+{
+"id": "cpl-0480",
+"lang": "es",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oración basada en Santiago 5:4",
+"back": "Lord, you have said that the wages of the labourers cry out to you. Grant that all employers may pay justly and promptly, and that they may never withhold what is due to those who work for them. Amen."
+},
+{
+"id": "cpl-0480",
+"lang": "fr",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Prière d’après Jacques 5:4",
+"back": "Lord, you have said that the wages of the labourers cry out to you. Grant that all employers may pay justly and promptly, and that they may never withhold what is due to those who work for them. Amen."
+},
+{
+"id": "cpl-0480",
+"lang": "pt",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oração baseada em Tiago 5:4",
+"back": "Lord, you have said that the wages of the labourers cry out to you. Grant that all employers may pay justly and promptly, and that they may never withhold what is due to those who work for them. Amen."
+},
+{
+"id": "cpl-0480",
+"lang": "it",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Preghiera da Giacomo 5:4",
+"back": "Lord, you have said that the wages of the labourers cry out to you. Grant that all employers may pay justly and promptly, and that they may never withhold what is due to those who work for them. Amen."
+},
+{
+"id": "cpl-0481",
+"lang": "es",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oración por los trabajadores",
+"back": "O God, who have commanded us to work by the sweat of our brow, grant to all employees the grace of diligence, honesty and perseverance. May they perform their duties faithfully, offer their labour to you, and find in their work a means of sanctification. Amen."
+},
+{
+"id": "cpl-0481",
+"lang": "fr",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Prière pour les travailleurs",
+"back": "O God, who have commanded us to work by the sweat of our brow, grant to all employees the grace of diligence, honesty and perseverance. May they perform their duties faithfully, offer their labour to you, and find in their work a means of sanctification. Amen."
+},
+{
+"id": "cpl-0481",
+"lang": "pt",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oração pelos trabalhadores",
+"back": "O God, who have commanded us to work by the sweat of our brow, grant to all employees the grace of diligence, honesty and perseverance. May they perform their duties faithfully, offer their labour to you, and find in their work a means of sanctification. Amen."
+},
+{
+"id": "cpl-0481",
+"lang": "it",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Preghiera per i lavoratori",
+"back": "O God, who have commanded us to work by the sweat of our brow, grant to all employees the grace of diligence, honesty and perseverance. May they perform their duties faithfully, offer their labour to you, and find in their work a means of sanctification. Amen."
+},
+{
+"id": "cpl-0482",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración a san José Obrero",
+"back": "St Joseph, obtain for me the grace to work conscientiously, with purity of intention and detachment from self, keeping always before my eyes the hour of death and the account I must render of time lost and talents unused. Amen."
+},
+{
+"id": "cpl-0482",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière à saint Joseph artisan",
+"back": "St Joseph, obtain for me the grace to work conscientiously, with purity of intention and detachment from self, keeping always before my eyes the hour of death and the account I must render of time lost and talents unused. Amen."
+},
+{
+"id": "cpl-0482",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração a São José Operário",
+"back": "St Joseph, obtain for me the grace to work conscientiously, with purity of intention and detachment from self, keeping always before my eyes the hour of death and the account I must render of time lost and talents unused. Amen."
+},
+{
+"id": "cpl-0482",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera a san Giuseppe lavoratore",
+"back": "St Joseph, obtain for me the grace to work conscientiously, with purity of intention and detachment from self, keeping always before my eyes the hour of death and the account I must render of time lost and talents unused. Amen."
+},
+{
+"id": "cpl-0483",
+"lang": "es",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Oración basada en Efesios 6:7",
+"back": "Lord, grant that I may serve with a good will, as to the Lord, and not to men: knowing that whatever good thing any man shall do, the same shall he receive from the Lord. Amen."
+},
+{
+"id": "cpl-0483",
+"lang": "fr",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Prière d’après Éphésiens 6:7",
+"back": "Lord, grant that I may serve with a good will, as to the Lord, and not to men: knowing that whatever good thing any man shall do, the same shall he receive from the Lord. Amen."
+},
+{
+"id": "cpl-0483",
+"lang": "pt",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Oração baseada em Efésios 6:7",
+"back": "Lord, grant that I may serve with a good will, as to the Lord, and not to men: knowing that whatever good thing any man shall do, the same shall he receive from the Lord. Amen."
+},
+{
+"id": "cpl-0483",
+"lang": "it",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Preghiera da Efesini 6:7",
+"back": "Lord, grant that I may serve with a good will, as to the Lord, and not to men: knowing that whatever good thing any man shall do, the same shall he receive from the Lord. Amen."
+},
+{
+"id": "cpl-0484",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración a san Isidro Labrador",
+"back": "O God, who taught Adam the simple art of tilling the soil, and who through Jesus Christ, the true vine, revealed yourself the husbandman of our souls, deign, we pray, through the merits of blessed Isidore, to instil into our hearts a horror of sin and a love of prayer, so that, working the soil in the sweat of our brow, we may enjoy eternal happiness in heaven. Amen."
+},
+{
+"id": "cpl-0484",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière à saint Isidore le laboureur",
+"back": "O God, who taught Adam the simple art of tilling the soil, and who through Jesus Christ, the true vine, revealed yourself the husbandman of our souls, deign, we pray, through the merits of blessed Isidore, to instil into our hearts a horror of sin and a love of prayer, so that, working the soil in the sweat of our brow, we may enjoy eternal happiness in heaven. Amen."
+},
+{
+"id": "cpl-0484",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração a Santo Isidro Lavrador",
+"back": "O God, who taught Adam the simple art of tilling the soil, and who through Jesus Christ, the true vine, revealed yourself the husbandman of our souls, deign, we pray, through the merits of blessed Isidore, to instil into our hearts a horror of sin and a love of prayer, so that, working the soil in the sweat of our brow, we may enjoy eternal happiness in heaven. Amen."
+},
+{
+"id": "cpl-0484",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera a sant’Isidoro agricoltore",
+"back": "O God, who taught Adam the simple art of tilling the soil, and who through Jesus Christ, the true vine, revealed yourself the husbandman of our souls, deign, we pray, through the merits of blessed Isidore, to instil into our hearts a horror of sin and a love of prayer, so that, working the soil in the sweat of our brow, we may enjoy eternal happiness in heaven. Amen."
+},
+{
+"id": "cpl-0485",
+"lang": "es",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Oración por los frutos de la tierra",
+"back": "Bless, O Lord, the fruits of the earth and the labours of those who work the land. Grant favourable weather, protect the crops from harm, and give to all who till the soil the reward of their honest labour. Amen."
+},
+{
+"id": "cpl-0485",
+"lang": "fr",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Prière pour les fruits de la terre",
+"back": "Bless, O Lord, the fruits of the earth and the labours of those who work the land. Grant favourable weather, protect the crops from harm, and give to all who till the soil the reward of their honest labour. Amen."
+},
+{
+"id": "cpl-0485",
+"lang": "pt",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Oração pelos frutos da terra",
+"back": "Bless, O Lord, the fruits of the earth and the labours of those who work the land. Grant favourable weather, protect the crops from harm, and give to all who till the soil the reward of their honest labour. Amen."
+},
+{
+"id": "cpl-0485",
+"lang": "it",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Preghiera per i frutti della terra",
+"back": "Bless, O Lord, the fruits of the earth and the labours of those who work the land. Grant favourable weather, protect the crops from harm, and give to all who till the soil the reward of their honest labour. Amen."
+},
+{
+"id": "cpl-0486",
+"lang": "es",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Oración basada en el Salmo 104",
+"back": "Bringing forth grass for cattle, and herbs for the service of men, that you may bring bread out of the earth. Lord, bless the work of farmers and make the earth yield its increase for the good of all. Amen."
+},
+{
+"id": "cpl-0486",
+"lang": "fr",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Prière d’après le Psaume 104",
+"back": "Bringing forth grass for cattle, and herbs for the service of men, that you may bring bread out of the earth. Lord, bless the work of farmers and make the earth yield its increase for the good of all. Amen."
+},
+{
+"id": "cpl-0486",
+"lang": "pt",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Oração baseada no Salmo 104",
+"back": "Bringing forth grass for cattle, and herbs for the service of men, that you may bring bread out of the earth. Lord, bless the work of farmers and make the earth yield its increase for the good of all. Amen."
+},
+{
+"id": "cpl-0486",
+"lang": "it",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Preghiera dal Salmo 104",
+"back": "Bringing forth grass for cattle, and herbs for the service of men, that you may bring bread out of the earth. Lord, bless the work of farmers and make the earth yield its increase for the good of all. Amen."
+},
+{
+"id": "cpl-0487",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "1. Oración por los maestros",
+"back": "Lord Jesus Christ, who are the Way, the Truth and the Life, grant to all teachers the grace to form the minds and hearts of their students in wisdom, truth and virtue. May they teach with patience, clarity and love, and lead those entrusted to them closer to you. Amen."
+},
+{
+"id": "cpl-0487",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "1. Prière pour les enseignants",
+"back": "Lord Jesus Christ, who are the Way, the Truth and the Life, grant to all teachers the grace to form the minds and hearts of their students in wisdom, truth and virtue. May they teach with patience, clarity and love, and lead those entrusted to them closer to you. Amen."
+},
+{
+"id": "cpl-0487",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "1. Oração pelos professores",
+"back": "Lord Jesus Christ, who are the Way, the Truth and the Life, grant to all teachers the grace to form the minds and hearts of their students in wisdom, truth and virtue. May they teach with patience, clarity and love, and lead those entrusted to them closer to you. Amen."
+},
+{
+"id": "cpl-0487",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "1. Preghiera per gli insegnanti",
+"back": "Lord Jesus Christ, who are the Way, the Truth and the Life, grant to all teachers the grace to form the minds and hearts of their students in wisdom, truth and virtue. May they teach with patience, clarity and love, and lead those entrusted to them closer to you. Amen."
+},
+{
+"id": "cpl-0488",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración invocando a san Juan Bautista de La Salle",
+"back": "St John Baptist de La Salle, patron of teachers, obtain for all educators the spirit of faith, zeal for the salvation of souls, and the patience to form the young according to the heart of Christ. Amen."
+},
+{
+"id": "cpl-0488",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière à saint Jean-Baptiste de La Salle",
+"back": "St John Baptist de La Salle, patron of teachers, obtain for all educators the spirit of faith, zeal for the salvation of souls, and the patience to form the young according to the heart of Christ. Amen."
+},
+{
+"id": "cpl-0488",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração invocando São João Batista de La Salle",
+"back": "St John Baptist de La Salle, patron of teachers, obtain for all educators the spirit of faith, zeal for the salvation of souls, and the patience to form the young according to the heart of Christ. Amen."
+},
+{
+"id": "cpl-0488",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera a san Giovanni Battista de La Salle",
+"back": "St John Baptist de La Salle, patron of teachers, obtain for all educators the spirit of faith, zeal for the salvation of souls, and the patience to form the young according to the heart of Christ. Amen."
+},
+{
+"id": "cpl-0489",
+"lang": "es",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oración basada en Santiago 3:1",
+"back": "Lord, you have said that not many should become teachers, for we who teach shall be judged with greater strictness. Grant to all teachers the humility, wisdom and faithfulness needed to carry out this serious responsibility. Amen."
+},
+{
+"id": "cpl-0489",
+"lang": "fr",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Prière d’après Jacques 3:1",
+"back": "Lord, you have said that not many should become teachers, for we who teach shall be judged with greater strictness. Grant to all teachers the humility, wisdom and faithfulness needed to carry out this serious responsibility. Amen."
+},
+{
+"id": "cpl-0489",
+"lang": "pt",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oração baseada em Tiago 3:1",
+"back": "Lord, you have said that not many should become teachers, for we who teach shall be judged with greater strictness. Grant to all teachers the humility, wisdom and faithfulness needed to carry out this serious responsibility. Amen."
+},
+{
+"id": "cpl-0489",
+"lang": "it",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Preghiera da Giacomo 3:1",
+"back": "Lord, you have said that not many should become teachers, for we who teach shall be judged with greater strictness. Grant to all teachers the humility, wisdom and faithfulness needed to carry out this serious responsibility. Amen."
+},
+{
+"id": "cpl-0490",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por los que cuidan a los enfermos",
+"back": "Lord Jesus Christ, who went about doing good and healing all, bless all doctors, nurses and healthcare workers. Grant them skill, compassion and perseverance in their care of the sick. May they see your face in every patient and serve with the charity of the Good Samaritan. Amen."
+},
+{
+"id": "cpl-0490",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour ceux qui soignent les malades",
+"back": "Lord Jesus Christ, who went about doing good and healing all, bless all doctors, nurses and healthcare workers. Grant them skill, compassion and perseverance in their care of the sick. May they see your face in every patient and serve with the charity of the Good Samaritan. Amen."
+},
+{
+"id": "cpl-0490",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pelos que cuidam dos doentes",
+"back": "Lord Jesus Christ, who went about doing good and healing all, bless all doctors, nurses and healthcare workers. Grant them skill, compassion and perseverance in their care of the sick. May they see your face in every patient and serve with the charity of the Good Samaritan. Amen."
+},
+{
+"id": "cpl-0490",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per chi cura i malati",
+"back": "Lord Jesus Christ, who went about doing good and healing all, bless all doctors, nurses and healthcare workers. Grant them skill, compassion and perseverance in their care of the sick. May they see your face in every patient and serve with the charity of the Good Samaritan. Amen."
+},
+{
+"id": "cpl-0491",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración a san Damián de Molokai por los trabajadores sanitarios",
+"back": "St Damien of Molokai, you gave your life in loving service to those whom others feared to touch, that they might know they were not abandoned. Intercede for all healthcare workers who serve the suffering today. Obtain for them your own courage, tenderness and total gift of self. Amen."
+},
+{
+"id": "cpl-0491",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière à saint Damien de Molokai pour les soignants",
+"back": "St Damien of Molokai, you gave your life in loving service to those whom others feared to touch, that they might know they were not abandoned. Intercede for all healthcare workers who serve the suffering today. Obtain for them your own courage, tenderness and total gift of self. Amen."
+},
+{
+"id": "cpl-0491",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração a São Damião de Molokai pelos profissionais de saúde",
+"back": "St Damien of Molokai, you gave your life in loving service to those whom others feared to touch, that they might know they were not abandoned. Intercede for all healthcare workers who serve the suffering today. Obtain for them your own courage, tenderness and total gift of self. Amen."
+},
+{
+"id": "cpl-0491",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera a san Damiano di Molokai per gli operatori sanitari",
+"back": "St Damien of Molokai, you gave your life in loving service to those whom others feared to touch, that they might know they were not abandoned. Intercede for all healthcare workers who serve the suffering today. Obtain for them your own courage, tenderness and total gift of self. Amen."
+},
+{
+"id": "cpl-0492",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en Mateo 25:36",
+"back": "Lord, you have said: “I was sick and you visited me.” Grant to all who care for the sick the grace to recognise you in those they serve, and to receive the reward promised to those who show mercy. Amen."
+},
+{
+"id": "cpl-0492",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière d’après Matthieu 25:36",
+"back": "Lord, you have said: “I was sick and you visited me.” Grant to all who care for the sick the grace to recognise you in those they serve, and to receive the reward promised to those who show mercy. Amen."
+},
+{
+"id": "cpl-0492",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada em Mateus 25:36",
+"back": "Lord, you have said: “I was sick and you visited me.” Grant to all who care for the sick the grace to recognise you in those they serve, and to receive the reward promised to those who show mercy. Amen."
+},
+{
+"id": "cpl-0492",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera da Matteo 25:36",
+"back": "Lord, you have said: “I was sick and you visited me.” Grant to all who care for the sick the grace to recognise you in those they serve, and to receive the reward promised to those who show mercy. Amen."
+},
+{
+"id": "cpl-0493",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por los que protegen y rescatan",
+"back": "Lord God, protector of all who call upon you, bless the men and women of the emergency services: police, firefighters, paramedics and all who risk their lives to protect and save others. Grant them courage, prudence and safety in danger, and the knowledge that they serve you in serving their neighbour. Amen."
+},
+{
+"id": "cpl-0493",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour ceux qui protègent et secourent",
+"back": "Lord God, protector of all who call upon you, bless the men and women of the emergency services: police, firefighters, paramedics and all who risk their lives to protect and save others. Grant them courage, prudence and safety in danger, and the knowledge that they serve you in serving their neighbour. Amen."
+},
+{
+"id": "cpl-0493",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pelos que protegem e socorrem",
+"back": "Lord God, protector of all who call upon you, bless the men and women of the emergency services: police, firefighters, paramedics and all who risk their lives to protect and save others. Grant them courage, prudence and safety in danger, and the knowledge that they serve you in serving their neighbour. Amen."
+},
+{
+"id": "cpl-0493",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per chi protegge e soccorre",
+"back": "Lord God, protector of all who call upon you, bless the men and women of the emergency services: police, firefighters, paramedics and all who risk their lives to protect and save others. Grant them courage, prudence and safety in danger, and the knowledge that they serve you in serving their neighbour. Amen."
+},
+{
+"id": "cpl-0494",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración invocando a san Miguel Arcángel",
+"back": "St Michael the Archangel, defend us in battle. Be the protection of those who protect others. Guard all emergency workers from physical and spiritual harm, and help them to be instruments of God’s justice and mercy. Amen."
+},
+{
+"id": "cpl-0494",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière à saint Michel Archange",
+"back": "St Michael the Archangel, defend us in battle. Be the protection of those who protect others. Guard all emergency workers from physical and spiritual harm, and help them to be instruments of God’s justice and mercy. Amen."
+},
+{
+"id": "cpl-0494",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração invocando São Miguel Arcanjo",
+"back": "St Michael the Archangel, defend us in battle. Be the protection of those who protect others. Guard all emergency workers from physical and spiritual harm, and help them to be instruments of God’s justice and mercy. Amen."
+},
+{
+"id": "cpl-0494",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera a san Michele Arcangelo",
+"back": "St Michael the Archangel, defend us in battle. Be the protection of those who protect others. Guard all emergency workers from physical and spiritual harm, and help them to be instruments of God’s justice and mercy. Amen."
+},
+{
+"id": "cpl-0495",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en Juan 15:13",
+"back": "Greater love than this no man has, that a man lay down his life for his friends. Lord, bless all who are ready to risk their lives for the safety of others, and grant them the reward of their selfless love. Amen."
+},
+{
+"id": "cpl-0495",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière d’après Jean 15:13",
+"back": "Greater love than this no man has, that a man lay down his life for his friends. Lord, bless all who are ready to risk their lives for the safety of others, and grant them the reward of their selfless love. Amen."
+},
+{
+"id": "cpl-0495",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada em João 15:13",
+"back": "Greater love than this no man has, that a man lay down his life for his friends. Lord, bless all who are ready to risk their lives for the safety of others, and grant them the reward of their selfless love. Amen."
+},
+{
+"id": "cpl-0495",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera da Giovanni 15:13",
+"back": "Greater love than this no man has, that a man lay down his life for his friends. Lord, bless all who are ready to risk their lives for the safety of others, and grant them the reward of their selfless love. Amen."
+},
+{
 "id": "cpl-0135",
 "lang": "es",
 "ok": true,
