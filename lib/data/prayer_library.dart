@@ -279,17 +279,12 @@ class PrayerLibrary {
 
   static const Prayer psalmTwentyThree = Prayer(
     title: 'Psalm 23',
-    attribution: 'The Psalter',
+    attribution: 'The Psalter · Douay-Rheims (Psalm 22 in the Vulgate)',
     category: 'Long Waiting',
     paragraphs: <String>[
-      'The Lord is my shepherd; I shall not want. He maketh me to lie down in '
-          'green pastures; he leadeth me beside the still waters. He restoreth '
-          'my soul.',
-      'Yea, though I walk through the valley of the shadow of death, I will '
-          'fear no evil, for thou art with me; thy rod and thy staff, they '
-          'comfort me.',
-      'Surely goodness and mercy shall follow me all the days of my life, and '
-          'I will dwell in the house of the Lord for ever.',
+      'The Lord ruleth me: and I shall want nothing. He hath set me in a place of pasture. He hath brought me up, on the water of refreshment: he hath converted my soul.',
+      'For though I should walk in the midst of the shadow of death, I will fear no evils, for thou art with me. Thy rod and thy staff, they have comforted me.',
+      'And thy mercy will follow me all the days of my life. And that I may dwell in the house of the Lord unto length of days.',
     ],
     aboutText:
         'The psalm said at sickbeds and gravesides, and by anyone '
@@ -847,7 +842,8 @@ class PrayerLibrary {
 
   static const Prayer divineMercyChaplet = Prayer(
     title: 'Chaplet of Divine Mercy',
-    attribution: 'St. Faustina Kowalska, 1935 · our translation from the Polish',
+    attribution:
+        'St. Faustina Kowalska, 1935 · our translation from the Polish',
     category: 'Trusting Mercy',
     paragraphs: <String>[
       'Eternal Father, I offer you the Body and Blood, the Soul and Divinity of your most beloved Son, our Lord Jesus Christ, in propitiation for our sins and those of the whole world.',
@@ -1020,16 +1016,12 @@ class PrayerLibrary {
 
   static const Prayer teDeum = Prayer(
     title: 'Te Deum',
-    attribution: 'Traditional, fourth century',
+    attribution: 'Traditional, fourth century · our translation from the Latin',
     category: 'Thanksgiving',
     paragraphs: <String>[
-      'We praise thee, O God; we acknowledge thee to be the Lord. All the '
-          'earth doth worship thee, the Father everlasting.',
-      'To thee all angels cry aloud, the heavens and all the powers therein. '
-          'Holy, holy, holy, Lord God of Sabaoth; heaven and earth are full '
-          'of the majesty of thy glory.',
-      'Day by day we magnify thee, and we worship thy name, ever world '
-          'without end. Vouchsafe, O Lord, to keep us this day without sin.',
+      'We praise You, O God; we acknowledge You to be the Lord. All the earth worships You, the Father everlasting.',
+      'To You all the Angels, to You the heavens and all the Powers, to You the Cherubim and Seraphim cry out without ceasing: Holy, holy, holy, Lord God of hosts; heaven and earth are full of the majesty of Your glory.',
+      'Day by day we bless You, and we praise Your name for ever, and for ever and ever. Be pleased, O Lord, to keep us this day without sin.',
     ],
     aboutText:
         'Sung when there is something to thank God for publicly — the '
@@ -1038,17 +1030,13 @@ class PrayerLibrary {
 
   static const Prayer canticleOfTheSun = Prayer(
     title: 'Canticle of the Sun',
-    attribution: 'St. Francis of Assisi, 1224',
+    attribution:
+        'St. Francis of Assisi, 1224 · our translation from the Umbrian',
     category: 'Thanksgiving',
     paragraphs: <String>[
-      'Most high, all powerful, all good Lord, all praise is yours, all '
-          'glory, all honour and all blessing.',
-      'Praised be you, my Lord, with all your creatures, especially Brother '
-          'Sun, who is the day, and through whom you give us light. He is '
-          'beautiful and radiant in all his splendour, and bears a likeness '
-          'of you, Most High One.',
-      'Praised be you, my Lord, through Sister Moon and the stars; in the '
-          'heavens you have made them bright, precious and fair.',
+      'Most High, all-powerful, good Lord, Yours are the praises, the glory and the honour and every blessing.',
+      'Praised be You, my Lord, with all Your creatures, especially my lord Brother Sun, who is the day, and through whom You give us light. And he is beautiful and radiant with great splendour; of You, Most High, he bears the likeness.',
+      'Praised be You, my Lord, for Sister Moon and the stars; in heaven You formed them, clear and precious and beautiful.',
     ],
     aboutText:
         'Composed by Francis when he was nearly blind and in constant '
@@ -1104,17 +1092,12 @@ class PrayerLibrary {
 
   static const Prayer magnificat = Prayer(
     title: 'The Magnificat',
-    attribution: 'The words of Our Lady, Luke 1',
+    attribution: 'The words of Our Lady, Luke 1 · Douay-Rheims',
     category: 'Canticles',
     paragraphs: <String>[
-      'My soul doth magnify the Lord, and my spirit hath rejoiced in God my '
-          'Saviour. For he hath regarded the lowliness of his handmaiden; for '
-          'behold, from henceforth all generations shall call me blessed.',
-      'For he that is mighty hath magnified me, and holy is his name. And his '
-          'mercy is on them that fear him throughout all generations.',
-      'He hath put down the mighty from their seat, and hath exalted the '
-          'humble and meek. He hath filled the hungry with good things, and '
-          'the rich he hath sent empty away.',
+      'My soul doth magnify the Lord. And my spirit hath rejoiced in God my Saviour. Because he hath regarded the humility of his handmaid; for behold from henceforth all generations shall call me blessed.',
+      'Because he that is mighty, hath done great things to me; and holy is his name. And his mercy is from generation unto generations, to them that fear him.',
+      'He hath put down the mighty from their seat, and hath exalted the humble. He hath filled the hungry with good things; and the rich he hath sent empty away.',
     ],
     aboutText:
         'Mary’s answer to Elizabeth, and the canticle of '
@@ -1123,16 +1106,11 @@ class PrayerLibrary {
 
   static const Prayer benedictus = Prayer(
     title: 'The Benedictus',
-    attribution: 'The words of Zechariah, Luke 1',
+    attribution: 'The words of Zechariah, Luke 1 · Douay-Rheims',
     category: 'Canticles',
     paragraphs: <String>[
-      'Blessed be the Lord God of Israel, for he hath visited and redeemed '
-          'his people, and hath raised up a horn of salvation for us in the '
-          'house of his servant David.',
-      'Through the tender mercy of our God, whereby the dayspring from on '
-          'high hath visited us, to give light to them that sit in darkness '
-          'and in the shadow of death, and to guide our feet into the way of '
-          'peace.',
+      'Blessed be the Lord God of Israel; because he hath visited and wrought the redemption of his people: and hath raised up an horn of salvation to us, in the house of David his servant.',
+      'Through the bowels of the mercy of our God, in which the Orient from on high hath visited us: to enlighten them that sit in darkness, and in the shadow of death: to direct our feet into the way of peace.',
     ],
     aboutText:
         'Sung by Zechariah when his speech returned at the naming of '
@@ -1141,14 +1119,11 @@ class PrayerLibrary {
 
   static const Prayer nuncDimittis = Prayer(
     title: 'Nunc Dimittis',
-    attribution: 'The words of Simeon, Luke 2',
+    attribution: 'The words of Simeon, Luke 2 · Douay-Rheims',
     category: 'Canticles',
     paragraphs: <String>[
-      'Lord, now lettest thou thy servant depart in peace, according to thy '
-          'word.',
-      'For mine eyes have seen thy salvation, which thou hast prepared before '
-          'the face of all people: a light to lighten the Gentiles, and the '
-          'glory of thy people Israel.',
+      'Now thou dost dismiss thy servant, O Lord, according to thy word in peace;',
+      'Because my eyes have seen thy salvation, which thou hast prepared before the face of all peoples: a light to the revelation of the Gentiles, and the glory of thy people Israel.',
     ],
     aboutText:
         'Said by an old man who had been promised he would not die '

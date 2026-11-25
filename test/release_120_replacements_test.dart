@@ -48,6 +48,13 @@ void main() {
       'God of my right',
       'Grant, we pray',
       'May you live in peace this day, may your home be with God in Zion',
+      // KJV / Book of Common Prayer 1662 (Crown rights in the UK)
+      'He maketh me to lie down',
+      'lettest thou thy servant depart',
+      'regarded the lowliness of his handmaiden',
+      'the dayspring from on high',
+      'We praise thee, O God; we acknowledge thee',
+      'Thomas Merton',
     ];
     for (final dynamic r in rows) {
       final String text = (r as Map<String, dynamic>)['text'] as String;
