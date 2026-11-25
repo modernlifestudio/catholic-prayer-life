@@ -139,6 +139,8 @@ On release/1.2 (not built or released) the app now shows the texts below instead
 
 | id | printed text (what was replaced) | replacement | basis |
 |---|---|---|---|
+| cpl-0002 | Marians of the Immaculate Conception, Diary of St Faustina (English) © 1987, no. 476 (closing invocation) | our translation | Byzantine liturgy, Trisagion “Ἅγιος ὁ Θεός, Ἅγιος Ἰσχυρός, Ἅγιος Ἀθάνατος, ἐλέησον ἡμᾶς” (5th century) |
+| cpl-0014 | ICEL, The Roman Missal © 2010 (Apostles’ Creed) | public domain | Traditional English Apostles’ Creed used before 1970, as printed in the Baltimore Catechism (1891), public domain |
 | cpl-0015 | ICEL, The Roman Missal © 2010 (Creed) | public domain | Traditional English Nicene Creed of the pre-1970 Roman Missal (Credo in unum Deum), public domain |
 | cpl-0017 | ICEL, Rite of Penance © 1974 (Act of Contrition “My God, I am sorry for my sins with all my heart…”) | public domain | Traditional English Act of Contrition, as cpl-0016, public domain |
 | cpl-0023 | Modern English translation, translator untraced (owner untraced, so treated as copyrighted) | our translation | St Teresa of Ávila (1515–1582), “Nada te turbe, nada te espante”, found in her breviary |
@@ -202,6 +204,7 @@ On release/1.2 (not built or released) the app now shows the texts below instead
 | cpl-0335 | Book of Common Prayer (1662), General Thanksgiving, modernised (Crown rights in the UK) | public domain | Psalm 102:1–4 (Psalm 103 in other numbering), Douay-Rheims (Challoner), public domain |
 | cpl-0337 | RSV © NCC / KJV (found while translating the remaining chapters) | public domain | Psalm 102:1–2 (Hebrew numbering 103:1–2), Douay-Rheims (Challoner), public domain |
 | cpl-0339 | RSV © NCC (found while translating the remaining chapters) | public domain | 1 Thessalonians 5:16–18, Douay-Rheims (Challoner), public domain |
+| cpl-0361 | Marians of the Immaculate Conception, Diary of St Faustina (English) © 1987, no. 476 (closing invocation) | our translation | Byzantine liturgy, Trisagion “Ἅγιος ὁ Θεός, Ἅγιος Ἰσχυρός, Ἅγιος Ἀθάνατος, ἐλέησον ἡμᾶς” (5th century) |
 | cpl-0362 | Marians of the Immaculate Conception, Diary of St Faustina (English) © 1987, no. 950 | our translation | Roman Missal (1962), orationes diversae, “Deus, cui proprium est misereri semper et parcere” |
 | cpl-0363 | Marians of the Immaculate Conception, Diary of St Faustina (English) © 1987, no. 476 (second sentence; found during this pass) | our translation | First sentence: the book’s own wording; second: St Faustina, Diary 476, Polish original “Dla Jego bolesnej męki miej miłosierdzie dla nas i całego świata” |
 | cpl-0365 | Short quotation of the Vatican (Laudato si’) English translation | our translation | First line: William H. Draper, “All creatures of our God and King” (published 1919; Draper d. 1933), public domain; second sentence: our translation of the Cantico delle creature |
@@ -251,15 +254,20 @@ On release/1.2 (not built or released) the app now shows the texts below instead
 | cpl-0483 | RSV © NCC (adapted) (found while translating the remaining chapters) | public domain | Ephesians 6:7–8, Douay-Rheims (Challoner), public domain |
 | cpl-0486 | RSV © NCC (found while translating the remaining chapters) | public domain | Psalm 103:14 (Hebrew numbering 104:14), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
 | cpl-0495 | RSV © NCC (found while translating the remaining chapters) | public domain | John 15:13, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0499 | Modern English prayer attributed to St Francis de Sales; no original found (owner untraced, so treated as copyrighted) | public domain | Psalm 33:9 (Douay numbering) and Mark 12:30, Douay-Rheims (Challoner), public domain |
 | cpl-0501 | RSV © NCC (found while translating the remaining chapters) | public domain | 1 John 4:19, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0503 | Modern English prayer attributed to St Thérèse of Lisieux; no original found (owner untraced, so treated as copyrighted) | public domain | Luke 12:49 and John 13:34, Douay-Rheims (Challoner), public domain |
 | cpl-0507 | RSV © NCC (found while translating the remaining chapters) | public domain | Luke 22:42, Douay-Rheims (Challoner), public domain |
+| cpl-0508 | Modern English prayer attributed to St Alphonsus Liguori; no original found (owner untraced, so treated as copyrighted) | public domain | Proverbs 23:26, Psalm 118:36 and Psalm 142:10 (Douay numbering), Douay-Rheims (Challoner), public domain |
 | cpl-0509 | Marians of the Immaculate Conception, Divine Mercy in My Soul (English translation of the Diary), copyright | our translation | St Faustina Kowalska (1905–1938), Diary 163, “Dopomóż mi do tego, o Panie, aby oczy moje były miłosierne” |
 | cpl-0515 | Modern English excerpt of the prayer of St Ambrose before Mass, translator untraced (owner untraced, so treated as copyrighted) | our translation | Prayer before Mass attributed to St Ambrose, “Ad mensam dulcissimi convivii tui, pie Domine Iesu Christe” (opening; in the Roman Missal’s preparation for Mass) |
 | cpl-0516 | ICEL, The Roman Missal © 2010 | public domain | Corpus Christi collect “Deus, qui nobis sub sacramento mirabili” (St Thomas Aquinas) in the traditional English of pre-1960 missals, public domain |
 | cpl-0517 | ICEL, Roman Missal (Prayers after Mass, Prayer of St Thomas Aquinas); the printed wording follows the ICEL translation | our translation | St Thomas Aquinas (1225–1274), thanksgiving after Mass, “Gratias tibi ago, Domine sancte, Pater omnipotens, aeterne Deus” |
 | cpl-0527 | ICEL, The Roman Missal © 2010 (Communion Rite) | public domain | “Domine, non sum dignus” in the traditional English of pre-1970 missals (after Matthew 8:8), public domain |
 | cpl-0530 | Devotional English translation of the same prayer, translator untraced (owner untraced, so treated as copyrighted); the heading word “Communion” had also run into the text | our translation | St Thomas Aquinas (1225–1274), thanksgiving after Mass, “Gratias tibi ago, Domine sancte, Pater omnipotens, aeterne Deus”, second half from “Sit mihi armatura fidei” |
+| cpl-0533 | Modern English prayer attributed to St John Chrysostom; no original found (owner untraced, so treated as copyrighted) | public domain | Luke 24:45, Psalm 118:125 (Douay numbering) and Romans 15:4, Douay-Rheims (Challoner), public domain |
 | cpl-0534 | RSV © NCC / KJV (found while translating the remaining chapters) | public domain | Psalm 118:105, 18, 34 (Hebrew numbering 119), Douay-Rheims (Challoner), public domain |
+| cpl-0537 | Modern English prayer attributed to St John Vianney; no original found (owner untraced, so treated as copyrighted) | public domain | Jeremiah 3:15, Douay-Rheims (Challoner), public domain |
 | cpl-0538 | 20th-century prayer for priests (“O Jesus, Eternal Priest, keep Thy priests…”) (owner untraced, so treated as copyrighted) | public domain | Psalm 131:9, 16 (Douay numbering) and Hebrews 5:1–2, Douay-Rheims (Challoner), public domain |
 | cpl-0539 | 20th-century prayer for priests attributed to St Thérèse of Lisieux; not found in her writings (owner untraced, so treated as copyrighted) | public domain | 1 Peter 5:2–4, Douay-Rheims (Challoner), public domain |
 | cpl-0540 | 20th-century verse prayer for priests (“Keep them, I pray Thee, dearest Lord”), printed as from the Raccolta (owner untraced, so treated as copyrighted) | public domain | John 17:15, 17, 19, Douay-Rheims (Challoner), public domain |
@@ -268,6 +276,7 @@ On release/1.2 (not built or released) the app now shows the texts below instead
 | cpl-0547 | Modern prayer for seminarians (owner untraced, so treated as copyrighted) | public domain | 1 Timothy 4:12, 15–16, Douay-Rheims (Challoner), public domain |
 | cpl-0549 | RSV © NCC (found while translating the remaining chapters) | public domain | Matthew 9:37–38, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
 | cpl-0550 | ICEL, Roman Missal (Mass for Religious, collect); the printed wording follows the ICEL translation | public domain | Matthew 19:21, 29, Douay-Rheims (Challoner), public domain |
+| cpl-0551 | Modern circulating prayer for the renewal of religious life (owner untraced, so treated as copyrighted) | public domain | Ephesians 4:23–24 and Psalm 50:12 (Douay numbering), Douay-Rheims (Challoner), public domain |
 | cpl-0553 | ICEL, Book of Blessings © 1987 (Blessing of Missionaries) | our translation | Roman Missal (1962), votive Mass for the Propagation of the Faith, collect “Deus, qui omnes homines vis salvos fieri” |
 | cpl-0555 | RSV © NCC (found while translating the remaining chapters) | public domain | Matthew 28:19–20, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
 | cpl-0558 | RSV © NCC (found while translating the remaining chapters) | public domain | Matthew 5:14, 16, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |

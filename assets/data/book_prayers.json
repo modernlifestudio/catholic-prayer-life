@@ -38,9 +38,9 @@
       "chapter": "Essential prayers",
       "section": "The Sign of the Cross",
       "category": "The Sign of the Cross",
-      "text": "Holy God, Holy Mighty One, Holy Immortal One, have mercy on us.",
+      "text": "Holy God, Holy Mighty, Holy Immortal, have mercy on us.",
       "rubric": null,
-      "about": "Used in Eastern Catholic Churches alongside the Sign of the Cross (often made with the thumb, index, and middle finger joined to signify the Trinity), the Trisagion echoes the angelic cry of Isaiah 6:3, “Holy, holy, holy.” Tradition holds it was revealed during an earthquake in 5th-century Constantinople, though its roots are older still.",
+      "about": "The Thrice-Holy hymn of the Eastern liturgies, sung before the readings, used in the Roman rite on Good Friday and as the closing prayer of the Chaplet of Divine Mercy. The book’s wording of the second and third invocations follows the Marian Fathers’ copyrighted English translation of St Faustina’s Diary, so the app gives its own translation of the Greek.",
       "pdf_page_start": 17,
       "pdf_page_end": 17,
       "printed_page_start": 7,
@@ -50,8 +50,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "318966e6de3986f7daa9bd831835dbf2d4c78e15f65325a8ea7f452f0516f6c6",
-      "also_placed_as": []
+      "text_sha256": "fb44fdada825f0ceda48f367c9f74d6b858615e5cbeb99be38f0c71aae72c335",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "The Trisagion (Byzantine/Eastern Catholic form)",
+        "printed_sha256": "318966e6de3986f7daa9bd831835dbf2d4c78e15f65325a8ea7f452f0516f6c6",
+        "kind": "OURS",
+        "source": "Our translation from the Greek (Trisagion)",
+        "basis": "Byzantine liturgy, Trisagion “Ἅγιος ὁ Θεός, Ἅγιος Ἰσχυρός, Ἅγιος Ἀθάνατος, ἐλέησον ἡμᾶς” (5th century)",
+        "replaced": "Marians of the Immaculate Conception, Diary of St Faustina (English) © 1987, no. 476 (closing invocation)"
+      }
     },
     {
       "id": "cpl-0003",
@@ -302,9 +310,9 @@
       "chapter": "Essential prayers",
       "section": "1. The Apostles’ Creed",
       "category": "1. The Apostles’ Creed",
-      "text": "I believe in God, the Father almighty,\nCreator of heaven and earth, and in Jesus Christ, His only Son, our Lord, who was conceived by the Holy Spirit, born of the Virgin Mary, suffered under Pontius Pilate, was crucified, died and was buried; He descended into hell; on the third day He rose again from the dead; He ascended into heaven, and is seated at the right hand of God the Father almighty; from there He will come to judge the living and the dead. I believe in the Holy Spirit, the holy catholic Church, the communion of saints, the forgiveness of sins, the resurrection of the body, and life everlasting. Amen.",
+      "text": "I believe in God, the Father Almighty,\nCreator of heaven and earth; and in Jesus Christ, His only Son, our Lord; who was conceived by the Holy Ghost, born of the Virgin Mary, suffered under Pontius Pilate, was crucified; died, and was buried. He descended into hell; the third day He arose again from the dead; He ascended into heaven, sitteth at the right hand of God, the Father Almighty; from thence He shall come to judge the living and the dead. I believe in the Holy Ghost, the Holy Catholic Church, the communion of Saints, the forgiveness of sins, the resurrection of the body, and the life everlasting. Amen.",
       "rubric": null,
-      "about": "Tradition holds that the Twelve Apostles each contributed an article before departing to evangelize the world; while modern scholarship traces its final form to the early baptismal creed of the Church at Rome (developing between the 2nd and 4th centuries), it remains the Church’s most ancient summary of the faith. The Catechism of the Catholic Church quotes it in full and calls it “the oldest Roman catechism” and “the creed of the Roman Church, the See of Peter” (CCC 194). It is prayed at the start of the Rosary and professed at Baptism, where the faith is handed on from one generation to the next.",
+      "about": "The baptismal creed of the Church of Rome, said at the start of the Rosary and at Baptism. The app gives it in the traditional English used before 1970, which is in the public domain; the wording said at Mass today differs in places.",
       "pdf_page_start": 24,
       "pdf_page_end": 25,
       "printed_page_start": 14,
@@ -314,8 +322,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "8bdbb29123dd7e67714bbb62d32663f3fcb3daaded68139a3f6f8d83882266c1",
-      "also_placed_as": []
+      "text_sha256": "098ed8536a692612936ecbf2de402a40dcec7c324a24ebd1855d0d3847698b4d",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "1. The Apostles’ Creed",
+        "printed_sha256": "8bdbb29123dd7e67714bbb62d32663f3fcb3daaded68139a3f6f8d83882266c1",
+        "kind": "PD",
+        "source": "Traditional English translation (public domain)",
+        "basis": "Traditional English Apostles’ Creed used before 1970, as printed in the Baltimore Catechism (1891), public domain",
+        "replaced": "ICEL, The Roman Missal © 2010 (Apostles’ Creed)"
+      }
     },
     {
       "id": "cpl-0015",
@@ -8464,9 +8480,9 @@
       "chapter": "GRATITUDE AND THANKSGIVING PRAYERS",
       "section": "Prayer for God’s Mercy",
       "category": "Prayer for God’s Mercy",
-      "text": "Holy God,\nHoly Mighty One,\nHoly Immortal One, have mercy on us. Amen.",
+      "text": "Holy God,\nHoly Mighty,\nHoly Immortal, have mercy on us. Amen.",
       "rubric": null,
-      "about": "The Trisagion (“Thrice-Holy”) is an ancient hymn of praise to God dating to the early centuries of the Church, sung in both Eastern and Western liturgies, including the Good Friday Veneration of the Cross in the Roman Rite. Its threefold acclamation of God's holiness has long served as a simple, confident plea for divine mercy.",
+      "about": "The Thrice-Holy hymn of the Eastern liturgies, used in the Roman rite on Good Friday. The book’s wording of the second and third invocations follows the Marian Fathers’ copyrighted English translation of St Faustina’s Diary, so the app gives its own translation of the Greek.",
       "pdf_page_start": 259,
       "pdf_page_end": 259,
       "printed_page_start": 249,
@@ -8476,8 +8492,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "c3163b07fdd0cbaa9b29cec4c0c802e3fccdd79c2c0deb31414f052014caaa57",
-      "also_placed_as": []
+      "text_sha256": "0638479cc1cfffd8bd7a30cc7ef4938fc0e76cb96f59894bcf9ded69495053d9",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "The Trisagion",
+        "printed_sha256": "c3163b07fdd0cbaa9b29cec4c0c802e3fccdd79c2c0deb31414f052014caaa57",
+        "kind": "OURS",
+        "source": "Our translation from the Greek (Trisagion)",
+        "basis": "Byzantine liturgy, Trisagion “Ἅγιος ὁ Θεός, Ἅγιος Ἰσχυρός, Ἅγιος Ἀθάνατος, ἐλέησον ἡμᾶς” (5th century)",
+        "replaced": "Marians of the Immaculate Conception, Diary of St Faustina (English) © 1987, no. 476 (closing invocation)"
+      }
     },
     {
       "id": "cpl-0362",
@@ -11887,14 +11911,14 @@
     },
     {
       "id": "cpl-0499",
-      "title": "Prayer of St. Francis de Sales",
+      "title": "Love of God (Psalm 33 and Mark 12)",
       "book_number": "1",
       "chapter": "FAITH AND SPIRITUAL GROWTH PRAYERS",
       "section": "Prayer for Love of God",
       "category": "Prayer for Love of God",
-      "text": "O God, how good You are, how lovable You are!\nGrant that I may love You with all my heart, with all my soul, with all my mind, and with all my strength. Let me love You more than myself and all things for Your sake. Amen.",
+      "text": "O taste, and see that the Lord is sweet: blessed is the man that hopeth in him. And thou shalt love the Lord thy God, with thy whole heart, and with thy whole soul, and with thy whole mind, and with thy whole strength. This is the first commandment.",
       "rubric": null,
-      "about": "Drawn from the spirituality of St. Francis de Sales (1567– 1622), Bishop of Geneva and Doctor of the Church. It echoes the greatest commandment given by Christ (Matthew 22:37–38) and asks for the pure love of God above all else.",
+      "about": "The psalm invites us to taste the Lord’s goodness, and Christ gives the first commandment: to love God with all our heart, soul, mind and strength. The book gives this prayer under a saint’s name, but no original could be found in the saint’s writings and the English could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.",
       "pdf_page_start": 333,
       "pdf_page_end": 334,
       "printed_page_start": 323,
@@ -11904,8 +11928,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "367dc989202add533058e5a2c964ffede7f86eafbb140530f6bedd901910eeea",
-      "also_placed_as": []
+      "text_sha256": "516711b6c3170187d3af6cfd73ee6ca3b855c939bff5284da13f9e9d838622dc",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer of St. Francis de Sales",
+        "printed_sha256": "367dc989202add533058e5a2c964ffede7f86eafbb140530f6bedd901910eeea",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "Psalm 33:9 (Douay numbering) and Mark 12:30, Douay-Rheims (Challoner), public domain",
+        "replaced": "Modern English prayer attributed to St Francis de Sales; no original found (owner untraced, so treated as copyrighted)"
+      }
     },
     {
       "id": "cpl-0500",
@@ -11983,14 +12015,14 @@
     },
     {
       "id": "cpl-0503",
-      "title": "Prayer of St. Thérèse of Lisieux",
+      "title": "The Fire of Charity (Luke 12 and John 13)",
       "book_number": "2",
       "chapter": "FAITH AND SPIRITUAL GROWTH PRAYERS",
       "section": "Prayer for Charity",
       "category": "Prayer for Charity",
-      "text": "O Jesus, I ask You for the grace to love You as You have never yet been loved. I desire to love my neighbor with the same love with which You love him. Make me a living flame of Your charity. Amen.",
+      "text": "I am come to cast fire on the earth; and what will I, but that it be kindled? A new commandment I give unto you: That you love one another, as I have loved you, that you also love one another.",
       "rubric": null,
-      "about": "Inspired by the writings of St. Thérèse of Lisieux (1873– 1897), Doctor of the Church. She taught that charity is the heart of the Little Way and the means by which ordinary souls can become great in the eyes of God.",
+      "about": "Christ came to kindle the fire of His love on earth, and commands us to love one another as He has loved us. The book gives this prayer under a saint’s name, but no original could be found in the saint’s writings and the English could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.",
       "pdf_page_start": 335,
       "pdf_page_end": 336,
       "printed_page_start": 325,
@@ -12000,8 +12032,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "11a27712d5aea5b78ad933f4caecc4f0d866a1e9c82769d91f854366d23e5a86",
-      "also_placed_as": []
+      "text_sha256": "584a7c7e236f5aef43103f0500a7cdddbb147465c1f685cbd8b534741b75b640",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer of St. Thérèse of Lisieux",
+        "printed_sha256": "11a27712d5aea5b78ad933f4caecc4f0d866a1e9c82769d91f854366d23e5a86",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "Luke 12:49 and John 13:34, Douay-Rheims (Challoner), public domain",
+        "replaced": "Modern English prayer attributed to St Thérèse of Lisieux; no original found (owner untraced, so treated as copyrighted)"
+      }
     },
     {
       "id": "cpl-0504",
@@ -12101,14 +12141,14 @@
     },
     {
       "id": "cpl-0508",
-      "title": "Prayer of St. Alphonsus Liguori",
+      "title": "Give Me Your Heart (Proverbs 23 and Psalms)",
       "book_number": "1",
       "chapter": "FAITH AND SPIRITUAL GROWTH PRAYERS",
       "section": "Prayer for Holiness",
       "category": "Prayer for Holiness",
-      "text": "My God, I give You my heart.\nDetach it from all creatures and unite it perfectly to Your holy will, so that I may never seek anything but what You desire, and that I may always do what is most pleasing to You. Amen.",
+      "text": "My son, give me thy heart: and let thy eyes keep my ways. Incline my heart into thy testimonies and not to covetousness. Teach me to do thy will, for thou art my God.",
       "rubric": null,
-      "about": "From St. Alphonsus Liguori (1696–1787), Doctor of the\nChurch. He taught that holiness consists essentially in the conformity of our will to the will of God, and this prayer asks for that complete union.",
+      "about": "God asks for the heart, and the psalmist asks Him to turn it toward His will and away from greed. The book gives this prayer under a saint’s name, but no original could be found in the saint’s writings and the English could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.",
       "pdf_page_start": 338,
       "pdf_page_end": 338,
       "printed_page_start": 328,
@@ -12118,8 +12158,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "9f9a23c9999d2195b2edf293b06268cadf73264bacb09469145e11171316d8ed",
-      "also_placed_as": []
+      "text_sha256": "58ee945afb040177ad2b72dc4dd59ea4eb78df9f1cc91392a2a0455003b1b17d",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer of St. Alphonsus Liguori",
+        "printed_sha256": "9f9a23c9999d2195b2edf293b06268cadf73264bacb09469145e11171316d8ed",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "Proverbs 23:26, Psalm 118:36 and Psalm 142:10 (Douay numbering), Douay-Rheims (Challoner), public domain",
+        "replaced": "Modern English prayer attributed to St Alphonsus Liguori; no original found (owner untraced, so treated as copyrighted)"
+      }
     },
     {
       "id": "cpl-0509",
@@ -12699,14 +12747,14 @@
     },
     {
       "id": "cpl-0533",
-      "title": "Prayer of St. John Chrysostom before Reading Scripture",
+      "title": "Before Reading Scripture (Luke 24, Psalm 118, Romans 15)",
       "book_number": "2",
       "chapter": "FAITH AND SPIRITUAL GROWTH PRAYERS",
       "section": "Prayer Before Reading Scripture",
       "category": "Prayer Before Reading Scripture",
-      "text": "O Lord Jesus Christ, open the eyes of my heart, that I may hear Thy word and understand it and do Thy will… Enlighten my mind and my heart that I may understand the things which Thou hast written for our instruction. Amen.",
+      "text": "Then he opened their understanding, that they might understand the scriptures. I am thy servant: give me understanding that I may know thy testimonies. For what things soever were written, were written for our learning: that through patience and the comfort of the scriptures, we might have hope.",
       "rubric": null,
-      "about": "Attributed to St. John Chrysostom (c. 347–407), Doctor of the Church and great preacher of the Scriptures. It asks Christ to open the heart so that the Word may be heard, understood, and obeyed.",
+      "about": "The risen Christ opens the disciples’ minds to understand the Scriptures; the psalmist asks for understanding; and St Paul says the Scriptures were written to give us hope. The book gives this prayer under a saint’s name, but no original could be found in the saint’s writings and the English could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.",
       "pdf_page_start": 354,
       "pdf_page_end": 354,
       "printed_page_start": 344,
@@ -12715,9 +12763,17 @@
       "about_printed_page": 344,
       "content_language": "en",
       "content_language_label": "English",
-      "excerpt_in_book": true,
-      "text_sha256": "f6bef41c98160ecb5fa5a5693c1654131818748133ab934df68a0445b0a33c87",
-      "also_placed_as": []
+      "excerpt_in_book": false,
+      "text_sha256": "88786e5da1abbc9e4ae7a19c11a18b29b8b26fd1b3d387e9429dc38a9ca810f5",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer of St. John Chrysostom before Reading Scripture",
+        "printed_sha256": "f6bef41c98160ecb5fa5a5693c1654131818748133ab934df68a0445b0a33c87",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "Luke 24:45, Psalm 118:125 (Douay numbering) and Romans 15:4, Douay-Rheims (Challoner), public domain",
+        "replaced": "Modern English prayer attributed to St John Chrysostom; no original found (owner untraced, so treated as copyrighted)"
+      }
     },
     {
       "id": "cpl-0534",
@@ -12795,14 +12851,14 @@
     },
     {
       "id": "cpl-0537",
-      "title": "Prayer of St. John Vianney for Vocations",
+      "title": "Pastors after God’s Heart (Jeremiah 3)",
       "book_number": "3",
       "chapter": "FAITH AND SPIRITUAL GROWTH PRAYERS",
       "section": "Prayer for Vocations",
       "category": "Prayer for Vocations",
-      "text": "O God, grant that I may yet see in my parish the marvels which Thou didst once work through Thy saints. Raise up in Thy Church holy priests who will labor with the same zeal for the salvation of souls. Amen.",
+      "text": "And I will give you pastors according to my own heart, and they shall feed you with knowledge and doctrine.",
       "rubric": null,
-      "about": "Inspired by the spirit of St. John Vianney (1786–1859), the\nCuré of Ars and patron of parish priests. He constantly prayed for holy vocations and for the sanctification of the clergy.",
+      "about": "God’s promise to give His people shepherds after His own heart, the verse St John Paul II chose to open his letter on the formation of priests. The book gives this prayer under a saint’s name, but no original could be found in the saint’s writings and the English could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.",
       "pdf_page_start": 356,
       "pdf_page_end": 356,
       "printed_page_start": 346,
@@ -12812,8 +12868,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "e8845284aefc63fefdf4eb1f261dbc747ac6f8cd9cb181a4d3b2b313e3200079",
-      "also_placed_as": []
+      "text_sha256": "ad536edbab6d2a6f0a04e94ee7b4fe5dd8e21867688febc6fbdd88aff0ae8f82",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer of St. John Vianney for Vocations",
+        "printed_sha256": "e8845284aefc63fefdf4eb1f261dbc747ac6f8cd9cb181a4d3b2b313e3200079",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "Jeremiah 3:15, Douay-Rheims (Challoner), public domain",
+        "replaced": "Modern English prayer attributed to St John Vianney; no original found (owner untraced, so treated as copyrighted)"
+      }
     },
     {
       "id": "cpl-0538",
@@ -13167,14 +13231,14 @@
     },
     {
       "id": "cpl-0551",
-      "title": "Prayer for the Renewal of Religious Life",
+      "title": "Renewal of Religious Life (Ephesians 4 and Psalm 50)",
       "book_number": "2",
       "chapter": "FAITH AND SPIRITUAL GROWTH PRAYERS",
       "section": "Prayer for Religious Sisters and Brothers",
       "category": "Prayer for Religious Sisters and Brothers",
-      "text": "Lord Jesus, hear our prayer for the spiritual renewal of brothers and sisters who have consecrated their lives to You. Renew them with the gifts of Your Spirit. Give them enthusiasm for the Gospel, zeal for the salvation of all people, courage in their vocation and humility in service. Amen.",
+      "text": "And be renewed in the spirit of your mind: and put on the new man, who according to God is created in justice and holiness of truth. Create a clean heart in me, O God: and renew a right spirit within my bowels.",
       "rubric": null,
-      "about": "A traditional intercession used in the Church for those in consecrated life. It asks the Holy Spirit to renew religious so that they may serve the Church with fidelity and joy.",
+      "about": "St Paul’s call to be renewed in spirit and put on the new man, with the psalmist’s prayer for a clean heart. The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.",
       "pdf_page_start": 365,
       "pdf_page_end": 365,
       "printed_page_start": 355,
@@ -13184,8 +13248,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "ec736d038d13939d182499d44f8bd9167e6f2d05754b6e17a6488ead038814d3",
-      "also_placed_as": []
+      "text_sha256": "82e7bc03ced1cda10c984c1a79bcc9047907ab43900be9d7883dea4741b74409",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer for the Renewal of Religious Life",
+        "printed_sha256": "ec736d038d13939d182499d44f8bd9167e6f2d05754b6e17a6488ead038814d3",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "Ephesians 4:23–24 and Psalm 50:12 (Douay numbering), Douay-Rheims (Challoner), public domain",
+        "replaced": "Modern circulating prayer for the renewal of religious life (owner untraced, so treated as copyrighted)"
+      }
     },
     {
       "id": "cpl-0552",

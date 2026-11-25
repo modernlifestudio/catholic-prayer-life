@@ -4627,7 +4627,7 @@
 "id": "cpl-0361",
 "lang": "es",
 "ok": true,
-"recall": 0.86,
+"recall": 0.83,
 "problems": [],
 "title": "El Trisagio",
 "back": "Holy God, Holy Strong One, Holy Immortal One, have mercy on us. Amen."
@@ -4636,7 +4636,7 @@
 "id": "cpl-0361",
 "lang": "fr",
 "ok": true,
-"recall": 0.86,
+"recall": 0.83,
 "problems": [],
 "title": "Le Trisagion",
 "back": "Holy God, Holy Strong One, Holy Immortal One, have mercy on us. Amen."
@@ -21841,8 +21841,8 @@
 "ok": true,
 "recall": 1.0,
 "problems": [],
-"title": "Oración de san Francisco de Sales",
-"back": "O God, how good You are, how lovable You are!\nGrant that I may love You with all my heart, with all my soul, with all my mind, and with all my strength. Let me love You more than myself and all things for Your sake. Amen."
+"title": "Amor de Dios (Salmo 33 y Marcos 12)",
+"back": "O taste, and see that the Lord is sweet: blessed is the man that hopeth in him. And you shalt love the Lord your God, with your whole heart, and with your whole soul, and with your whole mind, and with your whole strength. This is the first commandment."
 },
 {
 "id": "cpl-0499",
@@ -21850,8 +21850,8 @@
 "ok": true,
 "recall": 1.0,
 "problems": [],
-"title": "Prière de saint François de Sales",
-"back": "O God, how good You are, how lovable You are!\nGrant that I may love You with all my heart, with all my soul, with all my mind, and with all my strength. Let me love You more than myself and all things for Your sake. Amen."
+"title": "L’amour de Dieu (Psaume 33 et Marc 12)",
+"back": "O taste, and see that the Lord is sweet: blessed is the man that hopeth in him. And you shalt love the Lord your God, with your whole heart, and with your whole soul, and with your whole mind, and with your whole strength. This is the first commandment."
 },
 {
 "id": "cpl-0499",
@@ -21859,8 +21859,8 @@
 "ok": true,
 "recall": 1.0,
 "problems": [],
-"title": "Oração de São Francisco de Sales",
-"back": "O God, how good You are, how lovable You are!\nGrant that I may love You with all my heart, with all my soul, with all my mind, and with all my strength. Let me love You more than myself and all things for Your sake. Amen."
+"title": "Amor de Deus (Salmo 33 e Marcos 12)",
+"back": "O taste, and see that the Lord is sweet: blessed is the man that hopeth in him. And you shalt love the Lord your God, with your whole heart, and with your whole soul, and with your whole mind, and with your whole strength. This is the first commandment."
 },
 {
 "id": "cpl-0499",
@@ -21868,8 +21868,8 @@
 "ok": true,
 "recall": 1.0,
 "problems": [],
-"title": "Preghiera di san Francesco di Sales",
-"back": "O God, how good You are, how lovable You are!\nGrant that I may love You with all my heart, with all my soul, with all my mind, and with all my strength. Let me love You more than myself and all things for Your sake. Amen."
+"title": "Amore di Dio (Salmo 33 e Marco 12)",
+"back": "O taste, and see that the Lord is sweet: blessed is the man that hopeth in him. And you shalt love the Lord your God, with your whole heart, and with your whole soul, and with your whole mind, and with your whole strength. This is the first commandment."
 },
 {
 "id": "cpl-0500",
@@ -21985,8 +21985,8 @@
 "ok": true,
 "recall": 1.0,
 "problems": [],
-"title": "Oración de santa Teresa de Lisieux",
-"back": "O Jesus, I ask You for the grace to love You as You have never yet been loved. I desire to love my neighbor with the same love with which You love him. Make me a living flame of Your charity. Amen."
+"title": "El fuego de la caridad (Lucas 12 y Juan 13)",
+"back": "I am come to cast fire on the earth; and what will I, but that it be kindled? A new commandment I give unto you: That you love one another, as I have loved you, that you also love one another."
 },
 {
 "id": "cpl-0503",
@@ -21994,8 +21994,8 @@
 "ok": true,
 "recall": 1.0,
 "problems": [],
-"title": "Prière de sainte Thérèse de Lisieux",
-"back": "O Jesus, I ask You for the grace to love You as You have never yet been loved. I desire to love my neighbor with the same love with which You love him. Make me a living flame of Your charity. Amen."
+"title": "Le feu de la charité (Luc 12 et Jean 13)",
+"back": "I am come to cast fire on the earth; and what will I, but that it be kindled? A new commandment I give unto you: That you love one another, as I have loved you, that you also love one another."
 },
 {
 "id": "cpl-0503",
@@ -22003,8 +22003,8 @@
 "ok": true,
 "recall": 1.0,
 "problems": [],
-"title": "Oração de Santa Teresinha de Lisieux",
-"back": "O Jesus, I ask You for the grace to love You as You have never yet been loved. I desire to love my neighbor with the same love with which You love him. Make me a living flame of Your charity. Amen."
+"title": "O fogo da caridade (Lucas 12 e João 13)",
+"back": "I am come to cast fire on the earth; and what will I, but that it be kindled? A new commandment I give unto you: That you love one another, as I have loved you, that you also love one another."
 },
 {
 "id": "cpl-0503",
@@ -22012,8 +22012,8 @@
 "ok": true,
 "recall": 1.0,
 "problems": [],
-"title": "Preghiera di santa Teresa di Lisieux",
-"back": "O Jesus, I ask You for the grace to love You as You have never yet been loved. I desire to love my neighbor with the same love with which You love him. Make me a living flame of Your charity. Amen."
+"title": "Il fuoco della carità (Luca 12 e Giovanni 13)",
+"back": "I am come to cast fire on the earth; and what will I, but that it be kindled? A new commandment I give unto you: That you love one another, as I have loved you, that you also love one another."
 },
 {
 "id": "cpl-0504",
@@ -22165,8 +22165,8 @@
 "ok": true,
 "recall": 1.0,
 "problems": [],
-"title": "Oración de san Alfonso María de Ligorio",
-"back": "My God, I give You my heart.\nDetach it from all creatures and unite it perfectly to Your holy will, so that I may never seek anything but what You desire, and that I may always do what is most pleasing to You. Amen."
+"title": "Dame tu corazón (Proverbios 23 y Salmos)",
+"back": "My son, give me your heart: and let your eyes keep my ways. Incline my heart into your testimonies and not to covetousness. Teach me to do your will, for you are my God."
 },
 {
 "id": "cpl-0508",
@@ -22174,8 +22174,8 @@
 "ok": true,
 "recall": 1.0,
 "problems": [],
-"title": "Prière de saint Alphonse de Liguori",
-"back": "My God, I give You my heart.\nDetach it from all creatures and unite it perfectly to Your holy will, so that I may never seek anything but what You desire, and that I may always do what is most pleasing to You. Amen."
+"title": "Donne-moi ton cœur (Proverbes 23 et Psaumes)",
+"back": "My son, give me your heart: and let your eyes keep my ways. Incline my heart into your testimonies and not to covetousness. Teach me to do your will, for you are my God."
 },
 {
 "id": "cpl-0508",
@@ -22183,8 +22183,8 @@
 "ok": true,
 "recall": 1.0,
 "problems": [],
-"title": "Oração de Santo Afonso Maria de Ligório",
-"back": "My God, I give You my heart.\nDetach it from all creatures and unite it perfectly to Your holy will, so that I may never seek anything but what You desire, and that I may always do what is most pleasing to You. Amen."
+"title": "Dá-me o teu coração (Provérbios 23 e Salmos)",
+"back": "My son, give me your heart: and let your eyes keep my ways. Incline my heart into your testimonies and not to covetousness. Teach me to do your will, for you are my God."
 },
 {
 "id": "cpl-0508",
@@ -22192,8 +22192,8 @@
 "ok": true,
 "recall": 1.0,
 "problems": [],
-"title": "Preghiera di sant’Alfonso Maria de’ Liguori",
-"back": "My God, I give You my heart.\nDetach it from all creatures and unite it perfectly to Your holy will, so that I may never seek anything but what You desire, and that I may always do what is most pleasing to You. Amen."
+"title": "Dammi il tuo cuore (Proverbi 23 e Salmi)",
+"back": "My son, give me your heart: and let your eyes keep my ways. Incline my heart into your testimonies and not to covetousness. Teach me to do your will, for you are my God."
 },
 {
 "id": "cpl-0509",
@@ -22993,8 +22993,8 @@
 "ok": true,
 "recall": 1.0,
 "problems": [],
-"title": "Oración de san Juan Crisóstomo antes de leer la Escritura",
-"back": "O Lord Jesus Christ, open the eyes of my heart, that I may hear Your word and understand it and do Your will… Enlighten my mind and my heart that I may understand the things which You hast written for our instruction. Amen."
+"title": "Antes de leer la Escritura (Lucas 24, Salmo 118, Romanos 15)",
+"back": "Then he opened their understanding, that they might understand the scriptures. I am your servant: give me understanding that I may know your testimonies. For what things soever were written, were written for our learning: that through patience and the comfort of the scriptures, we might have hope."
 },
 {
 "id": "cpl-0533",
@@ -23002,8 +23002,8 @@
 "ok": true,
 "recall": 1.0,
 "problems": [],
-"title": "Prière de saint Jean Chrysostome avant la lecture de l’Écriture",
-"back": "O Lord Jesus Christ, open the eyes of my heart, that I may hear Your word and understand it and do Your will… Enlighten my mind and my heart that I may understand the things which You hast written for our instruction. Amen."
+"title": "Avant de lire l’Écriture (Luc 24, Psaume 118, Romains 15)",
+"back": "Then he opened their understanding, that they might understand the scriptures. I am your servant: give me understanding that I may know your testimonies. For what things soever were written, were written for our learning: that through patience and the comfort of the scriptures, we might have hope."
 },
 {
 "id": "cpl-0533",
@@ -23011,8 +23011,8 @@
 "ok": true,
 "recall": 1.0,
 "problems": [],
-"title": "Oração de São João Crisóstomo antes de ler a Escritura",
-"back": "O Lord Jesus Christ, open the eyes of my heart, that I may hear Your word and understand it and do Your will… Enlighten my mind and my heart that I may understand the things which You hast written for our instruction. Amen."
+"title": "Antes de ler a Escritura (Lucas 24, Salmo 118, Romanos 15)",
+"back": "Then he opened their understanding, that they might understand the scriptures. I am your servant: give me understanding that I may know your testimonies. For what things soever were written, were written for our learning: that through patience and the comfort of the scriptures, we might have hope."
 },
 {
 "id": "cpl-0533",
@@ -23020,8 +23020,8 @@
 "ok": true,
 "recall": 1.0,
 "problems": [],
-"title": "Preghiera di san Giovanni Crisostomo prima di leggere la Scrittura",
-"back": "O Lord Jesus Christ, open the eyes of my heart, that I may hear Your word and understand it and do Your will… Enlighten my mind and my heart that I may understand the things which You hast written for our instruction. Amen."
+"title": "Prima di leggere la Scrittura (Luca 24, Salmo 118, Romani 15)",
+"back": "Then he opened their understanding, that they might understand the scriptures. I am your servant: give me understanding that I may know your testimonies. For what things soever were written, were written for our learning: that through patience and the comfort of the scriptures, we might have hope."
 },
 {
 "id": "cpl-0534",
@@ -23058,6 +23058,1050 @@
 "problems": [],
 "title": "Preghiera basata sul Salmo 119",
 "back": "Your word is a lamp to my feet, and a light to my paths.\nOpen you my eyes: and I will consider the wondrous things of\nyour law.\nGive me understanding, and I will search your law; and I will keep it with my whole heart. Amen."
+},
+{
+"id": "cpl-0535",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por las vocaciones (tradicional)",
+"back": "Lord Jesus Christ, eternal High Priest,\nYou have told us that the harvest is great but the laborers are few. We beg You to raise up among us many more priests, religious, and consecrated persons who will spend their lives in the service of the Gospel. Grant that those whom You call may hear and answer Your invitation with generous hearts. Amen."
+},
+{
+"id": "cpl-0535",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour les vocations (traditionnelle)",
+"back": "Lord Jesus Christ, eternal High Priest,\nYou have told us that the harvest is great but the laborers are few. We beg You to raise up among us many more priests, religious, and consecrated persons who will spend their lives in the service of the Gospel. Grant that those whom You call may hear and answer Your invitation with generous hearts. Amen."
+},
+{
+"id": "cpl-0535",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pelas vocações (tradicional)",
+"back": "Lord Jesus Christ, eternal High Priest,\nYou have told us that the harvest is great but the laborers are few. We beg You to raise up among us many more priests, religious, and consecrated persons who will spend their lives in the service of the Gospel. Grant that those whom You call may hear and answer Your invitation with generous hearts. Amen."
+},
+{
+"id": "cpl-0535",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per le vocazioni (tradizionale)",
+"back": "Lord Jesus Christ, eternal High Priest,\nYou have told us that the harvest is great but the laborers are few. We beg You to raise up among us many more priests, religious, and consecrated persons who will spend their lives in the service of the Gospel. Grant that those whom You call may hear and answer Your invitation with generous hearts. Amen."
+},
+{
+"id": "cpl-0536",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por las vocaciones de la tradición del Misal Romano",
+"back": "O God, who willest that all men should be saved and come to the knowledge of the truth, send forth laborers into Your harvest, and grant them grace to speak Your word with all confidence, so that Your word may be spread abroad and glorified. Amen."
+},
+{
+"id": "cpl-0536",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour les vocations de la tradition du Missel romain",
+"back": "O God, who willest that all men should be saved and come to the knowledge of the truth, send forth laborers into Your harvest, and grant them grace to speak Your word with all confidence, so that Your word may be spread abroad and glorified. Amen."
+},
+{
+"id": "cpl-0536",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pelas vocações da tradição do Missal Romano",
+"back": "O God, who willest that all men should be saved and come to the knowledge of the truth, send forth laborers into Your harvest, and grant them grace to speak Your word with all confidence, so that Your word may be spread abroad and glorified. Amen."
+},
+{
+"id": "cpl-0536",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per le vocazioni dalla tradizione del Messale Romano",
+"back": "O God, who willest that all men should be saved and come to the knowledge of the truth, send forth laborers into Your harvest, and grant them grace to speak Your word with all confidence, so that Your word may be spread abroad and glorified. Amen."
+},
+{
+"id": "cpl-0537",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Pastores según el corazón de Dios (Jeremías 3)",
+"back": "And I will give you pastors according to my own heart, and they shall feed you with knowledge and doctrine."
+},
+{
+"id": "cpl-0537",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Des pasteurs selon le cœur de Dieu (Jérémie 3)",
+"back": "And I will give you pastors according to my own heart, and they shall feed you with knowledge and doctrine."
+},
+{
+"id": "cpl-0537",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Pastores segundo o coração de Deus (Jeremias 3)",
+"back": "And I will give you pastors according to my own heart, and they shall feed you with knowledge and doctrine."
+},
+{
+"id": "cpl-0537",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Pastori secondo il cuore di Dio (Geremia 3)",
+"back": "And I will give you pastors according to my own heart, and they shall feed you with knowledge and doctrine."
+},
+{
+"id": "cpl-0538",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por los sacerdotes (Salmo 131 y Hebreos 5)",
+"back": "Let your priests be clothed with justice: and let your saints rejoice. I will clothe her priests with salvation: and her saints shall rejoice with exceeding great joy. For every high priest taken from among men, is ordained for men in the things that appertain to God, that he may offer up gifts and sacrifices for sins: who can have compassion on them that are ignorant and that err: because he himself also is compassed with infirmity."
+},
+{
+"id": "cpl-0538",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour les prêtres (Psaume 131 et Hébreux 5)",
+"back": "Let your priests be clothed with justice: and let your saints rejoice. I will clothe her priests with salvation: and her saints shall rejoice with exceeding great joy. For every high priest taken from among men, is ordained for men in the things that appertain to God, that he may offer up gifts and sacrifices for sins: who can have compassion on them that are ignorant and that err: because he himself also is compassed with infirmity."
+},
+{
+"id": "cpl-0538",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pelos sacerdotes (Salmo 131 e Hebreus 5)",
+"back": "Let your priests be clothed with justice: and let your saints rejoice. I will clothe her priests with salvation: and her saints shall rejoice with exceeding great joy. For every high priest taken from among men, is ordained for men in the things that appertain to God, that he may offer up gifts and sacrifices for sins: who can have compassion on them that are ignorant and that err: because he himself also is compassed with infirmity."
+},
+{
+"id": "cpl-0538",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per i sacerdoti (Salmo 131 ed Ebrei 5)",
+"back": "Let your priests be clothed with justice: and let your saints rejoice. I will clothe her priests with salvation: and her saints shall rejoice with exceeding great joy. For every high priest taken from among men, is ordained for men in the things that appertain to God, that he may offer up gifts and sacrifices for sins: who can have compassion on them that are ignorant and that err: because he himself also is compassed with infirmity."
+},
+{
+"id": "cpl-0539",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por los sacerdotes (1 Pedro 5)",
+"back": "Feed the flock of God which is among you, taking care of it, not by constraint, but willingly, according to God: not for filthy lucre’s sake, but voluntarily: neither as lording it over the clergy, but being made a pattern of the flock from the heart. And when the prince of pastors shall appear, you shall receive a never fading crown of glory."
+},
+{
+"id": "cpl-0539",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour les prêtres (1 Pierre 5)",
+"back": "Feed the flock of God which is among you, taking care of it, not by constraint, but willingly, according to God: not for filthy lucre’s sake, but voluntarily: neither as lording it over the clergy, but being made a pattern of the flock from the heart. And when the prince of pastors shall appear, you shall receive a never fading crown of glory."
+},
+{
+"id": "cpl-0539",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pelos sacerdotes (1 Pedro 5)",
+"back": "Feed the flock of God which is among you, taking care of it, not by constraint, but willingly, according to God: not for filthy lucre’s sake, but voluntarily: neither as lording it over the clergy, but being made a pattern of the flock from the heart. And when the prince of pastors shall appear, you shall receive a never fading crown of glory."
+},
+{
+"id": "cpl-0539",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per i sacerdoti (1 Pietro 5)",
+"back": "Feed the flock of God which is among you, taking care of it, not by constraint, but willingly, according to God: not for filthy lucre’s sake, but voluntarily: neither as lording it over the clergy, but being made a pattern of the flock from the heart. And when the prince of pastors shall appear, you shall receive a never fading crown of glory."
+},
+{
+"id": "cpl-0540",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Guárdalos del mal (Juan 17)",
+"back": "I pray not that you shouldst take them out of the world, but that you shouldst keep them from evil. Sanctify them in truth. Your word is truth. And for them do I sanctify myself, that they also may be sanctified in truth."
+},
+{
+"id": "cpl-0540",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Garde-les du mal (Jean 17)",
+"back": "I pray not that you shouldst take them out of the world, but that you shouldst keep them from evil. Sanctify them in truth. Your word is truth. And for them do I sanctify myself, that they also may be sanctified in truth."
+},
+{
+"id": "cpl-0540",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Guarda-os do mal (João 17)",
+"back": "I pray not that you shouldst take them out of the world, but that you shouldst keep them from evil. Sanctify them in truth. Your word is truth. And for them do I sanctify myself, that they also may be sanctified in truth."
+},
+{
+"id": "cpl-0540",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Custodiscili dal male (Giovanni 17)",
+"back": "I pray not that you shouldst take them out of the world, but that you shouldst keep them from evil. Sanctify them in truth. Your word is truth. And for them do I sanctify myself, that they also may be sanctified in truth."
+},
+{
+"id": "cpl-0541",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Colecta por el obispo (Misal Romano)",
+"back": "O God, the Pastor and Ruler of all the faithful, look down in Your mercy upon Your servant N., whom You hast appointed to preside over Your Church; and grant, we beseech You, that both by word and example he may edify all those who are under his charge, so that, with the flock entrusted to him, he may arrive at length unto life everlasting. Through Our Lord Jesus Christ… Amen."
+},
+{
+"id": "cpl-0541",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Collecte pour l’évêque (Missel romain)",
+"back": "O God, the Pastor and Ruler of all the faithful, look down in Your mercy upon Your servant N., whom You hast appointed to preside over Your Church; and grant, we beseech You, that both by word and example he may edify all those who are under his charge, so that, with the flock entrusted to him, he may arrive at length unto life everlasting. Through Our Lord Jesus Christ… Amen."
+},
+{
+"id": "cpl-0541",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Coleta pelo bispo (Missal Romano)",
+"back": "O God, the Pastor and Ruler of all the faithful, look down in Your mercy upon Your servant N., whom You hast appointed to preside over Your Church; and grant, we beseech You, that both by word and example he may edify all those who are under his charge, so that, with the flock entrusted to him, he may arrive at length unto life everlasting. Through Our Lord Jesus Christ… Amen."
+},
+{
+"id": "cpl-0541",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Colletta per il vescovo (Messale Romano)",
+"back": "O God, the Pastor and Ruler of all the faithful, look down in Your mercy upon Your servant N., whom You hast appointed to preside over Your Church; and grant, we beseech You, that both by word and example he may edify all those who are under his charge, so that, with the flock entrusted to him, he may arrive at length unto life everlasting. Through Our Lord Jesus Christ… Amen."
+},
+{
+"id": "cpl-0542",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en Hechos 20,28",
+"back": "Lord, You have made this bishop an overseer to shepherd the Church of God, which You obtained with Your own blood. Give him vigilance for his flock, wisdom in his teaching, and courage in his governance."
+},
+{
+"id": "cpl-0542",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière fondée sur Actes 20, 28",
+"back": "Lord, You have made this bishop an overseer to shepherd the Church of God, which You obtained with Your own blood. Give him vigilance for his flock, wisdom in his teaching, and courage in his governance."
+},
+{
+"id": "cpl-0542",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada em Atos 20,28",
+"back": "Lord, You have made this bishop an overseer to shepherd the Church of God, which You obtained with Your own blood. Give him vigilance for his flock, wisdom in his teaching, and courage in his governance."
+},
+{
+"id": "cpl-0542",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera basata su Atti 20,28",
+"back": "Lord, You have made this bishop an overseer to shepherd the Church of God, which You obtained with Your own blood. Give him vigilance for his flock, wisdom in his teaching, and courage in his governance."
+},
+{
+"id": "cpl-0543",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Colecta por un obispo difunto (Misal Romano)",
+"back": "O God, who among the apostolic priests raised your servant N. to the dignity of bishop, grant, we beseech you, that he may also be joined to their company for ever. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, world without end. Amen."
+},
+{
+"id": "cpl-0543",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Collecte pour un évêque défunt (Missel romain)",
+"back": "O God, who among the apostolic priests raised your servant N. to the dignity of bishop, grant, we beseech you, that he may also be joined to their company for ever. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, world without end. Amen."
+},
+{
+"id": "cpl-0543",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Coleta por um bispo defunto (Missal Romano)",
+"back": "O God, who among the apostolic priests raised your servant N. to the dignity of bishop, grant, we beseech you, that he may also be joined to their company for ever. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, world without end. Amen."
+},
+{
+"id": "cpl-0543",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Colletta per un vescovo defunto (Messale Romano)",
+"back": "O God, who among the apostolic priests raised your servant N. to the dignity of bishop, grant, we beseech you, that he may also be joined to their company for ever. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, world without end. Amen."
+},
+{
+"id": "cpl-0544",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oratio pro Summo Pontifice (Misal Romano)",
+"back": "V. Let us pray for N., our Pope.\nR. May the Lord preserve him, and give him life, and make him blessed upon the earth, and deliver him not up to the will of his enemies. O God, Shepherd and Ruler of all Your faithful people, look mercifully upon Your servant N., whom You hast chosen as shepherd to preside over Your Church. Grant him, we beseech You, that by his word and example he may edify those over whom he has charge, so that together with the flock committed to him, he may attain everlasting life. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0544",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oratio pro Summo Pontifice (Missel romain)",
+"back": "V. Let us pray for N., our Pope.\nR. May the Lord preserve him, and give him life, and make him blessed upon the earth, and deliver him not up to the will of his enemies. O God, Shepherd and Ruler of all Your faithful people, look mercifully upon Your servant N., whom You hast chosen as shepherd to preside over Your Church. Grant him, we beseech You, that by his word and example he may edify those over whom he has charge, so that together with the flock committed to him, he may attain everlasting life. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0544",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oratio pro Summo Pontifice (Missal Romano)",
+"back": "V. Let us pray for N., our Pope.\nR. May the Lord preserve him, and give him life, and make him blessed upon the earth, and deliver him not up to the will of his enemies. O God, Shepherd and Ruler of all Your faithful people, look mercifully upon Your servant N., whom You hast chosen as shepherd to preside over Your Church. Grant him, we beseech You, that by his word and example he may edify those over whom he has charge, so that together with the flock committed to him, he may attain everlasting life. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0544",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oratio pro Summo Pontifice (Messale Romano)",
+"back": "V. Let us pray for N., our Pope.\nR. May the Lord preserve him, and give him life, and make him blessed upon the earth, and deliver him not up to the will of his enemies. O God, Shepherd and Ruler of all Your faithful people, look mercifully upon Your servant N., whom You hast chosen as shepherd to preside over Your Church. Grant him, we beseech You, that by his word and example he may edify those over whom he has charge, so that together with the flock committed to him, he may attain everlasting life. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0545",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de la Raccolta por el Papa",
+"back": "Almighty and everlasting God, have mercy upon Your servant N., our Supreme Pontiff, and direct him, according to Your loving-kindness, in the way of eternal salvation; that, of Your gift, he may ever desire that which is pleasing unto You and may accomplish it with all his might. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0545",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière de la Raccolta pour le Pape",
+"back": "Almighty and everlasting God, have mercy upon Your servant N., our Supreme Pontiff, and direct him, according to Your loving-kindness, in the way of eternal salvation; that, of Your gift, he may ever desire that which is pleasing unto You and may accomplish it with all his might. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0545",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração da Raccolta pelo Papa",
+"back": "Almighty and everlasting God, have mercy upon Your servant N., our Supreme Pontiff, and direct him, according to Your loving-kindness, in the way of eternal salvation; that, of Your gift, he may ever desire that which is pleasing unto You and may accomplish it with all his might. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0545",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera della Raccolta per il Papa",
+"back": "Almighty and everlasting God, have mercy upon Your servant N., our Supreme Pontiff, and direct him, according to Your loving-kindness, in the way of eternal salvation; that, of Your gift, he may ever desire that which is pleasing unto You and may accomplish it with all his might. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0546",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por el Papa (Lucas 22 y Mateo 16)",
+"back": "But I have prayed for you, that your faith fail not: and you, being once converted, confirm your brethren. And I say to you: That you are Peter; and upon this rock I will build my church, and the gates of hell shall not prevail against it."
+},
+{
+"id": "cpl-0546",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour le Pape (Luc 22 et Matthieu 16)",
+"back": "But I have prayed for you, that your faith fail not: and you, being once converted, confirm your brethren. And I say to you: That you are Peter; and upon this rock I will build my church, and the gates of hell shall not prevail against it."
+},
+{
+"id": "cpl-0546",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pelo Papa (Lucas 22 e Mateus 16)",
+"back": "But I have prayed for you, that your faith fail not: and you, being once converted, confirm your brethren. And I say to you: That you are Peter; and upon this rock I will build my church, and the gates of hell shall not prevail against it."
+},
+{
+"id": "cpl-0546",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per il Papa (Luca 22 e Matteo 16)",
+"back": "But I have prayed for you, that your faith fail not: and you, being once converted, confirm your brethren. And I say to you: That you are Peter; and upon this rock I will build my church, and the gates of hell shall not prevail against it."
+},
+{
+"id": "cpl-0547",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por los seminaristas (1 Timoteo 4)",
+"back": "Let no man despise your youth: but be you an example of the faithful in word, in conversation, in charity, in faith, in chastity. Meditate upon these things, be wholly in these things: that your profiting may be manifest to all. Take heed to thyself and to doctrine: be earnest in them. For in doing this you shalt both save thyself and them that hear you."
+},
+{
+"id": "cpl-0547",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour les séminaristes (1 Timothée 4)",
+"back": "Let no man despise your youth: but be you an example of the faithful in word, in conversation, in charity, in faith, in chastity. Meditate upon these things, be wholly in these things: that your profiting may be manifest to all. Take heed to thyself and to doctrine: be earnest in them. For in doing this you shalt both save thyself and them that hear you."
+},
+{
+"id": "cpl-0547",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pelos seminaristas (1 Timóteo 4)",
+"back": "Let no man despise your youth: but be you an example of the faithful in word, in conversation, in charity, in faith, in chastity. Meditate upon these things, be wholly in these things: that your profiting may be manifest to all. Take heed to thyself and to doctrine: be earnest in them. For in doing this you shalt both save thyself and them that hear you."
+},
+{
+"id": "cpl-0547",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per i seminaristi (1 Timoteo 4)",
+"back": "Let no man despise your youth: but be you an example of the faithful in word, in conversation, in charity, in faith, in chastity. Meditate upon these things, be wholly in these things: that your profiting may be manifest to all. Take heed to thyself and to doctrine: be earnest in them. For in doing this you shalt both save thyself and them that hear you."
+},
+{
+"id": "cpl-0551",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Renovación de la vida religiosa (Efesios 4 y Salmo 50)",
+"back": "And be renewed in the spirit of your mind: and put on the new man, who according to God is created in justice and holiness of truth. Create a clean heart in me, O God: and renew a right spirit within my bowels."
+},
+{
+"id": "cpl-0551",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Renouveau de la vie religieuse (Éphésiens 4 et Psaume 50)",
+"back": "And be renewed in the spirit of your mind: and put on the new man, who according to God is created in justice and holiness of truth. Create a clean heart in me, O God: and renew a right spirit within my bowels."
+},
+{
+"id": "cpl-0551",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Renovação da vida religiosa (Efésios 4 e Salmo 50)",
+"back": "And be renewed in the spirit of your mind: and put on the new man, who according to God is created in justice and holiness of truth. Create a clean heart in me, O God: and renew a right spirit within my bowels."
+},
+{
+"id": "cpl-0551",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Rinnovamento della vita religiosa (Efesini 4 e Salmo 50)",
+"back": "And be renewed in the spirit of your mind: and put on the new man, who according to God is created in justice and holiness of truth. Create a clean heart in me, O God: and renew a right spirit within my bowels."
+},
+{
+"id": "cpl-0548",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de un seminarista, de san John Henry Newman",
+"back": "Dear Jesus, help me to spread Your fragrance everywhere\nI go.\nFlood my soul with Your spirit and life; penetrate and possess my whole being so utterly that all my life may be a radiance of Yours; shine through me and be so in me that every soul I come in contact with may feel Your presence in my soul. Let them look up and see no longer me, but only Jesus. Amen."
+},
+{
+"id": "cpl-0548",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière d’un séminariste, de saint John Henry Newman",
+"back": "Dear Jesus, help me to spread Your fragrance everywhere\nI go.\nFlood my soul with Your spirit and life; penetrate and possess my whole being so utterly that all my life may be a radiance of Yours; shine through me and be so in me that every soul I come in contact with may feel Your presence in my soul. Let them look up and see no longer me, but only Jesus. Amen."
+},
+{
+"id": "cpl-0548",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de um seminarista, de São John Henry Newman",
+"back": "Dear Jesus, help me to spread Your fragrance everywhere\nI go.\nFlood my soul with Your spirit and life; penetrate and possess my whole being so utterly that all my life may be a radiance of Yours; shine through me and be so in me that every soul I come in contact with may feel Your presence in my soul. Let them look up and see no longer me, but only Jesus. Amen."
+},
+{
+"id": "cpl-0548",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di un seminarista, di san John Henry Newman",
+"back": "Dear Jesus, help me to spread Your fragrance everywhere\nI go.\nFlood my soul with Your spirit and life; penetrate and possess my whole being so utterly that all my life may be a radiance of Yours; shine through me and be so in me that every soul I come in contact with may feel Your presence in my soul. Let them look up and see no longer me, but only Jesus. Amen."
+},
+{
+"id": "cpl-0549",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por las vocaciones (basada en las palabras de Cristo)",
+"back": "Lord, You told us: “The harvest indeed is great, but the labourers are few. Pray ye therefore the Lord of the harvest, that he send forth labourers into his harvest.” Strengthen those You have already called to the priesthood, and raise up many more labourers for Your vineyard. Amen."
+},
+{
+"id": "cpl-0549",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour les vocations (fondée sur les paroles du Christ)",
+"back": "Lord, You told us: “The harvest indeed is great, but the labourers are few. Pray ye therefore the Lord of the harvest, that he send forth labourers into his harvest.” Strengthen those You have already called to the priesthood, and raise up many more labourers for Your vineyard. Amen."
+},
+{
+"id": "cpl-0549",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pelas vocações (baseada nas palavras de Cristo)",
+"back": "Lord, You told us: “The harvest indeed is great, but the labourers are few. Pray ye therefore the Lord of the harvest, that he send forth labourers into his harvest.” Strengthen those You have already called to the priesthood, and raise up many more labourers for Your vineyard. Amen."
+},
+{
+"id": "cpl-0549",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per le vocazioni (basata sulle parole di Cristo)",
+"back": "Lord, You told us: “The harvest indeed is great, but the labourers are few. Pray ye therefore the Lord of the harvest, that he send forth labourers into his harvest.” Strengthen those You have already called to the priesthood, and raise up many more labourers for Your vineyard. Amen."
+},
+{
+"id": "cpl-0550",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por los religiosos (Mateo 19)",
+"back": "If you wilt be perfect, go sell what you hast, and give to the poor, and you shalt have treasure in heaven: and come follow me. And every one that has left house, or brethren, or sisters, or father, or mother, or wife, or children, or lands for my name’s sake, shall receive an hundredfold, and shall possess life everlasting."
+},
+{
+"id": "cpl-0550",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour les religieux (Matthieu 19)",
+"back": "If you wilt be perfect, go sell what you hast, and give to the poor, and you shalt have treasure in heaven: and come follow me. And every one that has left house, or brethren, or sisters, or father, or mother, or wife, or children, or lands for my name’s sake, shall receive an hundredfold, and shall possess life everlasting."
+},
+{
+"id": "cpl-0550",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pelos religiosos (Mateus 19)",
+"back": "If you wilt be perfect, go sell what you hast, and give to the poor, and you shalt have treasure in heaven: and come follow me. And every one that has left house, or brethren, or sisters, or father, or mother, or wife, or children, or lands for my name’s sake, shall receive an hundredfold, and shall possess life everlasting."
+},
+{
+"id": "cpl-0550",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per i religiosi (Matteo 19)",
+"back": "If you wilt be perfect, go sell what you hast, and give to the poor, and you shalt have treasure in heaven: and come follow me. And every one that has left house, or brethren, or sisters, or father, or mother, or wife, or children, or lands for my name’s sake, shall receive an hundredfold, and shall possess life everlasting."
+},
+{
+"id": "cpl-0552",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración invocando a santa Teresa de Lisieux",
+"back": "St. Thérèse of the Child Jesus, you who offered every ordinary duty of religious life for the salvation of souls, intercede for all sisters and brothers in consecrated life. Obtain for them the grace to find holiness in the Little Way and to remain faithful to their vows until death. Amen."
+},
+{
+"id": "cpl-0552",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière invoquant sainte Thérèse de Lisieux",
+"back": "St. Thérèse of the Child Jesus, you who offered every ordinary duty of religious life for the salvation of souls, intercede for all sisters and brothers in consecrated life. Obtain for them the grace to find holiness in the Little Way and to remain faithful to their vows until death. Amen."
+},
+{
+"id": "cpl-0552",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração invocando Santa Teresinha de Lisieux",
+"back": "St. Thérèse of the Child Jesus, you who offered every ordinary duty of religious life for the salvation of souls, intercede for all sisters and brothers in consecrated life. Obtain for them the grace to find holiness in the Little Way and to remain faithful to their vows until death. Amen."
+},
+{
+"id": "cpl-0552",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera invocando santa Teresa di Lisieux",
+"back": "St. Thérèse of the Child Jesus, you who offered every ordinary duty of religious life for the salvation of souls, intercede for all sisters and brothers in consecrated life. Obtain for them the grace to find holiness in the Little Way and to remain faithful to their vows until death. Amen."
+},
+{
+"id": "cpl-0553",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por los misioneros (Misal Romano)",
+"back": "O God, who will all men to be saved and to come to the knowledge of the truth, send, we beseech you, labourers into your harvest, and grant them to speak your word with all confidence, that your word may run and be glorified, and all nations may know you, the only true God, and him whom you have sent, Jesus Christ, your Son, our Lord. Who lives and reigns with you in the unity of the Holy Spirit, God, world without end. Amen."
+},
+{
+"id": "cpl-0553",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour les missionnaires (Missel romain)",
+"back": "O God, who will all men to be saved and to come to the knowledge of the truth, send, we beseech you, labourers into your harvest, and grant them to speak your word with all confidence, that your word may run and be glorified, and all nations may know you, the only true God, and him whom you have sent, Jesus Christ, your Son, our Lord. Who lives and reigns with you in the unity of the Holy Spirit, God, world without end. Amen."
+},
+{
+"id": "cpl-0553",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pelos missionários (Missal Romano)",
+"back": "O God, who will all men to be saved and to come to the knowledge of the truth, send, we beseech you, labourers into your harvest, and grant them to speak your word with all confidence, that your word may run and be glorified, and all nations may know you, the only true God, and him whom you have sent, Jesus Christ, your Son, our Lord. Who lives and reigns with you in the unity of the Holy Spirit, God, world without end. Amen."
+},
+{
+"id": "cpl-0553",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per i missionari (Messale Romano)",
+"back": "O God, who will all men to be saved and to come to the knowledge of the truth, send, we beseech you, labourers into your harvest, and grant them to speak your word with all confidence, that your word may run and be glorified, and all nations may know you, the only true God, and him whom you have sent, Jesus Christ, your Son, our Lord. Who lives and reigns with you in the unity of the Holy Spirit, God, world without end. Amen."
+},
+{
+"id": "cpl-0554",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por los misioneros",
+"back": "O God, You who inspired St. Francis Xavier to carry the Gospel to the ends of the earth, raise up in our day new apostles filled with the same zeal. Strengthen those already in the mission fields; protect them from every danger, and grant that their labors may bear abundant fruit for Your Kingdom. Amen."
+},
+{
+"id": "cpl-0554",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour les missionnaires",
+"back": "O God, You who inspired St. Francis Xavier to carry the Gospel to the ends of the earth, raise up in our day new apostles filled with the same zeal. Strengthen those already in the mission fields; protect them from every danger, and grant that their labors may bear abundant fruit for Your Kingdom. Amen."
+},
+{
+"id": "cpl-0554",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pelos missionários",
+"back": "O God, You who inspired St. Francis Xavier to carry the Gospel to the ends of the earth, raise up in our day new apostles filled with the same zeal. Strengthen those already in the mission fields; protect them from every danger, and grant that their labors may bear abundant fruit for Your Kingdom. Amen."
+},
+{
+"id": "cpl-0554",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per i missionari",
+"back": "O God, You who inspired St. Francis Xavier to carry the Gospel to the ends of the earth, raise up in our day new apostles filled with the same zeal. Strengthen those already in the mission fields; protect them from every danger, and grant that their labors may bear abundant fruit for Your Kingdom. Amen."
+},
+{
+"id": "cpl-0555",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en el Gran Mandato",
+"back": "Going therefore, teach ye all nations; baptizing them in the name of the Father, and of the Son, and of the Holy Ghost. Teaching them to observe all things whatsoever I have commanded you: and behold I am with you all days, even to the consummation of the world. Lord, strengthen all missionaries with this promise of Your presence. Amen."
+},
+{
+"id": "cpl-0555",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière fondée sur l’envoi en mission",
+"back": "Going therefore, teach ye all nations; baptizing them in the name of the Father, and of the Son, and of the Holy Ghost. Teaching them to observe all things whatsoever I have commanded you: and behold I am with you all days, even to the consummation of the world. Lord, strengthen all missionaries with this promise of Your presence. Amen."
+},
+{
+"id": "cpl-0555",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada no Grande Mandato",
+"back": "Going therefore, teach ye all nations; baptizing them in the name of the Father, and of the Son, and of the Holy Ghost. Teaching them to observe all things whatsoever I have commanded you: and behold I am with you all days, even to the consummation of the world. Lord, strengthen all missionaries with this promise of Your presence. Amen."
+},
+{
+"id": "cpl-0555",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera basata sul mandato missionario",
+"back": "Going therefore, teach ye all nations; baptizing them in the name of the Father, and of the Son, and of the Holy Ghost. Teaching them to observe all things whatsoever I have commanded you: and behold I am with you all days, even to the consummation of the world. Lord, strengthen all missionaries with this promise of Your presence. Amen."
+},
+{
+"id": "cpl-0557",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración invocando a san Carlos Borromeo",
+"back": "St. Charles Borromeo, you who devoted yourself to the instruction of the young and the formation of the faithful after the Council of Trent, intercede for all catechists. Obtain for them the zeal, patience, and love that marked your own apostolate. Amen."
+},
+{
+"id": "cpl-0557",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière invoquant saint Charles Borromée",
+"back": "St. Charles Borromeo, you who devoted yourself to the instruction of the young and the formation of the faithful after the Council of Trent, intercede for all catechists. Obtain for them the zeal, patience, and love that marked your own apostolate. Amen."
+},
+{
+"id": "cpl-0557",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração invocando São Carlos Borromeu",
+"back": "St. Charles Borromeo, you who devoted yourself to the instruction of the young and the formation of the faithful after the Council of Trent, intercede for all catechists. Obtain for them the zeal, patience, and love that marked your own apostolate. Amen."
+},
+{
+"id": "cpl-0557",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera invocando san Carlo Borromeo",
+"back": "St. Charles Borromeo, you who devoted yourself to the instruction of the young and the formation of the faithful after the Council of Trent, intercede for all catechists. Obtain for them the zeal, patience, and love that marked your own apostolate. Amen."
+},
+{
+"id": "cpl-0558",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en las palabras de Cristo",
+"back": "You are the light of the world…\nSo let your light shine before men, that they may see your good works, and glorify your Father who is in heaven. Lord, make all catechists true lights of faith. Amen."
+},
+{
+"id": "cpl-0558",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière fondée sur les paroles du Christ",
+"back": "You are the light of the world…\nSo let your light shine before men, that they may see your good works, and glorify your Father who is in heaven. Lord, make all catechists true lights of faith. Amen."
+},
+{
+"id": "cpl-0558",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada nas palavras de Cristo",
+"back": "You are the light of the world…\nSo let your light shine before men, that they may see your good works, and glorify your Father who is in heaven. Lord, make all catechists true lights of faith. Amen."
+},
+{
+"id": "cpl-0558",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera basata sulle parole di Cristo",
+"back": "You are the light of the world…\nSo let your light shine before men, that they may see your good works, and glorify your Father who is in heaven. Lord, make all catechists true lights of faith. Amen."
+},
+{
+"id": "cpl-0559",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por los catecúmenos y candidatos",
+"back": "O God, You who desire that all people come to the knowledge of the truth, look with love upon those who are seeking full communion with Your Church. Grant them a spirit of wisdom and understanding, and lead them by the light of faith to the day of their sacramental initiation. Amen."
+},
+{
+"id": "cpl-0559",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour les catéchumènes et les candidats",
+"back": "O God, You who desire that all people come to the knowledge of the truth, look with love upon those who are seeking full communion with Your Church. Grant them a spirit of wisdom and understanding, and lead them by the light of faith to the day of their sacramental initiation. Amen."
+},
+{
+"id": "cpl-0559",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pelos catecúmenos e candidatos",
+"back": "O God, You who desire that all people come to the knowledge of the truth, look with love upon those who are seeking full communion with Your Church. Grant them a spirit of wisdom and understanding, and lead them by the light of faith to the day of their sacramental initiation. Amen."
+},
+{
+"id": "cpl-0559",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per i catecumeni e i candidati",
+"back": "O God, You who desire that all people come to the knowledge of the truth, look with love upon those who are seeking full communion with Your Church. Grant them a spirit of wisdom and understanding, and lead them by the light of faith to the day of their sacramental initiation. Amen."
+},
+{
+"id": "cpl-0560",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por quienes se preparan para la iniciación",
+"back": "Lord Jesus, You who called the first disciples and invited them to “come and see,” bless all those who are preparing to enter the Catholic Church. Strengthen their faith, deepen their conversion, and lead them safely to the waters of Baptism, the anointing of Confirmation, and the banquet of the Eucharist. Amen."
+},
+{
+"id": "cpl-0560",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour ceux qui se préparent à l’initiation",
+"back": "Lord Jesus, You who called the first disciples and invited them to “come and see,” bless all those who are preparing to enter the Catholic Church. Strengthen their faith, deepen their conversion, and lead them safely to the waters of Baptism, the anointing of Confirmation, and the banquet of the Eucharist. Amen."
+},
+{
+"id": "cpl-0560",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração por aqueles que se preparam para a iniciação",
+"back": "Lord Jesus, You who called the first disciples and invited them to “come and see,” bless all those who are preparing to enter the Catholic Church. Strengthen their faith, deepen their conversion, and lead them safely to the waters of Baptism, the anointing of Confirmation, and the banquet of the Eucharist. Amen."
+},
+{
+"id": "cpl-0560",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per chi si prepara all’iniziazione",
+"back": "Lord Jesus, You who called the first disciples and invited them to “come and see,” bless all those who are preparing to enter the Catholic Church. Strengthen their faith, deepen their conversion, and lead them safely to the waters of Baptism, the anointing of Confirmation, and the banquet of the Eucharist. Amen."
+},
+{
+"id": "cpl-0561",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por la perseverancia",
+"back": "Lord, You who never cease to call sinners to Yourself, grant to all those preparing to enter the Church the grace of perseverance. May nothing hinder them from following You, and may the day of their Baptism or Reception be for them the beginning of a new and everlasting life. Amen."
+},
+{
+"id": "cpl-0561",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour la persévérance",
+"back": "Lord, You who never cease to call sinners to Yourself, grant to all those preparing to enter the Church the grace of perseverance. May nothing hinder them from following You, and may the day of their Baptism or Reception be for them the beginning of a new and everlasting life. Amen."
+},
+{
+"id": "cpl-0561",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pela perseverança",
+"back": "Lord, You who never cease to call sinners to Yourself, grant to all those preparing to enter the Church the grace of perseverance. May nothing hinder them from following You, and may the day of their Baptism or Reception be for them the beginning of a new and everlasting life. Amen."
+},
+{
+"id": "cpl-0561",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per la perseveranza",
+"back": "Lord, You who never cease to call sinners to Yourself, grant to all those preparing to enter the Church the grace of perseverance. May nothing hinder them from following You, and may the day of their Baptism or Reception be for them the beginning of a new and everlasting life. Amen."
+},
+{
+"id": "cpl-0562",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de acción de gracias por los conversos",
+"back": "O God, You who have led Your servants out of darkness into Your marvelous light, we thank You for the gift of faith You have bestowed upon them. Grant that, having been received into the full communion of the Catholic Church, they may persevere in the Faith, grow in holiness, and become living witnesses of Your love. Amen."
+},
+{
+"id": "cpl-0562",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière d’action de grâce pour les convertis",
+"back": "O God, You who have led Your servants out of darkness into Your marvelous light, we thank You for the gift of faith You have bestowed upon them. Grant that, having been received into the full communion of the Catholic Church, they may persevere in the Faith, grow in holiness, and become living witnesses of Your love. Amen."
+},
+{
+"id": "cpl-0562",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de ação de graças pelos convertidos",
+"back": "O God, You who have led Your servants out of darkness into Your marvelous light, we thank You for the gift of faith You have bestowed upon them. Grant that, having been received into the full communion of the Catholic Church, they may persevere in the Faith, grow in holiness, and become living witnesses of Your love. Amen."
+},
+{
+"id": "cpl-0562",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di ringraziamento per i convertiti",
+"back": "O God, You who have led Your servants out of darkness into Your marvelous light, we thank You for the gift of faith You have bestowed upon them. Grant that, having been received into the full communion of the Catholic Church, they may persevere in the Faith, grow in holiness, and become living witnesses of Your love. Amen."
+},
+{
+"id": "cpl-0563",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por los nuevos católicos",
+"back": "Lord Jesus, You who rejoiced over the return of the lost sheep, we thank You for our brothers and sisters who have found their home in the Catholic Church. Strengthen them in the sacraments they have received, protect them from every trial, and make them joyful and faithful members of Your Body. Amen."
+},
+{
+"id": "cpl-0563",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour les nouveaux catholiques",
+"back": "Lord Jesus, You who rejoiced over the return of the lost sheep, we thank You for our brothers and sisters who have found their home in the Catholic Church. Strengthen them in the sacraments they have received, protect them from every trial, and make them joyful and faithful members of Your Body. Amen."
+},
+{
+"id": "cpl-0563",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pelos novos católicos",
+"back": "Lord Jesus, You who rejoiced over the return of the lost sheep, we thank You for our brothers and sisters who have found their home in the Catholic Church. Strengthen them in the sacraments they have received, protect them from every trial, and make them joyful and faithful members of Your Body. Amen."
+},
+{
+"id": "cpl-0563",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per i nuovi cattolici",
+"back": "Lord Jesus, You who rejoiced over the return of the lost sheep, we thank You for our brothers and sisters who have found their home in the Catholic Church. Strengthen them in the sacraments they have received, protect them from every trial, and make them joyful and faithful members of Your Body. Amen."
+},
+{
+"id": "cpl-0564",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración invocando a san John Henry Newman",
+"back": "O God, who guided St. John Henry Newman from the shadows of uncertainty into the fullness of Catholic truth, grant to all converts the same light and courage. May they find in the Church the home of their hearts and the certainty of faith, and may they spend their lives in loving service of the truth they have received. Amen."
+},
+{
+"id": "cpl-0564",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière invoquant saint John Henry Newman",
+"back": "O God, who guided St. John Henry Newman from the shadows of uncertainty into the fullness of Catholic truth, grant to all converts the same light and courage. May they find in the Church the home of their hearts and the certainty of faith, and may they spend their lives in loving service of the truth they have received. Amen."
+},
+{
+"id": "cpl-0564",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração invocando São John Henry Newman",
+"back": "O God, who guided St. John Henry Newman from the shadows of uncertainty into the fullness of Catholic truth, grant to all converts the same light and courage. May they find in the Church the home of their hearts and the certainty of faith, and may they spend their lives in loving service of the truth they have received. Amen."
+},
+{
+"id": "cpl-0564",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera invocando san John Henry Newman",
+"back": "O God, who guided St. John Henry Newman from the shadows of uncertainty into the fullness of Catholic truth, grant to all converts the same light and courage. May they find in the Church the home of their hearts and the certainty of faith, and may they spend their lives in loving service of the truth they have received. Amen."
 },
 {
 "id": "cpl-0135",
@@ -23744,42 +24788,6 @@
 "back": "Graciously hear our prayers, O Lord, we beseech you, that as our faith in your Son, raised from the dead, grows stronger, so our hope may wait more firmly for the resurrection of your servants. Through Christ our Lord. Amen."
 },
 {
-"id": "cpl-0543",
-"lang": "es",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Colecta por un obispo difunto (Misal Romano)",
-"back": "O God, who among the apostolic priests raised your servant N. to the dignity of bishop, grant, we beseech you, that he may also be joined to their company for ever. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, world without end. Amen."
-},
-{
-"id": "cpl-0543",
-"lang": "fr",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Collecte pour un évêque défunt (Missel romain)",
-"back": "O God, who among the apostolic priests raised your servant N. to the dignity of bishop, grant, we beseech you, that he may also be joined to their company for ever. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, world without end. Amen."
-},
-{
-"id": "cpl-0543",
-"lang": "pt",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Coleta por um bispo defunto (Missal Romano)",
-"back": "O God, who among the apostolic priests raised your servant N. to the dignity of bishop, grant, we beseech you, that he may also be joined to their company for ever. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, world without end. Amen."
-},
-{
-"id": "cpl-0543",
-"lang": "it",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Colletta per un vescovo defunto (Messale Romano)",
-"back": "O God, who among the apostolic priests raised your servant N. to the dignity of bishop, grant, we beseech you, that he may also be joined to their company for ever. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, world without end. Amen."
-},
-{
 "id": "cpl-0173",
 "lang": "es",
 "ok": true,
@@ -24102,42 +25110,6 @@
 "problems": [],
 "title": "Preghiera alla Santa Famiglia per una famiglia adottiva",
 "back": "O Lord Jesus Christ, who, being subject to Mary and Joseph, consecrated family life by your ineffable virtues, grant that we, with the help of them both, may be taught by the example of your Holy Family and may come to share its everlasting fellowship. Who live and reign with God the Father in the unity of the Holy Spirit, God, world without end. Amen."
-},
-{
-"id": "cpl-0553",
-"lang": "es",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Oración por los misioneros (Misal Romano)",
-"back": "O God, who will all men to be saved and to come to the knowledge of the truth, send, we beseech you, labourers into your harvest, and grant them to speak your word with all confidence, that your word may run and be glorified, and all nations may know you, the only true God, and him whom you have sent, Jesus Christ, your Son, our Lord. Who lives and reigns with you in the unity of the Holy Spirit, God, world without end. Amen."
-},
-{
-"id": "cpl-0553",
-"lang": "fr",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Prière pour les missionnaires (Missel romain)",
-"back": "O God, who will all men to be saved and to come to the knowledge of the truth, send, we beseech you, labourers into your harvest, and grant them to speak your word with all confidence, that your word may run and be glorified, and all nations may know you, the only true God, and him whom you have sent, Jesus Christ, your Son, our Lord. Who lives and reigns with you in the unity of the Holy Spirit, God, world without end. Amen."
-},
-{
-"id": "cpl-0553",
-"lang": "pt",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Oração pelos missionários (Missal Romano)",
-"back": "O God, who will all men to be saved and to come to the knowledge of the truth, send, we beseech you, labourers into your harvest, and grant them to speak your word with all confidence, that your word may run and be glorified, and all nations may know you, the only true God, and him whom you have sent, Jesus Christ, your Son, our Lord. Who lives and reigns with you in the unity of the Holy Spirit, God, world without end. Amen."
-},
-{
-"id": "cpl-0553",
-"lang": "it",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Preghiera per i missionari (Messale Romano)",
-"back": "O God, who will all men to be saved and to come to the knowledge of the truth, send, we beseech you, labourers into your harvest, and grant them to speak your word with all confidence, that your word may run and be glorified, and all nations may know you, the only true God, and him whom you have sent, Jesus Christ, your Son, our Lord. Who lives and reigns with you in the unity of the Holy Spirit, God, world without end. Amen."
 },
 {
 "id": "cpl-0642",

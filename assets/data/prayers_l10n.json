@@ -3227,8 +3227,8 @@
 },
 "cpl-0499": {
 "src": "M",
-"title": "Oración de san Francisco de Sales",
-"text": "¡Oh Dios, qué bueno eres, qué amable eres!\nConcédeme amarte con todo mi corazón, con toda mi alma, con toda mi mente y con todas mis fuerzas. Que te ame más que a mí mismo y a todas las cosas por ti. Amén."
+"title": "Amor de Dios (Salmo 33 y Marcos 12)",
+"text": "Gustad y ved qué suave es el Señor: dichoso el hombre que espera en él. Y amarás al Señor tu Dios con todo tu corazón, y con toda tu alma, y con toda tu mente, y con todas tus fuerzas. Este es el primer mandamiento."
 },
 "cpl-0500": {
 "src": "M",
@@ -3247,8 +3247,8 @@
 },
 "cpl-0503": {
 "src": "M",
-"title": "Oración de santa Teresa de Lisieux",
-"text": "Oh Jesús, te pido la gracia de amarte como nunca has sido amado. Deseo amar a mi prójimo con el mismo amor con que tú lo amas. Hazme una llama viva de tu caridad. Amén."
+"title": "El fuego de la caridad (Lucas 12 y Juan 13)",
+"text": "He venido a traer fuego a la tierra; ¿y qué quiero sino que arda? Un mandamiento nuevo os doy: Que os améis unos a otros, como yo os he amado, que también vosotros os améis unos a otros."
 },
 "cpl-0504": {
 "src": "M",
@@ -3272,8 +3272,8 @@
 },
 "cpl-0508": {
 "src": "M",
-"title": "Oración de san Alfonso María de Ligorio",
-"text": "Dios mío, te doy mi corazón.\nDespréndelo de todas las criaturas y únelo perfectamente a tu santa voluntad, para que nunca busque otra cosa que lo que tú deseas, y haga siempre lo que más te agrada. Amén."
+"title": "Dame tu corazón (Proverbios 23 y Salmos)",
+"text": "Hijo mío, dame tu corazón: y que tus ojos guarden mis caminos. Inclina mi corazón a tus testimonios y no a la avaricia. Enséñame a hacer tu voluntad, porque tú eres mi Dios."
 },
 "cpl-0509": {
 "src": "M",
@@ -3372,13 +3372,148 @@
 },
 "cpl-0533": {
 "src": "M",
-"title": "Oración de san Juan Crisóstomo antes de leer la Escritura",
-"text": "Oh Señor Jesucristo, abre los ojos de mi corazón, para que escuche tu palabra, la comprenda y cumpla tu voluntad… Ilumina mi mente y mi corazón para que comprenda lo que has escrito para nuestra instrucción. Amén."
+"title": "Antes de leer la Escritura (Lucas 24, Salmo 118, Romanos 15)",
+"text": "Entonces les abrió el entendimiento, para que comprendieran las Escrituras. Siervo tuyo soy: dame entendimiento para que conozca tus testimonios. Porque todo cuanto fue escrito, para nuestra enseñanza fue escrito: a fin de que, por la paciencia y el consuelo de las Escrituras, tengamos esperanza."
 },
 "cpl-0534": {
 "src": "M",
 "title": "Oración basada en el Salmo 119",
 "text": "Lámpara es tu palabra para mis pies, y luz para mis sendas.\nAbre mis ojos, y consideraré las maravillas de\ntu ley.\nDame entendimiento, y escudriñaré tu ley; y la guardaré con todo mi corazón. Amén."
+},
+"cpl-0535": {
+"src": "M",
+"title": "Oración por las vocaciones (tradicional)",
+"text": "Señor Jesucristo, Sumo y eterno Sacerdote,\nnos has dicho que la mies es mucha, pero los obreros pocos. Te suplicamos que suscites entre nosotros muchos más sacerdotes, religiosos y personas consagradas que gasten su vida al servicio del Evangelio. Concede que aquellos a quienes llamas escuchen y respondan a tu invitación con corazón generoso. Amén."
+},
+"cpl-0536": {
+"src": "M",
+"title": "Oración por las vocaciones de la tradición del Misal Romano",
+"text": "Oh Dios, que quieres que todos los hombres se salven y lleguen al conocimiento de la verdad, envía obreros a tu mies, y concédeles la gracia de anunciar tu palabra con toda confianza, para que tu palabra se difunda y sea glorificada. Amén."
+},
+"cpl-0537": {
+"src": "M",
+"title": "Pastores según el corazón de Dios (Jeremías 3)",
+"text": "Y os daré pastores según mi corazón, que os apacentarán con ciencia y doctrina."
+},
+"cpl-0538": {
+"src": "M",
+"title": "Oración por los sacerdotes (Salmo 131 y Hebreos 5)",
+"text": "Que tus sacerdotes se revistan de justicia: y que tus santos se alegren. Revestiré de salvación a sus sacerdotes: y sus santos se alegrarán con gozo desbordante. Porque todo sumo sacerdote tomado de entre los hombres está puesto en favor de los hombres en lo que toca a Dios, para que ofrezca dones y sacrificios por los pecados: y puede compadecerse de los que ignoran y yerran: porque también él está rodeado de flaqueza."
+},
+"cpl-0539": {
+"src": "M",
+"title": "Oración por los sacerdotes (1 Pedro 5)",
+"text": "Apacentad el rebaño de Dios que está entre vosotros, cuidando de él, no por fuerza, sino de buena gana, según Dios: no por amor de vil ganancia, sino con generosidad: no como dominando sobre la heredad, sino haciéndoos modelo del rebaño de corazón. Y cuando aparezca el Príncipe de los pastores, recibiréis la corona de gloria que no se marchita."
+},
+"cpl-0540": {
+"src": "M",
+"title": "Guárdalos del mal (Juan 17)",
+"text": "No te pido que los saques del mundo, sino que los guardes del mal. Santifícalos en la verdad. Tu palabra es la verdad. Y por ellos me santifico yo, para que también ellos sean santificados en la verdad."
+},
+"cpl-0541": {
+"src": "M",
+"title": "Colecta por el obispo (Misal Romano)",
+"text": "Oh Dios, Pastor y Guía de todos los fieles, mira con misericordia a tu siervo N., a quien has puesto al frente de tu Iglesia; y concédele, te rogamos, que con la palabra y el ejemplo edifique a todos los que están a su cargo, para que, con el rebaño que le ha sido confiado, llegue por fin a la vida eterna. Por nuestro Señor Jesucristo… Amén."
+},
+"cpl-0542": {
+"src": "M",
+"title": "Oración basada en Hechos 20,28",
+"text": "Señor, has hecho a este obispo guardián para apacentar la Iglesia de Dios, que adquiriste con tu propia sangre. Dale vigilancia por su rebaño, sabiduría en su enseñanza y valentía en su gobierno."
+},
+"cpl-0544": {
+"src": "M",
+"title": "Oratio pro Summo Pontifice (Misal Romano)",
+"text": "V. Oremos por N., nuestro Papa.\nR. El Señor lo guarde, le dé vida, lo haga dichoso en la tierra, y no lo entregue al poder de sus enemigos. Oh Dios, Pastor y Guía de todos tus fieles, mira con misericordia a tu siervo N., a quien elegiste como pastor para presidir tu Iglesia. Concédele, te rogamos, que con su palabra y su ejemplo edifique a aquellos que tiene a su cargo, para que, junto con el rebaño que le ha sido confiado, alcance la vida eterna. Por Cristo nuestro Señor. Amén."
+},
+"cpl-0545": {
+"src": "M",
+"title": "Oración de la Raccolta por el Papa",
+"text": "Dios todopoderoso y eterno, ten misericordia de tu siervo N., nuestro Sumo Pontífice, y dirígelo, según tu bondad, por el camino de la salvación eterna; para que, por don tuyo, desee siempre lo que te agrada y lo cumpla con todas sus fuerzas. Por Cristo nuestro Señor. Amén."
+},
+"cpl-0546": {
+"src": "M",
+"title": "Oración por el Papa (Lucas 22 y Mateo 16)",
+"text": "Pero yo he rogado por ti, para que tu fe no desfallezca: y tú, una vez convertido, confirma a tus hermanos. Y yo te digo: Que tú eres Pedro; y sobre esta piedra edificaré mi iglesia, y las puertas del infierno no prevalecerán contra ella."
+},
+"cpl-0547": {
+"src": "M",
+"title": "Oración por los seminaristas (1 Timoteo 4)",
+"text": "Que nadie desprecie tu juventud: sino sé modelo de los fieles en la palabra, en la conducta, en la caridad, en la fe, en la castidad. Medita estas cosas, entrégate del todo a ellas: para que tu aprovechamiento sea manifiesto a todos. Vela por ti mismo y por la doctrina: persevera en ello. Porque haciendo esto te salvarás a ti mismo y a los que te escuchan."
+},
+"cpl-0551": {
+"src": "M",
+"title": "Renovación de la vida religiosa (Efesios 4 y Salmo 50)",
+"text": "Y renovaos en el espíritu de vuestra mente: y revestíos del hombre nuevo, creado según Dios en la justicia y santidad de la verdad. Crea en mí, oh Dios, un corazón limpio: y renueva en mis entrañas un espíritu recto."
+},
+"cpl-0548": {
+"src": "M",
+"title": "Oración de un seminarista, de san John Henry Newman",
+"text": "Querido Jesús, ayúdame a esparcir tu fragancia dondequiera que\nvaya.\nInunda mi alma de tu espíritu y de tu vida; penetra y posee todo mi ser tan por completo que toda mi vida sea un reflejo de la tuya; brilla a través de mí y permanece en mí de tal modo que cada alma con la que me encuentre sienta tu presencia en mi alma. Que levanten la mirada y ya no me vean a mí, sino solo a Jesús. Amén."
+},
+"cpl-0549": {
+"src": "M",
+"title": "Oración por las vocaciones (basada en las palabras de Cristo)",
+"text": "Señor, tú nos dijiste: «La mies es mucha, pero los obreros pocos. Rogad, pues, al Señor de la mies que envíe obreros a su mies». Fortalece a los que ya has llamado al sacerdocio, y suscita muchos más obreros para tu viña. Amén."
+},
+"cpl-0550": {
+"src": "M",
+"title": "Oración por los religiosos (Mateo 19)",
+"text": "Si quieres ser perfecto, ve, vende lo que tienes, y dalo a los pobres, y tendrás un tesoro en el cielo: y ven, sígueme. Y todo el que haya dejado casa, o hermanos, o hermanas, o padre, o madre, o mujer, o hijos, o tierras por mi nombre, recibirá cien veces más, y poseerá la vida eterna."
+},
+"cpl-0552": {
+"src": "M",
+"title": "Oración invocando a santa Teresa de Lisieux",
+"text": "Santa Teresa del Niño Jesús, tú que ofreciste cada deber ordinario de la vida religiosa por la salvación de las almas, intercede por todas las hermanas y hermanos de vida consagrada. Obtén para ellos la gracia de hallar la santidad en el Caminito y de permanecer fieles a sus votos hasta la muerte. Amén."
+},
+"cpl-0554": {
+"src": "M",
+"title": "Oración por los misioneros",
+"text": "Oh Dios, tú que inspiraste a san Francisco Javier llevar el Evangelio hasta los confines de la tierra, suscita en nuestros días nuevos apóstoles llenos del mismo celo. Fortalece a los que ya están en tierras de misión; protégelos de todo peligro, y concede que sus trabajos den fruto abundante para tu Reino. Amén."
+},
+"cpl-0555": {
+"src": "M",
+"title": "Oración basada en el Gran Mandato",
+"text": "Id, pues, y enseñad a todas las naciones; bautizándolas en el nombre del Padre, y del Hijo, y del Espíritu Santo. Enseñándoles a guardar todo cuanto os he mandado: y he aquí que yo estoy con vosotros todos los días, hasta la consumación del mundo. Señor, fortalece a todos los misioneros con esta promesa de tu presencia. Amén."
+},
+"cpl-0557": {
+"src": "M",
+"title": "Oración invocando a san Carlos Borromeo",
+"text": "San Carlos Borromeo, tú que te dedicaste a la instrucción de los jóvenes y a la formación de los fieles después del Concilio de Trento, intercede por todos los catequistas. Obtén para ellos el celo, la paciencia y el amor que marcaron tu propio apostolado. Amén."
+},
+"cpl-0558": {
+"src": "M",
+"title": "Oración basada en las palabras de Cristo",
+"text": "Vosotros sois la luz del mundo…\nAsí brille vuestra luz delante de los hombres, para que vean vuestras buenas obras, y glorifiquen a vuestro Padre que está en los cielos. Señor, haz de todos los catequistas verdaderas luces de la fe. Amén."
+},
+"cpl-0559": {
+"src": "M",
+"title": "Oración por los catecúmenos y candidatos",
+"text": "Oh Dios, tú que quieres que todos lleguen al conocimiento de la verdad, mira con amor a quienes buscan la plena comunión con tu Iglesia. Concédeles un espíritu de sabiduría y de entendimiento, y guíalos con la luz de la fe hasta el día de su iniciación sacramental. Amén."
+},
+"cpl-0560": {
+"src": "M",
+"title": "Oración por quienes se preparan para la iniciación",
+"text": "Señor Jesús, tú que llamaste a los primeros discípulos y los invitaste a «venir y ver», bendice a todos los que se preparan para entrar en la Iglesia católica. Fortalece su fe, profundiza su conversión y guíalos con seguridad hasta las aguas del Bautismo, la unción de la Confirmación y el banquete de la Eucaristía. Amén."
+},
+"cpl-0561": {
+"src": "M",
+"title": "Oración por la perseverancia",
+"text": "Señor, tú que nunca dejas de llamar a los pecadores hacia ti, concede a todos los que se preparan para entrar en la Iglesia la gracia de la perseverancia. Que nada les impida seguirte, y que el día de su Bautismo o de su Recepción sea para ellos el comienzo de una vida nueva y eterna. Amén."
+},
+"cpl-0562": {
+"src": "M",
+"title": "Oración de acción de gracias por los conversos",
+"text": "Oh Dios, tú que sacaste a tus siervos de las tinieblas a tu luz admirable, te damos gracias por el don de la fe que les has concedido. Concede que, recibidos en la plena comunión de la Iglesia católica, perseveren en la fe, crezcan en santidad y lleguen a ser testigos vivos de tu amor. Amén."
+},
+"cpl-0563": {
+"src": "M",
+"title": "Oración por los nuevos católicos",
+"text": "Señor Jesús, tú que te alegraste por el regreso de la oveja perdida, te damos gracias por nuestros hermanos y hermanas que han encontrado su hogar en la Iglesia católica. Fortalécelos en los sacramentos que han recibido, protégelos de toda prueba y hazlos miembros alegres y fieles de tu Cuerpo. Amén."
+},
+"cpl-0564": {
+"src": "M",
+"title": "Oración invocando a san John Henry Newman",
+"text": "Oh Dios, que guiaste a san John Henry Newman de las sombras de la incertidumbre a la plenitud de la verdad católica, concede a todos los conversos la misma luz y el mismo valor. Que encuentren en la Iglesia el hogar de su corazón y la certeza de la fe, y que gasten su vida en el servicio amoroso de la verdad que han recibido. Amén."
 }
 },
 "fr": {
@@ -6609,8 +6744,8 @@
 },
 "cpl-0499": {
 "src": "M",
-"title": "Prière de saint François de Sales",
-"text": "Ô Dieu, que tu es bon, que tu es aimable !\nAccorde-moi de t’aimer de tout mon cœur, de toute mon âme, de tout mon esprit et de toutes mes forces. Que je t’aime plus que moi-même et toutes choses à cause de toi. Amen."
+"title": "L’amour de Dieu (Psaume 33 et Marc 12)",
+"text": "Goûtez et voyez combien le Seigneur est doux : heureux l’homme qui espère en lui. Et tu aimeras le Seigneur ton Dieu de tout ton cœur, et de toute ton âme, et de tout ton esprit, et de toute ta force. C’est là le premier commandement."
 },
 "cpl-0500": {
 "src": "M",
@@ -6629,8 +6764,8 @@
 },
 "cpl-0503": {
 "src": "M",
-"title": "Prière de sainte Thérèse de Lisieux",
-"text": "Ô Jésus, je te demande la grâce de t’aimer comme tu n’as jamais encore été aimé. Je désire aimer mon prochain du même amour dont tu l’aimes. Fais de moi une flamme vivante de ta charité. Amen."
+"title": "Le feu de la charité (Luc 12 et Jean 13)",
+"text": "Je suis venu jeter le feu sur la terre ; et que veux-je, sinon qu’il s’allume ? Je vous donne un commandement nouveau : Que vous vous aimiez les uns les autres, comme je vous ai aimés, que vous aussi vous vous aimiez les uns les autres."
 },
 "cpl-0504": {
 "src": "M",
@@ -6654,8 +6789,8 @@
 },
 "cpl-0508": {
 "src": "M",
-"title": "Prière de saint Alphonse de Liguori",
-"text": "Mon Dieu, je te donne mon cœur.\nDétache-le de toutes les créatures et unis-le parfaitement à ta sainte volonté, afin que je ne cherche jamais rien d’autre que ce que tu désires, et que je fasse toujours ce qui te plaît le plus. Amen."
+"title": "Donne-moi ton cœur (Proverbes 23 et Psaumes)",
+"text": "Mon fils, donne-moi ton cœur : et que tes yeux gardent mes voies. Incline mon cœur vers tes témoignages et non vers la convoitise. Enseigne-moi à faire ta volonté, car tu es mon Dieu."
 },
 "cpl-0509": {
 "src": "M",
@@ -6754,13 +6889,148 @@
 },
 "cpl-0533": {
 "src": "M",
-"title": "Prière de saint Jean Chrysostome avant la lecture de l’Écriture",
-"text": "Ô Seigneur Jésus-Christ, ouvre les yeux de mon cœur, afin que j’entende ta parole, que je la comprenne et que je fasse ta volonté… Éclaire mon esprit et mon cœur pour que je comprenne ce que tu as fait écrire pour notre instruction. Amen."
+"title": "Avant de lire l’Écriture (Luc 24, Psaume 118, Romains 15)",
+"text": "Alors il leur ouvrit l’intelligence, pour qu’ils comprennent les Écritures. Je suis ton serviteur : donne-moi l’intelligence, afin que je connaisse tes témoignages. Car tout ce qui a été écrit l’a été pour notre instruction : afin que, par la patience et la consolation des Écritures, nous ayons l’espérance."
 },
 "cpl-0534": {
 "src": "M",
 "title": "Prière fondée sur le Psaume 119",
 "text": "Ta parole est une lampe pour mes pieds, et une lumière sur mes sentiers.\nOuvre mes yeux, et je considérerai les merveilles de\nta loi.\nDonne-moi l’intelligence, et j’étudierai ta loi ; et je la garderai de tout mon cœur. Amen."
+},
+"cpl-0535": {
+"src": "M",
+"title": "Prière pour les vocations (traditionnelle)",
+"text": "Seigneur Jésus-Christ, Grand Prêtre éternel,\ntu nous as dit que la moisson est abondante, mais les ouvriers peu nombreux. Nous te supplions de susciter parmi nous beaucoup plus de prêtres, de religieux et de personnes consacrées qui donnent leur vie au service de l’Évangile. Accorde à ceux que tu appelles d’entendre ton invitation et d’y répondre d’un cœur généreux. Amen."
+},
+"cpl-0536": {
+"src": "M",
+"title": "Prière pour les vocations de la tradition du Missel romain",
+"text": "Ô Dieu, qui veux que tous les hommes soient sauvés et parviennent à la connaissance de la vérité, envoie des ouvriers à ta moisson, et accorde-leur la grâce d’annoncer ta parole en toute assurance, afin que ta parole se répande et soit glorifiée. Amen."
+},
+"cpl-0537": {
+"src": "M",
+"title": "Des pasteurs selon le cœur de Dieu (Jérémie 3)",
+"text": "Et je vous donnerai des pasteurs selon mon cœur, qui vous nourriront de science et de doctrine."
+},
+"cpl-0538": {
+"src": "M",
+"title": "Prière pour les prêtres (Psaume 131 et Hébreux 5)",
+"text": "Que tes prêtres soient revêtus de justice : et que tes saints se réjouissent. Je revêtirai ses prêtres de salut : et ses saints tressailliront d’une très grande joie. Car tout grand prêtre pris parmi les hommes est établi pour les hommes dans les choses qui regardent Dieu, afin d’offrir des dons et des sacrifices pour les péchés : il peut compatir à ceux qui sont dans l’ignorance et dans l’erreur : parce qu’il est lui-même environné de faiblesse."
+},
+"cpl-0539": {
+"src": "M",
+"title": "Prière pour les prêtres (1 Pierre 5)",
+"text": "Paissez le troupeau de Dieu qui est parmi vous, en veillant sur lui, non par contrainte, mais de bon gré, selon Dieu : non pour un gain honteux, mais par dévouement : non en dominant sur l’héritage du Seigneur, mais en devenant de tout cœur les modèles du troupeau. Et lorsque le Prince des pasteurs paraîtra, vous recevrez la couronne de gloire qui ne se flétrit point."
+},
+"cpl-0540": {
+"src": "M",
+"title": "Garde-les du mal (Jean 17)",
+"text": "Je ne te prie pas de les ôter du monde, mais de les garder du mal. Sanctifie-les dans la vérité. Ta parole est la vérité. Et je me sanctifie moi-même pour eux, afin qu’eux aussi soient sanctifiés dans la vérité."
+},
+"cpl-0541": {
+"src": "M",
+"title": "Collecte pour l’évêque (Missel romain)",
+"text": "Ô Dieu, Pasteur et Guide de tous les fidèles, regarde dans ta miséricorde ton serviteur N., que tu as établi pour présider à ton Église ; et accorde-lui, nous t’en supplions, d’édifier par la parole et par l’exemple tous ceux qui sont confiés à sa charge, afin qu’avec le troupeau qui lui est confié il parvienne enfin à la vie éternelle. Par notre Seigneur Jésus-Christ… Amen."
+},
+"cpl-0542": {
+"src": "M",
+"title": "Prière fondée sur Actes 20, 28",
+"text": "Seigneur, tu as établi cet évêque gardien pour paître l’Église de Dieu, que tu as acquise par ton propre sang. Donne-lui la vigilance pour son troupeau, la sagesse dans son enseignement et le courage dans son gouvernement."
+},
+"cpl-0544": {
+"src": "M",
+"title": "Oratio pro Summo Pontifice (Missel romain)",
+"text": "V. Prions pour N., notre Pape.\nR. Que le Seigneur le garde, lui donne la vie, le rende heureux sur la terre, et ne le livre pas à la volonté de ses ennemis. Ô Dieu, Pasteur et Guide de tous tes fidèles, regarde avec miséricorde ton serviteur N., que tu as choisi comme pasteur pour présider à ton Église. Accorde-lui, nous t’en supplions, d’édifier par sa parole et son exemple ceux dont il a la charge, afin qu’avec le troupeau qui lui est confié il parvienne à la vie éternelle. Par le Christ notre Seigneur. Amen."
+},
+"cpl-0545": {
+"src": "M",
+"title": "Prière de la Raccolta pour le Pape",
+"text": "Dieu tout-puissant et éternel, aie pitié de ton serviteur N., notre Souverain Pontife, et dirige-le, selon ta bonté, dans la voie du salut éternel ; afin que, par ton don, il désire toujours ce qui te plaît et l’accomplisse de toutes ses forces. Par le Christ notre Seigneur. Amen."
+},
+"cpl-0546": {
+"src": "M",
+"title": "Prière pour le Pape (Luc 22 et Matthieu 16)",
+"text": "Mais j’ai prié pour toi, afin que ta foi ne défaille point : et toi, une fois converti, affermis tes frères. Et moi je te dis : Que tu es Pierre ; et sur cette pierre je bâtirai mon église, et les portes de l’enfer ne prévaudront point contre elle."
+},
+"cpl-0547": {
+"src": "M",
+"title": "Prière pour les séminaristes (1 Timothée 4)",
+"text": "Que personne ne méprise ta jeunesse : mais sois le modèle des fidèles en parole, en conduite, en charité, en foi, en chasteté. Médite ces choses, sois-y tout entier : afin que tes progrès soient manifestes à tous. Veille sur toi-même et sur l’enseignement : persévère en cela. Car en agissant ainsi tu te sauveras toi-même et ceux qui t’écoutent."
+},
+"cpl-0551": {
+"src": "M",
+"title": "Renouveau de la vie religieuse (Éphésiens 4 et Psaume 50)",
+"text": "Et renouvelez-vous dans l’esprit de votre intelligence : et revêtez l’homme nouveau, créé selon Dieu dans la justice et la sainteté de la vérité. Crée en moi, ô Dieu, un cœur pur : et renouvelle au fond de mes entrailles un esprit droit."
+},
+"cpl-0548": {
+"src": "M",
+"title": "Prière d’un séminariste, de saint John Henry Newman",
+"text": "Cher Jésus, aide-moi à répandre ton parfum partout où\nje vais.\nInonde mon âme de ton esprit et de ta vie ; pénètre et possède tout mon être si complètement que toute ma vie soit un rayonnement de la tienne ; brille à travers moi et sois en moi de telle sorte que chaque âme que je rencontre sente ta présence dans mon âme. Qu’ils lèvent les yeux et ne voient plus moi, mais Jésus seul. Amen."
+},
+"cpl-0549": {
+"src": "M",
+"title": "Prière pour les vocations (fondée sur les paroles du Christ)",
+"text": "Seigneur, tu nous as dit : « La moisson est grande, mais les ouvriers sont peu nombreux. Priez donc le Maître de la moisson d’envoyer des ouvriers dans sa moisson. » Fortifie ceux que tu as déjà appelés au sacerdoce, et suscite beaucoup plus d’ouvriers pour ta vigne. Amen."
+},
+"cpl-0550": {
+"src": "M",
+"title": "Prière pour les religieux (Matthieu 19)",
+"text": "Si tu veux être parfait, va, vends ce que tu as, et donne-le aux pauvres, et tu auras un trésor dans le ciel : puis viens, suis-moi. Et quiconque aura quitté maison, ou frères, ou sœurs, ou père, ou mère, ou femme, ou enfants, ou terres à cause de mon nom, recevra le centuple, et possédera la vie éternelle."
+},
+"cpl-0552": {
+"src": "M",
+"title": "Prière invoquant sainte Thérèse de Lisieux",
+"text": "Sainte Thérèse de l’Enfant-Jésus, toi qui as offert chaque devoir ordinaire de la vie religieuse pour le salut des âmes, intercède pour toutes les sœurs et tous les frères de la vie consacrée. Obtiens-leur la grâce de trouver la sainteté dans la Petite Voie et de rester fidèles à leurs vœux jusqu’à la mort. Amen."
+},
+"cpl-0554": {
+"src": "M",
+"title": "Prière pour les missionnaires",
+"text": "Ô Dieu, toi qui as inspiré à saint François Xavier de porter l’Évangile jusqu’aux extrémités de la terre, suscite de nos jours de nouveaux apôtres remplis du même zèle. Fortifie ceux qui sont déjà en terre de mission ; protège-les de tout danger, et accorde que leurs travaux portent du fruit en abondance pour ton Royaume. Amen."
+},
+"cpl-0555": {
+"src": "M",
+"title": "Prière fondée sur l’envoi en mission",
+"text": "Allez donc, enseignez toutes les nations ; baptisez-les au nom du Père, et du Fils, et du Saint-Esprit. Apprenez-leur à observer tout ce que je vous ai commandé : et voici que je suis avec vous tous les jours, jusqu’à la consommation des siècles. Seigneur, fortifie tous les missionnaires par cette promesse de ta présence. Amen."
+},
+"cpl-0557": {
+"src": "M",
+"title": "Prière invoquant saint Charles Borromée",
+"text": "Saint Charles Borromée, toi qui t’es consacré à l’instruction des jeunes et à la formation des fidèles après le concile de Trente, intercède pour tous les catéchistes. Obtiens-leur le zèle, la patience et l’amour qui ont marqué ton propre apostolat. Amen."
+},
+"cpl-0558": {
+"src": "M",
+"title": "Prière fondée sur les paroles du Christ",
+"text": "Vous êtes la lumière du monde…\nQue votre lumière brille ainsi devant les hommes, afin qu’ils voient vos bonnes œuvres, et qu’ils glorifient votre Père qui est dans les cieux. Seigneur, fais de tous les catéchistes de vraies lumières de la foi. Amen."
+},
+"cpl-0559": {
+"src": "M",
+"title": "Prière pour les catéchumènes et les candidats",
+"text": "Ô Dieu, toi qui veux que tous parviennent à la connaissance de la vérité, regarde avec amour ceux qui cherchent la pleine communion avec ton Église. Accorde-leur un esprit de sagesse et d’intelligence, et conduis-les par la lumière de la foi jusqu’au jour de leur initiation sacramentelle. Amen."
+},
+"cpl-0560": {
+"src": "M",
+"title": "Prière pour ceux qui se préparent à l’initiation",
+"text": "Seigneur Jésus, toi qui as appelé les premiers disciples et les as invités à « venir et voir », bénis tous ceux qui se préparent à entrer dans l’Église catholique. Fortifie leur foi, approfondis leur conversion et conduis-les sûrement jusqu’aux eaux du Baptême, à l’onction de la Confirmation et au banquet de l’Eucharistie. Amen."
+},
+"cpl-0561": {
+"src": "M",
+"title": "Prière pour la persévérance",
+"text": "Seigneur, toi qui ne cesses d’appeler les pécheurs à toi, accorde à tous ceux qui se préparent à entrer dans l’Église la grâce de la persévérance. Que rien ne les empêche de te suivre, et que le jour de leur Baptême ou de leur Réception soit pour eux le commencement d’une vie nouvelle et éternelle. Amen."
+},
+"cpl-0562": {
+"src": "M",
+"title": "Prière d’action de grâce pour les convertis",
+"text": "Ô Dieu, toi qui as conduit tes serviteurs des ténèbres à ton admirable lumière, nous te rendons grâce pour le don de la foi que tu leur as accordé. Accorde que, reçus dans la pleine communion de l’Église catholique, ils persévèrent dans la foi, grandissent en sainteté et deviennent des témoins vivants de ton amour. Amen."
+},
+"cpl-0563": {
+"src": "M",
+"title": "Prière pour les nouveaux catholiques",
+"text": "Seigneur Jésus, toi qui t’es réjoui du retour de la brebis perdue, nous te rendons grâce pour nos frères et sœurs qui ont trouvé leur foyer dans l’Église catholique. Affermis-les dans les sacrements qu’ils ont reçus, protège-les de toute épreuve et fais d’eux des membres joyeux et fidèles de ton Corps. Amen."
+},
+"cpl-0564": {
+"src": "M",
+"title": "Prière invoquant saint John Henry Newman",
+"text": "Ô Dieu, qui as conduit saint John Henry Newman des ombres de l’incertitude à la plénitude de la vérité catholique, accorde à tous les convertis la même lumière et le même courage. Qu’ils trouvent dans l’Église la demeure de leur cœur et la certitude de la foi, et qu’ils passent leur vie au service aimant de la vérité qu’ils ont reçue. Amen."
 }
 },
 "pt": {
@@ -9991,8 +10261,8 @@
 },
 "cpl-0499": {
 "src": "M",
-"title": "Oração de São Francisco de Sales",
-"text": "Ó Deus, como sois bom, como sois amável!\nConcedei-me amar-vos de todo o meu coração, de toda a minha alma, de todo o meu entendimento e com todas as minhas forças. Que eu vos ame mais do que a mim mesmo e a todas as coisas por vós. Amém."
+"title": "Amor de Deus (Salmo 33 e Marcos 12)",
+"text": "Provai e vede como o Senhor é suave: feliz o homem que nele espera. E amarás o Senhor teu Deus de todo o teu coração, e de toda a tua alma, e de todo o teu entendimento, e com todas as tuas forças. Este é o primeiro mandamento."
 },
 "cpl-0500": {
 "src": "M",
@@ -10011,8 +10281,8 @@
 },
 "cpl-0503": {
 "src": "M",
-"title": "Oração de Santa Teresinha de Lisieux",
-"text": "Ó Jesus, peço-te a graça de te amar como nunca foste amado. Desejo amar o meu próximo com o mesmo amor com que tu o amas. Faz de mim uma chama viva da tua caridade. Amém."
+"title": "O fogo da caridade (Lucas 12 e João 13)",
+"text": "Eu vim lançar fogo sobre a terra; e que quero eu, senão que se acenda? Um mandamento novo vos dou: Que vos ameis uns aos outros, como eu vos amei, que também vós vos ameis uns aos outros."
 },
 "cpl-0504": {
 "src": "M",
@@ -10036,8 +10306,8 @@
 },
 "cpl-0508": {
 "src": "M",
-"title": "Oração de Santo Afonso Maria de Ligório",
-"text": "Meu Deus, dou-te o meu coração.\nDesprende-o de todas as criaturas e une-o perfeitamente à tua santa vontade, para que eu nunca procure senão o que tu desejas, e faça sempre o que mais te agrada. Amém."
+"title": "Dá-me o teu coração (Provérbios 23 e Salmos)",
+"text": "Meu filho, dá-me o teu coração: e que os teus olhos guardem os meus caminhos. Inclina o meu coração para os teus testemunhos e não para a avareza. Ensina-me a fazer a tua vontade, porque tu és o meu Deus."
 },
 "cpl-0509": {
 "src": "M",
@@ -10136,13 +10406,148 @@
 },
 "cpl-0533": {
 "src": "M",
-"title": "Oração de São João Crisóstomo antes de ler a Escritura",
-"text": "Ó Senhor Jesus Cristo, abri os olhos do meu coração, para que ouça a vossa palavra, a compreenda e faça a vossa vontade… Iluminai a minha mente e o meu coração para que compreenda o que escrevestes para nossa instrução. Amém."
+"title": "Antes de ler a Escritura (Lucas 24, Salmo 118, Romanos 15)",
+"text": "Então abriu-lhes o entendimento, para que compreendessem as Escrituras. Eu sou o teu servo: dá-me entendimento para que conheça os teus testemunhos. Porque tudo o que foi escrito, para nosso ensino foi escrito: para que, pela paciência e pela consolação das Escrituras, tenhamos esperança."
 },
 "cpl-0534": {
 "src": "M",
 "title": "Oração baseada no Salmo 119",
 "text": "A tua palavra é lâmpada para os meus pés, e luz para os meus caminhos.\nAbre os meus olhos, e contemplarei as maravilhas da\ntua lei.\nDá-me entendimento, e examinarei a tua lei; e guardá-la-ei de todo o meu coração. Amém."
+},
+"cpl-0535": {
+"src": "M",
+"title": "Oração pelas vocações (tradicional)",
+"text": "Senhor Jesus Cristo, eterno Sumo Sacerdote,\ndisseste-nos que a messe é grande, mas os operários são poucos. Pedimos-te que suscites entre nós muitos mais sacerdotes, religiosos e pessoas consagradas que gastem a vida ao serviço do Evangelho. Concede que aqueles que chamas ouçam e respondam ao teu convite com coração generoso. Amém."
+},
+"cpl-0536": {
+"src": "M",
+"title": "Oração pelas vocações da tradição do Missal Romano",
+"text": "Ó Deus, que quereis que todos os homens se salvem e cheguem ao conhecimento da verdade, enviai operários para a vossa messe, e concedei-lhes a graça de anunciar a vossa palavra com toda a confiança, para que a vossa palavra se difunda e seja glorificada. Amém."
+},
+"cpl-0537": {
+"src": "M",
+"title": "Pastores segundo o coração de Deus (Jeremias 3)",
+"text": "E dar-vos-ei pastores segundo o meu coração, que vos apascentarão com ciência e doutrina."
+},
+"cpl-0538": {
+"src": "M",
+"title": "Oração pelos sacerdotes (Salmo 131 e Hebreus 5)",
+"text": "Que os teus sacerdotes se revistam de justiça: e que os teus santos se alegrem. Revestirei de salvação os seus sacerdotes: e os seus santos exultarão com grande alegria. Porque todo o sumo sacerdote tomado de entre os homens é constituído a favor dos homens nas coisas que dizem respeito a Deus, para oferecer dons e sacrifícios pelos pecados: e pode compadecer-se dos que ignoram e erram: porque também ele está cercado de fraqueza."
+},
+"cpl-0539": {
+"src": "M",
+"title": "Oração pelos sacerdotes (1 Pedro 5)",
+"text": "Apascentai o rebanho de Deus que está entre vós, cuidando dele, não por constrangimento, mas de boa vontade, segundo Deus: não por torpe ganância, mas de livre vontade: não como dominadores da herança, mas tornando-vos de coração modelos do rebanho. E quando aparecer o Príncipe dos pastores, recebereis a coroa de glória que não murcha."
+},
+"cpl-0540": {
+"src": "M",
+"title": "Guarda-os do mal (João 17)",
+"text": "Não te peço que os tires do mundo, mas que os guardes do mal. Santifica-os na verdade. A tua palavra é a verdade. E por eles me santifico a mim mesmo, para que também eles sejam santificados na verdade."
+},
+"cpl-0541": {
+"src": "M",
+"title": "Coleta pelo bispo (Missal Romano)",
+"text": "Ó Deus, Pastor e Guia de todos os fiéis, olhai com misericórdia para o vosso servo N., que pusestes à frente da vossa Igreja; e concedei-lhe, vos pedimos, que pela palavra e pelo exemplo edifique todos os que estão a seu cargo, para que, com o rebanho que lhe foi confiado, chegue por fim à vida eterna. Por nosso Senhor Jesus Cristo… Amém."
+},
+"cpl-0542": {
+"src": "M",
+"title": "Oração baseada em Atos 20,28",
+"text": "Senhor, fizeste deste bispo guardião para apascentar a Igreja de Deus, que adquiriste com o teu próprio sangue. Dá-lhe vigilância pelo seu rebanho, sabedoria no seu ensino e coragem no seu governo."
+},
+"cpl-0544": {
+"src": "M",
+"title": "Oratio pro Summo Pontifice (Missal Romano)",
+"text": "V. Oremos por N., nosso Papa.\nR. O Senhor o guarde, lhe dê vida, o faça feliz na terra, e não o entregue à vontade dos seus inimigos. Ó Deus, Pastor e Guia de todos os vossos fiéis, olhai com misericórdia para o vosso servo N., que escolhestes como pastor para presidir à vossa Igreja. Concedei-lhe, vos pedimos, que pela sua palavra e exemplo edifique aqueles que tem a seu cargo, para que, juntamente com o rebanho que lhe foi confiado, alcance a vida eterna. Por Cristo nosso Senhor. Amém."
+},
+"cpl-0545": {
+"src": "M",
+"title": "Oração da Raccolta pelo Papa",
+"text": "Deus todo-poderoso e eterno, tende misericórdia do vosso servo N., nosso Sumo Pontífice, e dirigi-o, segundo a vossa bondade, no caminho da salvação eterna; para que, por dom vosso, deseje sempre o que vos agrada e o cumpra com todas as suas forças. Por Cristo nosso Senhor. Amém."
+},
+"cpl-0546": {
+"src": "M",
+"title": "Oração pelo Papa (Lucas 22 e Mateus 16)",
+"text": "Mas eu roguei por ti, para que a tua fé não desfaleça: e tu, uma vez convertido, confirma os teus irmãos. E eu te digo: Que tu és Pedro; e sobre esta pedra edificarei a minha igreja, e as portas do inferno não prevalecerão contra ela."
+},
+"cpl-0547": {
+"src": "M",
+"title": "Oração pelos seminaristas (1 Timóteo 4)",
+"text": "Que ninguém despreze a tua juventude: mas sê modelo dos fiéis na palavra, no procedimento, na caridade, na fé, na castidade. Medita estas coisas, entrega-te inteiramente a elas: para que o teu progresso seja manifesto a todos. Vela por ti mesmo e pela doutrina: persevera nisto. Porque, fazendo isto, salvar-te-ás a ti mesmo e aos que te ouvem."
+},
+"cpl-0551": {
+"src": "M",
+"title": "Renovação da vida religiosa (Efésios 4 e Salmo 50)",
+"text": "E renovai-vos no espírito da vossa mente: e revesti-vos do homem novo, criado segundo Deus na justiça e na santidade da verdade. Cria em mim, ó Deus, um coração puro: e renova nas minhas entranhas um espírito reto."
+},
+"cpl-0548": {
+"src": "M",
+"title": "Oração de um seminarista, de São John Henry Newman",
+"text": "Querido Jesus, ajuda-me a espalhar a tua fragrância por onde quer que\neu vá.\nInunda a minha alma com o teu espírito e a tua vida; penetra e possui todo o meu ser tão completamente que toda a minha vida seja um reflexo da tua; brilha através de mim e está em mim de tal modo que cada alma com quem me encontre sinta a tua presença na minha alma. Que levantem os olhos e já não me vejam a mim, mas só a Jesus. Amém."
+},
+"cpl-0549": {
+"src": "M",
+"title": "Oração pelas vocações (baseada nas palavras de Cristo)",
+"text": "Senhor, tu disseste-nos: «A messe é grande, mas os operários são poucos. Rogai, pois, ao Senhor da messe que envie operários para a sua messe.» Fortalece os que já chamaste ao sacerdócio, e suscita muitos mais operários para a tua vinha. Amém."
+},
+"cpl-0550": {
+"src": "M",
+"title": "Oração pelos religiosos (Mateus 19)",
+"text": "Se queres ser perfeito, vai, vende o que tens, e dá-o aos pobres, e terás um tesouro no céu: e vem, segue-me. E todo aquele que tiver deixado casa, ou irmãos, ou irmãs, ou pai, ou mãe, ou mulher, ou filhos, ou terras por causa do meu nome, receberá cem vezes mais, e possuirá a vida eterna."
+},
+"cpl-0552": {
+"src": "M",
+"title": "Oração invocando Santa Teresinha de Lisieux",
+"text": "Santa Teresinha do Menino Jesus, tu que ofereceste cada dever ordinário da vida religiosa pela salvação das almas, intercede por todas as irmãs e irmãos na vida consagrada. Alcança-lhes a graça de encontrar a santidade no Pequeno Caminho e de permanecer fiéis aos seus votos até à morte. Amém."
+},
+"cpl-0554": {
+"src": "M",
+"title": "Oração pelos missionários",
+"text": "Ó Deus, tu que inspiraste São Francisco Xavier a levar o Evangelho até aos confins da terra, suscita nos nossos dias novos apóstolos cheios do mesmo zelo. Fortalece os que já estão nas terras de missão; protege-os de todo o perigo, e concede que os seus trabalhos deem fruto abundante para o teu Reino. Amém."
+},
+"cpl-0555": {
+"src": "M",
+"title": "Oração baseada no Grande Mandato",
+"text": "Ide, pois, e ensinai todas as nações; batizando-as em nome do Pai, e do Filho, e do Espírito Santo. Ensinando-as a guardar tudo o que vos mandei: e eis que eu estou convosco todos os dias, até à consumação do mundo. Senhor, fortalece todos os missionários com esta promessa da tua presença. Amém."
+},
+"cpl-0557": {
+"src": "M",
+"title": "Oração invocando São Carlos Borromeu",
+"text": "São Carlos Borromeu, tu que te dedicaste à instrução dos jovens e à formação dos fiéis depois do Concílio de Trento, intercede por todos os catequistas. Alcança-lhes o zelo, a paciência e o amor que marcaram o teu próprio apostolado. Amém."
+},
+"cpl-0558": {
+"src": "M",
+"title": "Oração baseada nas palavras de Cristo",
+"text": "Vós sois a luz do mundo…\nAssim brilhe a vossa luz diante dos homens, para que vejam as vossas boas obras, e glorifiquem o vosso Pai que está nos céus. Senhor, faz de todos os catequistas verdadeiras luzes da fé. Amém."
+},
+"cpl-0559": {
+"src": "M",
+"title": "Oração pelos catecúmenos e candidatos",
+"text": "Ó Deus, tu que queres que todos cheguem ao conhecimento da verdade, olha com amor para aqueles que procuram a plena comunhão com a tua Igreja. Concede-lhes um espírito de sabedoria e de entendimento, e guia-os pela luz da fé até ao dia da sua iniciação sacramental. Amém."
+},
+"cpl-0560": {
+"src": "M",
+"title": "Oração por aqueles que se preparam para a iniciação",
+"text": "Senhor Jesus, tu que chamaste os primeiros discípulos e os convidaste a «vir e ver», abençoa todos os que se preparam para entrar na Igreja católica. Fortalece a sua fé, aprofunda a sua conversão e conduz-os com segurança até às águas do Batismo, à unção da Confirmação e ao banquete da Eucaristia. Amém."
+},
+"cpl-0561": {
+"src": "M",
+"title": "Oração pela perseverança",
+"text": "Senhor, tu que nunca deixas de chamar os pecadores a ti, concede a todos os que se preparam para entrar na Igreja a graça da perseverança. Que nada os impeça de te seguir, e que o dia do seu Batismo ou da sua Receção seja para eles o início de uma vida nova e eterna. Amém."
+},
+"cpl-0562": {
+"src": "M",
+"title": "Oração de ação de graças pelos convertidos",
+"text": "Ó Deus, tu que conduziste os teus servos das trevas à tua luz admirável, damos-te graças pelo dom da fé que lhes concedeste. Concede que, recebidos na plena comunhão da Igreja católica, perseverem na fé, cresçam em santidade e se tornem testemunhas vivas do teu amor. Amém."
+},
+"cpl-0563": {
+"src": "M",
+"title": "Oração pelos novos católicos",
+"text": "Senhor Jesus, tu que te alegraste com o regresso da ovelha perdida, damos-te graças pelos nossos irmãos e irmãs que encontraram a sua casa na Igreja católica. Fortalece-os nos sacramentos que receberam, protege-os de toda a provação e faz deles membros alegres e fiéis do teu Corpo. Amém."
+},
+"cpl-0564": {
+"src": "M",
+"title": "Oração invocando São John Henry Newman",
+"text": "Ó Deus, que guiastes São John Henry Newman das sombras da incerteza à plenitude da verdade católica, concedei a todos os convertidos a mesma luz e a mesma coragem. Que encontrem na Igreja o lar do seu coração e a certeza da fé, e que passem a vida no serviço amoroso da verdade que receberam. Amém."
 }
 },
 "it": {
@@ -13373,8 +13778,8 @@
 },
 "cpl-0499": {
 "src": "M",
-"title": "Preghiera di san Francesco di Sales",
-"text": "O Dio, quanto sei buono, quanto sei amabile!\nConcedimi di amarti con tutto il cuore, con tutta l’anima, con tutta la mente e con tutte le forze. Che io ti ami più di me stesso e di tutte le cose per amor tuo. Amen."
+"title": "Amore di Dio (Salmo 33 e Marco 12)",
+"text": "Gustate e vedete quanto è soave il Signore: beato l’uomo che spera in lui. E amerai il Signore tuo Dio con tutto il tuo cuore, e con tutta la tua anima, e con tutta la tua mente, e con tutta la tua forza. Questo è il primo comandamento."
 },
 "cpl-0500": {
 "src": "M",
@@ -13393,8 +13798,8 @@
 },
 "cpl-0503": {
 "src": "M",
-"title": "Preghiera di santa Teresa di Lisieux",
-"text": "O Gesù, ti chiedo la grazia di amarti come non sei mai stato amato. Desidero amare il mio prossimo con lo stesso amore con cui tu lo ami. Fa’ di me una fiamma viva della tua carità. Amen."
+"title": "Il fuoco della carità (Luca 12 e Giovanni 13)",
+"text": "Sono venuto a gettare fuoco sulla terra; e che cosa voglio, se non che si accenda? Vi do un comandamento nuovo: Che vi amiate gli uni gli altri, come io ho amato voi, così amatevi anche voi gli uni gli altri."
 },
 "cpl-0504": {
 "src": "M",
@@ -13418,8 +13823,8 @@
 },
 "cpl-0508": {
 "src": "M",
-"title": "Preghiera di sant’Alfonso Maria de’ Liguori",
-"text": "Mio Dio, ti dono il mio cuore.\nStaccalo da tutte le creature e uniscilo perfettamente alla tua santa volontà, perché io non cerchi mai altro che ciò che tu desideri, e faccia sempre ciò che ti è più gradito. Amen."
+"title": "Dammi il tuo cuore (Proverbi 23 e Salmi)",
+"text": "Figlio mio, dammi il tuo cuore: e i tuoi occhi custodiscano le mie vie. Piega il mio cuore verso i tuoi insegnamenti e non verso la cupidigia. Insegnami a fare la tua volontà, perché tu sei il mio Dio."
 },
 "cpl-0509": {
 "src": "M",
@@ -13518,13 +13923,148 @@
 },
 "cpl-0533": {
 "src": "M",
-"title": "Preghiera di san Giovanni Crisostomo prima di leggere la Scrittura",
-"text": "O Signore Gesù Cristo, apri gli occhi del mio cuore, perché io ascolti la tua parola, la comprenda e compia la tua volontà… Illumina la mia mente e il mio cuore perché io comprenda ciò che hai scritto per nostra istruzione. Amen."
+"title": "Prima di leggere la Scrittura (Luca 24, Salmo 118, Romani 15)",
+"text": "Allora aprì loro la mente, perché comprendessero le Scritture. Io sono tuo servo: dammi intelligenza perché conosca i tuoi insegnamenti. Infatti tutto ciò che è stato scritto, è stato scritto per nostra istruzione: perché mediante la pazienza e la consolazione delle Scritture abbiamo speranza."
 },
 "cpl-0534": {
 "src": "M",
 "title": "Preghiera basata sul Salmo 119",
 "text": "Lampada per i miei passi è la tua parola, e luce sui miei sentieri.\nApri i miei occhi, e considererò le meraviglie della\ntua legge.\nDammi intelligenza, e scruterò la tua legge; e la custodirò con tutto il cuore. Amen."
+},
+"cpl-0535": {
+"src": "M",
+"title": "Preghiera per le vocazioni (tradizionale)",
+"text": "Signore Gesù Cristo, eterno Sommo Sacerdote,\nci hai detto che la messe è molta, ma gli operai sono pochi. Ti supplichiamo di suscitare tra noi molti più sacerdoti, religiosi e persone consacrate che spendano la vita al servizio del Vangelo. Concedi che coloro che chiami ascoltino e rispondano al tuo invito con cuore generoso. Amen."
+},
+"cpl-0536": {
+"src": "M",
+"title": "Preghiera per le vocazioni dalla tradizione del Messale Romano",
+"text": "O Dio, che vuoi che tutti gli uomini siano salvi e giungano alla conoscenza della verità, manda operai nella tua messe, e concedi loro la grazia di annunciare la tua parola con piena fiducia, perché la tua parola si diffonda e sia glorificata. Amen."
+},
+"cpl-0537": {
+"src": "M",
+"title": "Pastori secondo il cuore di Dio (Geremia 3)",
+"text": "E vi darò pastori secondo il mio cuore, che vi nutriranno di scienza e di dottrina."
+},
+"cpl-0538": {
+"src": "M",
+"title": "Preghiera per i sacerdoti (Salmo 131 ed Ebrei 5)",
+"text": "I tuoi sacerdoti si rivestano di giustizia: e i tuoi santi esultino. Rivestirò di salvezza i suoi sacerdoti: e i suoi santi esulteranno di grandissima gioia. Infatti ogni sommo sacerdote, preso fra gli uomini, è costituito per gli uomini nelle cose che riguardano Dio, per offrire doni e sacrifici per i peccati: egli può aver compassione di quelli che sono nell’ignoranza e nell’errore: perché anch’egli è rivestito di debolezza."
+},
+"cpl-0539": {
+"src": "M",
+"title": "Preghiera per i sacerdoti (1 Pietro 5)",
+"text": "Pascete il gregge di Dio che è tra voi, prendendovene cura, non per forza, ma volentieri, secondo Dio: non per vile guadagno, ma di buon animo: non come dominatori dell’eredità, ma facendovi di cuore modelli del gregge. E quando apparirà il Principe dei pastori, riceverete la corona di gloria che non appassisce."
+},
+"cpl-0540": {
+"src": "M",
+"title": "Custodiscili dal male (Giovanni 17)",
+"text": "Non ti prego che tu li tolga dal mondo, ma che li custodisca dal male. Santificali nella verità. La tua parola è verità. E per loro io santifico me stesso, perché anch’essi siano santificati nella verità."
+},
+"cpl-0541": {
+"src": "M",
+"title": "Colletta per il vescovo (Messale Romano)",
+"text": "O Dio, Pastore e Guida di tutti i fedeli, guarda con misericordia il tuo servo N., che hai posto a capo della tua Chiesa; e concedigli, ti preghiamo, di edificare con la parola e con l’esempio tutti coloro che sono affidati alle sue cure, perché, insieme al gregge a lui affidato, giunga infine alla vita eterna. Per il nostro Signore Gesù Cristo… Amen."
+},
+"cpl-0542": {
+"src": "M",
+"title": "Preghiera basata su Atti 20,28",
+"text": "Signore, hai fatto di questo vescovo un custode per pascere la Chiesa di Dio, che ti sei acquistata con il tuo sangue. Dagli vigilanza per il suo gregge, sapienza nel suo insegnamento e coraggio nel suo governo."
+},
+"cpl-0544": {
+"src": "M",
+"title": "Oratio pro Summo Pontifice (Messale Romano)",
+"text": "V. Preghiamo per N., nostro Papa.\nR. Il Signore lo conservi, gli dia vita, lo renda beato sulla terra, e non lo abbandoni in balìa dei suoi nemici. O Dio, Pastore e Guida di tutti i tuoi fedeli, guarda con misericordia il tuo servo N., che hai scelto come pastore per presiedere alla tua Chiesa. Concedigli, ti preghiamo, di edificare con la parola e con l’esempio coloro che sono affidati alle sue cure, perché, insieme al gregge a lui affidato, giunga alla vita eterna. Per Cristo nostro Signore. Amen."
+},
+"cpl-0545": {
+"src": "M",
+"title": "Preghiera della Raccolta per il Papa",
+"text": "Dio onnipotente ed eterno, abbi misericordia del tuo servo N., nostro Sommo Pontefice, e guidalo, secondo la tua benignità, sulla via della salvezza eterna; perché, per tuo dono, desideri sempre ciò che ti è gradito e lo compia con tutte le sue forze. Per Cristo nostro Signore. Amen."
+},
+"cpl-0546": {
+"src": "M",
+"title": "Preghiera per il Papa (Luca 22 e Matteo 16)",
+"text": "Ma io ho pregato per te, perché la tua fede non venga meno: e tu, una volta convertito, conferma i tuoi fratelli. E io ti dico: Che tu sei Pietro; e su questa pietra edificherò la mia chiesa, e le porte dell’inferno non prevarranno contro di essa."
+},
+"cpl-0547": {
+"src": "M",
+"title": "Preghiera per i seminaristi (1 Timoteo 4)",
+"text": "Nessuno disprezzi la tua giovinezza: ma sii modello dei fedeli nella parola, nella condotta, nella carità, nella fede, nella castità. Medita queste cose, dedicati interamente ad esse: perché il tuo progresso sia manifesto a tutti. Vigila su te stesso e sul tuo insegnamento: sii perseverante in questo. Perché così facendo salverai te stesso e coloro che ti ascoltano."
+},
+"cpl-0551": {
+"src": "M",
+"title": "Rinnovamento della vita religiosa (Efesini 4 e Salmo 50)",
+"text": "E rinnovatevi nello spirito della vostra mente: e rivestite l’uomo nuovo, creato secondo Dio nella giustizia e nella santità della verità. Crea in me, o Dio, un cuore puro: e rinnova nelle mie viscere uno spirito retto."
+},
+"cpl-0548": {
+"src": "M",
+"title": "Preghiera di un seminarista, di san John Henry Newman",
+"text": "Caro Gesù, aiutami a diffondere il tuo profumo ovunque\nio vada.\nInonda la mia anima del tuo spirito e della tua vita; penetra e possiedi tutto il mio essere così pienamente che tutta la mia vita sia un riflesso della tua; risplendi attraverso di me e sii in me in modo che ogni anima che incontro senta la tua presenza nella mia anima. Alzino lo sguardo e non vedano più me, ma soltanto Gesù. Amen."
+},
+"cpl-0549": {
+"src": "M",
+"title": "Preghiera per le vocazioni (basata sulle parole di Cristo)",
+"text": "Signore, tu ci hai detto: «La messe è molta, ma gli operai sono pochi. Pregate dunque il Signore della messe che mandi operai nella sua messe.» Rafforza coloro che hai già chiamato al sacerdozio, e suscita molti più operai per la tua vigna. Amen."
+},
+"cpl-0550": {
+"src": "M",
+"title": "Preghiera per i religiosi (Matteo 19)",
+"text": "Se vuoi essere perfetto, va’, vendi quello che hai, e dallo ai poveri, e avrai un tesoro in cielo: e vieni, seguimi. E chiunque avrà lasciato casa, o fratelli, o sorelle, o padre, o madre, o moglie, o figli, o campi per il mio nome, riceverà il centuplo, e possederà la vita eterna."
+},
+"cpl-0552": {
+"src": "M",
+"title": "Preghiera invocando santa Teresa di Lisieux",
+"text": "Santa Teresa di Gesù Bambino, tu che hai offerto ogni dovere ordinario della vita religiosa per la salvezza delle anime, intercedi per tutte le sorelle e i fratelli nella vita consacrata. Ottieni loro la grazia di trovare la santità nella Piccola Via e di rimanere fedeli ai loro voti fino alla morte. Amen."
+},
+"cpl-0554": {
+"src": "M",
+"title": "Preghiera per i missionari",
+"text": "O Dio, tu che hai ispirato san Francesco Saverio a portare il Vangelo fino ai confini della terra, suscita nei nostri giorni nuovi apostoli pieni dello stesso zelo. Rafforza coloro che sono già nelle terre di missione; proteggili da ogni pericolo, e concedi che le loro fatiche portino frutto abbondante per il tuo Regno. Amen."
+},
+"cpl-0555": {
+"src": "M",
+"title": "Preghiera basata sul mandato missionario",
+"text": "Andate dunque e ammaestrate tutte le nazioni; battezzandole nel nome del Padre, e del Figlio, e dello Spirito Santo. Insegnando loro a osservare tutto ciò che vi ho comandato: ed ecco, io sono con voi tutti i giorni, fino alla consumazione del mondo. Signore, rafforza tutti i missionari con questa promessa della tua presenza. Amen."
+},
+"cpl-0557": {
+"src": "M",
+"title": "Preghiera invocando san Carlo Borromeo",
+"text": "San Carlo Borromeo, tu che ti sei dedicato all’istruzione dei giovani e alla formazione dei fedeli dopo il Concilio di Trento, intercedi per tutti i catechisti. Ottieni loro lo zelo, la pazienza e l’amore che hanno segnato il tuo apostolato. Amen."
+},
+"cpl-0558": {
+"src": "M",
+"title": "Preghiera basata sulle parole di Cristo",
+"text": "Voi siete la luce del mondo…\nCosì risplenda la vostra luce davanti agli uomini, perché vedano le vostre opere buone, e glorifichino il Padre vostro che è nei cieli. Signore, fa’ di tutti i catechisti vere luci della fede. Amen."
+},
+"cpl-0559": {
+"src": "M",
+"title": "Preghiera per i catecumeni e i candidati",
+"text": "O Dio, tu che vuoi che tutti giungano alla conoscenza della verità, guarda con amore coloro che cercano la piena comunione con la tua Chiesa. Concedi loro uno spirito di sapienza e di intelletto, e guidali con la luce della fede fino al giorno della loro iniziazione sacramentale. Amen."
+},
+"cpl-0560": {
+"src": "M",
+"title": "Preghiera per chi si prepara all’iniziazione",
+"text": "Signore Gesù, tu che hai chiamato i primi discepoli e li hai invitati a «venire e vedere», benedici tutti coloro che si preparano a entrare nella Chiesa cattolica. Rafforza la loro fede, approfondisci la loro conversione e guidali sicuri fino alle acque del Battesimo, all’unzione della Cresima e al banchetto dell’Eucaristia. Amen."
+},
+"cpl-0561": {
+"src": "M",
+"title": "Preghiera per la perseveranza",
+"text": "Signore, tu che non cessi mai di chiamare i peccatori a te, concedi a tutti coloro che si preparano a entrare nella Chiesa la grazia della perseveranza. Nulla impedisca loro di seguirti, e il giorno del loro Battesimo o della loro Accoglienza sia per loro l’inizio di una vita nuova ed eterna. Amen."
+},
+"cpl-0562": {
+"src": "M",
+"title": "Preghiera di ringraziamento per i convertiti",
+"text": "O Dio, tu che hai condotto i tuoi servi dalle tenebre alla tua luce meravigliosa, ti rendiamo grazie per il dono della fede che hai loro concesso. Concedi che, accolti nella piena comunione della Chiesa cattolica, perseverino nella fede, crescano in santità e diventino testimoni viventi del tuo amore. Amen."
+},
+"cpl-0563": {
+"src": "M",
+"title": "Preghiera per i nuovi cattolici",
+"text": "Signore Gesù, tu che hai gioito per il ritorno della pecora smarrita, ti rendiamo grazie per i nostri fratelli e sorelle che hanno trovato la loro casa nella Chiesa cattolica. Rafforzali nei sacramenti che hanno ricevuto, proteggili da ogni prova e rendili membra gioiose e fedeli del tuo Corpo. Amen."
+},
+"cpl-0564": {
+"src": "M",
+"title": "Preghiera invocando san John Henry Newman",
+"text": "O Dio, che hai guidato san John Henry Newman dalle ombre dell’incertezza alla pienezza della verità cattolica, concedi a tutti i convertiti la stessa luce e lo stesso coraggio. Trovino nella Chiesa la casa del loro cuore e la certezza della fede, e spendano la vita nel servizio amorevole della verità che hanno ricevuto. Amen."
 }
 }
 }

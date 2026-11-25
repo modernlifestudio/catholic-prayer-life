@@ -73,6 +73,14 @@ void main() {
       'possessors of wisdom and heroes of sacrifice',
       'a convincing sign of Your kingdom',
       'for having been pleased, through no merit of mine',
+      'is seated at the right hand of God the Father almighty',
+      'Holy Mighty One',
+      'how good You are, how lovable You are',
+      'love You as You have never yet been loved',
+      'Detach it from all creatures',
+      'open the eyes of my heart, that I may hear Thy word',
+      'marvels which Thou didst once work',
+      'enthusiasm for the Gospel, zeal for the salvation',
     ];
     for (final dynamic r in rows) {
       final String text = (r as Map<String, dynamic>)['text'] as String;

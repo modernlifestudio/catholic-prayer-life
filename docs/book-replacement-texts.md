@@ -15,7 +15,21 @@ Written Wed 25 Nov 2026, Europe/London (GMT), on branch release/1.2. Tom’s dec
 **Not replaced:** none. The six items that earlier awaited a decision (cpl-0123, 0335, 0393, 0515, 0580, 0585) and every text whose owner could not be traced are now replaced, treated as copyrighted.
 
 
-## ICEL texts (Roman Missal, Liturgy of the Hours, Rite of Penance, Pastoral Care of the Sick, Order of Christian Funerals, Book of Blessings) (42)
+## ICEL texts (Roman Missal, Liturgy of the Hours, Rite of Penance, Pastoral Care of the Sick, Order of Christian Funerals, Book of Blessings) (43)
+
+### cpl-0014 · printed p. 14 (PDF p. 24) · Essential prayers › 1. The Apostles’ Creed
+
+- **Printed title:** 1. The Apostles’ Creed
+- **Printed text was:** ICEL, The Roman Missal © 2010 (Apostles’ Creed)
+- **Replacement:** Traditional public-domain wording. Traditional English Apostles’ Creed used before 1970, as printed in the Baltimore Catechism (1891), public domain.
+- **Credit line in the app:** Traditional English translation (public domain)
+
+```text
+I believe in God, the Father Almighty,
+Creator of heaven and earth; and in Jesus Christ, His only Son, our Lord; who was conceived by the Holy Ghost, born of the Virgin Mary, suffered under Pontius Pilate, was crucified; died, and was buried. He descended into hell; the third day He arose again from the dead; He ascended into heaven, sitteth at the right hand of God, the Father Almighty; from thence He shall come to judge the living and the dead. I believe in the Holy Ghost, the Holy Catholic Church, the communion of Saints, the forgiveness of sins, the resurrection of the body, and the life everlasting. Amen.
+```
+
+**New note (“About this prayer”):** The baptismal creed of the Church of Rome, said at the start of the Rosary and at Baptism. The app gives it in the traditional English used before 1970, which is in the public domain; the wording said at Mass today differs in places.
 
 ### cpl-0015 · printed p. 16 (PDF p. 26) · Essential prayers › 1. The Nicene Creed
 
@@ -541,7 +555,20 @@ Graciously hear our prayers, O Lord, we beseech You, that as our faith in Your S
 ```
 
 
-## Other publishers and modern authors (Marian Fathers, ICS, Vatican/LEV, Catholic Charities USA, bishops’ conference, Thomas Merton, Prisons Week, Sisters of Life, Missionaries of Charity, EWTN, Fr Puhl’s Spiritual Exercises) (29)
+## Other publishers and modern authors (Marian Fathers, ICS, Vatican/LEV, Catholic Charities USA, bishops’ conference, Thomas Merton, Prisons Week, Sisters of Life, Missionaries of Charity, EWTN, Fr Puhl’s Spiritual Exercises) (31)
+
+### cpl-0002 · printed p. 7 (PDF p. 17) · Essential prayers › The Sign of the Cross
+
+- **Printed title:** The Trisagion (Byzantine/Eastern Catholic form)
+- **Printed text was:** Marians of the Immaculate Conception, Diary of St Faustina (English) © 1987, no. 476 (closing invocation)
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Byzantine liturgy, Trisagion “Ἅγιος ὁ Θεός, Ἅγιος Ἰσχυρός, Ἅγιος Ἀθάνατος, ἐλέησον ἡμᾶς” (5th century).
+- **Credit line in the app:** Our translation from the Greek (Trisagion)
+
+```text
+Holy God, Holy Mighty, Holy Immortal, have mercy on us.
+```
+
+**New note (“About this prayer”):** The Thrice-Holy hymn of the Eastern liturgies, sung before the readings, used in the Roman rite on Good Friday and as the closing prayer of the Chaplet of Divine Mercy. The book’s wording of the second and third invocations follows the Marian Fathers’ copyrighted English translation of St Faustina’s Diary, so the app gives its own translation of the Greek.
 
 ### cpl-0036 · printed p. 38 (PDF p. 48) · Strength, Courage and Endurance › 5. Prayer During Suffering
 
@@ -648,6 +675,21 @@ Amen.
 ```text
 Eternal Father, I offer You the Body and Blood, the Soul and Divinity of Your most beloved Son, our Lord Jesus Christ, in propitiation for our sins and those of the whole world. Through His sorrowful Passion, have mercy on us and on the whole world. Amen.
 ```
+
+### cpl-0361 · printed p. 249 (PDF p. 259) · GRATITUDE AND THANKSGIVING PRAYERS › Prayer for God’s Mercy
+
+- **Printed title:** The Trisagion
+- **Printed text was:** Marians of the Immaculate Conception, Diary of St Faustina (English) © 1987, no. 476 (closing invocation)
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Byzantine liturgy, Trisagion “Ἅγιος ὁ Θεός, Ἅγιος Ἰσχυρός, Ἅγιος Ἀθάνατος, ἐλέησον ἡμᾶς” (5th century).
+- **Credit line in the app:** Our translation from the Greek (Trisagion)
+
+```text
+Holy God,
+Holy Mighty,
+Holy Immortal, have mercy on us. Amen.
+```
+
+**New note (“About this prayer”):** The Thrice-Holy hymn of the Eastern liturgies, used in the Roman rite on Good Friday. The book’s wording of the second and third invocations follows the Marian Fathers’ copyrighted English translation of St Faustina’s Diary, so the app gives its own translation of the Greek.
 
 ### cpl-0362 · printed p. 249 (PDF p. 259) · GRATITUDE AND THANKSGIVING PRAYERS › Prayer for God’s Mercy
 
@@ -1896,7 +1938,7 @@ But the souls of the just are in the hand of God, and the torment of death shall
 ```
 
 
-## Texts whose owner could not be traced, and the Book of Common Prayer General Thanksgiving (treated as copyrighted; replaced 25 Nov) (46)
+## Texts whose owner could not be traced, and the Book of Common Prayer General Thanksgiving (treated as copyrighted; replaced 25 Nov) (52)
 
 ### cpl-0023 · printed p. 25 (PDF p. 35) · Strength, Courage and Endurance › 1. Prayer for Strength
 
@@ -2222,6 +2264,48 @@ And we know that to them that love God, all things work together unto good, to s
 
 **New note (“About this prayer”):** St Thérèse’s “everything is a grace” rests on these two sayings of St Paul: all things work together for good for those who love God, and God’s power is made perfect in our weakness. The book quotes her in a modern English translation that could not be traced, so the app gives the Scripture instead.
 
+### cpl-0499 · printed p. 323 (PDF p. 333) · FAITH AND SPIRITUAL GROWTH PRAYERS › Prayer for Love of God
+
+- **Printed title:** Prayer of St. Francis de Sales
+- **New title:** Love of God (Psalm 33 and Mark 12)
+- **Printed text was:** Modern English prayer attributed to St Francis de Sales; no original found (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Psalm 33:9 (Douay numbering) and Mark 12:30, Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+O taste, and see that the Lord is sweet: blessed is the man that hopeth in him. And thou shalt love the Lord thy God, with thy whole heart, and with thy whole soul, and with thy whole mind, and with thy whole strength. This is the first commandment.
+```
+
+**New note (“About this prayer”):** The psalm invites us to taste the Lord’s goodness, and Christ gives the first commandment: to love God with all our heart, soul, mind and strength. The book gives this prayer under a saint’s name, but no original could be found in the saint’s writings and the English could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.
+
+### cpl-0503 · printed p. 325 (PDF p. 335) · FAITH AND SPIRITUAL GROWTH PRAYERS › Prayer for Charity
+
+- **Printed title:** Prayer of St. Thérèse of Lisieux
+- **New title:** The Fire of Charity (Luke 12 and John 13)
+- **Printed text was:** Modern English prayer attributed to St Thérèse of Lisieux; no original found (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Luke 12:49 and John 13:34, Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+I am come to cast fire on the earth; and what will I, but that it be kindled? A new commandment I give unto you: That you love one another, as I have loved you, that you also love one another.
+```
+
+**New note (“About this prayer”):** Christ came to kindle the fire of His love on earth, and commands us to love one another as He has loved us. The book gives this prayer under a saint’s name, but no original could be found in the saint’s writings and the English could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.
+
+### cpl-0508 · printed p. 328 (PDF p. 338) · FAITH AND SPIRITUAL GROWTH PRAYERS › Prayer for Holiness
+
+- **Printed title:** Prayer of St. Alphonsus Liguori
+- **New title:** Give Me Your Heart (Proverbs 23 and Psalms)
+- **Printed text was:** Modern English prayer attributed to St Alphonsus Liguori; no original found (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Proverbs 23:26, Psalm 118:36 and Psalm 142:10 (Douay numbering), Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+My son, give me thy heart: and let thy eyes keep my ways. Incline my heart into thy testimonies and not to covetousness. Teach me to do thy will, for thou art my God.
+```
+
+**New note (“About this prayer”):** God asks for the heart, and the psalmist asks Him to turn it toward His will and away from greed. The book gives this prayer under a saint’s name, but no original could be found in the saint’s writings and the English could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.
+
 ### cpl-0515 · printed p. 332 (PDF p. 342) · FAITH AND SPIRITUAL GROWTH PRAYERS › Prayer Before Mass
 
 - **Printed title:** Prayer of St. Ambrose before Mass
@@ -2248,6 +2332,34 @@ May it be for me an armour of faith and a shield of good will. May it empty me o
 ```
 
 **New note (“About this prayer”):** The second half of St Thomas Aquinas’ thanksgiving after Mass (the opening is on the previous page): that Holy Communion may be armour and shield, root out vice, grow every virtue and bring the soul at last to the banquet of heaven. The book prints an English translation whose translator could not be traced, so the app gives its own translation of the Latin.
+
+### cpl-0533 · printed p. 344 (PDF p. 354) · FAITH AND SPIRITUAL GROWTH PRAYERS › Prayer Before Reading Scripture
+
+- **Printed title:** Prayer of St. John Chrysostom before Reading Scripture
+- **New title:** Before Reading Scripture (Luke 24, Psalm 118, Romans 15)
+- **Printed text was:** Modern English prayer attributed to St John Chrysostom; no original found (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Luke 24:45, Psalm 118:125 (Douay numbering) and Romans 15:4, Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+Then he opened their understanding, that they might understand the scriptures. I am thy servant: give me understanding that I may know thy testimonies. For what things soever were written, were written for our learning: that through patience and the comfort of the scriptures, we might have hope.
+```
+
+**New note (“About this prayer”):** The risen Christ opens the disciples’ minds to understand the Scriptures; the psalmist asks for understanding; and St Paul says the Scriptures were written to give us hope. The book gives this prayer under a saint’s name, but no original could be found in the saint’s writings and the English could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.
+
+### cpl-0537 · printed p. 346 (PDF p. 356) · FAITH AND SPIRITUAL GROWTH PRAYERS › Prayer for Vocations
+
+- **Printed title:** Prayer of St. John Vianney for Vocations
+- **New title:** Pastors after God’s Heart (Jeremiah 3)
+- **Printed text was:** Modern English prayer attributed to St John Vianney; no original found (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Jeremiah 3:15, Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+And I will give you pastors according to my own heart, and they shall feed you with knowledge and doctrine.
+```
+
+**New note (“About this prayer”):** God’s promise to give His people shepherds after His own heart, the verse St John Paul II chose to open his letter on the formation of priests. The book gives this prayer under a saint’s name, but no original could be found in the saint’s writings and the English could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.
 
 ### cpl-0538 · printed p. 346 (PDF p. 356) · FAITH AND SPIRITUAL GROWTH PRAYERS › 1. Prayer for Priests
 
@@ -2318,6 +2430,20 @@ Let no man despise thy youth: but be thou an example of the faithful in word, in
 ```
 
 **New note (“About this prayer”):** St Paul’s advice to the young Timothy: be an example to the faithful, give yourself wholly to these things, and so save yourself and those who hear you. The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.
+
+### cpl-0551 · printed p. 355 (PDF p. 365) · FAITH AND SPIRITUAL GROWTH PRAYERS › Prayer for Religious Sisters and Brothers
+
+- **Printed title:** Prayer for the Renewal of Religious Life
+- **New title:** Renewal of Religious Life (Ephesians 4 and Psalm 50)
+- **Printed text was:** Modern circulating prayer for the renewal of religious life (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Ephesians 4:23–24 and Psalm 50:12 (Douay numbering), Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+And be renewed in the spirit of your mind: and put on the new man, who according to God is created in justice and holiness of truth. Create a clean heart in me, O God: and renew a right spirit within my bowels.
+```
+
+**New note (“About this prayer”):** St Paul’s call to be renewed in spirit and put on the new man, with the psalmist’s prayer for a clean heart. The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.
 
 ### cpl-0580 · printed p. 371 (PDF p. 381) · THE CHRISTIAN LIFE PRAYERS › Prayer Before a Journey
 

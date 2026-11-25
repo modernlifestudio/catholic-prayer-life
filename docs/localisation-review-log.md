@@ -125,7 +125,7 @@ Any prayer that failed stays in English and keeps the existing "shown in English
 Standard prayers use the traditional public-domain vernacular wording where one exists (Eternal Rest, We adore you O Christ, the Jesus, Mary and Joseph invocations).
 Never translated: the Nicene Creed (cpl-0015), every Act of Contrition, Latin items, and every text the copyright audit marks as ICEL, third-party or a modern Bible version (/workspace/aso/copyright-audit/do_not_translate.json, which includes cpl-0181).
 
-Passed: 2632 (prayer × language). Failed and kept in English: 76.
+Passed: 2740 (prayer × language). Failed and kept in English: 76.
 
 | Language | Prayer | Title shown | Source | Machine | Reviewed |
 |---|---|---|---|---|---|
@@ -452,7 +452,7 @@ Passed: 2632 (prayer × language). Failed and kept in English: 76.
 | Spanish (es) | cpl-0358 1. Prayer for Friends | Oración por los amigos | machine translation of the book's English (back-translation recall 0.85) | machine | no |
 | Spanish (es) | cpl-0359 Prayer of Gratitude for Friends | Oración de gratitud por los amigos | machine translation of the book's English (back-translation recall 0.93) | machine | no |
 | Spanish (es) | cpl-0360 Traditional Prayer for Friends | Oración tradicional por los amigos | machine translation of the book's English (back-translation recall 1.0) | machine | no |
-| Spanish (es) | cpl-0361 The Trisagion | El Trisagio | machine translation of the book's English (back-translation recall 0.86) | machine | no |
+| Spanish (es) | cpl-0361 The Trisagion | El Trisagio | machine translation of the book's English (back-translation recall 0.83) | machine | no |
 | Spanish (es) | cpl-0362 Prayer for the Mercy of God | Oración por la misericordia de Dios | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0363 Traditional Aspiration for Mercy | Aspiración tradicional a la misericordia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0364 Prayer of Praise for Creation | Oración de alabanza por la creación | machine translation of the book's English (back-translation recall 1.0) | machine | no |
@@ -589,16 +589,16 @@ Passed: 2632 (prayer × language). Failed and kept in English: 76.
 | Spanish (es) | cpl-0496 Prayer of St. Thomas Aquinas | Oración de santo Tomás de Aquino | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0497 Act of Faith (traditional) | Acto de fe (tradicional) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0498 Prayer based on Mark 9:24 | Oración basada en Marcos 9,24 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
-| Spanish (es) | cpl-0499 Prayer of St. Francis de Sales | Oración de san Francisco de Sales | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0499 Love of God (Psalm 33 and Mark 12) | Amor de Dios (Salmo 33 y Marcos 12) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0500 Prayer of St. Augustine | Oración de san Agustín | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0501 Prayer Based on 1 John 4:19 | Oración basada en 1 Juan 4,19 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0502 Prayer for the Virtue of Charity | Oración por la virtud de la caridad | machine translation of the book's English (back-translation recall 1.0) | machine | no |
-| Spanish (es) | cpl-0503 Prayer of St. Thérèse of Lisieux | Oración de santa Teresa de Lisieux | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0503 The Fire of Charity (Luke 12 and John 13) | El fuego de la caridad (Lucas 12 y Juan 13) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0504 Prayer based on 1 Corinthians 13 | Oración basada en 1 Corintios 13 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0505 Prayer of St. Benedict | Oración de san Benito | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0506 Prayer Based on Hebrews 5:8 | Oración basada en Hebreos 5,8 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0507 Prayer based on the words of Christ | Oración basada en las palabras de Cristo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
-| Spanish (es) | cpl-0508 Prayer of St. Alphonsus Liguori | Oración de san Alfonso María de Ligorio | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0508 Give Me Your Heart (Proverbs 23 and Psalms) | Dame tu corazón (Proverbios 23 y Salmos) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0509 Prayer of St. Faustina for Mercy and Holiness | Oración de santa Faustina por la misericordia y la santidad | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0510 Prayer based on 1 Thessalonians 4:3 | Oración basada en 1 Tesalonicenses 4,3 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0511 Veni Creator Spiritus | Veni Creator Spiritus | machine translation of the book's English (back-translation recall 1.0) | machine | no |
@@ -621,10 +621,37 @@ Passed: 2632 (prayer × language). Failed and kept in English: 76.
 | Spanish (es) | cpl-0530 Prayer of St. Thomas Aquinas after Communion | Oración de santo Tomás de Aquino después de la Comunión | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0531 Prayer of St. Bonaventure after Communion | Oración de san Buenaventura después de la Comunión | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0532 Traditional Prayer before Scripture | Oración tradicional antes de la Escritura | machine translation of the book's English (back-translation recall 1.0) | machine | no |
-| Spanish (es) | cpl-0533 Prayer of St. John Chrysostom before Reading Scripture | Oración de san Juan Crisóstomo antes de leer la Escritura | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0533 Before Reading Scripture (Luke 24, Psalm 118, Romans 15) | Antes de leer la Escritura (Lucas 24, Salmo 118, Romanos 15) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0534 Prayer based on Psalm 119 | Oración basada en el Salmo 119 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0535 Prayer for Vocations (traditional) | Oración por las vocaciones (tradicional) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0536 Prayer for Vocations from the Roman Missal tradition | Oración por las vocaciones de la tradición del Misal Romano | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0537 Pastors after God’s Heart (Jeremiah 3) | Pastores según el corazón de Dios (Jeremías 3) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0538 Prayer for Priests (Psalm 131 and Hebrews 5) | Oración por los sacerdotes (Salmo 131 y Hebreos 5) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0539 Prayer for Priests (1 Peter 5) | Oración por los sacerdotes (1 Pedro 5) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0540 Keep Them from Evil (John 17) | Guárdalos del mal (Juan 17) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0541 Collect for the Bishop (Roman Missal) | Colecta por el obispo (Misal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0542 Prayer Based on Acts 20:28 | Oración basada en Hechos 20,28 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0543 Collect for a Deceased Bishop (Roman Missal) | Colecta por un obispo difunto (Misal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0544 Oratio pro Summo Pontifice (Roman Missal) | Oratio pro Summo Pontifice (Misal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0545 Prayer from the Raccolta for the Pope | Oración de la Raccolta por el Papa | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0546 Prayer for the Pope (Luke 22 and Matthew 16) | Oración por el Papa (Lucas 22 y Mateo 16) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0547 Prayer for Seminarians (1 Timothy 4) | Oración por los seminaristas (1 Timoteo 4) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0548 A Seminarian’s Prayer by St. John Henry Newman | Oración de un seminarista, de san John Henry Newman | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0549 Prayer for Vocations (based on the words of Christ) | Oración por las vocaciones (basada en las palabras de Cristo) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0550 Prayer for Religious (Matthew 19) | Oración por los religiosos (Mateo 19) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0551 Renewal of Religious Life (Ephesians 4 and Psalm 50) | Renovación de la vida religiosa (Efesios 4 y Salmo 50) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0552 Prayer invoking St. Thérèse of Lisieux | Oración invocando a santa Teresa de Lisieux | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0553 Prayer for Missionaries (Roman Missal) | Oración por los misioneros (Misal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0554 2. Prayer for Missionaries | Oración por los misioneros | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0555 Prayer based on the Great Commission | Oración basada en el Gran Mandato | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0557 Prayer invoking St. Charles Borromeo | Oración invocando a san Carlos Borromeo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0558 Prayer based on the words of Christ | Oración basada en las palabras de Cristo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0559 Prayer for Catechumens and Candidates | Oración por los catecúmenos y candidatos | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0560 Prayer for Those Preparing for Initiation | Oración por quienes se preparan para la iniciación | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0561 3. Prayer for Perseverance | Oración por la perseverancia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0562 Prayer of Thanksgiving for Converts | Oración de acción de gracias por los conversos | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0563 Prayer for New Catholics | Oración por los nuevos católicos | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0564 Prayer invoking St. John Henry Newman | Oración invocando a san John Henry Newman | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0565 Opening of Morning Prayer (Liturgy of the Hours) | Apertura de Laudes (Liturgia de las Horas) | machine translation of the book's English (back-translation recall 0.75) | machine | no |
 | Spanish (es) | cpl-0566 Benedictus (Canticle of Zechariah) | Benedictus (Cántico de Zacarías) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0567 Splendor Paternae Gloriae (excerpt) — St. Ambrose | Splendor Paternae Gloriae (fragmento) — San Ambrosio | machine translation of the book's English (back-translation recall 0.95) | machine | no |
@@ -1110,7 +1137,7 @@ Passed: 2632 (prayer × language). Failed and kept in English: 76.
 | French (fr) | cpl-0358 1. Prayer for Friends | Prière pour les amis | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | French (fr) | cpl-0359 Prayer of Gratitude for Friends | Prière de gratitude pour les amis | machine translation of the book's English (back-translation recall 0.93) | machine | no |
 | French (fr) | cpl-0360 Traditional Prayer for Friends | Prière traditionnelle pour les amis | machine translation of the book's English (back-translation recall 0.75) | machine | no |
-| French (fr) | cpl-0361 The Trisagion | Le Trisagion | machine translation of the book's English (back-translation recall 0.86) | machine | no |
+| French (fr) | cpl-0361 The Trisagion | Le Trisagion | machine translation of the book's English (back-translation recall 0.83) | machine | no |
 | French (fr) | cpl-0362 Prayer for the Mercy of God | Prière pour la miséricorde de Dieu | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0363 Traditional Aspiration for Mercy | Invocation traditionnelle à la miséricorde | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0364 Prayer of Praise for Creation | Prière de louange pour la création | machine translation of the book's English (back-translation recall 0.95) | machine | no |
@@ -1247,16 +1274,16 @@ Passed: 2632 (prayer × language). Failed and kept in English: 76.
 | French (fr) | cpl-0496 Prayer of St. Thomas Aquinas | Prière de saint Thomas d’Aquin | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0497 Act of Faith (traditional) | Acte de foi (traditionnel) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0498 Prayer based on Mark 9:24 | Prière fondée sur Marc 9, 24 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
-| French (fr) | cpl-0499 Prayer of St. Francis de Sales | Prière de saint François de Sales | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0499 Love of God (Psalm 33 and Mark 12) | L’amour de Dieu (Psaume 33 et Marc 12) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0500 Prayer of St. Augustine | Prière de saint Augustin | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0501 Prayer Based on 1 John 4:19 | Prière fondée sur 1 Jean 4, 19 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0502 Prayer for the Virtue of Charity | Prière pour la vertu de charité | machine translation of the book's English (back-translation recall 1.0) | machine | no |
-| French (fr) | cpl-0503 Prayer of St. Thérèse of Lisieux | Prière de sainte Thérèse de Lisieux | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0503 The Fire of Charity (Luke 12 and John 13) | Le feu de la charité (Luc 12 et Jean 13) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0504 Prayer based on 1 Corinthians 13 | Prière fondée sur 1 Corinthiens 13 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0505 Prayer of St. Benedict | Prière de saint Benoît | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0506 Prayer Based on Hebrews 5:8 | Prière fondée sur Hébreux 5, 8 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0507 Prayer based on the words of Christ | Prière fondée sur les paroles du Christ | machine translation of the book's English (back-translation recall 1.0) | machine | no |
-| French (fr) | cpl-0508 Prayer of St. Alphonsus Liguori | Prière de saint Alphonse de Liguori | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0508 Give Me Your Heart (Proverbs 23 and Psalms) | Donne-moi ton cœur (Proverbes 23 et Psaumes) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0509 Prayer of St. Faustina for Mercy and Holiness | Prière de sainte Faustine pour la miséricorde et la sainteté | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0510 Prayer based on 1 Thessalonians 4:3 | Prière fondée sur 1 Thessaloniciens 4, 3 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0511 Veni Creator Spiritus | Veni Creator Spiritus | machine translation of the book's English (back-translation recall 1.0) | machine | no |
@@ -1279,10 +1306,37 @@ Passed: 2632 (prayer × language). Failed and kept in English: 76.
 | French (fr) | cpl-0530 Prayer of St. Thomas Aquinas after Communion | Prière de saint Thomas d’Aquin après la communion | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0531 Prayer of St. Bonaventure after Communion | Prière de saint Bonaventure après la communion | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0532 Traditional Prayer before Scripture | Prière traditionnelle avant l’Écriture | machine translation of the book's English (back-translation recall 1.0) | machine | no |
-| French (fr) | cpl-0533 Prayer of St. John Chrysostom before Reading Scripture | Prière de saint Jean Chrysostome avant la lecture de l’Écriture | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0533 Before Reading Scripture (Luke 24, Psalm 118, Romans 15) | Avant de lire l’Écriture (Luc 24, Psaume 118, Romains 15) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0534 Prayer based on Psalm 119 | Prière fondée sur le Psaume 119 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0535 Prayer for Vocations (traditional) | Prière pour les vocations (traditionnelle) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0536 Prayer for Vocations from the Roman Missal tradition | Prière pour les vocations de la tradition du Missel romain | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0537 Pastors after God’s Heart (Jeremiah 3) | Des pasteurs selon le cœur de Dieu (Jérémie 3) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0538 Prayer for Priests (Psalm 131 and Hebrews 5) | Prière pour les prêtres (Psaume 131 et Hébreux 5) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0539 Prayer for Priests (1 Peter 5) | Prière pour les prêtres (1 Pierre 5) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0540 Keep Them from Evil (John 17) | Garde-les du mal (Jean 17) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0541 Collect for the Bishop (Roman Missal) | Collecte pour l’évêque (Missel romain) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0542 Prayer Based on Acts 20:28 | Prière fondée sur Actes 20, 28 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0543 Collect for a Deceased Bishop (Roman Missal) | Collecte pour un évêque défunt (Missel romain) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0544 Oratio pro Summo Pontifice (Roman Missal) | Oratio pro Summo Pontifice (Missel romain) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0545 Prayer from the Raccolta for the Pope | Prière de la Raccolta pour le Pape | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0546 Prayer for the Pope (Luke 22 and Matthew 16) | Prière pour le Pape (Luc 22 et Matthieu 16) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0547 Prayer for Seminarians (1 Timothy 4) | Prière pour les séminaristes (1 Timothée 4) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0548 A Seminarian’s Prayer by St. John Henry Newman | Prière d’un séminariste, de saint John Henry Newman | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0549 Prayer for Vocations (based on the words of Christ) | Prière pour les vocations (fondée sur les paroles du Christ) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0550 Prayer for Religious (Matthew 19) | Prière pour les religieux (Matthieu 19) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0551 Renewal of Religious Life (Ephesians 4 and Psalm 50) | Renouveau de la vie religieuse (Éphésiens 4 et Psaume 50) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0552 Prayer invoking St. Thérèse of Lisieux | Prière invoquant sainte Thérèse de Lisieux | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0553 Prayer for Missionaries (Roman Missal) | Prière pour les missionnaires (Missel romain) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0554 2. Prayer for Missionaries | Prière pour les missionnaires | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0555 Prayer based on the Great Commission | Prière fondée sur l’envoi en mission | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0557 Prayer invoking St. Charles Borromeo | Prière invoquant saint Charles Borromée | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0558 Prayer based on the words of Christ | Prière fondée sur les paroles du Christ | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0559 Prayer for Catechumens and Candidates | Prière pour les catéchumènes et les candidats | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0560 Prayer for Those Preparing for Initiation | Prière pour ceux qui se préparent à l’initiation | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0561 3. Prayer for Perseverance | Prière pour la persévérance | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0562 Prayer of Thanksgiving for Converts | Prière d’action de grâce pour les convertis | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0563 Prayer for New Catholics | Prière pour les nouveaux catholiques | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0564 Prayer invoking St. John Henry Newman | Prière invoquant saint John Henry Newman | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0565 Opening of Morning Prayer (Liturgy of the Hours) | Ouverture des Laudes (Liturgie des Heures) | machine translation of the book's English (back-translation recall 0.75) | machine | no |
 | French (fr) | cpl-0566 Benedictus (Canticle of Zechariah) | Benedictus (Cantique de Zacharie) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0567 Splendor Paternae Gloriae (excerpt) — St. Ambrose | Splendor Paternae Gloriae (extrait) — saint Ambroise | machine translation of the book's English (back-translation recall 0.95) | machine | no |
@@ -1905,16 +1959,16 @@ Passed: 2632 (prayer × language). Failed and kept in English: 76.
 | Portuguese (pt) | cpl-0496 Prayer of St. Thomas Aquinas | Oração de São Tomás de Aquino | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0497 Act of Faith (traditional) | Ato de fé (tradicional) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0498 Prayer based on Mark 9:24 | Oração baseada em Marcos 9,24 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
-| Portuguese (pt) | cpl-0499 Prayer of St. Francis de Sales | Oração de São Francisco de Sales | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0499 Love of God (Psalm 33 and Mark 12) | Amor de Deus (Salmo 33 e Marcos 12) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0500 Prayer of St. Augustine | Oração de Santo Agostinho | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0501 Prayer Based on 1 John 4:19 | Oração baseada em 1 João 4,19 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0502 Prayer for the Virtue of Charity | Oração pela virtude da caridade | machine translation of the book's English (back-translation recall 1.0) | machine | no |
-| Portuguese (pt) | cpl-0503 Prayer of St. Thérèse of Lisieux | Oração de Santa Teresinha de Lisieux | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0503 The Fire of Charity (Luke 12 and John 13) | O fogo da caridade (Lucas 12 e João 13) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0504 Prayer based on 1 Corinthians 13 | Oração baseada em 1 Coríntios 13 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0505 Prayer of St. Benedict | Oração de São Bento | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0506 Prayer Based on Hebrews 5:8 | Oração baseada em Hebreus 5,8 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0507 Prayer based on the words of Christ | Oração baseada nas palavras de Cristo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
-| Portuguese (pt) | cpl-0508 Prayer of St. Alphonsus Liguori | Oração de Santo Afonso Maria de Ligório | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0508 Give Me Your Heart (Proverbs 23 and Psalms) | Dá-me o teu coração (Provérbios 23 e Salmos) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0509 Prayer of St. Faustina for Mercy and Holiness | Oração de Santa Faustina pela misericórdia e pela santidade | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0510 Prayer based on 1 Thessalonians 4:3 | Oração baseada em 1 Tessalonicenses 4,3 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0511 Veni Creator Spiritus | Veni Creator Spiritus | machine translation of the book's English (back-translation recall 1.0) | machine | no |
@@ -1937,10 +1991,37 @@ Passed: 2632 (prayer × language). Failed and kept in English: 76.
 | Portuguese (pt) | cpl-0530 Prayer of St. Thomas Aquinas after Communion | Oração de São Tomás de Aquino depois da Comunhão | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0531 Prayer of St. Bonaventure after Communion | Oração de São Boaventura depois da Comunhão | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0532 Traditional Prayer before Scripture | Oração tradicional antes da Escritura | machine translation of the book's English (back-translation recall 1.0) | machine | no |
-| Portuguese (pt) | cpl-0533 Prayer of St. John Chrysostom before Reading Scripture | Oração de São João Crisóstomo antes de ler a Escritura | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0533 Before Reading Scripture (Luke 24, Psalm 118, Romans 15) | Antes de ler a Escritura (Lucas 24, Salmo 118, Romanos 15) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0534 Prayer based on Psalm 119 | Oração baseada no Salmo 119 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0535 Prayer for Vocations (traditional) | Oração pelas vocações (tradicional) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0536 Prayer for Vocations from the Roman Missal tradition | Oração pelas vocações da tradição do Missal Romano | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0537 Pastors after God’s Heart (Jeremiah 3) | Pastores segundo o coração de Deus (Jeremias 3) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0538 Prayer for Priests (Psalm 131 and Hebrews 5) | Oração pelos sacerdotes (Salmo 131 e Hebreus 5) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0539 Prayer for Priests (1 Peter 5) | Oração pelos sacerdotes (1 Pedro 5) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0540 Keep Them from Evil (John 17) | Guarda-os do mal (João 17) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0541 Collect for the Bishop (Roman Missal) | Coleta pelo bispo (Missal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0542 Prayer Based on Acts 20:28 | Oração baseada em Atos 20,28 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0543 Collect for a Deceased Bishop (Roman Missal) | Coleta por um bispo defunto (Missal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0544 Oratio pro Summo Pontifice (Roman Missal) | Oratio pro Summo Pontifice (Missal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0545 Prayer from the Raccolta for the Pope | Oração da Raccolta pelo Papa | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0546 Prayer for the Pope (Luke 22 and Matthew 16) | Oração pelo Papa (Lucas 22 e Mateus 16) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0547 Prayer for Seminarians (1 Timothy 4) | Oração pelos seminaristas (1 Timóteo 4) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0548 A Seminarian’s Prayer by St. John Henry Newman | Oração de um seminarista, de São John Henry Newman | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0549 Prayer for Vocations (based on the words of Christ) | Oração pelas vocações (baseada nas palavras de Cristo) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0550 Prayer for Religious (Matthew 19) | Oração pelos religiosos (Mateus 19) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0551 Renewal of Religious Life (Ephesians 4 and Psalm 50) | Renovação da vida religiosa (Efésios 4 e Salmo 50) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0552 Prayer invoking St. Thérèse of Lisieux | Oração invocando Santa Teresinha de Lisieux | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0553 Prayer for Missionaries (Roman Missal) | Oração pelos missionários (Missal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0554 2. Prayer for Missionaries | Oração pelos missionários | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0555 Prayer based on the Great Commission | Oração baseada no Grande Mandato | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0557 Prayer invoking St. Charles Borromeo | Oração invocando São Carlos Borromeu | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0558 Prayer based on the words of Christ | Oração baseada nas palavras de Cristo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0559 Prayer for Catechumens and Candidates | Oração pelos catecúmenos e candidatos | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0560 Prayer for Those Preparing for Initiation | Oração por aqueles que se preparam para a iniciação | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0561 3. Prayer for Perseverance | Oração pela perseverança | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0562 Prayer of Thanksgiving for Converts | Oração de ação de graças pelos convertidos | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0563 Prayer for New Catholics | Oração pelos novos católicos | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0564 Prayer invoking St. John Henry Newman | Oração invocando São John Henry Newman | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0565 Opening of Morning Prayer (Liturgy of the Hours) | Abertura de Laudes (Liturgia das Horas) | machine translation of the book's English (back-translation recall 0.75) | machine | no |
 | Portuguese (pt) | cpl-0566 Benedictus (Canticle of Zechariah) | Benedictus (Cântico de Zacarias) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0567 Splendor Paternae Gloriae (excerpt) — St. Ambrose | Splendor Paternae Gloriae (excerto) — Santo Ambrósio | machine translation of the book's English (back-translation recall 0.95) | machine | no |
@@ -2563,16 +2644,16 @@ Passed: 2632 (prayer × language). Failed and kept in English: 76.
 | Italian (it) | cpl-0496 Prayer of St. Thomas Aquinas | Preghiera di san Tommaso d’Aquino | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0497 Act of Faith (traditional) | Atto di fede (tradizionale) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0498 Prayer based on Mark 9:24 | Preghiera basata su Marco 9,24 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
-| Italian (it) | cpl-0499 Prayer of St. Francis de Sales | Preghiera di san Francesco di Sales | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0499 Love of God (Psalm 33 and Mark 12) | Amore di Dio (Salmo 33 e Marco 12) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0500 Prayer of St. Augustine | Preghiera di sant’Agostino | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0501 Prayer Based on 1 John 4:19 | Preghiera basata su 1 Giovanni 4,19 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0502 Prayer for the Virtue of Charity | Preghiera per la virtù della carità | machine translation of the book's English (back-translation recall 1.0) | machine | no |
-| Italian (it) | cpl-0503 Prayer of St. Thérèse of Lisieux | Preghiera di santa Teresa di Lisieux | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0503 The Fire of Charity (Luke 12 and John 13) | Il fuoco della carità (Luca 12 e Giovanni 13) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0504 Prayer based on 1 Corinthians 13 | Preghiera basata su 1 Corinzi 13 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0505 Prayer of St. Benedict | Preghiera di san Benedetto | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0506 Prayer Based on Hebrews 5:8 | Preghiera basata su Ebrei 5,8 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0507 Prayer based on the words of Christ | Preghiera basata sulle parole di Cristo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
-| Italian (it) | cpl-0508 Prayer of St. Alphonsus Liguori | Preghiera di sant’Alfonso Maria de’ Liguori | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0508 Give Me Your Heart (Proverbs 23 and Psalms) | Dammi il tuo cuore (Proverbi 23 e Salmi) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0509 Prayer of St. Faustina for Mercy and Holiness | Preghiera di santa Faustina per la misericordia e la santità | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0510 Prayer based on 1 Thessalonians 4:3 | Preghiera basata su 1 Tessalonicesi 4,3 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0511 Veni Creator Spiritus | Veni Creator Spiritus | machine translation of the book's English (back-translation recall 1.0) | machine | no |
@@ -2595,10 +2676,37 @@ Passed: 2632 (prayer × language). Failed and kept in English: 76.
 | Italian (it) | cpl-0530 Prayer of St. Thomas Aquinas after Communion | Preghiera di san Tommaso d’Aquino dopo la Comunione | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0531 Prayer of St. Bonaventure after Communion | Preghiera di san Bonaventura dopo la Comunione | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0532 Traditional Prayer before Scripture | Preghiera tradizionale prima della Scrittura | machine translation of the book's English (back-translation recall 1.0) | machine | no |
-| Italian (it) | cpl-0533 Prayer of St. John Chrysostom before Reading Scripture | Preghiera di san Giovanni Crisostomo prima di leggere la Scrittura | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0533 Before Reading Scripture (Luke 24, Psalm 118, Romans 15) | Prima di leggere la Scrittura (Luca 24, Salmo 118, Romani 15) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0534 Prayer based on Psalm 119 | Preghiera basata sul Salmo 119 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0535 Prayer for Vocations (traditional) | Preghiera per le vocazioni (tradizionale) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0536 Prayer for Vocations from the Roman Missal tradition | Preghiera per le vocazioni dalla tradizione del Messale Romano | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0537 Pastors after God’s Heart (Jeremiah 3) | Pastori secondo il cuore di Dio (Geremia 3) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0538 Prayer for Priests (Psalm 131 and Hebrews 5) | Preghiera per i sacerdoti (Salmo 131 ed Ebrei 5) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0539 Prayer for Priests (1 Peter 5) | Preghiera per i sacerdoti (1 Pietro 5) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0540 Keep Them from Evil (John 17) | Custodiscili dal male (Giovanni 17) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0541 Collect for the Bishop (Roman Missal) | Colletta per il vescovo (Messale Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0542 Prayer Based on Acts 20:28 | Preghiera basata su Atti 20,28 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0543 Collect for a Deceased Bishop (Roman Missal) | Colletta per un vescovo defunto (Messale Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0544 Oratio pro Summo Pontifice (Roman Missal) | Oratio pro Summo Pontifice (Messale Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0545 Prayer from the Raccolta for the Pope | Preghiera della Raccolta per il Papa | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0546 Prayer for the Pope (Luke 22 and Matthew 16) | Preghiera per il Papa (Luca 22 e Matteo 16) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0547 Prayer for Seminarians (1 Timothy 4) | Preghiera per i seminaristi (1 Timoteo 4) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0548 A Seminarian’s Prayer by St. John Henry Newman | Preghiera di un seminarista, di san John Henry Newman | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0549 Prayer for Vocations (based on the words of Christ) | Preghiera per le vocazioni (basata sulle parole di Cristo) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0550 Prayer for Religious (Matthew 19) | Preghiera per i religiosi (Matteo 19) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0551 Renewal of Religious Life (Ephesians 4 and Psalm 50) | Rinnovamento della vita religiosa (Efesini 4 e Salmo 50) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0552 Prayer invoking St. Thérèse of Lisieux | Preghiera invocando santa Teresa di Lisieux | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0553 Prayer for Missionaries (Roman Missal) | Preghiera per i missionari (Messale Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0554 2. Prayer for Missionaries | Preghiera per i missionari | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0555 Prayer based on the Great Commission | Preghiera basata sul mandato missionario | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0557 Prayer invoking St. Charles Borromeo | Preghiera invocando san Carlo Borromeo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0558 Prayer based on the words of Christ | Preghiera basata sulle parole di Cristo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0559 Prayer for Catechumens and Candidates | Preghiera per i catecumeni e i candidati | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0560 Prayer for Those Preparing for Initiation | Preghiera per chi si prepara all’iniziazione | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0561 3. Prayer for Perseverance | Preghiera per la perseveranza | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0562 Prayer of Thanksgiving for Converts | Preghiera di ringraziamento per i convertiti | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0563 Prayer for New Catholics | Preghiera per i nuovi cattolici | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0564 Prayer invoking St. John Henry Newman | Preghiera invocando san John Henry Newman | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0565 Opening of Morning Prayer (Liturgy of the Hours) | Apertura delle Lodi (Liturgia delle Ore) | machine translation of the book's English (back-translation recall 0.75) | machine | no |
 | Italian (it) | cpl-0566 Benedictus (Canticle of Zechariah) | Benedictus (Cantico di Zaccaria) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0567 Splendor Paternae Gloriae (excerpt) — St. Ambrose | Splendor Paternae Gloriae (estratto) — sant’Ambrogio | machine translation of the book's English (back-translation recall 0.9) | machine | no |

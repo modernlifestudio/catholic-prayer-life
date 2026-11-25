@@ -65,24 +65,15 @@ class PrayerLibrary {
 
   static const Prayer apostlesCreed = Prayer(
     title: "The Apostles' Creed",
-    attribution: 'Traditional',
+    attribution: 'Traditional English, before 1970',
     category: 'The Creeds',
     paragraphs: <String>[
-      'I believe in God, the Father almighty, Creator of heaven and earth, '
-          'and in Jesus Christ, his only Son, our Lord, who was conceived by '
-          'the Holy Spirit, born of the Virgin Mary, suffered under Pontius '
-          'Pilate, was crucified, died and was buried; he descended into '
-          'hell; on the third day he rose again from the dead; he ascended '
-          'into heaven, and is seated at the right hand of God the Father '
-          'almighty; from there he will come to judge the living and the '
-          'dead.',
-      'I believe in the Holy Spirit, the holy catholic Church, the communion '
-          'of saints, the forgiveness of sins, the resurrection of the body, '
-          'and life everlasting. Amen.',
+      'I believe in God, the Father Almighty, Creator of heaven and earth; and in Jesus Christ, His only Son, our Lord; who was conceived by the Holy Ghost, born of the Virgin Mary, suffered under Pontius Pilate, was crucified; died, and was buried. He descended into hell; the third day He arose again from the dead; He ascended into heaven, sitteth at the right hand of God, the Father Almighty; from thence He shall come to judge the living and the dead.',
+      'I believe in the Holy Ghost, the Holy Catholic Church, the communion of Saints, the forgiveness of sins, the resurrection of the body, and the life everlasting. Amen.',
     ],
     aboutText:
         'The baptismal creed of the Roman Church, and the creed of '
-        'the rosary. The shorter of the two the Church says.',
+        'the rosary. Given here in the traditional English used before 1970, which is in the public domain.',
   );
 
   static const Prayer niceneCreed = Prayer(
