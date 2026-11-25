@@ -32,6 +32,7 @@ import '../data/rosary.dart';
 import '../widgets/complete_gate.dart';
 import 'church_calendar_screen.dart';
 import 'rosary_screen.dart';
+import 'routine_screen.dart';
 
 class TodayScreen extends StatefulWidget {
   const TodayScreen({super.key, this.now});
@@ -239,6 +240,8 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
                           _churchTodayCard(c),
                           const SizedBox(height: AppSpacing.gap16),
                         ],
+                        _routineCard(),
+                        const SizedBox(height: AppSpacing.gap16),
                         _rosaryCard(),
                         const SizedBox(height: AppSpacing.gap16),
                         if (AdventChristmas.isInSeason(_now)) ...<Widget>[
@@ -464,6 +467,22 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
             S12.t('calendarOpen'),
             style: AppTextStyles.labelStrong.copyWith(color: AppColors.gilt),
           ),
+        ],
+      ),
+    );
+  }
+
+  Widget _routineCard() {
+    return AppCard(
+      key: const Key('routine-card'),
+      onTap: () => Navigator.of(context, rootNavigator: true)
+          .push(RoutineScreen.route(now: widget.now)),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: <Widget>[
+          Text(S12.t('routineTitle'), style: AppTextStyles.heading),
+          const SizedBox(height: AppSpacing.gap6),
+          Text(S12.t('routineCard'), style: AppTextStyles.excerpt),
         ],
       ),
     );
