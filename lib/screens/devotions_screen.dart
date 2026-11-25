@@ -1,11 +1,14 @@
 import 'package:flutter/material.dart';
 
 import '../core/app_colors.dart';
+import '../core/app_strings.dart';
+import '../core/entitlement.dart';
 import '../core/app_text_styles.dart';
 import '../core/s12.dart';
 import '../core/ui_copy.dart';
 import '../data/devotions.dart';
 import '../widgets/eyebrow_label.dart';
+import '../widgets/paywall_sheet.dart';
 
 /// List of the public-domain devotions, grouped by kind.
 class DevotionsScreen extends StatelessWidget {
@@ -20,8 +23,33 @@ class DevotionsScreen extends StatelessWidget {
     DevotionKind.novena => S12.t('devotionsNovenas'),
   };
 
+  /// Devotions are part of Prayer Life Complete (Tom's free tier: Essential
+  /// prayers, prayer of the day, one intention, plus the approved 1.2.0 free
+  /// features; devotions are not among them).
+  static bool get locked =>
+      Devotions.requiresComplete && !Entitlement.instance.isComplete;
+
+  static Future<void> open(BuildContext context, Devotion d) async {
+    if (locked) {
+      await PaywallSheet.show(
+        context,
+        leadTitle: AppStrings.lockedSheetTitle,
+        leadBody: AppStrings.lockedSheetBody,
+      );
+      if (!context.mounted || locked) return;
+    }
+    await Navigator.of(context).push(DevotionDetailScreen.route(d));
+  }
+
   @override
   Widget build(BuildContext context) {
+    return ListenableBuilder(
+      listenable: Entitlement.instance,
+      builder: (BuildContext context, _) => _build(context),
+    );
+  }
+
+  Widget _build(BuildContext context) {
     return Scaffold(
       backgroundColor: AppColors.paper,
       appBar: AppBar(
@@ -56,9 +84,11 @@ class DevotionsScreen extends StatelessWidget {
                       S12.t('devotionsSource', <Object>[d.book, d.year]),
                       style: AppTextStyles.label.copyWith(color: AppColors.greyWarm),
                     ),
-                    onTap: () => Navigator.of(context).push(
-                      DevotionDetailScreen.route(d),
-                    ),
+                    trailing: locked
+                        ? Icon(Icons.lock_outline, size: 18, color: AppColors.gilt,
+                            key: Key('devotion-lock-${d.id}'))
+                        : null,
+                    onTap: () => open(context, d),
                   ),
                 const SizedBox(height: AppSpacing.gap12),
               ],

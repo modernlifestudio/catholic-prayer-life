@@ -69,9 +69,10 @@ class Devotions {
 
   static const String assetPath = 'assets/data/devotions.json';
 
-  /// Free for everyone in 1.2.0. Tom to confirm the tier; flip to true to
-  /// put them behind Prayer Life Complete.
-  static const bool requiresComplete = false;
+  /// Part of Prayer Life Complete: Tom's free tier is the Essential prayers,
+  /// the prayer of the day and one intention, plus the approved 1.2.0 free
+  /// features (Rosary, daily prayer, Today in the Church, reminders).
+  static const bool requiresComplete = true;
 
   static List<Devotion> _all = <Devotion>[];
   static List<Devotion> get all => _all;

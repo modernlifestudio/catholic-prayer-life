@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:catholic_prayer/core/ui_copy.dart';
+import 'package:catholic_prayer/core/entitlement.dart';
 import 'package:catholic_prayer/data/devotions.dart';
 import 'package:catholic_prayer/screens/devotions_screen.dart';
 
@@ -78,7 +79,22 @@ void main() {
       expect(Devotions.byId('pd-litany-saints')!.excerpt, isTrue);
     });
 
+    testWidgets('devotions are part of Prayer Life Complete', (WidgetTester tester) async {
+      expect(Devotions.requiresComplete, isTrue);
+      Entitlement.instance.debugSet(complete: false);
+      addTearDown(Entitlement.instance.debugReset);
+      await tester.pumpWidget(const MaterialApp(home: DevotionsScreen()));
+      expect(find.byKey(const Key('devotion-lock-pd-stations')), findsOneWidget);
+      expect(DevotionsScreen.locked, isTrue);
+      Entitlement.instance.debugSet(complete: true);
+      await tester.pump();
+      expect(find.byKey(const Key('devotion-lock-pd-stations')), findsNothing);
+      expect(DevotionsScreen.locked, isFalse);
+    });
+
     testWidgets('list shows sources and the English-only notice', (WidgetTester tester) async {
+      Entitlement.instance.debugSet(complete: true);
+      addTearDown(Entitlement.instance.debugReset);
       UiCopy.debugSystemCode = 'es';
       await tester.pumpWidget(const MaterialApp(home: DevotionsScreen()));
       expect(find.byKey(const Key('devotions-english-only')), findsOneWidget);
