@@ -22,6 +22,9 @@ import '../widgets/add_intention_dialog.dart';
 import '../widgets/app_segmented_control.dart';
 import '../widgets/empty_state_block.dart';
 import '../widgets/intention_row.dart';
+import '../widgets/journal_panel.dart';
+import '../core/s12.dart';
+import '../data/intention_extras.dart';
 import '../widgets/saved_prayer_row.dart';
 import '../widgets/season_ribbon.dart';
 import '../widgets/swipe_to_remove.dart';
@@ -33,7 +36,7 @@ import 'prayer_detail_screen.dart';
 class SavedScreen extends StatefulWidget {
   const SavedScreen({super.key});
 
-  /// Deep links ask for a segment here: 0 prayers, 1 intentions.
+  /// Deep links ask for a segment here: 0 prayers, 1 intentions, 2 journal.
   static final ValueNotifier<int?> segmentRequest = ValueNotifier<int?>(null);
 
   @override
@@ -98,8 +101,6 @@ class _SavedScreenState extends State<SavedScreen> {
 
   List<Intention> get _intentions => _intentionStore.items;
 
-  bool get _onPrayers => _segment == _segPrayers;
-
   Future<void> _addIntention() async {
     if (!FreeTier.canAddIntention(
       current: _intentions.length,
@@ -153,6 +154,34 @@ class _SavedScreenState extends State<SavedScreen> {
               title: Text(n.answered ? AppStrings.unmarkAnswered : AppStrings.markAnswered),
               onTap: () => Navigator.pop(context, n.answered ? 'unanswer' : 'answer'),
             ),
+            ListTile(
+              key: const Key('opt-category'),
+              leading: const Icon(Icons.label_outline),
+              title: Text(S12.t('optCategory')),
+              subtitle: IntentionExtras.category(n.name) == null
+                  ? null
+                  : Text(S12.t(IntentionExtras.category(n.name)!)),
+              onTap: () => Navigator.pop(context, 'category'),
+            ),
+            ListTile(
+              key: const Key('opt-reflection'),
+              leading: const Icon(Icons.edit_note),
+              title: Text(S12.t('optReflection')),
+              subtitle: IntentionExtras.reflection(n.name) == null
+                  ? null
+                  : Text(
+                      IntentionExtras.reflection(n.name)!,
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis,
+                    ),
+              onTap: () => Navigator.pop(context, 'reflection'),
+            ),
+            ListTile(
+              key: const Key('opt-delete'),
+              leading: const Icon(Icons.delete_outline),
+              title: Text(S12.t('optDelete')),
+              onTap: () => Navigator.pop(context, 'delete'),
+            ),
           ],
         ),
       ),
@@ -174,7 +203,74 @@ class _SavedScreenState extends State<SavedScreen> {
         _intentionStore.setAnswered(n.name, true);
       case 'unanswer':
         _intentionStore.setAnswered(n.name, false);
+      case 'category':
+        await _pickCategory(n);
+      case 'reflection':
+        await _editReflection(n);
+      case 'delete':
+        IntentionExtras.forget(n.name);
+        _intentionStore.remove(n.name);
     }
+  }
+
+  Future<void> _pickCategory(Intention n) async {
+    final String? picked = await showModalBottomSheet<String>(
+      context: context,
+      builder: (BuildContext context) => SafeArea(
+        child: SingleChildScrollView(
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: <Widget>[
+              for (final String k in IntentionExtras.categories)
+                ListTile(
+                  key: Key('cat-$k'),
+                  title: Text(S12.t(k)),
+                  trailing: IntentionExtras.category(n.name) == k
+                      ? const Icon(Icons.check)
+                      : null,
+                  onTap: () => Navigator.pop(context, k),
+                ),
+            ],
+          ),
+        ),
+      ),
+    );
+    if (picked == null || !mounted) return;
+    setState(() => IntentionExtras.setCategory(n.name, picked));
+  }
+
+  Future<void> _editReflection(Intention n) async {
+    final TextEditingController field =
+        TextEditingController(text: IntentionExtras.reflection(n.name) ?? '');
+    final bool? ok = await showDialog<bool>(
+      context: context,
+      builder: (BuildContext context) => AlertDialog(
+        title: Text(S12.t('optReflection')),
+        content: TextField(
+          key: const Key('reflection-field'),
+          controller: field,
+          maxLines: 6,
+          minLines: 3,
+          textCapitalization: TextCapitalization.sentences,
+          decoration: InputDecoration(hintText: S12.t('reflectionHint')),
+        ),
+        actions: <Widget>[
+          TextButton(
+            onPressed: () => Navigator.pop(context, false),
+            child: Text(S12.t('cancel')),
+          ),
+          TextButton(
+            key: const Key('reflection-save'),
+            onPressed: () => Navigator.pop(context, true),
+            child: Text(S12.t('save')),
+          ),
+        ],
+      ),
+    );
+    if (ok == true && mounted) {
+      setState(() => IntentionExtras.setReflection(n.name, field.text));
+    }
+    field.dispose();
   }
 
   void _openFind() {
@@ -261,13 +357,18 @@ class _SavedScreenState extends State<SavedScreen> {
                             labels: <String>[
                               AppStrings.segPrayers,
                               AppStrings.segIntentions,
+                              S12.t('journalTitle'),
                             ],
                             selectedIndex: _segment,
                             onChanged: (int i) => setState(() => _segment = i),
                           ),
                           const SizedBox(height: AppSpacing.gap16),
                         ],
-                        ..._onPrayers ? _prayerList() : _intentionList(),
+                        ...switch (_segment) {
+                          0 => _prayerList(),
+                          1 => _intentionList(),
+                          _ => <Widget>[const JournalPanel()],
+                        },
                         const SizedBox(height: AppSpacing.gap24),
                       ],
                     ),
@@ -326,11 +427,18 @@ class _SavedScreenState extends State<SavedScreen> {
         for (final Intention n in _intentions.where((Intention i) => !i.answered))
           SwipeToRemove(
             itemKey: n.name,
-            onRemoved: () => _intentionStore.remove(n.name),
+            onRemoved: () {
+              IntentionExtras.forget(n.name);
+              _intentionStore.remove(n.name);
+            },
             child: IntentionRow(
               name: n.name,
               litCount: n.litCount,
               lastLit: AppStrings.lastLitLabel(n.lastLitAt, now),
+              meta: IntentionExtras.category(n.name) == null
+                  ? null
+                  : '${S12.t(IntentionExtras.category(n.name)!)} · '
+                      '${AppStrings.intentionMeta(n.litCount, AppStrings.lastLitLabel(n.lastLitAt, now))}',
               onTap: () => _lightFor(n),
               onOptions: () => _intentionOptions(n),
               chipLabel: n.showLetThemKnow(now) ? AppStrings.letThemKnow : null,
