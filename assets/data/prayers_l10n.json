@@ -703,7 +703,7 @@
 "cpl-0365": {
 "src": "M",
 "title": "Oración por la creación inspirada en el Cántico",
-"text": "Criaturas todas de nuestro Dios y Rey, alzad vuestra voz y cantad con nosotros: ¡Aleluya! Alabado seas, mi Señor, por la hermana nuestra madre tierra, que nos sostiene y nos gobierna. Amén."
+"text": "Criaturas todas de nuestro Dios y Rey, alzad la voz y cantad con nosotros: ¡Aleluya! Loado seas, mi Señor, por nuestra hermana la madre Tierra, la cual nos sustenta y gobierna. Amén."
 },
 "cpl-0367": {
 "src": "M",
@@ -1178,7 +1178,7 @@
 "cpl-0596": {
 "src": "M",
 "title": "Palabras de san Pablo",
-"text": "Castigo mi cuerpo y lo someto a servidumbre…\nTodo lo puedo en Cristo que me fortalece."
+"text": "Castigo mi cuerpo y lo reduzco a servidumbre…\nTodo lo puedo en aquel que me conforta."
 },
 "cpl-0597": {
 "src": "M",
@@ -1239,6 +1239,286 @@
 "src": "M",
 "title": "Breve acto de acción de gracias",
 "text": "Te damos gracias, Señor, por los años de tu amor fiel.\nConsérvanos en ese mismo amor hasta que te veamos cara a cara. Amén."
+},
+"cpl-0181": {
+"src": "M",
+"title": "Oración tradicional por los moribundos",
+"text": "Sal, alma cristiana, de este mundo, en el nombre de Dios Padre todopoderoso, que te creó; en el nombre de Jesucristo, Hijo de Dios vivo, que padeció por ti; en el nombre del Espíritu Santo, que fue derramado sobre ti. Que tu lugar sea hoy en la paz y tu morada en la santa Sión, con la santa Madre de Dios, la Virgen María, con san José y con todos los ángeles y santos de Dios. Por Cristo nuestro Señor. Amén."
+},
+"cpl-0135": {
+"src": "M",
+"title": "Breve invocación de Completas para el sueño",
+"text": "En tus manos, Señor, encomiendo mi espíritu.\nTú nos has redimido, Señor, Dios de la verdad.\nGuárdanos, Señor, como a la niña de tus ojos; protégenos a la sombra de tus alas. Sálvanos, Señor, despiertos, y guárdanos dormidos, para que velemos con Cristo y descansemos en paz. Amén."
+},
+"cpl-0297": {
+"src": "M",
+"title": "Aspiración tradicional de la noche (de Completas)",
+"text": "En tus manos, Señor, encomiendo mi espíritu. Tú nos has redimido, Señor, Dios de la verdad. Sálvanos, Señor, despiertos, y guárdanos dormidos, para que velemos con Cristo y descansemos en paz. Amén."
+},
+"cpl-0574": {
+"src": "M",
+"title": "Antífona de Completas",
+"text": "Sálvanos, Señor, despiertos, y guárdanos dormidos, para que velemos con Cristo y descansemos en paz."
+},
+"cpl-0568": {
+"src": "M",
+"title": "Apertura de Vísperas (Liturgia de las Horas)",
+"text": "Dios mío, ven en mi auxilio.\nSeñor, date prisa en socorrerme.\nGloria al Padre, y al Hijo, y al Espíritu\nSanto…"
+},
+"cpl-0572": {
+"src": "M",
+"title": "Apertura de la Hora intermedia (Liturgia de las Horas)",
+"text": "Dios mío, ven en mi auxilio.\nSeñor, date prisa en socorrerme…"
+},
+"cpl-0688": {
+"src": "M",
+"title": "Colecta del primer domingo de Adviento (Misal Romano)",
+"text": "Concede, te rogamos, Dios todopoderoso, a tus fieles este deseo: que, saliendo con obras justas al encuentro de tu Cristo que viene, sean reunidos a su derecha y merezcan poseer el reino de los cielos. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo y es Dios por los siglos de los siglos. Amén."
+},
+"cpl-0691": {
+"src": "M",
+"title": "Colecta de la Natividad del Señor (Misa de la noche)",
+"text": "Oh Dios, que has hecho resplandecer esta noche santísima con la claridad de la Luz verdadera, concédenos, te rogamos, que quienes hemos conocido en la tierra los misterios de su luz gocemos también de sus alegrías en el cielo. Que vive y reina contigo en la unidad del Espíritu Santo y es Dios por los siglos de los siglos. Amén."
+},
+"cpl-0605": {
+"src": "M",
+"title": "Colecta de Santa María, Madre de Dios",
+"text": "Oh Dios, que por la virginidad fecunda de la bienaventurada María diste al género humano los premios de la salvación eterna, concédenos, te rogamos, experimentar la ayuda de su intercesión, pues por ella merecimos recibir al Autor de la vida, nuestro Señor Jesucristo, tu Hijo. Que vive y reina contigo en la unidad del Espíritu Santo y es Dios por los siglos de los siglos. Amén."
+},
+"cpl-0697": {
+"src": "M",
+"title": "Colecta del Miércoles de Ceniza (Misal Romano)",
+"text": "Concédenos, Señor, comenzar con santos ayunos el servicio de la milicia cristiana, para que, al luchar contra los espíritus del mal, seamos fortalecidos con la ayuda de la templanza. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo y es Dios por los siglos de los siglos. Amén."
+},
+"cpl-0703": {
+"src": "M",
+"title": "Colecta del Domingo de Ramos (Misal Romano)",
+"text": "Dios todopoderoso y eterno, que, para dar al género humano un ejemplo de humildad que imitar, hiciste que nuestro Salvador se encarnara y sufriera la cruz, concédenos propicio aprender la lección de su paciencia y merecer participar en su resurrección. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo y es Dios por los siglos de los siglos. Amén."
+},
+"cpl-0706": {
+"src": "M",
+"title": "Colecta del Jueves Santo (Misa de la Cena del Señor)",
+"text": "Oh Dios, al celebrar la sacratísima Cena en la que tu Hijo unigénito, cuando iba a entregarse a la muerte, confió a la Iglesia un sacrificio nuevo para siempre y el banquete de su amor, concédenos, te rogamos, sacar de tan gran misterio la plenitud de la caridad y de la vida. Por Cristo nuestro Señor. Amén."
+},
+"cpl-0709": {
+"src": "M",
+"title": "Oración antes de la Comunión, para el Viernes Santo",
+"text": "Señor Jesucristo, Hijo de Dios vivo, que por voluntad del Padre, cooperando el Espíritu Santo, diste con tu muerte la vida al mundo: líbrame por tu santísimo Cuerpo y Sangre de todas mis culpas y de todo mal; haz que me adhiera siempre a tus mandamientos y no permitas que jamás me separe de ti. Amén."
+},
+"cpl-0712": {
+"src": "M",
+"title": "Oración para el Sábado Santo",
+"text": "Dios todopoderoso y eterno, cuyo Hijo unigénito descendió a lo profundo de la tierra y de allí subió glorioso, concede propicio que tus fieles, sepultados con él por el bautismo, avancen por su resurrección hacia la vida eterna. Que vive y reina contigo en la unidad del Espíritu Santo y es Dios por los siglos de los siglos. Amén."
+},
+"cpl-0715": {
+"src": "M",
+"title": "Colecta del Domingo de Pascua (Misal Romano)",
+"text": "Oh Dios, que en este día, por tu Hijo unigénito, venciste a la muerte y nos abriste las puertas de la eternidad, concédenos, te rogamos, que quienes celebramos la solemnidad de la resurrección del Señor, renovados por tu Espíritu, resucitemos a la luz de la vida. Por Cristo nuestro Señor. Amén."
+},
+"cpl-0718": {
+"src": "M",
+"title": "Colecta del Domingo de Pentecostés (Misal Romano)",
+"text": "Oh Dios, que por el misterio de la fiesta de hoy santificas a toda tu Iglesia en todos los pueblos y naciones, derrama los dones del Espíritu Santo por toda la extensión de la tierra y, lo que tu bondad divina realizó en los comienzos de la predicación del Evangelio, derrámalo ahora también en los corazones de los creyentes. Por Cristo nuestro Señor. Amén."
+},
+"cpl-0721": {
+"src": "M",
+"title": "Colecta del Tiempo Ordinario (ejemplo del Misal Romano)",
+"text": "Oh Dios, que afirmas que habitas en los corazones rectos y sinceros, concédenos llegar a ser por tu gracia tales que te dignes hacer en nosotros tu morada. Por Cristo nuestro Señor. Amén."
+},
+"cpl-0724": {
+"src": "M",
+"title": "Colecta de Todos los Santos (Misal Romano)",
+"text": "Dios todopoderoso y eterno, que nos concedes venerar en una sola fiesta los méritos de todos tus santos, concédenos, te rogamos, por tan numerosos intercesores, la abundancia de tu misericordia que anhelamos. Por Cristo nuestro Señor. Amén."
+},
+"cpl-0728": {
+"src": "M",
+"title": "Colecta de los Fieles Difuntos (Misal Romano)",
+"text": "Escucha con bondad nuestras súplicas, Señor, te rogamos, para que, al crecer nuestra fe en tu Hijo resucitado de entre los muertos, se afiance también nuestra esperanza en la resurrección de tus siervos. Por Cristo nuestro Señor. Amén."
+},
+"cpl-0543": {
+"src": "M",
+"title": "Colecta por un obispo difunto (Misal Romano)",
+"text": "Oh Dios, que entre los sacerdotes apostólicos elevaste a tu siervo, el obispo N., a la dignidad episcopal, concédele, te rogamos, que sea también asociado para siempre a su compañía. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo y es Dios por los siglos de los siglos. Amén."
+},
+"cpl-0516": {
+"src": "M",
+"title": "Oración antes de la Misa (tradicional)",
+"text": "Oh Dios, que bajo un admirable Sacramento nos dejaste el memorial de tu Pasión, concédenos, te rogamos, venerar de tal modo los sagrados misterios de tu Cuerpo y de tu Sangre que experimentemos siempre en nosotros el fruto de tu redención. Que vives y reinas con Dios Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos. Amén."
+},
+"cpl-0527": {
+"src": "M",
+"title": "Acto de humildad",
+"text": "Señor, no soy digno de que entres en mi morada; pero di una sola palabra y mi alma será sanada."
+},
+"cpl-0173": {
+"src": "M",
+"title": "Acto de sanación espiritual",
+"text": "Señor, no soy digno de que entres en mi morada; pero di una sola palabra y mi alma será sanada. Sáname de toda herida espiritual: el orgullo, la falta de perdón, la desesperación y el apego al pecado. Devuélveme la libertad de los hijos de Dios. Amén."
+},
+"cpl-0693": {
+"src": "M",
+"title": "Breve oración de Navidad",
+"text": "Gloria a Dios en las alturas, y en la tierra paz a los hombres de buena voluntad. Amén."
+},
+"cpl-0692": {
+"src": "M",
+"title": "Oración de san León Magno sobre la Natividad",
+"text": "Reconoce, cristiano, tu dignidad y, hecho partícipe de la naturaleza divina, no vuelvas con una conducta indigna a tu antigua bajeza. Recuerda de qué Cabeza y de qué Cuerpo eres miembro. Acuérdate de que, arrancado del poder de las tinieblas, has sido trasladado a la luz y al reino de Dios. Amén."
+},
+"cpl-0565": {
+"src": "M",
+"title": "Apertura de Laudes (Liturgia de las Horas)",
+"text": "Dios mío, ven en mi auxilio.\nSeñor, date prisa en socorrerme.\nGloria al Padre, y al Hijo, y al Espíritu Santo: como era en el principio, ahora y siempre, por los siglos de los siglos. Amén. Aleluya."
+},
+"cpl-0627": {
+"src": "M",
+"title": "Subvenite: Venid en su ayuda, santos de Dios (responsorio fúnebre)",
+"text": "Venid en su ayuda, santos de Dios;\nsalid a su encuentro, ángeles del Señor,\nrecibiendo su alma y presentándola ante el\nAltísimo.\nQue Cristo, que te llamó, te reciba, y que los ángeles te conduzcan al seno de Abrahán."
+},
+"cpl-0362": {
+"src": "M",
+"title": "Oración por la misericordia de Dios",
+"text": "Oh Dios, de quien es propio compadecerse siempre y perdonar, acoge nuestra súplica, para que a nosotros y a todos tus siervos, atados por la cadena de los pecados, nos libre misericordiosamente la piedad de tu bondad. Por Cristo nuestro Señor. Amén."
+},
+"cpl-0376": {
+"src": "M",
+"title": "Consejo de san Juan de la Cruz en la oscuridad",
+"text": "Viva en fe y esperanza, aunque sea a oscuras, que en esas tinieblas ampara Dios al alma. Eche su cuidado en Dios, que él le tiene y no la olvidará. No piense que la deja sola, que sería hacerle agravio."
+},
+"cpl-0604": {
+"src": "M",
+"title": "Oración de acción de gracias en el Año Nuevo (Misal Romano)",
+"text": "Oh Dios, cuyas misericordias no tienen número y cuya bondad es un tesoro infinito, damos gracias a tu piadosísima majestad por los dones recibidos, implorando siempre tu clemencia, para que, así como concedes lo que te piden, no abandones a los que te suplican y los prepares para los premios futuros. Por Cristo nuestro Señor. Amén."
+},
+"cpl-0139": {
+"src": "M",
+"title": "Oración por la curación física",
+"text": "Mira, Señor, a tu siervo N., que sufre por la enfermedad del cuerpo, y reanima el alma que creaste, para que, mejorado por la prueba, pronto se sienta salvado por tu curación. Por Cristo nuestro Señor. Amén."
+},
+"cpl-0175": {
+"src": "M",
+"title": "Oración por una persona que sufre una adicción",
+"text": "Oh Dios, protección singular de la debilidad humana, muestra el poder de tu auxilio sobre tu siervo N., para que, ayudado por tu misericordia, sea devuelto sano y salvo a tu santa Iglesia. Por Cristo nuestro Señor. Amén."
+},
+"cpl-0214": {
+"src": "M",
+"title": "Bendición de un hogar (Ritual Romano)",
+"text": "Bendice, Señor Dios todopoderoso, este hogar, para que en él haya salud, pureza, fuerza de victoria, humildad, bondad y mansedumbre, plenitud de la ley y acción de gracias a Dios Padre, al Hijo y al Espíritu Santo; y que esta bendición permanezca sobre este hogar y sobre todos los que en él viven. Por Cristo nuestro Señor. Amén."
+},
+"cpl-0325": {
+"src": "M",
+"title": "Oración de bendición para el hogar",
+"text": "Escúchanos, Señor santo, Padre todopoderoso, Dios eterno, y dígnate enviar desde el cielo a tu santo ángel, que guarde, sostenga, proteja, visite y defienda a todos los que habitan en esta casa. Por Cristo nuestro Señor. Amén."
+},
+"cpl-0424": {
+"src": "M",
+"title": "Oración a la Sagrada Familia por una familia adoptiva",
+"text": "Señor Jesucristo, que, sometido a María y a José, consagraste la vida de familia con virtudes inefables, concédenos que, con la ayuda de ambos, aprendamos del ejemplo de tu Sagrada Familia y lleguemos a compartir su eterna compañía. Que vives y reinas con Dios Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos. Amén."
+},
+"cpl-0553": {
+"src": "M",
+"title": "Oración por los misioneros (Misal Romano)",
+"text": "Oh Dios, que quieres que todos los hombres se salven y lleguen al conocimiento de la verdad, envía, te rogamos, obreros a tu mies y concédeles anunciar tu palabra con toda confianza, para que tu palabra corra y sea glorificada, y todas las naciones te conozcan a ti, único Dios verdadero, y a tu enviado, Jesucristo, tu Hijo, nuestro Señor. Que vive y reina contigo en la unidad del Espíritu Santo y es Dios por los siglos de los siglos. Amén."
+},
+"cpl-0642": {
+"src": "M",
+"title": "Oración en la aflicción y la opresión (Misal Romano)",
+"text": "No desprecies, Dios todopoderoso, a tu pueblo que clama en su aflicción; antes bien, por la gloria de tu nombre, aplácate y socorre a los atribulados. Por Cristo nuestro Señor. Amén."
+},
+"cpl-0259": {
+"src": "M",
+"title": "Oración a la Divina Misericordia",
+"text": "Padre Eterno, te ofrezco el Cuerpo y la Sangre, el Alma y la Divinidad de tu amadísimo Hijo, nuestro Señor Jesucristo, como propiciación por nuestros pecados y los del mundo entero. Por su dolorosa Pasión, ten misericordia de nosotros y del mundo entero. Amén."
+},
+"cpl-0258": {
+"src": "M",
+"title": "Aspiración tradicional a la Divina Misericordia",
+"text": "Jesús, en ti confío. Por su dolorosa\nPasión, ten misericordia de nosotros y del mundo entero.\nAmén."
+},
+"cpl-0566": {
+"src": "M",
+"title": "Benedictus (Cántico de Zacarías)",
+"text": "Bendito sea el Señor, Dios de Israel; porque ha visitado y redimido a su pueblo… Por las entrañas de misericordia de nuestro Dios nos visitará el Sol que nace de lo alto, para iluminar a los que habitan en tinieblas y en sombra de muerte, y para guiar nuestros pasos por el camino de la paz."
+},
+"cpl-0576": {
+"src": "M",
+"title": "Intención antes de dormir (enseñada a santa Gertrudis)",
+"text": "Señor Jesús, acepto este sueño en el amor con que tú lo santificaste cuando te dignaste dormir en tu sacratísima Humanidad, para gloria de Dios Padre y para la salvación de todo el género humano; suplicándote que, en unión con tu Amor divino, sirva al aumento de la gracia y de la gloria de todos tus elegidos… Amén."
+},
+"cpl-0599": {
+"src": "M",
+"title": "Oración basada en Josué 1:9",
+"text": "Ten ánimo y sé fuerte. No temas ni te acobardes: porque el Señor tu Dios está contigo en todo lugar adonde vayas. Señor, afianza mi corazón ante este momento importante."
+},
+"cpl-0101": {
+"src": "M",
+"title": "Oración de Filipenses 4:6–7",
+"text": "No os inquietéis por nada; antes bien, en toda ocasión, con oración y súplica, con acción de gracias, presentad a Dios vuestras peticiones. Y la paz de Dios, que sobrepuja todo entendimiento, guarde vuestros corazones y vuestros pensamientos en Cristo Jesús. (Filipenses 4:6–7, según la Vulgata)"
+},
+"cpl-0573": {
+"src": "M",
+"title": "Oración basada en el Salmo 121(120):5–6",
+"text": "El Señor es tu guardián, el Señor es tu amparo a tu mano derecha.\nEl sol no te quemará de día, ni la luna de noche.\nSeñor, sé mi refugio en el calor de este día."
+},
+"cpl-0399": {
+"src": "M",
+"title": "Oración por la paz basada en el Salmo 4",
+"text": "Sellada está sobre nosotros, Señor, la luz de tu rostro: has puesto alegría en mi corazón. En paz me dormiré y descansaré: porque tú solo, Señor, me has afianzado en la esperanza. Concédeme la paz que el mundo no puede dar."
+},
+"cpl-0602": {
+"src": "M",
+"title": "Jubilate Deo (Salmo 100)",
+"text": "Aclamad con júbilo a Dios, toda la tierra: servid al Señor con alegría. Entrad en su presencia con gran regocijo. Sabed que el Señor es Dios: él nos hizo, y no nosotros mismos. Somos su pueblo y ovejas de su rebaño. Entrad por sus puertas con alabanza, en sus atrios con himnos: y dadle gloria. Alabad su nombre: porque el Señor es suave, su misericordia es eterna, y su verdad de generación en generación. Amén."
+},
+"cpl-0223": {
+"src": "M",
+"title": "Oración basada en el Cántico de Zacarías",
+"text": "(Lucas 1:78–79)\nPor las entrañas de misericordia de nuestro Dios, con las que nos ha visitado el Sol que nace de lo alto, para iluminar a los que están sentados en tinieblas y en sombra de muerte, para guiar nuestros pasos por el camino de la paz. Señor, guía nuestros pasos en este viaje y llévanos a casa en paz."
+},
+"cpl-0278": {
+"src": "M",
+"title": "Oración por el desprendimiento",
+"text": "Señor Jesús, tú dijiste: «Mirad y guardaos de toda avaricia; porque la vida del hombre no consiste en la abundancia de las cosas que posee.» Líbrame del amor al dinero y del deseo de poseer. Enséñame a buscar primero el Reino de Dios. Amén."
+},
+"cpl-0241": {
+"src": "M",
+"title": "El Miserere (Salmo 51)",
+"text": "Ten piedad de mí, oh Dios, según tu gran misericordia. Y según la multitud de tus piedades borra mi iniquidad. Lávame más y más de mi iniquidad y límpiame de mi pecado. Porque yo reconozco mi iniquidad, y mi pecado está siempre delante de mí. Contra ti solo pequé e hice el mal en tu presencia… Crea en mí, oh Dios, un corazón puro: y renueva en mis entrañas un espíritu recto. No me arrojes de tu presencia; y no retires de mí tu santo espíritu. Devuélveme la alegría de tu salvación y fortaléceme con un espíritu generoso."
+},
+"cpl-0650": {
+"src": "M",
+"title": "Salmo por quienes no tienen hogar (Salmo 146)",
+"text": "El Señor desata a los encadenados: el Señor ilumina a los ciegos. El Señor levanta a los abatidos: el Señor ama a los justos. El Señor guarda a los forasteros, sostendrá al huérfano y a la viuda. (Salmo 145(146):7–9)"
+},
+"cpl-0677": {
+"src": "M",
+"title": "Oración por la creación (Salmo 104)",
+"text": "¡Cuán grandes son tus obras, Señor! Todas las hiciste con sabiduría: la tierra está llena de tus riquezas. Enviarás tu espíritu, y serán creados: y renovarás la faz de la tierra. (Salmo 103(104):24, 30)"
+},
+"cpl-0678": {
+"src": "M",
+"title": "Cántico de la creación (Daniel 3)",
+"text": "Obras todas del Señor, bendecid al Señor: alabadlo y ensalzadlo por todos los siglos. Cielos, bendecid al Señor: alabadlo y ensalzadlo por todos los siglos. Bendiga la tierra al Señor: alábelo y ensálcelo por todos los siglos. Todo lo que germina en la tierra, bendecid al Señor: alabadlo y ensalzadlo por todos los siglos. (Daniel 3:57, 59, 74, 76)"
+},
+"cpl-0646": {
+"src": "M",
+"title": "Memorare a san José, por los migrantes y refugiados",
+"text": "Acuérdate, oh castísimo esposo de María y mi amado protector, san José, que jamás se ha oído decir que alguno haya invocado tu protección y pedido tu auxilio sin haber sido consolado. Animado con esta confianza, vengo a ti y me encomiendo fervorosamente a ti. No desprecies mi súplica, oh padre adoptivo del Redentor, antes bien acógela benignamente. Amén."
+},
+"cpl-0676": {
+"src": "M",
+"title": "El Cántico de las criaturas (san Francisco de Asís)",
+"text": "Altísimo, omnipotente, buen Señor, tuyas son las alabanzas, la gloria y el honor y toda bendición. A ti solo, Altísimo, corresponden… Loado seas, mi Señor, con todas tus criaturas, especialmente el señor hermano Sol… Loado seas, mi Señor, por la hermana Luna y las estrellas… Loado seas, mi Señor, por el hermano Viento y por el aire… Loado seas, mi Señor, por la hermana Agua… Loado seas, mi Señor, por el hermano Fuego… Loado seas, mi Señor, por nuestra hermana la madre Tierra, la cual nos sustenta y gobierna… Loado seas, mi Señor, por aquellos que perdonan por tu amor… Loado seas, mi Señor, por nuestra hermana la Muerte corporal… Alabad y bendecid a mi Señor, y dadle gracias, y servidle con gran humildad."
+},
+"cpl-0366": {
+"src": "M",
+"title": "Alabanza tradicional de la creación (del Cántico de las criaturas)",
+"text": "Loado seas, mi Señor, con todas tus criaturas. Loado seas, mi Señor, por nuestra hermana la madre Tierra. Amén."
+},
+"cpl-0242": {
+"src": "M",
+"title": "Oración por un arrepentimiento sincero",
+"text": "Señor, muéstrame tu misericordia y alegra mi corazón. Soy como el hombre que iba a Jericó, asaltado por ladrones, herido y dejado medio muerto. Oh buen Samaritano, ven en mi ayuda. Soy como la oveja que se extravió. Oh buen Pastor, búscame y llévame a casa según tu voluntad. Haz que habite en tu casa todos los días de mi vida y te alabe por los siglos de los siglos. Amén."
 }
 },
 "fr": {
@@ -1934,8 +2214,8 @@
 },
 "cpl-0363": {
 "src": "M",
-"title": "Oraison jaculatoire traditionnelle pour la miséricorde",
-"text": "Jésus, Fils du Dieu vivant, aie pitié de moi. Par sa douloureuse Passion, sois miséricordieux pour nous et pour le monde entier. Amen."
+"title": "Invocation traditionnelle à la miséricorde",
+"text": "Jésus, Fils du Dieu vivant, aie pitié de moi. Par sa douloureuse Passion, aie pitié de nous et du monde entier. Amen."
 },
 "cpl-0364": {
 "src": "M",
@@ -1945,7 +2225,7 @@
 "cpl-0365": {
 "src": "M",
 "title": "Prière pour la création inspirée du Cantique",
-"text": "Créatures toutes de notre Dieu et Roi, élevez la voix et chantez avec nous : Alléluia ! Loué sois-tu, mon Seigneur, pour sœur notre mère la terre, qui nous soutient et nous gouverne. Amen."
+"text": "Créatures de notre Dieu et Roi, élevez la voix et chantez avec nous : Alléluia ! Loué sois-tu, mon Seigneur, pour notre sœur notre mère la Terre, qui nous soutient et nous gouverne. Amen."
 },
 "cpl-0367": {
 "src": "M",
@@ -2420,7 +2700,7 @@
 "cpl-0596": {
 "src": "M",
 "title": "Paroles de saint Paul",
-"text": "Je traite durement mon corps et je le tiens assujetti…\nJe peux tout en Celui qui me fortifie, le Christ."
+"text": "Je châtie mon corps et je le réduis en servitude…\nJe puis tout en celui qui me fortifie."
 },
 "cpl-0597": {
 "src": "M",
@@ -2481,6 +2761,286 @@
 "src": "M",
 "title": "Bref acte d’action de grâce",
 "text": "Nous te rendons grâce, Seigneur, pour les années de ton amour fidèle.\nGarde-nous dans ce même amour jusqu’à ce que nous te voyions face à face. Amen."
+},
+"cpl-0181": {
+"src": "M",
+"title": "Prière traditionnelle pour les mourants",
+"text": "Pars de ce monde, âme chrétienne, au nom de Dieu le Père tout-puissant, qui t’a créée ; au nom de Jésus-Christ, le Fils du Dieu vivant, qui a souffert pour toi ; au nom de l’Esprit Saint, qui a été répandu en toi. Que ta demeure soit aujourd’hui dans la paix et ton séjour dans la sainte Sion, avec la sainte Mère de Dieu, la Vierge Marie, avec saint Joseph et avec tous les anges et les saints de Dieu. Par le Christ notre Seigneur. Amen."
+},
+"cpl-0135": {
+"src": "M",
+"title": "Brève invocation des Complies pour le sommeil",
+"text": "En tes mains, Seigneur, je remets mon esprit.\nTu nous as rachetés, Seigneur, Dieu de vérité.\nGarde-nous, Seigneur, comme la prunelle de ton œil ; protège-nous à l’ombre de tes ailes. Sauve-nous, Seigneur, quand nous veillons, et garde-nous quand nous dormons, afin que nous veillions avec le Christ et reposions en paix. Amen."
+},
+"cpl-0297": {
+"src": "M",
+"title": "Invocation traditionnelle du soir (des Complies)",
+"text": "En tes mains, Seigneur, je remets mon esprit. Tu nous as rachetés, Seigneur, Dieu de vérité. Sauve-nous, Seigneur, quand nous veillons, et garde-nous quand nous dormons, afin que nous veillions avec le Christ et reposions en paix. Amen."
+},
+"cpl-0574": {
+"src": "M",
+"title": "Antienne des Complies",
+"text": "Sauve-nous, Seigneur, quand nous veillons, et garde-nous quand nous dormons, afin que nous veillions avec le Christ et reposions en paix."
+},
+"cpl-0565": {
+"src": "M",
+"title": "Ouverture des Laudes (Liturgie des Heures)",
+"text": "Dieu, viens à mon aide.\nSeigneur, hâte-toi de me secourir.\nGloire au Père, et au Fils, et au Saint-Esprit, comme il était au commencement, maintenant et toujours, et dans les siècles des siècles. Amen. Alléluia."
+},
+"cpl-0568": {
+"src": "M",
+"title": "Ouverture des Vêpres (Liturgie des Heures)",
+"text": "Dieu, viens à mon aide.\nSeigneur, hâte-toi de me secourir.\nGloire au Père, et au Fils, et au Saint-\nEsprit…"
+},
+"cpl-0572": {
+"src": "M",
+"title": "Ouverture de l’Office du milieu du jour (Liturgie des Heures)",
+"text": "Dieu, viens à mon aide.\nSeigneur, hâte-toi de me secourir…"
+},
+"cpl-0688": {
+"src": "M",
+"title": "Collecte du premier dimanche de l’Avent (Missel romain)",
+"text": "Accorde, nous t’en prions, Dieu tout-puissant, à tes fidèles cette volonté : qu’en allant avec des œuvres justes à la rencontre de ton Christ qui vient, ils soient rassemblés à sa droite et jugés dignes de posséder le royaume des cieux. Par notre Seigneur Jésus-Christ, ton Fils, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles. Amen."
+},
+"cpl-0691": {
+"src": "M",
+"title": "Collecte de la Nativité du Seigneur (messe de la nuit)",
+"text": "Ô Dieu, qui as fait resplendir cette nuit très sainte de la clarté de la vraie Lumière, accorde-nous, nous t’en prions, à nous qui avons connu sur la terre les mystères de sa lumière, de goûter aussi ses joies dans le ciel. Lui qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles. Amen."
+},
+"cpl-0605": {
+"src": "M",
+"title": "Collecte de sainte Marie, Mère de Dieu",
+"text": "Ô Dieu, qui par la virginité féconde de la bienheureuse Marie as donné au genre humain les biens du salut éternel, accorde-nous, nous t’en prions, de ressentir l’aide de son intercession, elle par qui nous avons été jugés dignes de recevoir l’Auteur de la vie, notre Seigneur Jésus-Christ, ton Fils. Lui qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles. Amen."
+},
+"cpl-0697": {
+"src": "M",
+"title": "Collecte du mercredi des Cendres (Missel romain)",
+"text": "Accorde-nous, Seigneur, de commencer par de saints jeûnes le service de la milice chrétienne, afin qu’en allant combattre les esprits du mal, nous soyons armés du secours de la tempérance. Par notre Seigneur Jésus-Christ, ton Fils, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles. Amen."
+},
+"cpl-0703": {
+"src": "M",
+"title": "Collecte du dimanche des Rameaux (Missel romain)",
+"text": "Dieu éternel et tout-puissant, qui, pour donner au genre humain un exemple d’humilité à imiter, as voulu que notre Sauveur prenne chair et subisse la croix, accorde-nous dans ta bonté de retenir la leçon de sa patience et d’être jugés dignes d’avoir part à sa résurrection. Par notre Seigneur Jésus-Christ, ton Fils, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles. Amen."
+},
+"cpl-0706": {
+"src": "M",
+"title": "Collecte du Jeudi saint (messe en mémoire de la Cène du Seigneur)",
+"text": "Ô Dieu, alors que nous célébrons la très sainte Cène où ton Fils unique, au moment de se livrer à la mort, a confié à l’Église un sacrifice nouveau pour tous les siècles et le banquet de son amour, accorde-nous, nous t’en prions, de puiser en un si grand mystère la plénitude de la charité et de la vie. Par le Christ notre Seigneur. Amen."
+},
+"cpl-0709": {
+"src": "M",
+"title": "Prière avant la communion, pour le Vendredi saint",
+"text": "Seigneur Jésus-Christ, Fils du Dieu vivant, qui, selon la volonté du Père et avec la coopération de l’Esprit Saint, as donné par ta mort la vie au monde : délivre-moi par ton Corps et ton Sang très saints de tous mes péchés et de tout mal ; fais que je demeure toujours fidèle à tes commandements et ne permets pas que je sois jamais séparé de toi. Amen."
+},
+"cpl-0712": {
+"src": "M",
+"title": "Prière pour le Samedi saint",
+"text": "Dieu éternel et tout-puissant, dont le Fils unique est descendu dans les profondeurs de la terre et en est remonté dans la gloire, accorde dans ta bonté à tes fidèles, ensevelis avec lui par le baptême, de progresser par sa résurrection vers la vie éternelle. Lui qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles. Amen."
+},
+"cpl-0715": {
+"src": "M",
+"title": "Collecte du dimanche de Pâques (Missel romain)",
+"text": "Ô Dieu, qui en ce jour, par ton Fils unique, as vaincu la mort et nous as ouvert l’accès à l’éternité, accorde-nous, nous t’en prions, à nous qui célébrons la solennité de la résurrection du Seigneur, d’être renouvelés par ton Esprit et de ressusciter dans la lumière de la vie. Par le Christ notre Seigneur. Amen."
+},
+"cpl-0718": {
+"src": "M",
+"title": "Collecte du dimanche de Pentecôte (Missel romain)",
+"text": "Ô Dieu, qui par le mystère de la fête de ce jour sanctifies ton Église entière en tout peuple et toute nation, répands les dons de l’Esprit Saint sur toute l’étendue du monde, et ce que ta bonté divine a accompli aux premiers temps de la prédication de l’Évangile, répands-le maintenant encore dans les cœurs des croyants. Par le Christ notre Seigneur. Amen."
+},
+"cpl-0721": {
+"src": "M",
+"title": "Collecte du Temps ordinaire (exemple tiré du Missel romain)",
+"text": "Ô Dieu, qui affirmes demeurer dans les cœurs droits et sincères, accorde-nous de devenir par ta grâce tels que tu daignes faire en nous ta demeure. Par le Christ notre Seigneur. Amen."
+},
+"cpl-0724": {
+"src": "M",
+"title": "Collecte de la Toussaint (Missel romain)",
+"text": "Dieu éternel et tout-puissant, qui nous accordes d’honorer en une seule fête les mérites de tous tes saints, accorde-nous, nous t’en prions, par de si nombreux intercesseurs, l’abondance de ta miséricorde que nous désirons. Par le Christ notre Seigneur. Amen."
+},
+"cpl-0728": {
+"src": "M",
+"title": "Collecte de la Commémoration des fidèles défunts (Missel romain)",
+"text": "Écoute avec bonté nos prières, Seigneur, nous t’en prions, afin que, à mesure que grandit notre foi en ton Fils ressuscité d’entre les morts, notre espérance attende plus fermement la résurrection de tes serviteurs. Par le Christ notre Seigneur. Amen."
+},
+"cpl-0543": {
+"src": "M",
+"title": "Collecte pour un évêque défunt (Missel romain)",
+"text": "Ô Dieu, qui parmi les prêtres apostoliques as élevé ton serviteur N. à la dignité d’évêque, accorde-lui, nous t’en prions, d’être aussi associé pour toujours à leur compagnie. Par notre Seigneur Jésus-Christ, ton Fils, qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles. Amen."
+},
+"cpl-0516": {
+"src": "M",
+"title": "Prière avant la messe (traditionnelle)",
+"text": "Ô Dieu, qui sous un admirable Sacrement nous as laissé le mémorial de ta Passion, accorde-nous, nous t’en prions, de vénérer les mystères sacrés de ton Corps et de ton Sang de telle sorte que nous ressentions sans cesse en nous le fruit de ta rédemption. Toi qui vis et règnes avec Dieu le Père dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles. Amen."
+},
+"cpl-0527": {
+"src": "M",
+"title": "Acte d’humilité",
+"text": "Seigneur, je ne suis pas digne que tu entres sous mon toit ; mais dis seulement une parole et mon âme sera guérie."
+},
+"cpl-0173": {
+"src": "M",
+"title": "Acte de guérison spirituelle",
+"text": "Seigneur, je ne suis pas digne que tu entres sous mon toit ; mais dis seulement une parole et mon âme sera guérie. Guéris-moi de toute blessure spirituelle : l’orgueil, le refus de pardonner, le désespoir et l’attachement au péché. Rends-moi la liberté des enfants de Dieu. Amen."
+},
+"cpl-0693": {
+"src": "M",
+"title": "Brève prière de Noël",
+"text": "Gloire à Dieu au plus haut des cieux, et paix sur la terre aux hommes de bonne volonté. Amen."
+},
+"cpl-0692": {
+"src": "M",
+"title": "Prière de saint Léon le Grand sur la Nativité",
+"text": "Reconnais, ô chrétien, ta dignité et, devenu participant de la nature divine, ne retourne pas par une conduite indigne à ton ancienne bassesse. Souviens-toi de quelle Tête et de quel Corps tu es membre. Rappelle-toi que, arraché au pouvoir des ténèbres, tu as été transféré dans la lumière et le royaume de Dieu. Amen."
+},
+"cpl-0627": {
+"src": "M",
+"title": "Subvenite : Venez à son aide, saints de Dieu (répons des funérailles)",
+"text": "Venez à son aide, saints de Dieu ;\naccourez à sa rencontre, anges du Seigneur,\naccueillez son âme et présentez-la devant le\nTrès-Haut.\nQue le Christ, dont tu as reçu l’appel, t’accueille, et que les anges te conduisent dans le sein d’Abraham."
+},
+"cpl-0362": {
+"src": "M",
+"title": "Prière pour la miséricorde de Dieu",
+"text": "Ô Dieu, à qui il appartient toujours d’avoir pitié et de pardonner, reçois notre prière, afin que nous et tous tes serviteurs, liés par la chaîne des péchés, soyons délivrés avec miséricorde par la compassion de ta bonté. Par le Christ notre Seigneur. Amen."
+},
+"cpl-0376": {
+"src": "M",
+"title": "Conseil de saint Jean de la Croix dans l’obscurité",
+"text": "Vis dans la foi et l’espérance, même si c’est dans l’obscurité, car dans ces ténèbres Dieu protège l’âme. Remets ton souci entre les mains de Dieu, car il te tient et ne t’oubliera pas. Ne pense pas qu’il te laisse seul, car ce serait lui faire injure."
+},
+"cpl-0604": {
+"src": "M",
+"title": "Prière d’action de grâce au Nouvel An (Missel romain)",
+"text": "Ô Dieu, dont les miséricordes sont sans nombre et dont la bonté est un trésor infini, nous rendons grâce à ta très bienveillante majesté pour les dons accordés, implorant toujours ta clémence, afin que, comme tu exauces ceux qui te prient, tu ne les abandonnes pas mais les prépares aux récompenses à venir. Par le Christ notre Seigneur. Amen."
+},
+"cpl-0139": {
+"src": "M",
+"title": "Prière pour la guérison physique",
+"text": "Regarde, Seigneur, ton serviteur N., qui souffre dans la maladie de son corps, et ranime l’âme que tu as créée, afin que, rendu meilleur par l’épreuve, il se sente bientôt sauvé par ta guérison. Par le Christ notre Seigneur. Amen."
+},
+"cpl-0175": {
+"src": "M",
+"title": "Prière pour une personne souffrant d’une addiction",
+"text": "Ô Dieu, protection singulière de la faiblesse humaine, montre la puissance de ton secours envers ton serviteur N., afin que, aidé par ta miséricorde, il soit rendu sain et sauf à ta sainte Église. Par le Christ notre Seigneur. Amen."
+},
+"cpl-0214": {
+"src": "M",
+"title": "Bénédiction d’une maison (Rituel romain)",
+"text": "Bénis, Seigneur Dieu tout-puissant, cette maison, afin qu’il y ait en elle la santé, la pureté, la force de la victoire, l’humilité, la bonté et la douceur, l’accomplissement de la loi et l’action de grâce à Dieu le Père, au Fils et au Saint-Esprit ; et que cette bénédiction demeure sur cette maison et sur tous ceux qui y habitent. Par le Christ notre Seigneur. Amen."
+},
+"cpl-0325": {
+"src": "M",
+"title": "Prière de bénédiction pour la maison",
+"text": "Exauce-nous, Seigneur saint, Père tout-puissant, Dieu éternel, et daigne envoyer du ciel ton saint ange pour garder, soutenir, protéger, visiter et défendre tous ceux qui habitent en cette maison. Par le Christ notre Seigneur. Amen."
+},
+"cpl-0424": {
+"src": "M",
+"title": "Prière à la Sainte Famille pour une famille adoptive",
+"text": "Seigneur Jésus-Christ, qui, soumis à Marie et à Joseph, as consacré la vie de famille par d’ineffables vertus, accorde-nous, avec l’aide de l’un et de l’autre, d’être instruits par l’exemple de ta Sainte Famille et de parvenir à sa communion éternelle. Toi qui vis et règnes avec Dieu le Père dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles. Amen."
+},
+"cpl-0553": {
+"src": "M",
+"title": "Prière pour les missionnaires (Missel romain)",
+"text": "Ô Dieu, qui veux que tous les hommes soient sauvés et parviennent à la connaissance de la vérité, envoie, nous t’en prions, des ouvriers à ta moisson et donne-leur d’annoncer ta parole en toute assurance, afin que ta parole se répande et soit glorifiée, et que toutes les nations te connaissent, toi le seul vrai Dieu, et celui que tu as envoyé, Jésus-Christ, ton Fils, notre Seigneur. Lui qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles. Amen."
+},
+"cpl-0642": {
+"src": "M",
+"title": "Prière dans l’affliction et l’oppression (Missel romain)",
+"text": "Ne méprise pas, Dieu tout-puissant, ton peuple qui crie dans son affliction, mais, pour la gloire de ton nom, laisse-toi apaiser et viens au secours de ceux qui sont dans la détresse. Par le Christ notre Seigneur. Amen."
+},
+"cpl-0259": {
+"src": "M",
+"title": "Prière à la Divine Miséricorde",
+"text": "Père éternel, je t’offre le Corps et le Sang, l’Âme et la Divinité de ton Fils bien-aimé, notre Seigneur Jésus-Christ, en réparation de nos péchés et de ceux du monde entier. Par sa douloureuse Passion, aie pitié de nous et du monde entier. Amen."
+},
+"cpl-0258": {
+"src": "M",
+"title": "Invocation traditionnelle à la Divine Miséricorde",
+"text": "Jésus, j’ai confiance en toi. Par sa douloureuse\nPassion, aie pitié de nous et du monde entier.\nAmen."
+},
+"cpl-0566": {
+"src": "M",
+"title": "Benedictus (Cantique de Zacharie)",
+"text": "Béni soit le Seigneur, le Dieu d’Israël ; il a visité son peuple et l’a racheté… Par les entrailles de miséricorde de notre Dieu, l’Orient d’en haut viendra nous visiter, pour éclairer ceux qui habitent dans les ténèbres et l’ombre de la mort, et pour guider nos pas dans le chemin de la paix."
+},
+"cpl-0576": {
+"src": "M",
+"title": "Intention avant le sommeil (enseignée à sainte Gertrude)",
+"text": "Seigneur Jésus, j’accepte ce sommeil dans l’amour avec lequel tu l’as sanctifié lorsque tu as daigné dormir dans ta très sainte Humanité, pour la gloire de Dieu le Père et pour le salut de tout le genre humain ; te suppliant que, en union avec ton Amour divin, il serve à l’accroissement de la grâce et de la gloire de tous tes élus… Amen."
+},
+"cpl-0599": {
+"src": "M",
+"title": "Prière d’après Josué 1:9",
+"text": "Prends courage et sois fort. Ne crains pas et ne t’effraie pas : car le Seigneur ton Dieu est avec toi partout où tu iras. Seigneur, affermis mon cœur devant ce moment important."
+},
+"cpl-0101": {
+"src": "M",
+"title": "Prière de Philippiens 4:6–7",
+"text": "Ne vous inquiétez de rien ; mais en toute chose, par la prière et la supplication, avec action de grâce, faites connaître à Dieu vos demandes. Et que la paix de Dieu, qui surpasse toute intelligence, garde vos cœurs et vos pensées dans le Christ Jésus. (Philippiens 4:6–7, d’après la Vulgate)"
+},
+"cpl-0573": {
+"src": "M",
+"title": "Prière d’après le Psaume 121(120):5–6",
+"text": "Le Seigneur est ton gardien, le Seigneur est ta protection à ta main droite.\nLe soleil ne te brûlera pas le jour, ni la lune la nuit.\nSeigneur, sois mon abri dans la chaleur de ce jour."
+},
+"cpl-0399": {
+"src": "M",
+"title": "Prière pour la paix d’après le Psaume 4",
+"text": "La lumière de ta face, Seigneur, est gravée sur nous : tu as mis la joie dans mon cœur. En paix je m’endormirai et je reposerai : car toi seul, Seigneur, tu m’as affermi dans l’espérance. Donne-moi la paix que le monde ne peut donner."
+},
+"cpl-0602": {
+"src": "M",
+"title": "Jubilate Deo (Psaume 100)",
+"text": "Acclamez Dieu avec joie, toute la terre : servez le Seigneur dans l’allégresse. Entrez en sa présence avec une très grande joie. Sachez que le Seigneur est Dieu : c’est lui qui nous a faits, et non pas nous-mêmes. Nous sommes son peuple et les brebis de son pâturage. Entrez par ses portes avec louange, dans ses parvis avec des hymnes : et rendez-lui gloire. Louez son nom : car le Seigneur est doux, sa miséricorde est éternelle, et sa vérité de génération en génération. Amen."
+},
+"cpl-0223": {
+"src": "M",
+"title": "Prière d’après le Cantique de Zacharie",
+"text": "(Luc 1:78–79)\nPar les entrailles de miséricorde de notre Dieu, par lesquelles nous a visités l’Orient d’en haut, pour éclairer ceux qui sont assis dans les ténèbres et l’ombre de la mort, pour diriger nos pas dans le chemin de la paix. Seigneur, guide nos pas dans ce voyage et ramène-nous chez nous dans la paix."
+},
+"cpl-0278": {
+"src": "M",
+"title": "Prière pour le détachement",
+"text": "Seigneur Jésus, tu as dit : « Gardez-vous avec soin de toute avarice ; car la vie de l’homme ne consiste pas dans l’abondance des biens qu’il possède. » Délivre-moi de l’amour de l’argent et du désir de posséder. Apprends-moi à chercher d’abord le Royaume de Dieu. Amen."
+},
+"cpl-0241": {
+"src": "M",
+"title": "Le Miserere (Psaume 51)",
+"text": "Aie pitié de moi, ô Dieu, selon ta grande miséricorde. Et selon la multitude de tes bontés efface mon iniquité. Lave-moi encore de mon iniquité et purifie-moi de mon péché. Car je connais mon iniquité, et mon péché est toujours devant moi. Contre toi seul j’ai péché et j’ai fait le mal devant toi… Crée en moi, ô Dieu, un cœur pur : et renouvelle au fond de moi un esprit droit. Ne me rejette pas loin de ta face ; et ne me retire pas ton esprit saint. Rends-moi la joie de ton salut et affermis-moi par un esprit généreux."
+},
+"cpl-0650": {
+"src": "M",
+"title": "Psaume pour ceux qui sont sans abri (Psaume 146)",
+"text": "Le Seigneur délie ceux qui sont enchaînés : le Seigneur éclaire les aveugles. Le Seigneur relève ceux qui sont abattus : le Seigneur aime les justes. Le Seigneur garde les étrangers, il soutiendra l’orphelin et la veuve. (Psaume 145(146):7–9)"
+},
+"cpl-0677": {
+"src": "M",
+"title": "Prière pour la création (Psaume 104)",
+"text": "Que tes œuvres sont grandes, Seigneur ! Tu as fait toutes choses avec sagesse : la terre est remplie de tes richesses. Tu enverras ton esprit, et ils seront créés : et tu renouvelleras la face de la terre. (Psaume 103(104):24, 30)"
+},
+"cpl-0678": {
+"src": "M",
+"title": "Cantique de la création (Daniel 3)",
+"text": "Toutes les œuvres du Seigneur, bénissez le Seigneur : louez-le et exaltez-le à jamais. Cieux, bénissez le Seigneur : louez-le et exaltez-le à jamais. Que la terre bénisse le Seigneur : qu’elle le loue et l’exalte à jamais. Vous tous qui germez sur la terre, bénissez le Seigneur : louez-le et exaltez-le à jamais. (Daniel 3:57, 59, 74, 76)"
+},
+"cpl-0646": {
+"src": "M",
+"title": "Souvenez-vous à saint Joseph, pour les migrants et les réfugiés",
+"text": "Souviens-toi, ô très chaste époux de Marie et mon bien-aimé protecteur, saint Joseph, qu’on n’a jamais entendu dire que quelqu’un ait invoqué ta protection et demandé ton secours sans avoir été consolé. Animé de cette confiance, je viens à toi et je me recommande à toi avec ferveur. Ne méprise pas ma prière, ô père nourricier du Rédempteur, mais accueille-la avec bonté. Amen."
+},
+"cpl-0676": {
+"src": "M",
+"title": "Le Cantique des créatures (saint François d’Assise)",
+"text": "Très-Haut, tout-puissant et bon Seigneur, à toi les louanges, la gloire, l’honneur et toute bénédiction. À toi seul, Très-Haut, ils conviennent… Loué sois-tu, mon Seigneur, avec toutes tes créatures, spécialement messire frère Soleil… Loué sois-tu, mon Seigneur, pour sœur Lune et les étoiles… Loué sois-tu, mon Seigneur, pour frère Vent et pour l’air… Loué sois-tu, mon Seigneur, pour sœur Eau… Loué sois-tu, mon Seigneur, pour frère Feu… Loué sois-tu, mon Seigneur, pour notre sœur notre mère la Terre, qui nous soutient et nous gouverne… Loué sois-tu, mon Seigneur, pour ceux qui pardonnent par amour pour toi… Loué sois-tu, mon Seigneur, pour notre sœur la Mort corporelle… Louez et bénissez mon Seigneur, rendez-lui grâce et servez-le avec grande humilité."
+},
+"cpl-0366": {
+"src": "M",
+"title": "Louange traditionnelle de la création (du Cantique des créatures)",
+"text": "Loué sois-tu, mon Seigneur, avec toutes tes créatures. Loué sois-tu, mon Seigneur, pour notre sœur notre mère la Terre. Amen."
+},
+"cpl-0242": {
+"src": "M",
+"title": "Prière pour un repentir sincère",
+"text": "Seigneur, montre-moi ta miséricorde et réjouis mon cœur. Je suis comme l’homme qui allait à Jéricho, assailli par des brigands, blessé et laissé pour mort. Ô bon Samaritain, viens à mon secours. Je suis comme la brebis qui s’est égarée. Ô bon Pasteur, cherche-moi et ramène-moi à la maison selon ta volonté. Fais que j’habite dans ta maison tous les jours de ma vie et que je te loue pour les siècles des siècles. Amen."
 }
 },
 "pt": {
@@ -3187,7 +3747,7 @@
 "cpl-0365": {
 "src": "M",
 "title": "Oração pela criação inspirada no Cântico",
-"text": "Criaturas todas do nosso Deus e Rei, erguei a vossa voz e cantai connosco: Aleluia! Louvado sejas, meu Senhor, pela irmã nossa mãe terra, que nos sustenta e governa. Amém."
+"text": "Criaturas todas do nosso Deus e Rei, erguei a voz e cantai connosco: Aleluia! Louvado sejais, meu Senhor, pela nossa irmã a mãe Terra, que nos sustenta e governa. Amém."
 },
 "cpl-0367": {
 "src": "M",
@@ -3662,7 +4222,7 @@
 "cpl-0596": {
 "src": "M",
 "title": "Palavras de São Paulo",
-"text": "Castigo o meu corpo e reduzo-o à servidão…\nTudo posso em Cristo que me fortalece."
+"text": "Castigo o meu corpo e reduzo-o à servidão…\nTudo posso naquele que me conforta."
 },
 "cpl-0597": {
 "src": "M",
@@ -3723,6 +4283,286 @@
 "src": "M",
 "title": "Breve ato de ação de graças",
 "text": "Damos-Te graças, Senhor, pelos anos do Teu amor fiel.\nConserva-nos nesse mesmo amor até que Te vejamos face a face. Amém."
+},
+"cpl-0181": {
+"src": "M",
+"title": "Oração tradicional pelos moribundos",
+"text": "Parte deste mundo, alma cristã, em nome de Deus Pai todo-poderoso, que te criou; em nome de Jesus Cristo, Filho de Deus vivo, que padeceu por ti; em nome do Espírito Santo, que foi derramado sobre ti. Que hoje o teu lugar seja na paz e a tua morada na santa Sião, com a santa Mãe de Deus, a Virgem Maria, com São José e com todos os anjos e santos de Deus. Por Cristo, Nosso Senhor. Amém."
+},
+"cpl-0135": {
+"src": "M",
+"title": "Breve invocação de Completas para o sono",
+"text": "Em vossas mãos, Senhor, entrego o meu espírito.\nVós nos remistes, Senhor, Deus da verdade.\nGuardai-nos, Senhor, como a menina dos vossos olhos; protegei-nos à sombra das vossas asas. Salvai-nos, Senhor, enquanto velamos, e guardai-nos enquanto dormimos, para que vigiemos com Cristo e descansemos em paz. Amém."
+},
+"cpl-0297": {
+"src": "M",
+"title": "Jaculatória tradicional da noite (de Completas)",
+"text": "Em vossas mãos, Senhor, entrego o meu espírito. Vós nos remistes, Senhor, Deus da verdade. Salvai-nos, Senhor, enquanto velamos, e guardai-nos enquanto dormimos, para que vigiemos com Cristo e descansemos em paz. Amém."
+},
+"cpl-0574": {
+"src": "M",
+"title": "Antífona de Completas",
+"text": "Salvai-nos, Senhor, enquanto velamos, e guardai-nos enquanto dormimos, para que vigiemos com Cristo e descansemos em paz."
+},
+"cpl-0565": {
+"src": "M",
+"title": "Abertura de Laudes (Liturgia das Horas)",
+"text": "Deus, vinde em meu auxílio.\nSenhor, apressai-Vos a socorrer-me.\nGlória ao Pai, ao Filho e ao Espírito Santo, como era no princípio, agora e sempre, e por todos os séculos dos séculos. Amém. Aleluia."
+},
+"cpl-0568": {
+"src": "M",
+"title": "Abertura de Vésperas (Liturgia das Horas)",
+"text": "Deus, vinde em meu auxílio.\nSenhor, apressai-Vos a socorrer-me.\nGlória ao Pai, ao Filho e ao Espírito\nSanto…"
+},
+"cpl-0572": {
+"src": "M",
+"title": "Abertura da Hora intermédia (Liturgia das Horas)",
+"text": "Deus, vinde em meu auxílio.\nSenhor, apressai-Vos a socorrer-me…"
+},
+"cpl-0688": {
+"src": "M",
+"title": "Coleta do primeiro domingo do Advento (Missal Romano)",
+"text": "Concedei, Vos pedimos, Deus todo-poderoso, aos vossos fiéis esta vontade: que, indo com obras justas ao encontro do vosso Cristo que vem, sejam reunidos à sua direita e mereçam possuir o reino dos céus. Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. Amém."
+},
+"cpl-0691": {
+"src": "M",
+"title": "Coleta da Natividade do Senhor (Missa da noite)",
+"text": "Ó Deus, que fizestes resplandecer esta noite santíssima com a claridade da verdadeira Luz, concedei-nos, Vos pedimos, que, tendo conhecido na terra os mistérios da sua luz, gozemos também no céu das suas alegrias. Que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. Amém."
+},
+"cpl-0605": {
+"src": "M",
+"title": "Coleta de Santa Maria, Mãe de Deus",
+"text": "Ó Deus, que pela virgindade fecunda da bem-aventurada Maria destes ao género humano os prémios da salvação eterna, concedei-nos, Vos pedimos, sentir a ajuda da sua intercessão, pois por ela merecemos receber o Autor da vida, Nosso Senhor Jesus Cristo, vosso Filho. Que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. Amém."
+},
+"cpl-0697": {
+"src": "M",
+"title": "Coleta de Quarta-feira de Cinzas (Missal Romano)",
+"text": "Concedei-nos, Senhor, começar com santos jejuns o serviço da milícia cristã, para que, ao combater os espíritos do mal, sejamos fortalecidos com a ajuda da temperança. Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. Amém."
+},
+"cpl-0703": {
+"src": "M",
+"title": "Coleta do Domingo de Ramos (Missal Romano)",
+"text": "Deus eterno e todo-poderoso, que, para dar ao género humano um exemplo de humildade a imitar, quisestes que o nosso Salvador Se encarnasse e sofresse a cruz, concedei-nos, propício, aprender a lição da sua paciência e merecer participar na sua ressurreição. Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. Amém."
+},
+"cpl-0706": {
+"src": "M",
+"title": "Coleta de Quinta-feira Santa (Missa da Ceia do Senhor)",
+"text": "Ó Deus, ao celebrarmos a santíssima Ceia em que o vosso Filho unigénito, quando ia entregar-Se à morte, confiou à Igreja um sacrifício novo para sempre e o banquete do seu amor, concedei-nos, Vos pedimos, tirar de tão grande mistério a plenitude da caridade e da vida. Por Cristo, Nosso Senhor. Amém."
+},
+"cpl-0709": {
+"src": "M",
+"title": "Oração antes da Comunhão, para Sexta-feira Santa",
+"text": "Senhor Jesus Cristo, Filho de Deus vivo, que, por vontade do Pai e com a cooperação do Espírito Santo, destes pela vossa morte a vida ao mundo: livrai-me por este vosso santíssimo Corpo e Sangue de todos os meus pecados e de todo o mal; fazei que eu me prenda sempre aos vossos mandamentos e não permitais que jamais me separe de Vós. Amém."
+},
+"cpl-0712": {
+"src": "M",
+"title": "Oração para Sábado Santo",
+"text": "Deus eterno e todo-poderoso, cujo Filho unigénito desceu às profundezas da terra e de lá subiu glorioso, concedei, propício, que os vossos fiéis, sepultados com Ele pelo batismo, avancem pela sua ressurreição para a vida eterna. Que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. Amém."
+},
+"cpl-0715": {
+"src": "M",
+"title": "Coleta do Domingo de Páscoa (Missal Romano)",
+"text": "Ó Deus, que neste dia, pelo vosso Filho unigénito, vencestes a morte e nos abristes as portas da eternidade, concedei-nos, Vos pedimos, que, celebrando a solenidade da ressurreição do Senhor, renovados pelo vosso Espírito, ressuscitemos na luz da vida. Por Cristo, Nosso Senhor. Amém."
+},
+"cpl-0718": {
+"src": "M",
+"title": "Coleta do Domingo de Pentecostes (Missal Romano)",
+"text": "Ó Deus, que pelo mistério da festa de hoje santificais toda a vossa Igreja em todos os povos e nações, derramai os dons do Espírito Santo por toda a extensão da terra e, o que a vossa bondade divina realizou nos começos da pregação do Evangelho, derramai-o agora também nos corações dos fiéis. Por Cristo, Nosso Senhor. Amém."
+},
+"cpl-0721": {
+"src": "M",
+"title": "Coleta do Tempo Comum (exemplo do Missal Romano)",
+"text": "Ó Deus, que afirmais habitar nos corações retos e sinceros, concedei-nos tornar-nos pela vossa graça tais que Vos digneis fazer em nós a vossa morada. Por Cristo, Nosso Senhor. Amém."
+},
+"cpl-0724": {
+"src": "M",
+"title": "Coleta de Todos os Santos (Missal Romano)",
+"text": "Deus eterno e todo-poderoso, que nos concedeis venerar numa só festa os méritos de todos os vossos santos, concedei-nos, Vos pedimos, por tão numerosos intercessores, a abundância da vossa misericórdia que desejamos. Por Cristo, Nosso Senhor. Amém."
+},
+"cpl-0728": {
+"src": "M",
+"title": "Coleta dos Fiéis Defuntos (Missal Romano)",
+"text": "Escutai com bondade as nossas preces, Senhor, Vos pedimos, para que, ao crescer a nossa fé no vosso Filho ressuscitado dos mortos, se firme também a nossa esperança na ressurreição dos vossos servos. Por Cristo, Nosso Senhor. Amém."
+},
+"cpl-0543": {
+"src": "M",
+"title": "Coleta por um bispo defunto (Missal Romano)",
+"text": "Ó Deus, que entre os sacerdotes apostólicos elevastes o vosso servo, o bispo N., à dignidade episcopal, concedei-lhe, Vos pedimos, que seja também associado para sempre à sua companhia. Por Nosso Senhor Jesus Cristo, vosso Filho, que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. Amém."
+},
+"cpl-0516": {
+"src": "M",
+"title": "Oração antes da Missa (tradicional)",
+"text": "Ó Deus, que sob um admirável Sacramento nos deixastes o memorial da vossa Paixão, concedei-nos, Vos pedimos, venerar de tal modo os sagrados mistérios do vosso Corpo e Sangue que sintamos sempre em nós o fruto da vossa redenção. Vós que viveis e reinais com Deus Pai na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. Amém."
+},
+"cpl-0527": {
+"src": "M",
+"title": "Ato de humildade",
+"text": "Senhor, eu não sou digno de que entreis em minha morada; mas dizei uma só palavra e a minha alma será salva."
+},
+"cpl-0173": {
+"src": "M",
+"title": "Ato de cura espiritual",
+"text": "Senhor, eu não sou digno de que entreis em minha morada; mas dizei uma só palavra e a minha alma será salva. Curai-me de toda a ferida espiritual: o orgulho, a falta de perdão, o desespero e o apego ao pecado. Restituí-me a liberdade dos filhos de Deus. Amém."
+},
+"cpl-0693": {
+"src": "M",
+"title": "Breve oração de Natal",
+"text": "Glória a Deus nas alturas, e paz na terra aos homens de boa vontade. Amém."
+},
+"cpl-0692": {
+"src": "M",
+"title": "Oração de São Leão Magno sobre a Natividade",
+"text": "Reconhece, ó cristão, a tua dignidade e, feito participante da natureza divina, não voltes por uma conduta indigna à tua antiga baixeza. Lembra-te de que Cabeça e de que Corpo és membro. Recorda que, arrancado ao poder das trevas, foste transferido para a luz e o reino de Deus. Amém."
+},
+"cpl-0627": {
+"src": "M",
+"title": "Subvenite: Vinde em seu auxílio, santos de Deus (responsório fúnebre)",
+"text": "Vinde em seu auxílio, santos de Deus;\nvinde ao seu encontro, anjos do Senhor,\nrecebendo a sua alma e apresentando-a diante do\nAltíssimo.\nQue Cristo, que te chamou, te receba, e que os anjos te conduzam ao seio de Abraão."
+},
+"cpl-0362": {
+"src": "M",
+"title": "Oração pela misericórdia de Deus",
+"text": "Ó Deus, a quem é próprio compadecer-Se sempre e perdoar, acolhei a nossa súplica, para que nós e todos os vossos servos, presos pela cadeia dos pecados, sejamos misericordiosamente libertados pela compaixão da vossa bondade. Por Cristo, Nosso Senhor. Amém."
+},
+"cpl-0376": {
+"src": "M",
+"title": "Conselho de São João da Cruz na escuridão",
+"text": "Vive na fé e na esperança, ainda que seja às escuras, pois nessas trevas Deus ampara a alma. Lança o teu cuidado em Deus, pois Ele te sustém e não te esquecerá. Não penses que Ele te deixa só, pois seria fazer-Lhe agravo."
+},
+"cpl-0604": {
+"src": "M",
+"title": "Oração de ação de graças no Ano Novo (Missal Romano)",
+"text": "Ó Deus, cujas misericórdias não têm número e cuja bondade é um tesouro infinito, damos graças à vossa piedosíssima majestade pelos dons concedidos, implorando sempre a vossa clemência, para que, assim como atendeis os que Vos pedem, não os abandoneis mas os prepareis para os prémios futuros. Por Cristo, Nosso Senhor. Amém."
+},
+"cpl-0139": {
+"src": "M",
+"title": "Oração pela cura física",
+"text": "Olhai, Senhor, para o vosso servo N., que sofre na doença do corpo, e reanimai a alma que criastes, para que, melhorado pela provação, depressa se sinta salvo pela vossa cura. Por Cristo, Nosso Senhor. Amém."
+},
+"cpl-0175": {
+"src": "M",
+"title": "Oração por uma pessoa que sofre de dependência",
+"text": "Ó Deus, proteção singular da fraqueza humana, mostrai o poder do vosso auxílio sobre o vosso servo N., para que, ajudado pela vossa misericórdia, seja restituído são e salvo à vossa santa Igreja. Por Cristo, Nosso Senhor. Amém."
+},
+"cpl-0214": {
+"src": "M",
+"title": "Bênção de uma casa (Ritual Romano)",
+"text": "Abençoai, Senhor Deus todo-poderoso, esta casa, para que nela haja saúde, pureza, força de vitória, humildade, bondade e mansidão, plenitude da lei e ação de graças a Deus Pai, ao Filho e ao Espírito Santo; e que esta bênção permaneça sobre esta casa e sobre todos os que nela habitam. Por Cristo, Nosso Senhor. Amém."
+},
+"cpl-0325": {
+"src": "M",
+"title": "Oração de bênção para a casa",
+"text": "Ouvi-nos, Senhor santo, Pai todo-poderoso, Deus eterno, e dignai-Vos enviar do céu o vosso santo anjo, que guarde, ampare, proteja, visite e defenda todos os que habitam nesta casa. Por Cristo, Nosso Senhor. Amém."
+},
+"cpl-0424": {
+"src": "M",
+"title": "Oração à Sagrada Família por uma família adotiva",
+"text": "Senhor Jesus Cristo, que, sujeito a Maria e a José, consagrastes a vida de família com inefáveis virtudes, concedei-nos que, com a ajuda de ambos, sejamos instruídos pelo exemplo da vossa Sagrada Família e cheguemos a partilhar a sua eterna companhia. Vós que viveis e reinais com Deus Pai na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. Amém."
+},
+"cpl-0553": {
+"src": "M",
+"title": "Oração pelos missionários (Missal Romano)",
+"text": "Ó Deus, que quereis que todos os homens se salvem e cheguem ao conhecimento da verdade, enviai, Vos pedimos, operários para a vossa messe e concedei-lhes anunciar a vossa palavra com toda a confiança, para que a vossa palavra corra e seja glorificada, e todas as nações Vos conheçam a Vós, único Deus verdadeiro, e Àquele que enviastes, Jesus Cristo, vosso Filho, Nosso Senhor. Que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. Amém."
+},
+"cpl-0642": {
+"src": "M",
+"title": "Oração na aflição e na opressão (Missal Romano)",
+"text": "Não desprezeis, Deus todo-poderoso, o vosso povo que clama na sua aflição, mas, pela glória do vosso nome, aplacai-Vos e socorrei os atribulados. Por Cristo, Nosso Senhor. Amém."
+},
+"cpl-0259": {
+"src": "M",
+"title": "Oração à Divina Misericórdia",
+"text": "Eterno Pai, eu Vos ofereço o Corpo e o Sangue, a Alma e a Divindade do vosso diletíssimo Filho, Nosso Senhor Jesus Cristo, em expiação dos nossos pecados e dos do mundo inteiro. Pela sua dolorosa Paixão, tende misericórdia de nós e do mundo inteiro. Amém."
+},
+"cpl-0258": {
+"src": "M",
+"title": "Jaculatória tradicional à Divina Misericórdia",
+"text": "Jesus, eu confio em Vós. Pela sua dolorosa\nPaixão, tende misericórdia de nós e do mundo inteiro.\nAmém."
+},
+"cpl-0566": {
+"src": "M",
+"title": "Benedictus (Cântico de Zacarias)",
+"text": "Bendito seja o Senhor, Deus de Israel; Ele visitou e redimiu o seu povo… Pelas entranhas de misericórdia do nosso Deus, visitar-nos-á o Sol nascente do alto, para iluminar os que habitam nas trevas e na sombra da morte, e para dirigir os nossos passos no caminho da paz."
+},
+"cpl-0576": {
+"src": "M",
+"title": "Intenção antes de dormir (ensinada a Santa Gertrudes)",
+"text": "Senhor Jesus, aceito este sono no amor com que o santificastes quando Vos dignastes dormir na vossa sacratíssima Humanidade, para glória de Deus Pai e para a salvação de todo o género humano; suplicando-Vos que, em união com o vosso Amor divino, sirva ao aumento da graça e da glória de todos os vossos eleitos… Amém."
+},
+"cpl-0599": {
+"src": "M",
+"title": "Oração baseada em Josué 1:9",
+"text": "Tem ânimo e sê forte. Não temas nem te acobardes: porque o Senhor teu Deus está contigo em tudo para onde fores. Senhor, firma o meu coração diante deste momento importante."
+},
+"cpl-0101": {
+"src": "M",
+"title": "Oração de Filipenses 4:6–7",
+"text": "Não vos inquieteis com nada; mas em tudo, pela oração e pela súplica, com ação de graças, apresentai a Deus os vossos pedidos. E a paz de Deus, que excede todo o entendimento, guarde os vossos corações e os vossos pensamentos em Cristo Jesus. (Filipenses 4:6–7, segundo a Vulgata)"
+},
+"cpl-0573": {
+"src": "M",
+"title": "Oração baseada no Salmo 121(120):5–6",
+"text": "O Senhor é o teu guarda, o Senhor é a tua proteção à tua mão direita.\nO sol não te queimará de dia, nem a lua de noite.\nSenhor, sê o meu abrigo no calor deste dia."
+},
+"cpl-0399": {
+"src": "M",
+"title": "Oração pela paz baseada no Salmo 4",
+"text": "A luz do vosso rosto, Senhor, está gravada sobre nós: pusestes a alegria no meu coração. Em paz adormecerei e descansarei: porque só Vós, Senhor, me firmastes na esperança. Concedei-me a paz que o mundo não pode dar."
+},
+"cpl-0602": {
+"src": "M",
+"title": "Jubilate Deo (Salmo 100)",
+"text": "Aclamai a Deus com júbilo, terra inteira: servi ao Senhor com alegria. Entrai na sua presença com grande regozijo. Sabei que o Senhor é Deus: Ele nos fez, e não nós a nós mesmos. Somos o seu povo e as ovelhas do seu rebanho. Entrai pelas suas portas com louvor, nos seus átrios com hinos: e dai-Lhe glória. Louvai o seu nome: porque o Senhor é suave, a sua misericórdia é eterna, e a sua verdade de geração em geração. Amém."
+},
+"cpl-0223": {
+"src": "M",
+"title": "Oração baseada no Cântico de Zacarias",
+"text": "(Lucas 1:78–79)\nPelas entranhas de misericórdia do nosso Deus, com que nos visitou o Sol nascente do alto, para iluminar os que jazem nas trevas e na sombra da morte, para dirigir os nossos passos no caminho da paz. Senhor, guiai os nossos passos nesta viagem e trazei-nos a casa em paz."
+},
+"cpl-0278": {
+"src": "M",
+"title": "Oração pelo desapego",
+"text": "Senhor Jesus, Vós dissestes: «Vede e guardai-vos de toda a avareza; porque a vida do homem não consiste na abundância dos bens que possui.» Livrai-me do amor ao dinheiro e do desejo de possuir. Ensinai-me a buscar primeiro o Reino de Deus. Amém."
+},
+"cpl-0241": {
+"src": "M",
+"title": "O Miserere (Salmo 51)",
+"text": "Tende piedade de mim, ó Deus, segundo a vossa grande misericórdia. E segundo a multidão das vossas misericórdias apagai a minha iniquidade. Lavai-me ainda mais da minha iniquidade e purificai-me do meu pecado. Porque eu conheço a minha iniquidade, e o meu pecado está sempre diante de mim. Contra Vós só pequei e fiz o mal diante de Vós… Criai em mim, ó Deus, um coração puro: e renovai nas minhas entranhas um espírito reto. Não me afasteis da vossa face; e não retireis de mim o vosso santo espírito. Restituí-me a alegria da vossa salvação e fortalecei-me com um espírito generoso."
+},
+"cpl-0650": {
+"src": "M",
+"title": "Salmo pelos que não têm casa (Salmo 146)",
+"text": "O Senhor solta os que estão presos: o Senhor dá luz aos cegos. O Senhor levanta os abatidos: o Senhor ama os justos. O Senhor guarda os estrangeiros, amparará o órfão e a viúva. (Salmo 145(146):7–9)"
+},
+"cpl-0677": {
+"src": "M",
+"title": "Oração pela criação (Salmo 104)",
+"text": "Quão grandes são as vossas obras, Senhor! Fizestes todas as coisas com sabedoria: a terra está cheia das vossas riquezas. Enviareis o vosso espírito, e serão criados: e renovareis a face da terra. (Salmo 103(104):24, 30)"
+},
+"cpl-0678": {
+"src": "M",
+"title": "Cântico da criação (Daniel 3)",
+"text": "Obras todas do Senhor, bendizei o Senhor: louvai-O e exaltai-O para sempre. Céus, bendizei o Senhor: louvai-O e exaltai-O para sempre. Bendiga a terra o Senhor: louve-O e exalte-O para sempre. Tudo o que germina na terra, bendizei o Senhor: louvai-O e exaltai-O para sempre. (Daniel 3:57, 59, 74, 76)"
+},
+"cpl-0646": {
+"src": "M",
+"title": "Lembrai-Vos a São José, pelos migrantes e refugiados",
+"text": "Lembrai-Vos, ó castíssimo esposo de Maria e meu amado protetor, São José, que nunca se ouviu dizer que alguém tenha invocado a vossa proteção e pedido o vosso auxílio sem ter sido consolado. Animado desta confiança, venho a Vós e com fervor me recomendo a Vós. Não desprezeis a minha súplica, ó pai adotivo do Redentor, mas acolhei-a benignamente. Amém."
+},
+"cpl-0676": {
+"src": "M",
+"title": "O Cântico das Criaturas (São Francisco de Assis)",
+"text": "Altíssimo, omnipotente, bom Senhor, vossos são os louvores, a glória e a honra e toda a bênção. Só a Vós, Altíssimo, são devidos… Louvado sejais, meu Senhor, com todas as vossas criaturas, especialmente o senhor irmão Sol… Louvado sejais, meu Senhor, pela irmã Lua e pelas estrelas… Louvado sejais, meu Senhor, pelo irmão Vento e pelo ar… Louvado sejais, meu Senhor, pela irmã Água… Louvado sejais, meu Senhor, pelo irmão Fogo… Louvado sejais, meu Senhor, pela nossa irmã a mãe Terra, que nos sustenta e governa… Louvado sejais, meu Senhor, por aqueles que perdoam por vosso amor… Louvado sejais, meu Senhor, pela nossa irmã a Morte corporal… Louvai e bendizei a meu Senhor, e dai-Lhe graças, e servi-O com grande humildade."
+},
+"cpl-0366": {
+"src": "M",
+"title": "Louvor tradicional da criação (do Cântico das Criaturas)",
+"text": "Louvado sejais, meu Senhor, com todas as vossas criaturas. Louvado sejais, meu Senhor, pela nossa irmã a mãe Terra. Amém."
+},
+"cpl-0242": {
+"src": "M",
+"title": "Oração por um arrependimento sincero",
+"text": "Senhor, mostrai-me a vossa misericórdia e alegrai o meu coração. Sou como o homem que ia para Jericó, assaltado por ladrões, ferido e deixado meio morto. Ó bom Samaritano, vinde em meu auxílio. Sou como a ovelha que se desgarrou. Ó bom Pastor, procurai-me e trazei-me para casa segundo a vossa vontade. Fazei que eu habite na vossa casa todos os dias da minha vida e Vos louve por todos os séculos dos séculos. Amém."
 }
 },
 "it": {
@@ -4419,7 +5259,7 @@
 "cpl-0363": {
 "src": "M",
 "title": "Giaculatoria tradizionale alla misericordia",
-"text": "Gesù, Figlio del Dio vivente, abbi pietà di me. Per la sua dolorosa Passione, abbi misericordia di noi e del mondo intero. Amen."
+"text": "Gesù, Figlio del Dio vivo, abbi misericordia di me. Per la sua dolorosa Passione, abbi misericordia di noi e del mondo intero. Amen."
 },
 "cpl-0364": {
 "src": "M",
@@ -4429,7 +5269,7 @@
 "cpl-0365": {
 "src": "M",
 "title": "Preghiera per il creato ispirata al Cantico",
-"text": "Creature tutte del nostro Dio e Re, levate la voce e cantate con noi: Alleluia! Laudato si’, mi’ Signore, per sora nostra matre terra, la quale ne sustenta et governa. Amen."
+"text": "Creature tutte del nostro Dio e Re, levate la voce e cantate con noi: Alleluia! Laudato si’, mi’ Signore, per sora nostra matre Terra, la quale ne sustenta et governa. Amen."
 },
 "cpl-0367": {
 "src": "M",
@@ -4904,7 +5744,7 @@
 "cpl-0596": {
 "src": "M",
 "title": "Parole di san Paolo",
-"text": "Tratto duramente il mio corpo e lo tengo sottomesso…\nTutto posso in Cristo che mi dà la forza."
+"text": "Castigo il mio corpo e lo riduco in servitù…\nTutto posso in colui che mi conforta."
 },
 "cpl-0597": {
 "src": "M",
@@ -4965,6 +5805,286 @@
 "src": "M",
 "title": "Breve atto di ringraziamento",
 "text": "Ti rendiamo grazie, Signore, per gli anni del tuo amore fedele.\nCustodiscici in questo stesso amore finché ti vedremo faccia a faccia. Amen."
+},
+"cpl-0181": {
+"src": "M",
+"title": "Preghiera tradizionale per i morenti",
+"text": "Parti, anima cristiana, da questo mondo, nel nome di Dio Padre onnipotente, che ti ha creato; nel nome di Gesù Cristo, Figlio del Dio vivo, che ha patito per te; nel nome dello Spirito Santo, che è stato effuso su di te. Oggi sia nella pace il tuo luogo e la tua dimora nella santa Sion, con la santa Madre di Dio, la Vergine Maria, con san Giuseppe e con tutti gli angeli e i santi di Dio. Per Cristo nostro Signore. Amen."
+},
+"cpl-0135": {
+"src": "M",
+"title": "Breve invocazione di Compieta per il sonno",
+"text": "Nelle tue mani, Signore, affido il mio spirito.\nTu ci hai redenti, Signore, Dio di verità.\nCustodiscici, Signore, come la pupilla dell’occhio; proteggici all’ombra delle tue ali. Salvaci, Signore, nella veglia, custodiscici nel sonno, perché vegliamo con Cristo e riposiamo nella pace. Amen."
+},
+"cpl-0297": {
+"src": "M",
+"title": "Giaculatoria tradizionale della sera (da Compieta)",
+"text": "Nelle tue mani, Signore, affido il mio spirito. Tu ci hai redenti, Signore, Dio di verità. Salvaci, Signore, nella veglia, custodiscici nel sonno, perché vegliamo con Cristo e riposiamo nella pace. Amen."
+},
+"cpl-0574": {
+"src": "M",
+"title": "Antifona di Compieta",
+"text": "Salvaci, Signore, nella veglia, custodiscici nel sonno, perché vegliamo con Cristo e riposiamo nella pace."
+},
+"cpl-0565": {
+"src": "M",
+"title": "Apertura delle Lodi (Liturgia delle Ore)",
+"text": "O Dio, vieni a salvarmi.\nSignore, vieni presto in mio aiuto.\nGloria al Padre e al Figlio e allo Spirito Santo, come era nel principio, e ora e sempre, nei secoli dei secoli. Amen. Alleluia."
+},
+"cpl-0568": {
+"src": "M",
+"title": "Apertura dei Vespri (Liturgia delle Ore)",
+"text": "O Dio, vieni a salvarmi.\nSignore, vieni presto in mio aiuto.\nGloria al Padre e al Figlio e allo Spirito\nSanto…"
+},
+"cpl-0572": {
+"src": "M",
+"title": "Apertura dell’Ora media (Liturgia delle Ore)",
+"text": "O Dio, vieni a salvarmi.\nSignore, vieni presto in mio aiuto…"
+},
+"cpl-0688": {
+"src": "M",
+"title": "Colletta della prima domenica di Avvento (Messale Romano)",
+"text": "Concedi, ti preghiamo, Dio onnipotente, ai tuoi fedeli questa volontà: che, andando con opere giuste incontro al tuo Cristo che viene, siano riuniti alla sua destra e meritino di possedere il regno dei cieli. Per il nostro Signore Gesù Cristo, tuo Figlio, che vive e regna con te nell’unità dello Spirito Santo, Dio, per tutti i secoli dei secoli. Amen."
+},
+"cpl-0691": {
+"src": "M",
+"title": "Colletta della Natività del Signore (Messa della notte)",
+"text": "O Dio, che hai fatto risplendere questa santissima notte con la luce della vera Luce, concedi, ti preghiamo, a noi che abbiamo conosciuto sulla terra i misteri della sua luce, di godere anche delle sue gioie nel cielo. Egli vive e regna con te nell’unità dello Spirito Santo, Dio, per tutti i secoli dei secoli. Amen."
+},
+"cpl-0605": {
+"src": "M",
+"title": "Colletta di Maria Santissima Madre di Dio",
+"text": "O Dio, che per la verginità feconda della beata Maria hai donato al genere umano i beni della salvezza eterna, concedi, ti preghiamo, che sperimentiamo l’aiuto della sua intercessione, poiché per mezzo di lei abbiamo meritato di ricevere l’Autore della vita, il nostro Signore Gesù Cristo, tuo Figlio. Egli vive e regna con te nell’unità dello Spirito Santo, Dio, per tutti i secoli dei secoli. Amen."
+},
+"cpl-0697": {
+"src": "M",
+"title": "Colletta del Mercoledì delle Ceneri (Messale Romano)",
+"text": "Concedi a noi, Signore, di iniziare con santi digiuni il servizio della milizia cristiana, perché, combattendo contro gli spiriti del male, siamo armati con l’aiuto della temperanza. Per il nostro Signore Gesù Cristo, tuo Figlio, che vive e regna con te nell’unità dello Spirito Santo, Dio, per tutti i secoli dei secoli. Amen."
+},
+"cpl-0703": {
+"src": "M",
+"title": "Colletta della Domenica delle Palme (Messale Romano)",
+"text": "Dio onnipotente ed eterno, che, per dare al genere umano un esempio di umiltà da imitare, hai voluto che il nostro Salvatore si incarnasse e subisse la croce, concedi propizio che impariamo la lezione della sua pazienza e meritiamo di partecipare alla sua risurrezione. Per il nostro Signore Gesù Cristo, tuo Figlio, che vive e regna con te nell’unità dello Spirito Santo, Dio, per tutti i secoli dei secoli. Amen."
+},
+"cpl-0706": {
+"src": "M",
+"title": "Colletta del Giovedì Santo (Messa nella Cena del Signore)",
+"text": "O Dio, mentre celebriamo la santissima Cena nella quale il tuo Figlio unigenito, prima di consegnarsi alla morte, affidò alla Chiesa un sacrificio nuovo per tutti i secoli e il convito del suo amore, concedi a noi, ti preghiamo, di attingere da così grande mistero la pienezza della carità e della vita. Per Cristo nostro Signore. Amen."
+},
+"cpl-0709": {
+"src": "M",
+"title": "Preghiera prima della Comunione, per il Venerdì Santo",
+"text": "Signore Gesù Cristo, Figlio del Dio vivo, che per volontà del Padre e con l’opera dello Spirito Santo hai dato con la tua morte la vita al mondo: liberami per il tuo santissimo Corpo e Sangue da tutti i miei peccati e da ogni male; fa’ che io sia sempre fedele ai tuoi comandamenti e non permettere che io mi separi mai da te. Amen."
+},
+"cpl-0712": {
+"src": "M",
+"title": "Preghiera per il Sabato Santo",
+"text": "Dio onnipotente ed eterno, il cui Figlio unigenito discese nelle profondità della terra e di là risalì glorioso, concedi propizio che i tuoi fedeli, sepolti con lui nel battesimo, progrediscano per la sua risurrezione verso la vita eterna. Egli vive e regna con te nell’unità dello Spirito Santo, Dio, per tutti i secoli dei secoli. Amen."
+},
+"cpl-0715": {
+"src": "M",
+"title": "Colletta della Domenica di Pasqua (Messale Romano)",
+"text": "O Dio, che in questo giorno, per mezzo del tuo Figlio unigenito, hai vinto la morte e ci hai aperto il passaggio all’eternità, concedi a noi, ti preghiamo, che celebriamo la solennità della risurrezione del Signore, di risorgere nella luce della vita, rinnovati dal tuo Spirito. Per Cristo nostro Signore. Amen."
+},
+"cpl-0718": {
+"src": "M",
+"title": "Colletta della Domenica di Pentecoste (Messale Romano)",
+"text": "O Dio, che nel mistero della festa di oggi santifichi la tua Chiesa intera in ogni popolo e nazione, effondi i doni dello Spirito Santo su tutta l’estensione della terra e ciò che la tua bontà divina operò agli inizi della predicazione del Vangelo, effondilo ora ancora nei cuori dei credenti. Per Cristo nostro Signore. Amen."
+},
+"cpl-0721": {
+"src": "M",
+"title": "Colletta del Tempo Ordinario (esempio dal Messale Romano)",
+"text": "O Dio, che affermi di dimorare nei cuori retti e sinceri, concedi che per la tua grazia diventiamo tali che tu ti degni di fare in noi la tua dimora. Per Cristo nostro Signore. Amen."
+},
+"cpl-0724": {
+"src": "M",
+"title": "Colletta di Tutti i Santi (Messale Romano)",
+"text": "Dio onnipotente ed eterno, che ci concedi di onorare in un’unica festa i meriti di tutti i tuoi santi, concedi a noi, ti preghiamo, per così numerosi intercessori, l’abbondanza della tua misericordia che desideriamo. Per Cristo nostro Signore. Amen."
+},
+"cpl-0728": {
+"src": "M",
+"title": "Colletta della Commemorazione dei fedeli defunti (Messale Romano)",
+"text": "Ascolta benigno le nostre preghiere, Signore, ti preghiamo, perché, mentre cresce la nostra fede nel tuo Figlio risorto dai morti, si rafforzi anche la nostra speranza nella risurrezione dei tuoi servi. Per Cristo nostro Signore. Amen."
+},
+"cpl-0543": {
+"src": "M",
+"title": "Colletta per un vescovo defunto (Messale Romano)",
+"text": "O Dio, che tra i sacerdoti apostolici hai elevato il tuo servo, il vescovo N., alla dignità episcopale, concedi, ti preghiamo, che sia anche associato per sempre alla loro compagnia. Per il nostro Signore Gesù Cristo, tuo Figlio, che vive e regna con te nell’unità dello Spirito Santo, Dio, per tutti i secoli dei secoli. Amen."
+},
+"cpl-0516": {
+"src": "M",
+"title": "Preghiera prima della Messa (tradizionale)",
+"text": "O Dio, che sotto un mirabile Sacramento ci hai lasciato il memoriale della tua Passione, concedi a noi, ti preghiamo, di venerare i sacri misteri del tuo Corpo e del tuo Sangue così da sentire sempre in noi il frutto della tua redenzione. Tu che vivi e regni con Dio Padre nell’unità dello Spirito Santo, Dio, per tutti i secoli dei secoli. Amen."
+},
+"cpl-0527": {
+"src": "M",
+"title": "Atto di umiltà",
+"text": "Signore, non sono degno che tu entri sotto il mio tetto; ma di’ soltanto una parola e l’anima mia sarà guarita."
+},
+"cpl-0173": {
+"src": "M",
+"title": "Atto di guarigione spirituale",
+"text": "Signore, non sono degno che tu entri sotto il mio tetto; ma di’ soltanto una parola e l’anima mia sarà guarita. Guariscimi da ogni ferita spirituale: l’orgoglio, il rifiuto del perdono, la disperazione e l’attaccamento al peccato. Restituiscimi la libertà dei figli di Dio. Amen."
+},
+"cpl-0693": {
+"src": "M",
+"title": "Breve preghiera di Natale",
+"text": "Gloria a Dio nell’alto dei cieli, e pace in terra agli uomini di buona volontà. Amen."
+},
+"cpl-0692": {
+"src": "M",
+"title": "Preghiera di san Leone Magno sul Natale",
+"text": "Riconosci, o cristiano, la tua dignità e, reso partecipe della natura divina, non voler tornare con una condotta indegna all’antica bassezza. Ricorda di quale Capo e di quale Corpo sei membro. Ricorda che, strappato al potere delle tenebre, sei stato trasferito nella luce e nel regno di Dio. Amen."
+},
+"cpl-0627": {
+"src": "M",
+"title": "Subvenite: Venite in suo aiuto, santi di Dio (responsorio delle esequie)",
+"text": "Venite in suo aiuto, santi di Dio;\ncorrete incontro, angeli del Signore,\naccogliete la sua anima e presentatela al cospetto\ndell’Altissimo.\nTi accolga Cristo, che ti ha chiamato, e gli angeli ti conducano nel seno di Abramo."
+},
+"cpl-0362": {
+"src": "M",
+"title": "Preghiera per la misericordia di Dio",
+"text": "O Dio, cui è proprio aver sempre misericordia e perdonare, accogli la nostra supplica, perché noi e tutti i tuoi servi, legati dalla catena dei peccati, siamo misericordiosamente liberati dalla compassione della tua bontà. Per Cristo nostro Signore. Amen."
+},
+"cpl-0376": {
+"src": "M",
+"title": "Consiglio di san Giovanni della Croce nell’oscurità",
+"text": "Vivi nella fede e nella speranza, anche se è al buio, perché in quelle tenebre Dio protegge l’anima. Getta in Dio la tua sollecitudine, perché egli ti sostiene e non ti dimenticherà. Non pensare che ti lasci solo, perché sarebbe fargli torto."
+},
+"cpl-0604": {
+"src": "M",
+"title": "Preghiera di ringraziamento per il Nuovo Anno (Messale Romano)",
+"text": "O Dio, le cui misericordie sono senza numero e la cui bontà è un tesoro infinito, rendiamo grazie alla tua piissima maestà per i doni elargiti, implorando sempre la tua clemenza, perché, come esaudisci quelli che ti pregano, così non li abbandoni ma li prepari ai premi futuri. Per Cristo nostro Signore. Amen."
+},
+"cpl-0139": {
+"src": "M",
+"title": "Preghiera per la guarigione fisica",
+"text": "Guarda, Signore, il tuo servo N., che soffre per l’infermità del corpo, e ristora l’anima che hai creato, perché, reso migliore dalla prova, si senta presto salvato dalla tua guarigione. Per Cristo nostro Signore. Amen."
+},
+"cpl-0175": {
+"src": "M",
+"title": "Preghiera per una persona che soffre di dipendenza",
+"text": "O Dio, singolare protezione dell’umana debolezza, mostra la potenza del tuo aiuto sul tuo servo N., perché, sostenuto dalla tua misericordia, sia restituito sano e salvo alla tua santa Chiesa. Per Cristo nostro Signore. Amen."
+},
+"cpl-0214": {
+"src": "M",
+"title": "Benedizione di una casa (Rituale Romano)",
+"text": "Benedici, Signore Dio onnipotente, questa casa, perché vi siano in essa salute, purezza, forza di vittoria, umiltà, bontà e mansuetudine, pienezza della legge e rendimento di grazie a Dio Padre, al Figlio e allo Spirito Santo; e questa benedizione rimanga su questa casa e su tutti coloro che vi abitano. Per Cristo nostro Signore. Amen."
+},
+"cpl-0325": {
+"src": "M",
+"title": "Preghiera di benedizione per la casa",
+"text": "Esaudiscici, Signore santo, Padre onnipotente, Dio eterno, e degnati di mandare dal cielo il tuo santo angelo, che custodisca, sostenga, protegga, visiti e difenda tutti coloro che abitano in questa casa. Per Cristo nostro Signore. Amen."
+},
+"cpl-0424": {
+"src": "M",
+"title": "Preghiera alla Santa Famiglia per una famiglia adottiva",
+"text": "Signore Gesù Cristo, che, sottomesso a Maria e a Giuseppe, hai consacrato la vita familiare con ineffabili virtù, concedi che noi, con l’aiuto di entrambi, siamo istruiti dall’esempio della tua Santa Famiglia e giungiamo a condividerne l’eterna comunione. Tu che vivi e regni con Dio Padre nell’unità dello Spirito Santo, Dio, per tutti i secoli dei secoli. Amen."
+},
+"cpl-0553": {
+"src": "M",
+"title": "Preghiera per i missionari (Messale Romano)",
+"text": "O Dio, che vuoi che tutti gli uomini siano salvi e giungano alla conoscenza della verità, manda, ti preghiamo, operai nella tua messe e concedi loro di annunciare la tua parola con piena fiducia, perché la tua parola corra e sia glorificata, e tutte le nazioni conoscano te, unico vero Dio, e colui che hai mandato, Gesù Cristo, tuo Figlio, nostro Signore. Egli vive e regna con te nell’unità dello Spirito Santo, Dio, per tutti i secoli dei secoli. Amen."
+},
+"cpl-0642": {
+"src": "M",
+"title": "Preghiera nell’afflizione e nell’oppressione (Messale Romano)",
+"text": "Non disprezzare, Dio onnipotente, il tuo popolo che grida nella sua afflizione, ma, per la gloria del tuo nome, placati e vieni in aiuto dei tribolati. Per Cristo nostro Signore. Amen."
+},
+"cpl-0259": {
+"src": "M",
+"title": "Preghiera alla Divina Misericordia",
+"text": "Eterno Padre, ti offro il Corpo e il Sangue, l’Anima e la Divinità del tuo dilettissimo Figlio, nostro Signore Gesù Cristo, in espiazione dei nostri peccati e di quelli del mondo intero. Per la sua dolorosa Passione, abbi misericordia di noi e del mondo intero. Amen."
+},
+"cpl-0258": {
+"src": "M",
+"title": "Giaculatoria tradizionale alla Divina Misericordia",
+"text": "Gesù, confido in te. Per la sua dolorosa\nPassione, abbi misericordia di noi e del mondo intero.\nAmen."
+},
+"cpl-0566": {
+"src": "M",
+"title": "Benedictus (Cantico di Zaccaria)",
+"text": "Benedetto il Signore, Dio d’Israele; egli ha visitato e redento il suo popolo… Per le viscere di misericordia del nostro Dio ci visiterà l’Oriente dall’alto, per illuminare quelli che dimorano nelle tenebre e nell’ombra della morte, e per dirigere i nostri passi sulla via della pace."
+},
+"cpl-0576": {
+"src": "M",
+"title": "Intenzione prima del sonno (insegnata a santa Gertrude)",
+"text": "Signore Gesù, accetto questo sonno nell’amore con cui tu lo hai santificato quando ti sei degnato di dormire nella tua sacratissima Umanità, a gloria di Dio Padre e per la salvezza di tutto il genere umano; supplicandoti che, in unione con il tuo Amore divino, serva all’aumento della grazia e della gloria di tutti i tuoi eletti… Amen."
+},
+"cpl-0599": {
+"src": "M",
+"title": "Preghiera da Giosuè 1:9",
+"text": "Fatti animo e sii forte. Non temere e non sgomentarti: perché il Signore tuo Dio è con te dovunque andrai. Signore, rinsalda il mio cuore davanti a questo momento importante."
+},
+"cpl-0101": {
+"src": "M",
+"title": "Preghiera da Filippesi 4:6–7",
+"text": "Non angustiatevi per nulla; ma in ogni cosa, con la preghiera e la supplica, con rendimento di grazie, fate conoscere a Dio le vostre richieste. E la pace di Dio, che supera ogni intelligenza, custodisca i vostri cuori e i vostri pensieri in Cristo Gesù. (Filippesi 4:6–7, secondo la Vulgata)"
+},
+"cpl-0573": {
+"src": "M",
+"title": "Preghiera dal Salmo 121(120):5–6",
+"text": "Il Signore è il tuo custode, il Signore è la tua protezione alla tua destra.\nIl sole non ti brucerà di giorno, né la luna di notte.\nSignore, sii il mio riparo nella calura di questo giorno."
+},
+"cpl-0399": {
+"src": "M",
+"title": "Preghiera per la pace dal Salmo 4",
+"text": "La luce del tuo volto, Signore, è impressa su di noi: hai posto la letizia nel mio cuore. In pace mi addormenterò e riposerò: perché tu solo, Signore, mi hai stabilito nella speranza. Donami la pace che il mondo non può dare."
+},
+"cpl-0602": {
+"src": "M",
+"title": "Jubilate Deo (Salmo 100)",
+"text": "Acclamate a Dio con gioia, tutta la terra: servite il Signore nella letizia. Entrate alla sua presenza con grande esultanza. Sappiate che il Signore è Dio: egli ci ha fatti, e non noi stessi. Siamo il suo popolo e il gregge del suo pascolo. Entrate per le sue porte con lode, nei suoi atri con inni: e dategli gloria. Lodate il suo nome: perché il Signore è soave, la sua misericordia è eterna, e la sua verità di generazione in generazione. Amen."
+},
+"cpl-0223": {
+"src": "M",
+"title": "Preghiera dal Cantico di Zaccaria",
+"text": "(Luca 1:78–79)\nPer le viscere di misericordia del nostro Dio, per cui ci ha visitati l’Oriente dall’alto, per illuminare quelli che siedono nelle tenebre e nell’ombra della morte, per dirigere i nostri passi sulla via della pace. Signore, guida i nostri passi in questo viaggio e riconducici a casa in pace."
+},
+"cpl-0278": {
+"src": "M",
+"title": "Preghiera per il distacco",
+"text": "Signore Gesù, tu hai detto: «Badate e guardatevi da ogni avarizia; perché la vita dell’uomo non consiste nell’abbondanza dei beni che possiede.» Liberami dall’amore del denaro e dal desiderio di possedere. Insegnami a cercare prima il Regno di Dio. Amen."
+},
+"cpl-0241": {
+"src": "M",
+"title": "Il Miserere (Salmo 51)",
+"text": "Abbi pietà di me, o Dio, secondo la tua grande misericordia. E secondo la moltitudine delle tue clemenze cancella la mia iniquità. Lavami ancora dalla mia iniquità e mondami dal mio peccato. Perché io riconosco la mia iniquità, e il mio peccato mi sta sempre davanti. Contro te solo ho peccato e ho fatto il male davanti a te… Crea in me, o Dio, un cuore puro: e rinnova nelle mie viscere uno spirito retto. Non respingermi dalla tua presenza; e non togliermi il tuo santo spirito. Rendimi la gioia della tua salvezza e confermami con uno spirito generoso."
+},
+"cpl-0650": {
+"src": "M",
+"title": "Salmo per chi è senza casa (Salmo 146)",
+"text": "Il Signore scioglie gli incatenati: il Signore illumina i ciechi. Il Signore rialza chi è abbattuto: il Signore ama i giusti. Il Signore custodisce i forestieri, sosterrà l’orfano e la vedova. (Salmo 145(146):7–9)"
+},
+"cpl-0677": {
+"src": "M",
+"title": "Preghiera per il creato (Salmo 104)",
+"text": "Quanto sono grandi le tue opere, Signore! Tutto hai fatto con sapienza: la terra è piena delle tue ricchezze. Manderai il tuo spirito, e saranno creati: e rinnoverai la faccia della terra. (Salmo 103(104):24, 30)"
+},
+"cpl-0678": {
+"src": "M",
+"title": "Cantico della creazione (Daniele 3)",
+"text": "Opere tutte del Signore, benedite il Signore: lodatelo ed esaltatelo nei secoli. Cieli, benedite il Signore: lodatelo ed esaltatelo nei secoli. Benedica la terra il Signore: lo lodi e lo esalti nei secoli. Tutto ciò che germoglia sulla terra, benedite il Signore: lodatelo ed esaltatelo nei secoli. (Daniele 3:57, 59, 74, 76)"
+},
+"cpl-0646": {
+"src": "M",
+"title": "Memorare a san Giuseppe, per i migranti e i rifugiati",
+"text": "Ricordati, o castissimo sposo di Maria e mio amato protettore, san Giuseppe, che non si è mai udito che alcuno abbia invocato la tua protezione e chiesto il tuo aiuto senza essere stato consolato. Animato da questa fiducia, vengo a te e mi raccomando a te con fervore. Non disprezzare la mia supplica, o padre putativo del Redentore, ma accoglila benignamente. Amen."
+},
+"cpl-0676": {
+"src": "M",
+"title": "Il Cantico delle creature (san Francesco d’Assisi)",
+"text": "Altissimo, onnipotente, bon Signore, tue so’ le laude, la gloria e l’honore et onne benedictione. Ad te solo, Altissimo, se konfano… Laudato sie, mi’ Signore, cum tucte le tue creature, spetialmente messor lo frate Sole… Laudato si’, mi’ Signore, per sora Luna e le stelle… Laudato si’, mi’ Signore, per frate Vento et per aere… Laudato si’, mi’ Signore, per sor’Acqua… Laudato si’, mi’ Signore, per frate Focu… Laudato si’, mi’ Signore, per sora nostra matre Terra, la quale ne sustenta et governa… Laudato si’, mi’ Signore, per quelli ke perdonano per lo tuo amore… Laudato si’, mi’ Signore, per sora nostra Morte corporale… Laudate et benedicete mi’ Signore et rengratiate et serviateli cum grande humilitate."
+},
+"cpl-0366": {
+"src": "M",
+"title": "Lode tradizionale del creato (dal Cantico delle creature)",
+"text": "Laudato sie, mi’ Signore, cum tucte le tue creature. Laudato si’, mi’ Signore, per sora nostra matre Terra. Amen."
+},
+"cpl-0242": {
+"src": "M",
+"title": "Preghiera per un sincero pentimento",
+"text": "Signore, mostrami la tua misericordia e rallegra il mio cuore. Sono come l’uomo che scendeva a Gerico, assalito dai briganti, ferito e lasciato mezzo morto. O buon Samaritano, vieni in mio aiuto. Sono come la pecora che si è smarrita. O buon Pastore, cercami e riportami a casa secondo la tua volontà. Fa’ che io abiti nella tua casa tutti i giorni della mia vita e ti lodi nei secoli dei secoli. Amen."
 }
 }
 }

@@ -125,12 +125,15 @@ Any prayer that failed stays in English and keeps the existing "shown in English
 Standard prayers use the traditional public-domain vernacular wording where one exists (Eternal Rest, We adore you O Christ, the Jesus, Mary and Joseph invocations).
 Never translated: the Nicene Creed (cpl-0015), every Act of Contrition, Latin items, and every text the copyright audit marks as ICEL, third-party or a modern Bible version (/workspace/aso/copyright-audit/do_not_translate.json, which includes cpl-0181).
 
-Passed: 920 (prayer × language). Failed and kept in English: 64.
+Passed: 1144 (prayer × language). Failed and kept in English: 36.
 
 | Language | Prayer | Title shown | Source | Machine | Reviewed |
 |---|---|---|---|---|---|
 | Spanish (es) | cpl-0077 The Morning Offering | El ofrecimiento de la mañana | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0101 Prayer from Philippians 4:6–7 | Oración de Filipenses 4:6–7 | machine translation of the book's English (back-translation recall 0.91) | machine | no |
 | Spanish (es) | cpl-0132 Traditional Evening Offering (St. Alphonsus tradition) | Ofrecimiento tradicional de la noche (tradición de san Alfonso) | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Spanish (es) | cpl-0135 Short Compline Invocation for Sleep | Breve invocación de Completas para el sueño | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0139 Prayer for Physical Healing | Oración por la curación física | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0140 Prayer to St. Raphael the Archangel | Oración a san Rafael Arcángel | machine translation of the book's English (back-translation recall 0.92) | machine | no |
 | Spanish (es) | cpl-0141 Prayer of St. Alphonsus Liguori for the Sick | Oración de san Alfonso María de Ligorio por los enfermos | machine translation of the book's English (back-translation recall 0.93) | machine | no |
 | Spanish (es) | cpl-0142 Traditional Catholic Prayer Before Surgery | Oración católica tradicional antes de una operación | machine translation of the book's English (back-translation recall 0.89) | machine | no |
@@ -163,17 +166,27 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | Spanish (es) | cpl-0170 Prayer for Freedom from Emotional Burdens | Oración para liberarse de cargas emocionales | machine translation of the book's English (back-translation recall 0.87) | machine | no |
 | Spanish (es) | cpl-0171 Prayer to St. Dymphna for Emotional Healing | Oración a santa Dimpna por la curación emocional | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0172 Prayer for Healing of the Soul | Oración por la curación del alma | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0173 Act of Spiritual Healing | Acto de sanación espiritual | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0174 Prayer for Interior Purification | Oración por la purificación interior | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0175 Prayer for a Person Suffering from Addiction | Oración por una persona que sufre una adicción | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0176 Prayer for Freedom from Addiction | Oración por la liberación de una adicción | machine translation of the book's English (back-translation recall 0.96) | machine | no |
 | Spanish (es) | cpl-0177 Prayer to St. Maximilian Kolbe for Those in Addiction | Oración a san Maximiliano Kolbe por quienes sufren una adicción | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0178 Prayer for Healing of Traumatic Wounds | Oración por la curación de heridas traumáticas | machine translation of the book's English (back-translation recall 0.96) | machine | no |
 | Spanish (es) | cpl-0179 Prayer for Freedom from the Effects of Trauma | Oración para liberarse de los efectos de un trauma | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0180 Prayer of Entrustment After Trauma | Oración de entrega después de un trauma | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Spanish (es) | cpl-0181 Traditional Prayer for the Dying | Oración tradicional por los moribundos | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0182 Prayer for a Peaceful Death | Oración por una muerte en paz | machine translation of the book's English (back-translation recall 0.94) | machine | no |
 | Spanish (es) | cpl-0183 Traditional Triple Invocation of the Holy Family | Triple invocación tradicional a la Sagrada Familia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0184 Prayer for Those Who Care for the Sick | Oración por quienes cuidan a los enfermos | machine translation of the book's English (back-translation recall 0.83) | machine | no |
 | Spanish (es) | cpl-0185 Prayer to St. Camillus for Caregivers | Oración a san Camilo por los cuidadores | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0186 Prayer for Strength for Caregivers | Oración para dar fuerza a los cuidadores | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Spanish (es) | cpl-0214 Blessing of a Home (Roman Ritual) | Bendición de un hogar (Ritual Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0223 Prayer Based on the Canticle of Zechariah | Oración basada en el Cántico de Zacarías | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| Spanish (es) | cpl-0241 The Miserere (Psalm 51) | El Miserere (Salmo 51) | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Spanish (es) | cpl-0242 Prayer for Sincere Repentance | Oración por un arrepentimiento sincero | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0258 Traditional Divine Mercy Aspiration | Aspiración tradicional a la Divina Misericordia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0259 Prayer for Divine Mercy | Oración a la Divina Misericordia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0278 Prayer for Detachment | Oración por el desprendimiento | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0289 Prayer for Divine Protection | Oración para pedir la protección divina | machine translation of the book's English (back-translation recall 0.95) | machine | no |
 | Spanish (es) | cpl-0290 Prayer of Entrustment for Protection | Oración de entrega para pedir protección | machine translation of the book's English (back-translation recall 0.85) | machine | no |
 | Spanish (es) | cpl-0291 Traditional Prayer for Protection | Oración tradicional de protección | machine translation of the book's English (back-translation recall 1.0) | machine | no |
@@ -182,6 +195,7 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | Spanish (es) | cpl-0294 Prayer for Protection (from the Universal Prayer, Pope Clement XI) | Oración de protección (de la Oración universal del papa Clemente XI) | machine translation of the book's English (back-translation recall 0.7) | machine | no |
 | Spanish (es) | cpl-0295 Evening Prayer for Safe Rest | Oración de la noche para un descanso seguro | machine translation of the book's English (back-translation recall 0.84) | machine | no |
 | Spanish (es) | cpl-0296 Evening Entrustment for Protection | Entrega de la noche para pedir protección | machine translation of the book's English (back-translation recall 0.86) | machine | no |
+| Spanish (es) | cpl-0297 Traditional Evening Aspiration (from Compline) | Aspiración tradicional de la noche (de Completas) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0298 The Prayer to St. Michael the Archangel (Pope Leo XIII) | Oración a san Miguel Arcángel (papa León XIII) | machine translation of the book's English (back-translation recall 0.87) | machine | no |
 | Spanish (es) | cpl-0299 Longer Prayer to St. Michael | Oración más larga a san Miguel | machine translation of the book's English (back-translation recall 0.79) | machine | no |
 | Spanish (es) | cpl-0300 Short Invocation to St. Michael | Breve invocación a san Miguel | machine translation of the book's English (back-translation recall 1.0) | machine | no |
@@ -208,6 +222,7 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | Spanish (es) | cpl-0322 Prayer for the Protection and Holiness of Children | Oración por la protección y la santidad de los niños | machine translation of the book's English (back-translation recall 0.83) | machine | no |
 | Spanish (es) | cpl-0323 Prayer to the Holy Family for Children | Oración a la Sagrada Familia por los niños | machine translation of the book's English (back-translation recall 0.96) | machine | no |
 | Spanish (es) | cpl-0324 Traditional Prayer for Children | Oración tradicional por los niños | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0325 Blessing Prayer for the Home | Oración de bendición para el hogar | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0326 Prayer for Peace and Protection in the Home | Oración por la paz y la protección del hogar | machine translation of the book's English (back-translation recall 0.94) | machine | no |
 | Spanish (es) | cpl-0327 Traditional Blessing of the Home (short) | Bendición tradicional del hogar (breve) | machine translation of the book's English (back-translation recall 0.91) | machine | no |
 | Spanish (es) | cpl-0328 Prayer for Safety While Driving | Oración por la seguridad al conducir | machine translation of the book's English (back-translation recall 0.89) | machine | no |
@@ -243,9 +258,11 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | Spanish (es) | cpl-0359 Prayer of Gratitude for Friends | Oración de gratitud por los amigos | machine translation of the book's English (back-translation recall 0.93) | machine | no |
 | Spanish (es) | cpl-0360 Traditional Prayer for Friends | Oración tradicional por los amigos | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0361 The Trisagion | El Trisagio | machine translation of the book's English (back-translation recall 0.86) | machine | no |
-| Spanish (es) | cpl-0363 Traditional Aspiration for Mercy | Aspiración tradicional a la misericordia | machine translation of the book's English (back-translation recall 0.91) | machine | no |
+| Spanish (es) | cpl-0362 Prayer for the Mercy of God | Oración por la misericordia de Dios | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0363 Traditional Aspiration for Mercy | Aspiración tradicional a la misericordia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0364 Prayer of Praise for Creation | Oración de alabanza por la creación | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0365 Canticle-Inspired Prayer for Creation | Oración por la creación inspirada en el Cántico | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0366 Traditional Praise of Creation (from the Canticle of the Creatures) | Alabanza tradicional de la creación (del Cántico de las criaturas) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0367 Prayer of Thanksgiving for Answered Prayer | Oración de acción de gracias por una oración escuchada | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | Spanish (es) | cpl-0368 Prayer After God Has Answered | Oración después de que Dios ha respondido | machine translation of the book's English (back-translation recall 0.93) | machine | no |
 | Spanish (es) | cpl-0369 Traditional Thanksgiving for Favors Received | Acción de gracias tradicional por los favores recibidos | machine translation of the book's English (back-translation recall 1.0) | machine | no |
@@ -255,6 +272,7 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | Spanish (es) | cpl-0373 Prayer of St. Francis of Assisi for Joy | Oración de san Francisco de Asís por la alegría | machine translation of the book's English (back-translation recall 0.94) | machine | no |
 | Spanish (es) | cpl-0374 Prayer for the Joy of the Holy Spirit (inspired by St. Paul and the saints) | Oración por la alegría del Espíritu Santo (inspirada en san Pablo y los santos) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0375 Short Aspiration for Joy | Breve aspiración para pedir alegría | machine translation of the book's English (back-translation recall 0.75) | machine | no |
+| Spanish (es) | cpl-0376 Counsel of St. John of the Cross in Darkness | Consejo de san Juan de la Cruz en la oscuridad | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0377 Prayer of St. Elizabeth of the Trinity in Darkness | Oración de santa Isabel de la Trinidad en la oscuridad | machine translation of the book's English (back-translation recall 0.88) | machine | no |
 | Spanish (es) | cpl-0378 Traditional Prayer in Darkness | Oración tradicional en la oscuridad | machine translation of the book's English (back-translation recall 0.89) | machine | no |
 | Spanish (es) | cpl-0379 Prayer of St. Augustine for a New Start | Oración de san Agustín para un nuevo comienzo | machine translation of the book's English (back-translation recall 0.9) | machine | no |
@@ -276,11 +294,24 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | Spanish (es) | cpl-0396 Traditional Prayer for Spiritual Renewal | Oración tradicional por la renovación espiritual | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | Spanish (es) | cpl-0397 Prayer Based on Isaiah 26:3 | Oración basada en Isaías 26:3 | machine translation of the book's English (back-translation recall 0.83) | machine | no |
 | Spanish (es) | cpl-0398 Prayer for the Peace of Christ | Oración por la paz de Cristo | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Spanish (es) | cpl-0399 Prayer for Peace Based on Psalm 4 | Oración por la paz basada en el Salmo 4 | machine translation of the book's English (back-translation recall 0.86) | machine | no |
+| Spanish (es) | cpl-0424 Prayer to the Holy Family for an Adoptive Family | Oración a la Sagrada Familia por una familia adoptiva | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0516 Prayer before Mass (traditional) | Oración antes de la Misa (tradicional) | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Spanish (es) | cpl-0527 Act of Humility | Acto de humildad | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0543 Collect for a Deceased Bishop (Roman Missal) | Colecta por un obispo difunto (Misal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0553 Prayer for Missionaries (Roman Missal) | Oración por los misioneros (Misal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0565 Opening of Morning Prayer (Liturgy of the Hours) | Apertura de Laudes (Liturgia de las Horas) | machine translation of the book's English (back-translation recall 0.75) | machine | no |
+| Spanish (es) | cpl-0566 Benedictus (Canticle of Zechariah) | Benedictus (Cántico de Zacarías) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0567 Splendor Paternae Gloriae (excerpt) — St. Ambrose | Splendor Paternae Gloriae (fragmento) — San Ambrosio | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Spanish (es) | cpl-0568 Opening of Evening Prayer (Liturgy of the Hours) | Apertura de Vísperas (Liturgia de las Horas) | machine translation of the book's English (back-translation recall 0.92) | machine | no |
 | Spanish (es) | cpl-0569 Magnificat (Canticle of Mary) | Magníficat (Cántico de María) | machine translation of the book's English (back-translation recall 0.77) | machine | no |
 | Spanish (es) | cpl-0570 Collect for Evening (traditional) | Colecta de la tarde (tradicional) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0571 The Angelus | El Ángelus | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0572 Daytime Prayer Opening (Liturgy of the Hours) | Apertura de la Hora intermedia (Liturgia de las Horas) | machine translation of the book's English (back-translation recall 0.86) | machine | no |
+| Spanish (es) | cpl-0573 Prayer Based on Psalm 121(120):5–6 | Oración basada en el Salmo 121(120):5–6 | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| Spanish (es) | cpl-0574 Night Prayer Antiphon (Compline) | Antífona de Completas | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0575 Nunc Dimittis (Canticle of Simeon) | Nunc dimittis (Cántico de Simeón) | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Spanish (es) | cpl-0576 Intention Before Sleep (taught to St. Gertrude) | Intención antes de dormir (enseñada a santa Gertrudis) | machine translation of the book's English (back-translation recall 0.96) | machine | no |
 | Spanish (es) | cpl-0577 Morning Offering | Ofrecimiento de la mañana | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0578 Prayer of St. Alphonsus Liguori upon Rising | Oración de san Alfonso María de Ligorio al levantarse | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0579 Glory to Thee, Our God (traditional) | Gloria a ti, Dios nuestro (tradicional) | machine translation of the book's English (back-translation recall 0.91) | machine | no |
@@ -298,12 +329,16 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | Spanish (es) | cpl-0593 Invocation of Mary, Seat of Wisdom | Invocación a María, Sede de la Sabiduría | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0594 Scriptural Petition | Petición bíblica | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0595 Offering of Bodily Effort | Ofrecimiento del esfuerzo corporal | machine translation of the book's English (back-translation recall 0.88) | machine | no |
-| Spanish (es) | cpl-0596 Words of St. Paul | Palabras de san Pablo | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| Spanish (es) | cpl-0596 Words of St. Paul | Palabras de san Pablo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0597 Short Aspiration of the Holy Family | Breve aspiración a la Sagrada Familia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0598 Prayer Based on 2 Timothy 1:7 | Oración basada en 2 Timoteo 1:7 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0599 Prayer Based on Joshua 1:9 | Oración basada en Josué 1:9 | machine translation of the book's English (back-translation recall 0.88) | machine | no |
 | Spanish (es) | cpl-0600 Prayer to the Holy Spirit (Cardinal Mercier) | Oración al Espíritu Santo (cardenal Mercier) | machine translation of the book's English (back-translation recall 0.96) | machine | no |
 | Spanish (es) | cpl-0601 Te Deum | Te Deum | machine translation of the book's English (back-translation recall 0.85) | machine | no |
+| Spanish (es) | cpl-0602 Jubilate Deo (Psalm 100) | Jubilate Deo (Salmo 100) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0603 Short Act of Thanksgiving | Breve acto de acción de gracias | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Spanish (es) | cpl-0604 Prayer of Thanksgiving at the New Year (Roman Missal) | Oración de acción de gracias en el Año Nuevo (Misal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0605 Collect of Mary, Mother of God | Colecta de Santa María, Madre de Dios | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0606 Act of Hope | Acto de esperanza | machine translation of the book's English (back-translation recall 0.93) | machine | no |
 | Spanish (es) | cpl-0607 Thanksgiving for the Gift of Life | Acción de gracias por el don de la vida | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0608 Prayer Based on Psalm 90:12 | Oración basada en el Salmo 90:12 | machine translation of the book's English (back-translation recall 0.87) | machine | no |
@@ -324,6 +359,7 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | Spanish (es) | cpl-0624 St. Ambrose on Mourning and Confession | San Ambrosio sobre el duelo y la confesión | machine translation of the book's English (back-translation recall 0.8) | machine | no |
 | Spanish (es) | cpl-0625 Prayer of St. John Chrysostom for the Departed | Oración de san Juan Crisóstomo por los difuntos | machine translation of the book's English (back-translation recall 0.89) | machine | no |
 | Spanish (es) | cpl-0626 Eternal Rest (ancient liturgical prayer) | Descanso eterno (antigua oración litúrgica) | machine translation of the book's English (back-translation recall 0.81) | machine | no |
+| Spanish (es) | cpl-0627 Subvenite: Come to His/Her Aid, Saints of God (funeral responsory) | Subvenite: Venid en su ayuda, santos de Dios (responsorio fúnebre) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0628 St. Augustine on Prayers for the Dead | San Agustín sobre las oraciones por los difuntos | machine translation of the book's English (back-translation recall 0.79) | machine | no |
 | Spanish (es) | cpl-0630 St. John Chrysostom on Aiding the Departed | San Juan Crisóstomo sobre la ayuda a los difuntos | machine translation of the book's English (back-translation recall 0.82) | machine | no |
 | Spanish (es) | cpl-0631 Prayer of St. Gertrude the Great | Oración de santa Gertrudis la Magna | machine translation of the book's English (back-translation recall 0.92) | machine | no |
@@ -331,36 +367,59 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | Spanish (es) | cpl-0634 Prayer on the Anniversary of a Deceased Person | Oración en el aniversario de un difunto | machine translation of the book's English (back-translation recall 0.96) | machine | no |
 | Spanish (es) | cpl-0635 Prayer for the Anniversary of a Burial | Oración en el aniversario de una sepultura | machine translation of the book's English (back-translation recall 0.96) | machine | no |
 | Spanish (es) | cpl-0636 Traditional Prayer on an Anniversary of Death | Oración tradicional en un aniversario de muerte | machine translation of the book's English (back-translation recall 0.82) | machine | no |
+| Spanish (es) | cpl-0642 Prayer in Affliction and Oppression (Roman Missal) | Oración en la aflicción y la opresión (Misal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0646 Memorare to Saint Joseph, for Migrants and Refugees | Memorare a san José, por los migrantes y refugiados | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0650 Psalm for Those without a Home (Psalm 146) | Salmo por quienes no tienen hogar (Salmo 146) | machine translation of the book's English (back-translation recall 0.76) | machine | no |
+| Spanish (es) | cpl-0676 The Canticle of the Creatures (St. Francis of Assisi) | El Cántico de las criaturas (san Francisco de Asís) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0677 Prayer for Creation (Psalm 104) | Oración por la creación (Salmo 104) | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Spanish (es) | cpl-0678 Canticle of Creation (Daniel 3) | Cántico de la creación (Daniel 3) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0688 Collect for the First Sunday of Advent (Roman Missal) | Colecta del primer domingo de Adviento (Misal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0689 Traditional Advent Prayer (Rorate Caeli spirit) | Oración tradicional de Adviento (en el espíritu del Rorate Caeli) | machine translation of the book's English (back-translation recall 0.89) | machine | no |
 | Spanish (es) | cpl-0690 Short Advent Aspiration | Breve jaculatoria de Adviento | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0691 Collect for the Nativity of the Lord (Mass at Night) | Colecta de la Natividad del Señor (Misa de la noche) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0692 Prayer of St. Leo the Great on the Nativity | Oración de san León Magno sobre la Natividad | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0693 Short Christmas Prayer | Breve oración de Navidad | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0694 Traditional Prayer for the New Year | Oración tradicional para el Año Nuevo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0695 Prayer of Dedication for the New Year | Oración de consagración para el Año Nuevo | machine translation of the book's English (back-translation recall 0.88) | machine | no |
 | Spanish (es) | cpl-0696 Short New Year Aspiration | Breve jaculatoria de Año Nuevo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0697 Collect for Ash Wednesday (Roman Missal) | Colecta del Miércoles de Ceniza (Misal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0698 Prayer of St. Ephrem the Syrian (Lenten Prayer) | Oración de san Efrén el Sirio (oración de Cuaresma) | machine translation of the book's English (back-translation recall 0.72) | machine | no |
 | Spanish (es) | cpl-0699 Short Lenten Aspiration | Breve jaculatoria de Cuaresma | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0700 Prayer for Holy Week | Oración para la Semana Santa | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0701 Prayer of Accompaniment in the Passion | Oración para acompañar a Jesús en su Pasión | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0702 Short Aspiration Based on Philippians 2:8 | Breve jaculatoria basada en Filipenses 2:8 | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| Spanish (es) | cpl-0703 Collect for Palm Sunday (Roman Missal) | Colecta del Domingo de Ramos (Misal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0704 Prayer with the Palms | Oración con los ramos | machine translation of the book's English (back-translation recall 0.94) | machine | no |
 | Spanish (es) | cpl-0705 Short Palm Sunday Aspiration | Breve jaculatoria del Domingo de Ramos | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0706 Collect for Holy Thursday (Evening Mass of the Lord’s Supper) | Colecta del Jueves Santo (Misa de la Cena del Señor) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0707 Prayer before the Blessed Sacrament on Holy Thursday | Oración ante el Santísimo Sacramento el Jueves Santo | machine translation of the book's English (back-translation recall 0.93) | machine | no |
 | Spanish (es) | cpl-0708 Short Holy Thursday Aspiration | Breve jaculatoria del Jueves Santo | machine translation of the book's English (back-translation recall 0.86) | machine | no |
+| Spanish (es) | cpl-0709 Prayer before Communion, for Good Friday | Oración antes de la Comunión, para el Viernes Santo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0710 Prayer at the Foot of the Cross | Oración al pie de la Cruz | machine translation of the book's English (back-translation recall 0.74) | machine | no |
 | Spanish (es) | cpl-0711 Short Good Friday Aspiration | Breve jaculatoria del Viernes Santo | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| Spanish (es) | cpl-0712 Prayer for Holy Saturday | Oración para el Sábado Santo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0713 Prayer of Waiting on Holy Saturday | Oración de espera en el Sábado Santo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0714 Short Holy Saturday Aspiration | Breve jaculatoria del Sábado Santo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0715 Collect for Easter Sunday (Roman Missal) | Colecta del Domingo de Pascua (Misal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0716 Easter Prayer of St. John Chrysostom (excerpt) | Oración pascual de san Juan Crisóstomo (fragmento) | machine translation of the book's English (back-translation recall 0.93) | machine | no |
 | Spanish (es) | cpl-0717 Short Easter Aspiration | Breve jaculatoria de Pascua | machine translation of the book's English (back-translation recall 0.75) | machine | no |
+| Spanish (es) | cpl-0718 Collect for Pentecost Sunday (Roman Missal) | Colecta del Domingo de Pentecostés (Misal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0719 Sequence Prayer (Veni Sancte Spiritus – excerpt) | Oración de la Secuencia (Veni Sancte Spiritus, fragmento) | machine translation of the book's English (back-translation recall 0.69) | machine | no |
 | Spanish (es) | cpl-0720 Short Pentecost Aspiration | Breve jaculatoria de Pentecostés | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0721 Collect for Ordinary Time (sample from the Roman Missal) | Colecta del Tiempo Ordinario (ejemplo del Misal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0722 Prayer for Fidelity in Ordinary Time | Oración por la fidelidad en el Tiempo Ordinario | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0723 Short Ordinary Time Aspiration | Breve jaculatoria del Tiempo Ordinario | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0724 Collect for All Saints (Roman Missal) | Colecta de Todos los Santos (Misal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0725 Prayer to All the Saints | Oración a todos los santos | machine translation of the book's English (back-translation recall 0.94) | machine | no |
 | Spanish (es) | cpl-0726 Short All Saints Aspiration | Breve jaculatoria de Todos los Santos | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0727 Traditional Prayer for the Faithful Departed | Oración tradicional por los fieles difuntos | machine translation of the book's English (back-translation recall 0.7) | machine | no |
+| Spanish (es) | cpl-0728 Collect for All Souls (Roman Missal) | Colecta de los Fieles Difuntos (Misal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0729 Prayer Based on Wisdom 3:1–3 | Oración basada en Sabiduría 3:1–3 | machine translation of the book's English (back-translation recall 0.88) | machine | no |
 | French (fr) | cpl-0077 The Morning Offering | L’offrande du matin | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0101 Prayer from Philippians 4:6–7 | Prière de Philippiens 4:6–7 | machine translation of the book's English (back-translation recall 0.91) | machine | no |
 | French (fr) | cpl-0132 Traditional Evening Offering (St. Alphonsus tradition) | Offrande traditionnelle du soir (tradition de saint Alphonse) | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| French (fr) | cpl-0135 Short Compline Invocation for Sleep | Brève invocation des Complies pour le sommeil | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0139 Prayer for Physical Healing | Prière pour la guérison physique | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0140 Prayer to St. Raphael the Archangel | Prière à saint Raphaël Archange | machine translation of the book's English (back-translation recall 0.96) | machine | no |
 | French (fr) | cpl-0141 Prayer of St. Alphonsus Liguori for the Sick | Prière de saint Alphonse de Liguori pour les malades | machine translation of the book's English (back-translation recall 0.95) | machine | no |
 | French (fr) | cpl-0142 Traditional Catholic Prayer Before Surgery | Prière catholique traditionnelle avant une opération | machine translation of the book's English (back-translation recall 0.83) | machine | no |
@@ -393,17 +452,27 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | French (fr) | cpl-0170 Prayer for Freedom from Emotional Burdens | Prière pour être libéré des fardeaux intérieurs | machine translation of the book's English (back-translation recall 0.8) | machine | no |
 | French (fr) | cpl-0171 Prayer to St. Dymphna for Emotional Healing | Prière à sainte Dymphne pour la guérison intérieure | machine translation of the book's English (back-translation recall 0.96) | machine | no |
 | French (fr) | cpl-0172 Prayer for Healing of the Soul | Prière pour la guérison de l’âme | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| French (fr) | cpl-0173 Act of Spiritual Healing | Acte de guérison spirituelle | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0174 Prayer for Interior Purification | Prière pour la purification intérieure | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0175 Prayer for a Person Suffering from Addiction | Prière pour une personne souffrant d’une addiction | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0176 Prayer for Freedom from Addiction | Prière pour la libération d’une dépendance | machine translation of the book's English (back-translation recall 0.84) | machine | no |
 | French (fr) | cpl-0177 Prayer to St. Maximilian Kolbe for Those in Addiction | Prière à saint Maximilien Kolbe pour les personnes dépendantes | machine translation of the book's English (back-translation recall 0.95) | machine | no |
 | French (fr) | cpl-0178 Prayer for Healing of Traumatic Wounds | Prière pour la guérison des blessures d’un traumatisme | machine translation of the book's English (back-translation recall 0.92) | machine | no |
 | French (fr) | cpl-0179 Prayer for Freedom from the Effects of Trauma | Prière pour être libéré des effets d’un traumatisme | machine translation of the book's English (back-translation recall 0.91) | machine | no |
 | French (fr) | cpl-0180 Prayer of Entrustment After Trauma | Prière de confiance après un traumatisme | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| French (fr) | cpl-0181 Traditional Prayer for the Dying | Prière traditionnelle pour les mourants | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0182 Prayer for a Peaceful Death | Prière pour une mort paisible | machine translation of the book's English (back-translation recall 0.83) | machine | no |
 | French (fr) | cpl-0183 Traditional Triple Invocation of the Holy Family | Triple invocation traditionnelle à la Sainte Famille | machine translation of the book's English (back-translation recall 0.85) | machine | no |
 | French (fr) | cpl-0184 Prayer for Those Who Care for the Sick | Prière pour ceux qui soignent les malades | machine translation of the book's English (back-translation recall 0.92) | machine | no |
 | French (fr) | cpl-0185 Prayer to St. Camillus for Caregivers | Prière à saint Camille pour les aidants | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0186 Prayer for Strength for Caregivers | Prière pour fortifier les aidants | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| French (fr) | cpl-0214 Blessing of a Home (Roman Ritual) | Bénédiction d’une maison (Rituel romain) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0223 Prayer Based on the Canticle of Zechariah | Prière d’après le Cantique de Zacharie | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| French (fr) | cpl-0241 The Miserere (Psalm 51) | Le Miserere (Psaume 51) | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| French (fr) | cpl-0242 Prayer for Sincere Repentance | Prière pour un repentir sincère | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0258 Traditional Divine Mercy Aspiration | Invocation traditionnelle à la Divine Miséricorde | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0259 Prayer for Divine Mercy | Prière à la Divine Miséricorde | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0278 Prayer for Detachment | Prière pour le détachement | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0289 Prayer for Divine Protection | Prière pour la protection divine | machine translation of the book's English (back-translation recall 0.76) | machine | no |
 | French (fr) | cpl-0290 Prayer of Entrustment for Protection | Prière de remise de soi pour la protection | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | French (fr) | cpl-0291 Traditional Prayer for Protection | Prière traditionnelle de protection | machine translation of the book's English (back-translation recall 0.88) | machine | no |
@@ -412,6 +481,7 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | French (fr) | cpl-0294 Prayer for Protection (from the Universal Prayer, Pope Clement XI) | Prière de protection (de la Prière universelle du pape Clément XI) | machine translation of the book's English (back-translation recall 0.75) | machine | no |
 | French (fr) | cpl-0295 Evening Prayer for Safe Rest | Prière du soir pour un repos paisible | machine translation of the book's English (back-translation recall 0.84) | machine | no |
 | French (fr) | cpl-0296 Evening Entrustment for Protection | Remise de soi du soir pour la protection | machine translation of the book's English (back-translation recall 0.81) | machine | no |
+| French (fr) | cpl-0297 Traditional Evening Aspiration (from Compline) | Invocation traditionnelle du soir (des Complies) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0298 The Prayer to St. Michael the Archangel (Pope Leo XIII) | Prière à saint Michel Archange (pape Léon XIII) | machine translation of the book's English (back-translation recall 0.8) | machine | no |
 | French (fr) | cpl-0299 Longer Prayer to St. Michael | Prière plus longue à saint Michel | machine translation of the book's English (back-translation recall 0.74) | machine | no |
 | French (fr) | cpl-0300 Short Invocation to St. Michael | Brève invocation à saint Michel | machine translation of the book's English (back-translation recall 0.8) | machine | no |
@@ -438,6 +508,7 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | French (fr) | cpl-0322 Prayer for the Protection and Holiness of Children | Prière pour la protection et la sainteté des enfants | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0323 Prayer to the Holy Family for Children | Prière à la Sainte Famille pour les enfants | machine translation of the book's English (back-translation recall 0.91) | machine | no |
 | French (fr) | cpl-0324 Traditional Prayer for Children | Prière traditionnelle pour les enfants | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0325 Blessing Prayer for the Home | Prière de bénédiction pour la maison | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0326 Prayer for Peace and Protection in the Home | Prière pour la paix et la protection du foyer | machine translation of the book's English (back-translation recall 0.89) | machine | no |
 | French (fr) | cpl-0327 Traditional Blessing of the Home (short) | Bénédiction traditionnelle de la maison (brève) | machine translation of the book's English (back-translation recall 0.91) | machine | no |
 | French (fr) | cpl-0328 Prayer for Safety While Driving | Prière pour la sécurité au volant | machine translation of the book's English (back-translation recall 0.84) | machine | no |
@@ -473,9 +544,11 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | French (fr) | cpl-0359 Prayer of Gratitude for Friends | Prière de gratitude pour les amis | machine translation of the book's English (back-translation recall 0.93) | machine | no |
 | French (fr) | cpl-0360 Traditional Prayer for Friends | Prière traditionnelle pour les amis | machine translation of the book's English (back-translation recall 0.75) | machine | no |
 | French (fr) | cpl-0361 The Trisagion | Le Trisagion | machine translation of the book's English (back-translation recall 0.86) | machine | no |
-| French (fr) | cpl-0363 Traditional Aspiration for Mercy | Oraison jaculatoire traditionnelle pour la miséricorde | machine translation of the book's English (back-translation recall 0.91) | machine | no |
+| French (fr) | cpl-0362 Prayer for the Mercy of God | Prière pour la miséricorde de Dieu | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0363 Traditional Aspiration for Mercy | Invocation traditionnelle à la miséricorde | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0364 Prayer of Praise for Creation | Prière de louange pour la création | machine translation of the book's English (back-translation recall 0.95) | machine | no |
 | French (fr) | cpl-0365 Canticle-Inspired Prayer for Creation | Prière pour la création inspirée du Cantique | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0366 Traditional Praise of Creation (from the Canticle of the Creatures) | Louange traditionnelle de la création (du Cantique des créatures) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0367 Prayer of Thanksgiving for Answered Prayer | Prière d’action de grâce pour une prière exaucée | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | French (fr) | cpl-0368 Prayer After God Has Answered | Prière après que Dieu a répondu | machine translation of the book's English (back-translation recall 0.87) | machine | no |
 | French (fr) | cpl-0369 Traditional Thanksgiving for Favors Received | Action de grâce traditionnelle pour les faveurs reçues | machine translation of the book's English (back-translation recall 1.0) | machine | no |
@@ -485,6 +558,7 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | French (fr) | cpl-0373 Prayer of St. Francis of Assisi for Joy | Prière de saint François d’Assise pour la joie | machine translation of the book's English (back-translation recall 0.89) | machine | no |
 | French (fr) | cpl-0374 Prayer for the Joy of the Holy Spirit (inspired by St. Paul and the saints) | Prière pour la joie de l’Esprit Saint (inspirée de saint Paul et des saints) | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | French (fr) | cpl-0375 Short Aspiration for Joy | Brève invocation pour la joie | machine translation of the book's English (back-translation recall 0.75) | machine | no |
+| French (fr) | cpl-0376 Counsel of St. John of the Cross in Darkness | Conseil de saint Jean de la Croix dans l’obscurité | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0377 Prayer of St. Elizabeth of the Trinity in Darkness | Prière de sainte Élisabeth de la Trinité dans l’obscurité | machine translation of the book's English (back-translation recall 0.88) | machine | no |
 | French (fr) | cpl-0378 Traditional Prayer in Darkness | Prière traditionnelle dans l’obscurité | machine translation of the book's English (back-translation recall 0.78) | machine | no |
 | French (fr) | cpl-0379 Prayer of St. Augustine for a New Start | Prière de saint Augustin pour un nouveau départ | machine translation of the book's English (back-translation recall 0.85) | machine | no |
@@ -506,11 +580,24 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | French (fr) | cpl-0396 Traditional Prayer for Spiritual Renewal | Prière traditionnelle pour le renouveau spirituel | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | French (fr) | cpl-0397 Prayer Based on Isaiah 26:3 | Prière inspirée d’Isaïe 26, 3 | machine translation of the book's English (back-translation recall 0.83) | machine | no |
 | French (fr) | cpl-0398 Prayer for the Peace of Christ | Prière pour la paix du Christ | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| French (fr) | cpl-0399 Prayer for Peace Based on Psalm 4 | Prière pour la paix d’après le Psaume 4 | machine translation of the book's English (back-translation recall 0.86) | machine | no |
+| French (fr) | cpl-0424 Prayer to the Holy Family for an Adoptive Family | Prière à la Sainte Famille pour une famille adoptive | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0516 Prayer before Mass (traditional) | Prière avant la messe (traditionnelle) | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| French (fr) | cpl-0527 Act of Humility | Acte d’humilité | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0543 Collect for a Deceased Bishop (Roman Missal) | Collecte pour un évêque défunt (Missel romain) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0553 Prayer for Missionaries (Roman Missal) | Prière pour les missionnaires (Missel romain) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0565 Opening of Morning Prayer (Liturgy of the Hours) | Ouverture des Laudes (Liturgie des Heures) | machine translation of the book's English (back-translation recall 0.75) | machine | no |
+| French (fr) | cpl-0566 Benedictus (Canticle of Zechariah) | Benedictus (Cantique de Zacharie) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0567 Splendor Paternae Gloriae (excerpt) — St. Ambrose | Splendor Paternae Gloriae (extrait) — saint Ambroise | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| French (fr) | cpl-0568 Opening of Evening Prayer (Liturgy of the Hours) | Ouverture des Vêpres (Liturgie des Heures) | machine translation of the book's English (back-translation recall 0.92) | machine | no |
 | French (fr) | cpl-0569 Magnificat (Canticle of Mary) | Magnificat (Cantique de Marie) | machine translation of the book's English (back-translation recall 0.82) | machine | no |
 | French (fr) | cpl-0570 Collect for Evening (traditional) | Collecte du soir (traditionnelle) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0571 The Angelus | L’Angélus | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0572 Daytime Prayer Opening (Liturgy of the Hours) | Ouverture de l’Office du milieu du jour (Liturgie des Heures) | machine translation of the book's English (back-translation recall 0.86) | machine | no |
+| French (fr) | cpl-0573 Prayer Based on Psalm 121(120):5–6 | Prière d’après le Psaume 121(120):5–6 | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| French (fr) | cpl-0574 Night Prayer Antiphon (Compline) | Antienne des Complies | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0575 Nunc Dimittis (Canticle of Simeon) | Nunc dimittis (Cantique de Syméon) | machine translation of the book's English (back-translation recall 0.65) | machine | no |
+| French (fr) | cpl-0576 Intention Before Sleep (taught to St. Gertrude) | Intention avant le sommeil (enseignée à sainte Gertrude) | machine translation of the book's English (back-translation recall 0.96) | machine | no |
 | French (fr) | cpl-0577 Morning Offering | Offrande du matin | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0578 Prayer of St. Alphonsus Liguori upon Rising | Prière de saint Alphonse de Liguori au lever | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0579 Glory to Thee, Our God (traditional) | Gloire à toi, notre Dieu (traditionnel) | machine translation of the book's English (back-translation recall 0.91) | machine | no |
@@ -528,12 +615,16 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | French (fr) | cpl-0593 Invocation of Mary, Seat of Wisdom | Invocation à Marie, Trône de la Sagesse | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0594 Scriptural Petition | Demande tirée de l’Écriture | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0595 Offering of Bodily Effort | Offrande de l’effort physique | machine translation of the book's English (back-translation recall 0.88) | machine | no |
-| French (fr) | cpl-0596 Words of St. Paul | Paroles de saint Paul | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| French (fr) | cpl-0596 Words of St. Paul | Paroles de saint Paul | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0597 Short Aspiration of the Holy Family | Brève invocation à la Sainte Famille | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0598 Prayer Based on 2 Timothy 1:7 | Prière inspirée de 2 Timothée 1, 7 | machine translation of the book's English (back-translation recall 0.87) | machine | no |
+| French (fr) | cpl-0599 Prayer Based on Joshua 1:9 | Prière d’après Josué 1:9 | machine translation of the book's English (back-translation recall 0.88) | machine | no |
 | French (fr) | cpl-0600 Prayer to the Holy Spirit (Cardinal Mercier) | Prière à l’Esprit Saint (cardinal Mercier) | machine translation of the book's English (back-translation recall 0.96) | machine | no |
 | French (fr) | cpl-0601 Te Deum | Te Deum | machine translation of the book's English (back-translation recall 0.85) | machine | no |
+| French (fr) | cpl-0602 Jubilate Deo (Psalm 100) | Jubilate Deo (Psaume 100) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0603 Short Act of Thanksgiving | Bref acte d’action de grâce | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| French (fr) | cpl-0604 Prayer of Thanksgiving at the New Year (Roman Missal) | Prière d’action de grâce au Nouvel An (Missel romain) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0605 Collect of Mary, Mother of God | Collecte de sainte Marie, Mère de Dieu | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0606 Act of Hope | Acte d’espérance | machine translation of the book's English (back-translation recall 0.93) | machine | no |
 | French (fr) | cpl-0607 Thanksgiving for the Gift of Life | Action de grâce pour le don de la vie | machine translation of the book's English (back-translation recall 0.95) | machine | no |
 | French (fr) | cpl-0608 Prayer Based on Psalm 90:12 | Prière inspirée du Psaume 90, 12 | machine translation of the book's English (back-translation recall 0.87) | machine | no |
@@ -554,6 +645,7 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | French (fr) | cpl-0624 St. Ambrose on Mourning and Confession | Saint Ambroise sur le deuil et la confession | machine translation of the book's English (back-translation recall 0.8) | machine | no |
 | French (fr) | cpl-0625 Prayer of St. John Chrysostom for the Departed | Prière de saint Jean Chrysostome pour les défunts | machine translation of the book's English (back-translation recall 0.89) | machine | no |
 | French (fr) | cpl-0626 Eternal Rest (ancient liturgical prayer) | Repos éternel (ancienne prière liturgique) | machine translation of the book's English (back-translation recall 0.81) | machine | no |
+| French (fr) | cpl-0627 Subvenite: Come to His/Her Aid, Saints of God (funeral responsory) | Subvenite : Venez à son aide, saints de Dieu (répons des funérailles) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0628 St. Augustine on Prayers for the Dead | Saint Augustin sur les prières pour les défunts | machine translation of the book's English (back-translation recall 0.76) | machine | no |
 | French (fr) | cpl-0630 St. John Chrysostom on Aiding the Departed | Saint Jean Chrysostome sur le secours aux défunts | machine translation of the book's English (back-translation recall 0.76) | machine | no |
 | French (fr) | cpl-0631 Prayer of St. Gertrude the Great | Prière de sainte Gertrude la Grande | machine translation of the book's English (back-translation recall 0.77) | machine | no |
@@ -561,36 +653,59 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | French (fr) | cpl-0634 Prayer on the Anniversary of a Deceased Person | Prière pour l’anniversaire d’un défunt | machine translation of the book's English (back-translation recall 0.96) | machine | no |
 | French (fr) | cpl-0635 Prayer for the Anniversary of a Burial | Prière pour l’anniversaire d’une inhumation | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0636 Traditional Prayer on an Anniversary of Death | Prière traditionnelle pour un anniversaire de décès | machine translation of the book's English (back-translation recall 0.76) | machine | no |
+| French (fr) | cpl-0642 Prayer in Affliction and Oppression (Roman Missal) | Prière dans l’affliction et l’oppression (Missel romain) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0646 Memorare to Saint Joseph, for Migrants and Refugees | Souvenez-vous à saint Joseph, pour les migrants et les réfugiés | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0650 Psalm for Those without a Home (Psalm 146) | Psaume pour ceux qui sont sans abri (Psaume 146) | machine translation of the book's English (back-translation recall 0.76) | machine | no |
+| French (fr) | cpl-0676 The Canticle of the Creatures (St. Francis of Assisi) | Le Cantique des créatures (saint François d’Assise) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0677 Prayer for Creation (Psalm 104) | Prière pour la création (Psaume 104) | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| French (fr) | cpl-0678 Canticle of Creation (Daniel 3) | Cantique de la création (Daniel 3) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0688 Collect for the First Sunday of Advent (Roman Missal) | Collecte du premier dimanche de l’Avent (Missel romain) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0689 Traditional Advent Prayer (Rorate Caeli spirit) | Prière traditionnelle de l’Avent (dans l’esprit du Rorate Caeli) | machine translation of the book's English (back-translation recall 0.89) | machine | no |
 | French (fr) | cpl-0690 Short Advent Aspiration | Courte invocation de l’Avent | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0691 Collect for the Nativity of the Lord (Mass at Night) | Collecte de la Nativité du Seigneur (messe de la nuit) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0692 Prayer of St. Leo the Great on the Nativity | Prière de saint Léon le Grand sur la Nativité | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0693 Short Christmas Prayer | Brève prière de Noël | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0694 Traditional Prayer for the New Year | Prière traditionnelle pour la nouvelle année | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | French (fr) | cpl-0695 Prayer of Dedication for the New Year | Prière de consécration pour la nouvelle année | machine translation of the book's English (back-translation recall 0.94) | machine | no |
 | French (fr) | cpl-0696 Short New Year Aspiration | Courte invocation pour la nouvelle année | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0697 Collect for Ash Wednesday (Roman Missal) | Collecte du mercredi des Cendres (Missel romain) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0698 Prayer of St. Ephrem the Syrian (Lenten Prayer) | Prière de saint Éphrem le Syrien (prière de Carême) | machine translation of the book's English (back-translation recall 0.66) | machine | no |
 | French (fr) | cpl-0699 Short Lenten Aspiration | Courte invocation de Carême | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0700 Prayer for Holy Week | Prière pour la Semaine sainte | machine translation of the book's English (back-translation recall 0.95) | machine | no |
 | French (fr) | cpl-0701 Prayer of Accompaniment in the Passion | Prière pour accompagner Jésus dans sa Passion | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0702 Short Aspiration Based on Philippians 2:8 | Courte invocation d’après Philippiens 2, 8 | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| French (fr) | cpl-0703 Collect for Palm Sunday (Roman Missal) | Collecte du dimanche des Rameaux (Missel romain) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0704 Prayer with the Palms | Prière avec les rameaux | machine translation of the book's English (back-translation recall 0.89) | machine | no |
 | French (fr) | cpl-0705 Short Palm Sunday Aspiration | Courte invocation du dimanche des Rameaux | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0706 Collect for Holy Thursday (Evening Mass of the Lord’s Supper) | Collecte du Jeudi saint (messe en mémoire de la Cène du Seigneur) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0707 Prayer before the Blessed Sacrament on Holy Thursday | Prière devant le Saint-Sacrement le Jeudi saint | machine translation of the book's English (back-translation recall 0.93) | machine | no |
 | French (fr) | cpl-0708 Short Holy Thursday Aspiration | Courte invocation du Jeudi saint | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0709 Prayer before Communion, for Good Friday | Prière avant la communion, pour le Vendredi saint | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0710 Prayer at the Foot of the Cross | Prière au pied de la Croix | machine translation of the book's English (back-translation recall 0.78) | machine | no |
 | French (fr) | cpl-0711 Short Good Friday Aspiration | Courte invocation du Vendredi saint | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0712 Prayer for Holy Saturday | Prière pour le Samedi saint | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0713 Prayer of Waiting on Holy Saturday | Prière d’attente le Samedi saint | machine translation of the book's English (back-translation recall 0.93) | machine | no |
 | French (fr) | cpl-0714 Short Holy Saturday Aspiration | Courte invocation du Samedi saint | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0715 Collect for Easter Sunday (Roman Missal) | Collecte du dimanche de Pâques (Missel romain) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0716 Easter Prayer of St. John Chrysostom (excerpt) | Prière pascale de saint Jean Chrysostome (extrait) | machine translation of the book's English (back-translation recall 0.8) | machine | no |
 | French (fr) | cpl-0717 Short Easter Aspiration | Courte invocation de Pâques | machine translation of the book's English (back-translation recall 0.75) | machine | no |
+| French (fr) | cpl-0718 Collect for Pentecost Sunday (Roman Missal) | Collecte du dimanche de Pentecôte (Missel romain) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0719 Sequence Prayer (Veni Sancte Spiritus – excerpt) | Prière de la Séquence (Veni Sancte Spiritus, extrait) | machine translation of the book's English (back-translation recall 0.69) | machine | no |
 | French (fr) | cpl-0720 Short Pentecost Aspiration | Courte invocation de la Pentecôte | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0721 Collect for Ordinary Time (sample from the Roman Missal) | Collecte du Temps ordinaire (exemple tiré du Missel romain) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0722 Prayer for Fidelity in Ordinary Time | Prière pour la fidélité au Temps ordinaire | machine translation of the book's English (back-translation recall 0.95) | machine | no |
 | French (fr) | cpl-0723 Short Ordinary Time Aspiration | Courte invocation du Temps ordinaire | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0724 Collect for All Saints (Roman Missal) | Collecte de la Toussaint (Missel romain) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0725 Prayer to All the Saints | Prière à tous les saints | machine translation of the book's English (back-translation recall 0.94) | machine | no |
 | French (fr) | cpl-0726 Short All Saints Aspiration | Courte invocation de la Toussaint | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0727 Traditional Prayer for the Faithful Departed | Prière traditionnelle pour les fidèles défunts | machine translation of the book's English (back-translation recall 0.7) | machine | no |
+| French (fr) | cpl-0728 Collect for All Souls (Roman Missal) | Collecte de la Commémoration des fidèles défunts (Missel romain) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0729 Prayer Based on Wisdom 3:1–3 | Prière d’après Sagesse 3, 1–3 | machine translation of the book's English (back-translation recall 0.82) | machine | no |
 | Portuguese (pt) | cpl-0077 The Morning Offering | O oferecimento da manhã | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0101 Prayer from Philippians 4:6–7 | Oração de Filipenses 4:6–7 | machine translation of the book's English (back-translation recall 0.91) | machine | no |
 | Portuguese (pt) | cpl-0132 Traditional Evening Offering (St. Alphonsus tradition) | Oferecimento tradicional da noite (tradição de Santo Afonso) | machine translation of the book's English (back-translation recall 0.87) | machine | no |
+| Portuguese (pt) | cpl-0135 Short Compline Invocation for Sleep | Breve invocação de Completas para o sono | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0139 Prayer for Physical Healing | Oração pela cura física | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0140 Prayer to St. Raphael the Archangel | Oração a São Rafael Arcanjo | machine translation of the book's English (back-translation recall 0.96) | machine | no |
 | Portuguese (pt) | cpl-0141 Prayer of St. Alphonsus Liguori for the Sick | Oração de Santo Afonso Maria de Ligório pelos doentes | machine translation of the book's English (back-translation recall 0.95) | machine | no |
 | Portuguese (pt) | cpl-0142 Traditional Catholic Prayer Before Surgery | Oração católica tradicional antes de uma cirurgia | machine translation of the book's English (back-translation recall 0.89) | machine | no |
@@ -623,17 +738,27 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | Portuguese (pt) | cpl-0170 Prayer for Freedom from Emotional Burdens | Oração para a libertação de fardos emocionais | machine translation of the book's English (back-translation recall 0.87) | machine | no |
 | Portuguese (pt) | cpl-0171 Prayer to St. Dymphna for Emotional Healing | Oração a Santa Dinfna pela cura emocional | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0172 Prayer for Healing of the Soul | Oração pela cura da alma | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| Portuguese (pt) | cpl-0173 Act of Spiritual Healing | Ato de cura espiritual | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0174 Prayer for Interior Purification | Oração pela purificação interior | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0175 Prayer for a Person Suffering from Addiction | Oração por uma pessoa que sofre de dependência | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0176 Prayer for Freedom from Addiction | Oração pela libertação da dependência | machine translation of the book's English (back-translation recall 0.96) | machine | no |
 | Portuguese (pt) | cpl-0177 Prayer to St. Maximilian Kolbe for Those in Addiction | Oração a São Maximiliano Kolbe pelos que sofrem de dependência | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0178 Prayer for Healing of Traumatic Wounds | Oração pela cura de feridas traumáticas | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0179 Prayer for Freedom from the Effects of Trauma | Oração para a libertação dos efeitos de um trauma | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0180 Prayer of Entrustment After Trauma | Oração de entrega depois de um trauma | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Portuguese (pt) | cpl-0181 Traditional Prayer for the Dying | Oração tradicional pelos moribundos | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0182 Prayer for a Peaceful Death | Oração por uma morte em paz | machine translation of the book's English (back-translation recall 0.94) | machine | no |
 | Portuguese (pt) | cpl-0183 Traditional Triple Invocation of the Holy Family | Tripla invocação tradicional à Sagrada Família | machine translation of the book's English (back-translation recall 0.92) | machine | no |
 | Portuguese (pt) | cpl-0184 Prayer for Those Who Care for the Sick | Oração por quem cuida dos doentes | machine translation of the book's English (back-translation recall 0.83) | machine | no |
 | Portuguese (pt) | cpl-0185 Prayer to St. Camillus for Caregivers | Oração a São Camilo pelos cuidadores | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0186 Prayer for Strength for Caregivers | Oração por força para os cuidadores | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0214 Blessing of a Home (Roman Ritual) | Bênção de uma casa (Ritual Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0223 Prayer Based on the Canticle of Zechariah | Oração baseada no Cântico de Zacarias | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| Portuguese (pt) | cpl-0241 The Miserere (Psalm 51) | O Miserere (Salmo 51) | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Portuguese (pt) | cpl-0242 Prayer for Sincere Repentance | Oração por um arrependimento sincero | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0258 Traditional Divine Mercy Aspiration | Jaculatória tradicional à Divina Misericórdia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0259 Prayer for Divine Mercy | Oração à Divina Misericórdia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0278 Prayer for Detachment | Oração pelo desapego | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0289 Prayer for Divine Protection | Oração pela proteção divina | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | Portuguese (pt) | cpl-0290 Prayer of Entrustment for Protection | Oração de entrega para pedir proteção | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | Portuguese (pt) | cpl-0291 Traditional Prayer for Protection | Oração tradicional de proteção | machine translation of the book's English (back-translation recall 0.88) | machine | no |
@@ -642,6 +767,7 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | Portuguese (pt) | cpl-0294 Prayer for Protection (from the Universal Prayer, Pope Clement XI) | Oração de proteção (da Oração universal do Papa Clemente XI) | machine translation of the book's English (back-translation recall 0.75) | machine | no |
 | Portuguese (pt) | cpl-0295 Evening Prayer for Safe Rest | Oração da noite por um descanso seguro | machine translation of the book's English (back-translation recall 0.84) | machine | no |
 | Portuguese (pt) | cpl-0296 Evening Entrustment for Protection | Entrega da noite para pedir proteção | machine translation of the book's English (back-translation recall 0.71) | machine | no |
+| Portuguese (pt) | cpl-0297 Traditional Evening Aspiration (from Compline) | Jaculatória tradicional da noite (de Completas) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0298 The Prayer to St. Michael the Archangel (Pope Leo XIII) | Oração a São Miguel Arcanjo (Papa Leão XIII) | machine translation of the book's English (back-translation recall 0.83) | machine | no |
 | Portuguese (pt) | cpl-0299 Longer Prayer to St. Michael | Oração mais longa a São Miguel | machine translation of the book's English (back-translation recall 0.76) | machine | no |
 | Portuguese (pt) | cpl-0300 Short Invocation to St. Michael | Breve invocação a São Miguel | machine translation of the book's English (back-translation recall 0.8) | machine | no |
@@ -668,6 +794,7 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | Portuguese (pt) | cpl-0322 Prayer for the Protection and Holiness of Children | Oração pela proteção e santidade das crianças | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0323 Prayer to the Holy Family for Children | Oração à Sagrada Família pelas crianças | machine translation of the book's English (back-translation recall 0.96) | machine | no |
 | Portuguese (pt) | cpl-0324 Traditional Prayer for Children | Oração tradicional pelas crianças | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0325 Blessing Prayer for the Home | Oração de bênção para a casa | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0326 Prayer for Peace and Protection in the Home | Oração pela paz e proteção do lar | machine translation of the book's English (back-translation recall 0.89) | machine | no |
 | Portuguese (pt) | cpl-0327 Traditional Blessing of the Home (short) | Bênção tradicional da casa (breve) | machine translation of the book's English (back-translation recall 0.91) | machine | no |
 | Portuguese (pt) | cpl-0328 Prayer for Safety While Driving | Oração pela segurança ao conduzir | machine translation of the book's English (back-translation recall 0.95) | machine | no |
@@ -703,9 +830,11 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | Portuguese (pt) | cpl-0359 Prayer of Gratitude for Friends | Oração de gratidão pelos amigos | machine translation of the book's English (back-translation recall 0.93) | machine | no |
 | Portuguese (pt) | cpl-0360 Traditional Prayer for Friends | Oração tradicional pelos amigos | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0361 The Trisagion | O Triságio | machine translation of the book's English (back-translation recall 1.0) | machine | no |
-| Portuguese (pt) | cpl-0363 Traditional Aspiration for Mercy | Jaculatória tradicional à misericórdia | machine translation of the book's English (back-translation recall 0.91) | machine | no |
+| Portuguese (pt) | cpl-0362 Prayer for the Mercy of God | Oração pela misericórdia de Deus | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0363 Traditional Aspiration for Mercy | Jaculatória tradicional à misericórdia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0364 Prayer of Praise for Creation | Oração de louvor pela criação | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0365 Canticle-Inspired Prayer for Creation | Oração pela criação inspirada no Cântico | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0366 Traditional Praise of Creation (from the Canticle of the Creatures) | Louvor tradicional da criação (do Cântico das Criaturas) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0367 Prayer of Thanksgiving for Answered Prayer | Oração de ação de graças por uma prece atendida | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | Portuguese (pt) | cpl-0368 Prayer After God Has Answered | Oração depois de Deus ter respondido | machine translation of the book's English (back-translation recall 0.8) | machine | no |
 | Portuguese (pt) | cpl-0369 Traditional Thanksgiving for Favors Received | Ação de graças tradicional pelos favores recebidos | machine translation of the book's English (back-translation recall 1.0) | machine | no |
@@ -715,6 +844,7 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | Portuguese (pt) | cpl-0373 Prayer of St. Francis of Assisi for Joy | Oração de São Francisco de Assis pela alegria | machine translation of the book's English (back-translation recall 0.94) | machine | no |
 | Portuguese (pt) | cpl-0374 Prayer for the Joy of the Holy Spirit (inspired by St. Paul and the saints) | Oração pela alegria do Espírito Santo (inspirada em São Paulo e nos santos) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0375 Short Aspiration for Joy | Breve jaculatória pela alegria | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0376 Counsel of St. John of the Cross in Darkness | Conselho de São João da Cruz na escuridão | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0377 Prayer of St. Elizabeth of the Trinity in Darkness | Oração de Santa Isabel da Trindade na escuridão | machine translation of the book's English (back-translation recall 0.85) | machine | no |
 | Portuguese (pt) | cpl-0378 Traditional Prayer in Darkness | Oração tradicional na escuridão | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0379 Prayer of St. Augustine for a New Start | Oração de Santo Agostinho para um novo começo | machine translation of the book's English (back-translation recall 0.75) | machine | no |
@@ -736,11 +866,24 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | Portuguese (pt) | cpl-0396 Traditional Prayer for Spiritual Renewal | Oração tradicional pela renovação espiritual | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | Portuguese (pt) | cpl-0397 Prayer Based on Isaiah 26:3 | Oração baseada em Isaías 26,3 | machine translation of the book's English (back-translation recall 0.83) | machine | no |
 | Portuguese (pt) | cpl-0398 Prayer for the Peace of Christ | Oração pela paz de Cristo | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Portuguese (pt) | cpl-0399 Prayer for Peace Based on Psalm 4 | Oração pela paz baseada no Salmo 4 | machine translation of the book's English (back-translation recall 0.86) | machine | no |
+| Portuguese (pt) | cpl-0424 Prayer to the Holy Family for an Adoptive Family | Oração à Sagrada Família por uma família adotiva | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0516 Prayer before Mass (traditional) | Oração antes da Missa (tradicional) | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Portuguese (pt) | cpl-0527 Act of Humility | Ato de humildade | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0543 Collect for a Deceased Bishop (Roman Missal) | Coleta por um bispo defunto (Missal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0553 Prayer for Missionaries (Roman Missal) | Oração pelos missionários (Missal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0565 Opening of Morning Prayer (Liturgy of the Hours) | Abertura de Laudes (Liturgia das Horas) | machine translation of the book's English (back-translation recall 0.75) | machine | no |
+| Portuguese (pt) | cpl-0566 Benedictus (Canticle of Zechariah) | Benedictus (Cântico de Zacarias) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0567 Splendor Paternae Gloriae (excerpt) — St. Ambrose | Splendor Paternae Gloriae (excerto) — Santo Ambrósio | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Portuguese (pt) | cpl-0568 Opening of Evening Prayer (Liturgy of the Hours) | Abertura de Vésperas (Liturgia das Horas) | machine translation of the book's English (back-translation recall 0.92) | machine | no |
 | Portuguese (pt) | cpl-0569 Magnificat (Canticle of Mary) | Magnificat (Cântico de Maria) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0570 Collect for Evening (traditional) | Coleta da tarde (tradicional) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0571 The Angelus | O Angelus | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0572 Daytime Prayer Opening (Liturgy of the Hours) | Abertura da Hora intermédia (Liturgia das Horas) | machine translation of the book's English (back-translation recall 0.86) | machine | no |
+| Portuguese (pt) | cpl-0573 Prayer Based on Psalm 121(120):5–6 | Oração baseada no Salmo 121(120):5–6 | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| Portuguese (pt) | cpl-0574 Night Prayer Antiphon (Compline) | Antífona de Completas | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0575 Nunc Dimittis (Canticle of Simeon) | Nunc dimittis (Cântico de Simeão) | machine translation of the book's English (back-translation recall 0.76) | machine | no |
+| Portuguese (pt) | cpl-0576 Intention Before Sleep (taught to St. Gertrude) | Intenção antes de dormir (ensinada a Santa Gertrudes) | machine translation of the book's English (back-translation recall 0.96) | machine | no |
 | Portuguese (pt) | cpl-0577 Morning Offering | Oferecimento da manhã | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0578 Prayer of St. Alphonsus Liguori upon Rising | Oração de Santo Afonso Maria de Ligório ao levantar | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0579 Glory to Thee, Our God (traditional) | Glória a Ti, nosso Deus (tradicional) | machine translation of the book's English (back-translation recall 0.91) | machine | no |
@@ -758,12 +901,16 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | Portuguese (pt) | cpl-0593 Invocation of Mary, Seat of Wisdom | Invocação a Maria, Sede da Sabedoria | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0594 Scriptural Petition | Pedido bíblico | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0595 Offering of Bodily Effort | Oferecimento do esforço físico | machine translation of the book's English (back-translation recall 0.88) | machine | no |
-| Portuguese (pt) | cpl-0596 Words of St. Paul | Palavras de São Paulo | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| Portuguese (pt) | cpl-0596 Words of St. Paul | Palavras de São Paulo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0597 Short Aspiration of the Holy Family | Breve jaculatória à Sagrada Família | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0598 Prayer Based on 2 Timothy 1:7 | Oração baseada em 2 Timóteo 1,7 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0599 Prayer Based on Joshua 1:9 | Oração baseada em Josué 1:9 | machine translation of the book's English (back-translation recall 0.88) | machine | no |
 | Portuguese (pt) | cpl-0600 Prayer to the Holy Spirit (Cardinal Mercier) | Oração ao Espírito Santo (cardeal Mercier) | machine translation of the book's English (back-translation recall 0.96) | machine | no |
 | Portuguese (pt) | cpl-0601 Te Deum | Te Deum | machine translation of the book's English (back-translation recall 0.85) | machine | no |
+| Portuguese (pt) | cpl-0602 Jubilate Deo (Psalm 100) | Jubilate Deo (Salmo 100) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0603 Short Act of Thanksgiving | Breve ato de ação de graças | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Portuguese (pt) | cpl-0604 Prayer of Thanksgiving at the New Year (Roman Missal) | Oração de ação de graças no Ano Novo (Missal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0605 Collect of Mary, Mother of God | Coleta de Santa Maria, Mãe de Deus | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0606 Act of Hope | Ato de esperança | machine translation of the book's English (back-translation recall 0.93) | machine | no |
 | Portuguese (pt) | cpl-0607 Thanksgiving for the Gift of Life | Ação de graças pelo dom da vida | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0608 Prayer Based on Psalm 90:12 | Oração baseada no Salmo 90,12 | machine translation of the book's English (back-translation recall 0.87) | machine | no |
@@ -784,6 +931,7 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | Portuguese (pt) | cpl-0624 St. Ambrose on Mourning and Confession | Santo Ambrósio sobre o luto e a confissão | machine translation of the book's English (back-translation recall 0.88) | machine | no |
 | Portuguese (pt) | cpl-0625 Prayer of St. John Chrysostom for the Departed | Oração de São João Crisóstomo pelos defuntos | machine translation of the book's English (back-translation recall 0.86) | machine | no |
 | Portuguese (pt) | cpl-0626 Eternal Rest (ancient liturgical prayer) | Descanso eterno (antiga oração litúrgica) | machine translation of the book's English (back-translation recall 0.81) | machine | no |
+| Portuguese (pt) | cpl-0627 Subvenite: Come to His/Her Aid, Saints of God (funeral responsory) | Subvenite: Vinde em seu auxílio, santos de Deus (responsório fúnebre) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0628 St. Augustine on Prayers for the Dead | Santo Agostinho sobre as orações pelos mortos | machine translation of the book's English (back-translation recall 0.76) | machine | no |
 | Portuguese (pt) | cpl-0630 St. John Chrysostom on Aiding the Departed | São João Crisóstomo sobre a ajuda aos falecidos | machine translation of the book's English (back-translation recall 0.79) | machine | no |
 | Portuguese (pt) | cpl-0631 Prayer of St. Gertrude the Great | Oração de Santa Gertrudes, a Grande | machine translation of the book's English (back-translation recall 0.81) | machine | no |
@@ -791,36 +939,59 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | Portuguese (pt) | cpl-0634 Prayer on the Anniversary of a Deceased Person | Oração no aniversário de um falecido | machine translation of the book's English (back-translation recall 0.96) | machine | no |
 | Portuguese (pt) | cpl-0635 Prayer for the Anniversary of a Burial | Oração no aniversário de um sepultamento | machine translation of the book's English (back-translation recall 0.91) | machine | no |
 | Portuguese (pt) | cpl-0636 Traditional Prayer on an Anniversary of Death | Oração tradicional num aniversário de falecimento | machine translation of the book's English (back-translation recall 0.82) | machine | no |
+| Portuguese (pt) | cpl-0642 Prayer in Affliction and Oppression (Roman Missal) | Oração na aflição e na opressão (Missal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0646 Memorare to Saint Joseph, for Migrants and Refugees | Lembrai-Vos a São José, pelos migrantes e refugiados | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0650 Psalm for Those without a Home (Psalm 146) | Salmo pelos que não têm casa (Salmo 146) | machine translation of the book's English (back-translation recall 0.76) | machine | no |
+| Portuguese (pt) | cpl-0676 The Canticle of the Creatures (St. Francis of Assisi) | O Cântico das Criaturas (São Francisco de Assis) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0677 Prayer for Creation (Psalm 104) | Oração pela criação (Salmo 104) | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Portuguese (pt) | cpl-0678 Canticle of Creation (Daniel 3) | Cântico da criação (Daniel 3) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0688 Collect for the First Sunday of Advent (Roman Missal) | Coleta do primeiro domingo do Advento (Missal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0689 Traditional Advent Prayer (Rorate Caeli spirit) | Oração tradicional do Advento (no espírito do Rorate Caeli) | machine translation of the book's English (back-translation recall 0.89) | machine | no |
 | Portuguese (pt) | cpl-0690 Short Advent Aspiration | Breve jaculatória do Advento | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0691 Collect for the Nativity of the Lord (Mass at Night) | Coleta da Natividade do Senhor (Missa da noite) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0692 Prayer of St. Leo the Great on the Nativity | Oração de São Leão Magno sobre a Natividade | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0693 Short Christmas Prayer | Breve oração de Natal | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0694 Traditional Prayer for the New Year | Oração tradicional para o Ano Novo | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | Portuguese (pt) | cpl-0695 Prayer of Dedication for the New Year | Oração de consagração para o Ano Novo | machine translation of the book's English (back-translation recall 0.94) | machine | no |
 | Portuguese (pt) | cpl-0696 Short New Year Aspiration | Breve jaculatória de Ano Novo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0697 Collect for Ash Wednesday (Roman Missal) | Coleta de Quarta-feira de Cinzas (Missal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0698 Prayer of St. Ephrem the Syrian (Lenten Prayer) | Oração de Santo Efrém, o Sírio (oração da Quaresma) | machine translation of the book's English (back-translation recall 0.76) | machine | no |
 | Portuguese (pt) | cpl-0699 Short Lenten Aspiration | Breve jaculatória da Quaresma | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0700 Prayer for Holy Week | Oração para a Semana Santa | machine translation of the book's English (back-translation recall 0.95) | machine | no |
 | Portuguese (pt) | cpl-0701 Prayer of Accompaniment in the Passion | Oração para acompanhar Jesus na Paixão | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0702 Short Aspiration Based on Philippians 2:8 | Breve jaculatória baseada em Filipenses 2,8 | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| Portuguese (pt) | cpl-0703 Collect for Palm Sunday (Roman Missal) | Coleta do Domingo de Ramos (Missal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0704 Prayer with the Palms | Oração com os ramos | machine translation of the book's English (back-translation recall 0.94) | machine | no |
 | Portuguese (pt) | cpl-0705 Short Palm Sunday Aspiration | Breve jaculatória do Domingo de Ramos | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0706 Collect for Holy Thursday (Evening Mass of the Lord’s Supper) | Coleta de Quinta-feira Santa (Missa da Ceia do Senhor) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0707 Prayer before the Blessed Sacrament on Holy Thursday | Oração diante do Santíssimo Sacramento na Quinta-feira Santa | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0708 Short Holy Thursday Aspiration | Breve jaculatória da Quinta-feira Santa | machine translation of the book's English (back-translation recall 0.86) | machine | no |
+| Portuguese (pt) | cpl-0709 Prayer before Communion, for Good Friday | Oração antes da Comunhão, para Sexta-feira Santa | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0710 Prayer at the Foot of the Cross | Oração aos pés da Cruz | machine translation of the book's English (back-translation recall 0.74) | machine | no |
 | Portuguese (pt) | cpl-0711 Short Good Friday Aspiration | Breve jaculatória da Sexta-feira Santa | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| Portuguese (pt) | cpl-0712 Prayer for Holy Saturday | Oração para Sábado Santo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0713 Prayer of Waiting on Holy Saturday | Oração de espera no Sábado Santo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0714 Short Holy Saturday Aspiration | Breve jaculatória do Sábado Santo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0715 Collect for Easter Sunday (Roman Missal) | Coleta do Domingo de Páscoa (Missal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0716 Easter Prayer of St. John Chrysostom (excerpt) | Oração pascal de São João Crisóstomo (excerto) | machine translation of the book's English (back-translation recall 0.93) | machine | no |
 | Portuguese (pt) | cpl-0717 Short Easter Aspiration | Breve jaculatória da Páscoa | machine translation of the book's English (back-translation recall 0.75) | machine | no |
+| Portuguese (pt) | cpl-0718 Collect for Pentecost Sunday (Roman Missal) | Coleta do Domingo de Pentecostes (Missal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0719 Sequence Prayer (Veni Sancte Spiritus – excerpt) | Oração da Sequência (Veni Sancte Spiritus, excerto) | machine translation of the book's English (back-translation recall 0.69) | machine | no |
 | Portuguese (pt) | cpl-0720 Short Pentecost Aspiration | Breve jaculatória de Pentecostes | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0721 Collect for Ordinary Time (sample from the Roman Missal) | Coleta do Tempo Comum (exemplo do Missal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0722 Prayer for Fidelity in Ordinary Time | Oração pela fidelidade no Tempo Comum | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0723 Short Ordinary Time Aspiration | Breve jaculatória do Tempo Comum | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0724 Collect for All Saints (Roman Missal) | Coleta de Todos os Santos (Missal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0725 Prayer to All the Saints | Oração a todos os santos | machine translation of the book's English (back-translation recall 0.94) | machine | no |
 | Portuguese (pt) | cpl-0726 Short All Saints Aspiration | Breve jaculatória de Todos os Santos | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0727 Traditional Prayer for the Faithful Departed | Oração tradicional pelos fiéis defuntos | machine translation of the book's English (back-translation recall 0.7) | machine | no |
+| Portuguese (pt) | cpl-0728 Collect for All Souls (Roman Missal) | Coleta dos Fiéis Defuntos (Missal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0729 Prayer Based on Wisdom 3:1–3 | Oração baseada em Sabedoria 3,1–3 | machine translation of the book's English (back-translation recall 0.94) | machine | no |
 | Italian (it) | cpl-0077 The Morning Offering | L’offerta del mattino | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| Italian (it) | cpl-0101 Prayer from Philippians 4:6–7 | Preghiera da Filippesi 4:6–7 | machine translation of the book's English (back-translation recall 0.91) | machine | no |
 | Italian (it) | cpl-0132 Traditional Evening Offering (St. Alphonsus tradition) | Offerta tradizionale della sera (tradizione di sant’Alfonso) | machine translation of the book's English (back-translation recall 0.97) | machine | no |
+| Italian (it) | cpl-0135 Short Compline Invocation for Sleep | Breve invocazione di Compieta per il sonno | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0139 Prayer for Physical Healing | Preghiera per la guarigione fisica | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0140 Prayer to St. Raphael the Archangel | Preghiera a san Raffaele Arcangelo | machine translation of the book's English (back-translation recall 0.92) | machine | no |
 | Italian (it) | cpl-0141 Prayer of St. Alphonsus Liguori for the Sick | Preghiera di sant’Alfonso Maria de’ Liguori per i malati | machine translation of the book's English (back-translation recall 0.98) | machine | no |
 | Italian (it) | cpl-0142 Traditional Catholic Prayer Before Surgery | Preghiera cattolica tradizionale prima di un intervento | machine translation of the book's English (back-translation recall 0.92) | machine | no |
@@ -853,17 +1024,27 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | Italian (it) | cpl-0170 Prayer for Freedom from Emotional Burdens | Preghiera per essere liberati dai pesi interiori | machine translation of the book's English (back-translation recall 0.8) | machine | no |
 | Italian (it) | cpl-0171 Prayer to St. Dymphna for Emotional Healing | Preghiera a santa Dinfna per la guarigione interiore | machine translation of the book's English (back-translation recall 0.96) | machine | no |
 | Italian (it) | cpl-0172 Prayer for Healing of the Soul | Preghiera per la guarigione dell’anima | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| Italian (it) | cpl-0173 Act of Spiritual Healing | Atto di guarigione spirituale | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0174 Prayer for Interior Purification | Preghiera per la purificazione interiore | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0175 Prayer for a Person Suffering from Addiction | Preghiera per una persona che soffre di dipendenza | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0176 Prayer for Freedom from Addiction | Preghiera per la liberazione dalla dipendenza | machine translation of the book's English (back-translation recall 0.88) | machine | no |
 | Italian (it) | cpl-0177 Prayer to St. Maximilian Kolbe for Those in Addiction | Preghiera a san Massimiliano Kolbe per chi vive una dipendenza | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0178 Prayer for Healing of Traumatic Wounds | Preghiera per la guarigione delle ferite di un trauma | machine translation of the book's English (back-translation recall 0.92) | machine | no |
 | Italian (it) | cpl-0179 Prayer for Freedom from the Effects of Trauma | Preghiera per essere liberati dagli effetti di un trauma | machine translation of the book's English (back-translation recall 0.91) | machine | no |
 | Italian (it) | cpl-0180 Prayer of Entrustment After Trauma | Preghiera di affidamento dopo un trauma | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0181 Traditional Prayer for the Dying | Preghiera tradizionale per i morenti | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0182 Prayer for a Peaceful Death | Preghiera per una morte serena | machine translation of the book's English (back-translation recall 0.89) | machine | no |
 | Italian (it) | cpl-0183 Traditional Triple Invocation of the Holy Family | Triplice invocazione tradizionale alla Santa Famiglia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0184 Prayer for Those Who Care for the Sick | Preghiera per chi assiste i malati | machine translation of the book's English (back-translation recall 0.83) | machine | no |
 | Italian (it) | cpl-0185 Prayer to St. Camillus for Caregivers | Preghiera a san Camillo per chi assiste | machine translation of the book's English (back-translation recall 0.94) | machine | no |
 | Italian (it) | cpl-0186 Prayer for Strength for Caregivers | Preghiera per dare forza a chi assiste | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0214 Blessing of a Home (Roman Ritual) | Benedizione di una casa (Rituale Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0223 Prayer Based on the Canticle of Zechariah | Preghiera dal Cantico di Zaccaria | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| Italian (it) | cpl-0241 The Miserere (Psalm 51) | Il Miserere (Salmo 51) | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Italian (it) | cpl-0242 Prayer for Sincere Repentance | Preghiera per un sincero pentimento | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0258 Traditional Divine Mercy Aspiration | Giaculatoria tradizionale alla Divina Misericordia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0259 Prayer for Divine Mercy | Preghiera alla Divina Misericordia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0278 Prayer for Detachment | Preghiera per il distacco | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0289 Prayer for Divine Protection | Preghiera per la protezione divina | machine translation of the book's English (back-translation recall 0.76) | machine | no |
 | Italian (it) | cpl-0290 Prayer of Entrustment for Protection | Preghiera di affidamento per la protezione | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | Italian (it) | cpl-0291 Traditional Prayer for Protection | Preghiera tradizionale di protezione | machine translation of the book's English (back-translation recall 1.0) | machine | no |
@@ -872,6 +1053,7 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | Italian (it) | cpl-0294 Prayer for Protection (from the Universal Prayer, Pope Clement XI) | Preghiera di protezione (dalla Preghiera universale di papa Clemente XI) | machine translation of the book's English (back-translation recall 0.75) | machine | no |
 | Italian (it) | cpl-0295 Evening Prayer for Safe Rest | Preghiera della sera per un riposo sicuro | machine translation of the book's English (back-translation recall 0.84) | machine | no |
 | Italian (it) | cpl-0296 Evening Entrustment for Protection | Affidamento della sera per la protezione | machine translation of the book's English (back-translation recall 0.76) | machine | no |
+| Italian (it) | cpl-0297 Traditional Evening Aspiration (from Compline) | Giaculatoria tradizionale della sera (da Compieta) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0298 The Prayer to St. Michael the Archangel (Pope Leo XIII) | Preghiera a san Michele Arcangelo (papa Leone XIII) | machine translation of the book's English (back-translation recall 0.87) | machine | no |
 | Italian (it) | cpl-0299 Longer Prayer to St. Michael | Preghiera più lunga a san Michele | machine translation of the book's English (back-translation recall 0.76) | machine | no |
 | Italian (it) | cpl-0300 Short Invocation to St. Michael | Breve invocazione a san Michele | machine translation of the book's English (back-translation recall 1.0) | machine | no |
@@ -898,6 +1080,7 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | Italian (it) | cpl-0322 Prayer for the Protection and Holiness of Children | Preghiera per la protezione e la santità dei bambini | machine translation of the book's English (back-translation recall 0.96) | machine | no |
 | Italian (it) | cpl-0323 Prayer to the Holy Family for Children | Preghiera alla Santa Famiglia per i bambini | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0324 Traditional Prayer for Children | Preghiera tradizionale per i bambini | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0325 Blessing Prayer for the Home | Preghiera di benedizione per la casa | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0326 Prayer for Peace and Protection in the Home | Preghiera per la pace e la protezione della casa | machine translation of the book's English (back-translation recall 0.89) | machine | no |
 | Italian (it) | cpl-0327 Traditional Blessing of the Home (short) | Benedizione tradizionale della casa (breve) | machine translation of the book's English (back-translation recall 0.91) | machine | no |
 | Italian (it) | cpl-0328 Prayer for Safety While Driving | Preghiera per la sicurezza alla guida | machine translation of the book's English (back-translation recall 0.79) | machine | no |
@@ -933,9 +1116,11 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | Italian (it) | cpl-0359 Prayer of Gratitude for Friends | Preghiera di gratitudine per gli amici | machine translation of the book's English (back-translation recall 0.8) | machine | no |
 | Italian (it) | cpl-0360 Traditional Prayer for Friends | Preghiera tradizionale per gli amici | machine translation of the book's English (back-translation recall 0.88) | machine | no |
 | Italian (it) | cpl-0361 The Trisagion | Il Trisagio | machine translation of the book's English (back-translation recall 1.0) | machine | no |
-| Italian (it) | cpl-0363 Traditional Aspiration for Mercy | Giaculatoria tradizionale alla misericordia | machine translation of the book's English (back-translation recall 0.91) | machine | no |
+| Italian (it) | cpl-0362 Prayer for the Mercy of God | Preghiera per la misericordia di Dio | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0363 Traditional Aspiration for Mercy | Giaculatoria tradizionale alla misericordia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0364 Prayer of Praise for Creation | Preghiera di lode per il creato | machine translation of the book's English (back-translation recall 1.0) | machine | no |
-| Italian (it) | cpl-0365 Canticle-Inspired Prayer for Creation | Preghiera per il creato ispirata al Cantico | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| Italian (it) | cpl-0365 Canticle-Inspired Prayer for Creation | Preghiera per il creato ispirata al Cantico | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0366 Traditional Praise of Creation (from the Canticle of the Creatures) | Lode tradizionale del creato (dal Cantico delle creature) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0367 Prayer of Thanksgiving for Answered Prayer | Preghiera di ringraziamento per una preghiera esaudita | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0368 Prayer After God Has Answered | Preghiera dopo che Dio ha risposto | machine translation of the book's English (back-translation recall 0.93) | machine | no |
 | Italian (it) | cpl-0369 Traditional Thanksgiving for Favors Received | Ringraziamento tradizionale per le grazie ricevute | machine translation of the book's English (back-translation recall 0.89) | machine | no |
@@ -945,6 +1130,7 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | Italian (it) | cpl-0373 Prayer of St. Francis of Assisi for Joy | Preghiera di san Francesco d’Assisi per la gioia | machine translation of the book's English (back-translation recall 0.89) | machine | no |
 | Italian (it) | cpl-0374 Prayer for the Joy of the Holy Spirit (inspired by St. Paul and the saints) | Preghiera per la gioia dello Spirito Santo (ispirata a san Paolo e ai santi) | machine translation of the book's English (back-translation recall 0.95) | machine | no |
 | Italian (it) | cpl-0375 Short Aspiration for Joy | Breve giaculatoria per la gioia | machine translation of the book's English (back-translation recall 0.75) | machine | no |
+| Italian (it) | cpl-0376 Counsel of St. John of the Cross in Darkness | Consiglio di san Giovanni della Croce nell’oscurità | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0377 Prayer of St. Elizabeth of the Trinity in Darkness | Preghiera di santa Elisabetta della Trinità nell’oscurità | machine translation of the book's English (back-translation recall 0.88) | machine | no |
 | Italian (it) | cpl-0378 Traditional Prayer in Darkness | Preghiera tradizionale nell’oscurità | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0379 Prayer of St. Augustine for a New Start | Preghiera di sant’Agostino per un nuovo inizio | machine translation of the book's English (back-translation recall 0.8) | machine | no |
@@ -966,11 +1152,24 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | Italian (it) | cpl-0396 Traditional Prayer for Spiritual Renewal | Preghiera tradizionale per il rinnovamento spirituale | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | Italian (it) | cpl-0397 Prayer Based on Isaiah 26:3 | Preghiera da Isaia 26,3 | machine translation of the book's English (back-translation recall 0.83) | machine | no |
 | Italian (it) | cpl-0398 Prayer for the Peace of Christ | Preghiera per la pace di Cristo | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| Italian (it) | cpl-0399 Prayer for Peace Based on Psalm 4 | Preghiera per la pace dal Salmo 4 | machine translation of the book's English (back-translation recall 0.86) | machine | no |
+| Italian (it) | cpl-0424 Prayer to the Holy Family for an Adoptive Family | Preghiera alla Santa Famiglia per una famiglia adottiva | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0516 Prayer before Mass (traditional) | Preghiera prima della Messa (tradizionale) | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Italian (it) | cpl-0527 Act of Humility | Atto di umiltà | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0543 Collect for a Deceased Bishop (Roman Missal) | Colletta per un vescovo defunto (Messale Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0553 Prayer for Missionaries (Roman Missal) | Preghiera per i missionari (Messale Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0565 Opening of Morning Prayer (Liturgy of the Hours) | Apertura delle Lodi (Liturgia delle Ore) | machine translation of the book's English (back-translation recall 0.75) | machine | no |
+| Italian (it) | cpl-0566 Benedictus (Canticle of Zechariah) | Benedictus (Cantico di Zaccaria) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0567 Splendor Paternae Gloriae (excerpt) — St. Ambrose | Splendor Paternae Gloriae (estratto) — sant’Ambrogio | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Italian (it) | cpl-0568 Opening of Evening Prayer (Liturgy of the Hours) | Apertura dei Vespri (Liturgia delle Ore) | machine translation of the book's English (back-translation recall 0.92) | machine | no |
 | Italian (it) | cpl-0569 Magnificat (Canticle of Mary) | Magnificat (Cantico di Maria) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0570 Collect for Evening (traditional) | Colletta della sera (tradizionale) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0571 The Angelus | L’Angelus | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Italian (it) | cpl-0572 Daytime Prayer Opening (Liturgy of the Hours) | Apertura dell’Ora media (Liturgia delle Ore) | machine translation of the book's English (back-translation recall 0.86) | machine | no |
+| Italian (it) | cpl-0573 Prayer Based on Psalm 121(120):5–6 | Preghiera dal Salmo 121(120):5–6 | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| Italian (it) | cpl-0574 Night Prayer Antiphon (Compline) | Antifona di Compieta | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0575 Nunc Dimittis (Canticle of Simeon) | Nunc dimittis (Cantico di Simeone) | machine translation of the book's English (back-translation recall 0.82) | machine | no |
+| Italian (it) | cpl-0576 Intention Before Sleep (taught to St. Gertrude) | Intenzione prima del sonno (insegnata a santa Gertrude) | machine translation of the book's English (back-translation recall 0.96) | machine | no |
 | Italian (it) | cpl-0577 Morning Offering | Offerta della giornata | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0578 Prayer of St. Alphonsus Liguori upon Rising | Preghiera di sant’Alfonso Maria de’ Liguori al risveglio | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0579 Glory to Thee, Our God (traditional) | Gloria a te, Dio nostro (tradizionale) | machine translation of the book's English (back-translation recall 0.95) | machine | no |
@@ -988,12 +1187,16 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | Italian (it) | cpl-0593 Invocation of Mary, Seat of Wisdom | Invocazione a Maria, Sede della Sapienza | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0594 Scriptural Petition | Supplica biblica | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0595 Offering of Bodily Effort | Offerta dello sforzo fisico | machine translation of the book's English (back-translation recall 0.88) | machine | no |
-| Italian (it) | cpl-0596 Words of St. Paul | Parole di san Paolo | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| Italian (it) | cpl-0596 Words of St. Paul | Parole di san Paolo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0597 Short Aspiration of the Holy Family | Breve giaculatoria alla Santa Famiglia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0598 Prayer Based on 2 Timothy 1:7 | Preghiera da 2 Timoteo 1,7 | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| Italian (it) | cpl-0599 Prayer Based on Joshua 1:9 | Preghiera da Giosuè 1:9 | machine translation of the book's English (back-translation recall 0.88) | machine | no |
 | Italian (it) | cpl-0600 Prayer to the Holy Spirit (Cardinal Mercier) | Preghiera allo Spirito Santo (cardinale Mercier) | machine translation of the book's English (back-translation recall 0.96) | machine | no |
 | Italian (it) | cpl-0601 Te Deum | Te Deum | machine translation of the book's English (back-translation recall 0.85) | machine | no |
+| Italian (it) | cpl-0602 Jubilate Deo (Psalm 100) | Jubilate Deo (Salmo 100) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0603 Short Act of Thanksgiving | Breve atto di ringraziamento | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Italian (it) | cpl-0604 Prayer of Thanksgiving at the New Year (Roman Missal) | Preghiera di ringraziamento per il Nuovo Anno (Messale Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0605 Collect of Mary, Mother of God | Colletta di Maria Santissima Madre di Dio | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0606 Act of Hope | Atto di speranza | machine translation of the book's English (back-translation recall 0.93) | machine | no |
 | Italian (it) | cpl-0607 Thanksgiving for the Gift of Life | Ringraziamento per il dono della vita | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0608 Prayer Based on Psalm 90:12 | Preghiera dal Salmo 90,12 | machine translation of the book's English (back-translation recall 0.93) | machine | no |
@@ -1014,6 +1217,7 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | Italian (it) | cpl-0624 St. Ambrose on Mourning and Confession | Sant’Ambrogio sul lutto e la confessione | machine translation of the book's English (back-translation recall 0.88) | machine | no |
 | Italian (it) | cpl-0625 Prayer of St. John Chrysostom for the Departed | Preghiera di san Giovanni Crisostomo per i defunti | machine translation of the book's English (back-translation recall 0.83) | machine | no |
 | Italian (it) | cpl-0626 Eternal Rest (ancient liturgical prayer) | L’eterno riposo (antica preghiera liturgica) | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| Italian (it) | cpl-0627 Subvenite: Come to His/Her Aid, Saints of God (funeral responsory) | Subvenite: Venite in suo aiuto, santi di Dio (responsorio delle esequie) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0628 St. Augustine on Prayers for the Dead | Sant’Agostino sulle preghiere per i defunti | machine translation of the book's English (back-translation recall 0.76) | machine | no |
 | Italian (it) | cpl-0630 St. John Chrysostom on Aiding the Departed | San Giovanni Crisostomo sull’aiuto ai defunti | machine translation of the book's English (back-translation recall 0.76) | machine | no |
 | Italian (it) | cpl-0631 Prayer of St. Gertrude the Great | Preghiera di santa Geltrude la Grande | machine translation of the book's English (back-translation recall 0.85) | machine | no |
@@ -1021,33 +1225,53 @@ Passed: 920 (prayer × language). Failed and kept in English: 64.
 | Italian (it) | cpl-0634 Prayer on the Anniversary of a Deceased Person | Preghiera nell’anniversario di un defunto | machine translation of the book's English (back-translation recall 0.96) | machine | no |
 | Italian (it) | cpl-0635 Prayer for the Anniversary of a Burial | Preghiera nell’anniversario di una sepoltura | machine translation of the book's English (back-translation recall 0.96) | machine | no |
 | Italian (it) | cpl-0636 Traditional Prayer on an Anniversary of Death | Preghiera tradizionale in un anniversario di morte | machine translation of the book's English (back-translation recall 0.82) | machine | no |
+| Italian (it) | cpl-0642 Prayer in Affliction and Oppression (Roman Missal) | Preghiera nell’afflizione e nell’oppressione (Messale Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0646 Memorare to Saint Joseph, for Migrants and Refugees | Memorare a san Giuseppe, per i migranti e i rifugiati | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0650 Psalm for Those without a Home (Psalm 146) | Salmo per chi è senza casa (Salmo 146) | machine translation of the book's English (back-translation recall 0.76) | machine | no |
+| Italian (it) | cpl-0676 The Canticle of the Creatures (St. Francis of Assisi) | Il Cantico delle creature (san Francesco d’Assisi) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0677 Prayer for Creation (Psalm 104) | Preghiera per il creato (Salmo 104) | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Italian (it) | cpl-0678 Canticle of Creation (Daniel 3) | Cantico della creazione (Daniele 3) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0688 Collect for the First Sunday of Advent (Roman Missal) | Colletta della prima domenica di Avvento (Messale Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0689 Traditional Advent Prayer (Rorate Caeli spirit) | Preghiera tradizionale d’Avvento (nello spirito del Rorate Caeli) | machine translation of the book's English (back-translation recall 0.94) | machine | no |
 | Italian (it) | cpl-0690 Short Advent Aspiration | Breve giaculatoria d’Avvento | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0691 Collect for the Nativity of the Lord (Mass at Night) | Colletta della Natività del Signore (Messa della notte) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0692 Prayer of St. Leo the Great on the Nativity | Preghiera di san Leone Magno sul Natale | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0693 Short Christmas Prayer | Breve preghiera di Natale | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0694 Traditional Prayer for the New Year | Preghiera tradizionale per il nuovo anno | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | Italian (it) | cpl-0695 Prayer of Dedication for the New Year | Preghiera di affidamento per il nuovo anno | machine translation of the book's English (back-translation recall 0.88) | machine | no |
 | Italian (it) | cpl-0696 Short New Year Aspiration | Breve giaculatoria per il nuovo anno | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0697 Collect for Ash Wednesday (Roman Missal) | Colletta del Mercoledì delle Ceneri (Messale Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0698 Prayer of St. Ephrem the Syrian (Lenten Prayer) | Preghiera di sant’Efrem il Siro (preghiera di Quaresima) | machine translation of the book's English (back-translation recall 0.66) | machine | no |
 | Italian (it) | cpl-0699 Short Lenten Aspiration | Breve giaculatoria di Quaresima | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0700 Prayer for Holy Week | Preghiera per la Settimana Santa | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | Italian (it) | cpl-0701 Prayer of Accompaniment in the Passion | Preghiera per accompagnare Gesù nella Passione | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0702 Short Aspiration Based on Philippians 2:8 | Breve giaculatoria da Filippesi 2,8 | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| Italian (it) | cpl-0703 Collect for Palm Sunday (Roman Missal) | Colletta della Domenica delle Palme (Messale Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0704 Prayer with the Palms | Preghiera con le palme | machine translation of the book's English (back-translation recall 0.94) | machine | no |
 | Italian (it) | cpl-0705 Short Palm Sunday Aspiration | Breve giaculatoria della Domenica delle Palme | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0706 Collect for Holy Thursday (Evening Mass of the Lord’s Supper) | Colletta del Giovedì Santo (Messa nella Cena del Signore) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0707 Prayer before the Blessed Sacrament on Holy Thursday | Preghiera davanti al Santissimo Sacramento il Giovedì Santo | machine translation of the book's English (back-translation recall 0.87) | machine | no |
 | Italian (it) | cpl-0708 Short Holy Thursday Aspiration | Breve giaculatoria del Giovedì Santo | machine translation of the book's English (back-translation recall 0.86) | machine | no |
+| Italian (it) | cpl-0709 Prayer before Communion, for Good Friday | Preghiera prima della Comunione, per il Venerdì Santo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0710 Prayer at the Foot of the Cross | Preghiera ai piedi della Croce | machine translation of the book's English (back-translation recall 0.81) | machine | no |
 | Italian (it) | cpl-0711 Short Good Friday Aspiration | Breve giaculatoria del Venerdì Santo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0712 Prayer for Holy Saturday | Preghiera per il Sabato Santo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0713 Prayer of Waiting on Holy Saturday | Preghiera dell’attesa il Sabato Santo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0714 Short Holy Saturday Aspiration | Breve giaculatoria del Sabato Santo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0715 Collect for Easter Sunday (Roman Missal) | Colletta della Domenica di Pasqua (Messale Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0716 Easter Prayer of St. John Chrysostom (excerpt) | Preghiera pasquale di san Giovanni Crisostomo (estratto) | machine translation of the book's English (back-translation recall 0.93) | machine | no |
 | Italian (it) | cpl-0717 Short Easter Aspiration | Breve giaculatoria di Pasqua | machine translation of the book's English (back-translation recall 0.75) | machine | no |
+| Italian (it) | cpl-0718 Collect for Pentecost Sunday (Roman Missal) | Colletta della Domenica di Pentecoste (Messale Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0719 Sequence Prayer (Veni Sancte Spiritus – excerpt) | Preghiera della Sequenza (Veni Sancte Spiritus, estratto) | machine translation of the book's English (back-translation recall 0.62) | machine | no |
 | Italian (it) | cpl-0720 Short Pentecost Aspiration | Breve giaculatoria di Pentecoste | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0721 Collect for Ordinary Time (sample from the Roman Missal) | Colletta del Tempo Ordinario (esempio dal Messale Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0722 Prayer for Fidelity in Ordinary Time | Preghiera per la fedeltà nel Tempo Ordinario | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0723 Short Ordinary Time Aspiration | Breve giaculatoria del Tempo Ordinario | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0724 Collect for All Saints (Roman Missal) | Colletta di Tutti i Santi (Messale Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0725 Prayer to All the Saints | Preghiera a tutti i santi | machine translation of the book's English (back-translation recall 0.94) | machine | no |
 | Italian (it) | cpl-0726 Short All Saints Aspiration | Breve giaculatoria di Tutti i Santi | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0727 Traditional Prayer for the Faithful Departed | Preghiera tradizionale per i fedeli defunti | machine translation of the book's English (back-translation recall 0.8) | machine | no |
+| Italian (it) | cpl-0728 Collect for All Souls (Roman Missal) | Colletta della Commemorazione dei fedeli defunti (Messale Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0729 Prayer Based on Wisdom 3:1–3 | Preghiera basata su Sapienza 3,1–3 | machine translation of the book's English (back-translation recall 0.76) | machine | no |
 
 Failures (kept in English):
@@ -1055,66 +1279,38 @@ Failures (kept in English):
 | Language | Prayer | Reason |
 |---|---|---|
 | Spanish (es) | cpl-0157 St. John of God (1495–1550) founded the Brothers | sentences 5≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (biographical note and a second prayer merged into one); kept in English |
-| Spanish (es) | cpl-0181 Traditional Prayer for the Dying | sentences 4≠0; back-translation recall 0.00; meaning: ICEL wording (Pastoral Care of the Sick, 1982), found during translation; excluded, see audit addendum |
 | Spanish (es) | cpl-0301 Traditional Prayer to the Guardian Angel | back-translation recall 0.31 |
 | Spanish (es) | cpl-0335 Prayer of General Thanksgiving | sentences 3≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain copyright: Book of Common Prayer (1662) General Thanksgiving, Crown rights in the UK; kept in English |
-| Spanish (es) | cpl-0362 Prayer for the Mercy of God | sentences 3≠0; back-translation recall 0.00; meaning: copyright: closing prayer of the Divine Mercy Chaplet in the Marian Fathers’ translation of St Faustina’s Diary (© 1987); kept in English |
-| Spanish (es) | cpl-0376 Counsel of St. John of the Cross in Darkness | sentences 3≠0; back-translation recall 0.00; meaning: copyright: English of St John of the Cross, Letter 19, follows the ICS Publications translation (Kavanaugh/Rodriguez, ©); kept in English |
 | Spanish (es) | cpl-0393 Words of St. Thérèse of Lisieux on Providence | sentences 1≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain source: quotation attributed to St Thérèse of Lisieux whose English follows a modern copyrighted translation and whose original could not be confirmed; kept in English |
-| Spanish (es) | cpl-0566 Benedictus (Canticle of Zechariah) | sentences 1≠0; ellipses differ; back-translation recall 0.00; meaning: garbled extraction: title and text mix commentary, a numbered heading and the prayer; kept in English |
-| Spanish (es) | cpl-0576 Intention Before Sleep (taught to St. Gertrude) | sentences 1≠0; ellipses differ; back-translation recall 0.00; meaning: garbled extraction: title and text mix commentary, a numbered heading and the prayer; kept in English |
 | Spanish (es) | cpl-0580 Prayer to St. Christopher | sentences 5≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain source: modern rhyming verse with no traceable author or date, copyright status unconfirmed; kept in English |
 | Spanish (es) | cpl-0585 Counsel of St. Francis de Sales | lines 2≠1; sentences 2≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain attribution: text not traced to St Francis de Sales; kept in English so the attribution is not repeated |
-| Spanish (es) | cpl-0599 Prayer Based on Joshua 1:9 | sentences 3≠2 |
-| Spanish (es) | cpl-0604 Prayer of Thanksgiving at the New Year (Roman Missal) | sentences 3≠0; back-translation recall 0.00; meaning: copyrighted: USCCB New Year blessing from the Book of Blessings (ICEL/USCCB); kept in English |
 | Spanish (es) | cpl-0621 Prayer for Widows and Widowers | lines 2≠1; sentences 7≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (fragment of a footnote merged into the prayer); kept in English |
 | Spanish (es) | cpl-0629 From St. Augustine’s The City of God (Book 21) and On | sentences 6≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
 | Spanish (es) | cpl-0633 Psalm 130 (De Profundis), one of the seven Penitential | sentences 5≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
 | French (fr) | cpl-0157 St. John of God (1495–1550) founded the Brothers | sentences 5≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (biographical note and a second prayer merged into one); kept in English |
-| French (fr) | cpl-0181 Traditional Prayer for the Dying | sentences 4≠0; back-translation recall 0.00; meaning: ICEL wording (Pastoral Care of the Sick, 1982), found during translation; excluded, see audit addendum |
 | French (fr) | cpl-0301 Traditional Prayer to the Guardian Angel | back-translation recall 0.23 |
 | French (fr) | cpl-0335 Prayer of General Thanksgiving | sentences 3≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain copyright: Book of Common Prayer (1662) General Thanksgiving, Crown rights in the UK; kept in English |
-| French (fr) | cpl-0362 Prayer for the Mercy of God | sentences 3≠0; back-translation recall 0.00; meaning: copyright: closing prayer of the Divine Mercy Chaplet in the Marian Fathers’ translation of St Faustina’s Diary (© 1987); kept in English |
-| French (fr) | cpl-0376 Counsel of St. John of the Cross in Darkness | sentences 3≠0; back-translation recall 0.00; meaning: copyright: English of St John of the Cross, Letter 19, follows the ICS Publications translation (Kavanaugh/Rodriguez, ©); kept in English |
 | French (fr) | cpl-0393 Words of St. Thérèse of Lisieux on Providence | sentences 1≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain source: quotation attributed to St Thérèse of Lisieux whose English follows a modern copyrighted translation and whose original could not be confirmed; kept in English |
-| French (fr) | cpl-0566 Benedictus (Canticle of Zechariah) | sentences 1≠0; ellipses differ; back-translation recall 0.00; meaning: garbled extraction: title and text mix commentary, a numbered heading and the prayer; kept in English |
-| French (fr) | cpl-0576 Intention Before Sleep (taught to St. Gertrude) | sentences 1≠0; ellipses differ; back-translation recall 0.00; meaning: garbled extraction: title and text mix commentary, a numbered heading and the prayer; kept in English |
 | French (fr) | cpl-0580 Prayer to St. Christopher | sentences 5≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain source: modern rhyming verse with no traceable author or date, copyright status unconfirmed; kept in English |
 | French (fr) | cpl-0585 Counsel of St. Francis de Sales | lines 2≠1; sentences 2≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain attribution: text not traced to St Francis de Sales; kept in English so the attribution is not repeated |
-| French (fr) | cpl-0599 Prayer Based on Joshua 1:9 | sentences 3≠2 |
-| French (fr) | cpl-0604 Prayer of Thanksgiving at the New Year (Roman Missal) | sentences 3≠0; back-translation recall 0.00; meaning: copyrighted: USCCB New Year blessing from the Book of Blessings (ICEL/USCCB); kept in English |
 | French (fr) | cpl-0621 Prayer for Widows and Widowers | lines 2≠1; sentences 7≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (fragment of a footnote merged into the prayer); kept in English |
 | French (fr) | cpl-0629 From St. Augustine’s The City of God (Book 21) and On | sentences 6≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
 | French (fr) | cpl-0633 Psalm 130 (De Profundis), one of the seven Penitential | sentences 5≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
 | Portuguese (pt) | cpl-0157 St. John of God (1495–1550) founded the Brothers | sentences 5≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (biographical note and a second prayer merged into one); kept in English |
-| Portuguese (pt) | cpl-0181 Traditional Prayer for the Dying | sentences 4≠0; back-translation recall 0.00; meaning: ICEL wording (Pastoral Care of the Sick, 1982), found during translation; excluded, see audit addendum |
 | Portuguese (pt) | cpl-0301 Traditional Prayer to the Guardian Angel | back-translation recall 0.23 |
 | Portuguese (pt) | cpl-0335 Prayer of General Thanksgiving | sentences 3≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain copyright: Book of Common Prayer (1662) General Thanksgiving, Crown rights in the UK; kept in English |
-| Portuguese (pt) | cpl-0362 Prayer for the Mercy of God | sentences 3≠0; back-translation recall 0.00; meaning: copyright: closing prayer of the Divine Mercy Chaplet in the Marian Fathers’ translation of St Faustina’s Diary (© 1987); kept in English |
-| Portuguese (pt) | cpl-0376 Counsel of St. John of the Cross in Darkness | sentences 3≠0; back-translation recall 0.00; meaning: copyright: English of St John of the Cross, Letter 19, follows the ICS Publications translation (Kavanaugh/Rodriguez, ©); kept in English |
 | Portuguese (pt) | cpl-0393 Words of St. Thérèse of Lisieux on Providence | sentences 1≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain source: quotation attributed to St Thérèse of Lisieux whose English follows a modern copyrighted translation and whose original could not be confirmed; kept in English |
-| Portuguese (pt) | cpl-0566 Benedictus (Canticle of Zechariah) | sentences 1≠0; ellipses differ; back-translation recall 0.00; meaning: garbled extraction: title and text mix commentary, a numbered heading and the prayer; kept in English |
-| Portuguese (pt) | cpl-0576 Intention Before Sleep (taught to St. Gertrude) | sentences 1≠0; ellipses differ; back-translation recall 0.00; meaning: garbled extraction: title and text mix commentary, a numbered heading and the prayer; kept in English |
 | Portuguese (pt) | cpl-0580 Prayer to St. Christopher | sentences 5≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain source: modern rhyming verse with no traceable author or date, copyright status unconfirmed; kept in English |
 | Portuguese (pt) | cpl-0585 Counsel of St. Francis de Sales | lines 2≠1; sentences 2≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain attribution: text not traced to St Francis de Sales; kept in English so the attribution is not repeated |
-| Portuguese (pt) | cpl-0599 Prayer Based on Joshua 1:9 | sentences 3≠2 |
-| Portuguese (pt) | cpl-0604 Prayer of Thanksgiving at the New Year (Roman Missal) | sentences 3≠0; back-translation recall 0.00; meaning: copyrighted: USCCB New Year blessing from the Book of Blessings (ICEL/USCCB); kept in English |
 | Portuguese (pt) | cpl-0621 Prayer for Widows and Widowers | lines 2≠1; sentences 7≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (fragment of a footnote merged into the prayer); kept in English |
 | Portuguese (pt) | cpl-0629 From St. Augustine’s The City of God (Book 21) and On | sentences 6≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
 | Portuguese (pt) | cpl-0633 Psalm 130 (De Profundis), one of the seven Penitential | sentences 5≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
 | Italian (it) | cpl-0157 St. John of God (1495–1550) founded the Brothers | sentences 5≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (biographical note and a second prayer merged into one); kept in English |
-| Italian (it) | cpl-0181 Traditional Prayer for the Dying | sentences 4≠0; back-translation recall 0.00; meaning: ICEL wording (Pastoral Care of the Sick, 1982), found during translation; excluded, see audit addendum |
 | Italian (it) | cpl-0301 Traditional Prayer to the Guardian Angel | back-translation recall 0.31 |
 | Italian (it) | cpl-0335 Prayer of General Thanksgiving | sentences 3≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain copyright: Book of Common Prayer (1662) General Thanksgiving, Crown rights in the UK; kept in English |
-| Italian (it) | cpl-0362 Prayer for the Mercy of God | sentences 3≠0; back-translation recall 0.00; meaning: copyright: closing prayer of the Divine Mercy Chaplet in the Marian Fathers’ translation of St Faustina’s Diary (© 1987); kept in English |
-| Italian (it) | cpl-0376 Counsel of St. John of the Cross in Darkness | sentences 3≠0; back-translation recall 0.00; meaning: copyright: English of St John of the Cross, Letter 19, follows the ICS Publications translation (Kavanaugh/Rodriguez, ©); kept in English |
 | Italian (it) | cpl-0393 Words of St. Thérèse of Lisieux on Providence | sentences 1≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain source: quotation attributed to St Thérèse of Lisieux whose English follows a modern copyrighted translation and whose original could not be confirmed; kept in English |
-| Italian (it) | cpl-0566 Benedictus (Canticle of Zechariah) | sentences 1≠0; ellipses differ; back-translation recall 0.00; meaning: garbled extraction: title and text mix commentary, a numbered heading and the prayer; kept in English |
-| Italian (it) | cpl-0576 Intention Before Sleep (taught to St. Gertrude) | sentences 1≠0; ellipses differ; back-translation recall 0.00; meaning: garbled extraction: title and text mix commentary, a numbered heading and the prayer; kept in English |
 | Italian (it) | cpl-0580 Prayer to St. Christopher | sentences 5≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain source: modern rhyming verse with no traceable author or date, copyright status unconfirmed; kept in English |
 | Italian (it) | cpl-0585 Counsel of St. Francis de Sales | lines 2≠1; sentences 2≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain attribution: text not traced to St Francis de Sales; kept in English so the attribution is not repeated |
-| Italian (it) | cpl-0599 Prayer Based on Joshua 1:9 | sentences 3≠2 |
-| Italian (it) | cpl-0604 Prayer of Thanksgiving at the New Year (Roman Missal) | sentences 3≠0; back-translation recall 0.00; meaning: copyrighted: USCCB New Year blessing from the Book of Blessings (ICEL/USCCB); kept in English |
 | Italian (it) | cpl-0621 Prayer for Widows and Widowers | lines 2≠1; sentences 7≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (fragment of a footnote merged into the prayer); kept in English |
 | Italian (it) | cpl-0629 From St. Augustine’s The City of God (Book 21) and On | sentences 6≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
 | Italian (it) | cpl-0633 Psalm 130 (De Profundis), one of the seven Penitential | sentences 5≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
