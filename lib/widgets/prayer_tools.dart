@@ -10,6 +10,7 @@ import '../data/prayer_notes.dart';
 import '../models/need.dart';
 import '../models/prayer.dart';
 import 'complete_gate.dart';
+import 'text_entry_dialog.dart';
 
 /// Quiet tools under a prayer: copy the words, a private note, and a few
 /// related prayers. Kept in the page rather than the action bar.
@@ -42,38 +43,19 @@ class _PrayerToolsState extends State<PrayerTools> {
   }
 
   Future<void> _editNote() async {
-    final TextEditingController field =
-        TextEditingController(text: PrayerNotes.note(widget.original) ?? '');
-    final bool? ok = await showDialog<bool>(
-      context: context,
-      builder: (BuildContext context) => AlertDialog(
-        title: Text(S12.t('myNote')),
-        content: TextField(
-          key: const Key('note-field'),
-          controller: field,
-          maxLines: 6,
-          minLines: 3,
-          textCapitalization: TextCapitalization.sentences,
-          decoration: InputDecoration(hintText: S12.t('noteHint')),
-        ),
-        actions: <Widget>[
-          TextButton(
-            onPressed: () => Navigator.pop(context, false),
-            child: Text(S12.t('cancel')),
-          ),
-          TextButton(
-            key: const Key('note-save'),
-            onPressed: () => Navigator.pop(context, true),
-            child: Text(S12.t('save')),
-          ),
-        ],
-      ),
+    final String? text = await showTextEntryDialog(
+      context,
+      title: S12.t('myNote'),
+      initial: PrayerNotes.note(widget.original) ?? '',
+      hint: S12.t('noteHint'),
+      fieldKey: const Key('note-field'),
+      saveKey: const Key('note-save'),
     );
-    if (ok == true && mounted) {
-      setState(() => PrayerNotes.setNote(widget.original, field.text));
+    if (text != null && mounted) {
+      setState(() => PrayerNotes.setNote(widget.original, text));
     }
-    field.dispose();
   }
+
 
   @override
   Widget build(BuildContext context) {

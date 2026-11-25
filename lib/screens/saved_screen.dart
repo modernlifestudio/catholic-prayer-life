@@ -23,6 +23,7 @@ import '../widgets/app_segmented_control.dart';
 import '../widgets/empty_state_block.dart';
 import '../widgets/intention_row.dart';
 import '../widgets/journal_panel.dart';
+import '../widgets/text_entry_dialog.dart';
 import '../core/s12.dart';
 import '../data/intention_extras.dart';
 import '../widgets/saved_prayer_row.dart';
@@ -255,39 +256,19 @@ class _SavedScreenState extends State<SavedScreen> {
   }
 
   Future<void> _editReflection(Intention n) async {
-    final TextEditingController field = TextEditingController(
-      text: IntentionExtras.reflection(n.name) ?? '',
+    final String? text = await showTextEntryDialog(
+      context,
+      title: S12.t('optReflection'),
+      initial: IntentionExtras.reflection(n.name) ?? '',
+      hint: S12.t('reflectionHint'),
+      fieldKey: const Key('reflection-field'),
+      saveKey: const Key('reflection-save'),
     );
-    final bool? ok = await showDialog<bool>(
-      context: context,
-      builder: (BuildContext context) => AlertDialog(
-        title: Text(S12.t('optReflection')),
-        content: TextField(
-          key: const Key('reflection-field'),
-          controller: field,
-          maxLines: 6,
-          minLines: 3,
-          textCapitalization: TextCapitalization.sentences,
-          decoration: InputDecoration(hintText: S12.t('reflectionHint')),
-        ),
-        actions: <Widget>[
-          TextButton(
-            onPressed: () => Navigator.pop(context, false),
-            child: Text(S12.t('cancel')),
-          ),
-          TextButton(
-            key: const Key('reflection-save'),
-            onPressed: () => Navigator.pop(context, true),
-            child: Text(S12.t('save')),
-          ),
-        ],
-      ),
-    );
-    if (ok == true && mounted) {
-      setState(() => IntentionExtras.setReflection(n.name, field.text));
+    if (text != null && mounted) {
+      setState(() => IntentionExtras.setReflection(n.name, text));
     }
-    field.dispose();
   }
+
 
   void _openFind() {
     final ShellScope? shell = ShellScope.maybeOf(context);

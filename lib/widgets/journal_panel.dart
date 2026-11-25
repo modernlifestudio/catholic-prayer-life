@@ -7,6 +7,7 @@ import '../core/entitlement.dart';
 import '../core/s12.dart';
 import '../data/journal.dart';
 import 'paywall_sheet.dart';
+import 'text_entry_dialog.dart';
 
 /// The Journal segment of Saved. Private, on the device, Complete only.
 class JournalPanel extends StatefulWidget {
@@ -37,59 +38,20 @@ class _JournalPanelState extends State<JournalPanel> {
 
   Future<void> _new() async {
     String kind = Journal.kinds.first;
-    final TextEditingController field = TextEditingController();
-    final bool? ok = await showDialog<bool>(
-      context: context,
-      builder: (BuildContext context) => StatefulBuilder(
-        builder: (BuildContext context, StateSetter set) => AlertDialog(
-          title: Text(S12.t('journalNew')),
-          content: SingleChildScrollView(
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: <Widget>[
-                Wrap(
-                  spacing: 8,
-                  runSpacing: 4,
-                  children: <Widget>[
-                    for (final String k in Journal.kinds)
-                      ChoiceChip(
-                        key: Key('journal-kind-$k'),
-                        label: Text(S12.t(k)),
-                        selected: kind == k,
-                        onSelected: (_) => set(() => kind = k),
-                      ),
-                  ],
-                ),
-                const SizedBox(height: AppSpacing.gap16),
-                TextField(
-                  key: const Key('journal-field'),
-                  controller: field,
-                  maxLines: 6,
-                  minLines: 3,
-                  textCapitalization: TextCapitalization.sentences,
-                  decoration: InputDecoration(hintText: S12.t('journalHint')),
-                ),
-              ],
-            ),
-          ),
-          actions: <Widget>[
-            TextButton(
-              onPressed: () => Navigator.pop(context, false),
-              child: Text(S12.t('cancel')),
-            ),
-            TextButton(
-              key: const Key('journal-save'),
-              onPressed: () => Navigator.pop(context, true),
-              child: Text(S12.t('save')),
-            ),
-          ],
-        ),
-      ),
+    final String? text = await showTextEntryDialog(
+      context,
+      title: S12.t('journalNew'),
+      hint: S12.t('journalHint'),
+      fieldKey: const Key('journal-field'),
+      saveKey: const Key('journal-save'),
+      choices: Journal.kinds,
+      initialChoice: kind,
+      onChoice: (String k) => kind = k,
+      choiceKey: (String k) => Key('journal-kind-$k'),
     );
-    if (ok == true) Journal.instance.add(kind, field.text);
-    field.dispose();
+    if (text != null) Journal.instance.add(kind, text);
   }
+
 
   Future<void> _confirmDelete(JournalEntry e) async {
     final bool? ok = await showDialog<bool>(
