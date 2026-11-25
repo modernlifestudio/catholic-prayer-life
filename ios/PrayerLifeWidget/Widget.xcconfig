@@ -1,0 +1,4 @@
+// Version and build number come from pubspec.yaml through Flutter's generated
+// settings, so the extension always matches the iPhone app (App Store
+// requirement). No CocoaPods: the widget has no pods.
+#include? "../Flutter/Generated.xcconfig"

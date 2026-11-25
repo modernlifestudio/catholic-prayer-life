@@ -11,13 +11,19 @@
 		331C808B294A63AB00263BE5 /* RunnerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 331C807B294A618700263BE5 /* RunnerTests.swift */; };
 		3B3967161E833CAA004F5970 /* AppFrameworkInfo.plist in Resources */ = {isa = PBXBuildFile; fileRef = 3B3967151E833CAA004F5970 /* AppFrameworkInfo.plist */; };
 		3D9EC57393959154A2D6CE8C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 039FBF6BF8AE04DFCA6C5C5F /* Assets.xcassets */; };
+		4119E62D370A6F6093C0C98B /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 77BACDF5413C0A2F2F04EB0F /* WidgetKit.framework */; };
 		468E6F646A4E57A0C5B189A9 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98493F3826608D28D43642B2 /* ContentView.swift */; };
+		5792CB98C6BA73DE09B8D099 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5AEA884299FE7ED44C5A9643 /* Foundation.framework */; };
+		5F3995809F4F2506571F68A8 /* WidgetTexts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90F0EACC7FC3789A59DB1A30 /* WidgetTexts.swift */; };
 		6328AC0C2E7317E73796DE2E /* PrayerLifeWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B24A486C947198049B09552 /* PrayerLifeWatchApp.swift */; };
+		66779E982D87B08E159E8434 /* PrayerLifeWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 5DA7A512D0E6B1DF578D788E /* PrayerLifeWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		6E06A0CADA7A92A6AE133361 /* PrayerLifeWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 015C79953E9EDC0E5BE68B4C /* PrayerLifeWidget.swift */; };
 		7439E9ED1EDB9188E305BD8F /* Pods_RunnerTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8857DEFF29CC44BE30674B8D /* Pods_RunnerTests.framework */; };
 		74858FAF1ED2DC5600515810 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74858FAE1ED2DC5600515810 /* AppDelegate.swift */; };
 		97C146FC1CF9000F007C117D /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 97C146FA1CF9000F007C117D /* Main.storyboard */; };
 		97C146FE1CF9000F007C117D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 97C146FD1CF9000F007C117D /* Assets.xcassets */; };
 		97C147011CF9000F007C117D /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 97C146FF1CF9000F007C117D /* LaunchScreen.storyboard */; };
+		C31C763A49439BF6855828B0 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5F4696F3545889CDE3814646 /* SwiftUI.framework */; };
 		C6B1E68277AA8CEEF7BB31DC /* PrayerLifeWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 5252C2028D1BA955EBC82179 /* PrayerLifeWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		CA0E6EDF1F1FDCA13E318556 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 154E7AE776896C9C86130E7E /* Foundation.framework */; };
 		E8D1B7CF41D53D870E230664 /* WatchStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B04E688B300FF3F1A33371F4 /* WatchStore.swift */; };
@@ -26,6 +32,13 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
+		29A4600EAF4196CC41C218F6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 97C146E61CF9000F007C117D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A57E051CE0247441D04336FD;
+			remoteInfo = PrayerLifeWidget;
+		};
 		331C8085294A63A400263BE5 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 97C146E61CF9000F007C117D /* Project object */;
@@ -64,9 +77,21 @@
 			name = "Embed Frameworks";
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		B4715208E52B69DF750B09B5 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				66779E982D87B08E159E8434 /* PrayerLifeWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		015C79953E9EDC0E5BE68B4C /* PrayerLifeWidget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PrayerLifeWidget.swift; sourceTree = "<group>"; };
 		0264AD421EAAECC9011D2160 /* Pods-Runner.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Runner.release.xcconfig"; path = "Target Support Files/Pods-Runner/Pods-Runner.release.xcconfig"; sourceTree = "<group>"; };
 		039FBF6BF8AE04DFCA6C5C5F /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		1498D2321E8E86230040F4C2 /* GeneratedPluginRegistrant.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = GeneratedPluginRegistrant.h; sourceTree = "<group>"; };
@@ -80,12 +105,18 @@
 		331C8081294A63A400263BE5 /* RunnerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RunnerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		3B3967151E833CAA004F5970 /* AppFrameworkInfo.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = AppFrameworkInfo.plist; path = Flutter/AppFrameworkInfo.plist; sourceTree = "<group>"; };
 		5252C2028D1BA955EBC82179 /* PrayerLifeWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PrayerLifeWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5AEA884299FE7ED44C5A9643 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		5B6CF31DDF48273B75EAAC2E /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		5DA7A512D0E6B1DF578D788E /* PrayerLifeWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = PrayerLifeWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		5F4696F3545889CDE3814646 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/SwiftUI.framework; sourceTree = DEVELOPER_DIR; };
 		74858FAD1ED2DC5600515810 /* Runner-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Runner-Bridging-Header.h"; sourceTree = "<group>"; };
 		74858FAE1ED2DC5600515810 /* AppDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		770CCD72657E8712C49C11B9 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		77BACDF5413C0A2F2F04EB0F /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/WidgetKit.framework; sourceTree = DEVELOPER_DIR; };
 		7AFA3C8E1D35360C0083082E /* Release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = Release.xcconfig; path = Flutter/Release.xcconfig; sourceTree = "<group>"; };
 		81FA24D8E0CE0976AF2AE4EA /* Pods_Runner.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Runner.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		8857DEFF29CC44BE30674B8D /* Pods_RunnerTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_RunnerTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		90F0EACC7FC3789A59DB1A30 /* WidgetTexts.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WidgetTexts.swift; sourceTree = "<group>"; };
 		9740EEB21CF90195004384FC /* Debug.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = Debug.xcconfig; path = Flutter/Debug.xcconfig; sourceTree = "<group>"; };
 		9740EEB31CF90195004384FC /* Generated.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = Generated.xcconfig; path = Flutter/Generated.xcconfig; sourceTree = "<group>"; };
 		97C146EE1CF9000F007C117D /* Runner.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Runner.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -96,6 +127,7 @@
 		98493F3826608D28D43642B2 /* ContentView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		9B0ED1B24269B50732AE6B87 /* Pods-Runner.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Runner.debug.xcconfig"; path = "Target Support Files/Pods-Runner/Pods-Runner.debug.xcconfig"; sourceTree = "<group>"; };
 		B04E688B300FF3F1A33371F4 /* WatchStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WatchStore.swift; sourceTree = "<group>"; };
+		D1668A44951219FE5E720A82 /* Widget.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Widget.xcconfig; sourceTree = "<group>"; };
 		DAA44D3D46F98E9817BC1415 /* Pods-RunnerTests.profile.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-RunnerTests.profile.xcconfig"; path = "Target Support Files/Pods-RunnerTests/Pods-RunnerTests.profile.xcconfig"; sourceTree = "<group>"; };
 		E49A91E04FDF1C17C14983D0 /* Pods-Runner.profile.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Runner.profile.xcconfig"; path = "Target Support Files/Pods-Runner/Pods-Runner.profile.xcconfig"; sourceTree = "<group>"; };
 		F64616D1D4AD2807D74F19E3 /* Watch.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Watch.xcconfig; sourceTree = "<group>"; };
@@ -107,6 +139,16 @@
 			buildActionMask = 2147483647;
 			files = (
 				CA0E6EDF1F1FDCA13E318556 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		452F40B183C5CCD97EF1C331 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5792CB98C6BA73DE09B8D099 /* Foundation.framework in Frameworks */,
+				4119E62D370A6F6093C0C98B /* WidgetKit.framework in Frameworks */,
+				C31C763A49439BF6855828B0 /* SwiftUI.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -129,6 +171,18 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		1485C723044BCB1577E1764E /* PrayerLifeWidget */ = {
+			isa = PBXGroup;
+			children = (
+				015C79953E9EDC0E5BE68B4C /* PrayerLifeWidget.swift */,
+				90F0EACC7FC3789A59DB1A30 /* WidgetTexts.swift */,
+				5B6CF31DDF48273B75EAAC2E /* Info.plist */,
+				D1668A44951219FE5E720A82 /* Widget.xcconfig */,
+			);
+			name = PrayerLifeWidget;
+			path = PrayerLifeWidget;
+			sourceTree = "<group>";
+		};
 		17E50A45F0595606B5472ED2 /* watchOS */ = {
 			isa = PBXGroup;
 			children = (
@@ -158,6 +212,16 @@
 			path = Pods;
 			sourceTree = "<group>";
 		};
+		8C62E2A8EAB2AC1F872E2818 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				5AEA884299FE7ED44C5A9643 /* Foundation.framework */,
+				77BACDF5413C0A2F2F04EB0F /* WidgetKit.framework */,
+				5F4696F3545889CDE3814646 /* SwiftUI.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
 		9740EEB11CF90186004384FC /* Flutter */ = {
 			isa = PBXGroup;
 			children = (
@@ -179,6 +243,7 @@
 				72E50B6EDA12E8553701F04F /* Pods */,
 				DF9200D28AA7FE360806B767 /* Frameworks */,
 				AE08317A8C4736753064F299 /* PrayerLifeWatch */,
+				1485C723044BCB1577E1764E /* PrayerLifeWidget */,
 			);
 			sourceTree = "<group>";
 		};
@@ -188,6 +253,7 @@
 				97C146EE1CF9000F007C117D /* Runner.app */,
 				331C8081294A63A400263BE5 /* RunnerTests.xctest */,
 				5252C2028D1BA955EBC82179 /* PrayerLifeWatch.app */,
+				5DA7A512D0E6B1DF578D788E /* PrayerLifeWidget.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -228,6 +294,7 @@
 				81FA24D8E0CE0976AF2AE4EA /* Pods_Runner.framework */,
 				8857DEFF29CC44BE30674B8D /* Pods_RunnerTests.framework */,
 				17E50A45F0595606B5472ED2 /* watchOS */,
+				8C62E2A8EAB2AC1F872E2818 /* iOS */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -282,6 +349,7 @@
 				97C146EC1CF9000F007C117D /* Resources */,
 				9705A1C41CF9048500538489 /* Embed Frameworks */,
 				0CB3AD14E0C6016487756012 /* Embed Watch Content */,
+				B4715208E52B69DF750B09B5 /* Embed Foundation Extensions */,
 				3B06AD1E1E4923F5004D2608 /* Thin Binary */,
 				DC669281BE1C9F1E3B398D88 /* [CP] Embed Pods Frameworks */,
 				764C52E1FD8CA31E2E7300E8 /* [CP] Copy Pods Resources */,
@@ -290,11 +358,29 @@
 			);
 			dependencies = (
 				47912D826113FAC934DA8289 /* PBXTargetDependency */,
+				FB5E94AB676F7D6292100523 /* PBXTargetDependency */,
 			);
 			name = Runner;
 			productName = Runner;
 			productReference = 97C146EE1CF9000F007C117D /* Runner.app */;
 			productType = "com.apple.product-type.application";
+		};
+		A57E051CE0247441D04336FD /* PrayerLifeWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 478DF7DB290AA26FEEE7B29F /* Build configuration list for PBXNativeTarget "PrayerLifeWidget" */;
+			buildPhases = (
+				F00463AE6089F57B163235B7 /* Sources */,
+				452F40B183C5CCD97EF1C331 /* Frameworks */,
+				5C6ED5E1E4214F32E72E5287 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PrayerLifeWidget;
+			productName = PrayerLifeWidget;
+			productReference = 5DA7A512D0E6B1DF578D788E /* PrayerLifeWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -332,12 +418,20 @@
 				97C146ED1CF9000F007C117D /* Runner */,
 				331C8080294A63A400263BE5 /* RunnerTests */,
 				223BAB37D000CBFF24AC27EF /* PrayerLifeWatch */,
+				A57E051CE0247441D04336FD /* PrayerLifeWidget */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		331C807F294A63A400263BE5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5C6ED5E1E4214F32E72E5287 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -514,6 +608,15 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		F00463AE6089F57B163235B7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6E06A0CADA7A92A6AE133361 /* PrayerLifeWidget.swift in Sources */,
+				5F3995809F4F2506571F68A8 /* WidgetTexts.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -527,6 +630,12 @@
 			name = PrayerLifeWatch;
 			target = 223BAB37D000CBFF24AC27EF /* PrayerLifeWatch */;
 			targetProxy = A0035BDEAD3B9798C3D98E36 /* PBXContainerItemProxy */;
+		};
+		FB5E94AB676F7D6292100523 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = PrayerLifeWidget;
+			target = A57E051CE0247441D04336FD /* PrayerLifeWidget */;
+			targetProxy = 29A4600EAF4196CC41C218F6 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -763,6 +872,61 @@
 			};
 			name = Release;
 		};
+		3BD7FDBD96AFDC27D4C28842 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D1668A44951219FE5E720A82 /* Widget.xcconfig */;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = "$(FLUTTER_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = S9T6GF59C6;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PrayerLifeWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = "$(FLUTTER_BUILD_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.modernlife.catholicPrayer.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		703ACF38E1F20C3D2B661084 /* Profile */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D1668A44951219FE5E720A82 /* Widget.xcconfig */;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = "$(FLUTTER_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = S9T6GF59C6;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PrayerLifeWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = "$(FLUTTER_BUILD_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.modernlife.catholicPrayer.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Profile;
+		};
 		97C147031CF9000F007C117D /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -931,6 +1095,34 @@
 			};
 			name = Release;
 		};
+		D3F6D7E8ED7F699556C3EAAD /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D1668A44951219FE5E720A82 /* Widget.xcconfig */;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = "$(FLUTTER_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = S9T6GF59C6;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PrayerLifeWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = "$(FLUTTER_BUILD_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.modernlife.catholicPrayer.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -940,6 +1132,16 @@
 				331C8088294A63A400263BE5 /* Debug */,
 				331C8089294A63A400263BE5 /* Release */,
 				331C808A294A63A400263BE5 /* Profile */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		478DF7DB290AA26FEEE7B29F /* Build configuration list for PBXNativeTarget "PrayerLifeWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D3F6D7E8ED7F699556C3EAAD /* Release */,
+				3BD7FDBD96AFDC27D4C28842 /* Debug */,
+				703ACF38E1F20C3D2B661084 /* Profile */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
