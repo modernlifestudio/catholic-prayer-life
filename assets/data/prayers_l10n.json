@@ -409,6 +409,51 @@
 "src": "M",
 "title": "Oración a san Camilo de Lelis",
 "text": "San Camilo, patrono de los enfermos y de quienes los cuidan, intercede por mí para que Dios me conceda la curación, paciencia en el sufrimiento y gracia para aceptar su voluntad. Amén."
+},
+"cpl-0154": {
+"src": "M",
+"title": "Oración de un paciente en el hospital",
+"text": "Señor Jesús, viniste como médico del cuerpo y del espíritu.\nConsuélame con tu presencia durante esta estancia en el hospital.\nDa fuerza al personal sanitario que me atiende, calma mis temores y devuélveme la salud según tu voluntad. Amén."
+},
+"cpl-0155": {
+"src": "M",
+"title": "Oración de entrega durante una hospitalización",
+"text": "Jesús, pongo esta habitación del hospital bajo tu protección.\nVela por mí durante la noche y el día. Guía cada prueba, cada tratamiento y cada decisión que se tome en mi nombre. Guarda en paz a mi familia y llévame a casa sano y salvo cuando llegue el momento. Amén."
+},
+"cpl-0156": {
+"src": "M",
+"title": "Oración a san Juan de Dios por los hospitalizados",
+"text": "San Juan de Dios, fundador de la Orden Hospitalaria y patrono de los hospitales y de los enfermos, pasaste tu vida sirviendo a los pobres y a los que sufren en el cuerpo y en el espíritu. Intercede por mí durante esta estancia en el hospital. Obtenme paciencia, valor y el consuelo de la presencia de Cristo, y bendice a todos los que me cuidan aquí. Amén."
+},
+"cpl-0158": {
+"src": "M",
+"title": "Oración para tener fuerza en la recuperación",
+"text": "Señor, devuélveme la salud y renueva mis fuerzas. Guíame para seguir los cuidados que me han indicado. Dame paciencia con la lentitud de la curación y gratitud por cada signo de progreso. Que mi recuperación glorifique tu nombre. Amén."
+},
+"cpl-0159": {
+"src": "M",
+"title": "Acción de gracias por los avances en la recuperación",
+"text": "Padre celestial, te doy gracias por cada paso de curación que ya me has concedido. Continúa la buena obra que has comenzado en mí. Completa lo que aún falta y enséñame a confiar en tus tiempos. Amén."
+},
+"cpl-0160": {
+"src": "M",
+"title": "Oración por un niño enfermo",
+"text": "Señor Dios, te alabo por tu compasión y tu bondad. Admirables son tus misericordias que sanan. Ahora que la enfermedad ha invadido el mundo de mi pequeño, te presento a este niño tan querido y te pido que tu poder sanador penetre plenamente cada parte de su cuerpo. Transforma a este niño en una salud radiante según tu voluntad. En el nombre de Jesús. Amén."
+},
+"cpl-0161": {
+"src": "M",
+"title": "Oración a san Gerardo Mayela por un niño enfermo",
+"text": "Oh san Gerardo, que como el Salvador amaste a los niños y a los enfermos, mira con compasión a este niño. Obtén de Dios la gracia de la curación y la fuerza que necesita la familia que lo/la cuida. Amén."
+},
+"cpl-0162": {
+"src": "M",
+"title": "Oración para confiar un niño a Nuestra Señora",
+"text": "María, Madre de Jesús y Madre nuestra, pongo a este niño bajo tu manto. Tú que cuidaste al Niño Jesús, vela ahora por él/ella. Obtén curación y paz para el cuerpo y el alma. Amén."
+},
+"cpl-0163": {
+"src": "M",
+"title": "Oración por un padre o una madre enfermos",
+"text": "Padre celestial, me has dado el don de este padre/esta madre. Te pido ahora que le devuelvas la salud y las fuerzas. Consuélalo/consuélala en la enfermedad, guía a los médicos y concede la gracia necesaria para sobrellevar esta prueba. Hágase tu voluntad, y que tu paz repose sobre nuestra familia. Amén."
 }
 },
 "fr": {
@@ -821,6 +866,51 @@
 "src": "M",
 "title": "Prière à saint Camille de Lellis",
 "text": "Saint Camille, patron des malades et de ceux qui les soignent, intercède pour moi afin que Dieu m’accorde la guérison, la patience dans la souffrance et la grâce d’accepter sa volonté. Amen."
+},
+"cpl-0154": {
+"src": "M",
+"title": "Prière d’un patient à l’hôpital",
+"text": "Seigneur Jésus, tu es venu comme médecin du corps et de l’esprit.\nConsole-moi par ta présence pendant ce séjour à l’hôpital.\nDonne la force au personnel soignant qui s’occupe de moi, apaise mes peurs et rends-moi la santé selon ta volonté. Amen."
+},
+"cpl-0155": {
+"src": "M",
+"title": "Prière de confiance pendant une hospitalisation",
+"text": "Jésus, je place cette chambre d’hôpital sous ta protection.\nVeille sur moi la nuit et le jour. Guide chaque examen, chaque traitement et chaque décision prise pour moi. Garde ma famille dans la paix et ramène-moi sain et sauf à la maison le moment venu. Amen."
+},
+"cpl-0156": {
+"src": "M",
+"title": "Prière à saint Jean de Dieu pour les hospitalisés",
+"text": "Saint Jean de Dieu, fondateur de l’Ordre hospitalier et patron des hôpitaux et des malades, tu as passé ta vie à servir les pauvres et ceux qui souffrent dans leur corps et leur esprit. Intercède pour moi pendant ce séjour à l’hôpital. Obtiens-moi la patience, le courage et le réconfort de la présence du Christ, et bénis tous ceux qui me soignent ici. Amen."
+},
+"cpl-0158": {
+"src": "M",
+"title": "Prière pour avoir de la force pendant la convalescence",
+"text": "Seigneur, rends-moi la santé et renouvelle mes forces. Guide-moi pour suivre les soins qui m’ont été prescrits. Donne-moi la patience devant la lenteur de la guérison et la gratitude pour chaque signe de progrès. Que ma guérison glorifie ton nom. Amen."
+},
+"cpl-0159": {
+"src": "M",
+"title": "Action de grâce pour les progrès de la guérison",
+"text": "Père céleste, je te rends grâce pour chaque étape de guérison que tu m’as déjà accordée. Poursuis l’œuvre bonne que tu as commencée en moi. Achève ce qui manque encore et apprends-moi à faire confiance à ton heure. Amen."
+},
+"cpl-0160": {
+"src": "M",
+"title": "Prière pour un enfant malade",
+"text": "Seigneur Dieu, je te loue pour ta compassion et ta bonté. Admirables sont tes miséricordes qui guérissent. Alors que la maladie a envahi le monde de mon petit, je te présente cet enfant si précieux et je te demande que ta puissance de guérison pénètre pleinement chaque partie de son corps. Transforme cet enfant en une santé rayonnante selon ta volonté. Au nom de Jésus. Amen."
+},
+"cpl-0161": {
+"src": "M",
+"title": "Prière à saint Gérard Majella pour un enfant malade",
+"text": "Ô saint Gérard, qui comme le Sauveur as aimé les enfants et les malades, regarde cet enfant avec compassion. Obtiens de Dieu la grâce de la guérison et la force dont a besoin la famille qui prend soin de lui/d’elle. Amen."
+},
+"cpl-0162": {
+"src": "M",
+"title": "Prière pour confier un enfant à Notre-Dame",
+"text": "Marie, Mère de Jésus et notre Mère, je place cet enfant sous ton manteau. Toi qui as pris soin de l’Enfant Jésus, veille maintenant sur lui/elle. Obtiens la guérison et la paix pour le corps et l’âme. Amen."
+},
+"cpl-0163": {
+"src": "M",
+"title": "Prière pour un parent malade",
+"text": "Père céleste, tu m’as fait le don de ce père/cette mère. Je te demande maintenant de lui rendre la santé et les forces. Console-le/console-la dans la maladie, guide les médecins et accorde la grâce nécessaire pour porter cette épreuve. Que ta volonté soit faite, et que ta paix repose sur notre famille. Amen."
 }
 },
 "pt": {
@@ -1233,6 +1323,51 @@
 "src": "M",
 "title": "Oração a São Camilo de Lélis",
 "text": "São Camilo, padroeiro dos doentes e de quem cuida deles, intercedei por mim para que Deus me conceda a cura, paciência no sofrimento e graça para aceitar a Sua vontade. Amém."
+},
+"cpl-0154": {
+"src": "M",
+"title": "Oração de um doente no hospital",
+"text": "Senhor Jesus, vieste como médico do corpo e do espírito.\nConforta-me com a Tua presença durante este internamento.\nDá força aos profissionais de saúde que cuidam de mim, acalma os meus medos e restitui-me a saúde segundo a Tua vontade. Amém."
+},
+"cpl-0155": {
+"src": "M",
+"title": "Oração de entrega durante o internamento",
+"text": "Jesus, coloco este quarto de hospital sob a Tua proteção.\nVela por mim durante a noite e o dia. Guia cada exame, cada tratamento e cada decisão tomada em meu nome. Guarda a minha família em paz e leva-me a casa em segurança quando chegar o momento certo. Amém."
+},
+"cpl-0156": {
+"src": "M",
+"title": "Oração a São João de Deus pelos internados",
+"text": "São João de Deus, fundador da Ordem Hospitaleira e padroeiro dos hospitais e dos doentes, passastes a vida a servir os pobres e os que sofrem no corpo e no espírito. Intercedei por mim durante este internamento. Alcançai-me paciência, coragem e o conforto da presença de Cristo, e abençoai todos os que aqui cuidam de mim. Amém."
+},
+"cpl-0158": {
+"src": "M",
+"title": "Oração por força na recuperação",
+"text": "Senhor, restitui-me a saúde e renova as minhas forças. Guia-me no cumprimento dos cuidados que me foram prescritos. Dá-me paciência com o lento processo da cura e gratidão por cada sinal de progresso. Que a minha recuperação glorifique o Teu nome. Amém."
+},
+"cpl-0159": {
+"src": "M",
+"title": "Ação de graças pelos progressos na recuperação",
+"text": "Pai celeste, agradeço-Te cada passo de cura que já me concedeste. Continua a boa obra que começaste em mim. Completa o que ainda é necessário e ensina-me a confiar no Teu tempo. Amém."
+},
+"cpl-0160": {
+"src": "M",
+"title": "Oração por uma criança doente",
+"text": "Senhor Deus, eu Te louvo pela Tua compaixão e bondade. Admiráveis são as Tuas misericórdias que curam. Agora que a doença invadiu o mundo do meu pequenino, elevo a Ti esta criança tão preciosa e peço que o Teu poder de cura penetre plenamente cada parte do seu corpo. Transforma esta criança numa saúde radiante segundo a Tua vontade. Em nome de Jesus. Amém."
+},
+"cpl-0161": {
+"src": "M",
+"title": "Oração a São Geraldo Majela por uma criança doente",
+"text": "Ó São Geraldo, que como o Salvador amastes as crianças e os doentes, olhai com compaixão para esta criança. Alcançai de Deus a graça da cura e a força de que precisa a família que cuida dela. Amém."
+},
+"cpl-0162": {
+"src": "M",
+"title": "Oração para confiar uma criança a Nossa Senhora",
+"text": "Maria, Mãe de Jesus e nossa Mãe, coloco esta criança sob o vosso manto. Vós que cuidastes do Menino Jesus, velai agora por ela. Alcançai cura e paz para o corpo e a alma. Amém."
+},
+"cpl-0163": {
+"src": "M",
+"title": "Oração por um pai ou uma mãe doente",
+"text": "Pai celeste, deste-me o dom deste pai/desta mãe. Peço-Te agora que lhe restituas a saúde e as forças. Conforta-o/conforta-a na doença, guia os médicos e concede a graça necessária para suportar esta provação. Seja feita a Tua vontade, e que a Tua paz repouse sobre a nossa família. Amém."
 }
 },
 "it": {
@@ -1645,6 +1780,51 @@
 "src": "M",
 "title": "Preghiera a san Camillo de Lellis",
 "text": "San Camillo, patrono dei malati e di chi li assiste, intercedi per me perché Dio mi conceda la guarigione, la pazienza nella sofferenza e la grazia di accettare la sua volontà. Amen."
+},
+"cpl-0154": {
+"src": "M",
+"title": "Preghiera di un paziente in ospedale",
+"text": "Signore Gesù, sei venuto come medico del corpo e dello spirito.\nConfortami con la tua presenza durante questo ricovero in ospedale.\nDai forza al personale sanitario che si prende cura di me, calma le mie paure e restituiscimi la salute secondo la tua volontà. Amen."
+},
+"cpl-0155": {
+"src": "M",
+"title": "Preghiera di affidamento durante il ricovero",
+"text": "Gesù, metto questa stanza d’ospedale sotto la tua protezione.\nVeglia su di me notte e giorno. Guida ogni esame, ogni cura e ogni decisione presa per me. Custodisci in pace la mia famiglia e riportami a casa sano e salvo quando sarà il momento. Amen."
+},
+"cpl-0156": {
+"src": "M",
+"title": "Preghiera a san Giovanni di Dio per i ricoverati",
+"text": "San Giovanni di Dio, fondatore dell’Ordine Ospedaliero e patrono degli ospedali e dei malati, hai trascorso la vita servendo i poveri e i sofferenti nel corpo e nello spirito. Intercedi per me durante questo ricovero. Ottienimi pazienza, coraggio e il conforto della presenza di Cristo, e benedici tutti coloro che qui si prendono cura di me. Amen."
+},
+"cpl-0158": {
+"src": "M",
+"title": "Preghiera per avere forza nella convalescenza",
+"text": "Signore, restituiscimi la salute e rinnova le mie forze. Guidami nel seguire le cure che mi sono state prescritte. Dammi pazienza con la lentezza della guarigione e gratitudine per ogni segno di progresso. La mia guarigione glorifichi il tuo nome. Amen."
+},
+"cpl-0159": {
+"src": "M",
+"title": "Ringraziamento per i progressi nella guarigione",
+"text": "Padre celeste, ti ringrazio per ogni passo di guarigione che mi hai già concesso. Continua l’opera buona che hai iniziato in me. Completa ciò che ancora manca e insegnami a fidarmi dei tuoi tempi. Amen."
+},
+"cpl-0160": {
+"src": "M",
+"title": "Preghiera per un bambino malato",
+"text": "Signore Dio, ti lodo per la tua compassione e la tua bontà. Meravigliose sono le tue misericordie che guariscono. Ora che la malattia ha invaso il mondo del mio piccolo, ti presento questo bambino tanto prezioso e ti chiedo che la tua potenza di guarigione penetri pienamente in ogni parte del suo corpo. Trasforma questo bambino in una salute radiosa secondo la tua volontà. Nel nome di Gesù. Amen."
+},
+"cpl-0161": {
+"src": "M",
+"title": "Preghiera a san Gerardo Maiella per un bambino malato",
+"text": "O san Gerardo, che come il Salvatore hai amato i bambini e i malati, guarda con compassione questo bambino. Ottieni da Dio la grazia della guarigione e la forza di cui ha bisogno la famiglia che si prende cura di lui/lei. Amen."
+},
+"cpl-0162": {
+"src": "M",
+"title": "Preghiera per affidare un bambino alla Madonna",
+"text": "Maria, Madre di Gesù e Madre nostra, pongo questo bambino sotto il tuo manto. Tu che hai avuto cura del Bambino Gesù, veglia ora su di lui/lei. Ottieni guarigione e pace per il corpo e per l’anima. Amen."
+},
+"cpl-0163": {
+"src": "M",
+"title": "Preghiera per un genitore malato",
+"text": "Padre celeste, mi hai fatto il dono di questo padre/questa madre. Ti chiedo ora di restituirgli/restituirle la salute e le forze. Confortalo/confortala nella malattia, guida i medici e concedi la grazia necessaria per sopportare questa prova. Sia fatta la tua volontà, e la tua pace scenda sulla nostra famiglia. Amen."
 }
 }
 }
