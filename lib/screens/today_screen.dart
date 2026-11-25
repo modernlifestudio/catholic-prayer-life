@@ -33,6 +33,9 @@ import '../widgets/complete_gate.dart';
 import 'church_calendar_screen.dart';
 import 'rosary_screen.dart';
 import 'devotions_screen.dart';
+import 'learn_screen.dart';
+import '../core/feature_flags.dart';
+import '../data/learn_pages.dart';
 import '../data/devotions.dart';
 import 'routine_screen.dart';
 
@@ -248,6 +251,10 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
                         if (Devotions.all.isNotEmpty) ...<Widget>[
                           const SizedBox(height: AppSpacing.gap12),
                           _devotionsCard(),
+                        ],
+                        if (FeatureFlags.anyLearn && LearnPages.visible.isNotEmpty) ...<Widget>[
+                          const SizedBox(height: AppSpacing.gap12),
+                          _learnCard(),
                         ],
                         const SizedBox(height: AppSpacing.gap16),
                         if (AdventChristmas.isInSeason(_now)) ...<Widget>[
@@ -505,6 +512,22 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
           Text(S12.t('devotionsTitle'), style: AppTextStyles.heading),
           const SizedBox(height: AppSpacing.gap6),
           Text(S12.t('devotionsCard'), style: AppTextStyles.excerpt),
+        ],
+      ),
+    );
+  }
+
+  Widget _learnCard() {
+    return AppCard(
+      key: const Key('learn-card'),
+      onTap: () => Navigator.of(context, rootNavigator: true)
+          .push(LearnScreen.route(LearnPages.visible)),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: <Widget>[
+          Text(S12.t('learnTitle'), style: AppTextStyles.heading),
+          const SizedBox(height: AppSpacing.gap6),
+          Text(S12.t('learnCard'), style: AppTextStyles.excerpt),
         ],
       ),
     );

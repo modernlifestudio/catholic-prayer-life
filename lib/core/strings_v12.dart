@@ -166,6 +166,9 @@ const Map<String, Map<String, String>> v12Strings = <String, Map<String, String>
     'devotionsSource': 'Not from the book · public-domain text from {0} ({1})',
     'devotionsEnglishOnly': 'These devotions are in English only, as printed in their source.',
     'devotionsExcerpt': 'Excerpt: part of the source text is left out.',
+    'learnTitle': 'Prepare and learn',
+    'learnCard': 'An examination of conscience, and short guides to the Rosary, holy days and candles',
+    'learnNotFromBook': 'Written for Prayer Life, not from the book. References are to the Catechism of the Catholic Church.',
   },
   'es': <String, String>{
     'churchToday': 'Hoy en la Iglesia',
@@ -331,6 +334,9 @@ const Map<String, Map<String, String>> v12Strings = <String, Map<String, String>
     'devotionsSource': 'No procede del libro · texto de dominio público de {0} ({1})',
     'devotionsEnglishOnly': 'Estas devociones solo están en inglés, tal como aparecen en su fuente.',
     'devotionsExcerpt': 'Extracto: se omite parte del texto de la fuente.',
+    'learnTitle': 'Prepararse y aprender',
+    'learnCard': 'Un examen de conciencia y guías breves sobre el Rosario, las fiestas de precepto y las velas',
+    'learnNotFromBook': 'Escrito para Prayer Life, no procede del libro. Las referencias remiten al Catecismo de la Iglesia Católica.',
   },
   'fr': <String, String>{
     'churchToday': 'Aujourd’hui dans l’Église',
@@ -496,6 +502,9 @@ const Map<String, Map<String, String>> v12Strings = <String, Map<String, String>
     'devotionsSource': 'Ne vient pas du livre · texte du domaine public tiré de {0} ({1})',
     'devotionsEnglishOnly': 'Ces dévotions sont uniquement en anglais, telles qu’imprimées dans leur source.',
     'devotionsExcerpt': 'Extrait : une partie du texte source est omise.',
+    'learnTitle': 'Se préparer et apprendre',
+    'learnCard': 'Un examen de conscience et de courts guides sur le chapelet, les fêtes d’obligation et les cierges',
+    'learnNotFromBook': 'Écrit pour Prayer Life, ne vient pas du livre. Les références renvoient au Catéchisme de l’Église catholique.',
   },
   'pt': <String, String>{
     'churchToday': 'Hoje na Igreja',
@@ -661,6 +670,9 @@ const Map<String, Map<String, String>> v12Strings = <String, Map<String, String>
     'devotionsSource': 'Não vem do livro · texto de domínio público de {0} ({1})',
     'devotionsEnglishOnly': 'Estas devoções estão apenas em inglês, tal como impressas na sua fonte.',
     'devotionsExcerpt': 'Excerto: parte do texto da fonte foi omitida.',
+    'learnTitle': 'Preparar e aprender',
+    'learnCard': 'Um exame de consciência e guias breves sobre o terço, os dias santos e as velas',
+    'learnNotFromBook': 'Escrito para o Prayer Life, não vem do livro. As referências remetem para o Catecismo da Igreja Católica.',
   },
   'it': <String, String>{
     'churchToday': 'Oggi nella Chiesa',
@@ -826,5 +838,8 @@ const Map<String, Map<String, String>> v12Strings = <String, Map<String, String>
     'devotionsSource': 'Non è del libro · testo di pubblico dominio da {0} ({1})',
     'devotionsEnglishOnly': 'Queste devozioni sono solo in inglese, come stampate nella loro fonte.',
     'devotionsExcerpt': 'Estratto: parte del testo della fonte è omessa.',
+    'learnTitle': 'Prepararsi e imparare',
+    'learnCard': 'Un esame di coscienza e brevi guide sul Rosario, le feste di precetto e le candele',
+    'learnNotFromBook': 'Scritto per Prayer Life, non è del libro. I riferimenti rimandano al Catechismo della Chiesa Cattolica.',
   },
 };

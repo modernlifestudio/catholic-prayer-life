@@ -7,6 +7,7 @@ import 'data/church_calendar.dart';
 import 'data/notification_service.dart';
 import 'data/prayer_l10n.dart';
 import 'data/devotions.dart';
+import 'data/learn_pages.dart';
 import 'data/prayer_repository.dart';
 
 /// The same startup sequence [main] uses. Tests call this so they exercise
@@ -39,6 +40,7 @@ class AppBootstrap {
       await PrayerL10n.load();
       await ChurchCalendar.load();
       await Devotions.load();
+      await LearnPages.load();
       final book = await BookCorpus.load();
       if (book.isNotEmpty) PrayerRepository.install(book);
     } catch (_) {
