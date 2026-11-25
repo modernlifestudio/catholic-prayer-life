@@ -125,7 +125,7 @@ Any prayer that failed stays in English and keeps the existing "shown in English
 Standard prayers use the traditional public-domain vernacular wording where one exists (Eternal Rest, We adore you O Christ, the Jesus, Mary and Joseph invocations).
 Never translated: the Nicene Creed (cpl-0015), every Act of Contrition, Latin items, and every text the copyright audit marks as ICEL, third-party or a modern Bible version (/workspace/aso/copyright-audit/do_not_translate.json, which includes cpl-0181).
 
-Passed: 2356 (prayer × language). Failed and kept in English: 64.
+Passed: 2496 (prayer × language). Failed and kept in English: 64.
 
 | Language | Prayer | Title shown | Source | Machine | Reviewed |
 |---|---|---|---|---|---|
@@ -198,10 +198,45 @@ Passed: 2356 (prayer × language). Failed and kept in English: 64.
 | Spanish (es) | cpl-0096 Abandonment to Providence (Matthew 6 and Psalm 54) | Abandono en la Providencia (Mateo 6 y Salmo 54) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0097 Silence and Peace (Isaiah 30 and Philippians 4) | Silencio y paz (Isaías 30 y Filipenses 4) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0099 Canticle of Simeon (Nunc Dimittis) Luke 2:29– 32 | Cántico de Simeón (Nunc dimittis), Lucas 2,29-32 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0100 Prayer to the Sacred Heart of Jesus | Oración al Sagrado Corazón de Jesús | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0101 Prayer from Philippians 4:6–7 | Oración de Filipenses 4:6–7 | machine translation of the book's English (back-translation recall 0.91) | machine | no |
+| Spanish (es) | cpl-0102 St. Raphael Healing Prayer | Oración de sanación a san Rafael | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0103 Prayer of Trust (Psalms 61 and 4) | Oración de confianza (Salmos 61 y 4) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0104 Litany of Trustful Confidence to the Sacred Heart of Jesus | Letanía de confianza al Sagrado Corazón de Jesús | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0105 Prayer from Psalm 91 (90):14–16 (Douay- Rheims 1899 Challoner Revision) | Oración del Salmo 91 (90),14-16 (Douay-Rheims, revisión de Challoner de 1899) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0106 Litany of Our Lady of Sorrows | Letanía de Nuestra Señora de los Dolores | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0107 Psalm 34:18–19 (33:19–20 in the Vulgate) | Salmo 34,18-19 (33,19-20 en la Vulgata) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0108 Prayer from Psalm 147:3 | Oración del Salmo 147,3 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0109 Prayer to the Sorrowful Mother – St. Alphonsus Liguori | Oración a la Madre Dolorosa (san Alfonso María de Ligorio) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0110 Prayer Based on Lamentations 3:22–23 | Oración basada en Lamentaciones 3,22-23 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0111 Consolation in Tribulation (2 Corinthians 1 and Psalm 45) | Consuelo en la tribulación (2 Corintios 1 y Salmo 45) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0112 Prayer for Enemies (Luke 6 and Colossians 3) | Oración por los enemigos (Lucas 6 y Colosenses 3) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0113 Scripture – Matthew 5:44 & Luke 23:34 | Escritura: Mateo 5,44 y Lucas 23,34 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0114 Scripture – Psalm 55:12-14, 16, 22 | Escritura: Salmo 55,12-14.16.22 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0115 Psalm 34 — The Lord Hears the Just | Salmo 34: El Señor escucha a los justos | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0116 Psalm 31 — In Thee, O Lord, Have I Hoped | Salmo 31: En ti, Señor, he esperado | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0117 Prayer in Time of Abandonment – Bl. John Henry Newman | Oración en tiempo de abandono (san John Henry Newman) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0118 Prayer for Hope in God – St. Augustine | Oración por la esperanza en Dios (san Agustín) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0119 Hope amid Trials (Romans 5 and Psalm 26) | Esperanza en las pruebas (Romanos 5 y Salmo 26) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0120 Scripture – Romans 15:13 | Escritura: Romanos 15,13 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0121 Prayer for Joy (Philippians 4), with St Philip Neri | Oración por la alegría (Filipenses 4), con san Felipe Neri | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0122 Regina Caeli (Queen of Heaven) | Regina Caeli (Reina del cielo) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0123 Easter Collect (Roman Missal) | Colecta de Pascua (Misal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0124 Against Despair (Ezekiel 33 and 1 Timothy 1) | Contra la desesperación (Ezequiel 33 y 1 Timoteo 1) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0125 The Memorare | El Memorare (Acordaos) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0126 Traditional Act of Hope | Acto de esperanza tradicional | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0127 Prayer from The Imitation of Christ (Thomas à Kempis) | Oración de la Imitación de Cristo (Tomás de Kempis) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0128 Prayer of Abandonment to Divine Providence | Oración de abandono en la divina Providencia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0129 Traditional Act of Resignation to the Divine Will | Acto tradicional de resignación a la voluntad divina | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0130 Night Prayer of St. Augustine | Oración de la noche de san Agustín | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0131 Night Prayer (Psalms 138 and 4) | Oración de la noche (Salmos 138 y 4) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0132 Traditional Evening Offering (St. Alphonsus tradition) | Ofrecimiento tradicional de la noche (tradición de san Alfonso) | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Spanish (es) | cpl-0133 Traditional Prayer for Peaceful Sleep | Oración tradicional para un sueño tranquilo (oraciones bizantinas antes de dormir) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0134 Prayer to St. Joseph for Peaceful Rest | Oración a san José por un descanso tranquilo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0135 Short Compline Invocation for Sleep | Breve invocación de Completas para el sueño | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0136 Prayer in Burnout (Matthew 11 and Isaiah 40) | Oración en el agotamiento (Mateo 11 e Isaías 40) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0137 Prayer to the Sacred Heart for the Weary | Oración al Sagrado Corazón por los cansados | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0138 Traditional Aspiration in Weakness | Jaculatoria tradicional en la debilidad | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0139 Prayer for Physical Healing | Oración por la curación física | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0140 Prayer to St. Raphael the Archangel | Oración a san Rafael Arcángel | machine translation of the book's English (back-translation recall 0.92) | machine | no |
 | Spanish (es) | cpl-0141 Prayer of St. Alphonsus Liguori for the Sick | Oración de san Alfonso María de Ligorio por los enfermos | machine translation of the book's English (back-translation recall 0.93) | machine | no |
@@ -787,10 +822,45 @@ Passed: 2356 (prayer × language). Failed and kept in English: 64.
 | French (fr) | cpl-0096 Abandonment to Providence (Matthew 6 and Psalm 54) | Abandon à la Providence (Matthieu 6 et Psaume 54) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0097 Silence and Peace (Isaiah 30 and Philippians 4) | Silence et paix (Isaïe 30 et Philippiens 4) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0099 Canticle of Simeon (Nunc Dimittis) Luke 2:29– 32 | Cantique de Siméon (Nunc dimittis), Luc 2, 29-32 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0100 Prayer to the Sacred Heart of Jesus | Prière au Sacré-Cœur de Jésus | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0101 Prayer from Philippians 4:6–7 | Prière de Philippiens 4:6–7 | machine translation of the book's English (back-translation recall 0.91) | machine | no |
+| French (fr) | cpl-0102 St. Raphael Healing Prayer | Prière de guérison à saint Raphaël | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0103 Prayer of Trust (Psalms 61 and 4) | Prière de confiance (Psaumes 61 et 4) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0104 Litany of Trustful Confidence to the Sacred Heart of Jesus | Litanies de confiance au Sacré-Cœur de Jésus | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0105 Prayer from Psalm 91 (90):14–16 (Douay- Rheims 1899 Challoner Revision) | Prière tirée du Psaume 91 (90), 14-16 (Douay-Rheims, révision de Challoner de 1899) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0106 Litany of Our Lady of Sorrows | Litanies de Notre-Dame des Douleurs | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0107 Psalm 34:18–19 (33:19–20 in the Vulgate) | Psaume 34, 18-19 (33, 19-20 dans la Vulgate) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0108 Prayer from Psalm 147:3 | Prière tirée du Psaume 147, 3 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0109 Prayer to the Sorrowful Mother – St. Alphonsus Liguori | Prière à la Mère des Douleurs (saint Alphonse de Liguori) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0110 Prayer Based on Lamentations 3:22–23 | Prière fondée sur Lamentations 3, 22-23 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0111 Consolation in Tribulation (2 Corinthians 1 and Psalm 45) | Consolation dans la tribulation (2 Corinthiens 1 et Psaume 45) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0112 Prayer for Enemies (Luke 6 and Colossians 3) | Prière pour les ennemis (Luc 6 et Colossiens 3) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0113 Scripture – Matthew 5:44 & Luke 23:34 | Écriture : Matthieu 5, 44 et Luc 23, 34 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0114 Scripture – Psalm 55:12-14, 16, 22 | Écriture : Psaume 55, 12-14.16.22 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0115 Psalm 34 — The Lord Hears the Just | Psaume 34 : Le Seigneur exauce les justes | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0116 Psalm 31 — In Thee, O Lord, Have I Hoped | Psaume 31 : En toi, Seigneur, j’ai espéré | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0117 Prayer in Time of Abandonment – Bl. John Henry Newman | Prière au temps de l’abandon (saint John Henry Newman) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0118 Prayer for Hope in God – St. Augustine | Prière pour l’espérance en Dieu (saint Augustin) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0119 Hope amid Trials (Romans 5 and Psalm 26) | L’espérance dans les épreuves (Romains 5 et Psaume 26) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0120 Scripture – Romans 15:13 | Écriture : Romains 15, 13 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0121 Prayer for Joy (Philippians 4), with St Philip Neri | Prière pour la joie (Philippiens 4), avec saint Philippe Néri | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0122 Regina Caeli (Queen of Heaven) | Regina Caeli (Reine du ciel) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0123 Easter Collect (Roman Missal) | Collecte de Pâques (Missel romain) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0124 Against Despair (Ezekiel 33 and 1 Timothy 1) | Contre le désespoir (Ézéchiel 33 et 1 Timothée 1) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0125 The Memorare | Le Memorare (Souvenez-vous) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0126 Traditional Act of Hope | Acte d’espérance traditionnel | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0127 Prayer from The Imitation of Christ (Thomas à Kempis) | Prière de l’Imitation de Jésus-Christ (Thomas a Kempis) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0128 Prayer of Abandonment to Divine Providence | Prière d’abandon à la divine Providence | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0129 Traditional Act of Resignation to the Divine Will | Acte traditionnel de résignation à la volonté divine | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0130 Night Prayer of St. Augustine | Prière du soir de saint Augustin | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0131 Night Prayer (Psalms 138 and 4) | Prière du soir (Psaumes 138 et 4) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0132 Traditional Evening Offering (St. Alphonsus tradition) | Offrande traditionnelle du soir (tradition de saint Alphonse) | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| French (fr) | cpl-0133 Traditional Prayer for Peaceful Sleep | Prière traditionnelle pour un sommeil paisible (prières byzantines avant le sommeil) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0134 Prayer to St. Joseph for Peaceful Rest | Prière à saint Joseph pour un repos paisible | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0135 Short Compline Invocation for Sleep | Brève invocation des Complies pour le sommeil | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0136 Prayer in Burnout (Matthew 11 and Isaiah 40) | Prière dans l’épuisement (Matthieu 11 et Isaïe 40) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0137 Prayer to the Sacred Heart for the Weary | Prière au Sacré-Cœur pour ceux qui sont las | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0138 Traditional Aspiration in Weakness | Oraison jaculatoire traditionnelle dans la faiblesse | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0139 Prayer for Physical Healing | Prière pour la guérison physique | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0140 Prayer to St. Raphael the Archangel | Prière à saint Raphaël Archange | machine translation of the book's English (back-translation recall 0.96) | machine | no |
 | French (fr) | cpl-0141 Prayer of St. Alphonsus Liguori for the Sick | Prière de saint Alphonse de Liguori pour les malades | machine translation of the book's English (back-translation recall 0.95) | machine | no |
@@ -1376,10 +1446,45 @@ Passed: 2356 (prayer × language). Failed and kept in English: 64.
 | Portuguese (pt) | cpl-0096 Abandonment to Providence (Matthew 6 and Psalm 54) | Abandono à Providência (Mateus 6 e Salmo 54) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0097 Silence and Peace (Isaiah 30 and Philippians 4) | Silêncio e paz (Isaías 30 e Filipenses 4) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0099 Canticle of Simeon (Nunc Dimittis) Luke 2:29– 32 | Cântico de Simeão (Nunc dimittis), Lucas 2,29-32 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0100 Prayer to the Sacred Heart of Jesus | Oração ao Sagrado Coração de Jesus | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0101 Prayer from Philippians 4:6–7 | Oração de Filipenses 4:6–7 | machine translation of the book's English (back-translation recall 0.91) | machine | no |
+| Portuguese (pt) | cpl-0102 St. Raphael Healing Prayer | Oração de cura a São Rafael | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0103 Prayer of Trust (Psalms 61 and 4) | Oração de confiança (Salmos 61 e 4) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0104 Litany of Trustful Confidence to the Sacred Heart of Jesus | Ladainha de confiança ao Sagrado Coração de Jesus | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0105 Prayer from Psalm 91 (90):14–16 (Douay- Rheims 1899 Challoner Revision) | Oração do Salmo 91 (90),14-16 (Douay-Rheims, revisão de Challoner de 1899) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0106 Litany of Our Lady of Sorrows | Ladainha de Nossa Senhora das Dores | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0107 Psalm 34:18–19 (33:19–20 in the Vulgate) | Salmo 34,18-19 (33,19-20 na Vulgata) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0108 Prayer from Psalm 147:3 | Oração do Salmo 147,3 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0109 Prayer to the Sorrowful Mother – St. Alphonsus Liguori | Oração à Mãe Dolorosa (Santo Afonso Maria de Ligório) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0110 Prayer Based on Lamentations 3:22–23 | Oração baseada em Lamentações 3,22-23 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0111 Consolation in Tribulation (2 Corinthians 1 and Psalm 45) | Consolação na tribulação (2 Coríntios 1 e Salmo 45) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0112 Prayer for Enemies (Luke 6 and Colossians 3) | Oração pelos inimigos (Lucas 6 e Colossenses 3) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0113 Scripture – Matthew 5:44 & Luke 23:34 | Escritura: Mateus 5,44 e Lucas 23,34 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0114 Scripture – Psalm 55:12-14, 16, 22 | Escritura: Salmo 55,12-14.16.22 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0115 Psalm 34 — The Lord Hears the Just | Salmo 34: O Senhor ouve os justos | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0116 Psalm 31 — In Thee, O Lord, Have I Hoped | Salmo 31: Em ti, Senhor, esperei | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0117 Prayer in Time of Abandonment – Bl. John Henry Newman | Oração em tempo de abandono (São John Henry Newman) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0118 Prayer for Hope in God – St. Augustine | Oração pela esperança em Deus (Santo Agostinho) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0119 Hope amid Trials (Romans 5 and Psalm 26) | Esperança nas provações (Romanos 5 e Salmo 26) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0120 Scripture – Romans 15:13 | Escritura: Romanos 15,13 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0121 Prayer for Joy (Philippians 4), with St Philip Neri | Oração pela alegria (Filipenses 4), com São Filipe Néri | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0122 Regina Caeli (Queen of Heaven) | Regina Caeli (Rainha do céu) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0123 Easter Collect (Roman Missal) | Coleta da Páscoa (Missal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0124 Against Despair (Ezekiel 33 and 1 Timothy 1) | Contra o desespero (Ezequiel 33 e 1 Timóteo 1) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0125 The Memorare | O Memorare (Lembrai-vos) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0126 Traditional Act of Hope | Ato de esperança tradicional | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0127 Prayer from The Imitation of Christ (Thomas à Kempis) | Oração da Imitação de Cristo (Tomás de Kempis) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0128 Prayer of Abandonment to Divine Providence | Oração de abandono à divina Providência | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0129 Traditional Act of Resignation to the Divine Will | Ato tradicional de resignação à vontade divina | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0130 Night Prayer of St. Augustine | Oração da noite de Santo Agostinho | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0131 Night Prayer (Psalms 138 and 4) | Oração da noite (Salmos 138 e 4) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0132 Traditional Evening Offering (St. Alphonsus tradition) | Oferecimento tradicional da noite (tradição de Santo Afonso) | machine translation of the book's English (back-translation recall 0.87) | machine | no |
+| Portuguese (pt) | cpl-0133 Traditional Prayer for Peaceful Sleep | Oração tradicional para um sono tranquilo (orações bizantinas antes de dormir) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0134 Prayer to St. Joseph for Peaceful Rest | Oração a São José por um descanso tranquilo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0135 Short Compline Invocation for Sleep | Breve invocação de Completas para o sono | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0136 Prayer in Burnout (Matthew 11 and Isaiah 40) | Oração no esgotamento (Mateus 11 e Isaías 40) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0137 Prayer to the Sacred Heart for the Weary | Oração ao Sagrado Coração pelos cansados | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0138 Traditional Aspiration in Weakness | Jaculatória tradicional na fraqueza | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0139 Prayer for Physical Healing | Oração pela cura física | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0140 Prayer to St. Raphael the Archangel | Oração a São Rafael Arcanjo | machine translation of the book's English (back-translation recall 0.96) | machine | no |
 | Portuguese (pt) | cpl-0141 Prayer of St. Alphonsus Liguori for the Sick | Oração de Santo Afonso Maria de Ligório pelos doentes | machine translation of the book's English (back-translation recall 0.95) | machine | no |
@@ -1965,10 +2070,45 @@ Passed: 2356 (prayer × language). Failed and kept in English: 64.
 | Italian (it) | cpl-0096 Abandonment to Providence (Matthew 6 and Psalm 54) | Abbandono alla Provvidenza (Matteo 6 e Salmo 54) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0097 Silence and Peace (Isaiah 30 and Philippians 4) | Silenzio e pace (Isaia 30 e Filippesi 4) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0099 Canticle of Simeon (Nunc Dimittis) Luke 2:29– 32 | Cantico di Simeone (Nunc dimittis), Luca 2,29-32 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0100 Prayer to the Sacred Heart of Jesus | Preghiera al Sacro Cuore di Gesù | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0101 Prayer from Philippians 4:6–7 | Preghiera da Filippesi 4:6–7 | machine translation of the book's English (back-translation recall 0.91) | machine | no |
+| Italian (it) | cpl-0102 St. Raphael Healing Prayer | Preghiera di guarigione a san Raffaele | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0103 Prayer of Trust (Psalms 61 and 4) | Preghiera di fiducia (Salmi 61 e 4) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0104 Litany of Trustful Confidence to the Sacred Heart of Jesus | Litania di fiducia al Sacro Cuore di Gesù | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0105 Prayer from Psalm 91 (90):14–16 (Douay- Rheims 1899 Challoner Revision) | Preghiera dal Salmo 91 (90),14-16 (Douay-Rheims, revisione di Challoner del 1899) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0106 Litany of Our Lady of Sorrows | Litanie della Madonna Addolorata | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0107 Psalm 34:18–19 (33:19–20 in the Vulgate) | Salmo 34,18-19 (33,19-20 nella Vulgata) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0108 Prayer from Psalm 147:3 | Preghiera dal Salmo 147,3 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0109 Prayer to the Sorrowful Mother – St. Alphonsus Liguori | Preghiera alla Madre Addolorata (sant’Alfonso Maria de’ Liguori) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0110 Prayer Based on Lamentations 3:22–23 | Preghiera basata su Lamentazioni 3,22-23 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0111 Consolation in Tribulation (2 Corinthians 1 and Psalm 45) | Consolazione nella tribolazione (2 Corinzi 1 e Salmo 45) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0112 Prayer for Enemies (Luke 6 and Colossians 3) | Preghiera per i nemici (Luca 6 e Colossesi 3) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0113 Scripture – Matthew 5:44 & Luke 23:34 | Scrittura: Matteo 5,44 e Luca 23,34 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0114 Scripture – Psalm 55:12-14, 16, 22 | Scrittura: Salmo 55,12-14.16.22 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0115 Psalm 34 — The Lord Hears the Just | Salmo 34: Il Signore ascolta i giusti | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0116 Psalm 31 — In Thee, O Lord, Have I Hoped | Salmo 31: In te, Signore, ho sperato | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0117 Prayer in Time of Abandonment – Bl. John Henry Newman | Preghiera nel tempo dell’abbandono (san John Henry Newman) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0118 Prayer for Hope in God – St. Augustine | Preghiera per la speranza in Dio (sant’Agostino) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0119 Hope amid Trials (Romans 5 and Psalm 26) | Speranza nelle prove (Romani 5 e Salmo 26) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0120 Scripture – Romans 15:13 | Scrittura: Romani 15,13 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0121 Prayer for Joy (Philippians 4), with St Philip Neri | Preghiera per la gioia (Filippesi 4), con san Filippo Neri | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0122 Regina Caeli (Queen of Heaven) | Regina Caeli (Regina del cielo) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0123 Easter Collect (Roman Missal) | Colletta di Pasqua (Messale Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0124 Against Despair (Ezekiel 33 and 1 Timothy 1) | Contro la disperazione (Ezechiele 33 e 1 Timoteo 1) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0125 The Memorare | Il Memorare (Ricordati) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0126 Traditional Act of Hope | Atto di speranza tradizionale | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0127 Prayer from The Imitation of Christ (Thomas à Kempis) | Preghiera dall’Imitazione di Cristo (Tommaso da Kempis) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0128 Prayer of Abandonment to Divine Providence | Preghiera di abbandono alla divina Provvidenza | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0129 Traditional Act of Resignation to the Divine Will | Atto tradizionale di rassegnazione alla volontà divina | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0130 Night Prayer of St. Augustine | Preghiera della notte di sant’Agostino | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0131 Night Prayer (Psalms 138 and 4) | Preghiera della notte (Salmi 138 e 4) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0132 Traditional Evening Offering (St. Alphonsus tradition) | Offerta tradizionale della sera (tradizione di sant’Alfonso) | machine translation of the book's English (back-translation recall 0.97) | machine | no |
+| Italian (it) | cpl-0133 Traditional Prayer for Peaceful Sleep | Preghiera tradizionale per un sonno sereno (preghiere bizantine prima del sonno) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0134 Prayer to St. Joseph for Peaceful Rest | Preghiera a san Giuseppe per un riposo sereno | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0135 Short Compline Invocation for Sleep | Breve invocazione di Compieta per il sonno | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0136 Prayer in Burnout (Matthew 11 and Isaiah 40) | Preghiera nell’esaurimento (Matteo 11 e Isaia 40) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0137 Prayer to the Sacred Heart for the Weary | Preghiera al Sacro Cuore per chi è stanco | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0138 Traditional Aspiration in Weakness | Giaculatoria tradizionale nella debolezza | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0139 Prayer for Physical Healing | Preghiera per la guarigione fisica | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0140 Prayer to St. Raphael the Archangel | Preghiera a san Raffaele Arcangelo | machine translation of the book's English (back-translation recall 0.92) | machine | no |
 | Italian (it) | cpl-0141 Prayer of St. Alphonsus Liguori for the Sick | Preghiera di sant’Alfonso Maria de’ Liguori per i malati | machine translation of the book's English (back-translation recall 0.98) | machine | no |
