@@ -1,0 +1,3642 @@
+[
+{
+"id": "cpl-0077",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "El ofrecimiento de la mañana",
+"back": "O Jesus, through the Immaculate Heart of Mary, I offer you my prayers, works, joys and sufferings of this day, in union with the Holy Sacrifice of the Mass in all the world. I offer them for all the intentions of your Sacred Heart: the salvation of souls, reparation for sin and the reunion of all Christians; and in particular for the intentions of our Holy Father this month. Amen."
+},
+{
+"id": "cpl-0077",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "L’offrande du matin",
+"back": "O Jesus, through the Immaculate Heart of Mary, I offer you my prayers, my works, my joys and my sufferings of this day, in union with the holy Sacrifice of the Mass in the whole world. I offer them for all the intentions of your Sacred Heart: the salvation of souls, reparation for sin and the reunion of all Christians; and in particular for the intentions of our Holy Father this month. Amen."
+},
+{
+"id": "cpl-0077",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "O oferecimento da manhã",
+"back": "O Jesus, through the Immaculate Heart of Mary, I offer you my prayers, works, joys and sufferings of this day, in union with the Holy Sacrifice of the Mass in the whole world. I offer them for all the intentions of your Sacred Heart: the salvation of souls, reparation for sin and the reunion of all Christians; and in particular for the intentions of our Holy Father this month. Amen."
+},
+{
+"id": "cpl-0077",
+"lang": "it",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "L’offerta del mattino",
+"back": "O Jesus, through the Immaculate Heart of Mary, I offer you the prayers, actions, joys and sufferings of this day, in union with the Holy Sacrifice of the Mass in all the world. I offer them for all the intentions of your Sacred Heart: the salvation of souls, reparation for sins and the reunion of all Christians; and in particular for the intentions of the Holy Father for this month. Amen."
+},
+{
+"id": "cpl-0132",
+"lang": "es",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Ofrecimiento tradicional de la noche (tradición de san Alfonso)",
+"back": "Jesus Christ, my God, I adore you and give you thanks for all the graces you have granted me this day. I offer you my sleep and all the moments of this night. I place myself and all my loved ones under the protection of your Sacred Heart and the mantle of our Most Holy Mother. May your holy angels keep watch and guard us in peace. Amen."
+},
+{
+"id": "cpl-0132",
+"lang": "fr",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Offrande traditionnelle du soir (tradition de saint Alphonse)",
+"back": "Jesus Christ, my God, I adore you and give you thanks for all the graces you have given me this day. I offer you my sleep and all the moments of this night. I place myself, with all those I love, under the protection of your Sacred Heart and the mantle of our blessed Mother. May your holy angels keep watch and keep us in peace. Amen."
+},
+{
+"id": "cpl-0132",
+"lang": "pt",
+"ok": true,
+"recall": 0.87,
+"problems": [],
+"title": "Oferecimento tradicional da noite (tradição de Santo Afonso)",
+"back": "Jesus Christ, my God, I adore you and thank you for all the graces you gave me this day. I offer you my sleep and all the moments of this night. I place myself and all my loved ones under the protection of your Sacred Heart and the mantle of our Most Holy Mother. May your holy angels keep watch and keep us in peace. Amen."
+},
+{
+"id": "cpl-0132",
+"lang": "it",
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "Offerta tradizionale della sera (tradizione di sant’Alfonso)",
+"back": "Jesus Christ, my God, I adore you and thank you for all the graces you have given me this day. I offer you my sleep and all the moments of this night. I place myself and all my loved ones under the protection of your Sacred Heart and the mantle of our blessed Mother. May your holy angels keep watch and guard us in peace. Amen."
+},
+{
+"id": "cpl-0613",
+"lang": "es",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Oración basada en Juan 11:25–26",
+"back": "\"I am the resurrection and the life,\" says the Lord. \"Whoever believes in me, though he die, shall live, and everyone who lives and believes in me shall never die.\" Lord, into your hands we commend the soul of our loved one, trusting in your promise of eternal life."
+},
+{
+"id": "cpl-0613",
+"lang": "fr",
+"ok": true,
+"recall": 0.77,
+"problems": [],
+"title": "Prière fondée sur Jean 11, 25–26",
+"back": "\"I am the resurrection and the life,\" says the Lord. \"Whoever believes in me, even if he dies, will live; and whoever lives and believes in me will never die.\" Lord, into your hands we commend the soul of the one we love, trusting in your promise of eternal life."
+},
+{
+"id": "cpl-0613",
+"lang": "pt",
+"ok": true,
+"recall": 0.82,
+"problems": [],
+"title": "Oração baseada em João 11,25–26",
+"back": "\"I am the resurrection and the life,\" says the Lord. \"Whoever believes in me, even if he dies, will live, and everyone who lives and believes in me will never die.\" Lord, into your hands we commend the soul of our loved one, trusting in your promise of eternal life."
+},
+{
+"id": "cpl-0613",
+"lang": "it",
+"ok": true,
+"recall": 0.77,
+"problems": [],
+"title": "Preghiera basata su Giovanni 11,25–26",
+"back": "\"I am the resurrection and the life,\" says the Lord. \"Whoever believes in me, even if he dies, will live; and whoever lives and believes in me will never die.\" Lord, into your hands we commend the soul of the person we love, trusting in your promise of eternal life."
+},
+{
+"id": "cpl-0614",
+"lang": "es",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Recomendación del alma del moribundo",
+"back": "(Roman Ritual tradition) I commend you, dear soul, to almighty God, and leave you to the mercy of him whose creature you are; that, having paid the common debt by surrendering your soul, you may return to the Maker who formed you from the dust of the earth. May the splendid company of angels meet your soul at its departure; may the court of the apostles receive you; may the triumphant army of glorious martyrs conduct you; may the crowds of joyful confessors surround you; may the choir of holy virgins go before you; and may Christ Jesus appear to you with a mild and cheerful face, and give you a place among those who are to be in his presence forever."
+},
+{
+"id": "cpl-0614",
+"lang": "fr",
+"ok": true,
+"recall": 0.87,
+"problems": [],
+"title": "Recommandation de l’âme du mourant",
+"back": "(Roman Ritual tradition) I commend you, dear soul, to almighty God, and leave you to the mercy of him whose creature you are; so that, having paid the common debt by giving up your soul, you return to the Creator who formed you from the earth. May the splendid company of angels come to meet your soul at its departure; may the assembly of the apostles receive you; may the triumphant army of glorious martyrs conduct you; may the joyful crowd of confessors surround you; may the choir of blessed virgins go before you; and may Christ Jesus appear to you with a mild and joyful face, and give you a place among those who are to stand in his presence forever."
+},
+{
+"id": "cpl-0614",
+"lang": "pt",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Recomendação da alma do moribundo",
+"back": "(Roman Ritual tradition) I commend you, dear soul, to almighty God, and leave you to the mercy of him whose creature you are; so that, having paid the common debt by surrendering your soul, you return to the Creator who formed you from the earth. May the splendid company of angels come to meet your soul at its departure; may the court of the apostles receive you; may the triumphant army of glorious martyrs conduct you; may the crowds of joyful confessors surround you; may the choir of blessed virgins go before you; and may Christ Jesus appear to you with a mild and cheerful countenance, and give you a place among those who are to be in his presence forever."
+},
+{
+"id": "cpl-0614",
+"lang": "it",
+"ok": true,
+"recall": 0.85,
+"problems": [],
+"title": "Raccomandazione dell’anima del morente",
+"back": "(Roman Ritual tradition) I commend you, dear soul, to almighty God, and entrust you to the mercy of him whose creature you are; so that, having paid the common debt by surrendering your soul, you may return to the Creator who formed you from the earth. May the splendid host of angels come to meet your soul at its departure; may the senate of the apostles receive you; may the triumphant army of glorious martyrs conduct you; may the crowds of joyful confessors surround you; may the choir of blessed virgins go before you; and may Christ Jesus appear to you with a mild and joyful face, and give you a place among those who will be in his presence forever."
+},
+{
+"id": "cpl-0615",
+"lang": "es",
+"ok": true,
+"recall": 0.81,
+"problems": [],
+"title": "Últimas palabras de santa Teresa de Ávila",
+"back": "My Lord, it is now time to walk on. Well then, may your will be done. O my Lord and my Spouse, the longed-for hour has now come. It is now time for us to see one another."
+},
+{
+"id": "cpl-0615",
+"lang": "fr",
+"ok": true,
+"recall": 0.69,
+"problems": [],
+"title": "Dernières paroles de sainte Thérèse d’Avila",
+"back": "My Lord, it is time to leave. Well, may your will be done. O my Lord and my Spouse, the hour I have so desired has come. It is time for us to meet."
+},
+{
+"id": "cpl-0615",
+"lang": "pt",
+"ok": true,
+"recall": 0.75,
+"problems": [],
+"title": "Últimas palavras de Santa Teresa de Ávila",
+"back": "My Lord, it is time to leave. Well then, may your will be done. O my Lord and my Spouse, the hour I so longed for has come. It is time for us to meet."
+},
+{
+"id": "cpl-0615",
+"lang": "it",
+"ok": true,
+"recall": 0.69,
+"problems": [],
+"title": "Ultime parole di santa Teresa d’Avila",
+"back": "My Lord, it is time to set out. Well then, may your will be done. O my Lord and my Spouse, the much desired hour has come. It is time to meet."
+},
+{
+"id": "cpl-0621",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 2≠1",
+"sentences 7≠0",
+"numbers differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (fragment of a footnote merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0621",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 2≠1",
+"sentences 7≠0",
+"numbers differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (fragment of a footnote merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0621",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 2≠1",
+"sentences 7≠0",
+"numbers differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (fragment of a footnote merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0621",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 2≠1",
+"sentences 7≠0",
+"numbers differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (fragment of a footnote merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0616",
+"lang": "es",
+"ok": true,
+"recall": 0.87,
+"problems": [],
+"title": "Consejo de san Francisco de Sales sobre el duelo",
+"back": "If we lose our parents and friends, we must not grieve too much… it is very just that you weep a little, as a testimony of the sincere affection you have toward the dear departed. This will be to imitate Jesus Christ, who wept a little for Lazarus… but on condition that those exterior demonstrations be moderate… Raise your eyes often to Heaven; and see that this life is only a passage to eternity."
+},
+{
+"id": "cpl-0616",
+"lang": "fr",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Conseil de saint François de Sales sur le deuil",
+"back": "If we lose our parents and friends, we must not be too distressed… it is very just that you weep a little, as a testimony of the sincere affection you bear the dear departed. This will be to imitate Jesus Christ, who wept a little over Lazarus… but on condition that these exterior demonstrations be moderate… Raise your eyes often toward Heaven; and see that this life is only a passage toward eternity."
+},
+{
+"id": "cpl-0616",
+"lang": "pt",
+"ok": true,
+"recall": 0.87,
+"problems": [],
+"title": "Conselho de São Francisco de Sales sobre o luto",
+"back": "If we lose our parents and friends, we must not distress ourselves too much… it is very just that you weep a little, as a testimony of the sincere affection you have for the dear departed. This will be to imitate Jesus Christ, who wept a little for Lazarus… but on condition that these exterior demonstrations be moderate… Raise your eyes often to Heaven; and see that this life is only a passage to eternity."
+},
+{
+"id": "cpl-0616",
+"lang": "it",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Consiglio di san Francesco di Sales sul lutto",
+"back": "If we lose parents and friends, we must not distress ourselves too much… it is most just that you weep a little, as testimony of the sincere affection you bear the dear departed. This will be to imitate Jesus Christ, who wept a little over Lazarus… but on condition that those exterior demonstrations be moderate… Raise your eyes often to Heaven; and see that this life is only a passage toward eternity."
+},
+{
+"id": "cpl-0617",
+"lang": "es",
+"ok": true,
+"recall": 0.78,
+"problems": [],
+"title": "San Juan Crisóstomo sobre el duelo cristiano",
+"back": "Believe me, I am ashamed… If they truly believed in the resurrection, they would not act thus… Death is rest; a deliverance from the exhausting labors and cares of this world. When, then, you see a relative depart, do not yield to despondency; give yourself to reflection; examine your conscience; keep in mind that in a little while this end awaits you also… Let us not grow weary of helping the departed, both by offering for them and by praying for them."
+},
+{
+"id": "cpl-0617",
+"lang": "fr",
+"ok": true,
+"recall": 0.76,
+"problems": [],
+"title": "Saint Jean Chrysostome sur le deuil chrétien",
+"back": "Believe me, I am ashamed of it… If they fully believed in the resurrection, they would not act thus… Death is a rest; a deliverance from the exhausting labors and cares of this world. When, then, you see a relative depart, do not yield to discouragement; give yourself to reflection; examine your conscience; keep the thought that in a little while this end awaits you too… Let us not grow weary of helping the departed, by offering for them and by praying for them."
+},
+{
+"id": "cpl-0617",
+"lang": "pt",
+"ok": true,
+"recall": 0.8,
+"problems": [],
+"title": "São João Crisóstomo sobre o luto cristão",
+"back": "Believe me, I am ashamed… If they fully believed in the resurrection, they would not act thus… Death is rest; a deliverance from the exhausting labors and cares of this world. When, then, you see a relative depart, do not yield to despondency; give yourself to reflection; examine your conscience; keep the thought that in a little while this end awaits you too… Let us not grow weary of helping the departed, both by offering for them and by praying for them."
+},
+{
+"id": "cpl-0617",
+"lang": "it",
+"ok": true,
+"recall": 0.8,
+"problems": [],
+"title": "San Giovanni Crisostomo sul lutto cristiano",
+"back": "Believe me, I am ashamed of it… If they fully believed in the resurrection, they would not act thus… Death is rest; a liberation from the exhausting labors and cares of this world. When then you see a relative depart, do not yield to despondency; give yourself to reflection; examine your conscience; keep the thought that in a little while this end awaits you also… Let us not grow weary of helping the departed, both by offering for them and by praying for them."
+},
+{
+"id": "cpl-0618",
+"lang": "es",
+"ok": true,
+"recall": 0.83,
+"problems": [],
+"title": "San Agustín sobre los difuntos",
+"back": "Let us not weep for them as if they were lost, but pray for them as for those who have gone before us into eternal life… By the prayers of the holy Church, by the saving sacrifice and by the alms given for their souls, there is no doubt that the dead are helped, so that the Lord may treat them more mercifully than their sins would deserve."
+},
+{
+"id": "cpl-0618",
+"lang": "fr",
+"ok": true,
+"recall": 0.77,
+"problems": [],
+"title": "Saint Augustin sur les défunts",
+"back": "Let us not weep over them as if they were lost, but pray for them as for those who have gone before us into eternal life… By the prayers of the holy Church, by the sacrifice of salvation and by the alms given for their souls, there is no doubt that the departed are helped, so that the Lord may use more mercy toward them than their sins would deserve."
+},
+{
+"id": "cpl-0618",
+"lang": "pt",
+"ok": true,
+"recall": 0.8,
+"problems": [],
+"title": "Santo Agostinho sobre os mortos",
+"back": "Let us not weep for them as if they were lost, but pray for them as for those who have gone before us into eternal life… By the prayers of the holy Church, by the saving sacrifice and by the alms given for their souls, there is no doubt that the dead are helped, so that the Lord may treat them with more mercy than their sins would deserve."
+},
+{
+"id": "cpl-0618",
+"lang": "it",
+"ok": true,
+"recall": 0.8,
+"problems": [],
+"title": "Sant’Agostino sui defunti",
+"back": "Let us not weep for them as if they were lost, but pray for them as for those who have gone before us into eternal life… By the prayers of the holy Church, by the saving sacrifice and by the alms given for their souls, there is no doubt that the dead are helped, so that the Lord may treat them with more mercy than their sins would deserve."
+},
+{
+"id": "cpl-0619",
+"lang": "es",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Consejo de san Agustín a la viuda Proba",
+"back": "Keep desiring God… Your prayer stops when your desire for God stops… The widows mentioned in the Gospel, whose ceaseless prayers were heard and heeded by God… live a pious life for the benefit of family and community."
+},
+{
+"id": "cpl-0619",
+"lang": "fr",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Conseil de saint Augustin à la veuve Proba",
+"back": "Continue desiring God… Your prayer stops when your desire for God stops… The widows mentioned in the Gospel, whose ceaseless prayers were heard and answered by God… live a pious life for the good of family and community."
+},
+{
+"id": "cpl-0619",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Conselho de Santo Agostinho à viúva Proba",
+"back": "Continue to desire God… Your prayer stops when your desire for God stops… The widows mentioned in the Gospel, whose ceaseless prayers were heard and heeded by God… live a pious life for the benefit of family and community."
+},
+{
+"id": "cpl-0619",
+"lang": "it",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Consiglio di sant’Agostino alla vedova Proba",
+"back": "Continue to desire God… Your prayer stops when your desire for God stops… The widows mentioned in the Gospel, whose ceaseless prayers were heard and granted by God… live a pious life for the benefit of family and community."
+},
+{
+"id": "cpl-0620",
+"lang": "es",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Oración de viudas y viudos (tradicional, inspirada en el cuidado de la Iglesia por las viudas)",
+"back": "Lord Jesus Christ, during your life on earth you showed compassion for those who had lost a loved one. Turn your compassionate eyes toward me in my sorrow at the loss of my life's partner. Take him/her into your heavenly kingdom as a reward for his/her service on earth. Help me to bear my loss by relying on you even more than before. Teach me to adapt to the new conditions of my life and to continue doing your will… Grant that I not withdraw from life and make me give myself to others more readily… Amen."
+},
+{
+"id": "cpl-0620",
+"lang": "fr",
+"ok": true,
+"recall": 0.83,
+"problems": [],
+"title": "Prière des veuves et des veufs (traditionnelle, inspirée du soin de l’Église pour les veuves)",
+"back": "Lord Jesus Christ, during your life on earth you had compassion on those who had lost a loved one. Turn toward me your look full of compassion in my sorrow at having lost the companion of my life. Welcome him/her into your heavenly kingdom as a reward for his/her service on earth. Help me to bear my loss by relying on you even more than before. Teach me to adapt to the new conditions of my life and to continue doing your will… Grant me not to withdraw from life and make me give myself to others more readily… Amen."
+},
+{
+"id": "cpl-0620",
+"lang": "pt",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Oração de viúvas e viúvos (tradicional, inspirada no cuidado da Igreja pelas viúvas)",
+"back": "Lord Jesus Christ, during your earthly life you showed compassion on those who had lost a loved one. Turn your compassionate eyes toward me in my sorrow at the loss of the partner of my life. Welcome him/her into your heavenly kingdom as a reward for his/her service on earth. Help me to cope with my loss by relying on you even more than before. Teach me to adapt to the new conditions of my life and to continue doing your will… Grant that I not withdraw from life and make me give myself to others more readily… Amen."
+},
+{
+"id": "cpl-0620",
+"lang": "it",
+"ok": true,
+"recall": 0.85,
+"problems": [],
+"title": "Preghiera di vedove e vedovi (tradizionale, ispirata alla cura della Chiesa per le vedove)",
+"back": "Lord Jesus Christ, during your earthly life you had compassion on those who had lost a loved one. Turn your eyes full of compassion on me in my sorrow for the loss of the companion of my life. Welcome him/her into your heavenly kingdom as a reward for his/her service on earth. Help me to face my loss by relying on you even more than before. Teach me to adapt to the new conditions of my life and to continue doing your will… Grant that I not withdraw from life and make me readier to give myself to others… Amen."
+},
+{
+"id": "cpl-0629",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 6≠0",
+"numbers differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0629",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 6≠0",
+"numbers differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0629",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 6≠0",
+"numbers differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0629",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 6≠0",
+"numbers differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0633",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"numbers differ",
+"brackets differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0633",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"numbers differ",
+"brackets differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0633",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"numbers differ",
+"brackets differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0633",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"numbers differ",
+"brackets differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0625",
+"lang": "es",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Oración de san Juan Crisóstomo por los difuntos",
+"back": "O God of all spiritual and bodily beings, you trampled death, broke the power of Satan and gave life to the whole world. Now, Lord, grant rest also to the soul of your departed servant N. in a place of light, freshness and peace, where there is no pain, sorrow or weeping. As a good God and lover of mankind, forgive him (her) every transgression… For you are the resurrection, the life and the rest of your departed servant N., O Christ our God… Amen."
+},
+{
+"id": "cpl-0625",
+"lang": "fr",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Prière de saint Jean Chrysostome pour les défunts",
+"back": "O God of all spiritual and bodily beings, you trampled death, broke the power of Satan and gave life to the whole world. Now, Lord, grant rest also to the soul of your departed servant N. in a place of light, freshness and peace, where there is no pain, sorrow or groaning. You, good God and lover of mankind, forgive him (her) every transgression… For you are the resurrection, the life and the rest of your departed servant N., O Christ our God… Amen."
+},
+{
+"id": "cpl-0625",
+"lang": "pt",
+"ok": true,
+"recall": 0.86,
+"problems": [],
+"title": "Oração de São João Crisóstomo pelos defuntos",
+"back": "O God of all spiritual and bodily beings, you trampled death underfoot, broke the power of Satan and gave life to the whole world. Now, Lord, grant rest also to the soul of your departed servant N. in a place of light, freshness and peace, where there is no pain, sadness or weeping. As a good God and lover of mankind, forgive him (her) every transgression… For you are the resurrection, the life and the rest of your departed servant N., O Christ our God… Amen."
+},
+{
+"id": "cpl-0625",
+"lang": "it",
+"ok": true,
+"recall": 0.83,
+"problems": [],
+"title": "Preghiera di san Giovanni Crisostomo per i defunti",
+"back": "O God of all spiritual and bodily beings, you trampled death, broke the power of Satan and gave life to the whole world. Now, Lord, grant rest also to the soul of your departed servant N. in a place of light, refreshment and peace, where there is no pain, sadness or weeping. You who are a good God and lover of mankind, forgive him (her) every transgression… For you are the resurrection, the life and the rest of your departed servant N., O Christ our God… Amen."
+},
+{
+"id": "cpl-0626",
+"lang": "es",
+"ok": true,
+"recall": 0.81,
+"problems": [],
+"title": "Descanso eterno (antigua oración litúrgica)",
+"back": "Give them, Lord, eternal rest, and let perpetual light shine for them. May they rest in peace. Amen. May their souls and the souls of all the faithful departed, through the mercy of God, rest in peace. Amen."
+},
+{
+"id": "cpl-0626",
+"lang": "fr",
+"ok": true,
+"recall": 0.81,
+"problems": [],
+"title": "Repos éternel (ancienne prière liturgique)",
+"back": "Give them, Lord, eternal rest, and let unfading light shine upon them. May they rest in peace. Amen. May their souls and the souls of all the faithful departed, through the mercy of God, rest in peace. Amen."
+},
+{
+"id": "cpl-0626",
+"lang": "pt",
+"ok": true,
+"recall": 0.81,
+"problems": [],
+"title": "Descanso eterno (antiga oração litúrgica)",
+"back": "Give them, Lord, eternal rest, and may perpetual light shine on them. May they rest in peace. Amen. May their souls and the souls of all the faithful departed, through the mercy of God, rest in peace. Amen."
+},
+{
+"id": "cpl-0626",
+"lang": "it",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "L’eterno riposo (antica preghiera liturgica)",
+"back": "Eternal rest give them, O Lord, and let perpetual light shine upon them. May they rest in peace. Amen. May their souls and the souls of all the faithful departed, through the mercy of God, rest in peace. Amen."
+},
+{
+"id": "cpl-0628",
+"lang": "es",
+"ok": true,
+"recall": 0.79,
+"problems": [],
+"title": "San Agustín sobre las oraciones por los difuntos",
+"back": "By the prayers of the holy Church, by the saving sacrifice and by the alms given for their souls, there is no doubt that the dead are helped, so that the Lord may treat them more mercifully than their sins would deserve. The whole Church observes this practice handed down by the Fathers: to pray for those who died in the communion of the Body and Blood of Christ…"
+},
+{
+"id": "cpl-0628",
+"lang": "fr",
+"ok": true,
+"recall": 0.76,
+"problems": [],
+"title": "Saint Augustin sur les prières pour les défunts",
+"back": "By the prayers of the holy Church, by the sacrifice of salvation and by the alms given for their souls, there is no doubt that the dead are helped, so that the Lord may use more mercy toward them than their sins would deserve. The whole Church observes this practice handed down by the Fathers: to pray for those who died in the communion of the Body and Blood of Christ…"
+},
+{
+"id": "cpl-0628",
+"lang": "pt",
+"ok": true,
+"recall": 0.76,
+"problems": [],
+"title": "Santo Agostinho sobre as orações pelos mortos",
+"back": "By the prayers of the holy Church, by the saving sacrifice and by the alms given for their souls, there is no doubt that the dead are helped, so that the Lord may treat them with more mercy than their sins would deserve. The whole Church observes this practice handed down by the Fathers: to pray for those who died in the communion of the Body and Blood of Christ…"
+},
+{
+"id": "cpl-0628",
+"lang": "it",
+"ok": true,
+"recall": 0.76,
+"problems": [],
+"title": "Sant’Agostino sulle preghiere per i defunti",
+"back": "By the prayers of the holy Church, by the saving sacrifice and by the alms given for their souls, there is no doubt that the dead are helped, so that the Lord may treat them with more mercy than their sins would deserve. The whole Church observes this practice handed down by the Fathers: to pray for those who died in the communion of the Body and Blood of Christ…"
+},
+{
+"id": "cpl-0630",
+"lang": "es",
+"ok": true,
+"recall": 0.82,
+"problems": [],
+"title": "San Juan Crisóstomo sobre la ayuda a los difuntos",
+"back": "Let us not then grow weary of helping the departed, both by offering for them and obtaining prayers for them, because the common expiation of the world is before us. Therefore we then entreat with confidence for the whole world, and name their names together with those of the martyrs, the confessors and the priests. For in truth we are all one body, though some members are more glorious than others."
+},
+{
+"id": "cpl-0630",
+"lang": "fr",
+"ok": true,
+"recall": 0.76,
+"problems": [],
+"title": "Saint Jean Chrysostome sur le secours aux défunts",
+"back": "Let us not then grow weary of helping the departed, by offering for them and obtaining prayers for them, for the common expiation of the world is before us. That is why we then intercede with assurance for the whole world, and we name their names with those of the martyrs, the confessors and the priests. For in truth we are all one body, even if some members are more glorious than others."
+},
+{
+"id": "cpl-0630",
+"lang": "pt",
+"ok": true,
+"recall": 0.79,
+"problems": [],
+"title": "São João Crisóstomo sobre a ajuda aos falecidos",
+"back": "Let us not then grow weary of helping the departed, both by offering for them and obtaining prayers for them, because the common expiation of the world is before us. Therefore we then entreat with confidence for the whole world, and name their names together with those of the martyrs, the confessors and the priests. For truly we are all one body, though some members are more glorious than others."
+},
+{
+"id": "cpl-0630",
+"lang": "it",
+"ok": true,
+"recall": 0.76,
+"problems": [],
+"title": "San Giovanni Crisostomo sull’aiuto ai defunti",
+"back": "Let us not then grow weary of helping the departed, both by offering for them and obtaining prayers for them, because the common expiation of the world is before us. For this reason we then entreat with confidence for the whole world, and pronounce their names together with those of the martyrs, the confessors and the priests. For in truth we are all one body, even if some members are more glorious than others."
+},
+{
+"id": "cpl-0631",
+"lang": "es",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Oración de santa Gertrudis la Magna",
+"back": "Eternal Father, I offer you the Most Precious Blood of your divine Son, Jesus, in union with the Masses celebrated today throughout the world, for all the holy souls in Purgatory, for sinners everywhere, for sinners in the universal Church, for those in my own home and my family. Amen."
+},
+{
+"id": "cpl-0631",
+"lang": "fr",
+"ok": true,
+"recall": 0.77,
+"problems": [],
+"title": "Prière de sainte Gertrude la Grande",
+"back": "Eternal Father, I offer you the Precious Blood of your divine Son, Jesus, in union with the Masses celebrated today throughout the world, for all the holy souls in Purgatory, for sinners of the whole world, for sinners of the universal Church, for those of my house and my family. Amen."
+},
+{
+"id": "cpl-0631",
+"lang": "pt",
+"ok": true,
+"recall": 0.81,
+"problems": [],
+"title": "Oração de Santa Gertrudes, a Grande",
+"back": "Eternal Father, I offer you the Most Precious Blood of your divine Son, Jesus, in union with the Masses celebrated today in all the world, for all the holy souls in Purgatory, for sinners everywhere, for sinners in the universal Church, for those of my house and my family. Amen."
+},
+{
+"id": "cpl-0631",
+"lang": "it",
+"ok": true,
+"recall": 0.85,
+"problems": [],
+"title": "Preghiera di santa Geltrude la Grande",
+"back": "Eternal Father, I offer you the Most Precious Blood of your divine Son Jesus, in union with the Masses celebrated today throughout the world, for all the holy souls in Purgatory, for sinners everywhere, for sinners of the universal Church, for those of my house and my family. Amen."
+},
+{
+"id": "cpl-0632",
+"lang": "es",
+"ok": true,
+"recall": 0.83,
+"problems": [],
+"title": "De profundis (Salmo 130) por las almas santas",
+"back": "From the depths I cry to you, Lord; Lord, hear my voice! Let your ears be attentive to the voice of my pleading. If you keep account of offenses, Lord, who can stand? But from you comes forgiveness, that you may be revered. I trust in the Lord; my soul waits on his word, more than the watchman waits for the dawn. Amen."
+},
+{
+"id": "cpl-0632",
+"lang": "fr",
+"ok": true,
+"recall": 0.75,
+"problems": [],
+"title": "De profundis (Psaume 130) pour les âmes du Purgatoire",
+"back": "From the depths I cry to you, Lord; Lord, hear my voice! Let your ear be attentive to the voice of my pleading. If you keep account of faults, Lord, who then will stand? But with you is forgiveness, so that you may be revered. I hope in the Lord; my soul waits for his word, more than watchmen wait for the dawn. Amen."
+},
+{
+"id": "cpl-0632",
+"lang": "pt",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "De profundis (Salmo 130) pelas almas do Purgatório",
+"back": "From the depths I cry to you, Lord; Lord, hear my voice! Let your ears be attentive to the voice of my pleading. If you, Lord, take account of iniquities, Lord, who can stand? But with you is forgiveness, that you may be revered. I trust in the Lord; my soul waits for his word, more than the watchmen wait for the dawn. Amen."
+},
+{
+"id": "cpl-0632",
+"lang": "it",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "De profundis (Salmo 130) per le anime del Purgatorio",
+"back": "From the depths I cry to you, O Lord; Lord, hear my voice! Let your ears be attentive to the voice of my pleading. If you mark iniquities, Lord, who can stand? But with you is forgiveness, that you may be revered. I trust in the Lord; my soul waits for his word, more than watchmen for the dawn. Amen."
+},
+{
+"id": "cpl-0634",
+"lang": "es",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oración en el aniversario de un difunto",
+"back": "O God of all consolation, on this anniversary of the death of N., we remember with love and gratitude the gift of his/her life among us. You gave him/her to us as family and friend; now you hold him/her in your eternal embrace. Look with mercy on his/her soul. If he/she still awaits the full vision of your face, purify him/her from every trace of sin by the saving Blood of your Son. Welcome him/her soon into the joy of heaven… Comfort all who still mourn his/her absence, and fill our hearts with hope in the resurrection promised to all who believe. Amen."
+},
+{
+"id": "cpl-0634",
+"lang": "fr",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Prière pour l’anniversaire d’un défunt",
+"back": "O God of all consolation, on this anniversary of the death of N., we remember with love and gratitude the gift of his/her life among us. You gave him/her to us as family and friend; you now hold him/her in your eternal embrace. Look on his/her soul with mercy. If he/she still awaits the full vision of your face, purify him/her from every trace of sin by the saving Blood of your Son. Welcome him/her soon into the joy of heaven… Comfort all who still mourn his/her absence, and fill our hearts with hope in the resurrection promised to all who believe. Amen."
+},
+{
+"id": "cpl-0634",
+"lang": "pt",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oração no aniversário de um falecido",
+"back": "O God of all consolation, on this anniversary of the death of N., we remember with love and gratitude the gift of his/her life among us. You gave him/her to us as family and friend; now you hold him/her in your eternal embrace. Look with mercy on his/her soul. If he/she still awaits the full vision of your face, purify him/her from every trace of sin by the saving Blood of your Son. Welcome him/her soon into the joy of heaven… Comfort all who still mourn his/her absence, and fill our hearts with hope in the resurrection promised to all who believe. Amen."
+},
+{
+"id": "cpl-0634",
+"lang": "it",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Preghiera nell’anniversario di un defunto",
+"back": "O God of all consolation, on this anniversary of the death of N., we remember with love and gratitude the gift of his/her life among us. You gave him/her to us as family member and friend; now you hold him/her in your eternal embrace. Look with mercy on his/her soul. If he/she still awaits the full vision of your face, purify him/her from every trace of sin through the saving Blood of your Son. Welcome him/her soon into the joy of heaven… Comfort all who still mourn his/her absence, and fill our hearts with hope in the resurrection promised to all believers. Amen."
+},
+{
+"id": "cpl-0635",
+"lang": "es",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oración en el aniversario de una sepultura",
+"back": "(traditional liturgical collect) O God, Lord of mercy and pardon, grant to the soul of your servant N., whose burial anniversary we commemorate, the place of refreshment, the happiness of rest and the brightness of light. Through our Lord Jesus Christ… Amen."
+},
+{
+"id": "cpl-0635",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour l’anniversaire d’une inhumation",
+"back": "(traditional liturgical collect) O God, Lord of mercy and pardon, grant to the soul of your servant N., whose burial anniversary we commemorate, the place of refreshment, the blessedness of rest and the brightness of light. Through our Lord Jesus Christ… Amen."
+},
+{
+"id": "cpl-0635",
+"lang": "pt",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Oração no aniversário de um sepultamento",
+"back": "(traditional liturgical collect) O God, Lord of mercy and pardon, grant to the soul of your servant N., whose burial anniversary we commemorate, the place of refreshment, the happiness of rest and the splendor of light. Through our Lord Jesus Christ… Amen."
+},
+{
+"id": "cpl-0635",
+"lang": "it",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Preghiera nell’anniversario di una sepoltura",
+"back": "(traditional liturgical collect) O God, Lord of mercy and pardon, grant to the soul of your servant N., whose burial anniversary we commemorate, the place of refreshment, the blessedness of rest and the splendor of light. Through our Lord Jesus Christ… Amen."
+},
+{
+"id": "cpl-0636",
+"lang": "es",
+"ok": true,
+"recall": 0.82,
+"problems": [],
+"title": "Oración tradicional en un aniversario de muerte",
+"back": "Give N., Lord, eternal rest, and let perpetual light shine for him/her. May he/she rest in peace. Amen. May his/her soul and the souls of all the faithful departed, through the mercy of God, rest in peace. Amen."
+},
+{
+"id": "cpl-0636",
+"lang": "fr",
+"ok": true,
+"recall": 0.76,
+"problems": [],
+"title": "Prière traditionnelle pour un anniversaire de décès",
+"back": "Give N., Lord, eternal rest, and let unfading light shine on him/her. May he/she rest in peace. Amen. May his/her soul and the souls of all the faithful departed, through the mercy of God, rest in peace. Amen."
+},
+{
+"id": "cpl-0636",
+"lang": "pt",
+"ok": true,
+"recall": 0.82,
+"problems": [],
+"title": "Oração tradicional num aniversário de falecimento",
+"back": "Give N., Lord, eternal rest, and may perpetual light shine on him/her. May he/she rest in peace. Amen. May his/her soul and the souls of all the faithful departed, through the mercy of God, rest in peace. Amen."
+},
+{
+"id": "cpl-0636",
+"lang": "it",
+"ok": true,
+"recall": 0.82,
+"problems": [],
+"title": "Preghiera tradizionale in un anniversario di morte",
+"back": "Eternal rest give to N., O Lord, and let perpetual light shine on him/her. May he/she rest in peace. Amen. May his/her soul and the souls of all the faithful departed, through the mercy of God, rest in peace. Amen."
+},
+{
+"id": "cpl-0689",
+"lang": "es",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Oración tradicional de Adviento (en el espíritu del Rorate Caeli)",
+"back": "Drop down, heavens, dew from on high, and let the clouds rain the Just One; let the earth open and the Saviour bud forth. Come, Lord Jesus, and do not delay. Amen."
+},
+{
+"id": "cpl-0689",
+"lang": "fr",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Prière traditionnelle de l’Avent (dans l’esprit du Rorate Caeli)",
+"back": "Heavens, pour down your dew from above, and let the clouds rain the Just One; let the earth open and bud forth the Saviour. Come, Lord Jesus, do not delay. Amen."
+},
+{
+"id": "cpl-0689",
+"lang": "pt",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Oração tradicional do Advento (no espírito do Rorate Caeli)",
+"back": "Heavens, pour down dew from above, and let the clouds rain the Just One; let the earth open and the Saviour bud forth. Come, Lord Jesus, and do not delay. Amen."
+},
+{
+"id": "cpl-0689",
+"lang": "it",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Preghiera tradizionale d’Avvento (nello spirito del Rorate Caeli)",
+"back": "Drop down, heavens, dew from above, and let the clouds rain the Just One; let the earth open and the Saviour bud forth. Come, Lord Jesus, and do not delay. Amen."
+},
+{
+"id": "cpl-0690",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve jaculatoria de Adviento",
+"back": "Come, Lord Jesus. Maranatha. Amen."
+},
+{
+"id": "cpl-0690",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Courte invocation de l’Avent",
+"back": "Come, Lord Jesus. Maranatha. Amen."
+},
+{
+"id": "cpl-0690",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve jaculatória do Advento",
+"back": "Come, Lord Jesus. Maranatha. Amen."
+},
+{
+"id": "cpl-0690",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve giaculatoria d’Avvento",
+"back": "Come, Lord Jesus. Maranatha. Amen."
+},
+{
+"id": "cpl-0694",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración tradicional para el Año Nuevo",
+"back": "O God, who by the birth of your Son have begun the work of our redemption, grant us that, as we begin this new year, we may grow in the life of grace and finally reach the fullness of your glory. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0694",
+"lang": "fr",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Prière traditionnelle pour la nouvelle année",
+"back": "O God, who by the birth of your Son began the work of our redemption, grant us, as we begin this new year, to grow in the life of grace and finally reach the fullness of your glory. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0694",
+"lang": "pt",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Oração tradicional para o Ano Novo",
+"back": "O God, who by the birth of your Son began the work of our redemption, grant us that, as we begin this new year, we may grow in the life of grace and finally reach the fullness of your glory. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0694",
+"lang": "it",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Preghiera tradizionale per il nuovo anno",
+"back": "O God, who with the birth of your Son began the work of our redemption, grant that, beginning this new year, we may grow in the life of grace and finally reach the fullness of your glory. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0695",
+"lang": "es",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Oración de consagración para el Año Nuevo",
+"back": "Lord, as this new year begins, I place in your hands every day, every hour and every moment. Guide my steps, purify my intentions and let all that I do be for your glory. Amen."
+},
+{
+"id": "cpl-0695",
+"lang": "fr",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Prière de consécration pour la nouvelle année",
+"back": "Lord, at this beginning of the year, I place into your hands every day, every hour and every moment. Guide my steps, purify my intentions, and may all that I do be done for your glory. Amen."
+},
+{
+"id": "cpl-0695",
+"lang": "pt",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oração de consagração para o Ano Novo",
+"back": "Lord, as this new year begins, I place in your hands every day, every hour and every moment. Guide my steps, purify my intentions and let all that I do be done for your glory. Amen."
+},
+{
+"id": "cpl-0695",
+"lang": "it",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Preghiera di affidamento per il nuovo anno",
+"back": "Lord, at the beginning of this new year, I place in your hands every day, every hour and every moment. Guide my steps, purify my intentions and let all that I do be for your glory. Amen."
+},
+{
+"id": "cpl-0696",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve jaculatoria de Año Nuevo",
+"back": "Jesus, be the Lord of this new year. Amen."
+},
+{
+"id": "cpl-0696",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Courte invocation pour la nouvelle année",
+"back": "Jesus, be the Lord of this new year. Amen."
+},
+{
+"id": "cpl-0696",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve jaculatória de Ano Novo",
+"back": "Jesus, be the Lord of this new year. Amen."
+},
+{
+"id": "cpl-0696",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve giaculatoria per il nuovo anno",
+"back": "Jesus, be the Lord of this new year. Amen."
+},
+{
+"id": "cpl-0698",
+"lang": "es",
+"ok": true,
+"recall": 0.72,
+"problems": [],
+"title": "Oración de san Efrén el Sirio (oración de Cuaresma)",
+"back": "Lord and Master of my life, take away from me the spirit of laziness, despondency, ambition for power and idle chatter. Grant rather to your servant the spirit of chastity, humility, patience and love. Yes, Lord and King, grant me to see my own faults and not to judge my brother, for you are blessed for ages of ages. Amen."
+},
+{
+"id": "cpl-0698",
+"lang": "fr",
+"ok": true,
+"recall": 0.66,
+"problems": [],
+"title": "Prière de saint Éphrem le Syrien (prière de Carême)",
+"back": "Lord and Master of my life, take from me the spirit of laziness, discouragement, domination and vain words. Grant rather to your servant the spirit of chastity, humility, patience and love. Yes, Lord and King, grant me to see my own faults and not to judge my brother, for you are blessed for ages of ages. Amen."
+},
+{
+"id": "cpl-0698",
+"lang": "pt",
+"ok": true,
+"recall": 0.76,
+"problems": [],
+"title": "Oração de Santo Efrém, o Sírio (oração da Quaresma)",
+"back": "Lord and Master of my life, take from me the spirit of laziness, despondency, ambition for power and idle words. Grant rather to your servant the spirit of chastity, humility, patience and love. Yes, Lord and King, grant me to see my own transgressions and not to judge my brother, for you are blessed for ages of ages. Amen."
+},
+{
+"id": "cpl-0698",
+"lang": "it",
+"ok": true,
+"recall": 0.66,
+"problems": [],
+"title": "Preghiera di sant’Efrem il Siro (preghiera di Quaresima)",
+"back": "Lord and Sovereign of my life, take away from me the spirit of laziness, discouragement, lust for power and idle words. Grant instead to your servant the spirit of chastity, humility, patience and love. Yes, Lord and King, grant me to see my faults and not to judge my brother, for you are blessed for ages of ages. Amen."
+},
+{
+"id": "cpl-0699",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve jaculatoria de Cuaresma",
+"back": "Jesus, I repent; convert me more and more. Amen."
+},
+{
+"id": "cpl-0699",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Courte invocation de Carême",
+"back": "Jesus, I repent; convert me ever more. Amen."
+},
+{
+"id": "cpl-0699",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve jaculatória da Quaresma",
+"back": "Jesus, I repent; convert me more and more. Amen."
+},
+{
+"id": "cpl-0699",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve giaculatoria di Quaresima",
+"back": "Jesus, I repent; convert me more and more. Amen."
+},
+{
+"id": "cpl-0700",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración para la Semana Santa",
+"back": "Lord Jesus Christ, you entered Jerusalem amid shouts of \"Hosanna\" and left it carrying the Cross. As we accompany you this Holy Week, grant us the grace to stay with you in your Passion, so that we may also share the joy of your Resurrection. Amen."
+},
+{
+"id": "cpl-0700",
+"lang": "fr",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Prière pour la Semaine sainte",
+"back": "Lord Jesus Christ, you entered Jerusalem to the cries of \"Hosanna\" and left it carrying the Cross. As we accompany you in this Holy Week, grant us the grace to stay with you in your Passion, so as also to share the joy of your Resurrection. Amen."
+},
+{
+"id": "cpl-0700",
+"lang": "pt",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oração para a Semana Santa",
+"back": "Lord Jesus Christ, you entered Jerusalem amid shouts of \"Hosanna\" and left it carrying the Cross. As we accompany you this Holy Week, grant us the grace to remain with you in your Passion, so that we may also share in the joy of your Resurrection. Amen."
+},
+{
+"id": "cpl-0700",
+"lang": "it",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Preghiera per la Settimana Santa",
+"back": "Lord Jesus Christ, you entered Jerusalem amid cries of \"Hosanna\" and left it carrying the Cross. As we accompany you in this Holy Week, give us the grace to stay with you in your Passion, so that we may also share the joy of your Resurrection. Amen."
+},
+{
+"id": "cpl-0701",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración para acompañar a Jesús en su Pasión",
+"back": "Jesus, I will not leave you alone in your suffering. I unite my small trials to yours and ask for the strength to keep watch and pray with you. Amen."
+},
+{
+"id": "cpl-0701",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour accompagner Jésus dans sa Passion",
+"back": "Jesus, I will not leave you alone in your suffering. I unite my small trials to yours and I ask for the strength to watch and pray with you. Amen."
+},
+{
+"id": "cpl-0701",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração para acompanhar Jesus na Paixão",
+"back": "Jesus, I will not leave you alone in your suffering. I unite my small trials to yours and ask for the strength to watch and pray with you. Amen."
+},
+{
+"id": "cpl-0701",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per accompagnare Gesù nella Passione",
+"back": "Jesus, I will not leave you alone in your suffering. I unite my small trials to yours and ask for the strength to watch and pray with you. Amen."
+},
+{
+"id": "cpl-0702",
+"lang": "es",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Breve jaculatoria basada en Filipenses 2:8",
+"back": "Christ humbled himself, becoming obedient to death, even death on a cross. Lord, may I follow you in humble obedience this Holy Week."
+},
+{
+"id": "cpl-0702",
+"lang": "fr",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Courte invocation d’après Philippiens 2, 8",
+"back": "Christ humbled himself, becoming obedient to death, even death on the cross. Lord, may I follow you in humble obedience in this Holy Week."
+},
+{
+"id": "cpl-0702",
+"lang": "pt",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Breve jaculatória baseada em Filipenses 2,8",
+"back": "Christ humbled himself, becoming obedient to death, even death on a cross. Lord, may I follow you in humble obedience this Holy Week."
+},
+{
+"id": "cpl-0702",
+"lang": "it",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Breve giaculatoria da Filippesi 2,8",
+"back": "Christ humbled himself, becoming obedient to death, even death on a cross. Lord, may I follow you in humble obedience in this Holy Week."
+},
+{
+"id": "cpl-0704",
+"lang": "es",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oración con los ramos",
+"back": "Lord Jesus, as the crowd received you with palms and hosannas, I too welcome you as my King. Help me to follow you not only in moments of joy, but also along the way of the Cross. Amen."
+},
+{
+"id": "cpl-0704",
+"lang": "fr",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Prière avec les rameaux",
+"back": "Lord Jesus, as the crowd welcomed you with palms and hosannas, I too welcome you as my King. Help me to follow you not only in moments of joy, but also on the way of the Cross. Amen."
+},
+{
+"id": "cpl-0704",
+"lang": "pt",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oração com os ramos",
+"back": "Lord Jesus, just as the crowd greeted you with palms and hosannas, I too welcome you as my King. Help me to follow you not only in moments of joy, but also on the way of the Cross. Amen."
+},
+{
+"id": "cpl-0704",
+"lang": "it",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Preghiera con le palme",
+"back": "Lord Jesus, as the crowd welcomed you with palms and hosannas, I too welcome you as my King. Help me to follow you not only in moments of joy, but also along the way of the Cross. Amen."
+},
+{
+"id": "cpl-0705",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve jaculatoria del Domingo de Ramos",
+"back": "Hosanna to the Son of David! Blessed is he who comes in the name of the Lord. Amen."
+},
+{
+"id": "cpl-0705",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Courte invocation du dimanche des Rameaux",
+"back": "Hosanna to the Son of David! Blessed be he who comes in the name of the Lord. Amen."
+},
+{
+"id": "cpl-0705",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve jaculatória do Domingo de Ramos",
+"back": "Hosanna to the Son of David! Blessed is he who comes in the name of the Lord. Amen."
+},
+{
+"id": "cpl-0705",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve giaculatoria della Domenica delle Palme",
+"back": "Hosanna to the Son of David! Blessed is he who comes in the name of the Lord. Amen."
+},
+{
+"id": "cpl-0707",
+"lang": "es",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Oración ante el Santísimo Sacramento el Jueves Santo",
+"back": "Lord Jesus, on this night you gave us the gift of yourself in the Eucharist. While I keep watch with you, increase my love for this sacrament and for the priesthood that makes it possible. Amen."
+},
+{
+"id": "cpl-0707",
+"lang": "fr",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Prière devant le Saint-Sacrement le Jeudi saint",
+"back": "Lord Jesus, on this night you made us the gift of yourself in the Eucharist. While I keep watch with you, deepen my love for this sacrament and for the priesthood that makes it possible. Amen."
+},
+{
+"id": "cpl-0707",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração diante do Santíssimo Sacramento na Quinta-feira Santa",
+"back": "Lord Jesus, on this night you gave us the gift of yourself in the Eucharist. While I keep watch with you, deepen my love for this sacrament and for the priesthood that makes it possible. Amen."
+},
+{
+"id": "cpl-0707",
+"lang": "it",
+"ok": true,
+"recall": 0.87,
+"problems": [],
+"title": "Preghiera davanti al Santissimo Sacramento il Giovedì Santo",
+"back": "Lord Jesus, on this night you made us a gift of yourself in the Eucharist. While I keep watch with you, increase my love for this sacrament and for the priesthood that makes it possible. Amen."
+},
+{
+"id": "cpl-0708",
+"lang": "es",
+"ok": true,
+"recall": 0.86,
+"problems": [],
+"title": "Breve jaculatoria del Jueves Santo",
+"back": "Jesus, my Lord and my God, present in the Most Holy Sacrament, I adore you. Amen."
+},
+{
+"id": "cpl-0708",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Courte invocation du Jeudi saint",
+"back": "Jesus, my Lord and my God, present in the Blessed Sacrament, I adore you. Amen."
+},
+{
+"id": "cpl-0708",
+"lang": "pt",
+"ok": true,
+"recall": 0.86,
+"problems": [],
+"title": "Breve jaculatória da Quinta-feira Santa",
+"back": "Jesus, my Lord and my God, present in the Most Holy Sacrament, I adore you. Amen."
+},
+{
+"id": "cpl-0708",
+"lang": "it",
+"ok": true,
+"recall": 0.86,
+"problems": [],
+"title": "Breve giaculatoria del Giovedì Santo",
+"back": "Jesus, my Lord and my God, present in the Most Holy Sacrament, I adore you. Amen."
+},
+{
+"id": "cpl-0710",
+"lang": "es",
+"ok": true,
+"recall": 0.74,
+"problems": [],
+"title": "Oración al pie de la Cruz",
+"back": "Look on me, O good and most sweet Jesus, kneeling in your presence; and with the most fervent desire of my soul I ask and beseech you to impress on my heart lively sentiments of faith, hope and charity, true repentance for my sins and a firm purpose of amendment. Amen."
+},
+{
+"id": "cpl-0710",
+"lang": "fr",
+"ok": true,
+"recall": 0.78,
+"problems": [],
+"title": "Prière au pied de la Croix",
+"back": "Here I am, O good and most sweet Jesus, prostrate on my knees in your presence; and, with the most ardent desire of my soul, I pray and beseech you to impress in my heart lively sentiments of faith, hope and charity, a true repentance for my sins and a firm will to amend them. Amen."
+},
+{
+"id": "cpl-0710",
+"lang": "pt",
+"ok": true,
+"recall": 0.74,
+"problems": [],
+"title": "Oração aos pés da Cruz",
+"back": "Here I am, O good and most sweet Jesus, on my knees in your presence; and with the most ardent desire of my soul I ask and beseech you to impress on my heart lively sentiments of faith, hope and charity, true repentance for my sins and a firm purpose of amendment. Amen."
+},
+{
+"id": "cpl-0710",
+"lang": "it",
+"ok": true,
+"recall": 0.81,
+"problems": [],
+"title": "Preghiera ai piedi della Croce",
+"back": "Here I am, O good and most sweet Jesus, prostrate on my knees in your presence; and with the most fervent desire of my soul I pray and beseech you to impress in my heart lively sentiments of faith, hope and charity, true repentance for my sins and a firm purpose of amendment. Amen."
+},
+{
+"id": "cpl-0711",
+"lang": "es",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Breve jaculatoria del Viernes Santo",
+"back": "We adore you, O Christ, and we bless you, because by your holy Cross you redeemed the world. Amen."
+},
+{
+"id": "cpl-0711",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Courte invocation du Vendredi saint",
+"back": "We adore you, O Christ, and we bless you, because by your holy Cross you have redeemed the world. Amen."
+},
+{
+"id": "cpl-0711",
+"lang": "pt",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Breve jaculatória da Sexta-feira Santa",
+"back": "We adore you, O Christ, and we bless you, because by your holy Cross you redeemed the world. Amen."
+},
+{
+"id": "cpl-0711",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve giaculatoria del Venerdì Santo",
+"back": "We adore you, O Christ, and we bless you, because by your holy Cross you have redeemed the world. Amen."
+},
+{
+"id": "cpl-0713",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de espera en el Sábado Santo",
+"back": "Lord Jesus, as you rested in the tomb, teach me to wait in silence and trust. May this day of stillness prepare my heart for the joy of your Resurrection. Amen."
+},
+{
+"id": "cpl-0713",
+"lang": "fr",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Prière d’attente le Samedi saint",
+"back": "Lord Jesus, you who rested in the tomb, teach me to wait in silence and trust. May this day of calm prepare my heart for the joy of your Resurrection. Amen."
+},
+{
+"id": "cpl-0713",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de espera no Sábado Santo",
+"back": "Lord Jesus, as you rested in the tomb, teach me to wait in silence and trust. May this day of stillness prepare my heart for the joy of your Resurrection. Amen."
+},
+{
+"id": "cpl-0713",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera dell’attesa il Sabato Santo",
+"back": "Lord Jesus, as you rested in the tomb, teach me to wait in silence and trust. May this day of stillness prepare my heart for the joy of your Resurrection. Amen."
+},
+{
+"id": "cpl-0714",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve jaculatoria del Sábado Santo",
+"back": "Christ lies in the tomb; we wait in hope. Amen."
+},
+{
+"id": "cpl-0714",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Courte invocation du Samedi saint",
+"back": "Christ lies in the tomb; we wait in hope. Amen."
+},
+{
+"id": "cpl-0714",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve jaculatória do Sábado Santo",
+"back": "Christ lies in the tomb; we wait in hope. Amen."
+},
+{
+"id": "cpl-0714",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve giaculatoria del Sabato Santo",
+"back": "Christ lies in the tomb; we wait in hope. Amen."
+},
+{
+"id": "cpl-0716",
+"lang": "es",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Oración pascual de san Juan Crisóstomo (fragmento)",
+"back": "Christ is risen, and you, O death, are annihilated! Christ is risen, and the evil ones are cast down! Christ is risen, and the angels rejoice! Christ is risen, and life is set free! Christ is risen, and the tomb is emptied of the dead! Amen."
+},
+{
+"id": "cpl-0716",
+"lang": "fr",
+"ok": true,
+"recall": 0.8,
+"problems": [],
+"title": "Prière pascale de saint Jean Chrysostome (extrait)",
+"back": "Christ is risen, and you, O death, are annihilated! Christ is risen, and the demons are cast down! Christ is risen, and the angels rejoice! Christ is risen, and life is set free! Christ is risen, and the tomb is emptied of its dead! Amen."
+},
+{
+"id": "cpl-0716",
+"lang": "pt",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Oração pascal de São João Crisóstomo (excerto)",
+"back": "Christ is risen, and you, O death, are annihilated! Christ is risen, and the evil ones are cast down! Christ is risen, and the angels rejoice! Christ is risen, and life is set free! Christ is risen, and the tomb is emptied of its dead! Amen."
+},
+{
+"id": "cpl-0716",
+"lang": "it",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Preghiera pasquale di san Giovanni Crisostomo (estratto)",
+"back": "Christ is risen, and you, O death, are annihilated! Christ is risen, and the evil ones are cast down! Christ is risen, and the angels rejoice! Christ is risen, and life is set free! Christ is risen, and the tomb is emptied of its dead! Amen."
+},
+{
+"id": "cpl-0717",
+"lang": "es",
+"ok": true,
+"recall": 0.75,
+"problems": [],
+"title": "Breve jaculatoria de Pascua",
+"back": "Christ is risen! He is truly risen! Alleluia!"
+},
+{
+"id": "cpl-0717",
+"lang": "fr",
+"ok": true,
+"recall": 0.75,
+"problems": [],
+"title": "Courte invocation de Pâques",
+"back": "Christ is risen! He is truly risen! Alleluia!"
+},
+{
+"id": "cpl-0717",
+"lang": "pt",
+"ok": true,
+"recall": 0.75,
+"problems": [],
+"title": "Breve jaculatória da Páscoa",
+"back": "Christ is risen! He is truly risen! Alleluia!"
+},
+{
+"id": "cpl-0717",
+"lang": "it",
+"ok": true,
+"recall": 0.75,
+"problems": [],
+"title": "Breve giaculatoria di Pasqua",
+"back": "Christ is risen! He is truly risen! Alleluia!"
+},
+{
+"id": "cpl-0719",
+"lang": "es",
+"ok": true,
+"recall": 0.69,
+"problems": [],
+"title": "Oración de la Secuencia (Veni Sancte Spiritus, fragmento)",
+"back": "Come, Holy Spirit, come! And from your heavenly dwelling pour out a ray of divine light! Come, Father of the poor! Come, source of all our goods! Come, shine within us! Amen."
+},
+{
+"id": "cpl-0719",
+"lang": "fr",
+"ok": true,
+"recall": 0.69,
+"problems": [],
+"title": "Prière de la Séquence (Veni Sancte Spiritus, extrait)",
+"back": "Come, Holy Spirit, come! And from your heavenly home pour out a ray of divine light! Come, Father of the poor! Come, source of all our goods! Come and shine in our hearts! Amen."
+},
+{
+"id": "cpl-0719",
+"lang": "pt",
+"ok": true,
+"recall": 0.69,
+"problems": [],
+"title": "Oração da Sequência (Veni Sancte Spiritus, excerto)",
+"back": "Come, Holy Spirit, come! And from your heavenly dwelling pour out a ray of divine light! Come, Father of the poor! Come, source of all our goods! Come shine within us! Amen."
+},
+{
+"id": "cpl-0719",
+"lang": "it",
+"ok": true,
+"recall": 0.62,
+"problems": [],
+"title": "Preghiera della Sequenza (Veni Sancte Spiritus, estratto)",
+"back": "Come, Holy Spirit, come! And from your heavenly dwelling pour out a ray of divine light! Come, Father of the poor! Come, source of all our good! Come to shine in our hearts! Amen."
+},
+{
+"id": "cpl-0720",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve jaculatoria de Pentecostés",
+"back": "Come, Holy Spirit, fill the hearts of your faithful. Amen."
+},
+{
+"id": "cpl-0720",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Courte invocation de la Pentecôte",
+"back": "Come, Holy Spirit, fill the hearts of your faithful. Amen."
+},
+{
+"id": "cpl-0720",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve jaculatória de Pentecostes",
+"back": "Come, Holy Spirit, fill the hearts of your faithful. Amen."
+},
+{
+"id": "cpl-0720",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve giaculatoria di Pentecoste",
+"back": "Come, Holy Spirit, fill the hearts of your faithful. Amen."
+},
+{
+"id": "cpl-0722",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por la fidelidad en el Tiempo Ordinario",
+"back": "Lord, in the quiet rhythm of these ordinary days, help me to remain faithful in prayer, in work and in love of neighbour. May the hidden life of Nazareth be my model, and may every ordinary moment be offered to you. Amen."
+},
+{
+"id": "cpl-0722",
+"lang": "fr",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Prière pour la fidélité au Temps ordinaire",
+"back": "Lord, in the peaceful rhythm of these ordinary days, help me to remain faithful in prayer, in work and in love of neighbour. May the hidden life of Nazareth be my model, and may every ordinary moment be offered to you. Amen."
+},
+{
+"id": "cpl-0722",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pela fidelidade no Tempo Comum",
+"back": "Lord, in the quiet rhythm of these ordinary days, help me to remain faithful in prayer, in work and in love of neighbour. May the hidden life of Nazareth be my model, and may every ordinary moment be offered to you. Amen."
+},
+{
+"id": "cpl-0722",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per la fedeltà nel Tempo Ordinario",
+"back": "Lord, in the quiet rhythm of these ordinary days, help me to remain faithful in prayer, in work and in love of neighbour. May the hidden life of Nazareth be my model, and may every ordinary moment be offered to you. Amen."
+},
+{
+"id": "cpl-0723",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve jaculatoria del Tiempo Ordinario",
+"back": "Jesus, sanctify this ordinary day. Amen."
+},
+{
+"id": "cpl-0723",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Courte invocation du Temps ordinaire",
+"back": "Jesus, sanctify this ordinary day. Amen."
+},
+{
+"id": "cpl-0723",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve jaculatória do Tempo Comum",
+"back": "Jesus, sanctify this ordinary day. Amen."
+},
+{
+"id": "cpl-0723",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve giaculatoria del Tempo Ordinario",
+"back": "Jesus, sanctify this ordinary day. Amen."
+},
+{
+"id": "cpl-0725",
+"lang": "es",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oración a todos los santos",
+"back": "Holy men and women of God, intercede for us. Help us to follow your example of fidelity and love, so that we too may one day join your company in heaven. Amen."
+},
+{
+"id": "cpl-0725",
+"lang": "fr",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Prière à tous les saints",
+"back": "All you holy men and women of God, intercede for us. Help us to follow your example of fidelity and love, so that one day we too may join your company in heaven. Amen."
+},
+{
+"id": "cpl-0725",
+"lang": "pt",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oração a todos os santos",
+"back": "All you holy men and women of God, intercede for us. Help us to follow your example of fidelity and love, so that we too may one day join your company in heaven. Amen."
+},
+{
+"id": "cpl-0725",
+"lang": "it",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Preghiera a tutti i santi",
+"back": "Holy men and women of God, intercede for us. Help us to follow your example of fidelity and love, so that we too may one day join your company in heaven. Amen."
+},
+{
+"id": "cpl-0726",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve jaculatoria de Todos los Santos",
+"back": "All saints of God, pray for us. Amen."
+},
+{
+"id": "cpl-0726",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Courte invocation de la Toussaint",
+"back": "All you saints of God, pray for us. Amen."
+},
+{
+"id": "cpl-0726",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve jaculatória de Todos os Santos",
+"back": "All saints of God, pray for us. Amen."
+},
+{
+"id": "cpl-0726",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve giaculatoria di Tutti i Santi",
+"back": "All saints of God, pray for us. Amen."
+},
+{
+"id": "cpl-0727",
+"lang": "es",
+"ok": true,
+"recall": 0.7,
+"problems": [],
+"title": "Oración tradicional por los fieles difuntos",
+"back": "Give them, Lord, eternal rest, and let perpetual light shine for them. May they rest in peace. Amen."
+},
+{
+"id": "cpl-0727",
+"lang": "fr",
+"ok": true,
+"recall": 0.7,
+"problems": [],
+"title": "Prière traditionnelle pour les fidèles défunts",
+"back": "Give them, Lord, eternal rest, and let unfading light shine upon them. May they rest in peace. Amen."
+},
+{
+"id": "cpl-0727",
+"lang": "pt",
+"ok": true,
+"recall": 0.7,
+"problems": [],
+"title": "Oração tradicional pelos fiéis defuntos",
+"back": "Give them, Lord, eternal rest, and may perpetual light shine on them. May they rest in peace. Amen."
+},
+{
+"id": "cpl-0727",
+"lang": "it",
+"ok": true,
+"recall": 0.8,
+"problems": [],
+"title": "Preghiera tradizionale per i fedeli defunti",
+"back": "Eternal rest give them, O Lord, and let perpetual light shine upon them. May they rest in peace. Amen."
+},
+{
+"id": "cpl-0729",
+"lang": "es",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Oración basada en Sabiduría 3:1–3",
+"back": "The souls of the righteous are in the hand of God, and no torment will reach them. In the eyes of the foolish they seemed to have died, but they are at peace. Lord, grant this peace to all the faithful departed."
+},
+{
+"id": "cpl-0729",
+"lang": "fr",
+"ok": true,
+"recall": 0.82,
+"problems": [],
+"title": "Prière d’après Sagesse 3, 1–3",
+"back": "The souls of the righteous are in the hand of God, and no torment will touch them. In the eyes of the foolish they seemed to die, but they are at peace. Lord, grant this peace to all the faithful departed."
+},
+{
+"id": "cpl-0729",
+"lang": "pt",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oração baseada em Sabedoria 3,1–3",
+"back": "The souls of the righteous are in the hand of God, and no torment will touch them. In the eyes of the foolish they seemed to have died, but they are at peace. Lord, grant this peace to all the faithful departed."
+},
+{
+"id": "cpl-0729",
+"lang": "it",
+"ok": true,
+"recall": 0.76,
+"problems": [],
+"title": "Preghiera basata su Sapienza 3,1–3",
+"back": "The souls of the righteous are in the hands of God, and no torment will touch them. In the eyes of the foolish they seemed to die, but they are at peace. Lord, grant this peace to all the faithful departed."
+},
+{
+"id": "cpl-0622",
+"lang": "es",
+"ok": true,
+"recall": 0.86,
+"problems": [],
+"title": "San Francisco de Sales sobre la muerte de quienes amamos",
+"back": "Your affliction is constantly in my mind… the divine Spouse of our souls wants us to look at all the events that happen to us in the bosom of his heavenly Providence and to place our affections in eternity, where we shall all be reunited never to be separated again… Let us bless God, let us praise him, let us adore the order of his decrees… instead of multiplying our sighs and our tears over him, let us offer them for him before our Lord."
+},
+{
+"id": "cpl-0622",
+"lang": "fr",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Saint François de Sales sur la mort de ceux que nous aimons",
+"back": "Your affliction is constantly in my mind… the divine Spouse of our souls wants us to look at all the events that happen to us in the bosom of his heavenly Providence and to cast our affections into eternity, where we shall all be reunited never again to be separated… Let us bless God, let us praise him, let us adore the order of his decrees… instead of multiplying our sighs and our tears over him, let us give them for him before our Lord."
+},
+{
+"id": "cpl-0622",
+"lang": "pt",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "São Francisco de Sales sobre a morte daqueles que amamos",
+"back": "Your affliction is constantly in my thoughts… the divine Spouse of our souls wants us to look at all the events that happen to us in the bosom of his heavenly Providence and to cast our affections into eternity, where we shall all be reunited never again to be separated… Let us bless God, let us praise him, let us adore the order of his decrees… instead of multiplying our sighs and our tears over him, let us offer them for him before our Lord."
+},
+{
+"id": "cpl-0622",
+"lang": "it",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "San Francesco di Sales sulla morte di chi amiamo",
+"back": "Your affliction is constantly in my mind… the divine Spouse of our souls wants us to look at all the events that happen to us in the bosom of his heavenly Providence and to cast our affections into eternity, where we shall all be reunited never again to be separated… Let us bless God, let us praise him, let us adore the order of his decrees… instead of multiplying our sighs and our tears over him, let us offer them for him before our Lord."
+},
+{
+"id": "cpl-0623",
+"lang": "es",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "San Juan Crisóstomo sobre el duelo moderado",
+"back": "Tell me, why do you weep thus for one departed?… Be ashamed of your manner of burial. The singing of psalms, the prayers, the gathering of the fathers and the brethren, all this is not so that you weep, lament and afflict yourselves, but so that you give thanks to him who has taken the departed… Death is rest; a deliverance from the exhausting labors and cares of this world."
+},
+{
+"id": "cpl-0623",
+"lang": "fr",
+"ok": true,
+"recall": 0.83,
+"problems": [],
+"title": "Saint Jean Chrysostome sur un deuil mesuré",
+"back": "Tell me, why do you weep thus for one departed?… Be ashamed of your manner of burial. The singing of psalms, the prayers, the assembly of fathers and brothers, all this is not so that you weep, lament and afflict yourselves, but so that you give thanks to him who took the departed… Death is a rest; a deliverance from the exhausting labors and cares of this world."
+},
+{
+"id": "cpl-0623",
+"lang": "pt",
+"ok": true,
+"recall": 0.79,
+"problems": [],
+"title": "São João Crisóstomo sobre o luto moderado",
+"back": "Tell me, why do you weep thus for one departed?… Be ashamed of your manner of burial. The singing of psalms, the prayers, the gathering of the fathers and brothers, all this is not so that you weep, lament and afflict yourselves, but so that you give thanks to him who took the departed… Death is rest; a deliverance from the exhausting labors and cares of this world."
+},
+{
+"id": "cpl-0623",
+"lang": "it",
+"ok": true,
+"recall": 0.83,
+"problems": [],
+"title": "San Giovanni Crisostomo sul lutto moderato",
+"back": "Tell me, why do you weep thus for one departed?… Be ashamed of your manner of burial. The singing of psalms, the prayers, the gathering of the fathers and brothers, all this is not so that you weep, lament and afflict yourselves, but so that you give thanks to him who has taken the departed to himself… Death is rest; a liberation from the exhausting labors and cares of this world."
+},
+{
+"id": "cpl-0624",
+"lang": "es",
+"ok": true,
+"recall": 0.8,
+"problems": [],
+"title": "San Ambrosio sobre el duelo y la confesión",
+"back": "Let us, then, weep for a time, so as to rejoice for eternity. Let us fear the Lord, let us go before him with the confession of our sins… Christ will come to your grave, and if he finds there that they weep for you… he will be moved to compassion… I will see if he is already dead to that sin for which pardon is implored."
+},
+{
+"id": "cpl-0624",
+"lang": "fr",
+"ok": true,
+"recall": 0.8,
+"problems": [],
+"title": "Saint Ambroise sur le deuil et la confession",
+"back": "Let us weep then for a time, so as to rejoice for eternity. Let us fear the Lord, let us anticipate him by the confession of our sins… Christ will come to your tomb, and if he finds there that people weep for you… he will be moved with compassion… I will see if he is already dead to that sin for which pardon is implored."
+},
+{
+"id": "cpl-0624",
+"lang": "pt",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Santo Ambrósio sobre o luto e a confissão",
+"back": "Let us, then, weep for a time, so as to rejoice for eternity. Let us fear the Lord, let us anticipate him with the confession of our sins… Christ will come to your grave, and if he finds weeping for you there… he will be moved with compassion… I will see if he is already dead to that sin for which pardon is implored."
+},
+{
+"id": "cpl-0624",
+"lang": "it",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Sant’Ambrogio sul lutto e la confessione",
+"back": "Let us weep then for a time, so as to rejoice for eternity. Let us fear the Lord, let us anticipate him with the confession of our sins… Christ will come to your grave, and if he finds there someone weeping for you… he will be moved to compassion… I will see if he is already dead to that sin for which pardon is implored."
+},
+{
+"id": "cpl-0140",
+"lang": "es",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Oración a san Rafael Arcángel",
+"back": "O God, who in your mysterious providence gave the archangel Raphael as companion and guide to Tobias on his journey, grant that we who remember him with love may always experience his help and protection. Through Christ our Lord. Amen. (St Raphael, pray for us and obtain healing for the person we present to you.)"
+},
+{
+"id": "cpl-0140",
+"lang": "fr",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Prière à saint Raphaël Archange",
+"back": "O God, who in your mysterious providence gave the archangel Raphael as companion and guide to Tobias during his journey, grant to us who remember him with love always to experience his help and protection. Through Christ our Lord. Amen. (St Raphael, pray for us and obtain healing for the one we present to you.)"
+},
+{
+"id": "cpl-0140",
+"lang": "pt",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oração a São Rafael Arcanjo",
+"back": "O God, who in your mysterious providence gave the archangel Raphael as companion and guide to Tobias on his journey, grant that we who remember him with love may always experience his help and protection. Through Christ our Lord. Amen. (St Raphael, pray for us and obtain healing for the one we present to you.)"
+},
+{
+"id": "cpl-0140",
+"lang": "it",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Preghiera a san Raffaele Arcangelo",
+"back": "O God, who in your mysterious providence gave the archangel Raphael as companion and guide to Tobias on his journey, grant to us who remember him with love always to experience his help and his protection. Through Christ our Lord. Amen. (St Raphael, pray for us and obtain healing for the person we present to you.)"
+},
+{
+"id": "cpl-0141",
+"lang": "es",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Oración de san Alfonso María de Ligorio por los enfermos",
+"back": "O glorious St Alphonsus, loving father of the poor and the sick, all your life you gave yourself with heroic charity to relieving their spiritual and bodily miseries. Full of confidence in your tender compassion for the sick, since you yourself patiently bore the cross of illness, I come to you for help in my present need. Ask God to grant me good health. If it is not God's will, then give me the strength to bear my cross patiently and to offer my sufferings with my crucified Saviour and his Sorrowful Mother. Amen."
+},
+{
+"id": "cpl-0141",
+"lang": "fr",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Prière de saint Alphonse de Liguori pour les malades",
+"back": "O glorious St Alphonsus, loving father of the poor and the sick, all your life you devoted yourself with heroic charity to relieving their spiritual and bodily miseries. Full of confidence in your tender pity for the sick, since you yourself bore the cross of illness with patience, I come to you to be helped in my present need. Ask God to give me good health. If it is not God's will, then give me the strength to bear my cross with patience and to offer my sufferings with my crucified Saviour and his Mother of Sorrows. Amen."
+},
+{
+"id": "cpl-0141",
+"lang": "pt",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oração de Santo Afonso Maria de Ligório pelos doentes",
+"back": "O glorious St Alphonsus, loving father of the poor and the sick, all your life you devoted yourself with heroic charity to relieving their spiritual and bodily miseries. Full of confidence in your tender compassion for the sick, since you yourself bore the cross of illness with patience, I come to you asking help in my present need. Ask God to give me good health. If it is not God's will, then give me the strength to bear my cross with patience and offer my sufferings with my crucified Saviour and his Sorrowful Mother. Amen."
+},
+{
+"id": "cpl-0141",
+"lang": "it",
+"ok": true,
+"recall": 0.98,
+"problems": [],
+"title": "Preghiera di sant’Alfonso Maria de’ Liguori per i malati",
+"back": "O glorious St Alphonsus, loving father of the poor and the sick, all your life you devoted yourself with heroic charity to relieving their spiritual and bodily miseries. Full of confidence in your tender pity for the sick, since you yourself bore the cross of illness with patience, I come to you to ask help in my present need. Ask God to give me good health. If it is not God's will, then give me the strength to bear my cross with patience and to offer my sufferings with my crucified Saviour and with his Sorrowful Mother. Amen."
+},
+{
+"id": "cpl-0142",
+"lang": "es",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Oración católica tradicional antes de una operación",
+"back": "Loving Father, I entrust myself to your care this day; guide with wisdom and skill the minds and hands of the medical staff who serve in your Name, and grant that every cause of illness be removed, so that I may recover full health and learn to live in more perfect harmony with you and with those around me. Through Jesus Christ. Amen. Into your hands I commend my body and my soul. Amen."
+},
+{
+"id": "cpl-0142",
+"lang": "fr",
+"ok": true,
+"recall": 0.83,
+"problems": [],
+"title": "Prière catholique traditionnelle avant une opération",
+"back": "Loving Father, I entrust myself to your care this day; guide with wisdom and skill the minds and hands of the carers who serve in your Name, and grant that every cause of illness be removed, so that I may regain full health and learn to live in more perfect harmony with you and with those around me. Through Jesus Christ. Amen. Into your hands I commit my body and my soul. Amen."
+},
+{
+"id": "cpl-0142",
+"lang": "pt",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Oração católica tradicional antes de uma cirurgia",
+"back": "Loving Father, I entrust myself to your care this day; guide with wisdom and skill the minds and hands of the health professionals who serve in your Name, and grant that every cause of illness be removed, so that I may be restored to full health and learn to live in more perfect harmony with you and with those around me. Through Jesus Christ. Amen. Into your hands I commend my body and my soul. Amen."
+},
+{
+"id": "cpl-0142",
+"lang": "it",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Preghiera cattolica tradizionale prima di un intervento",
+"back": "Loving Father, I entrust myself to your care this day; guide with wisdom and skill the minds and hands of the medical staff who serve in your Name, and grant that every cause of illness be removed, so that I may be restored to full health and learn to live in more perfect harmony with you and with those around me. Through Jesus Christ. Amen. Into your hands I commend my body and my soul. Amen."
+},
+{
+"id": "cpl-0143",
+"lang": "es",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oración a san Lucas, el médico",
+"back": "St Luke, beloved physician and evangelist, you were a companion of St Paul and recorded Christ's ministry of healing. Intercede for the doctors, the nurses and all who will care for me in this operation. Guide their hands with skill and fill them with compassion, so that this procedure may bring healing according to God's holy will. Amen."
+},
+{
+"id": "cpl-0143",
+"lang": "fr",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Prière à saint Luc, le médecin",
+"back": "St Luke, beloved physician and evangelist, you were the companion of St Paul and recorded the healing ministry of Christ. Intercede for the doctors, the nurses and all who will care for me during this operation. Guide their hands with skill and fill them with compassion, so that this procedure brings healing according to God's holy will. Amen."
+},
+{
+"id": "cpl-0143",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração a São Lucas, o médico",
+"back": "St Luke, beloved physician and evangelist, you were a companion of St Paul and recorded Christ's ministry of healing. Intercede for the doctors, nurses and all who will care for me in this surgery. Guide their hands with skill and fill them with compassion, so that this procedure may bring healing according to God's holy will. Amen."
+},
+{
+"id": "cpl-0143",
+"lang": "it",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Preghiera a san Luca, il medico",
+"back": "St Luke, beloved physician and evangelist, you were a companion of St Paul and narrated Christ's ministry of healing. Intercede for the doctors, the nurses and all who will care for me in this operation. Guide their hands with skill and fill them with compassion, so that this procedure brings healing according to God's holy will. Amen."
+},
+{
+"id": "cpl-0144",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración tradicional de abandono antes de una operación",
+"back": "Into your hands, Lord, I commend my body and my soul. Jesus, I trust in you. Guide the hands of those who care for me. Amen."
+},
+{
+"id": "cpl-0144",
+"lang": "fr",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Prière traditionnelle d’abandon avant une opération",
+"back": "Into your hands, Lord, I commit my body and my soul. Jesus, I trust in you. Guide the hands of those who care for me. Amen."
+},
+{
+"id": "cpl-0144",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração tradicional de entrega antes de uma cirurgia",
+"back": "Into your hands, Lord, I commend my body and my soul. Jesus, I trust in you. Guide the hands of those who care for me. Amen."
+},
+{
+"id": "cpl-0144",
+"lang": "it",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Preghiera tradizionale di abbandono prima di un intervento",
+"back": "Into your hands, Lord, I entrust my body and my soul. Jesus, I trust in you. Guide the hands of those who care for me. Amen."
+},
+{
+"id": "cpl-0145",
+"lang": "es",
+"ok": true,
+"recall": 0.87,
+"problems": [],
+"title": "Oración de acción de gracias después de una operación",
+"back": "Blessed Saviour, I thank you that this operation has passed safely. Keep watching over me as I recover. Ease my pain, restore my strength and grant that I may soon return to the duties of my state of life, giving you glory in everything. Amen."
+},
+{
+"id": "cpl-0145",
+"lang": "fr",
+"ok": true,
+"recall": 0.83,
+"problems": [],
+"title": "Prière d’action de grâce après une opération",
+"back": "Blessed Saviour, I give you thanks: this operation went safely. Keep watching over me during my recovery. Ease my pain, give me back my strength, and grant that I may soon take up again the duties of my state of life, giving you glory in all things. Amen."
+},
+{
+"id": "cpl-0145",
+"lang": "pt",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Oração de ação de graças depois de uma cirurgia",
+"back": "Blessed Saviour, I thank you because this operation has safely passed. Keep watching over me while I recover. Ease my pain, restore my strength and grant that I may soon return to the duties of my state of life, giving you glory in all things. Amen."
+},
+{
+"id": "cpl-0145",
+"lang": "it",
+"ok": true,
+"recall": 0.83,
+"problems": [],
+"title": "Preghiera di ringraziamento dopo un intervento",
+"back": "Blessed Saviour, I thank you because this operation has passed safely. Keep watching over me while I recover. Ease my pain, give me back my strength and grant me to return soon to the duties of my state of life, giving you glory in everything. Amen."
+},
+{
+"id": "cpl-0157",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"numbers differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (biographical note and a second prayer merged into one); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0157",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"numbers differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (biographical note and a second prayer merged into one); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0157",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"numbers differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (biographical note and a second prayer merged into one); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0157",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"numbers differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (biographical note and a second prayer merged into one); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0146",
+"lang": "es",
+"ok": true,
+"recall": 0.81,
+"problems": [],
+"title": "Oración para recuperar las fuerzas",
+"back": "Gracious God, I thank you for bringing me through this operation. Now I ask for your strength while I heal. Ease my pain and give me patience with my body. Speed the knitting of bones and the closing of wounds. Give me back my vigour so that I may return to serving you with a grateful heart. Amen."
+},
+{
+"id": "cpl-0146",
+"lang": "fr",
+"ok": true,
+"recall": 0.65,
+"problems": [],
+"title": "Prière pour retrouver des forces",
+"back": "God of goodness, I thank you for bringing me through this operation. I now ask for your strength while I heal. Ease my pain and give me patience with my body. Hasten the mending of bones and the closing of wounds. Give me back my vitality, so that I may again serve you with a grateful heart. Amen."
+},
+{
+"id": "cpl-0146",
+"lang": "pt",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Oração pela recuperação das forças",
+"back": "Gracious God, I thank you for bringing me through this surgery. Now I ask for your strength while I heal. Ease my pain and give me patience with my body. Speed the knitting of bones and the closing of wounds. Restore my vitality so that I may return to serving you with a grateful heart. Amen."
+},
+{
+"id": "cpl-0146",
+"lang": "it",
+"ok": true,
+"recall": 0.73,
+"problems": [],
+"title": "Preghiera per il recupero delle forze",
+"back": "God of goodness, I thank you for bringing me through this operation. Now I ask for your strength while I heal. Ease my pain and give me patience with my body. Hasten the knitting of the bones and the closing of the wounds. Give me back vigour so that I may return to serving you with a grateful heart. Amen."
+},
+{
+"id": "cpl-0147",
+"lang": "es",
+"ok": true,
+"recall": 0.74,
+"problems": [],
+"title": "Oración de confianza perseverante",
+"back": "Lord Jesus, the operation is over, but recovery still remains. Be with me in every moment. Help my body to heal well and my strength to return day after day. Take away all fear and change it into trust and peace. Amen."
+},
+{
+"id": "cpl-0147",
+"lang": "fr",
+"ok": true,
+"recall": 0.87,
+"problems": [],
+"title": "Prière de confiance persévérante",
+"back": "Lord Jesus, the operation is over, but recovery is still ahead of me. Be with me at every moment. Help my body to heal well and my strength to return day after day. Remove all fear and replace it with trust and peace. Amen."
+},
+{
+"id": "cpl-0147",
+"lang": "pt",
+"ok": true,
+"recall": 0.87,
+"problems": [],
+"title": "Oração de confiança contínua",
+"back": "Lord Jesus, the surgery is over, but recovery is still ahead. Be with me in every moment. Help my body to heal well and my strength to return day after day. Take away all fear and replace it with trust and peace. Amen."
+},
+{
+"id": "cpl-0147",
+"lang": "it",
+"ok": true,
+"recall": 0.83,
+"problems": [],
+"title": "Preghiera di fiducia perseverante",
+"back": "Lord Jesus, the operation is over, but recovery is still ahead of me. Be with me in every moment. Help my body to heal well and my strength to return day after day. Take away all fear and replace it with trust and peace. Amen."
+},
+{
+"id": "cpl-0148",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración a san Peregrino (patrono de los enfermos de cáncer)",
+"back": "O great St Peregrine, you have been called \"the Mighty\", \"the Wonder-Worker\", because of the numerous miracles you have obtained from God for those who have had recourse to you. For so many years you bore in your own flesh this cancerous disease that destroys the very flower of life, and you had recourse to the source of all grace when the power of man could do no more. Ask of God and Our Lady the cure of the sick whom we entrust to you. Amen."
+},
+{
+"id": "cpl-0148",
+"lang": "fr",
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "Prière à saint Pérégrin (patron des malades du cancer)",
+"back": "O great St Peregrine, you have been called \"the Mighty\", \"the Wonder-Worker\", because of the numerous miracles you obtained from God for those who had recourse to you. For so many years you bore in your own flesh this cancerous disease that destroys the very flower of life, and you had recourse to the source of all grace when the power of man could do nothing more. Ask of God and Our Lady the healing of the sick whom we entrust to you. Amen."
+},
+{
+"id": "cpl-0148",
+"lang": "pt",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Oração a São Peregrino (padroeiro dos doentes de cancro)",
+"back": "O great St Peregrine, you were called \"the Mighty\", \"the Wonder-Worker\", for the numerous miracles you obtained from God for those who had recourse to you. For so many years you bore in your own flesh this cancerous disease that destroys the very flower of life, and you had recourse to the source of all grace when the power of man could do nothing more. Ask of God and Our Lady the cure of the sick whom we entrust to you. Amen."
+},
+{
+"id": "cpl-0148",
+"lang": "it",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Preghiera a san Pellegrino (patrono dei malati di cancro)",
+"back": "O great St Peregrine, you have been called \"the Mighty\", \"the Wonder-Worker\", for the numerous miracles you obtained from God for those who had recourse to you. For so many years you bore in your own flesh this cancerous disease that destroys the very flower of life, and you had recourse to the source of all grace when the power of man could do nothing more. Ask God and Our Lady for the healing of the sick whom we entrust to you. Amen."
+},
+{
+"id": "cpl-0149",
+"lang": "es",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Oración para tener fuerza durante el tratamiento",
+"back": "Lord Jesus, you understand suffering. Give me strength to endure this treatment with faith and courage. May your healing power work through the medicines and procedures I receive. Sustain me when I am weak and fill me with hope. Amen."
+},
+{
+"id": "cpl-0149",
+"lang": "fr",
+"ok": true,
+"recall": 0.71,
+"problems": [],
+"title": "Prière pour avoir de la force pendant le traitement",
+"back": "Lord Jesus, you know suffering. Give me the strength to bear this treatment with faith and courage. May your healing power pass through the medicines and the care I receive. Support me when I am weak and fill me with hope. Amen."
+},
+{
+"id": "cpl-0149",
+"lang": "pt",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oração por força durante o tratamento",
+"back": "Lord Jesus, you understand suffering. Grant me strength to endure this treatment with faith and courage. May your healing power act through the medicines and procedures I receive. Sustain me when I am weak and fill me with hope. Amen."
+},
+{
+"id": "cpl-0149",
+"lang": "it",
+"ok": true,
+"recall": 0.76,
+"problems": [],
+"title": "Preghiera per avere forza durante le cure",
+"back": "Lord Jesus, you know suffering. Give me the strength to face this treatment with faith and courage. May your healing power act through the medicines and treatments I receive. Sustain me when I am weak and fill me with hope. Amen."
+},
+{
+"id": "cpl-0150",
+"lang": "es",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oración a Nuestra Señora de Lourdes por los enfermos de cáncer",
+"back": "O Mary, conceived without sin, Our Lady of Lourdes, Health of the Sick, look on me with your merciful eyes. Obtain for me the healing and relief I seek and, above all, grant me the strength to accept God's perfect will. Amen."
+},
+{
+"id": "cpl-0150",
+"lang": "fr",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Prière à Notre-Dame de Lourdes pour les malades du cancer",
+"back": "O Mary, conceived without sin, Our Lady of Lourdes, Health of the Sick, look at me with your merciful eyes. Obtain for me the healing and relief I seek, and above all grant me the strength to accept the perfect will of God. Amen."
+},
+{
+"id": "cpl-0150",
+"lang": "pt",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oração a Nossa Senhora de Lourdes pelos doentes de cancro",
+"back": "O Mary, conceived without sin, Our Lady of Lourdes, Health of the Sick, look at me with your merciful eyes. Obtain for me the healing and relief I seek and, above all, grant me the strength to accept God's perfect will. Amen."
+},
+{
+"id": "cpl-0150",
+"lang": "it",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Preghiera alla Madonna di Lourdes per i malati di cancro",
+"back": "O Mary, conceived without sin, Our Lady of Lourdes, Health of the Sick, look at me with your merciful eyes. Obtain for me the healing and relief I seek and, above all, grant me the strength to accept God's perfect will. Amen."
+},
+{
+"id": "cpl-0151",
+"lang": "es",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oración por quienes viven con una enfermedad crónica",
+"back": "Lord Jesus, who went about doing good and healing everyone, bless your servant who lives with a persistent illness. Give strength in body, courage in spirit and patience in pain. May this cross be carried in union with yours for the salvation of souls. Amen."
+},
+{
+"id": "cpl-0151",
+"lang": "fr",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Prière pour ceux qui vivent avec une maladie chronique",
+"back": "Lord Jesus, you who went about doing good and healing all, bless your servant who lives with a lasting illness. Give strength to the body, courage to the spirit and patience in pain. May this cross be carried in union with yours for the salvation of souls. Amen."
+},
+{
+"id": "cpl-0151",
+"lang": "pt",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oração por quem vive com uma doença crónica",
+"back": "Lord Jesus, who went about doing good and healing all, bless your servant who lives with a prolonged illness. Give him strength in body, courage in spirit and patience in pain. May this cross be carried in union with yours for the salvation of souls. Amen."
+},
+{
+"id": "cpl-0151",
+"lang": "it",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Preghiera per chi vive con una malattia cronica",
+"back": "Lord Jesus, who went about doing good and healing all, bless your servant who lives with a persistent illness. Give strength in body, courage in spirit and patience in pain. May this cross be carried in union with yours for the salvation of souls. Amen."
+},
+{
+"id": "cpl-0152",
+"lang": "es",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oración para ofrecer el sufrimiento crónico",
+"back": "Heavenly Father, I offer you this day the pain, the tiredness and the limitations of my illness. Unite them to the sufferings of your Son. May they bring grace to others and purify my own soul. Give me the grace to accept what I cannot change and the strength to live each day for your glory. Amen."
+},
+{
+"id": "cpl-0152",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour offrir une souffrance chronique",
+"back": "Heavenly Father, I offer you this day the pain, the fatigue and the limits of my illness. Unite them to the sufferings of your Son. May they bring grace to others and purify my own soul. Give me the grace to accept what I cannot change and the strength to live each day for your glory. Amen."
+},
+{
+"id": "cpl-0152",
+"lang": "pt",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oração para oferecer o sofrimento crónico",
+"back": "Heavenly Father, I offer you this day the pain, the tiredness and the limitations of my illness. Unite them to the sufferings of your Son. May they bring grace to others and purify my own soul. Give me the grace to accept what I cannot change and the strength to live each day for your glory. Amen."
+},
+{
+"id": "cpl-0152",
+"lang": "it",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Preghiera per offrire la sofferenza cronica",
+"back": "Heavenly Father, I offer you this day the pain, the tiredness and the limits of my illness. Unite them to the sufferings of your Son. May they bring grace to others and purify my soul. Give me the grace to accept what I cannot change and the strength to live each day for your glory. Amen."
+},
+{
+"id": "cpl-0153",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración a san Camilo de Lelis",
+"back": "St Camillus, patron of the sick and of those who care for them, intercede for me that God may grant me healing, patience in suffering and grace to accept his will. Amen."
+},
+{
+"id": "cpl-0153",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière à saint Camille de Lellis",
+"back": "St Camillus, patron of the sick and of those who care for them, intercede for me so that God may grant me healing, patience in suffering and the grace to accept his will. Amen."
+},
+{
+"id": "cpl-0153",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração a São Camilo de Lélis",
+"back": "St Camillus, patron of the sick and of those who care for them, intercede for me that God may grant me healing, patience in suffering and grace to accept his will. Amen."
+},
+{
+"id": "cpl-0153",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera a san Camillo de Lellis",
+"back": "St Camillus, patron of the sick and of those who care for them, intercede for me so that God may grant me healing, patience in suffering and the grace to accept his will. Amen."
+},
+{
+"id": "cpl-0154",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de un paciente en el hospital",
+"back": "Lord Jesus, you came as healer of body and spirit. Comfort me with your presence during this hospital stay. Give strength to the medical staff who care for me, calm my fears and restore my health according to your will. Amen."
+},
+{
+"id": "cpl-0154",
+"lang": "fr",
+"ok": true,
+"recall": 0.86,
+"problems": [],
+"title": "Prière d’un patient à l’hôpital",
+"back": "Lord Jesus, you came as physician of body and spirit. Console me by your presence during this hospital stay. Give strength to the care staff who look after me, calm my fears and restore my health according to your will. Amen."
+},
+{
+"id": "cpl-0154",
+"lang": "pt",
+"ok": true,
+"recall": 0.86,
+"problems": [],
+"title": "Oração de um doente no hospital",
+"back": "Lord Jesus, you came as physician of body and spirit. Comfort me with your presence during this hospital stay. Give strength to the health professionals who care for me, calm my fears and restore my health according to your will. Amen."
+},
+{
+"id": "cpl-0154",
+"lang": "it",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Preghiera di un paziente in ospedale",
+"back": "Lord Jesus, you came as physician of body and spirit. Comfort me with your presence during this stay in hospital. Give strength to the medical staff who care for me, calm my fears and restore my health according to your will. Amen."
+},
+{
+"id": "cpl-0155",
+"lang": "es",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Oración de entrega durante una hospitalización",
+"back": "Jesus, I place this hospital room under your protection. Watch over me through the night and the day. Guide every test, every treatment and every decision made on my behalf. Keep my family in peace and take me home safe and sound when the time comes. Amen."
+},
+{
+"id": "cpl-0155",
+"lang": "fr",
+"ok": true,
+"recall": 0.81,
+"problems": [],
+"title": "Prière de confiance pendant une hospitalisation",
+"back": "Jesus, I place this hospital room under your protection. Watch over me night and day. Guide every test, every treatment and every decision taken for me. Keep my family in peace and bring me home safe and sound when the time comes. Amen."
+},
+{
+"id": "cpl-0155",
+"lang": "pt",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Oração de entrega durante o internamento",
+"back": "Jesus, I place this hospital room under your protection. Watch over me through the night and day. Guide every test, every treatment and every decision taken on my behalf. Keep my family in peace and take me home safely when the right time comes. Amen."
+},
+{
+"id": "cpl-0155",
+"lang": "it",
+"ok": true,
+"recall": 0.77,
+"problems": [],
+"title": "Preghiera di affidamento durante il ricovero",
+"back": "Jesus, I put this hospital room under your protection. Watch over me night and day. Guide every test, every treatment and every decision taken for me. Keep my family in peace and bring me home safe and sound when the time comes. Amen."
+},
+{
+"id": "cpl-0156",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración a san Juan de Dios por los hospitalizados",
+"back": "St John of God, founder of the Hospitaller Order and patron of hospitals and the sick, you spent your life serving the poor and those who suffer in body and spirit. Intercede for me during this hospital stay. Obtain for me patience, courage and the comfort of Christ's presence, and bless all who care for me here. Amen."
+},
+{
+"id": "cpl-0156",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière à saint Jean de Dieu pour les hospitalisés",
+"back": "St John of God, founder of the Hospitaller Order and patron of hospitals and the sick, you spent your life serving the poor and those who suffer in body and spirit. Intercede for me during this hospital stay. Obtain for me patience, courage and the comfort of Christ's presence, and bless all who care for me here. Amen."
+},
+{
+"id": "cpl-0156",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração a São João de Deus pelos internados",
+"back": "St John of God, founder of the Hospitaller Order and patron of hospitals and the sick, you spent your life serving the poor and those who suffer in body and spirit. Intercede for me during this hospital stay. Obtain for me patience, courage and the comfort of Christ's presence, and bless all who care for me here. Amen."
+},
+{
+"id": "cpl-0156",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera a san Giovanni di Dio per i ricoverati",
+"back": "St John of God, founder of the Hospitaller Order and patron of hospitals and the sick, you spent your life serving the poor and those suffering in body and spirit. Intercede for me during this hospital stay. Obtain for me patience, courage and the comfort of Christ's presence, and bless all who care for me here. Amen."
+},
+{
+"id": "cpl-0158",
+"lang": "es",
+"ok": true,
+"recall": 0.86,
+"problems": [],
+"title": "Oración para tener fuerza en la recuperación",
+"back": "Lord, give me back my health and renew my strength. Guide me in following the care prescribed for me. Give me patience with the slowness of healing and gratitude for every sign of progress. May my recovery glorify your name. Amen."
+},
+{
+"id": "cpl-0158",
+"lang": "fr",
+"ok": true,
+"recall": 0.86,
+"problems": [],
+"title": "Prière pour avoir de la force pendant la convalescence",
+"back": "Lord, give me back my health and renew my strength. Guide me to follow the care prescribed for me. Give me patience with the slowness of healing and gratitude for every sign of progress. May my recovery glorify your name. Amen."
+},
+{
+"id": "cpl-0158",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração por força na recuperação",
+"back": "Lord, restore my health and renew my strength. Guide me in following the care prescribed for me. Give me patience with the slow process of healing and gratitude for every sign of progress. May my recovery glorify your name. Amen."
+},
+{
+"id": "cpl-0158",
+"lang": "it",
+"ok": true,
+"recall": 0.86,
+"problems": [],
+"title": "Preghiera per avere forza nella convalescenza",
+"back": "Lord, give me back my health and renew my strength. Guide me in following the care prescribed for me. Give me patience with the slowness of healing and gratitude for every sign of progress. May my recovery glorify your name. Amen."
+},
+{
+"id": "cpl-0159",
+"lang": "es",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Acción de gracias por los avances en la recuperación",
+"back": "Heavenly Father, I thank you for every step of healing you have already granted me. Continue the good work you have begun in me. Complete what is still lacking and teach me to trust your timing. Amen."
+},
+{
+"id": "cpl-0159",
+"lang": "fr",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Action de grâce pour les progrès de la guérison",
+"back": "Heavenly Father, I give you thanks for every stage of healing you have already granted me. Continue the good work you have begun in me. Complete what is still lacking and teach me to trust your timing. Amen."
+},
+{
+"id": "cpl-0159",
+"lang": "pt",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Ação de graças pelos progressos na recuperação",
+"back": "Heavenly Father, I thank you for every step of healing you have already granted me. Continue the good work you began in me. Complete what is still needed and teach me to trust your timing. Amen."
+},
+{
+"id": "cpl-0159",
+"lang": "it",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Ringraziamento per i progressi nella guarigione",
+"back": "Heavenly Father, I thank you for every step of healing you have already granted me. Continue the good work you began in me. Complete what is still lacking and teach me to trust your timing. Amen."
+},
+{
+"id": "cpl-0160",
+"lang": "es",
+"ok": true,
+"recall": 0.84,
+"problems": [],
+"title": "Oración por un niño enfermo",
+"back": "Lord God, I praise you for your compassion and your goodness. Wonderful are your healing mercies. Now that illness has invaded my little one's world, I present to you this dear child and ask that your healing power fully penetrate every part of his/her body. Transform this child into radiant health according to your will. In the name of Jesus. Amen."
+},
+{
+"id": "cpl-0160",
+"lang": "fr",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Prière pour un enfant malade",
+"back": "Lord God, I praise you for your compassion and your goodness. Wonderful are your healing mercies. As illness has invaded my little one's world, I present to you this precious child and ask that your healing power fully penetrate every part of his/her body. Transform this child into radiant health according to your will. In the name of Jesus. Amen."
+},
+{
+"id": "cpl-0160",
+"lang": "pt",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Oração por uma criança doente",
+"back": "Lord God, I praise you for your compassion and goodness. Wonderful are your healing mercies. Now that illness has invaded my little one's world, I lift up to you this precious child and ask that your healing power fully penetrate every part of his/her body. Transform this child into radiant health according to your will. In the name of Jesus. Amen."
+},
+{
+"id": "cpl-0160",
+"lang": "it",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Preghiera per un bambino malato",
+"back": "Lord God, I praise you for your compassion and your goodness. Wonderful are your healing mercies. Now that illness has invaded my little one's world, I present to you this precious child and ask that your healing power fully penetrate every part of his/her body. Transform this child into radiant health according to your will. In the name of Jesus. Amen."
+},
+{
+"id": "cpl-0161",
+"lang": "es",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oración a san Gerardo Mayela por un niño enfermo",
+"back": "O St Gerard, who like the Saviour loved children and the sick, look with compassion on this child. Obtain from God the grace of healing and the strength needed by the family who cares for him/her. Amen."
+},
+{
+"id": "cpl-0161",
+"lang": "fr",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Prière à saint Gérard Majella pour un enfant malade",
+"back": "O St Gerard, who like the Saviour loved children and the sick, look at this child with compassion. Obtain from God the grace of healing and the strength needed by the family who takes care of him/her. Amen."
+},
+{
+"id": "cpl-0161",
+"lang": "pt",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oração a São Geraldo Majela por uma criança doente",
+"back": "O St Gerard, who like the Saviour loved children and the sick, look with compassion on this child. Obtain from God the grace of healing and the strength needed by the family who cares for him/her. Amen."
+},
+{
+"id": "cpl-0161",
+"lang": "it",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Preghiera a san Gerardo Maiella per un bambino malato",
+"back": "O St Gerard, who like the Saviour loved children and the sick, look with compassion on this child. Obtain from God the grace of healing and the strength needed by the family who takes care of him/her. Amen."
+},
+{
+"id": "cpl-0162",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración para confiar un niño a Nuestra Señora",
+"back": "Mary, Mother of Jesus and our Mother, I place this child under your mantle. You who cared for the Child Jesus, watch over him/her now. Obtain healing and peace for body and soul. Amen."
+},
+{
+"id": "cpl-0162",
+"lang": "fr",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Prière pour confier un enfant à Notre-Dame",
+"back": "Mary, Mother of Jesus and our Mother, I place this child under your mantle. You who took care of the Child Jesus, watch over him/her now. Obtain healing and peace for body and soul. Amen."
+},
+{
+"id": "cpl-0162",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração para confiar uma criança a Nossa Senhora",
+"back": "Mary, Mother of Jesus and our Mother, I place this child under your mantle. You who cared for the Child Jesus, watch over him/her now. Obtain healing and peace for body and soul. Amen."
+},
+{
+"id": "cpl-0162",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per affidare un bambino alla Madonna",
+"back": "Mary, Mother of Jesus and our Mother, I place this child under your mantle. You who cared for the Child Jesus, watch over him/her now. Obtain healing and peace for body and soul. Amen."
+},
+{
+"id": "cpl-0163",
+"lang": "es",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Oración por un padre o una madre enfermos",
+"back": "Heavenly Father, you have given me the gift of this father/this mother. I ask you now to give him/her back health and strength. Comfort him/her in illness, guide the doctors and grant the grace needed to bear this trial. May your will be done, and may your peace rest on our family. Amen."
+},
+{
+"id": "cpl-0163",
+"lang": "fr",
+"ok": true,
+"recall": 0.85,
+"problems": [],
+"title": "Prière pour un parent malade",
+"back": "Heavenly Father, you have given me the gift of this father/this mother. I now ask you to give him/her back health and strength. Console him/her in illness, guide the doctors and grant the grace needed to bear this trial. May your will be done, and may your peace rest on our family. Amen."
+},
+{
+"id": "cpl-0163",
+"lang": "pt",
+"ok": true,
+"recall": 0.85,
+"problems": [],
+"title": "Oração por um pai ou uma mãe doente",
+"back": "Heavenly Father, you gave me the gift of this father/this mother. I ask you now to restore health and strength to him/her. Comfort him/her in illness, guide the doctors and grant the grace needed to bear this trial. May your will be done, and may your peace rest on our family. Amen."
+},
+{
+"id": "cpl-0163",
+"lang": "it",
+"ok": true,
+"recall": 0.85,
+"problems": [],
+"title": "Preghiera per un genitore malato",
+"back": "Heavenly Father, you have given me the gift of this father/this mother. I now ask you to give back to him/her health and strength. Comfort him/her in illness, guide the doctors and grant the grace needed to bear this trial. May your will be done, and may your peace descend on our family. Amen."
+},
+{
+"id": "cpl-0164",
+"lang": "es",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oración a san José por un padre o una madre",
+"back": "St Joseph, guardian of the Holy Family and protector of the Church, intercede for my father or my mother, who is ill. Obtain from Jesus the healing that is needed, or the grace to accept God's will with peace. Watch over our family as you watched over Jesus and Mary. Amen."
+},
+{
+"id": "cpl-0164",
+"lang": "fr",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Prière à saint Joseph pour un parent",
+"back": "St Joseph, guardian of the Holy Family and protector of the Church, intercede for my father or my mother, who is ill. Obtain from Jesus the necessary healing, or the grace to accept God's will in peace. Watch over our family as you watched over Jesus and Mary. Amen."
+},
+{
+"id": "cpl-0164",
+"lang": "pt",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oração a São José por um pai ou uma mãe",
+"back": "St Joseph, guardian of the Holy Family and protector of the Church, intercede for my father or my mother, who is ill. Obtain from Jesus the healing needed, or the grace to accept God's will in peace. Watch over our family as you watched over Jesus and Mary. Amen."
+},
+{
+"id": "cpl-0164",
+"lang": "it",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Preghiera a san Giuseppe per un genitore",
+"back": "St Joseph, guardian of the Holy Family and protector of the Church, intercede for my father or my mother, who is ill. Obtain from Jesus the necessary healing, or the grace to accept God's will in peace. Watch over our family as you watched over Jesus and Mary. Amen."
+},
+{
+"id": "cpl-0165",
+"lang": "es",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Oración de gratitud y súplica por un padre o una madre",
+"back": "Lord, thank you for the life and love of my father or my mother. In this time of illness, grant healing if it is your will, and give me wisdom and strength to care well. Keep us both in your Sacred Heart. Amen."
+},
+{
+"id": "cpl-0165",
+"lang": "fr",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Prière de gratitude et de demande pour un parent",
+"back": "Lord, thank you for the life and love of my father or my mother. In this time of illness, grant healing if such is your will, and give me the wisdom and strength to care well. Keep us both in your Sacred Heart. Amen."
+},
+{
+"id": "cpl-0165",
+"lang": "pt",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Oração de gratidão e súplica por um pai ou uma mãe",
+"back": "Lord, thank you for the life and love of my father or my mother. In this time of illness, grant healing if it is your will, and give me wisdom and strength to care well. Keep us both in your Sacred Heart. Amen."
+},
+{
+"id": "cpl-0165",
+"lang": "it",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Preghiera di gratitudine e di supplica per un genitore",
+"back": "Lord, thank you for the life and love of my father or my mother. In this time of illness, grant healing if it is your will, and give me wisdom and strength to care well. Keep us both in your Sacred Heart. Amen."
+},
+{
+"id": "cpl-0166",
+"lang": "es",
+"ok": true,
+"recall": 0.83,
+"problems": [],
+"title": "Oración por el cónyuge enfermo",
+"back": "Lord Jesus, you blessed the wedding at Cana. Look now on my husband/wife, who is ill. Restore health, ease suffering and deepen our love in this trial. Give me the grace to be a faithful companion in sickness as in health. Amen."
+},
+{
+"id": "cpl-0166",
+"lang": "fr",
+"ok": true,
+"recall": 0.83,
+"problems": [],
+"title": "Prière pour un conjoint malade",
+"back": "Lord Jesus, you blessed the wedding at Cana. Look now on my husband/wife, who is ill. Restore health, relieve suffering and deepen our love through this trial. Give me the grace to be a faithful companion in sickness as in health. Amen."
+},
+{
+"id": "cpl-0166",
+"lang": "pt",
+"ok": true,
+"recall": 0.83,
+"problems": [],
+"title": "Oração pelo cônjuge doente",
+"back": "Lord Jesus, you blessed the wedding at Cana. Look now on my husband/wife, who is ill. Restore health, ease suffering and deepen our love in this trial. Give me the grace to be a faithful companion in sickness as in health. Amen."
+},
+{
+"id": "cpl-0166",
+"lang": "it",
+"ok": true,
+"recall": 0.83,
+"problems": [],
+"title": "Preghiera per il coniuge malato",
+"back": "Lord Jesus, you blessed the wedding at Cana. Look now on my husband/wife, who is ill. Restore health, ease suffering and deepen our love in this trial. Give me the grace to be a faithful companion in sickness as in health. Amen."
+},
+{
+"id": "cpl-0167",
+"lang": "es",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Oración de intercesión por el cónyuge",
+"back": "Heavenly Father, I entrust my beloved husband/wife to your care. Guide every medical decision, calm every fear and grant healing according to your perfect will. Strengthen our marriage and keep us united in faith and hope. Amen."
+},
+{
+"id": "cpl-0167",
+"lang": "fr",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Prière d’intercession pour son conjoint",
+"back": "Heavenly Father, I entrust to your care my beloved husband/wife. Guide every medical decision, calm every fear and grant healing according to your perfect will. Strengthen our marriage and keep us united in faith and hope. Amen."
+},
+{
+"id": "cpl-0167",
+"lang": "pt",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Oração de intercessão pelo cônjuge",
+"back": "Heavenly Father, I entrust to your care my beloved husband/wife. Guide every medical decision, calm every fear and grant healing according to your perfect will. Strengthen our marriage and keep us united in faith and hope. Amen."
+},
+{
+"id": "cpl-0167",
+"lang": "it",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Preghiera di intercessione per il coniuge",
+"back": "Heavenly Father, I entrust to your care my beloved husband/wife. Guide every medical decision, calm every fear and grant healing according to your perfect will. Strengthen our marriage and keep us united in faith and hope. Amen."
+},
+{
+"id": "cpl-0168",
+"lang": "es",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Oración a la Sagrada Familia por el cónyuge",
+"back": "Jesus, Mary and Joseph, Holy Family of Nazareth, intercede for my husband/wife. Obtain the grace of healing and the peace that is born of trusting in God's plan. Protect our home and our love. Amen."
+},
+{
+"id": "cpl-0168",
+"lang": "fr",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Prière à la Sainte Famille pour son conjoint",
+"back": "Jesus, Mary and Joseph, Holy Family of Nazareth, intercede for my husband/wife. Obtain the grace of healing and the peace that comes from trust in God's plan. Protect our home and our love. Amen."
+},
+{
+"id": "cpl-0168",
+"lang": "pt",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oração à Sagrada Família pelo cônjuge",
+"back": "Jesus, Mary and Joseph, Holy Family of Nazareth, intercede for my husband/wife. Obtain the grace of healing and the peace that comes from trusting in God's plan. Protect our home and our love. Amen."
+},
+{
+"id": "cpl-0168",
+"lang": "it",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Preghiera alla Santa Famiglia per il coniuge",
+"back": "Jesus, Mary and Joseph, Holy Family of Nazareth, intercede for my husband/wife. Obtain the grace of healing and the peace that is born of trusting in God's plan. Protect our home and our love. Amen."
+},
+{
+"id": "cpl-0169",
+"lang": "es",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oración por la curación del corazón",
+"back": "Lord Jesus, you came to heal broken hearts. Go back with me through the memories of my life, above all those moments of hurt, fear or trauma that still cause pain. Send your Holy Spirit to touch those wounded places, bringing your peace, your forgiveness and your light. Heal my heart and make me whole in you. Amen."
+},
+{
+"id": "cpl-0169",
+"lang": "fr",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Prière pour la guérison du cœur",
+"back": "Lord Jesus, you came to heal broken hearts. Go back through the memories of my life, above all those moments of hurt, fear or trauma that still cause suffering. Send your Holy Spirit to touch those wounded places, bringing there your peace, your forgiveness and your light. Heal my heart and make me whole in you. Amen."
+},
+{
+"id": "cpl-0169",
+"lang": "pt",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Oração pela cura do coração",
+"back": "Lord Jesus, you came to heal broken hearts. Go through the memories of my life, above all the moments of hurt, fear or trauma that still cause pain. Send your Holy Spirit to touch those wounded places, bringing your peace, your forgiveness and your light. Heal my heart and make me whole in you. Amen."
+},
+{
+"id": "cpl-0169",
+"lang": "it",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Preghiera per la guarigione del cuore",
+"back": "Lord Jesus, you came to heal broken hearts. Go back through the memories of my life, above all those moments of hurt, fear or trauma that still cause suffering. Send your Holy Spirit to touch those wounded places, bringing your peace, your forgiveness and your light. Heal my heart and make me whole in you. Amen."
+},
+{
+"id": "cpl-0170",
+"lang": "es",
+"ok": true,
+"recall": 0.87,
+"problems": [],
+"title": "Oración para liberarse de cargas emocionales",
+"back": "Sacred Heart of Jesus, I place in you all anxiety, resentment, fear and sadness. Purify my emotions and fill me with your peace. Teach me to rest in your love. Amen."
+},
+{
+"id": "cpl-0170",
+"lang": "fr",
+"ok": true,
+"recall": 0.8,
+"problems": [],
+"title": "Prière pour être libéré des fardeaux intérieurs",
+"back": "Sacred Heart of Jesus, I lay in you all anxiety, all resentment, all fear and all sadness. Purify my emotions and fill me with your peace. Teach me to rest in your love. Amen."
+},
+{
+"id": "cpl-0170",
+"lang": "pt",
+"ok": true,
+"recall": 0.87,
+"problems": [],
+"title": "Oração para a libertação de fardos emocionais",
+"back": "Sacred Heart of Jesus, I place in you all anxiety, resentment, fear and sadness. Purify my emotions and fill me with your peace. Teach me to rest in your love. Amen."
+},
+{
+"id": "cpl-0170",
+"lang": "it",
+"ok": true,
+"recall": 0.8,
+"problems": [],
+"title": "Preghiera per essere liberati dai pesi interiori",
+"back": "Sacred Heart of Jesus, I lay in you every anxiety, resentment, fear and sadness. Purify my emotions and fill me with your peace. Teach me to rest in your love. Amen."
+},
+{
+"id": "cpl-0171",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración a santa Dimpna por la curación emocional",
+"back": "Good St Dymphna, great wonder-worker in every affliction of mind and body, I humbly implore your powerful intercession with Jesus through Mary in my present emotional need. Obtain for me peace of mind and healing of heart. Amen."
+},
+{
+"id": "cpl-0171",
+"lang": "fr",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Prière à sainte Dymphne pour la guérison intérieure",
+"back": "Good St Dymphna, great wonder-worker in every affliction of mind and body, I humbly implore your powerful intercession with Jesus through Mary in my present inner need. Obtain for me peace of mind and healing of heart. Amen."
+},
+{
+"id": "cpl-0171",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração a Santa Dinfna pela cura emocional",
+"back": "Good St Dymphna, great wonder-worker in every affliction of mind and body, I humbly implore your powerful intercession with Jesus through Mary in my present emotional need. Obtain for me peace of mind and healing of heart. Amen."
+},
+{
+"id": "cpl-0171",
+"lang": "it",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Preghiera a santa Dinfna per la guarigione interiore",
+"back": "Good St Dymphna, great wonder-worker in every affliction of mind and body, I humbly implore your powerful intercession with Jesus through Mary in my present inner need. Obtain for me peace of mind and healing of heart. Amen."
+},
+{
+"id": "cpl-0172",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por la curación del alma",
+"back": "Lord Jesus Christ, by your five wounds which you bore for us on the Cross, have mercy on this servant of yours. Heal every bodily illness and cleanse him/her of all sin and all spiritual infirmity. Restore to him/her full health of soul so that he/she may serve you with a grateful heart. Amen."
+},
+{
+"id": "cpl-0172",
+"lang": "fr",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Prière pour la guérison de l’âme",
+"back": "Lord Jesus Christ, by your five wounds which you bore for us on the Cross, have mercy on your servant. Heal every illness of the body and purify him of all sin and all spiritual infirmity. Give him back full health of soul, so that he may serve you with a grateful heart. Amen."
+},
+{
+"id": "cpl-0172",
+"lang": "pt",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Oração pela cura da alma",
+"back": "Lord Jesus Christ, by your five wounds which you bore for us on the Cross, have mercy on this servant of yours. Heal every illness of the body and purify him of all sin and all spiritual infirmity. Restore to him full health of soul so that he may serve you with a grateful heart. Amen."
+},
+{
+"id": "cpl-0172",
+"lang": "it",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Preghiera per la guarigione dell’anima",
+"back": "Lord Jesus Christ, by your five wounds which you bore for us on the Cross, have mercy on this servant of yours. Heal every illness of the body and purify him of every sin and every spiritual infirmity. Give him back full health of soul so that he may serve you with a grateful heart. Amen."
+},
+{
+"id": "cpl-0174",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por la purificación interior",
+"back": "Come, Holy Spirit, and heal the wounds of my soul. Purify my intentions, strengthen my will and fill me with the love of God. Make me a living temple of your presence. Amen."
+},
+{
+"id": "cpl-0174",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour la purification intérieure",
+"back": "Come, Holy Spirit, and heal the wounds of my soul. Purify my intentions, strengthen my will and fill me with the love of God. Make me a living temple of your presence. Amen."
+},
+{
+"id": "cpl-0174",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pela purificação interior",
+"back": "Come, Holy Spirit, and heal the wounds of my soul. Purify my intentions, strengthen my will and fill me with the love of God. Make me a living temple of your presence. Amen."
+},
+{
+"id": "cpl-0174",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per la purificazione interiore",
+"back": "Come, Holy Spirit, and heal the wounds of my soul. Purify my intentions, strengthen my will and fill me with the love of God. Make me a living temple of your presence. Amen."
+},
+{
+"id": "cpl-0176",
+"lang": "es",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oración por la liberación de una adicción",
+"back": "Merciful Redeemer, you came to break the chains of sin and to restore the lost. Look with compassion on those enslaved by an addiction. Grant them strength to resist temptation, courage to seek help and grace to begin again each day. Amen."
+},
+{
+"id": "cpl-0176",
+"lang": "fr",
+"ok": true,
+"recall": 0.84,
+"problems": [],
+"title": "Prière pour la libération d’une dépendance",
+"back": "Merciful Redeemer, you came to break the chains of sin and raise up those who were lost. Look with compassion on those who are slaves of an addiction. Give them the strength to resist temptation, the courage to seek help and the grace to begin again each day. Amen."
+},
+{
+"id": "cpl-0176",
+"lang": "pt",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oração pela libertação da dependência",
+"back": "Merciful Redeemer, you came to break the chains of sin and restore the lost. Look with compassion on those enslaved by an addiction. Grant them strength to resist temptation, courage to seek help and grace to begin again each day. Amen."
+},
+{
+"id": "cpl-0176",
+"lang": "it",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Preghiera per la liberazione dalla dipendenza",
+"back": "Merciful Redeemer, you came to break the chains of sin and to restore the lost. Look with compassion on those who are slaves of an addiction. Grant them the strength to resist temptation, the courage to ask for help and the grace to begin again each day. Amen."
+},
+{
+"id": "cpl-0177",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración a san Maximiliano Kolbe por quienes sufren una adicción",
+"back": "St Maximilian Kolbe, you who offered your life in place of another and endured the horrors of a concentration camp, intercede for those bound by an addiction. Obtain for them the grace of liberation and the strength to live in the freedom of the children of God. Amen."
+},
+{
+"id": "cpl-0177",
+"lang": "fr",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Prière à saint Maximilien Kolbe pour les personnes dépendantes",
+"back": "St Maximilian Kolbe, you who offered your life in place of another and endured the horrors of a concentration camp, intercede for those who are chained by an addiction. Obtain for them the grace of liberation and the strength to live in the freedom of the children of God. Amen."
+},
+{
+"id": "cpl-0177",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração a São Maximiliano Kolbe pelos que sofrem de dependência",
+"back": "St Maximilian Kolbe, you who offered your life in place of another and endured the horrors of a concentration camp, intercede for those bound to an addiction. Obtain for them the grace of liberation and the strength to live in the freedom of the children of God. Amen."
+},
+{
+"id": "cpl-0177",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera a san Massimiliano Kolbe per chi vive una dipendenza",
+"back": "St Maximilian Kolbe, you who offered your life in place of another and endured the horrors of a concentration camp, intercede for those who are bound by an addiction. Obtain for them the grace of liberation and the strength to live in the freedom of the children of God. Amen."
+},
+{
+"id": "cpl-0181",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 3≠1",
+"sentences 4≠0",
+"back-translation recall 0.00",
+"excluded (copyright/Creed/Act of Contrition)",
+"meaning: ICEL wording (Pastoral Care of the Sick, 1982), found during translation; excluded, see audit addendum"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0181",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 3≠1",
+"sentences 4≠0",
+"back-translation recall 0.00",
+"excluded (copyright/Creed/Act of Contrition)",
+"meaning: ICEL wording (Pastoral Care of the Sick, 1982), found during translation; excluded, see audit addendum"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0181",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 3≠1",
+"sentences 4≠0",
+"back-translation recall 0.00",
+"excluded (copyright/Creed/Act of Contrition)",
+"meaning: ICEL wording (Pastoral Care of the Sick, 1982), found during translation; excluded, see audit addendum"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0181",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 3≠1",
+"sentences 4≠0",
+"back-translation recall 0.00",
+"excluded (copyright/Creed/Act of Contrition)",
+"meaning: ICEL wording (Pastoral Care of the Sick, 1982), found during translation; excluded, see audit addendum"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0178",
+"lang": "es",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oración por la curación de heridas traumáticas",
+"back": "Lord Jesus, you came to heal broken hearts and to bind up their wounds. I ask you to walk with me through the memories of trauma that still cause pain. Touch those places with your healing love, bring your light into the darkness and give me back peace. Amen."
+},
+{
+"id": "cpl-0178",
+"lang": "fr",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Prière pour la guérison des blessures d’un traumatisme",
+"back": "Lord Jesus, you came to heal broken hearts and bind up their wounds. I ask you to walk with me through the memories of the trauma that still cause suffering. Touch those places with your healing love, bring your light into the darkness and give me back peace. Amen."
+},
+{
+"id": "cpl-0178",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pela cura de feridas traumáticas",
+"back": "Lord Jesus, you came to heal broken hearts and to bind up their wounds. I ask you to walk with me through the memories of trauma that still cause pain. Touch those places with your healing love, bring your light into the darkness and restore my peace. Amen."
+},
+{
+"id": "cpl-0178",
+"lang": "it",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Preghiera per la guarigione delle ferite di un trauma",
+"back": "Lord Jesus, you came to heal broken hearts and to bind up their wounds. I ask you to walk with me through the memories of the trauma that still cause suffering. Touch those places with your healing love, bring your light into the darkness and give me back peace. Amen."
+},
+{
+"id": "cpl-0179",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración para liberarse de los efectos de un trauma",
+"back": "Sacred Heart of Jesus, I place in you every memory, every fear and every reaction from a past trauma that still binds me. Cleanse me, free me and fill me with your peace. Teach me to live the present moment under the protection of your love. Amen."
+},
+{
+"id": "cpl-0179",
+"lang": "fr",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Prière pour être libéré des effets d’un traumatisme",
+"back": "Sacred Heart of Jesus, I lay in you every memory, every fear and every reaction from a past trauma that still binds me. Purify me, free me and fill me with your peace. Teach me to live the present moment under the protection of your love. Amen."
+},
+{
+"id": "cpl-0179",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração para a libertação dos efeitos de um trauma",
+"back": "Sacred Heart of Jesus, I place in you every memory, every fear and every reaction from a past trauma that still binds me. Cleanse me, free me and fill me with your peace. Teach me to live the present moment under the protection of your love. Amen."
+},
+{
+"id": "cpl-0179",
+"lang": "it",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Preghiera per essere liberati dagli effetti di un trauma",
+"back": "Sacred Heart of Jesus, I lay in you every memory, every fear and every reaction from a past trauma that still binds me. Purify me, free me and fill me with your peace. Teach me to live the present moment under the protection of your love. Amen."
+},
+{
+"id": "cpl-0180",
+"lang": "es",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oración de entrega después de un trauma",
+"back": "Jesus, I entrust to you all that the trauma broke. Only you can make all things new. Heal what is wounded, restore what was lost and give me the grace to forgive and to be free. Amen."
+},
+{
+"id": "cpl-0180",
+"lang": "fr",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Prière de confiance après un traumatisme",
+"back": "Jesus, I entrust to you all that the trauma broke. You alone can make all things new. Heal what is wounded, raise up what was lost and give me the grace to forgive and to be free. Amen."
+},
+{
+"id": "cpl-0180",
+"lang": "pt",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oração de entrega depois de um trauma",
+"back": "Jesus, I entrust to you all that was broken by the trauma. Only you can make all things new. Heal what is wounded, restore what was lost and give me the grace to forgive and to be free. Amen."
+},
+{
+"id": "cpl-0180",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di affidamento dopo un trauma",
+"back": "Jesus, I entrust to you all that the trauma broke. You alone can make all things new. Heal what is wounded, restore what was lost and give me the grace to forgive and to be free. Amen."
+},
+{
+"id": "cpl-0182",
+"lang": "es",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oración por una muerte en paz",
+"back": "Lord Jesus Christ, by the sufferings you endured for us on the Cross, grant to this servant of yours a holy and peaceful death. May the angels lead him/her into Paradise, and may the martyrs receive him/her at his/her arrival. Amen."
+},
+{
+"id": "cpl-0182",
+"lang": "fr",
+"ok": true,
+"recall": 0.83,
+"problems": [],
+"title": "Prière pour une mort paisible",
+"back": "Lord Jesus Christ, by the sufferings you endured for us on the Cross, grant your servant a peaceful and holy death. May the angels lead him/her to Paradise, and may the martyrs welcome him/her at his/her arrival. Amen."
+},
+{
+"id": "cpl-0182",
+"lang": "pt",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oração por uma morte em paz",
+"back": "Lord Jesus Christ, by the sufferings you endured for us on the Cross, grant to this servant of yours a peaceful and holy death. May the angels lead him/her into Paradise, and may the martyrs receive him/her at his/her arrival. Amen."
+},
+{
+"id": "cpl-0182",
+"lang": "it",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Preghiera per una morte serena",
+"back": "Lord Jesus Christ, by the sufferings you endured for us on the Cross, grant to this servant of yours a peaceful and holy death. May the angels lead him/her into Paradise, and may the martyrs welcome him/her at his/her arrival. Amen."
+},
+{
+"id": "cpl-0183",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Triple invocación tradicional a la Sagrada Familia",
+"back": "(for the dying) Jesus, Joseph and Mary, I give you my heart and my soul. Jesus, Joseph and Mary, assist me in my last agony. Jesus, Joseph and Mary, may my soul breathe forth in peace with you. Amen."
+},
+{
+"id": "cpl-0183",
+"lang": "fr",
+"ok": true,
+"recall": 0.85,
+"problems": [],
+"title": "Triple invocation traditionnelle à la Sainte Famille",
+"back": "(for the dying) Jesus, Mary, Joseph, I give you my heart and my soul. Jesus, Mary, Joseph, assist me in my last agony. Jesus, Mary, Joseph, may I give up my soul in peace with you. Amen."
+},
+{
+"id": "cpl-0183",
+"lang": "pt",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Tripla invocação tradicional à Sagrada Família",
+"back": "(for the dying) Jesus, Mary and Joseph, I give you my heart and my soul. Jesus, Mary and Joseph, assist me in my last agony. Jesus, Mary and Joseph, may my soul breathe its last in peace among you. Amen."
+},
+{
+"id": "cpl-0183",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Triplice invocazione tradizionale alla Santa Famiglia",
+"back": "(for the dying) Jesus, Joseph and Mary, I give you my heart and my soul. Jesus, Joseph and Mary, assist me in my last agony. Jesus, Joseph and Mary, may my soul breathe forth in peace with you. Amen."
+},
+{
+"id": "cpl-0184",
+"lang": "es",
+"ok": true,
+"recall": 0.83,
+"problems": [],
+"title": "Oración por quienes cuidan a los enfermos",
+"back": "God of compassion, bless those who serve the sick, especially the hands and hearts of the doctors, the nurses and the family members who care for those who suffer. Give them strength when they are tired, patience when they are tested and the joy of knowing that, in serving the sick, they serve Christ himself. Amen."
+},
+{
+"id": "cpl-0184",
+"lang": "fr",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Prière pour ceux qui soignent les malades",
+"back": "God of compassion, bless those who serve the sick, especially the hands and hearts of the doctors, the nurses and the family members who take care of the suffering. Give them strength when they are weary, patience when they are tried, and the joy of knowing that in serving the sick they serve Christ himself. Amen."
+},
+{
+"id": "cpl-0184",
+"lang": "pt",
+"ok": true,
+"recall": 0.83,
+"problems": [],
+"title": "Oração por quem cuida dos doentes",
+"back": "God of compassion, bless those who serve the sick, especially the hands and hearts of the doctors, nurses and family members who care for those who suffer. Give them strength when they are tired, patience when they are tested and the joy of knowing that, in serving the sick, they serve Christ himself. Amen."
+},
+{
+"id": "cpl-0184",
+"lang": "it",
+"ok": true,
+"recall": 0.83,
+"problems": [],
+"title": "Preghiera per chi assiste i malati",
+"back": "God of compassion, bless those who serve the sick, especially the hands and hearts of the doctors, the nurses and the family members who care for those who suffer. Give them strength when they are tired, patience when they are tested and the joy of knowing that, serving the sick, they serve Christ himself. Amen."
+},
+{
+"id": "cpl-0185",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración a san Camilo por los cuidadores",
+"back": "St Camillus, who dedicated your life to the care of the sick and taught that they must be treated as Christ himself, intercede for all caregivers. Obtain for them the strength, compassion and perseverance they need. Amen."
+},
+{
+"id": "cpl-0185",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière à saint Camille pour les aidants",
+"back": "St Camillus, you who dedicated your life to the care of the sick and taught that they must be treated as Christ himself, intercede for all caregivers. Obtain for them the strength, compassion and perseverance they need. Amen."
+},
+{
+"id": "cpl-0185",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração a São Camilo pelos cuidadores",
+"back": "St Camillus, who dedicated your life to the care of the sick and taught that they must be treated as Christ himself, intercede for all caregivers. Obtain for them the strength, compassion and perseverance they need. Amen."
+},
+{
+"id": "cpl-0185",
+"lang": "it",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Preghiera a san Camillo per chi assiste",
+"back": "St Camillus, who dedicated your life to the care of the sick and taught that they must be treated as Christ himself, intercede for all who give care. Obtain for them the strength, compassion and perseverance they need. Amen."
+},
+{
+"id": "cpl-0186",
+"lang": "es",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oración para dar fuerza a los cuidadores",
+"back": "Lord, you know the hidden burdens of those who care for the sick day after day. Renew their strength, calm their worries and let them feel your presence in every act of service. May they find rest in you. Amen."
+},
+{
+"id": "cpl-0186",
+"lang": "fr",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Prière pour fortifier les aidants",
+"back": "Lord, you know the hidden burdens of those who care for the sick day after day. Renew their strength, calm their worries and make them feel your presence in every act of service. May they find rest in you. Amen."
+},
+{
+"id": "cpl-0186",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração por força para os cuidadores",
+"back": "Lord, you know the hidden burdens of those who care for the sick day after day. Renew their strength, calm their anxieties and let them feel your presence in every act of service. May they find rest in you. Amen."
+},
+{
+"id": "cpl-0186",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per dare forza a chi assiste",
+"back": "Lord, you know the hidden burdens of those who care for the sick day after day. Renew their strength, calm their anxieties and let them feel your presence in every act of service. May they find rest in you. Amen."
+}
+]
