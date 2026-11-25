@@ -7578,5 +7578,1613 @@
 "problems": [],
 "title": "Preghiera tradizionale nel bisogno (dalla Liturgia)",
 "back": "O God, come to save me. Lord, come quickly to my help. Glory to the Father and to the Son and to the Holy Spirit. As it was in the beginning, and now and always, for ever and ever. Amen."
+},
+{
+"id": "cpl-0566",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 3≠1",
+"sentences 3≠0",
+"ellipses differ",
+"numbers differ",
+"brackets differ",
+"back-translation recall 0.00",
+"meaning: garbled extraction: title and text mix commentary, a numbered heading and the prayer; kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0566",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 3≠1",
+"sentences 3≠0",
+"ellipses differ",
+"numbers differ",
+"brackets differ",
+"back-translation recall 0.00",
+"meaning: garbled extraction: title and text mix commentary, a numbered heading and the prayer; kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0566",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 3≠1",
+"sentences 3≠0",
+"ellipses differ",
+"numbers differ",
+"brackets differ",
+"back-translation recall 0.00",
+"meaning: garbled extraction: title and text mix commentary, a numbered heading and the prayer; kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0566",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 3≠1",
+"sentences 3≠0",
+"ellipses differ",
+"numbers differ",
+"brackets differ",
+"back-translation recall 0.00",
+"meaning: garbled extraction: title and text mix commentary, a numbered heading and the prayer; kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0576",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 3≠0",
+"ellipses differ",
+"numbers differ",
+"brackets differ",
+"back-translation recall 0.00",
+"meaning: garbled extraction: title and text mix commentary, a numbered heading and the prayer; kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0576",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 3≠0",
+"ellipses differ",
+"numbers differ",
+"brackets differ",
+"back-translation recall 0.00",
+"meaning: garbled extraction: title and text mix commentary, a numbered heading and the prayer; kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0576",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 3≠0",
+"ellipses differ",
+"numbers differ",
+"brackets differ",
+"back-translation recall 0.00",
+"meaning: garbled extraction: title and text mix commentary, a numbered heading and the prayer; kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0576",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 3≠0",
+"ellipses differ",
+"numbers differ",
+"brackets differ",
+"back-translation recall 0.00",
+"meaning: garbled extraction: title and text mix commentary, a numbered heading and the prayer; kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0567",
+"lang": "es",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Splendor Paternae Gloriae (fragmento) — San Ambrosio",
+"back": "O splendour of the glory of God, you who bring light from light, O Light of light, living spring of light, O Day who illumine all days. Come, holy Sun of heavenly love, shed on our hearts your dawning ray. Amen."
+},
+{
+"id": "cpl-0567",
+"lang": "fr",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Splendor Paternae Gloriae (extrait) — saint Ambroise",
+"back": "O splendour of the glory of God, you who bring forth light from light, O Light of light, living spring of light, O Day who illumine all days. Come, holy Sun of heavenly love, shed on our hearts your dawning ray. Amen."
+},
+{
+"id": "cpl-0567",
+"lang": "pt",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Splendor Paternae Gloriae (excerto) — Santo Ambrósio",
+"back": "O splendour of the glory of God, you who bring light from light, O Light of light, living spring of light, O Day who illumine all days. Come, holy Sun of heavenly love, shed on our hearts your dawning ray. Amen."
+},
+{
+"id": "cpl-0567",
+"lang": "it",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Splendor Paternae Gloriae (estratto) — sant’Ambrogio",
+"back": "O splendour of the glory of God, you who bring forth light from light, O Light of light, living spring of light, O Day who illumine every day. Come, holy Sun of heavenly love, shed on our hearts your dawning ray. Amen."
+},
+{
+"id": "cpl-0569",
+"lang": "es",
+"ok": true,
+"recall": 0.77,
+"problems": [],
+"title": "Magníficat (Cántico de María)",
+"back": "My soul proclaims the greatness of the Lord, my spirit rejoices in God my Saviour… He casts down the mighty from the throne and lifts up the lowly… He helps Israel, his servant, remembering the mercy he had promised…"
+},
+{
+"id": "cpl-0569",
+"lang": "fr",
+"ok": true,
+"recall": 0.82,
+"problems": [],
+"title": "Magnificat (Cantique de Marie)",
+"back": "My soul proclaims the greatness of the Lord, my spirit rejoices in God my Saviour… He casts down the mighty from their thrones, he lifts up the lowly… He comes to the help of Israel his servant, he remembers the mercy he had promised…"
+},
+{
+"id": "cpl-0569",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Magnificat (Cântico de Maria)",
+"back": "My soul proclaims the greatness of the Lord, and my spirit rejoices in God my Saviour… He has cast down the mighty from their thrones and lifted up the lowly… He has come to the help of Israel his servant, remembering his promised mercy…"
+},
+{
+"id": "cpl-0569",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Magnificat (Cantico di Maria)",
+"back": "My soul proclaims the greatness of the Lord and my spirit rejoices in God my Saviour… He has cast down the mighty from their thrones, he has lifted up the lowly… He has come to the help of Israel his servant, remembering his promised mercy…"
+},
+{
+"id": "cpl-0570",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Colecta de la tarde (tradicional)",
+"back": "Visit, Lord, this place and drive far from it all the snares of the enemy; let your holy angels dwell with us to preserve us in peace; and let your blessing be upon us always; through Jesus Christ our Lord. Amen."
+},
+{
+"id": "cpl-0570",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Collecte du soir (traditionnelle)",
+"back": "Visit, Lord, this place and drive far from it all the snares of the enemy; let your holy angels dwell with us to preserve us in peace; and let your blessing be upon us always; through Jesus Christ our Lord. Amen."
+},
+{
+"id": "cpl-0570",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Coleta da tarde (tradicional)",
+"back": "Visit, Lord, this place and drive far from it all the snares of the enemy; let your holy angels dwell with us to preserve us in peace; and let your blessing be upon us always; through Jesus Christ our Lord. Amen."
+},
+{
+"id": "cpl-0570",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Colletta della sera (tradizionale)",
+"back": "Visit, O Lord, this place and drive far from it all the snares of the enemy; let your holy angels dwell with us and preserve us in peace; and let your blessing be upon us always; through Jesus Christ our Lord. Amen."
+},
+{
+"id": "cpl-0571",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "El Ángelus",
+"back": "The Angel of the Lord declared unto Mary, and she conceived by the Holy Spirit. Hail Mary… Behold the handmaid of the Lord. Be it done unto me according to your word. Hail Mary… And the Word was made flesh, and dwelt among us. Hail Mary… Pray for us, Holy Mother of God, that we may be worthy to attain the promises of Christ."
+},
+{
+"id": "cpl-0571",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "L’Angélus",
+"back": "The angel of the Lord declared unto Mary, and she conceived of the Holy Spirit. Hail Mary… Behold the handmaid of the Lord. Be it done unto me according to your word. Hail Mary… And the Word was made flesh, and dwelt among us. Hail Mary… Pray for us, holy Mother of God, that we may be made worthy of the promises of Christ."
+},
+{
+"id": "cpl-0571",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "O Angelus",
+"back": "The Angel of the Lord declared unto Mary, and she conceived of the Holy Spirit. Hail Mary… Behold the handmaid of the Lord. Be it done unto me according to your word. Hail Mary… And the Word was made flesh, and dwelt among us. Hail Mary… Pray for us, Holy Mother of God, that we may be made worthy of the promises of Christ."
+},
+{
+"id": "cpl-0571",
+"lang": "it",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "L’Angelus",
+"back": "The angel of the Lord declared unto Mary, and she conceived by the Holy Spirit. Hail Mary… Behold, I am the handmaid of the Lord. Be it done unto me according to your word. Hail Mary… And the Word was made flesh, and came to dwell among us. Hail Mary… Pray for us, holy Mother of God, that we may be made worthy of the promises of Christ."
+},
+{
+"id": "cpl-0575",
+"lang": "es",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Nunc dimittis (Cántico de Simeón)",
+"back": "Now, Lord, you let your servant go in peace; your word has been fulfilled: my own eyes have seen the salvation which you have prepared in the sight of all peoples…"
+},
+{
+"id": "cpl-0575",
+"lang": "fr",
+"ok": true,
+"recall": 0.65,
+"problems": [],
+"title": "Nunc dimittis (Cantique de Syméon)",
+"back": "Now, O sovereign Master, you let your servant go in peace, according to your word: for my eyes have seen the salvation you prepared in the sight of the peoples…"
+},
+{
+"id": "cpl-0575",
+"lang": "pt",
+"ok": true,
+"recall": 0.76,
+"problems": [],
+"title": "Nunc dimittis (Cântico de Simeão)",
+"back": "Now, Lord, according to your word, you let your servant go in peace, because my eyes have seen the salvation which you prepared in the sight of every people…"
+},
+{
+"id": "cpl-0575",
+"lang": "it",
+"ok": true,
+"recall": 0.82,
+"problems": [],
+"title": "Nunc dimittis (Cantico di Simeone)",
+"back": "Now let, O Lord, your servant go in peace according to your word; for my own eyes have seen your salvation, prepared by you in the sight of every people…"
+},
+{
+"id": "cpl-0577",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Ofrecimiento de la mañana",
+"back": "O Jesus, through the Immaculate Heart of Mary, I offer you my prayers, works, joys and sufferings of this day for all the intentions of your Sacred Heart, in union with the Holy Sacrifice of the Mass throughout the world…"
+},
+{
+"id": "cpl-0577",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Offrande du matin",
+"back": "O Jesus, through the Immaculate Heart of Mary, I offer you my prayers, my works, my joys and my sufferings of this day for all the intentions of your Sacred Heart, in union with the Holy Sacrifice of the Mass offered throughout the world…"
+},
+{
+"id": "cpl-0577",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oferecimento da manhã",
+"back": "O Jesus, through the Immaculate Heart of Mary, I offer you the prayers, works, joys and sufferings of this day for all the intentions of your Sacred Heart, in union with the Holy Sacrifice of the Mass throughout the world…"
+},
+{
+"id": "cpl-0577",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Offerta della giornata",
+"back": "O Jesus, through the Immaculate Heart of Mary, I offer you the prayers, works, joys and sufferings of this day for all the intentions of your Sacred Heart, in union with the Holy Sacrifice of the Mass throughout the world…"
+},
+{
+"id": "cpl-0578",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de san Alfonso María de Ligorio al levantarse",
+"back": "Jesus Christ, my God, I adore you and thank you for all the graces you have given me this night. I offer you my sleep and every moment of this day for your greater glory and the salvation of souls. Amen."
+},
+{
+"id": "cpl-0578",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière de saint Alphonse de Liguori au lever",
+"back": "Jesus Christ, my God, I adore you and I thank you for all the graces you have given me this night. I offer you my sleep and every moment of this day for your greater glory and the salvation of souls. Amen."
+},
+{
+"id": "cpl-0578",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de Santo Afonso Maria de Ligório ao levantar",
+"back": "Jesus Christ, my God, I adore you and thank you for all the graces you have given me this night. I offer you my sleep and every moment of this day for your greater glory and the salvation of souls. Amen."
+},
+{
+"id": "cpl-0578",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di sant’Alfonso Maria de’ Liguori al risveglio",
+"back": "Jesus Christ, my God, I adore you and thank you for all the graces you have given me this night. I offer you my sleep and every moment of this day for your greater glory and the salvation of souls. Amen."
+},
+{
+"id": "cpl-0579",
+"lang": "es",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Gloria a ti, Dios nuestro (tradicional)",
+"back": "Glory to you, our God, glory to you. Heavenly King, Comforter, Spirit of Truth, who are present everywhere and fill all things, Treasury of good things and Giver of life: come and dwell in us, cleanse us from every stain and save our souls, you who are good."
+},
+{
+"id": "cpl-0579",
+"lang": "fr",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Gloire à toi, notre Dieu (traditionnel)",
+"back": "Glory to you, our God, glory to you. Heavenly King, Comforter, Spirit of truth, you who are everywhere present and fill all things, treasury of good things and giver of life: come and dwell in us, cleanse us from every stain and save our souls, you who are good."
+},
+{
+"id": "cpl-0579",
+"lang": "pt",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Glória a Ti, nosso Deus (tradicional)",
+"back": "Glory to you, our God, glory to you. Heavenly King, Comforter, Spirit of Truth, who are present everywhere and fill all things, treasury of good things and giver of life: come and dwell in us, cleanse us from every stain and save our souls, you who are good."
+},
+{
+"id": "cpl-0579",
+"lang": "it",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Gloria a te, Dio nostro (tradizionale)",
+"back": "Glory to you, O our God, glory to you. Heavenly King, Comforter, Spirit of truth, who are present everywhere and fill all things, treasury of good things and giver of life: come and dwell in us, cleanse us from every stain and save our souls, O Good One."
+},
+{
+"id": "cpl-0581",
+"lang": "es",
+"ok": true,
+"recall": 0.87,
+"problems": [],
+"title": "Oración al Ángel de la Guarda antes de un viaje",
+"back": "Holy Angel, my guardian, walk before me on this journey, clear the dangers from the path and lead me safe and sound to my destination and home again in peace."
+},
+{
+"id": "cpl-0581",
+"lang": "fr",
+"ok": true,
+"recall": 0.8,
+"problems": [],
+"title": "Prière à l’ange gardien avant un voyage",
+"back": "Holy angel, my guardian, walk before me during this journey, clear the dangers from the path and lead me safe and sound to my destination, then back home in peace."
+},
+{
+"id": "cpl-0581",
+"lang": "pt",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Oração ao Anjo da Guarda antes de uma viagem",
+"back": "Holy Angel, my guardian, walk before me on this journey, clear the dangers from the path and lead me safely to my destination and home again in peace."
+},
+{
+"id": "cpl-0581",
+"lang": "it",
+"ok": true,
+"recall": 0.87,
+"problems": [],
+"title": "Preghiera all’Angelo custode prima di un viaggio",
+"back": "Holy Angel, my guardian, walk before me on this journey, clear the dangers from the path and lead me safe and sound to my destination and home again in peace."
+},
+{
+"id": "cpl-0582",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración a san Rafael Arcángel",
+"back": "Holy Archangel Raphael, you who guided Tobias safely on his journey (Tobit 5–12), be our companion and protector on this road. Guard us from every danger of body and soul, and bring us safely to our journey’s end. Amen."
+},
+{
+"id": "cpl-0582",
+"lang": "fr",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Prière à saint Raphaël Archange",
+"back": "Holy Archangel Raphael, you who guided Tobias safely on his journey (Tobit 5–12), be our companion and our protector on this road. Guard us from every danger of body and soul, and lead us safely to the end of our journey. Amen."
+},
+{
+"id": "cpl-0582",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração a São Rafael Arcanjo",
+"back": "Holy Archangel Raphael, you who guided Tobias safely on his journey (Tobit 5–12), be our companion and protector on this road. Guard us from every danger of body and soul, and bring us safely to the end of our journey. Amen."
+},
+{
+"id": "cpl-0582",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera a san Raffaele Arcangelo",
+"back": "Holy Archangel Raphael, you who guided Tobias safely on his journey (Tobit 5–12), be our companion and protector on this road. Guard us from every danger of body and soul, and bring us safely to the end of our journey. Amen."
+},
+{
+"id": "cpl-0583",
+"lang": "es",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Acción de gracias al regresar sanos y salvos",
+"back": "We give you thanks, almighty God, for having brought us safely home. Bless this house and all who dwell in it, and grant that we may always return to you, our true and lasting home. Amen."
+},
+{
+"id": "cpl-0583",
+"lang": "fr",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Action de grâce pour un retour sans encombre",
+"back": "We give you thanks, almighty God, for having brought us safely home. Bless this house and all who dwell in it, and grant that we may always return to you, our true and lasting home. Amen."
+},
+{
+"id": "cpl-0583",
+"lang": "pt",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Ação de graças pelo regresso em segurança",
+"back": "We give you thanks, almighty God, for having brought us safely home. Bless this house and all who dwell in it, and grant that we may always return to you, our true and lasting home. Amen."
+},
+{
+"id": "cpl-0583",
+"lang": "it",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Ringraziamento per un ritorno sicuro",
+"back": "We give you thanks, almighty God, for having brought us safely home. Bless this house and all who dwell in it, and grant that we may always return to you, our true and lasting home. Amen."
+},
+{
+"id": "cpl-0584",
+"lang": "es",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Bendición del hogar (tradicional)",
+"back": "Visit, we beseech you, Lord, this dwelling and drive far from it all the snares of the enemy. Let your holy angels dwell in it to preserve us in peace, and let your blessing be always upon us. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0584",
+"lang": "fr",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Bénédiction de la maison (traditionnelle)",
+"back": "Visit, we beseech you, Lord, this dwelling and drive far from it all the snares of the enemy. Let your holy angels dwell there to preserve us in peace, and let your blessing be always upon us. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0584",
+"lang": "pt",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Bênção da casa (tradicional)",
+"back": "Visit, Lord, we beseech you, this dwelling and drive far from it all the snares of the enemy. Let your holy angels dwell in it to preserve us in peace, and let your blessing be always upon us. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0584",
+"lang": "it",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Benedizione della casa (tradizionale)",
+"back": "Visit, we beseech you, O Lord, this dwelling and drive far from it all the snares of the enemy. Let your holy angels dwell there to preserve us in peace, and let your blessing be always upon us. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0580",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"back-translation recall 0.00",
+"excluded (copyright/Creed/Act of Contrition)",
+"meaning: uncertain source: modern rhyming verse with no traceable author or date, copyright status unconfirmed; kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0580",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"back-translation recall 0.00",
+"excluded (copyright/Creed/Act of Contrition)",
+"meaning: uncertain source: modern rhyming verse with no traceable author or date, copyright status unconfirmed; kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0580",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"back-translation recall 0.00",
+"excluded (copyright/Creed/Act of Contrition)",
+"meaning: uncertain source: modern rhyming verse with no traceable author or date, copyright status unconfirmed; kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0580",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"back-translation recall 0.00",
+"excluded (copyright/Creed/Act of Contrition)",
+"meaning: uncertain source: modern rhyming verse with no traceable author or date, copyright status unconfirmed; kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0585",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 2≠1",
+"sentences 2≠0",
+"back-translation recall 0.00",
+"excluded (copyright/Creed/Act of Contrition)",
+"meaning: uncertain attribution: text not traced to St Francis de Sales; kept in English so the attribution is not repeated"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0585",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 2≠1",
+"sentences 2≠0",
+"back-translation recall 0.00",
+"excluded (copyright/Creed/Act of Contrition)",
+"meaning: uncertain attribution: text not traced to St Francis de Sales; kept in English so the attribution is not repeated"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0585",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 2≠1",
+"sentences 2≠0",
+"back-translation recall 0.00",
+"excluded (copyright/Creed/Act of Contrition)",
+"meaning: uncertain attribution: text not traced to St Francis de Sales; kept in English so the attribution is not repeated"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0585",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 2≠1",
+"sentences 2≠0",
+"back-translation recall 0.00",
+"excluded (copyright/Creed/Act of Contrition)",
+"meaning: uncertain attribution: text not traced to St Francis de Sales; kept in English so the attribution is not repeated"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0604",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 4≠1",
+"sentences 2≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"excluded (copyright/Creed/Act of Contrition)",
+"meaning: copyrighted: USCCB New Year blessing from the Book of Blessings (ICEL/USCCB); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0604",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 4≠1",
+"sentences 2≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"excluded (copyright/Creed/Act of Contrition)",
+"meaning: copyrighted: USCCB New Year blessing from the Book of Blessings (ICEL/USCCB); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0604",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 4≠1",
+"sentences 2≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"excluded (copyright/Creed/Act of Contrition)",
+"meaning: copyrighted: USCCB New Year blessing from the Book of Blessings (ICEL/USCCB); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0604",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 4≠1",
+"sentences 2≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"excluded (copyright/Creed/Act of Contrition)",
+"meaning: copyrighted: USCCB New Year blessing from the Book of Blessings (ICEL/USCCB); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0586",
+"lang": "es",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Bendición de la mesa basada en el Salmo 145",
+"back": "The eyes of all look to you, Lord, and you give them their food in due season. You open your hand and satisfy every living thing with favours. Bless us and these your gifts. Amen."
+},
+{
+"id": "cpl-0586",
+"lang": "fr",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Bénédicité inspiré du Psaume 145",
+"back": "The eyes of all are turned to you, Lord, and you give them food in due season. You open your hand and satisfy with goodness every living thing. Bless us, and these gifts that come from you. Amen."
+},
+{
+"id": "cpl-0586",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração à mesa baseada no Salmo 145",
+"back": "The eyes of all look to you, Lord, and you give them their food in due season. You open your hand and satisfy the desire of every living thing. Bless us and these your gifts. Amen."
+},
+{
+"id": "cpl-0586",
+"lang": "it",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Preghiera a tavola dal Salmo 145",
+"back": "The eyes of all are turned to you, Lord, and you give them food in due season. You open your hand and satisfy the desire of every living thing. Bless us and these your gifts. Amen."
+},
+{
+"id": "cpl-0587",
+"lang": "es",
+"ok": true,
+"recall": 0.85,
+"problems": [],
+"title": "Fórmula cristiana antigua",
+"back": "We give you thanks, our Father, for the holy Resurrection which you have manifested to us through Jesus, your Son; and just as this bread which is here on this table was formerly scattered and has been gathered and made one, so may your Church be reunited from the ends of the earth into your Kingdom… Amen."
+},
+{
+"id": "cpl-0587",
+"lang": "fr",
+"ok": true,
+"recall": 0.81,
+"problems": [],
+"title": "Formule chrétienne ancienne",
+"back": "We give you thanks, our Father, for the holy Resurrection which you have manifested to us through Jesus, your Son; and just as this bread, which is here on this table, was formerly scattered and has been gathered to become one, so may your Church be reunited from the ends of the earth in your Kingdom… Amen."
+},
+{
+"id": "cpl-0587",
+"lang": "pt",
+"ok": true,
+"recall": 0.85,
+"problems": [],
+"title": "Fórmula cristã antiga",
+"back": "We give you thanks, our Father, for the holy Resurrection which you have manifested to us through Jesus, your Son; and just as this bread which is here on this table was formerly scattered and has been gathered and made one, so may your Church be reunited from the ends of the earth in your Kingdom… Amen."
+},
+{
+"id": "cpl-0587",
+"lang": "it",
+"ok": true,
+"recall": 0.85,
+"problems": [],
+"title": "Antica formula cristiana",
+"back": "We give you thanks, our Father, for the holy Resurrection which you have manifested to us through Jesus, your Son; and as this bread, which is here on this table, was formerly scattered and has been gathered and made one, so may your Church be reunited from the ends of the earth into your Kingdom… Amen."
+},
+{
+"id": "cpl-0588",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Bendición monástica (tradición de la Regla de san Benito)",
+"back": "Bless, Lord, this food for our use, and us for your service, and make us ever mindful of the needs of others. Amen."
+},
+{
+"id": "cpl-0588",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Bénédiction monastique (tradition de la Règle de saint Benoît)",
+"back": "Bless, Lord, this food for our use, and ourselves for your service, and make us ever mindful of the needs of others. Amen."
+},
+{
+"id": "cpl-0588",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Bênção monástica (tradição da Regra de São Bento)",
+"back": "Bless, Lord, this food for our use, and us for your service, and make us ever mindful of the needs of others. Amen."
+},
+{
+"id": "cpl-0588",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Benedizione monastica (tradizione della Regola di san Benedetto)",
+"back": "Bless, Lord, this food for our use, and us for your service, and make us ever mindful of the needs of others. Amen."
+},
+{
+"id": "cpl-0589",
+"lang": "es",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oración de santo Tomás de Aquino",
+"back": "We ask you, Lord, to direct all our actions by your holy inspirations and carry them on with your gracious assistance, that every prayer and work of ours may always begin from you and by you be happily ended. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0589",
+"lang": "fr",
+"ok": true,
+"recall": 0.84,
+"problems": [],
+"title": "Prière de saint Thomas d’Aquin",
+"back": "Direct, Lord, we beseech you, all our actions by your holy inspirations, and carry them on by your gracious assistance, so that each of our prayers and works may always begin from you and by you be happily ended. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0589",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de São Tomás de Aquino",
+"back": "Direct, Lord, we beseech you, all our actions with your holy inspirations and carry them on with your gracious assistance, that every prayer and work of ours may always begin from you and by you be happily ended. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0589",
+"lang": "it",
+"ok": true,
+"recall": 0.68,
+"problems": [],
+"title": "Preghiera di san Tommaso d’Aquino",
+"back": "Inspire, O Lord, our actions and carry them on with your assistance, so that every prayer and every work of ours may always have from you its beginning and in you its happy end. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0590",
+"lang": "es",
+"ok": true,
+"recall": 0.86,
+"problems": [],
+"title": "Oración para pedir las palabras justas antes de una reunión",
+"back": "Set, Lord, a guard on my mouth, watch the door of my lips, that I may speak the truth in love and listen with an open heart."
+},
+{
+"id": "cpl-0590",
+"lang": "fr",
+"ok": true,
+"recall": 0.86,
+"problems": [],
+"title": "Prière pour trouver les mots justes avant une réunion",
+"back": "Set, Lord, a guard on my mouth, watch over the door of my lips, that I may speak the truth in love and listen with an open heart."
+},
+{
+"id": "cpl-0590",
+"lang": "pt",
+"ok": true,
+"recall": 0.86,
+"problems": [],
+"title": "Oração pelas palavras certas antes de uma reunião",
+"back": "Set, Lord, a guard on my mouth, watch the door of my lips, that I may speak the truth in love and listen with an open heart."
+},
+{
+"id": "cpl-0590",
+"lang": "it",
+"ok": true,
+"recall": 0.86,
+"problems": [],
+"title": "Preghiera per le parole giuste prima di una riunione",
+"back": "Set, Lord, a guard on my mouth, watch the door of my lips, that I may speak the truth in love and listen with an open heart."
+},
+{
+"id": "cpl-0591",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en Mateo 18:20",
+"back": "Lord Jesus, you who promised to be present where two or three are gathered in your name, be with us now. Grant us unity of heart, clarity of mind and the courage to seek only your will. Amen."
+},
+{
+"id": "cpl-0591",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière inspirée de Matthieu 18, 20",
+"back": "Lord Jesus, you who promised to be present where two or three are gathered in your name, be with us now. Grant us unity of heart, clarity of mind and the courage to seek only your will. Amen."
+},
+{
+"id": "cpl-0591",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada em Mateus 18,20",
+"back": "Lord Jesus, you who promised to be present where two or three are gathered in your name, be with us now. Grant us unity of heart, clarity of mind and the courage to seek only your will. Amen."
+},
+{
+"id": "cpl-0591",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera da Matteo 18,20",
+"back": "Lord Jesus, you who promised to be present where two or three are gathered in your name, be with us now. Grant us unity of heart, clarity of mind and the courage to seek only your will. Amen."
+},
+{
+"id": "cpl-0592",
+"lang": "es",
+"ok": true,
+"recall": 0.74,
+"problems": [],
+"title": "Oración de santo Tomás de Aquino antes del estudio",
+"back": "Creator of all things, true source of light and wisdom, supreme origin of all being, deign to pour a ray of your brilliance upon the darkness of my understanding, and take from me the double darkness in which I have been born, that of sin and that of ignorance. Give me sharpness to understand, capacity to retain and the ability to grasp things correctly… Direct the beginning, guide the progress and help in completion; through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0592",
+"lang": "fr",
+"ok": true,
+"recall": 0.81,
+"problems": [],
+"title": "Prière de saint Thomas d’Aquin avant l’étude",
+"back": "Creator of all things, true source of light and wisdom, supreme origin of all being, deign to let a ray of your brilliance penetrate into the darkness of my understanding, and take from me the double darkness in which I was born, that of sin and that of ignorance. Give me sharpness to understand, memory to retain and the ability to grasp things correctly… Point out the beginning, direct the progress and help in completion; through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0592",
+"lang": "pt",
+"ok": true,
+"recall": 0.79,
+"problems": [],
+"title": "Oração de São Tomás de Aquino antes do estudo",
+"back": "Creator of all things, true source of light and wisdom, supreme origin of all being, deign to pour into the darkness of my understanding a ray of your brilliance, and take from me the double darkness in which I was born, that of sin and that of ignorance. Give me sharpness to understand, memory to retain and the ability to grasp things correctly… Point out the beginning, direct the progress and help in completion; through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0592",
+"lang": "it",
+"ok": true,
+"recall": 0.79,
+"problems": [],
+"title": "Preghiera di san Tommaso d’Aquino prima dello studio",
+"back": "Creator of all things, true source of light and wisdom, supreme origin of all being, deign to pour into the darkness of my understanding a ray of your brilliance, and take from me the double darkness in which I was born, that of sin and that of ignorance. Give me sharpness in understanding, memory in retaining and the ability to grasp things correctly… Point out the beginning, direct the progress and help in completion; through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0593",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Invocación a María, Sede de la Sabiduría",
+"back": "Seat of Wisdom, pray for us. Saint Thomas Aquinas, pray for us."
+},
+{
+"id": "cpl-0593",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Invocation à Marie, Trône de la Sagesse",
+"back": "Seat of Wisdom, pray for us. Saint Thomas Aquinas, pray for us."
+},
+{
+"id": "cpl-0593",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Invocação a Maria, Sede da Sabedoria",
+"back": "Seat of Wisdom, pray for us. Saint Thomas Aquinas, pray for us."
+},
+{
+"id": "cpl-0593",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Invocazione a Maria, Sede della Sapienza",
+"back": "Seat of Wisdom, pray for us. Saint Thomas Aquinas, pray for us."
+},
+{
+"id": "cpl-0594",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Petición bíblica",
+"back": "The fear of the Lord is the beginning of wisdom, and knowledge of the Holy One is understanding (Proverbs 9:10). Lord, grant me this holy fear and this true knowledge, that all I learn may lead me to you. Amen."
+},
+{
+"id": "cpl-0594",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Demande tirée de l’Écriture",
+"back": "The fear of the Lord is the beginning of wisdom, and the knowledge of the Holy One is understanding (Proverbs 9:10). Lord, grant me this holy fear and this true knowledge, so that all I learn may lead me to you. Amen."
+},
+{
+"id": "cpl-0594",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Pedido bíblico",
+"back": "The fear of the Lord is the beginning of wisdom, and knowledge of the Holy One is understanding (Proverbs 9:10). Lord, grant me this holy fear and this true knowledge, that all I learn may lead me to you. Amen."
+},
+{
+"id": "cpl-0594",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Supplica biblica",
+"back": "The fear of the Lord is the beginning of wisdom, and to know the Holy One is understanding (Proverbs 9:10). Lord, grant me this holy fear and this true knowledge, that all I learn may lead me to you. Amen."
+},
+{
+"id": "cpl-0595",
+"lang": "es",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Ofrecimiento del esfuerzo corporal",
+"back": "Lord Jesus, who in your earthly life took on our human nature and sanctified all human labour, I offer you this exercise of my body. Strengthen my limbs, purify my intentions and let every effort serve your glory and the good of my neighbour. Amen."
+},
+{
+"id": "cpl-0595",
+"lang": "fr",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Offrande de l’effort physique",
+"back": "Lord Jesus, who during your earthly life took our human nature and sanctified all human labour, I offer you this exercise of my body. Strengthen my limbs, purify my intentions and let every effort serve your glory and the good of my neighbour. Amen."
+},
+{
+"id": "cpl-0595",
+"lang": "pt",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Oferecimento do esforço físico",
+"back": "Lord Jesus, who in your earthly life took on our human nature and sanctified all human labour, I offer you this exercise of my body. Strengthen my limbs, purify my intentions and let every effort serve your glory and the good of my neighbour. Amen."
+},
+{
+"id": "cpl-0595",
+"lang": "it",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Offerta dello sforzo fisico",
+"back": "Lord Jesus, who in your earthly life took on our human nature and sanctified every human labour, I offer you this exercise of my body. Strengthen my limbs, purify my intentions and let every effort serve your glory and the good of my neighbour. Amen."
+},
+{
+"id": "cpl-0596",
+"lang": "es",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Palabras de san Pablo",
+"back": "I discipline my body and bring it into subjection… I can do all things in Christ who strengthens me."
+},
+{
+"id": "cpl-0596",
+"lang": "fr",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Paroles de saint Paul",
+"back": "I discipline my body and bring it into subjection… I can do all things in him who strengthens me, Christ."
+},
+{
+"id": "cpl-0596",
+"lang": "pt",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Palavras de São Paulo",
+"back": "I discipline my body and bring it into subjection… I can do all things in Christ who strengthens me."
+},
+{
+"id": "cpl-0596",
+"lang": "it",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Parole di san Paolo",
+"back": "I discipline my body and bring it into subjection… I can do all things in Christ who gives me strength."
+},
+{
+"id": "cpl-0597",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve aspiración a la Sagrada Familia",
+"back": "Jesus, Mary and Joseph, strengthen me in body and soul for the work and the trials of this day. Amen."
+},
+{
+"id": "cpl-0597",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Brève invocation à la Sainte Famille",
+"back": "Jesus, Mary and Joseph, strengthen me in my body and in my soul for the work and the trials of this day. Amen."
+},
+{
+"id": "cpl-0597",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve jaculatória à Sagrada Família",
+"back": "Jesus, Mary and Joseph, strengthen me in body and soul for the work and the trials of this day. Amen."
+},
+{
+"id": "cpl-0597",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve giaculatoria alla Santa Famiglia",
+"back": "Jesus, Mary and Joseph, strengthen me in body and soul for the work and the trials of this day. Amen."
+},
+{
+"id": "cpl-0598",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en 2 Timoteo 1:7",
+"back": "God has not given me a spirit of fear, but of power, of love and of a sound mind. Lord, steady my spirit before this event, and let your power, not my fear, take the lead."
+},
+{
+"id": "cpl-0598",
+"lang": "fr",
+"ok": true,
+"recall": 0.87,
+"problems": [],
+"title": "Prière inspirée de 2 Timothée 1, 7",
+"back": "God has not given me a spirit of fear, but a spirit of power, of love and of self-control. Lord, steady my spirit before this event, and let your power, not my fear, take the lead."
+},
+{
+"id": "cpl-0598",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada em 2 Timóteo 1,7",
+"back": "God has not given me a spirit of fear, but of power, of love and of a sound mind. Lord, steady my spirit before this event, and let your power, and not my fear, take the lead."
+},
+{
+"id": "cpl-0598",
+"lang": "it",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Preghiera da 2 Timoteo 1,7",
+"back": "God has not given me a spirit of fear, but of power, of love and of a sound mind. Lord, steady my spirit before this event, and let your power, not my fear, lead me."
+},
+{
+"id": "cpl-0599",
+"lang": "es",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Oración basada en Josué 1:9",
+"back": "Be strong and courageous; do not be afraid nor be dismayed, for the Lord your God is with you wherever you go. Lord, steady my heart before this important moment."
+},
+{
+"id": "cpl-0599",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière inspirée de Josué 1, 9",
+"back": "Be strong and courageous; do not be frightened and do not be dismayed, for the Lord your God is with you wherever you go. Lord, steady my heart before this important moment."
+},
+{
+"id": "cpl-0599",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada em Josué 1,9",
+"back": "Be strong and courageous; do not be frightened nor dismayed, for the Lord your God is with you wherever you go. Lord, steady my heart before this important moment."
+},
+{
+"id": "cpl-0599",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera da Giosuè 1,9",
+"back": "Be strong and courageous; do not be frightened and do not be dismayed, for the Lord your God is with you wherever you go. Lord, steady my heart before this important moment."
+},
+{
+"id": "cpl-0600",
+"lang": "es",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oración al Espíritu Santo (cardenal Mercier)",
+"back": "O Holy Spirit, soul of my soul, I adore you. Enlighten me, guide me, strengthen me, console me. Tell me what I should do; give me your orders. I promise to submit myself to all that you desire of me and to accept all that you permit to happen to me. Only let me know your will."
+},
+{
+"id": "cpl-0600",
+"lang": "fr",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Prière à l’Esprit Saint (cardinal Mercier)",
+"back": "O Holy Spirit, soul of my soul, I adore you. Enlighten me, guide me, strengthen me, console me. Tell me what I should do; give me your orders. I promise to submit myself to all that you desire of me and to accept all that you permit to happen to me. Only let me know your will."
+},
+{
+"id": "cpl-0600",
+"lang": "pt",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oração ao Espírito Santo (cardeal Mercier)",
+"back": "O Holy Spirit, soul of my soul, I adore you. Enlighten me, guide me, strengthen me, console me. Tell me what I should do; give me your orders. I promise to submit myself to all that you desire of me and to accept all that you permit to happen to me. Only let me know your will."
+},
+{
+"id": "cpl-0600",
+"lang": "it",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Preghiera allo Spirito Santo (cardinale Mercier)",
+"back": "O Holy Spirit, soul of my soul, I adore you. Enlighten me, guide me, strengthen me, console me. Tell me what I should do; give me your orders. I promise to submit myself to all that you desire of me and to accept all that you permit to happen to me. Only let me know your will."
+},
+{
+"id": "cpl-0601",
+"lang": "es",
+"ok": true,
+"recall": 0.85,
+"problems": [],
+"title": "Te Deum",
+"back": "We praise you, O God; we acknowledge you, Lord. You, eternal Father, all the earth worships… In you, Lord, have I hoped, I will not be ashamed for ever."
+},
+{
+"id": "cpl-0601",
+"lang": "fr",
+"ok": true,
+"recall": 0.85,
+"problems": [],
+"title": "Te Deum",
+"back": "We praise you, O God; we acknowledge you as Lord. All the earth worships you, eternal Father… In you, Lord, I have hoped: I will never be ashamed."
+},
+{
+"id": "cpl-0601",
+"lang": "pt",
+"ok": true,
+"recall": 0.85,
+"problems": [],
+"title": "Te Deum",
+"back": "We praise you, O God; we proclaim you Lord. O eternal Father, all the earth worships you… In you, Lord, I have hoped: I will not be ashamed eternally."
+},
+{
+"id": "cpl-0601",
+"lang": "it",
+"ok": true,
+"recall": 0.85,
+"problems": [],
+"title": "Te Deum",
+"back": "We praise you, God, we proclaim you Lord. O eternal Father, all the earth worships you… In you, Lord, I have hoped: I will not be ashamed eternally."
+},
+{
+"id": "cpl-0603",
+"lang": "es",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Breve acto de acción de gracias",
+"back": "We give you thanks, almighty God, for all the benefits of this past year. Pardon what has been amiss in us, and grant that the coming year may be spent entirely in your service. Amen."
+},
+{
+"id": "cpl-0603",
+"lang": "fr",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Bref acte d’action de grâce",
+"back": "We give you thanks, almighty God, for all the benefits of the past year. Pardon what in us has been amiss, and grant that we spend the coming year entirely in your service. Amen."
+},
+{
+"id": "cpl-0603",
+"lang": "pt",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Breve ato de ação de graças",
+"back": "We give you thanks, almighty God, for all the benefits of this past year. Pardon what in us has been amiss, and grant that the coming year may be spent entirely in your service. Amen."
+},
+{
+"id": "cpl-0603",
+"lang": "it",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Breve atto di ringraziamento",
+"back": "We give you thanks, almighty God, for all the benefits of this past year. Pardon what in us has been amiss, and grant that the coming year may be spent entirely in your service. Amen."
+},
+{
+"id": "cpl-0606",
+"lang": "es",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Acto de esperanza",
+"back": "In you, Lord, have I hoped; let me never be put to shame. Guide me in the days that lie ahead, and let your mercy follow me all the days of my life. Amen."
+},
+{
+"id": "cpl-0606",
+"lang": "fr",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Acte d’espérance",
+"back": "In you, Lord, I have hoped; let me never be put to shame. Guide me in the days that lie ahead, and let your mercy follow me all the days of my life. Amen."
+},
+{
+"id": "cpl-0606",
+"lang": "pt",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Ato de esperança",
+"back": "In you, Lord, I have hoped; let me never be put to shame. Guide me in the days that lie ahead, and let your mercy follow me all the days of my life. Amen."
+},
+{
+"id": "cpl-0606",
+"lang": "it",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Atto di speranza",
+"back": "In you, Lord, I have hoped; let me never be put to shame. Guide me in the days that lie ahead, and let your mercy follow me all the days of my life. Amen."
+},
+{
+"id": "cpl-0607",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Acción de gracias por el don de la vida",
+"back": "Heavenly Father, I thank you for the gift of life you have given me and for every year you have granted me on this earth. Bless the year that lies ahead; keep me faithful to your will, and let my life be a continuous song of praise to your glory. Amen."
+},
+{
+"id": "cpl-0607",
+"lang": "fr",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Action de grâce pour le don de la vie",
+"back": "Heavenly Father, I thank you for the gift of life you have given me and for each year you have granted me on this earth. Bless the year that lies ahead; keep me faithful to your will, and let my life be a continuous song of praise to your glory. Amen."
+},
+{
+"id": "cpl-0607",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Ação de graças pelo dom da vida",
+"back": "Heavenly Father, I thank you for the gift of life you have given me and for every year you have granted me on this earth. Bless the year that lies ahead; keep me faithful to your will, and let my life be a continuous song of praise to your glory. Amen."
+},
+{
+"id": "cpl-0607",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Ringraziamento per il dono della vita",
+"back": "Heavenly Father, I thank you for the gift of life you have given me and for every year you have granted me on this earth. Bless the year that lies ahead; keep me faithful to your will, and let my life be a continuous song of praise to your glory. Amen."
+},
+{
+"id": "cpl-0608",
+"lang": "es",
+"ok": true,
+"recall": 0.87,
+"problems": [],
+"title": "Oración basada en el Salmo 90:12",
+"back": "Teach me to number my days, that I may gain a wise heart. Let your favour be upon me, Lord, and establish the work of my hands in this new year of life."
+},
+{
+"id": "cpl-0608",
+"lang": "fr",
+"ok": true,
+"recall": 0.87,
+"problems": [],
+"title": "Prière inspirée du Psaume 90, 12",
+"back": "Teach me to number my days, that I may gain a wise heart. Let your favour be upon me, Lord, and establish the work of my hands in this new year of life."
+},
+{
+"id": "cpl-0608",
+"lang": "pt",
+"ok": true,
+"recall": 0.87,
+"problems": [],
+"title": "Oração baseada no Salmo 90,12",
+"back": "Teach me to number my days, that I may gain a wise heart. Let your favour be upon me, Lord, and establish the work of my hands in this new year of life."
+},
+{
+"id": "cpl-0608",
+"lang": "it",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Preghiera dal Salmo 90,12",
+"back": "Teach me to number my days and I will gain wisdom of heart. Let your favour be upon me, Lord, and establish the work of my hands in this new year of life."
+},
+{
+"id": "cpl-0609",
+"lang": "es",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Bendición sacerdotal",
+"back": "May the Lord bless you and keep you. May the Lord make his face shine upon you and be gracious to you. May the Lord turn his face toward you and give you peace throughout this new year of your life. Amen."
+},
+{
+"id": "cpl-0609",
+"lang": "fr",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Bénédiction sacerdotale",
+"back": "May the Lord bless you and keep you. May the Lord make his face shine upon you and be gracious to you. May the Lord turn his face toward you and give you peace throughout this new year of your life. Amen."
+},
+{
+"id": "cpl-0609",
+"lang": "pt",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Bênção sacerdotal",
+"back": "May the Lord bless you and keep you. May the Lord make his face shine upon you and be gracious to you. May the Lord turn his face toward you and give you peace throughout this new year of your life. Amen."
+},
+{
+"id": "cpl-0609",
+"lang": "it",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Benedizione sacerdotale",
+"back": "May the Lord bless you and keep you. May the Lord make his face shine upon you and be gracious to you. May the Lord turn his face toward you and give you peace throughout this new year of your life. Amen."
+},
+{
+"id": "cpl-0610",
+"lang": "es",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oración por un aniversario de boda",
+"back": "Lord God, you consecrated the union of husband and wife so that it may show forth the mystery of Christ’s love for the Church. Bless N. and N. on this anniversary of their marriage; renew in them the grace of the sacrament and keep them faithful in love until death. Amen."
+},
+{
+"id": "cpl-0610",
+"lang": "fr",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Prière pour un anniversaire de mariage",
+"back": "Lord God, you consecrated the union of husband and wife so that it may show forth the mystery of Christ’s love for the Church. Bless N. and N. on this anniversary of their marriage; renew in them the grace of the sacrament and keep them faithful in love until death. Amen."
+},
+{
+"id": "cpl-0610",
+"lang": "pt",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oração por um aniversário de casamento",
+"back": "Lord God, you consecrated the union of husband and wife so that it may show forth the mystery of Christ’s love for the Church. Bless N. and N. on this anniversary of their marriage; renew in them the grace of the sacrament and keep them faithful in love until death. Amen."
+},
+{
+"id": "cpl-0610",
+"lang": "it",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Preghiera per un anniversario di matrimonio",
+"back": "Lord God, you consecrated the union of husband and wife so that it may show forth the mystery of Christ’s love for the Church. Bless N. and N. on this anniversary of their marriage; renew in them the grace of the sacrament and keep them faithful in love until death. Amen."
+},
+{
+"id": "cpl-0611",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por cualquier aniversario de gracia",
+"back": "O God of all consolation, on this anniversary we remember with gratitude the gift of your grace given to us on this day. Continue the work you have begun in us and bring it to completion in the day of Christ Jesus. Amen."
+},
+{
+"id": "cpl-0611",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour tout anniversaire de grâce",
+"back": "O God of all consolation, on this anniversary we remember with gratitude the gift of your grace given to us on this day. Continue the work you have begun in us and bring it to completion in the day of Christ Jesus. Amen."
+},
+{
+"id": "cpl-0611",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração por qualquer aniversário de graça",
+"back": "O God of all consolation, on this anniversary we remember with gratitude the gift of your grace given to us on this day. Continue the work you have begun in us and bring it to completion in the day of Christ Jesus. Amen."
+},
+{
+"id": "cpl-0611",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per ogni anniversario di grazia",
+"back": "O God of all consolation, on this anniversary we remember with gratitude the gift of your grace given to us on this day. Continue the work you have begun in us and bring it to completion in the day of Christ Jesus. Amen."
+},
+{
+"id": "cpl-0612",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve acto de acción de gracias",
+"back": "We thank you, Lord, for the years of your faithful love. Keep us in that same love until we see you face to face. Amen."
+},
+{
+"id": "cpl-0612",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Bref acte d’action de grâce",
+"back": "We thank you, Lord, for the years of your faithful love. Keep us in this same love until we see you face to face. Amen."
+},
+{
+"id": "cpl-0612",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve ato de ação de graças",
+"back": "We thank you, Lord, for the years of your faithful love. Keep us in that same love until we see you face to face. Amen."
+},
+{
+"id": "cpl-0612",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve atto di ringraziamento",
+"back": "We thank you, Lord, for the years of your faithful love. Keep us in this same love until we see you face to face. Amen."
 }
 ]

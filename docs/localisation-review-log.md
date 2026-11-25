@@ -125,7 +125,7 @@ Any prayer that failed stays in English and keeps the existing "shown in English
 Standard prayers use the traditional public-domain vernacular wording where one exists (Eternal Rest, We adore you O Christ, the Jesus, Mary and Joseph invocations).
 Never translated: the Nicene Creed (cpl-0015), every Act of Contrition, Latin items, and every text the copyright audit marks as ICEL, third-party or a modern Bible version (/workspace/aso/copyright-audit/do_not_translate.json, which includes cpl-0181).
 
-Passed: 780 (prayer × language). Failed and kept in English: 40.
+Passed: 924 (prayer × language). Failed and kept in English: 60.
 
 | Language | Prayer | Title shown | Source | Machine | Reviewed |
 |---|---|---|---|---|---|
@@ -276,6 +276,42 @@ Passed: 780 (prayer × language). Failed and kept in English: 40.
 | Spanish (es) | cpl-0396 Traditional Prayer for Spiritual Renewal | Oración tradicional por la renovación espiritual | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | Spanish (es) | cpl-0397 Prayer Based on Isaiah 26:3 | Oración basada en Isaías 26:3 | machine translation of the book's English (back-translation recall 0.83) | machine | no |
 | Spanish (es) | cpl-0398 Prayer for the Peace of Christ | Oración por la paz de Cristo | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Spanish (es) | cpl-0567 Splendor Paternae Gloriae (excerpt) — St. Ambrose | Splendor Paternae Gloriae (fragmento) — San Ambrosio | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Spanish (es) | cpl-0569 Magnificat (Canticle of Mary) | Magníficat (Cántico de María) | machine translation of the book's English (back-translation recall 0.77) | machine | no |
+| Spanish (es) | cpl-0570 Collect for Evening (traditional) | Colecta de la tarde (tradicional) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0571 The Angelus | El Ángelus | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0575 Nunc Dimittis (Canticle of Simeon) | Nunc dimittis (Cántico de Simeón) | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Spanish (es) | cpl-0577 Morning Offering | Ofrecimiento de la mañana | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0578 Prayer of St. Alphonsus Liguori upon Rising | Oración de san Alfonso María de Ligorio al levantarse | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0579 Glory to Thee, Our God (traditional) | Gloria a ti, Dios nuestro (tradicional) | machine translation of the book's English (back-translation recall 0.91) | machine | no |
+| Spanish (es) | cpl-0581 Prayer to the Guardian Angel Before a Journey | Oración al Ángel de la Guarda antes de un viaje | machine translation of the book's English (back-translation recall 0.87) | machine | no |
+| Spanish (es) | cpl-0582 Prayer to St. Raphael the Archangel | Oración a san Rafael Arcángel | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0583 Thanksgiving upon Safe Return | Acción de gracias al regresar sanos y salvos | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Spanish (es) | cpl-0584 Blessing of the Home (traditional) | Bendición del hogar (tradicional) | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Spanish (es) | cpl-0586 Grace Based on Psalm 145 | Bendición de la mesa basada en el Salmo 145 | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Spanish (es) | cpl-0587 Ancient Christian Formula | Fórmula cristiana antigua | machine translation of the book's English (back-translation recall 0.85) | machine | no |
+| Spanish (es) | cpl-0588 Monastic Blessing (Rule of St. Benedict tradition) | Bendición monástica (tradición de la Regla de san Benito) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0589 Prayer of St. Thomas Aquinas | Oración de santo Tomás de Aquino | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Spanish (es) | cpl-0590 Prayer for Right Words Before a Meeting | Oración para pedir las palabras justas antes de una reunión | machine translation of the book's English (back-translation recall 0.86) | machine | no |
+| Spanish (es) | cpl-0591 Prayer based on Matthew 18:20 | Oración basada en Mateo 18:20 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0592 Prayer of St. Thomas Aquinas before Study | Oración de santo Tomás de Aquino antes del estudio | machine translation of the book's English (back-translation recall 0.74) | machine | no |
+| Spanish (es) | cpl-0593 Invocation of Mary, Seat of Wisdom | Invocación a María, Sede de la Sabiduría | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0594 Scriptural Petition | Petición bíblica | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0595 Offering of Bodily Effort | Ofrecimiento del esfuerzo corporal | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| Spanish (es) | cpl-0596 Words of St. Paul | Palabras de san Pablo | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Spanish (es) | cpl-0597 Short Aspiration of the Holy Family | Breve aspiración a la Sagrada Familia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0598 Prayer Based on 2 Timothy 1:7 | Oración basada en 2 Timoteo 1:7 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0599 Prayer Based on Joshua 1:9 | Oración basada en Josué 1:9 | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| Spanish (es) | cpl-0600 Prayer to the Holy Spirit (Cardinal Mercier) | Oración al Espíritu Santo (cardenal Mercier) | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Spanish (es) | cpl-0601 Te Deum | Te Deum | machine translation of the book's English (back-translation recall 0.85) | machine | no |
+| Spanish (es) | cpl-0603 Short Act of Thanksgiving | Breve acto de acción de gracias | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Spanish (es) | cpl-0606 Act of Hope | Acto de esperanza | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| Spanish (es) | cpl-0607 Thanksgiving for the Gift of Life | Acción de gracias por el don de la vida | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0608 Prayer Based on Psalm 90:12 | Oración basada en el Salmo 90:12 | machine translation of the book's English (back-translation recall 0.87) | machine | no |
+| Spanish (es) | cpl-0609 Priestly Blessing | Bendición sacerdotal | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| Spanish (es) | cpl-0610 Prayer for a Wedding Anniversary | Oración por un aniversario de boda | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Spanish (es) | cpl-0611 Prayer for Any Anniversary of Grace | Oración por cualquier aniversario de gracia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0612 Short Act of Thanksgiving | Breve acto de acción de gracias | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0613 Prayer Based on John 11:25–26 | Oración basada en Juan 11:25–26 | machine translation of the book's English (back-translation recall 0.91) | machine | no |
 | Spanish (es) | cpl-0614 Recommendation of the Departing Soul | Recomendación del alma del moribundo | machine translation of the book's English (back-translation recall 0.93) | machine | no |
 | Spanish (es) | cpl-0615 Last Words of St. Teresa of Ávila | Últimas palabras de santa Teresa de Ávila | machine translation of the book's English (back-translation recall 0.81) | machine | no |
@@ -471,6 +507,42 @@ Passed: 780 (prayer × language). Failed and kept in English: 40.
 | French (fr) | cpl-0396 Traditional Prayer for Spiritual Renewal | Prière traditionnelle pour le renouveau spirituel | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | French (fr) | cpl-0397 Prayer Based on Isaiah 26:3 | Prière inspirée d’Isaïe 26, 3 | machine translation of the book's English (back-translation recall 0.83) | machine | no |
 | French (fr) | cpl-0398 Prayer for the Peace of Christ | Prière pour la paix du Christ | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| French (fr) | cpl-0567 Splendor Paternae Gloriae (excerpt) — St. Ambrose | Splendor Paternae Gloriae (extrait) — saint Ambroise | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| French (fr) | cpl-0569 Magnificat (Canticle of Mary) | Magnificat (Cantique de Marie) | machine translation of the book's English (back-translation recall 0.82) | machine | no |
+| French (fr) | cpl-0570 Collect for Evening (traditional) | Collecte du soir (traditionnelle) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0571 The Angelus | L’Angélus | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0575 Nunc Dimittis (Canticle of Simeon) | Nunc dimittis (Cantique de Syméon) | machine translation of the book's English (back-translation recall 0.65) | machine | no |
+| French (fr) | cpl-0577 Morning Offering | Offrande du matin | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0578 Prayer of St. Alphonsus Liguori upon Rising | Prière de saint Alphonse de Liguori au lever | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0579 Glory to Thee, Our God (traditional) | Gloire à toi, notre Dieu (traditionnel) | machine translation of the book's English (back-translation recall 0.91) | machine | no |
+| French (fr) | cpl-0581 Prayer to the Guardian Angel Before a Journey | Prière à l’ange gardien avant un voyage | machine translation of the book's English (back-translation recall 0.8) | machine | no |
+| French (fr) | cpl-0582 Prayer to St. Raphael the Archangel | Prière à saint Raphaël Archange | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| French (fr) | cpl-0583 Thanksgiving upon Safe Return | Action de grâce pour un retour sans encombre | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| French (fr) | cpl-0584 Blessing of the Home (traditional) | Bénédiction de la maison (traditionnelle) | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| French (fr) | cpl-0586 Grace Based on Psalm 145 | Bénédicité inspiré du Psaume 145 | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| French (fr) | cpl-0587 Ancient Christian Formula | Formule chrétienne ancienne | machine translation of the book's English (back-translation recall 0.81) | machine | no |
+| French (fr) | cpl-0588 Monastic Blessing (Rule of St. Benedict tradition) | Bénédiction monastique (tradition de la Règle de saint Benoît) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0589 Prayer of St. Thomas Aquinas | Prière de saint Thomas d’Aquin | machine translation of the book's English (back-translation recall 0.84) | machine | no |
+| French (fr) | cpl-0590 Prayer for Right Words Before a Meeting | Prière pour trouver les mots justes avant une réunion | machine translation of the book's English (back-translation recall 0.86) | machine | no |
+| French (fr) | cpl-0591 Prayer based on Matthew 18:20 | Prière inspirée de Matthieu 18, 20 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0592 Prayer of St. Thomas Aquinas before Study | Prière de saint Thomas d’Aquin avant l’étude | machine translation of the book's English (back-translation recall 0.81) | machine | no |
+| French (fr) | cpl-0593 Invocation of Mary, Seat of Wisdom | Invocation à Marie, Trône de la Sagesse | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0594 Scriptural Petition | Demande tirée de l’Écriture | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0595 Offering of Bodily Effort | Offrande de l’effort physique | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| French (fr) | cpl-0596 Words of St. Paul | Paroles de saint Paul | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| French (fr) | cpl-0597 Short Aspiration of the Holy Family | Brève invocation à la Sainte Famille | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0598 Prayer Based on 2 Timothy 1:7 | Prière inspirée de 2 Timothée 1, 7 | machine translation of the book's English (back-translation recall 0.87) | machine | no |
+| French (fr) | cpl-0599 Prayer Based on Joshua 1:9 | Prière inspirée de Josué 1, 9 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0600 Prayer to the Holy Spirit (Cardinal Mercier) | Prière à l’Esprit Saint (cardinal Mercier) | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| French (fr) | cpl-0601 Te Deum | Te Deum | machine translation of the book's English (back-translation recall 0.85) | machine | no |
+| French (fr) | cpl-0603 Short Act of Thanksgiving | Bref acte d’action de grâce | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| French (fr) | cpl-0606 Act of Hope | Acte d’espérance | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| French (fr) | cpl-0607 Thanksgiving for the Gift of Life | Action de grâce pour le don de la vie | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| French (fr) | cpl-0608 Prayer Based on Psalm 90:12 | Prière inspirée du Psaume 90, 12 | machine translation of the book's English (back-translation recall 0.87) | machine | no |
+| French (fr) | cpl-0609 Priestly Blessing | Bénédiction sacerdotale | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| French (fr) | cpl-0610 Prayer for a Wedding Anniversary | Prière pour un anniversaire de mariage | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| French (fr) | cpl-0611 Prayer for Any Anniversary of Grace | Prière pour tout anniversaire de grâce | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0612 Short Act of Thanksgiving | Bref acte d’action de grâce | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0613 Prayer Based on John 11:25–26 | Prière fondée sur Jean 11, 25–26 | machine translation of the book's English (back-translation recall 0.77) | machine | no |
 | French (fr) | cpl-0614 Recommendation of the Departing Soul | Recommandation de l’âme du mourant | machine translation of the book's English (back-translation recall 0.87) | machine | no |
 | French (fr) | cpl-0615 Last Words of St. Teresa of Ávila | Dernières paroles de sainte Thérèse d’Avila | machine translation of the book's English (back-translation recall 0.69) | machine | no |
@@ -666,6 +738,42 @@ Passed: 780 (prayer × language). Failed and kept in English: 40.
 | Portuguese (pt) | cpl-0396 Traditional Prayer for Spiritual Renewal | Oração tradicional pela renovação espiritual | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | Portuguese (pt) | cpl-0397 Prayer Based on Isaiah 26:3 | Oração baseada em Isaías 26,3 | machine translation of the book's English (back-translation recall 0.83) | machine | no |
 | Portuguese (pt) | cpl-0398 Prayer for the Peace of Christ | Oração pela paz de Cristo | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Portuguese (pt) | cpl-0567 Splendor Paternae Gloriae (excerpt) — St. Ambrose | Splendor Paternae Gloriae (excerto) — Santo Ambrósio | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Portuguese (pt) | cpl-0569 Magnificat (Canticle of Mary) | Magnificat (Cântico de Maria) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0570 Collect for Evening (traditional) | Coleta da tarde (tradicional) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0571 The Angelus | O Angelus | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0575 Nunc Dimittis (Canticle of Simeon) | Nunc dimittis (Cântico de Simeão) | machine translation of the book's English (back-translation recall 0.76) | machine | no |
+| Portuguese (pt) | cpl-0577 Morning Offering | Oferecimento da manhã | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0578 Prayer of St. Alphonsus Liguori upon Rising | Oração de Santo Afonso Maria de Ligório ao levantar | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0579 Glory to Thee, Our God (traditional) | Glória a Ti, nosso Deus (tradicional) | machine translation of the book's English (back-translation recall 0.91) | machine | no |
+| Portuguese (pt) | cpl-0581 Prayer to the Guardian Angel Before a Journey | Oração ao Anjo da Guarda antes de uma viagem | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| Portuguese (pt) | cpl-0582 Prayer to St. Raphael the Archangel | Oração a São Rafael Arcanjo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0583 Thanksgiving upon Safe Return | Ação de graças pelo regresso em segurança | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Portuguese (pt) | cpl-0584 Blessing of the Home (traditional) | Bênção da casa (tradicional) | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Portuguese (pt) | cpl-0586 Grace Based on Psalm 145 | Oração à mesa baseada no Salmo 145 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0587 Ancient Christian Formula | Fórmula cristã antiga | machine translation of the book's English (back-translation recall 0.85) | machine | no |
+| Portuguese (pt) | cpl-0588 Monastic Blessing (Rule of St. Benedict tradition) | Bênção monástica (tradição da Regra de São Bento) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0589 Prayer of St. Thomas Aquinas | Oração de São Tomás de Aquino | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0590 Prayer for Right Words Before a Meeting | Oração pelas palavras certas antes de uma reunião | machine translation of the book's English (back-translation recall 0.86) | machine | no |
+| Portuguese (pt) | cpl-0591 Prayer based on Matthew 18:20 | Oração baseada em Mateus 18,20 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0592 Prayer of St. Thomas Aquinas before Study | Oração de São Tomás de Aquino antes do estudo | machine translation of the book's English (back-translation recall 0.79) | machine | no |
+| Portuguese (pt) | cpl-0593 Invocation of Mary, Seat of Wisdom | Invocação a Maria, Sede da Sabedoria | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0594 Scriptural Petition | Pedido bíblico | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0595 Offering of Bodily Effort | Oferecimento do esforço físico | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| Portuguese (pt) | cpl-0596 Words of St. Paul | Palavras de São Paulo | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Portuguese (pt) | cpl-0597 Short Aspiration of the Holy Family | Breve jaculatória à Sagrada Família | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0598 Prayer Based on 2 Timothy 1:7 | Oração baseada em 2 Timóteo 1,7 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0599 Prayer Based on Joshua 1:9 | Oração baseada em Josué 1,9 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0600 Prayer to the Holy Spirit (Cardinal Mercier) | Oração ao Espírito Santo (cardeal Mercier) | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Portuguese (pt) | cpl-0601 Te Deum | Te Deum | machine translation of the book's English (back-translation recall 0.85) | machine | no |
+| Portuguese (pt) | cpl-0603 Short Act of Thanksgiving | Breve ato de ação de graças | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Portuguese (pt) | cpl-0606 Act of Hope | Ato de esperança | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| Portuguese (pt) | cpl-0607 Thanksgiving for the Gift of Life | Ação de graças pelo dom da vida | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0608 Prayer Based on Psalm 90:12 | Oração baseada no Salmo 90,12 | machine translation of the book's English (back-translation recall 0.87) | machine | no |
+| Portuguese (pt) | cpl-0609 Priestly Blessing | Bênção sacerdotal | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| Portuguese (pt) | cpl-0610 Prayer for a Wedding Anniversary | Oração por um aniversário de casamento | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Portuguese (pt) | cpl-0611 Prayer for Any Anniversary of Grace | Oração por qualquer aniversário de graça | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0612 Short Act of Thanksgiving | Breve ato de ação de graças | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0613 Prayer Based on John 11:25–26 | Oração baseada em João 11,25–26 | machine translation of the book's English (back-translation recall 0.82) | machine | no |
 | Portuguese (pt) | cpl-0614 Recommendation of the Departing Soul | Recomendação da alma do moribundo | machine translation of the book's English (back-translation recall 0.94) | machine | no |
 | Portuguese (pt) | cpl-0615 Last Words of St. Teresa of Ávila | Últimas palavras de Santa Teresa de Ávila | machine translation of the book's English (back-translation recall 0.75) | machine | no |
@@ -861,6 +969,42 @@ Passed: 780 (prayer × language). Failed and kept in English: 40.
 | Italian (it) | cpl-0396 Traditional Prayer for Spiritual Renewal | Preghiera tradizionale per il rinnovamento spirituale | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | Italian (it) | cpl-0397 Prayer Based on Isaiah 26:3 | Preghiera da Isaia 26,3 | machine translation of the book's English (back-translation recall 0.83) | machine | no |
 | Italian (it) | cpl-0398 Prayer for the Peace of Christ | Preghiera per la pace di Cristo | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| Italian (it) | cpl-0567 Splendor Paternae Gloriae (excerpt) — St. Ambrose | Splendor Paternae Gloriae (estratto) — sant’Ambrogio | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Italian (it) | cpl-0569 Magnificat (Canticle of Mary) | Magnificat (Cantico di Maria) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0570 Collect for Evening (traditional) | Colletta della sera (tradizionale) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0571 The Angelus | L’Angelus | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Italian (it) | cpl-0575 Nunc Dimittis (Canticle of Simeon) | Nunc dimittis (Cantico di Simeone) | machine translation of the book's English (back-translation recall 0.82) | machine | no |
+| Italian (it) | cpl-0577 Morning Offering | Offerta della giornata | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0578 Prayer of St. Alphonsus Liguori upon Rising | Preghiera di sant’Alfonso Maria de’ Liguori al risveglio | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0579 Glory to Thee, Our God (traditional) | Gloria a te, Dio nostro (tradizionale) | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Italian (it) | cpl-0581 Prayer to the Guardian Angel Before a Journey | Preghiera all’Angelo custode prima di un viaggio | machine translation of the book's English (back-translation recall 0.87) | machine | no |
+| Italian (it) | cpl-0582 Prayer to St. Raphael the Archangel | Preghiera a san Raffaele Arcangelo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0583 Thanksgiving upon Safe Return | Ringraziamento per un ritorno sicuro | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Italian (it) | cpl-0584 Blessing of the Home (traditional) | Benedizione della casa (tradizionale) | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Italian (it) | cpl-0586 Grace Based on Psalm 145 | Preghiera a tavola dal Salmo 145 | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Italian (it) | cpl-0587 Ancient Christian Formula | Antica formula cristiana | machine translation of the book's English (back-translation recall 0.85) | machine | no |
+| Italian (it) | cpl-0588 Monastic Blessing (Rule of St. Benedict tradition) | Benedizione monastica (tradizione della Regola di san Benedetto) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0589 Prayer of St. Thomas Aquinas | Preghiera di san Tommaso d’Aquino | machine translation of the book's English (back-translation recall 0.68) | machine | no |
+| Italian (it) | cpl-0590 Prayer for Right Words Before a Meeting | Preghiera per le parole giuste prima di una riunione | machine translation of the book's English (back-translation recall 0.86) | machine | no |
+| Italian (it) | cpl-0591 Prayer based on Matthew 18:20 | Preghiera da Matteo 18,20 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0592 Prayer of St. Thomas Aquinas before Study | Preghiera di san Tommaso d’Aquino prima dello studio | machine translation of the book's English (back-translation recall 0.79) | machine | no |
+| Italian (it) | cpl-0593 Invocation of Mary, Seat of Wisdom | Invocazione a Maria, Sede della Sapienza | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0594 Scriptural Petition | Supplica biblica | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0595 Offering of Bodily Effort | Offerta dello sforzo fisico | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| Italian (it) | cpl-0596 Words of St. Paul | Parole di san Paolo | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Italian (it) | cpl-0597 Short Aspiration of the Holy Family | Breve giaculatoria alla Santa Famiglia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0598 Prayer Based on 2 Timothy 1:7 | Preghiera da 2 Timoteo 1,7 | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| Italian (it) | cpl-0599 Prayer Based on Joshua 1:9 | Preghiera da Giosuè 1,9 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0600 Prayer to the Holy Spirit (Cardinal Mercier) | Preghiera allo Spirito Santo (cardinale Mercier) | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Italian (it) | cpl-0601 Te Deum | Te Deum | machine translation of the book's English (back-translation recall 0.85) | machine | no |
+| Italian (it) | cpl-0603 Short Act of Thanksgiving | Breve atto di ringraziamento | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Italian (it) | cpl-0606 Act of Hope | Atto di speranza | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| Italian (it) | cpl-0607 Thanksgiving for the Gift of Life | Ringraziamento per il dono della vita | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0608 Prayer Based on Psalm 90:12 | Preghiera dal Salmo 90,12 | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| Italian (it) | cpl-0609 Priestly Blessing | Benedizione sacerdotale | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| Italian (it) | cpl-0610 Prayer for a Wedding Anniversary | Preghiera per un anniversario di matrimonio | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Italian (it) | cpl-0611 Prayer for Any Anniversary of Grace | Preghiera per ogni anniversario di grazia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0612 Short Act of Thanksgiving | Breve atto di ringraziamento | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0613 Prayer Based on John 11:25–26 | Preghiera basata su Giovanni 11,25–26 | machine translation of the book's English (back-translation recall 0.77) | machine | no |
 | Italian (it) | cpl-0614 Recommendation of the Departing Soul | Raccomandazione dell’anima del morente | machine translation of the book's English (back-translation recall 0.85) | machine | no |
 | Italian (it) | cpl-0615 Last Words of St. Teresa of Ávila | Ultime parole di santa Teresa d’Avila | machine translation of the book's English (back-translation recall 0.69) | machine | no |
@@ -921,6 +1065,11 @@ Failures (kept in English):
 | Spanish (es) | cpl-0362 Prayer for the Mercy of God | sentences 2≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: copyright: closing prayer of the Divine Mercy Chaplet in the Marian Fathers’ translation of St Faustina’s Diary (© 1987); kept in English |
 | Spanish (es) | cpl-0376 Counsel of St. John of the Cross in Darkness | sentences 3≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: copyright: English of St John of the Cross, Letter 19, follows the ICS Publications translation (Kavanaugh/Rodriguez, ©); kept in English |
 | Spanish (es) | cpl-0393 Words of St. Thérèse of Lisieux on Providence | sentences 1≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain source: quotation attributed to St Thérèse of Lisieux whose English follows a modern copyrighted translation and whose original could not be confirmed; kept in English |
+| Spanish (es) | cpl-0566 Benedict (c. 480–547), it places the entire day under | lines 3≠1; sentences 3≠0; ellipses differ; numbers differ; brackets differ; back-translation recall 0.00; meaning: garbled extraction: title and text mix commentary, a numbered heading and the prayer; kept in English |
+| Spanish (es) | cpl-0576 Prayer Before Sleep | sentences 3≠0; ellipses differ; numbers differ; brackets differ; back-translation recall 0.00; meaning: garbled extraction: title and text mix commentary, a numbered heading and the prayer; kept in English |
+| Spanish (es) | cpl-0580 Prayer to St. Christopher | sentences 5≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain source: modern rhyming verse with no traceable author or date, copyright status unconfirmed; kept in English |
+| Spanish (es) | cpl-0585 Counsel of St. Francis de Sales | lines 2≠1; sentences 2≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain attribution: text not traced to St Francis de Sales; kept in English so the attribution is not repeated |
+| Spanish (es) | cpl-0604 Prayer for the New Year (USCCB) | lines 4≠1; sentences 2≠0; ellipses differ; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: copyrighted: USCCB New Year blessing from the Book of Blessings (ICEL/USCCB); kept in English |
 | Spanish (es) | cpl-0621 Prayer for Widows and Widowers | lines 2≠1; sentences 7≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (fragment of a footnote merged into the prayer); kept in English |
 | Spanish (es) | cpl-0629 From St. Augustine’s The City of God (Book 21) and On | sentences 6≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
 | Spanish (es) | cpl-0633 Psalm 130 (De Profundis), one of the seven Penitential | sentences 5≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
@@ -931,6 +1080,11 @@ Failures (kept in English):
 | French (fr) | cpl-0362 Prayer for the Mercy of God | sentences 2≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: copyright: closing prayer of the Divine Mercy Chaplet in the Marian Fathers’ translation of St Faustina’s Diary (© 1987); kept in English |
 | French (fr) | cpl-0376 Counsel of St. John of the Cross in Darkness | sentences 3≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: copyright: English of St John of the Cross, Letter 19, follows the ICS Publications translation (Kavanaugh/Rodriguez, ©); kept in English |
 | French (fr) | cpl-0393 Words of St. Thérèse of Lisieux on Providence | sentences 1≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain source: quotation attributed to St Thérèse of Lisieux whose English follows a modern copyrighted translation and whose original could not be confirmed; kept in English |
+| French (fr) | cpl-0566 Benedict (c. 480–547), it places the entire day under | lines 3≠1; sentences 3≠0; ellipses differ; numbers differ; brackets differ; back-translation recall 0.00; meaning: garbled extraction: title and text mix commentary, a numbered heading and the prayer; kept in English |
+| French (fr) | cpl-0576 Prayer Before Sleep | sentences 3≠0; ellipses differ; numbers differ; brackets differ; back-translation recall 0.00; meaning: garbled extraction: title and text mix commentary, a numbered heading and the prayer; kept in English |
+| French (fr) | cpl-0580 Prayer to St. Christopher | sentences 5≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain source: modern rhyming verse with no traceable author or date, copyright status unconfirmed; kept in English |
+| French (fr) | cpl-0585 Counsel of St. Francis de Sales | lines 2≠1; sentences 2≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain attribution: text not traced to St Francis de Sales; kept in English so the attribution is not repeated |
+| French (fr) | cpl-0604 Prayer for the New Year (USCCB) | lines 4≠1; sentences 2≠0; ellipses differ; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: copyrighted: USCCB New Year blessing from the Book of Blessings (ICEL/USCCB); kept in English |
 | French (fr) | cpl-0621 Prayer for Widows and Widowers | lines 2≠1; sentences 7≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (fragment of a footnote merged into the prayer); kept in English |
 | French (fr) | cpl-0629 From St. Augustine’s The City of God (Book 21) and On | sentences 6≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
 | French (fr) | cpl-0633 Psalm 130 (De Profundis), one of the seven Penitential | sentences 5≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
@@ -941,6 +1095,11 @@ Failures (kept in English):
 | Portuguese (pt) | cpl-0362 Prayer for the Mercy of God | sentences 2≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: copyright: closing prayer of the Divine Mercy Chaplet in the Marian Fathers’ translation of St Faustina’s Diary (© 1987); kept in English |
 | Portuguese (pt) | cpl-0376 Counsel of St. John of the Cross in Darkness | sentences 3≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: copyright: English of St John of the Cross, Letter 19, follows the ICS Publications translation (Kavanaugh/Rodriguez, ©); kept in English |
 | Portuguese (pt) | cpl-0393 Words of St. Thérèse of Lisieux on Providence | sentences 1≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain source: quotation attributed to St Thérèse of Lisieux whose English follows a modern copyrighted translation and whose original could not be confirmed; kept in English |
+| Portuguese (pt) | cpl-0566 Benedict (c. 480–547), it places the entire day under | lines 3≠1; sentences 3≠0; ellipses differ; numbers differ; brackets differ; back-translation recall 0.00; meaning: garbled extraction: title and text mix commentary, a numbered heading and the prayer; kept in English |
+| Portuguese (pt) | cpl-0576 Prayer Before Sleep | sentences 3≠0; ellipses differ; numbers differ; brackets differ; back-translation recall 0.00; meaning: garbled extraction: title and text mix commentary, a numbered heading and the prayer; kept in English |
+| Portuguese (pt) | cpl-0580 Prayer to St. Christopher | sentences 5≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain source: modern rhyming verse with no traceable author or date, copyright status unconfirmed; kept in English |
+| Portuguese (pt) | cpl-0585 Counsel of St. Francis de Sales | lines 2≠1; sentences 2≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain attribution: text not traced to St Francis de Sales; kept in English so the attribution is not repeated |
+| Portuguese (pt) | cpl-0604 Prayer for the New Year (USCCB) | lines 4≠1; sentences 2≠0; ellipses differ; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: copyrighted: USCCB New Year blessing from the Book of Blessings (ICEL/USCCB); kept in English |
 | Portuguese (pt) | cpl-0621 Prayer for Widows and Widowers | lines 2≠1; sentences 7≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (fragment of a footnote merged into the prayer); kept in English |
 | Portuguese (pt) | cpl-0629 From St. Augustine’s The City of God (Book 21) and On | sentences 6≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
 | Portuguese (pt) | cpl-0633 Psalm 130 (De Profundis), one of the seven Penitential | sentences 5≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
@@ -951,6 +1110,11 @@ Failures (kept in English):
 | Italian (it) | cpl-0362 Prayer for the Mercy of God | sentences 2≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: copyright: closing prayer of the Divine Mercy Chaplet in the Marian Fathers’ translation of St Faustina’s Diary (© 1987); kept in English |
 | Italian (it) | cpl-0376 Counsel of St. John of the Cross in Darkness | sentences 3≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: copyright: English of St John of the Cross, Letter 19, follows the ICS Publications translation (Kavanaugh/Rodriguez, ©); kept in English |
 | Italian (it) | cpl-0393 Words of St. Thérèse of Lisieux on Providence | sentences 1≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain source: quotation attributed to St Thérèse of Lisieux whose English follows a modern copyrighted translation and whose original could not be confirmed; kept in English |
+| Italian (it) | cpl-0566 Benedict (c. 480–547), it places the entire day under | lines 3≠1; sentences 3≠0; ellipses differ; numbers differ; brackets differ; back-translation recall 0.00; meaning: garbled extraction: title and text mix commentary, a numbered heading and the prayer; kept in English |
+| Italian (it) | cpl-0576 Prayer Before Sleep | sentences 3≠0; ellipses differ; numbers differ; brackets differ; back-translation recall 0.00; meaning: garbled extraction: title and text mix commentary, a numbered heading and the prayer; kept in English |
+| Italian (it) | cpl-0580 Prayer to St. Christopher | sentences 5≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain source: modern rhyming verse with no traceable author or date, copyright status unconfirmed; kept in English |
+| Italian (it) | cpl-0585 Counsel of St. Francis de Sales | lines 2≠1; sentences 2≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain attribution: text not traced to St Francis de Sales; kept in English so the attribution is not repeated |
+| Italian (it) | cpl-0604 Prayer for the New Year (USCCB) | lines 4≠1; sentences 2≠0; ellipses differ; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: copyrighted: USCCB New Year blessing from the Book of Blessings (ICEL/USCCB); kept in English |
 | Italian (it) | cpl-0621 Prayer for Widows and Widowers | lines 2≠1; sentences 7≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (fragment of a footnote merged into the prayer); kept in English |
 | Italian (it) | cpl-0629 From St. Augustine’s The City of God (Book 21) and On | sentences 6≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
 | Italian (it) | cpl-0633 Psalm 130 (De Profundis), one of the seven Penitential | sentences 5≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
