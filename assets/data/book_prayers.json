@@ -671,14 +671,14 @@
     },
     {
       "id": "cpl-0029",
-      "title": "Prayer for Perseverance in Grace (St. Alphonsus Liguori)",
+      "title": "Perseverance in Grace (John 16 and Matthew 24)",
       "book_number": null,
       "chapter": "Strength, Courage and Endurance",
       "section": "3. Prayer for Perseverance",
       "category": "3. Prayer for Perseverance",
-      "text": "Eternal Father, relying on the promise made us by Thy\nDivine Son, when He said,\n“Amen, amen, I say to you, if you ask the Father anything in My name, He will give it you,” I ask of Thee, in the name of Jesus Christ, pardon of all my sins, the gift of Thy holy love, perseverance in grace, the perfect accomplishment of Thy will, and the happiness of being with Thee and blessing Thee eternally in paradise. Amen.",
+      "text": "Amen, amen I say to you: if you ask the Father any thing in my name, he will give it you. But he that shall persevere to the end, he shall be saved.",
       "rubric": null,
-      "about": "St. Alphonsus Liguori (1696–1787), Doctor of the Church and founder of the Redemptorists, was the Church’s great teacher on prayer. He taught insistently that the grace of final perseverance is won by asking for it again and again — “he who prays is saved.” This petition, from his prayer-book, does exactly that, resting on Christ’s own promise in John 16:23 that the Father will grant what we ask in His name. (Translation: G. M. Ward, 1882; public domain.)",
+      "about": "St Alphonsus built his teaching on prayer for final perseverance on Christ’s promise that the Father will give whatever we ask in His name; the app gives that promise with Christ’s words on persevering to the end. The book’s English translation of the saint’s prayer could not be traced, so it is treated as copyrighted.",
       "pdf_page_start": 40,
       "pdf_page_end": 41,
       "printed_page_start": 30,
@@ -688,8 +688,16 @@
       "content_language": "la+en",
       "content_language_label": "Latin and English",
       "excerpt_in_book": false,
-      "text_sha256": "06049fc2a8dee72c956bb99fa067c1ae9fb88e01894498e4a82da6306e1b1aea",
-      "also_placed_as": []
+      "text_sha256": "3d562975f7c94b6fdef798eccd1419b7e4616dd3e2cece9150ef3909dde9221b",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer for Perseverance in Grace (St. Alphonsus Liguori)",
+        "printed_sha256": "06049fc2a8dee72c956bb99fa067c1ae9fb88e01894498e4a82da6306e1b1aea",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "John 16:23 and Matthew 24:13, Douay-Rheims (Challoner), public domain",
+        "replaced": "English prayer printed as St Alphonsus Liguori’s prayer for perseverance; translation untraced (it reads like a 20th-century Raccolta translation) (owner untraced, so treated as copyrighted)"
+      }
     },
     {
       "id": "cpl-0030",

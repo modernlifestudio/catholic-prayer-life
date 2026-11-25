@@ -125,7 +125,7 @@ Any prayer that failed stays in English and keeps the existing "shown in English
 Standard prayers use the traditional public-domain vernacular wording where one exists (Eternal Rest, We adore you O Christ, the Jesus, Mary and Joseph invocations).
 Never translated: the Nicene Creed (cpl-0015), every Act of Contrition, Latin items, and every text the copyright audit marks as ICEL, third-party or a modern Bible version (/workspace/aso/copyright-audit/do_not_translate.json, which includes cpl-0181).
 
-Passed: 2740 (prayer × language). Failed and kept in English: 76.
+Passed: 2744 (prayer × language). Failed and kept in English: 76.
 
 | Language | Prayer | Title shown | Source | Machine | Reviewed |
 |---|---|---|---|---|---|
@@ -136,6 +136,7 @@ Passed: 2740 (prayer × language). Failed and kept in English: 76.
 | Spanish (es) | cpl-0026 Prayer for Generosity (St. Ignatius of Loyola) | Oración por la generosidad (san Ignacio de Loyola) | machine translation of the book's English (back-translation recall 0.95) | machine | no |
 | Spanish (es) | cpl-0027 Prayer for Courage in Fear | Oración pidiendo valor en el miedo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0028 Psalm 121 — The Lord is Thy Keeper | Salmo 121: El Señor es tu guardián | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Spanish (es) | cpl-0029 Perseverance in Grace (John 16 and Matthew 24) | Perseverancia en la gracia (Juan 16 y Mateo 24) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0030 Prayer for Ordering a Life Wisely (St. Thomas Aquinas) | Oración para ordenar sabiamente la vida (santo Tomás de Aquino) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0031 Psalm 13 —How Long, O Lord? | Salmo 13: ¿Hasta cuándo, Señor? | machine translation of the book's English (back-translation recall 0.92) | machine | no |
 | Spanish (es) | cpl-0032 Lead, Kindly Light (St. John Henry Newman) | Guíame, Luz amable (san John Henry Newman) | machine translation of the book's English (back-translation recall 0.98) | machine | no |
@@ -821,6 +822,7 @@ Passed: 2740 (prayer × language). Failed and kept in English: 76.
 | French (fr) | cpl-0026 Prayer for Generosity (St. Ignatius of Loyola) | Prière pour la générosité (saint Ignace de Loyola) | machine translation of the book's English (back-translation recall 0.95) | machine | no |
 | French (fr) | cpl-0027 Prayer for Courage in Fear | Prière pour le courage dans la peur | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0028 Psalm 121 — The Lord is Thy Keeper | Psaume 121 : Le Seigneur est ton gardien | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| French (fr) | cpl-0029 Perseverance in Grace (John 16 and Matthew 24) | Persévérance dans la grâce (Jean 16 et Matthieu 24) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0030 Prayer for Ordering a Life Wisely (St. Thomas Aquinas) | Prière pour ordonner sagement sa vie (saint Thomas d’Aquin) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0031 Psalm 13 —How Long, O Lord? | Psaume 13 : Jusques à quand, Seigneur ? | machine translation of the book's English (back-translation recall 0.92) | machine | no |
 | French (fr) | cpl-0032 Lead, Kindly Light (St. John Henry Newman) | Conduis-moi, douce Lumière (saint John Henry Newman) | machine translation of the book's English (back-translation recall 0.98) | machine | no |
@@ -1506,6 +1508,7 @@ Passed: 2740 (prayer × language). Failed and kept in English: 76.
 | Portuguese (pt) | cpl-0026 Prayer for Generosity (St. Ignatius of Loyola) | Oração pela generosidade (Santo Inácio de Loyola) | machine translation of the book's English (back-translation recall 0.95) | machine | no |
 | Portuguese (pt) | cpl-0027 Prayer for Courage in Fear | Oração pedindo coragem no medo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0028 Psalm 121 — The Lord is Thy Keeper | Salmo 121: O Senhor é o teu guarda | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Portuguese (pt) | cpl-0029 Perseverance in Grace (John 16 and Matthew 24) | Perseverança na graça (João 16 e Mateus 24) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0030 Prayer for Ordering a Life Wisely (St. Thomas Aquinas) | Oração para ordenar sabiamente a vida (São Tomás de Aquino) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0031 Psalm 13 —How Long, O Lord? | Salmo 13: Até quando, Senhor? | machine translation of the book's English (back-translation recall 0.92) | machine | no |
 | Portuguese (pt) | cpl-0032 Lead, Kindly Light (St. John Henry Newman) | Guia-me, Luz amável (São John Henry Newman) | machine translation of the book's English (back-translation recall 0.98) | machine | no |
@@ -2191,6 +2194,7 @@ Passed: 2740 (prayer × language). Failed and kept in English: 76.
 | Italian (it) | cpl-0026 Prayer for Generosity (St. Ignatius of Loyola) | Preghiera per la generosità (sant’Ignazio di Loyola) | machine translation of the book's English (back-translation recall 0.95) | machine | no |
 | Italian (it) | cpl-0027 Prayer for Courage in Fear | Preghiera per il coraggio nella paura | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0028 Psalm 121 — The Lord is Thy Keeper | Salmo 121: Il Signore è il tuo custode | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Italian (it) | cpl-0029 Perseverance in Grace (John 16 and Matthew 24) | Perseveranza nella grazia (Giovanni 16 e Matteo 24) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0030 Prayer for Ordering a Life Wisely (St. Thomas Aquinas) | Preghiera per ordinare saggiamente la vita (san Tommaso d’Aquino) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0031 Psalm 13 —How Long, O Lord? | Salmo 13: Fino a quando, Signore? | machine translation of the book's English (back-translation recall 0.92) | machine | no |
 | Italian (it) | cpl-0032 Lead, Kindly Light (St. John Henry Newman) | Guidami, Luce gentile (san John Henry Newman) | machine translation of the book's English (back-translation recall 0.98) | machine | no |

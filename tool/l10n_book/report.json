@@ -24104,6 +24104,42 @@
 "back": "O God, who guided St. John Henry Newman from the shadows of uncertainty into the fullness of Catholic truth, grant to all converts the same light and courage. May they find in the Church the home of their hearts and the certainty of faith, and may they spend their lives in loving service of the truth they have received. Amen."
 },
 {
+"id": "cpl-0029",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Perseverancia en la gracia (Juan 16 y Mateo 24)",
+"back": "Amen, amen I say to you: if you ask the Father any thing in my name, he will give it you. But he that shall persevere to the end, he shall be saved."
+},
+{
+"id": "cpl-0029",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Persévérance dans la grâce (Jean 16 et Matthieu 24)",
+"back": "Amen, amen I say to you: if you ask the Father any thing in my name, he will give it you. But he that shall persevere to the end, he shall be saved."
+},
+{
+"id": "cpl-0029",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Perseverança na graça (João 16 e Mateus 24)",
+"back": "Amen, amen I say to you: if you ask the Father any thing in my name, he will give it you. But he that shall persevere to the end, he shall be saved."
+},
+{
+"id": "cpl-0029",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Perseveranza nella grazia (Giovanni 16 e Matteo 24)",
+"back": "Amen, amen I say to you: if you ask the Father any thing in my name, he will give it you. But he that shall persevere to the end, he shall be saved."
+},
+{
 "id": "cpl-0135",
 "lang": "es",
 "ok": true,

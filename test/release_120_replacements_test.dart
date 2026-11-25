@@ -81,6 +81,7 @@ void main() {
       'open the eyes of my heart, that I may hear Thy word',
       'marvels which Thou didst once work',
       'enthusiasm for the Gospel, zeal for the salvation',
+      'relying on the promise made us by Thy',
     ];
     for (final dynamic r in rows) {
       final String text = (r as Map<String, dynamic>)['text'] as String;

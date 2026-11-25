@@ -1,18 +1,26 @@
-# Catholic Prayer Life: replacement texts for the book and app
+**STATUS: FINAL** (25 Nov 2026, 13:05 GMT). Every chapter of the book has now been screened, and this list is complete: the book and the app use exactly the same replacement texts listed here. The proofreading points under Caveats still apply before printing.
 
-Written Wed 25 Nov 2026, Europe/London (GMT), on branch release/1.2. Tom’s decision (11:00 GMT): replace the ICEL texts, the other publishers’ texts, the Book of Blessings and funeral-rite texts and modern copyrighted Bible translations with a faithful fresh translation from the official original or a traditional public-domain version.
+# Catholic Prayer Life: replacement texts for the book and app (FINAL)
 
-**How to use this file:** each entry gives the prayer id, the printed page in the current book (PDF page in brackets), the printed title, what the printed text was, and the replacement text to print. The app (release/1.2, not yet built or released) already uses these texts. Source of truth: `tool/replacements/replacements_a.py` and `replacements_b.py`.
+Written Wed 25 Nov 2026, Europe/London (GMT), on branch release/1.2. Tom’s decisions: (11:00 GMT) replace the ICEL texts, the other publishers’ texts, the Book of Blessings and funeral-rite texts and modern copyrighted Bible translations with a faithful fresh translation from the official original or a traditional public-domain version, and treat any text whose owner cannot be traced as copyrighted; (12:35 GMT) the printed book uses the same replacement texts as the app, the Creeds are the traditional pre-1970 English (in the book and the app), and the Divine Mercy wording of the Marian Fathers’ translation and the uncertain items are replaced.
+
+**How to use this file:** each entry gives the prayer id, the printed page in the current book (PDF page in brackets), the printed title, what the printed text was, and the replacement text to print. The app (release/1.2, not yet built or released) already uses these texts, and the book is to print the same wording. Source of truth: `tool/replacements/replacements_a.py`, `replacements_b.py` and `replacements_c.py`.
+
+**Covered by Tom’s 12:35 instructions (quick index):**
+- **Creeds (traditional pre-1970 English):** Apostles’ Creed cpl-0014 (Baltimore Catechism 1891 wording, checked against two printings today) and Nicene Creed cpl-0015 (pre-1970 hand-missal wording, compared today with three printings of the 1962 Ordinary; hand missals differ slightly among themselves). The app’s own library Creeds use the same wording.
+- **Divine Mercy (Marian Fathers’ wording):** cpl-0258, 0259 and 0363 (Chaplet words, our translation from the Polish of Diary 476, checked today against the Polish text), cpl-0509 (Diary 163, our translation from the Polish), cpl-0002 and 0361 (Trisagion, our translation from the Greek, replacing the Diary’s “Holy Mighty One, Holy Immortal One”), and the Diary 950 prayer listed under other publishers. The app’s library Chaplet of Divine Mercy uses our translation from the Polish. “Jesus, I trust in You” is kept as a three-word phrase.
+- **Uncertain items:** the six that awaited a decision (cpl-0123, 0335, 0393, 0515, 0580, 0585), and every prayer whose author, translator or attribution could not be traced, including cpl-0029, 0499, 0503, 0508, 0533, 0537 and 0551 (Faith chapter and Strength chapter, replaced 25 Nov), all treated as copyrighted.
+- **App-only texts outside the book:** the library Apostles’ Creed (traditional pre-1970), the Suscipe (our translation from the Spanish) and the Chaplet of Divine Mercy (our translation from the Polish).
 
 **Caveats (please read):**
-- Fresh translations were made by us from the Latin (or Polish, Spanish, Umbrian) original as I know it; I did not check each Latin text against a printed edition today. A Latin-literate reviewer should compare them with the Missale Romanum (2002/1962), Liturgia Horarum and Rituale Romanum before the book goes to print.
-- Short liturgical formulas translate almost the same way whoever translates them; resemblance to the ICEL wording in a few phrases is unavoidable and is not copying.
+- Fresh translations were made by us from the Latin (or Polish, Spanish, Greek, Umbrian) original. The Latin of cpl-0078 and of St Thomas Aquinas’ thanksgiving (cpl-0517 and 0530) and the Polish of Diary 476 were checked against published texts today; the others were not each checked against a printed edition. A Latin-literate reviewer should compare them with the Missale Romanum (2002/1962), Liturgia Horarum and Rituale Romanum before the book goes to print.
+- Short liturgical formulas translate almost the same way whoever translates them; resemblance to the ICEL or Marian Fathers wording in a few phrases is unavoidable and is not copying.
 - Where the printed prayer was written in English by a publisher and has no Latin original (several Book of Blessings prayers, Catholic Charities, Pope Francis, Pope Leo XIV, the bishops’ conference prayer, the Faustina Diary 950 prayer, Thomas Merton, the Sisters of Life’s Litany of Trust, St Teresa of Calcutta, Mother Angelica, and modern prayers wrongly or untraceably attributed to older saints), I could not translate an original, so the replacement is a different traditional prayer or Scripture passage for the same need. Each note says so, and the titles were changed where the old title no longer fits.
-- Douay-Rheims quotations in the Scripture section were checked word for word against the 1899 American edition (eBible.org engDRA, public domain); entries found in the second pass (part C) were taken directly from that text, and gaps inside a verse are marked with “…”.
-- Other traditional public-domain wording (the pre-1970 Creed, the traditional Act of Contrition, old missal prayers) is quoted from memory of the standard texts and should be proofread against a printed copy.
+- Douay-Rheims quotations were checked word for word against the 1899 American edition (eBible.org engDRA, public domain); gaps inside a verse are marked with “…”.
+- Other traditional public-domain wording (the traditional Act of Contrition, old missal prayers) is quoted from the standard texts and should be proofread against a printed copy.
 - Not legal advice.
 
-**Not replaced:** none. The six items that earlier awaited a decision (cpl-0123, 0335, 0393, 0515, 0580, 0585) and every text whose owner could not be traced are now replaced, treated as copyrighted.
+**Not replaced:** none. Every text found to be copyrighted, or whose owner could not be traced, is replaced.
 
 
 ## ICEL texts (Roman Missal, Liturgy of the Hours, Rite of Penance, Pastoral Care of the Sick, Order of Christian Funerals, Book of Blessings) (43)
@@ -1938,7 +1946,7 @@ But the souls of the just are in the hand of God, and the torment of death shall
 ```
 
 
-## Texts whose owner could not be traced, and the Book of Common Prayer General Thanksgiving (treated as copyrighted; replaced 25 Nov) (52)
+## Texts whose owner could not be traced, and the Book of Common Prayer General Thanksgiving (treated as copyrighted; replaced 25 Nov) (53)
 
 ### cpl-0023 · printed p. 25 (PDF p. 35) · Strength, Courage and Endurance › 1. Prayer for Strength
 
@@ -1957,6 +1965,20 @@ God alone suffices.
 ```
 
 **New note (“About this prayer”):** St Teresa of Ávila kept these lines in her breviary: everything passes, God does not change, and whoever has God lacks nothing. The book prints a modern English translation whose translator could not be traced, so the app gives the app’s own translation of her Spanish.
+
+### cpl-0029 · printed p. 30 (PDF p. 40) · Strength, Courage and Endurance › 3. Prayer for Perseverance
+
+- **Printed title:** Prayer for Perseverance in Grace (St. Alphonsus Liguori)
+- **New title:** Perseverance in Grace (John 16 and Matthew 24)
+- **Printed text was:** English prayer printed as St Alphonsus Liguori’s prayer for perseverance; translation untraced (it reads like a 20th-century Raccolta translation) (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. John 16:23 and Matthew 24:13, Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+Amen, amen I say to you: if you ask the Father any thing in my name, he will give it you. But he that shall persevere to the end, he shall be saved.
+```
+
+**New note (“About this prayer”):** St Alphonsus built his teaching on prayer for final perseverance on Christ’s promise that the Father will give whatever we ask in His name; the app gives that promise with Christ’s words on persevering to the end. The book’s English translation of the saint’s prayer could not be traced, so it is treated as copyrighted.
 
 ### cpl-0033 · printed p. 34 (PDF p. 44) · Strength, Courage and Endurance › 4. Prayer for Endurance
 
