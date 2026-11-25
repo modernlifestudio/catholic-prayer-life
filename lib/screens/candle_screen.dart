@@ -4,6 +4,8 @@ import '../core/app_colors.dart';
 import '../core/app_strings.dart';
 import '../core/ui_copy.dart';
 import '../core/app_text_styles.dart';
+import '../core/s12.dart';
+import '../data/intention_extras.dart';
 import '../widgets/candle_flame.dart';
 
 /// Full-screen candle lit for someone: the same flame as Pray mode.
@@ -93,12 +95,35 @@ class _CandleScreenState extends State<CandleScreen>
                     padding: const EdgeInsets.symmetric(
                       horizontal: AppSpacing.prayBlockPaddingH,
                     ),
-                    child: Text(
-                      named
-                          ? AppStrings.candleLitFor(widget.name!)
-                          : '',
-                      style: AppTextStyles.prayLine,
-                      textAlign: TextAlign.center,
+                    child: Column(
+                      children: <Widget>[
+                        Text(
+                          named
+                              ? AppStrings.candleLitFor(widget.name!)
+                              : '',
+                          style: AppTextStyles.prayLine,
+                          textAlign: TextAlign.center,
+                        ),
+                        // For the departed, the Church's ancient prayer.
+                        if (named &&
+                            IntentionExtras.category(widget.name!) ==
+                                'catDeparted') ...<Widget>[
+                          const SizedBox(height: AppSpacing.gap16),
+                          Text(
+                            S12.t('eternalRest'),
+                            key: const Key('candle-eternal-rest'),
+                            style: AppTextStyles.body,
+                            textAlign: TextAlign.center,
+                          ),
+                        ],
+                        const SizedBox(height: AppSpacing.gap24),
+                        Text(
+                          S12.t('candleNote'),
+                          key: const Key('candle-note'),
+                          style: AppTextStyles.label,
+                          textAlign: TextAlign.center,
+                        ),
+                      ],
                     ),
                   ),
                 ),

@@ -129,6 +129,7 @@ const Map<String, Map<String, String>> v12Strings = <String, Map<String, String>
     'journalLocked': 'The journal is part of Prayer Life Complete.',
     'calendarLocked': 'The full Church calendar is part of Prayer Life Complete.',
     'candleNote': 'A candle is a sign of prayer that continues. This one is a reminder to keep praying; it is not a sacramental and has no power of its own.',
+    'eternalRest': 'Eternal rest grant unto them, O Lord, and let perpetual light shine upon them. May they rest in peace. Amen.',
   },
   'es': <String, String>{
     'churchToday': 'Hoy en la Iglesia',
@@ -257,6 +258,7 @@ const Map<String, Map<String, String>> v12Strings = <String, Map<String, String>
     'journalLocked': 'El diario forma parte de Prayer Life Complete.',
     'calendarLocked': 'El calendario completo forma parte de Prayer Life Complete.',
     'candleNote': 'Una vela es signo de una oración que continúa. Esta es un recordatorio para seguir rezando; no es un sacramental ni tiene poder propio.',
+    'eternalRest': 'Dales, Señor, el descanso eterno, y brille para ellos la luz perpetua. Descansen en paz. Amén.',
   },
   'fr': <String, String>{
     'churchToday': 'Aujourd’hui dans l’Église',
@@ -385,6 +387,7 @@ const Map<String, Map<String, String>> v12Strings = <String, Map<String, String>
     'journalLocked': 'Le journal fait partie de Prayer Life Complete.',
     'calendarLocked': 'Le calendrier complet fait partie de Prayer Life Complete.',
     'candleNote': 'Une bougie est le signe d’une prière qui continue. Celle-ci vous rappelle de continuer à prier ; ce n’est pas un sacramental et elle n’a aucun pouvoir propre.',
+    'eternalRest': 'Seigneur, donnez-leur le repos éternel, et que la lumière perpétuelle les illumine. Qu’ils reposent en paix. Amen.',
   },
   'pt': <String, String>{
     'churchToday': 'Hoje na Igreja',
@@ -513,6 +516,7 @@ const Map<String, Map<String, String>> v12Strings = <String, Map<String, String>
     'journalLocked': 'O diário faz parte do Prayer Life Complete.',
     'calendarLocked': 'O calendário completo faz parte do Prayer Life Complete.',
     'candleNote': 'Uma vela é sinal de uma oração que continua. Esta lembra-o de continuar a rezar; não é um sacramental nem tem poder próprio.',
+    'eternalRest': 'Dai-lhes, Senhor, o eterno descanso, entre os esplendores da luz perpétua. Descansem em paz. Amém.',
   },
   'it': <String, String>{
     'churchToday': 'Oggi nella Chiesa',
@@ -641,5 +645,6 @@ const Map<String, Map<String, String>> v12Strings = <String, Map<String, String>
     'journalLocked': 'Il diario fa parte di Prayer Life Complete.',
     'calendarLocked': 'Il calendario completo fa parte di Prayer Life Complete.',
     'candleNote': 'Una candela è segno di una preghiera che continua. Questa ti ricorda di continuare a pregare; non è un sacramentale e non ha alcun potere proprio.',
+    'eternalRest': 'L’eterno riposo dona loro, o Signore, e splenda ad essi la luce perpetua. Riposino in pace. Amen.',
   },
 };
