@@ -398,7 +398,10 @@ class GentleMusic {
 /// A moment with Jesus: a lit candle, a quiet timer, optional music.
 /// Five minutes is free; longer and music are Complete.
 class MomentScreen extends StatefulWidget {
-  const MomentScreen({super.key});
+  const MomentScreen({super.key, this.autostart = false});
+
+  /// Starts at once (used by the debug screenshot hook to check the music).
+  final bool autostart;
   static const List<int> minutes = <int>[5, 10, 15, 30, 60];
   static const String _musicKey = 'moment_music';
 
@@ -421,6 +424,12 @@ class _MomentScreenState extends State<MomentScreen> with SingleTickerProviderSt
     super.didChangeDependencies();
     if (MediaQuery.of(context).disableAnimations) return;
     _flame ??= AnimationController(vsync: this, duration: const Duration(milliseconds: 2800))..repeat();
+  }
+
+  @override
+  void initState() {
+    super.initState();
+    if (widget.autostart) WidgetsBinding.instance.addPostFrameCallback((_) => _start());
   }
 
   @override

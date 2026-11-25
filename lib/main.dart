@@ -26,6 +26,7 @@ import 'screens/advent_christmas_screen.dart';
 import 'screens/prayer_detail_screen.dart';
 import 'screens/main_shell.dart';
 import 'screens/unmatched_reminder_screen.dart';
+import 'v12/screenshot_hook.dart';
 
 final GlobalKey<NavigatorState> navigatorKey = GlobalKey<NavigatorState>();
 
@@ -37,6 +38,7 @@ Future<void> main() async {
     // prepare() already guards each step; this is a last resort so the app
     // always starts.
   }
+  ScreenshotHook.prepare();
   runApp(const CatholicPrayerApp());
 }
 
@@ -71,6 +73,7 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
     WidgetsBinding.instance.addPostFrameCallback((_) {
       final String? pending = NotificationService.instance.takePendingPayload();
       if (pending != null) _openPrayer(pending);
+      ScreenshotHook.open(navigatorKey.currentState);
       _topUpSchedule();
       _pushWatch();
     });

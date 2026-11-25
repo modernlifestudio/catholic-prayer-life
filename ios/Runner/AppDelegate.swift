@@ -387,17 +387,22 @@ final class AudioBridge: NSObject {
 
   private func play(_ asset: String) -> Bool {
     let key = registrar.lookupKey(forAsset: asset)
-    guard let path = Bundle.main.path(forResource: key, ofType: nil) else { return false }
+    guard let path = Bundle.main.path(forResource: key, ofType: nil) else {
+      NSLog("PrayerLifeAudio asset not found %@", key)
+      return false
+    }
     do {
       try AVAudioSession.sharedInstance().setCategory(.ambient, options: [.mixWithOthers])
       try AVAudioSession.sharedInstance().setActive(true)
       let p = try AVAudioPlayer(contentsOf: URL(fileURLWithPath: path))
       p.numberOfLoops = -1
       p.volume = 0.6
-      p.play()
+      let ok = p.play()
       player = p
-      return true
+      NSLog("PrayerLifeAudio play %@ (%@)", ok ? "started" : "failed", asset)
+      return ok
     } catch {
+      NSLog("PrayerLifeAudio play error %@", String(describing: error))
       return false
     }
   }

@@ -2,13 +2,24 @@ import SwiftUI
 
 struct ContentView: View {
   @EnvironmentObject var store: WatchStore
+  @State private var page = ContentView.startPage
+
+  /// Debug builds only: the simulator screenshot step picks a page with
+  /// SIMCTL_CHILD_PL_WATCH_PAGE (0 today, 1 intentions, 2 rosary, 3 candle).
+  static var startPage: Int {
+    #if DEBUG
+      return Int(ProcessInfo.processInfo.environment["PL_WATCH_PAGE"] ?? "") ?? 0
+    #else
+      return 0
+    #endif
+  }
 
   var body: some View {
-    TabView {
-      TodayView()
-      IntentionsView()
-      RosaryCounterView()
-      CandleTimerView()
+    TabView(selection: $page) {
+      TodayView().tag(0)
+      IntentionsView().tag(1)
+      RosaryCounterView().tag(2)
+      CandleTimerView().tag(3)
     }
     .tabViewStyle(.verticalPage)
   }
