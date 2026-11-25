@@ -1,0 +1,92 @@
+import 'dart:io';
+
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+import 'package:catholic_prayer/core/ui_copy.dart';
+import 'package:catholic_prayer/data/devotions.dart';
+import 'package:catholic_prayer/screens/devotions_screen.dart';
+
+void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
+
+  setUpAll(() {
+    Devotions.install(File('assets/data/devotions.json').readAsStringSync());
+  });
+
+  tearDown(() => UiCopy.debugSystemCode = null);
+
+  String textOf(Devotion d) => <String>[
+    for (final DevotionSection s in d.sections) ...<String>[s.heading, ...s.paragraphs],
+  ].join('\n');
+
+  group('public-domain devotions', () {
+    test('every devotion has a pre-1900 Wikisource source and text', () {
+      expect(Devotions.all.length, 9);
+      for (final Devotion d in Devotions.all) {
+        expect(d.url, startsWith('https://en.wikisource.org/'), reason: d.id);
+        expect(d.year, lessThanOrEqualTo(1899), reason: d.id);
+        expect(d.book, isNotEmpty);
+        expect(d.sections, isNotEmpty, reason: d.id);
+        expect(textOf(d).trim().length, greaterThan(1500), reason: d.id);
+      }
+      expect(Devotions.ofKind(DevotionKind.litany).length, 4);
+      expect(Devotions.ofKind(DevotionKind.stations).length, 1);
+      expect(Devotions.ofKind(DevotionKind.novena).length, 4);
+    });
+
+    test('no extraction debris: footnote marks, page links, drop caps', () {
+      for (final Devotion d in Devotions.all) {
+        final String t = textOf(d);
+        expect(t, isNot(contains('↑')), reason: d.id);
+        expect(t, isNot(contains('Page:')), reason: d.id);
+        expect(RegExp(r'\[\d+\]').hasMatch(t), isFalse, reason: d.id);
+        expect(t, isNot(contains('  ')), reason: d.id);
+        for (final DevotionSection s in d.sections) {
+          for (final String p in s.paragraphs) {
+            expect(RegExp(r'^(O )?[A-Z]{3,}[ ,]').hasMatch(p), isFalse,
+                reason: '${d.id}: $p');
+          }
+        }
+      }
+    });
+
+    test('Stations: an opening prayer and fourteen stations, no indulgence notes', () {
+      final Devotion s = Devotions.byId('pd-stations')!;
+      expect(s.sections.length, 15);
+      expect(s.sections.first.heading, 'Opening prayer');
+      expect(s.sections.last.heading, startsWith('Fourteenth station'));
+      expect(textOf(s).toLowerCase(), isNot(contains('indulgence')));
+    });
+
+    test('novenas have nine days', () {
+      for (final String id in <String>['pd-novena-holy-ghost', 'pd-novena-francis-xavier', 'pd-novena-immaculate']) {
+        final Devotion n = Devotions.byId(id)!;
+        final int days = n.sections
+            .where((DevotionSection s) => RegExp(r'\b(First|Second|Third|Fourth|Fifth|Sixth|Seventh|Eighth|Ninth) day', caseSensitive: false).hasMatch(s.heading))
+            .length;
+        expect(days, 9, reason: id);
+      }
+    });
+
+    test('Litany of Loreto is the 1889 text with later additions noted, not inserted', () {
+      final Devotion l = Devotions.byId('pd-litany-loreto')!;
+      final String t = textOf(l);
+      expect(t, contains('Queen of the most holy Rosary, pray for us.'));
+      expect(t, isNot(contains('Queen of Peace, pray for us.')));
+      expect(l.note, contains('Queen of Peace (1917)'));
+      expect(Devotions.byId('pd-litany-saints')!.excerpt, isTrue);
+    });
+
+    testWidgets('list shows sources and the English-only notice', (WidgetTester tester) async {
+      UiCopy.debugSystemCode = 'es';
+      await tester.pumpWidget(const MaterialApp(home: DevotionsScreen()));
+      expect(find.byKey(const Key('devotions-english-only')), findsOneWidget);
+      expect(find.textContaining('No procede del libro'), findsWidgets);
+      await tester.tap(find.byKey(const Key('devotion-pd-stations')));
+      await tester.pumpAndSettle();
+      expect(find.byKey(const Key('devotion-detail-pd-stations')), findsOneWidget);
+      expect(find.byKey(const Key('devotion-source')), findsOneWidget);
+    });
+  });
+}

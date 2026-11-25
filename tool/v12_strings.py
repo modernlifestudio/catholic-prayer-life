@@ -172,6 +172,15 @@ S = {
 'watchNext': ("Next bead","Siguiente cuenta","Grain suivant","Próxima conta","Grano successivo"),
 'watchRestart': ("Start again","Empezar de nuevo","Recommencer","Recomeçar","Ricomincia"),
 'watchDone': ("Amen. Rosary complete.","Amén. Rosario completo.","Amen. Chapelet terminé.","Amém. Terço concluído.","Amen. Rosario completato."),
+# Public-domain devotions (1.2.0). The texts themselves are English only.
+'devotionsTitle': ("Litanies, Stations and novenas","Letanías, vía crucis y novenas","Litanies, chemin de croix et neuvaines","Ladainhas, via-sacra e novenas","Litanie, via crucis e novene"),
+'devotionsCard': ("Traditional devotions from old Catholic prayer books","Devociones tradicionales de antiguos devocionarios católicos","Dévotions traditionnelles tirées d’anciens livres de prières catholiques","Devoções tradicionais de antigos livros de orações católicos","Devozioni tradizionali da antichi libri di preghiere cattolici"),
+'devotionsLitanies': ("Litanies","Letanías","Litanies","Ladainhas","Litanie"),
+'devotionsStations': ("Stations of the Cross","Vía crucis","Chemin de croix","Via-sacra","Via crucis"),
+'devotionsNovenas': ("Novenas","Novenas","Neuvaines","Novenas","Novene"),
+'devotionsSource': ("Not from the book · public-domain text from {0} ({1})","No procede del libro · texto de dominio público de {0} ({1})","Ne vient pas du livre · texte du domaine public tiré de {0} ({1})","Não vem do livro · texto de domínio público de {0} ({1})","Non è del libro · testo di pubblico dominio da {0} ({1})"),
+'devotionsEnglishOnly': ("These devotions are in English only, as printed in their source.","Estas devociones solo están en inglés, tal como aparecen en su fuente.","Ces dévotions sont uniquement en anglais, telles qu’imprimées dans leur source.","Estas devoções estão apenas em inglês, tal como impressas na sua fonte.","Queste devozioni sono solo in inglese, come stampate nella loro fonte."),
+'devotionsExcerpt': ("Excerpt: part of the source text is left out.","Extracto: se omite parte del texto de la fuente.","Extrait : une partie du texte source est omise.","Excerto: parte do texto da fonte foi omitida.","Estratto: parte del testo della fonte è omessa."),
 }
 LANGS=['en','es','fr','pt','it']
 def dart():

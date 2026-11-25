@@ -32,6 +32,8 @@ import '../data/rosary.dart';
 import '../widgets/complete_gate.dart';
 import 'church_calendar_screen.dart';
 import 'rosary_screen.dart';
+import 'devotions_screen.dart';
+import '../data/devotions.dart';
 import 'routine_screen.dart';
 
 class TodayScreen extends StatefulWidget {
@@ -243,6 +245,10 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
                         _routineCard(),
                         const SizedBox(height: AppSpacing.gap16),
                         _rosaryCard(),
+                        if (Devotions.all.isNotEmpty) ...<Widget>[
+                          const SizedBox(height: AppSpacing.gap12),
+                          _devotionsCard(),
+                        ],
                         const SizedBox(height: AppSpacing.gap16),
                         if (AdventChristmas.isInSeason(_now)) ...<Widget>[
                           EyebrowLabel(AppStrings.eyebrowSeason),
@@ -483,6 +489,22 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
           Text(S12.t('routineTitle'), style: AppTextStyles.heading),
           const SizedBox(height: AppSpacing.gap6),
           Text(S12.t('routineCard'), style: AppTextStyles.excerpt),
+        ],
+      ),
+    );
+  }
+
+  Widget _devotionsCard() {
+    return AppCard(
+      key: const Key('devotions-card'),
+      onTap: () => Navigator.of(context, rootNavigator: true)
+          .push(DevotionsScreen.route()),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: <Widget>[
+          Text(S12.t('devotionsTitle'), style: AppTextStyles.heading),
+          const SizedBox(height: AppSpacing.gap6),
+          Text(S12.t('devotionsCard'), style: AppTextStyles.excerpt),
         ],
       ),
     );
