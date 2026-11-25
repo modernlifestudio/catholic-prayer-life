@@ -64,6 +64,12 @@ C=[
 ('cpl-0702','He humbled himself, becoming obedient unto death, even to the death of the cross.','Lord, may I follow You in humble obedience this Holy Week.','Philippians 2:8','RSV/NAB wording'),
 ('cpl-0705','Hosanna to the son of David: Blessed is he that cometh in the name of the Lord.','Amen.','Matthew 21:9','RSV wording'),
 ('cpl-0729','But the souls of the just are in the hand of God, and the torment of death shall not touch them. In the sight of the unwise they seemed to die… but they are in peace.','Lord, grant this peace to all the faithful departed.','Wisdom 3:1–3','RSV/NAB wording'),
+('cpl-0426','Who hath predestinated us unto the adoption of children through Jesus\nChrist unto himself: according to the purpose of his will.','\nLord, You have made us Your children by adoption.\nBless every human adoption, that it may reflect the love by which You have adopted us in Christ. Amen.','Ephesians 1:5','RSV © NCC'),
+('cpl-0435','Behold the inheritance of the Lord are children: the reward, the fruit of the womb.','Lord, we thank You for this gift. Help us to receive it with gratitude and to raise this child according to Your will. Amen.','Psalm 126:3 (Hebrew numbering 127:3)','RSV © NCC'),
+('cpl-0438','Behold how good and how pleasant it is for brethren to dwell in unity.','\nLord, grant that our family may live in the unity and peace that come from You. Amen.','Psalm 132:1 (Hebrew numbering 133:1)','RSV © NCC'),
+('cpl-0440','The Lord is nigh unto them that are of a contrite heart: and he will save the humble of spirit.','Lord, draw near to all who are crushed by the pain of divorce. Console and strengthen them by Your presence. Amen.','Psalm 33:19 (Hebrew numbering 34:18)','RSV © NCC'),
+('cpl-0444','God… hath reconciled us to himself by Christ; and hath given to us the ministry of reconciliation.','Lord, make us instruments of Your reconciliation in our families and among those who are divided. Amen.','2 Corinthians 5:18','RSV © NCC'),
+('cpl-0445','A faithful friend is a strong defence: and he that hath found him, hath found a treasure. Nothing can be compared to a faithful friend…','Lord, bless my friendships. Grant that they may be true, loyal, and ordered to You. Amen.','Ecclesiasticus (Sirach) 6:14–15','RSV © NCC'),
 ]
 for i,scr,own,ref,rep in C:
     if own.startswith('\n'): text=scr+own

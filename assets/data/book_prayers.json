@@ -9822,7 +9822,7 @@
       "chapter": "Family and Relationships",
       "section": "Prayer for Adoption",
       "category": "Prayer for Adoption",
-      "text": "He destined us in love to be His sons through Jesus\nChrist, according to the purpose of His will.\nLord, You have made us Your children by adoption.\nBless every human adoption, that it may reflect the love by which You have adopted us in Christ. Amen.",
+      "text": "Who hath predestinated us unto the adoption of children through Jesus\nChrist unto himself: according to the purpose of his will.\nLord, You have made us Your children by adoption.\nBless every human adoption, that it may reflect the love by which You have adopted us in Christ. Amen.",
       "rubric": null,
       "about": "Drawn from Ephesians 1:5. The Church sees human adoption as an image of our divine adoption as sons and daughters of God, and this text is traditionally used in prayer for this intention.",
       "pdf_page_start": 292,
@@ -9834,8 +9834,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "19b486deeba4d8177877f2443578fc292abec76bbf567f7e6cc59d70e2f82c28",
-      "also_placed_as": []
+      "text_sha256": "b1644d8d3fdc5b01a562d2e535cf3e48bf52cae7eb2a7530016d7cb751139137",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer based on Ephesians 1:5",
+        "printed_sha256": "19b486deeba4d8177877f2443578fc292abec76bbf567f7e6cc59d70e2f82c28",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Ephesians 1:5, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0427",
@@ -10036,7 +10044,7 @@
       "chapter": "Family and Relationships",
       "section": "Prayer for New Parents",
       "category": "Prayer for New Parents",
-      "text": "Lo, sons are a heritage from the Lord, the fruit of the womb a reward. Lord, we thank You for this gift. Help us to receive it with gratitude and to raise this child according to Your will. Amen.",
+      "text": "Behold the inheritance of the Lord are children: the reward, the fruit of the womb. Lord, we thank You for this gift. Help us to receive it with gratitude and to raise this child according to Your will. Amen.",
       "rubric": null,
       "about": "Taken from Psalm 127:3. The Church traditionally uses this verse when giving thanks for the birth of a child and praying for the parents.",
       "pdf_page_start": 297,
@@ -10048,8 +10056,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "5ef148950bd80017b68bf209e3628068045f9d206c2e208f95bf73c5da5bddc4",
-      "also_placed_as": []
+      "text_sha256": "2a44ab43676b336f7bf8254888d7c7a36e5313c9a09b44a4a2c47885ad07e805",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer based on Psalm 127:3",
+        "printed_sha256": "5ef148950bd80017b68bf209e3628068045f9d206c2e208f95bf73c5da5bddc4",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Psalm 126:3 (Hebrew numbering 127:3), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0436",
@@ -10110,7 +10126,7 @@
       "chapter": "Family and Relationships",
       "section": "Prayer for Family Unity",
       "category": "Prayer for Family Unity",
-      "text": "Behold, how good and pleasant it is when brothers dwell in unity!\nLord, grant that our family may live in the unity and peace that come from You. Amen.",
+      "text": "Behold how good and how pleasant it is for brethren to dwell in unity.\nLord, grant that our family may live in the unity and peace that come from You. Amen.",
       "rubric": null,
       "about": "Taken from Psalm 133:1. This psalm is traditionally used when praying for harmony within families.",
       "pdf_page_start": 299,
@@ -10122,8 +10138,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "9ff25ec77d6d90a960336e2cd72aa1c825bb4bc98bc12270e5353e8053fcf05e",
-      "also_placed_as": []
+      "text_sha256": "1c5e84097afed41300fa5c2b56bea3cb6d94c9848c4ec1c71bbbfd956d3cda80",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer based on Psalm 133:1",
+        "printed_sha256": "9ff25ec77d6d90a960336e2cd72aa1c825bb4bc98bc12270e5353e8053fcf05e",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Psalm 132:1 (Hebrew numbering 133:1), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0439",
@@ -10154,7 +10178,7 @@
       "chapter": "Family and Relationships",
       "section": "Prayer After Divorce",
       "category": "Prayer After Divorce",
-      "text": "The Lord is near to the brokenhearted, and saves the crushed in spirit. Lord, draw near to all who are crushed by the pain of divorce. Console and strengthen them by Your presence. Amen.",
+      "text": "The Lord is nigh unto them that are of a contrite heart: and he will save the humble of spirit. Lord, draw near to all who are crushed by the pain of divorce. Console and strengthen them by Your presence. Amen.",
       "rubric": null,
       "about": "Taken from Psalm 34:18. The Church frequently uses this verse when praying for those who are suffering deep emotional wounds.",
       "pdf_page_start": 300,
@@ -10166,8 +10190,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "64e79f3701d755f0bc98c762ea573e427c1697fe810b4bf435d3b20434a2178b",
-      "also_placed_as": []
+      "text_sha256": "f92a0b42d43a50a052321a2af59a4c332264839d96301d3c0f103c8567cef50d",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer based on Psalm 34:18",
+        "printed_sha256": "64e79f3701d755f0bc98c762ea573e427c1697fe810b4bf435d3b20434a2178b",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Psalm 33:19 (Hebrew numbering 34:18), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0441",
@@ -10250,7 +10282,7 @@
       "chapter": "Family and Relationships",
       "section": "Prayer for Reconciliation",
       "category": "Prayer for Reconciliation",
-      "text": "God… through Christ reconciled us to Himself and gave us the ministry of reconciliation. Lord, make us instruments of Your reconciliation in our families and among those who are divided. Amen.",
+      "text": "God… hath reconciled us to himself by Christ; and hath given to us the ministry of reconciliation. Lord, make us instruments of Your reconciliation in our families and among those who are divided. Amen.",
       "rubric": null,
       "about": "Taken from St. Paul’s teaching in 2 Corinthians 5:18–19.\nThe Church has long used this text when praying for the healing of broken relationships.",
       "pdf_page_start": 302,
@@ -10262,8 +10294,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": true,
-      "text_sha256": "668bd0b675cc66d6c617447de321895e6643d2a589d0b9ff3c0204585d5d947e",
-      "also_placed_as": []
+      "text_sha256": "826b1102564bbca3168b8efa5788452664afc5a1d7c35bc7f83540b39ebff960",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer based on 2 Corinthians 5:18–19",
+        "printed_sha256": "668bd0b675cc66d6c617447de321895e6643d2a589d0b9ff3c0204585d5d947e",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "2 Corinthians 5:18, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0445",
@@ -10272,7 +10312,7 @@
       "chapter": "Family and Relationships",
       "section": "Prayer for Friendships",
       "category": "Prayer for Friendships",
-      "text": "A faithful friend is a sturdy shelter; he who finds one finds a treasure. A faithful friend is beyond price… Lord, bless my friendships. Grant that they may be true, loyal, and ordered to You. Amen.",
+      "text": "A faithful friend is a strong defence: and he that hath found him, hath found a treasure. Nothing can be compared to a faithful friend… Lord, bless my friendships. Grant that they may be true, loyal, and ordered to You. Amen.",
       "rubric": null,
       "about": "Drawn from Sirach 6:14–16, the classic Old Testament passage on true friendship. The Church has traditionally used this text when praying for good and holy friendships.",
       "pdf_page_start": 302,
@@ -10284,8 +10324,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": true,
-      "text_sha256": "490bd77650d45783098d22722096bb2a3c59daade2805465d20725f5e9bd4ec8",
-      "also_placed_as": []
+      "text_sha256": "ab068a31d67d5f1112cba70a96da1cbe795d1ed44af0d838459b49d785431855",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer based on Sirach 6:14–16",
+        "printed_sha256": "490bd77650d45783098d22722096bb2a3c59daade2805465d20725f5e9bd4ec8",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Ecclesiasticus (Sirach) 6:14–15, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0446",

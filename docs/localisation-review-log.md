@@ -125,7 +125,7 @@ Any prayer that failed stays in English and keeps the existing "shown in English
 Standard prayers use the traditional public-domain vernacular wording where one exists (Eternal Rest, We adore you O Christ, the Jesus, Mary and Joseph invocations).
 Never translated: the Nicene Creed (cpl-0015), every Act of Contrition, Latin items, and every text the copyright audit marks as ICEL, third-party or a modern Bible version (/workspace/aso/copyright-audit/do_not_translate.json, which includes cpl-0181).
 
-Passed: 1304 (prayer × language). Failed and kept in English: 36.
+Passed: 1488 (prayer × language). Failed and kept in English: 40.
 
 | Language | Prayer | Title shown | Source | Machine | Reviewed |
 |---|---|---|---|---|---|
@@ -335,7 +335,53 @@ Passed: 1304 (prayer × language). Failed and kept in English: 36.
 | Spanish (es) | cpl-0397 Prayer Based on Isaiah 26:3 | Oración basada en Isaías 26:3 | machine translation of the book's English (back-translation recall 0.83) | machine | no |
 | Spanish (es) | cpl-0398 Prayer for the Peace of Christ | Oración por la paz de Cristo | machine translation of the book's English (back-translation recall 0.94) | machine | no |
 | Spanish (es) | cpl-0399 Prayer for Peace Based on Psalm 4 | Oración por la paz basada en el Salmo 4 | machine translation of the book's English (back-translation recall 0.86) | machine | no |
+| Spanish (es) | cpl-0400 Married Couple’s Prayer to the Sacred Heart | Oración de los esposos al Sagrado Corazón | machine translation of the book's English (back-translation recall 0.91) | machine | no |
+| Spanish (es) | cpl-0401 Traditional Prayer for Spouses | Oración tradicional de los esposos | machine translation of the book's English (back-translation recall 0.8) | machine | no |
+| Spanish (es) | cpl-0402 Prayer based on Matthew 19:6 | Oración basada en Mateo 19:6 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0403 A Husband’s Prayer (traditional) | Oración del esposo (tradicional) | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| Spanish (es) | cpl-0404 Prayer based on Ephesians 5:25 | Oración basada en Efesios 5:25 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0405 Prayer to St. Joseph for One’s Husband | Oración a san José por el esposo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0406 A Wife’s Prayer (traditional) | Oración de la esposa (tradicional) | machine translation of the book's English (back-translation recall 0.87) | machine | no |
+| Spanish (es) | cpl-0407 Prayer based on Proverbs 31:10–12 | Oración basada en Proverbios 31:10–12 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0408 Prayer for One’s Wife | Oración por la esposa | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0409 Prayer of Parents for Their Children | Oración de los padres por sus hijos | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Spanish (es) | cpl-0410 Prayer to St. Joseph for Children | Oración a san José por los hijos | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Spanish (es) | cpl-0411 Prayer based on Mark 10:14 | Oración basada en Marcos 10:14 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0412 Prayer for One’s Parents | Oración por los padres | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Spanish (es) | cpl-0413 Prayer to St. Monica | Oración a santa Mónica | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| Spanish (es) | cpl-0414 Prayer based on Sirach 3:2–6 | Oración basada en Sirácida 3:2–6 | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| Spanish (es) | cpl-0415 Prayer to Sts. Joachim and Anne | Oración a san Joaquín y santa Ana | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0416 Prayer based on Psalm 92:14 | Oración basada en el Salmo 92:14 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0417 Traditional Prayer for Grandparents | Oración tradicional por los abuelos | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0418 Prayer of Grandparents for Grandchildren | Oración de los abuelos por sus nietos | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0420 Prayer based on Psalm 103:17 | Oración basada en el Salmo 103:17 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0421 Prayer based on Psalm 133 | Oración basada en el Salmo 133 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0422 Prayer to the Holy Family for Siblings | Oración a la Sagrada Familia por los hermanos | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0423 Prayer for One’s Brothers and Sisters | Oración por los hermanos | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0424 Prayer to the Holy Family for an Adoptive Family | Oración a la Sagrada Familia por una familia adoptiva | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0425 Prayer to St. Joseph for Adoption | Oración a san José por la adopción | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0426 Prayer based on Ephesians 1:5 | Oración basada en Efesios 1:5 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0427 Prayer to St. Gerard Majella for Expectant Mothers | Oración a san Gerardo Mayela por las futuras madres | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0428 Prayer to Our Lady | Oración a Nuestra Señora | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0429 Prayer based on Luke 1:42 | Oración basada en Lucas 1:42 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0430 Prayer for the Protection of the Unborn | Oración por la protección de los no nacidos | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0431 Prayer based on Psalm 139:13–16 | Oración basada en el Salmo 139:13–16 | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| Spanish (es) | cpl-0432 Prayer to St. Gerard for the Unborn | Oración a san Gerardo por los no nacidos | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0433 Prayer of New Parents | Oración de los nuevos padres | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0434 Prayer to the Holy Family | Oración a la Sagrada Familia | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| Spanish (es) | cpl-0435 Prayer based on Psalm 127:3 | Oración basada en el Salmo 127:3 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0436 Prayer to the Holy Family for Unity | Oración a la Sagrada Familia por la unidad | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0437 Prayer based on John 17:21 | Oración basada en Juan 17:21 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0438 Prayer based on Psalm 133:1 | Oración basada en el Salmo 133:1 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0439 Prayer for Those Affected by Divorce | Oración por los afectados por el divorcio | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0440 Prayer based on Psalm 34:18 | Oración basada en el Salmo 34:18 | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| Spanish (es) | cpl-0441 Prayer for Fidelity after Divorce | Oración por la fidelidad después del divorcio | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0442 Prayer based on Matthew 5:23–24 | Oración basada en Mateo 5:23–24 | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| Spanish (es) | cpl-0443 Prayer for the Grace of Forgiveness | Oración por la gracia del perdón | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0444 Prayer based on 2 Corinthians 5:18–19 | Oración basada en 2 Corintios 5:18–19 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0445 Prayer based on Sirach 6:14–16 | Oración basada en Sirácida 6:14–16 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0446 Prayer based on John 15:13–15 | Oración basada en Juan 15:13–15 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0447 3. Prayer for Friends | 3. Oración por los amigos | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0516 Prayer before Mass (traditional) | Oración antes de la Misa (tradicional) | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | Spanish (es) | cpl-0527 Act of Humility | Acto de humildad | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0543 Collect for a Deceased Bishop (Roman Missal) | Colecta por un obispo difunto (Misal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
@@ -661,7 +707,53 @@ Passed: 1304 (prayer × language). Failed and kept in English: 36.
 | French (fr) | cpl-0397 Prayer Based on Isaiah 26:3 | Prière inspirée d’Isaïe 26, 3 | machine translation of the book's English (back-translation recall 0.83) | machine | no |
 | French (fr) | cpl-0398 Prayer for the Peace of Christ | Prière pour la paix du Christ | machine translation of the book's English (back-translation recall 0.94) | machine | no |
 | French (fr) | cpl-0399 Prayer for Peace Based on Psalm 4 | Prière pour la paix d’après le Psaume 4 | machine translation of the book's English (back-translation recall 0.86) | machine | no |
+| French (fr) | cpl-0400 Married Couple’s Prayer to the Sacred Heart | Prière des époux au Sacré-Cœur | machine translation of the book's English (back-translation recall 0.91) | machine | no |
+| French (fr) | cpl-0401 Traditional Prayer for Spouses | Prière traditionnelle des époux | machine translation of the book's English (back-translation recall 0.8) | machine | no |
+| French (fr) | cpl-0402 Prayer based on Matthew 19:6 | Prière d’après Matthieu 19:6 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0403 A Husband’s Prayer (traditional) | Prière de l’époux (traditionnelle) | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| French (fr) | cpl-0404 Prayer based on Ephesians 5:25 | Prière d’après Éphésiens 5:25 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0405 Prayer to St. Joseph for One’s Husband | Prière à saint Joseph pour son mari | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0406 A Wife’s Prayer (traditional) | Prière de l’épouse (traditionnelle) | machine translation of the book's English (back-translation recall 0.87) | machine | no |
+| French (fr) | cpl-0407 Prayer based on Proverbs 31:10–12 | Prière d’après Proverbes 31:10–12 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0408 Prayer for One’s Wife | Prière pour son épouse | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0409 Prayer of Parents for Their Children | Prière des parents pour leurs enfants | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| French (fr) | cpl-0410 Prayer to St. Joseph for Children | Prière à saint Joseph pour les enfants | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| French (fr) | cpl-0411 Prayer based on Mark 10:14 | Prière d’après Marc 10:14 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0412 Prayer for One’s Parents | Prière pour ses parents | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| French (fr) | cpl-0413 Prayer to St. Monica | Prière à sainte Monique | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| French (fr) | cpl-0414 Prayer based on Sirach 3:2–6 | Prière d’après Siracide 3:2–6 | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| French (fr) | cpl-0415 Prayer to Sts. Joachim and Anne | Prière à saint Joachim et sainte Anne | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0416 Prayer based on Psalm 92:14 | Prière d’après le Psaume 92:14 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0417 Traditional Prayer for Grandparents | Prière traditionnelle pour les grands-parents | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0418 Prayer of Grandparents for Grandchildren | Prière des grands-parents pour leurs petits-enfants | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0420 Prayer based on Psalm 103:17 | Prière d’après le Psaume 103:17 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0421 Prayer based on Psalm 133 | Prière d’après le Psaume 133 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0422 Prayer to the Holy Family for Siblings | Prière à la Sainte Famille pour les frères et sœurs | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0423 Prayer for One’s Brothers and Sisters | Prière pour ses frères et sœurs | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0424 Prayer to the Holy Family for an Adoptive Family | Prière à la Sainte Famille pour une famille adoptive | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0425 Prayer to St. Joseph for Adoption | Prière à saint Joseph pour l’adoption | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0426 Prayer based on Ephesians 1:5 | Prière d’après Éphésiens 1:5 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0427 Prayer to St. Gerard Majella for Expectant Mothers | Prière à saint Gérard Majella pour les futures mères | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0428 Prayer to Our Lady | Prière à Notre-Dame | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0429 Prayer based on Luke 1:42 | Prière d’après Luc 1:42 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0430 Prayer for the Protection of the Unborn | Prière pour la protection des enfants à naître | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0431 Prayer based on Psalm 139:13–16 | Prière d’après le Psaume 139:13–16 | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| French (fr) | cpl-0432 Prayer to St. Gerard for the Unborn | Prière à saint Gérard pour les enfants à naître | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0433 Prayer of New Parents | Prière des jeunes parents | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0434 Prayer to the Holy Family | Prière à la Sainte Famille | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| French (fr) | cpl-0435 Prayer based on Psalm 127:3 | Prière d’après le Psaume 127:3 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0436 Prayer to the Holy Family for Unity | Prière à la Sainte Famille pour l’unité | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0437 Prayer based on John 17:21 | Prière d’après Jean 17:21 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0438 Prayer based on Psalm 133:1 | Prière d’après le Psaume 133:1 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0439 Prayer for Those Affected by Divorce | Prière pour les personnes touchées par le divorce | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0440 Prayer based on Psalm 34:18 | Prière d’après le Psaume 34:18 | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| French (fr) | cpl-0441 Prayer for Fidelity after Divorce | Prière pour la fidélité après le divorce | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0442 Prayer based on Matthew 5:23–24 | Prière d’après Matthieu 5:23–24 | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| French (fr) | cpl-0443 Prayer for the Grace of Forgiveness | Prière pour la grâce du pardon | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0444 Prayer based on 2 Corinthians 5:18–19 | Prière d’après 2 Corinthiens 5:18–19 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0445 Prayer based on Sirach 6:14–16 | Prière d’après Siracide 6:14–16 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0446 Prayer based on John 15:13–15 | Prière d’après Jean 15:13–15 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0447 3. Prayer for Friends | 3. Prière pour ses amis | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0516 Prayer before Mass (traditional) | Prière avant la messe (traditionnelle) | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | French (fr) | cpl-0527 Act of Humility | Acte d’humilité | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0543 Collect for a Deceased Bishop (Roman Missal) | Collecte pour un évêque défunt (Missel romain) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
@@ -987,7 +1079,53 @@ Passed: 1304 (prayer × language). Failed and kept in English: 36.
 | Portuguese (pt) | cpl-0397 Prayer Based on Isaiah 26:3 | Oração baseada em Isaías 26,3 | machine translation of the book's English (back-translation recall 0.83) | machine | no |
 | Portuguese (pt) | cpl-0398 Prayer for the Peace of Christ | Oração pela paz de Cristo | machine translation of the book's English (back-translation recall 0.94) | machine | no |
 | Portuguese (pt) | cpl-0399 Prayer for Peace Based on Psalm 4 | Oração pela paz baseada no Salmo 4 | machine translation of the book's English (back-translation recall 0.86) | machine | no |
+| Portuguese (pt) | cpl-0400 Married Couple’s Prayer to the Sacred Heart | Oração dos esposos ao Sagrado Coração | machine translation of the book's English (back-translation recall 0.91) | machine | no |
+| Portuguese (pt) | cpl-0401 Traditional Prayer for Spouses | Oração tradicional dos esposos | machine translation of the book's English (back-translation recall 0.8) | machine | no |
+| Portuguese (pt) | cpl-0402 Prayer based on Matthew 19:6 | Oração baseada em Mateus 19:6 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0403 A Husband’s Prayer (traditional) | Oração do esposo (tradicional) | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| Portuguese (pt) | cpl-0404 Prayer based on Ephesians 5:25 | Oração baseada em Efésios 5:25 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0405 Prayer to St. Joseph for One’s Husband | Oração a São José pelo marido | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0406 A Wife’s Prayer (traditional) | Oração da esposa (tradicional) | machine translation of the book's English (back-translation recall 0.87) | machine | no |
+| Portuguese (pt) | cpl-0407 Prayer based on Proverbs 31:10–12 | Oração baseada em Provérbios 31:10–12 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0408 Prayer for One’s Wife | Oração pela esposa | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0409 Prayer of Parents for Their Children | Oração dos pais pelos filhos | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Portuguese (pt) | cpl-0410 Prayer to St. Joseph for Children | Oração a São José pelos filhos | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Portuguese (pt) | cpl-0411 Prayer based on Mark 10:14 | Oração baseada em Marcos 10:14 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0412 Prayer for One’s Parents | Oração pelos pais | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Portuguese (pt) | cpl-0413 Prayer to St. Monica | Oração a Santa Mónica | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| Portuguese (pt) | cpl-0414 Prayer based on Sirach 3:2–6 | Oração baseada em Ben Sira 3:2–6 | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| Portuguese (pt) | cpl-0415 Prayer to Sts. Joachim and Anne | Oração a São Joaquim e Santa Ana | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0416 Prayer based on Psalm 92:14 | Oração baseada no Salmo 92:14 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0417 Traditional Prayer for Grandparents | Oração tradicional pelos avós | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0418 Prayer of Grandparents for Grandchildren | Oração dos avós pelos netos | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0420 Prayer based on Psalm 103:17 | Oração baseada no Salmo 103:17 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0421 Prayer based on Psalm 133 | Oração baseada no Salmo 133 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0422 Prayer to the Holy Family for Siblings | Oração à Sagrada Família pelos irmãos | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0423 Prayer for One’s Brothers and Sisters | Oração pelos irmãos | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0424 Prayer to the Holy Family for an Adoptive Family | Oração à Sagrada Família por uma família adotiva | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0425 Prayer to St. Joseph for Adoption | Oração a São José pela adoção | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0426 Prayer based on Ephesians 1:5 | Oração baseada em Efésios 1:5 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0427 Prayer to St. Gerard Majella for Expectant Mothers | Oração a São Geraldo Majela pelas futuras mães | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0428 Prayer to Our Lady | Oração a Nossa Senhora | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0429 Prayer based on Luke 1:42 | Oração baseada em Lucas 1:42 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0430 Prayer for the Protection of the Unborn | Oração pela proteção dos nascituros | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0431 Prayer based on Psalm 139:13–16 | Oração baseada no Salmo 139:13–16 | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| Portuguese (pt) | cpl-0432 Prayer to St. Gerard for the Unborn | Oração a São Geraldo pelos nascituros | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0433 Prayer of New Parents | Oração dos novos pais | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0434 Prayer to the Holy Family | Oração à Sagrada Família | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| Portuguese (pt) | cpl-0435 Prayer based on Psalm 127:3 | Oração baseada no Salmo 127:3 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0436 Prayer to the Holy Family for Unity | Oração à Sagrada Família pela unidade | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0437 Prayer based on John 17:21 | Oração baseada em João 17:21 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0438 Prayer based on Psalm 133:1 | Oração baseada no Salmo 133:1 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0439 Prayer for Those Affected by Divorce | Oração pelos afetados pelo divórcio | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0440 Prayer based on Psalm 34:18 | Oração baseada no Salmo 34:18 | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| Portuguese (pt) | cpl-0441 Prayer for Fidelity after Divorce | Oração pela fidelidade depois do divórcio | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0442 Prayer based on Matthew 5:23–24 | Oração baseada em Mateus 5:23–24 | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| Portuguese (pt) | cpl-0443 Prayer for the Grace of Forgiveness | Oração pela graça do perdão | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0444 Prayer based on 2 Corinthians 5:18–19 | Oração baseada em 2 Coríntios 5:18–19 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0445 Prayer based on Sirach 6:14–16 | Oração baseada em Ben Sira 6:14–16 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0446 Prayer based on John 15:13–15 | Oração baseada em João 15:13–15 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0447 3. Prayer for Friends | 3. Oração pelos amigos | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0516 Prayer before Mass (traditional) | Oração antes da Missa (tradicional) | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | Portuguese (pt) | cpl-0527 Act of Humility | Ato de humildade | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0543 Collect for a Deceased Bishop (Roman Missal) | Coleta por um bispo defunto (Missal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
@@ -1313,7 +1451,53 @@ Passed: 1304 (prayer × language). Failed and kept in English: 36.
 | Italian (it) | cpl-0397 Prayer Based on Isaiah 26:3 | Preghiera da Isaia 26,3 | machine translation of the book's English (back-translation recall 0.83) | machine | no |
 | Italian (it) | cpl-0398 Prayer for the Peace of Christ | Preghiera per la pace di Cristo | machine translation of the book's English (back-translation recall 0.88) | machine | no |
 | Italian (it) | cpl-0399 Prayer for Peace Based on Psalm 4 | Preghiera per la pace dal Salmo 4 | machine translation of the book's English (back-translation recall 0.86) | machine | no |
+| Italian (it) | cpl-0400 Married Couple’s Prayer to the Sacred Heart | Preghiera degli sposi al Sacro Cuore | machine translation of the book's English (back-translation recall 0.91) | machine | no |
+| Italian (it) | cpl-0401 Traditional Prayer for Spouses | Preghiera tradizionale degli sposi | machine translation of the book's English (back-translation recall 0.8) | machine | no |
+| Italian (it) | cpl-0402 Prayer based on Matthew 19:6 | Preghiera da Matteo 19:6 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0403 A Husband’s Prayer (traditional) | Preghiera dello sposo (tradizionale) | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| Italian (it) | cpl-0404 Prayer based on Ephesians 5:25 | Preghiera da Efesini 5:25 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0405 Prayer to St. Joseph for One’s Husband | Preghiera a san Giuseppe per il marito | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0406 A Wife’s Prayer (traditional) | Preghiera della sposa (tradizionale) | machine translation of the book's English (back-translation recall 0.87) | machine | no |
+| Italian (it) | cpl-0407 Prayer based on Proverbs 31:10–12 | Preghiera da Proverbi 31:10–12 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0408 Prayer for One’s Wife | Preghiera per la moglie | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0409 Prayer of Parents for Their Children | Preghiera dei genitori per i figli | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Italian (it) | cpl-0410 Prayer to St. Joseph for Children | Preghiera a san Giuseppe per i figli | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Italian (it) | cpl-0411 Prayer based on Mark 10:14 | Preghiera da Marco 10:14 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0412 Prayer for One’s Parents | Preghiera per i genitori | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Italian (it) | cpl-0413 Prayer to St. Monica | Preghiera a santa Monica | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| Italian (it) | cpl-0414 Prayer based on Sirach 3:2–6 | Preghiera dal Siracide 3:2–6 | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| Italian (it) | cpl-0415 Prayer to Sts. Joachim and Anne | Preghiera ai santi Gioacchino e Anna | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0416 Prayer based on Psalm 92:14 | Preghiera dal Salmo 92:14 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0417 Traditional Prayer for Grandparents | Preghiera tradizionale per i nonni | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0418 Prayer of Grandparents for Grandchildren | Preghiera dei nonni per i nipoti | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0420 Prayer based on Psalm 103:17 | Preghiera dal Salmo 103:17 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0421 Prayer based on Psalm 133 | Preghiera dal Salmo 133 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0422 Prayer to the Holy Family for Siblings | Preghiera alla Santa Famiglia per i fratelli | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0423 Prayer for One’s Brothers and Sisters | Preghiera per i fratelli e le sorelle | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0424 Prayer to the Holy Family for an Adoptive Family | Preghiera alla Santa Famiglia per una famiglia adottiva | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0425 Prayer to St. Joseph for Adoption | Preghiera a san Giuseppe per l’adozione | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0426 Prayer based on Ephesians 1:5 | Preghiera da Efesini 1:5 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0427 Prayer to St. Gerard Majella for Expectant Mothers | Preghiera a san Gerardo Maiella per le future mamme | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0428 Prayer to Our Lady | Preghiera alla Madonna | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0429 Prayer based on Luke 1:42 | Preghiera da Luca 1:42 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0430 Prayer for the Protection of the Unborn | Preghiera per la protezione dei nascituri | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0431 Prayer based on Psalm 139:13–16 | Preghiera dal Salmo 139:13–16 | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| Italian (it) | cpl-0432 Prayer to St. Gerard for the Unborn | Preghiera a san Gerardo per i nascituri | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0433 Prayer of New Parents | Preghiera dei neogenitori | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0434 Prayer to the Holy Family | Preghiera alla Santa Famiglia | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| Italian (it) | cpl-0435 Prayer based on Psalm 127:3 | Preghiera dal Salmo 127:3 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0436 Prayer to the Holy Family for Unity | Preghiera alla Santa Famiglia per l’unità | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0437 Prayer based on John 17:21 | Preghiera da Giovanni 17:21 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0438 Prayer based on Psalm 133:1 | Preghiera dal Salmo 133:1 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0439 Prayer for Those Affected by Divorce | Preghiera per chi è segnato dal divorzio | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0440 Prayer based on Psalm 34:18 | Preghiera dal Salmo 34:18 | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| Italian (it) | cpl-0441 Prayer for Fidelity after Divorce | Preghiera per la fedeltà dopo il divorzio | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0442 Prayer based on Matthew 5:23–24 | Preghiera da Matteo 5:23–24 | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| Italian (it) | cpl-0443 Prayer for the Grace of Forgiveness | Preghiera per la grazia del perdono | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0444 Prayer based on 2 Corinthians 5:18–19 | Preghiera da 2 Corinzi 5:18–19 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0445 Prayer based on Sirach 6:14–16 | Preghiera dal Siracide 6:14–16 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0446 Prayer based on John 15:13–15 | Preghiera da Giovanni 15:13–15 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0447 3. Prayer for Friends | 3. Preghiera per gli amici | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0516 Prayer before Mass (traditional) | Preghiera prima della Messa (tradizionale) | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | Italian (it) | cpl-0527 Act of Humility | Atto di umiltà | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0543 Collect for a Deceased Bishop (Roman Missal) | Colletta per un vescovo defunto (Messale Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
@@ -1442,6 +1626,7 @@ Failures (kept in English):
 | Spanish (es) | cpl-0301 Traditional Prayer to the Guardian Angel | back-translation recall 0.31 |
 | Spanish (es) | cpl-0335 Prayer of General Thanksgiving | sentences 3≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain copyright: Book of Common Prayer (1662) General Thanksgiving, Crown rights in the UK; kept in English |
 | Spanish (es) | cpl-0393 Words of St. Thérèse of Lisieux on Providence | sentences 1≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain source: quotation attributed to St Thérèse of Lisieux whose English follows a modern copyrighted translation and whose original could not be confirmed; kept in English |
+| Spanish (es) | cpl-0419 Prayer for Grandchildren | lines 3≠1; sentences 3≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading merged into the prayer); kept in English |
 | Spanish (es) | cpl-0580 Prayer to St. Christopher | sentences 5≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain source: modern rhyming verse with no traceable author or date, copyright status unconfirmed; kept in English |
 | Spanish (es) | cpl-0585 Counsel of St. Francis de Sales | lines 2≠1; sentences 2≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain attribution: text not traced to St Francis de Sales; kept in English so the attribution is not repeated |
 | Spanish (es) | cpl-0621 Prayer for Widows and Widowers | lines 2≠1; sentences 7≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (fragment of a footnote merged into the prayer); kept in English |
@@ -1451,6 +1636,7 @@ Failures (kept in English):
 | French (fr) | cpl-0301 Traditional Prayer to the Guardian Angel | back-translation recall 0.23 |
 | French (fr) | cpl-0335 Prayer of General Thanksgiving | sentences 3≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain copyright: Book of Common Prayer (1662) General Thanksgiving, Crown rights in the UK; kept in English |
 | French (fr) | cpl-0393 Words of St. Thérèse of Lisieux on Providence | sentences 1≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain source: quotation attributed to St Thérèse of Lisieux whose English follows a modern copyrighted translation and whose original could not be confirmed; kept in English |
+| French (fr) | cpl-0419 Prayer for Grandchildren | lines 3≠1; sentences 3≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading merged into the prayer); kept in English |
 | French (fr) | cpl-0580 Prayer to St. Christopher | sentences 5≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain source: modern rhyming verse with no traceable author or date, copyright status unconfirmed; kept in English |
 | French (fr) | cpl-0585 Counsel of St. Francis de Sales | lines 2≠1; sentences 2≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain attribution: text not traced to St Francis de Sales; kept in English so the attribution is not repeated |
 | French (fr) | cpl-0621 Prayer for Widows and Widowers | lines 2≠1; sentences 7≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (fragment of a footnote merged into the prayer); kept in English |
@@ -1460,6 +1646,7 @@ Failures (kept in English):
 | Portuguese (pt) | cpl-0301 Traditional Prayer to the Guardian Angel | back-translation recall 0.23 |
 | Portuguese (pt) | cpl-0335 Prayer of General Thanksgiving | sentences 3≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain copyright: Book of Common Prayer (1662) General Thanksgiving, Crown rights in the UK; kept in English |
 | Portuguese (pt) | cpl-0393 Words of St. Thérèse of Lisieux on Providence | sentences 1≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain source: quotation attributed to St Thérèse of Lisieux whose English follows a modern copyrighted translation and whose original could not be confirmed; kept in English |
+| Portuguese (pt) | cpl-0419 Prayer for Grandchildren | lines 3≠1; sentences 3≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading merged into the prayer); kept in English |
 | Portuguese (pt) | cpl-0580 Prayer to St. Christopher | sentences 5≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain source: modern rhyming verse with no traceable author or date, copyright status unconfirmed; kept in English |
 | Portuguese (pt) | cpl-0585 Counsel of St. Francis de Sales | lines 2≠1; sentences 2≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain attribution: text not traced to St Francis de Sales; kept in English so the attribution is not repeated |
 | Portuguese (pt) | cpl-0621 Prayer for Widows and Widowers | lines 2≠1; sentences 7≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (fragment of a footnote merged into the prayer); kept in English |
@@ -1469,6 +1656,7 @@ Failures (kept in English):
 | Italian (it) | cpl-0301 Traditional Prayer to the Guardian Angel | back-translation recall 0.31 |
 | Italian (it) | cpl-0335 Prayer of General Thanksgiving | sentences 3≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain copyright: Book of Common Prayer (1662) General Thanksgiving, Crown rights in the UK; kept in English |
 | Italian (it) | cpl-0393 Words of St. Thérèse of Lisieux on Providence | sentences 1≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain source: quotation attributed to St Thérèse of Lisieux whose English follows a modern copyrighted translation and whose original could not be confirmed; kept in English |
+| Italian (it) | cpl-0419 Prayer for Grandchildren | lines 3≠1; sentences 3≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading merged into the prayer); kept in English |
 | Italian (it) | cpl-0580 Prayer to St. Christopher | sentences 5≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain source: modern rhyming verse with no traceable author or date, copyright status unconfirmed; kept in English |
 | Italian (it) | cpl-0585 Counsel of St. Francis de Sales | lines 2≠1; sentences 2≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain attribution: text not traced to St Francis de Sales; kept in English so the attribution is not repeated |
 | Italian (it) | cpl-0621 Prayer for Widows and Widowers | lines 2≠1; sentences 7≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (fragment of a footnote merged into the prayer); kept in English |

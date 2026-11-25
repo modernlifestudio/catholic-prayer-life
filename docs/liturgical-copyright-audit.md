@@ -193,10 +193,16 @@ On release/1.2 (not built or released) the app now shows the texts below instead
 | cpl-0420 | RSV © NCC (found while translating the remaining chapters) | public domain | Psalm 102:17 (Hebrew numbering 103:17), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
 | cpl-0421 | RSV © NCC (found while translating the remaining chapters) | public domain | Psalm 132:1 (Hebrew numbering 133:1), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
 | cpl-0424 | ICEL, Book of Blessings © 1987 (Blessing of Parents and an Adopted Child) | our translation | Roman Missal (1962), Feast of the Holy Family, collect “Domine Iesu Christe, qui Mariae et Ioseph subditus” |
+| cpl-0426 | RSV © NCC (found while translating the remaining chapters) | public domain | Ephesians 1:5, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
 | cpl-0429 | RSV © NCC (found while translating the remaining chapters) | public domain | Luke 1:42, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
 | cpl-0431 | RSV © NCC (found while translating the remaining chapters) | public domain | Psalm 138:13–14, 16 (Hebrew numbering 139:13–14, 16), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0435 | RSV © NCC (found while translating the remaining chapters) | public domain | Psalm 126:3 (Hebrew numbering 127:3), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
 | cpl-0437 | RSV © NCC (found while translating the remaining chapters) | public domain | John 17:21, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0438 | RSV © NCC (found while translating the remaining chapters) | public domain | Psalm 132:1 (Hebrew numbering 133:1), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0440 | RSV © NCC (found while translating the remaining chapters) | public domain | Psalm 33:19 (Hebrew numbering 34:18), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
 | cpl-0442 | RSV © NCC (found while translating the remaining chapters) | public domain | Matthew 5:23–24, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0444 | RSV © NCC (found while translating the remaining chapters) | public domain | 2 Corinthians 5:18, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0445 | RSV © NCC (found while translating the remaining chapters) | public domain | Ecclesiasticus (Sirach) 6:14–15, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
 | cpl-0446 | RSV © NCC (found while translating the remaining chapters) | public domain | John 15:13–14, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
 | cpl-0450 | RSV © NCC (found while translating the remaining chapters) | public domain | Psalm 89:17 (Hebrew numbering 90:17), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
 | cpl-0452 | RSV © NCC (found while translating the remaining chapters) | public domain | Matthew 6:33, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |

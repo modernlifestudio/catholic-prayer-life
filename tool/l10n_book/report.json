@@ -10476,6 +10476,1718 @@
 "back": "Lord, give me the grace of temperance. Help me to use the good things of your creation with gratitude and self-control. Amen."
 },
 {
+"id": "cpl-0400",
+"lang": "es",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Oración de los esposos al Sagrado Corazón",
+"back": "O most Sacred Heart of Jesus, King and centre of all hearts, dwell in our hearts and be our King; grant us by your grace to love each other truly and chastely, even as you have loved your spotless Bride, the Church, and given yourself up for her. Bestow upon us that mutual love and Christian forbearance which are so pleasing in your sight, and a mutual patience in bearing each other’s defects… Amen."
+},
+{
+"id": "cpl-0400",
+"lang": "fr",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Prière des époux au Sacré-Cœur",
+"back": "O most Sacred Heart of Jesus, King and centre of all hearts, dwell in our hearts and be our King; grant us by your grace to love each other truly and chastely, even as you have loved your spotless Bride, the Church, and given yourself up for her. Bestow upon us that mutual love and Christian forbearance which are so pleasing in your sight, and a mutual patience in bearing each other’s defects… Amen."
+},
+{
+"id": "cpl-0400",
+"lang": "pt",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Oração dos esposos ao Sagrado Coração",
+"back": "O most Sacred Heart of Jesus, King and centre of all hearts, dwell in our hearts and be our King; grant us by your grace to love each other truly and chastely, even as you have loved your spotless Bride, the Church, and given yourself up for her. Bestow upon us that mutual love and Christian forbearance which are so pleasing in your sight, and a mutual patience in bearing each other’s defects… Amen."
+},
+{
+"id": "cpl-0400",
+"lang": "it",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Preghiera degli sposi al Sacro Cuore",
+"back": "O most Sacred Heart of Jesus, King and centre of all hearts, dwell in our hearts and be our King; grant us by your grace to love each other truly and chastely, even as you have loved your spotless Bride, the Church, and given yourself up for her. Bestow upon us that mutual love and Christian forbearance which are so pleasing in your sight, and a mutual patience in bearing each other’s defects… Amen."
+},
+{
+"id": "cpl-0401",
+"lang": "es",
+"ok": true,
+"recall": 0.8,
+"problems": [],
+"title": "Oración tradicional de los esposos",
+"back": "O God, who ordained the holy state of matrimony, grant us the grace to fulfil all its obligations and to perform them as befits Christians. May we live together in peace and holiness, united in love to you and to each other in you, all the days of our life. Amen."
+},
+{
+"id": "cpl-0401",
+"lang": "fr",
+"ok": true,
+"recall": 0.8,
+"problems": [],
+"title": "Prière traditionnelle des époux",
+"back": "O God, who ordained the holy state of matrimony, grant us the grace to fulfil all its obligations and to perform them as befits Christians. May we live together in peace and holiness, united in love to you and to each other in you, all the days of our life. Amen."
+},
+{
+"id": "cpl-0401",
+"lang": "pt",
+"ok": true,
+"recall": 0.8,
+"problems": [],
+"title": "Oração tradicional dos esposos",
+"back": "O God, who ordained the holy state of matrimony, grant us the grace to fulfil all its obligations and to perform them as befits Christians. May we live together in peace and holiness, united in love to you and to each other in you, all the days of our life. Amen."
+},
+{
+"id": "cpl-0401",
+"lang": "it",
+"ok": true,
+"recall": 0.8,
+"problems": [],
+"title": "Preghiera tradizionale degli sposi",
+"back": "O God, who ordained the holy state of matrimony, grant us the grace to fulfil all its obligations and to perform them as befits Christians. May we live together in peace and holiness, united in love to you and to each other in you, all the days of our life. Amen."
+},
+{
+"id": "cpl-0402",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en Mateo 19:6",
+"back": "What therefore God has joined together, let no man put asunder. Lord, preserve in perfect unity the bond you have established between husband and wife, and keep this marriage faithful until death. Amen."
+},
+{
+"id": "cpl-0402",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière d’après Matthieu 19:6",
+"back": "What therefore God has joined together, let no man put asunder. Lord, preserve in perfect unity the bond you have established between husband and wife, and keep this marriage faithful until death. Amen."
+},
+{
+"id": "cpl-0402",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada em Mateus 19:6",
+"back": "What therefore God has joined together, let no man put asunder. Lord, preserve in perfect unity the bond you have established between husband and wife, and keep this marriage faithful until death. Amen."
+},
+{
+"id": "cpl-0402",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera da Matteo 19:6",
+"back": "What therefore God has joined together, let no man put asunder. Lord, preserve in perfect unity the bond you have established between husband and wife, and keep this marriage faithful until death. Amen."
+},
+{
+"id": "cpl-0403",
+"lang": "es",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Oración del esposo (tradicional)",
+"back": "O gracious Father, Maker and Preserver of heaven and earth, who in the beginning instituted matrimony, foreshadowing the mystical union of the Church with our Saviour Christ: enable me, I pray you, by your grace to live in holiness and purity with the wife you have given me. Put to death in me all selfishness and inconsiderateness, that I may love her as Christ loved his Church, and cherish and comfort her as my own body. Amen."
+},
+{
+"id": "cpl-0403",
+"lang": "fr",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Prière de l’époux (traditionnelle)",
+"back": "O gracious Father, Maker and Preserver of heaven and earth, who in the beginning instituted matrimony, foreshadowing the mystical union of the Church with our Saviour Christ: enable me, I pray you, by your grace to live in holiness and purity with the wife you have given me. Put to death in me all selfishness and inconsiderateness, that I may love her as Christ loved his Church, and cherish and comfort her as my own body. Amen."
+},
+{
+"id": "cpl-0403",
+"lang": "pt",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Oração do esposo (tradicional)",
+"back": "O gracious Father, Maker and Preserver of heaven and earth, who in the beginning instituted matrimony, foreshadowing the mystical union of the Church with our Saviour Christ: enable me, I pray you, by your grace to live in holiness and purity with the wife you have given me. Put to death in me all selfishness and inconsiderateness, that I may love her as Christ loved his Church, and cherish and comfort her as my own body. Amen."
+},
+{
+"id": "cpl-0403",
+"lang": "it",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Preghiera dello sposo (tradizionale)",
+"back": "O gracious Father, Maker and Preserver of heaven and earth, who in the beginning instituted matrimony, foreshadowing the mystical union of the Church with our Saviour Christ: enable me, I pray you, by your grace to live in holiness and purity with the wife you have given me. Put to death in me all selfishness and inconsiderateness, that I may love her as Christ loved his Church, and cherish and comfort her as my own body. Amen."
+},
+{
+"id": "cpl-0404",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en Efesios 5:25",
+"back": "Husbands, love your wives, as Christ also loved the Church, and delivered himself up for it. Lord, grant my husband the grace to love with this same self-sacrificing love. Amen."
+},
+{
+"id": "cpl-0404",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière d’après Éphésiens 5:25",
+"back": "Husbands, love your wives, as Christ also loved the Church, and delivered himself up for it. Lord, grant my husband the grace to love with this same self-sacrificing love. Amen."
+},
+{
+"id": "cpl-0404",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada em Efésios 5:25",
+"back": "Husbands, love your wives, as Christ also loved the Church, and delivered himself up for it. Lord, grant my husband the grace to love with this same self-sacrificing love. Amen."
+},
+{
+"id": "cpl-0404",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera da Efesini 5:25",
+"back": "Husbands, love your wives, as Christ also loved the Church, and delivered himself up for it. Lord, grant my husband the grace to love with this same self-sacrificing love. Amen."
+},
+{
+"id": "cpl-0405",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración a san José por el esposo",
+"back": "St Joseph, head of the Holy Family and model of husbands, intercede for my husband. Obtain for him the virtues of purity, strength and fidelity, that he may fulfil his vocation as husband and father according to the heart of God. Amen."
+},
+{
+"id": "cpl-0405",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière à saint Joseph pour son mari",
+"back": "St Joseph, head of the Holy Family and model of husbands, intercede for my husband. Obtain for him the virtues of purity, strength and fidelity, that he may fulfil his vocation as husband and father according to the heart of God. Amen."
+},
+{
+"id": "cpl-0405",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração a São José pelo marido",
+"back": "St Joseph, head of the Holy Family and model of husbands, intercede for my husband. Obtain for him the virtues of purity, strength and fidelity, that he may fulfil his vocation as husband and father according to the heart of God. Amen."
+},
+{
+"id": "cpl-0405",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera a san Giuseppe per il marito",
+"back": "St Joseph, head of the Holy Family and model of husbands, intercede for my husband. Obtain for him the virtues of purity, strength and fidelity, that he may fulfil his vocation as husband and father according to the heart of God. Amen."
+},
+{
+"id": "cpl-0406",
+"lang": "es",
+"ok": true,
+"recall": 0.87,
+"problems": [],
+"title": "Oración de la esposa (tradicional)",
+"back": "O merciful Lord God, who in the beginning took Eve out of the side of Adam and gave her to him as a helpmate: give me grace to live worthy of the honourable estate of matrimony to which you have called me, that I may love my husband with a pure and chaste love, acknowledging him as my head, and truly reverencing and obeying him in all good things. Amen."
+},
+{
+"id": "cpl-0406",
+"lang": "fr",
+"ok": true,
+"recall": 0.87,
+"problems": [],
+"title": "Prière de l’épouse (traditionnelle)",
+"back": "O merciful Lord God, who in the beginning took Eve out of the side of Adam and gave her to him as a helpmate: give me grace to live worthy of the honourable estate of matrimony to which you have called me, that I may love my husband with a pure and chaste love, acknowledging him as my head, and truly reverencing and obeying him in all good things. Amen."
+},
+{
+"id": "cpl-0406",
+"lang": "pt",
+"ok": true,
+"recall": 0.87,
+"problems": [],
+"title": "Oração da esposa (tradicional)",
+"back": "O merciful Lord God, who in the beginning took Eve out of the side of Adam and gave her to him as a helpmate: give me grace to live worthy of the honourable estate of matrimony to which you have called me, that I may love my husband with a pure and chaste love, acknowledging him as my head, and truly reverencing and obeying him in all good things. Amen."
+},
+{
+"id": "cpl-0406",
+"lang": "it",
+"ok": true,
+"recall": 0.87,
+"problems": [],
+"title": "Preghiera della sposa (tradizionale)",
+"back": "O merciful Lord God, who in the beginning took Eve out of the side of Adam and gave her to him as a helpmate: give me grace to live worthy of the honourable estate of matrimony to which you have called me, that I may love my husband with a pure and chaste love, acknowledging him as my head, and truly reverencing and obeying him in all good things. Amen."
+},
+{
+"id": "cpl-0407",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en Proverbios 31:10–12",
+"back": "Who shall find a valiant woman? Far and from the uttermost coasts is the price of her. The heart of her husband trusts in her… She will render him good, and not evil, all the days of her life. Lord, grant my wife the grace to be such a woman in your sight. Amen."
+},
+{
+"id": "cpl-0407",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière d’après Proverbes 31:10–12",
+"back": "Who shall find a valiant woman? Far and from the uttermost coasts is the price of her. The heart of her husband trusts in her… She will render him good, and not evil, all the days of her life. Lord, grant my wife the grace to be such a woman in your sight. Amen."
+},
+{
+"id": "cpl-0407",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada em Provérbios 31:10–12",
+"back": "Who shall find a valiant woman? Far and from the uttermost coasts is the price of her. The heart of her husband trusts in her… She will render him good, and not evil, all the days of her life. Lord, grant my wife the grace to be such a woman in your sight. Amen."
+},
+{
+"id": "cpl-0407",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera da Proverbi 31:10–12",
+"back": "Who shall find a valiant woman? Far and from the uttermost coasts is the price of her. The heart of her husband trusts in her… She will render him good, and not evil, all the days of her life. Lord, grant my wife the grace to be such a woman in your sight. Amen."
+},
+{
+"id": "cpl-0408",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por la esposa",
+"back": "Lord, bless the wife you have given me. Grant her holiness, patience and joy in her vocation. May she grow daily in the love of God and of her family, and may our marriage give you glory. Amen."
+},
+{
+"id": "cpl-0408",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour son épouse",
+"back": "Lord, bless the wife you have given me. Grant her holiness, patience and joy in her vocation. May she grow daily in the love of God and of her family, and may our marriage give you glory. Amen."
+},
+{
+"id": "cpl-0408",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pela esposa",
+"back": "Lord, bless the wife you have given me. Grant her holiness, patience and joy in her vocation. May she grow daily in the love of God and of her family, and may our marriage give you glory. Amen."
+},
+{
+"id": "cpl-0408",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per la moglie",
+"back": "Lord, bless the wife you have given me. Grant her holiness, patience and joy in her vocation. May she grow daily in the love of God and of her family, and may our marriage give you glory. Amen."
+},
+{
+"id": "cpl-0409",
+"lang": "es",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oración de los padres por sus hijos",
+"back": "O Lord, almighty Father, we give you thanks for having given us children. They are our joy… Help us to love them sincerely. Give us wisdom to guide them, patience to teach them, vigilance to accustom them to the good through our example. Support our love so that we may receive them back when they have strayed and make them good. Amen."
+},
+{
+"id": "cpl-0409",
+"lang": "fr",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Prière des parents pour leurs enfants",
+"back": "O Lord, almighty Father, we give you thanks for having given us children. They are our joy… Help us to love them sincerely. Give us wisdom to guide them, patience to teach them, vigilance to accustom them to the good through our example. Support our love so that we may receive them back when they have strayed and make them good. Amen."
+},
+{
+"id": "cpl-0409",
+"lang": "pt",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oração dos pais pelos filhos",
+"back": "O Lord, almighty Father, we give you thanks for having given us children. They are our joy… Help us to love them sincerely. Give us wisdom to guide them, patience to teach them, vigilance to accustom them to the good through our example. Support our love so that we may receive them back when they have strayed and make them good. Amen."
+},
+{
+"id": "cpl-0409",
+"lang": "it",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Preghiera dei genitori per i figli",
+"back": "O Lord, almighty Father, we give you thanks for having given us children. They are our joy… Help us to love them sincerely. Give us wisdom to guide them, patience to teach them, vigilance to accustom them to the good through our example. Support our love so that we may receive them back when they have strayed and make them good. Amen."
+},
+{
+"id": "cpl-0410",
+"lang": "es",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oración a san José por los hijos",
+"back": "St Joseph, faithful guardian of the Redeemer, I entrust my children to your fatherly care. Protect them from all evil, guide them on the path of holiness, and help them to grow in wisdom, age and grace before God and men. Amen."
+},
+{
+"id": "cpl-0410",
+"lang": "fr",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Prière à saint Joseph pour les enfants",
+"back": "St Joseph, faithful guardian of the Redeemer, I entrust my children to your fatherly care. Protect them from all evil, guide them on the path of holiness, and help them to grow in wisdom, age and grace before God and men. Amen."
+},
+{
+"id": "cpl-0410",
+"lang": "pt",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oração a São José pelos filhos",
+"back": "St Joseph, faithful guardian of the Redeemer, I entrust my children to your fatherly care. Protect them from all evil, guide them on the path of holiness, and help them to grow in wisdom, age and grace before God and men. Amen."
+},
+{
+"id": "cpl-0410",
+"lang": "it",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Preghiera a san Giuseppe per i figli",
+"back": "St Joseph, faithful guardian of the Redeemer, I entrust my children to your fatherly care. Protect them from all evil, guide them on the path of holiness, and help them to grow in wisdom, age and grace before God and men. Amen."
+},
+{
+"id": "cpl-0411",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en Marcos 10:14",
+"back": "Suffer the little children to come unto me, and forbid them not; for of such is the kingdom of God. Lord Jesus, bless my children and keep them close to your Heart. Amen."
+},
+{
+"id": "cpl-0411",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière d’après Marc 10:14",
+"back": "Suffer the little children to come unto me, and forbid them not; for of such is the kingdom of God. Lord Jesus, bless my children and keep them close to your Heart. Amen."
+},
+{
+"id": "cpl-0411",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada em Marcos 10:14",
+"back": "Suffer the little children to come unto me, and forbid them not; for of such is the kingdom of God. Lord Jesus, bless my children and keep them close to your Heart. Amen."
+},
+{
+"id": "cpl-0411",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera da Marco 10:14",
+"back": "Suffer the little children to come unto me, and forbid them not; for of such is the kingdom of God. Lord Jesus, bless my children and keep them close to your Heart. Amen."
+},
+{
+"id": "cpl-0412",
+"lang": "es",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oración por los padres",
+"back": "Lord, bless my father and my mother. Reward them for all they have done for me. Grant them health, peace and the grace of a happy death. Help me to honour them in word and deed as your Commandment requires. Amen."
+},
+{
+"id": "cpl-0412",
+"lang": "fr",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Prière pour ses parents",
+"back": "Lord, bless my father and my mother. Reward them for all they have done for me. Grant them health, peace and the grace of a happy death. Help me to honour them in word and deed as your Commandment requires. Amen."
+},
+{
+"id": "cpl-0412",
+"lang": "pt",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oração pelos pais",
+"back": "Lord, bless my father and my mother. Reward them for all they have done for me. Grant them health, peace and the grace of a happy death. Help me to honour them in word and deed as your Commandment requires. Amen."
+},
+{
+"id": "cpl-0412",
+"lang": "it",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Preghiera per i genitori",
+"back": "Lord, bless my father and my mother. Reward them for all they have done for me. Grant them health, peace and the grace of a happy death. Help me to honour them in word and deed as your Commandment requires. Amen."
+},
+{
+"id": "cpl-0413",
+"lang": "es",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Oración a santa Mónica",
+"back": "St Monica, you prayed without ceasing for your husband and your son. Intercede for my parents. Obtain for them the graces they need in body and soul, and for me the faithfulness to pray for them as you prayed. Amen."
+},
+{
+"id": "cpl-0413",
+"lang": "fr",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Prière à sainte Monique",
+"back": "St Monica, you prayed without ceasing for your husband and your son. Intercede for my parents. Obtain for them the graces they need in body and soul, and for me the faithfulness to pray for them as you prayed. Amen."
+},
+{
+"id": "cpl-0413",
+"lang": "pt",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Oração a Santa Mónica",
+"back": "St Monica, you prayed without ceasing for your husband and your son. Intercede for my parents. Obtain for them the graces they need in body and soul, and for me the faithfulness to pray for them as you prayed. Amen."
+},
+{
+"id": "cpl-0413",
+"lang": "it",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Preghiera a santa Monica",
+"back": "St Monica, you prayed without ceasing for your husband and your son. Intercede for my parents. Obtain for them the graces they need in body and soul, and for me the faithfulness to pray for them as you prayed. Amen."
+},
+{
+"id": "cpl-0414",
+"lang": "es",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Oración basada en Sirácida 3:2–6",
+"back": "He that loves God shall obtain pardon for his sins by prayer… And he that honours his mother is as one that lays up a treasure. Lord, grant me the grace to honour my parents, and bless them abundantly for my sake. Amen."
+},
+{
+"id": "cpl-0414",
+"lang": "fr",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Prière d’après Siracide 3:2–6",
+"back": "He that loves God shall obtain pardon for his sins by prayer… And he that honours his mother is as one that lays up a treasure. Lord, grant me the grace to honour my parents, and bless them abundantly for my sake. Amen."
+},
+{
+"id": "cpl-0414",
+"lang": "pt",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Oração baseada em Ben Sira 3:2–6",
+"back": "He that loves God shall obtain pardon for his sins by prayer… And he that honours his mother is as one that lays up a treasure. Lord, grant me the grace to honour my parents, and bless them abundantly for my sake. Amen."
+},
+{
+"id": "cpl-0414",
+"lang": "it",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Preghiera dal Siracide 3:2–6",
+"back": "He that loves God shall obtain pardon for his sins by prayer… And he that honours his mother is as one that lays up a treasure. Lord, grant me the grace to honour my parents, and bless them abundantly for my sake. Amen."
+},
+{
+"id": "cpl-0415",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración a san Joaquín y santa Ana",
+"back": "Sts Joachim and Anne, parents of the Blessed Virgin Mary and grandparents of Jesus, intercede for my grandparents. Obtain for them health, peace and holiness in their old age, and the grace of a happy death. Amen."
+},
+{
+"id": "cpl-0415",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière à saint Joachim et sainte Anne",
+"back": "Sts Joachim and Anne, parents of the Blessed Virgin Mary and grandparents of Jesus, intercede for my grandparents. Obtain for them health, peace and holiness in their old age, and the grace of a happy death. Amen."
+},
+{
+"id": "cpl-0415",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração a São Joaquim e Santa Ana",
+"back": "Sts Joachim and Anne, parents of the Blessed Virgin Mary and grandparents of Jesus, intercede for my grandparents. Obtain for them health, peace and holiness in their old age, and the grace of a happy death. Amen."
+},
+{
+"id": "cpl-0415",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera ai santi Gioacchino e Anna",
+"back": "Sts Joachim and Anne, parents of the Blessed Virgin Mary and grandparents of Jesus, intercede for my grandparents. Obtain for them health, peace and holiness in their old age, and the grace of a happy death. Amen."
+},
+{
+"id": "cpl-0416",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en el Salmo 92:14",
+"back": "They shall still increase in a fruitful old age: and shall be well treated. Lord, bless my grandparents; may their later years be fruitful in prayer, example and love. Amen."
+},
+{
+"id": "cpl-0416",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière d’après le Psaume 92:14",
+"back": "They shall still increase in a fruitful old age: and shall be well treated. Lord, bless my grandparents; may their later years be fruitful in prayer, example and love. Amen."
+},
+{
+"id": "cpl-0416",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada no Salmo 92:14",
+"back": "They shall still increase in a fruitful old age: and shall be well treated. Lord, bless my grandparents; may their later years be fruitful in prayer, example and love. Amen."
+},
+{
+"id": "cpl-0416",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera dal Salmo 92:14",
+"back": "They shall still increase in a fruitful old age: and shall be well treated. Lord, bless my grandparents; may their later years be fruitful in prayer, example and love. Amen."
+},
+{
+"id": "cpl-0417",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración tradicional por los abuelos",
+"back": "Lord God, you have given us grandparents as a blessing across the generations. Reward them for the love they have shown, grant them peace in their later years, and bring them safely to eternal life. Amen."
+},
+{
+"id": "cpl-0417",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière traditionnelle pour les grands-parents",
+"back": "Lord God, you have given us grandparents as a blessing across the generations. Reward them for the love they have shown, grant them peace in their later years, and bring them safely to eternal life. Amen."
+},
+{
+"id": "cpl-0417",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração tradicional pelos avós",
+"back": "Lord God, you have given us grandparents as a blessing across the generations. Reward them for the love they have shown, grant them peace in their later years, and bring them safely to eternal life. Amen."
+},
+{
+"id": "cpl-0417",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera tradizionale per i nonni",
+"back": "Lord God, you have given us grandparents as a blessing across the generations. Reward them for the love they have shown, grant them peace in their later years, and bring them safely to eternal life. Amen."
+},
+{
+"id": "cpl-0418",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de los abuelos por sus nietos",
+"back": "Lord, I thank you for the gift of my grandchildren. Watch over them, protect them from all evil, and grant that they may grow in faith, hope and charity. Keep them always under the mantle of Mary and the care of St Joseph. Amen."
+},
+{
+"id": "cpl-0418",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière des grands-parents pour leurs petits-enfants",
+"back": "Lord, I thank you for the gift of my grandchildren. Watch over them, protect them from all evil, and grant that they may grow in faith, hope and charity. Keep them always under the mantle of Mary and the care of St Joseph. Amen."
+},
+{
+"id": "cpl-0418",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração dos avós pelos netos",
+"back": "Lord, I thank you for the gift of my grandchildren. Watch over them, protect them from all evil, and grant that they may grow in faith, hope and charity. Keep them always under the mantle of Mary and the care of St Joseph. Amen."
+},
+{
+"id": "cpl-0418",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera dei nonni per i nipoti",
+"back": "Lord, I thank you for the gift of my grandchildren. Watch over them, protect them from all evil, and grant that they may grow in faith, hope and charity. Keep them always under the mantle of Mary and the care of St Joseph. Amen."
+},
+{
+"id": "cpl-0419",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 3≠1",
+"sentences 3≠0",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (a heading merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0419",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 3≠1",
+"sentences 3≠0",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (a heading merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0419",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 3≠1",
+"sentences 3≠0",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (a heading merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0419",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 3≠1",
+"sentences 3≠0",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (a heading merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0420",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en el Salmo 103:17",
+"back": "But the mercy of the Lord is from eternity and unto eternity upon them that fear him: and his justice unto children’s children. Lord, extend your mercy to my grandchildren. Amen."
+},
+{
+"id": "cpl-0420",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière d’après le Psaume 103:17",
+"back": "But the mercy of the Lord is from eternity and unto eternity upon them that fear him: and his justice unto children’s children. Lord, extend your mercy to my grandchildren. Amen."
+},
+{
+"id": "cpl-0420",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada no Salmo 103:17",
+"back": "But the mercy of the Lord is from eternity and unto eternity upon them that fear him: and his justice unto children’s children. Lord, extend your mercy to my grandchildren. Amen."
+},
+{
+"id": "cpl-0420",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera dal Salmo 103:17",
+"back": "But the mercy of the Lord is from eternity and unto eternity upon them that fear him: and his justice unto children’s children. Lord, extend your mercy to my grandchildren. Amen."
+},
+{
+"id": "cpl-0421",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en el Salmo 133",
+"back": "Behold how good and how pleasant it is for brethren to dwell in unity. Lord, grant that my brothers and sisters and I may live in the peace and charity that come from you. Amen."
+},
+{
+"id": "cpl-0421",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière d’après le Psaume 133",
+"back": "Behold how good and how pleasant it is for brethren to dwell in unity. Lord, grant that my brothers and sisters and I may live in the peace and charity that come from you. Amen."
+},
+{
+"id": "cpl-0421",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada no Salmo 133",
+"back": "Behold how good and how pleasant it is for brethren to dwell in unity. Lord, grant that my brothers and sisters and I may live in the peace and charity that come from you. Amen."
+},
+{
+"id": "cpl-0421",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera dal Salmo 133",
+"back": "Behold how good and how pleasant it is for brethren to dwell in unity. Lord, grant that my brothers and sisters and I may live in the peace and charity that come from you. Amen."
+},
+{
+"id": "cpl-0422",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración a la Sagrada Familia por los hermanos",
+"back": "Jesus, Mary and Joseph, Holy Family of Nazareth, bless my brothers and sisters. Help us to love one another as you loved one another, and keep us united in faith and charity. Amen."
+},
+{
+"id": "cpl-0422",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière à la Sainte Famille pour les frères et sœurs",
+"back": "Jesus, Mary and Joseph, Holy Family of Nazareth, bless my brothers and sisters. Help us to love one another as you loved one another, and keep us united in faith and charity. Amen."
+},
+{
+"id": "cpl-0422",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração à Sagrada Família pelos irmãos",
+"back": "Jesus, Mary and Joseph, Holy Family of Nazareth, bless my brothers and sisters. Help us to love one another as you loved one another, and keep us united in faith and charity. Amen."
+},
+{
+"id": "cpl-0422",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera alla Santa Famiglia per i fratelli",
+"back": "Jesus, Mary and Joseph, Holy Family of Nazareth, bless my brothers and sisters. Help us to love one another as you loved one another, and keep us united in faith and charity. Amen."
+},
+{
+"id": "cpl-0423",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por los hermanos",
+"back": "Lord, bless my brothers and sisters. Grant them the graces they need in body and soul. Heal any divisions that exist between us, and deepen the bond of charity that unites us as children of the same parents and of the same heavenly Father. Amen."
+},
+{
+"id": "cpl-0423",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour ses frères et sœurs",
+"back": "Lord, bless my brothers and sisters. Grant them the graces they need in body and soul. Heal any divisions that exist between us, and deepen the bond of charity that unites us as children of the same parents and of the same heavenly Father. Amen."
+},
+{
+"id": "cpl-0423",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pelos irmãos",
+"back": "Lord, bless my brothers and sisters. Grant them the graces they need in body and soul. Heal any divisions that exist between us, and deepen the bond of charity that unites us as children of the same parents and of the same heavenly Father. Amen."
+},
+{
+"id": "cpl-0423",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per i fratelli e le sorelle",
+"back": "Lord, bless my brothers and sisters. Grant them the graces they need in body and soul. Heal any divisions that exist between us, and deepen the bond of charity that unites us as children of the same parents and of the same heavenly Father. Amen."
+},
+{
+"id": "cpl-0425",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración a san José por la adopción",
+"back": "St Joseph, foster father of Jesus and guardian of the Holy Family, you received the Son of God into your home with faith and love. Intercede for all who seek to adopt a child and for all children awaiting a permanent home. Obtain for them the grace of trust and the blessing of a stable, loving family. Amen."
+},
+{
+"id": "cpl-0425",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière à saint Joseph pour l’adoption",
+"back": "St Joseph, foster father of Jesus and guardian of the Holy Family, you received the Son of God into your home with faith and love. Intercede for all who seek to adopt a child and for all children awaiting a permanent home. Obtain for them the grace of trust and the blessing of a stable, loving family. Amen."
+},
+{
+"id": "cpl-0425",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração a São José pela adoção",
+"back": "St Joseph, foster father of Jesus and guardian of the Holy Family, you received the Son of God into your home with faith and love. Intercede for all who seek to adopt a child and for all children awaiting a permanent home. Obtain for them the grace of trust and the blessing of a stable, loving family. Amen."
+},
+{
+"id": "cpl-0425",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera a san Giuseppe per l’adozione",
+"back": "St Joseph, foster father of Jesus and guardian of the Holy Family, you received the Son of God into your home with faith and love. Intercede for all who seek to adopt a child and for all children awaiting a permanent home. Obtain for them the grace of trust and the blessing of a stable, loving family. Amen."
+},
+{
+"id": "cpl-0426",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en Efesios 1:5",
+"back": "Who has predestined us to the adoption of children through Jesus Christ unto himself: according to the purpose of his will. Lord, you have made us your children by adoption. Bless every human adoption, that it may reflect the love by which you have adopted us in Christ. Amen."
+},
+{
+"id": "cpl-0426",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière d’après Éphésiens 1:5",
+"back": "Who has predestined us to the adoption of children through Jesus Christ unto himself: according to the purpose of his will. Lord, you have made us your children by adoption. Bless every human adoption, that it may reflect the love by which you have adopted us in Christ. Amen."
+},
+{
+"id": "cpl-0426",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada em Efésios 1:5",
+"back": "Who has predestined us to the adoption of children through Jesus Christ unto himself: according to the purpose of his will. Lord, you have made us your children by adoption. Bless every human adoption, that it may reflect the love by which you have adopted us in Christ. Amen."
+},
+{
+"id": "cpl-0426",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera da Efesini 1:5",
+"back": "Who has predestined us to the adoption of children through Jesus Christ unto himself: according to the purpose of his will. Lord, you have made us your children by adoption. Bless every human adoption, that it may reflect the love by which you have adopted us in Christ. Amen."
+},
+{
+"id": "cpl-0427",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración a san Gerardo Mayela por las futuras madres",
+"back": "O great St Gerard, beloved servant of Jesus Christ and devoted child of the Mother of God, protector of expectant mothers, preserve me from danger and from excessive pains, and shield the child I now carry, that it may see the light of day and receive the purifying waters of Baptism. Amen."
+},
+{
+"id": "cpl-0427",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière à saint Gérard Majella pour les futures mères",
+"back": "O great St Gerard, beloved servant of Jesus Christ and devoted child of the Mother of God, protector of expectant mothers, preserve me from danger and from excessive pains, and shield the child I now carry, that it may see the light of day and receive the purifying waters of Baptism. Amen."
+},
+{
+"id": "cpl-0427",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração a São Geraldo Majela pelas futuras mães",
+"back": "O great St Gerard, beloved servant of Jesus Christ and devoted child of the Mother of God, protector of expectant mothers, preserve me from danger and from excessive pains, and shield the child I now carry, that it may see the light of day and receive the purifying waters of Baptism. Amen."
+},
+{
+"id": "cpl-0427",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera a san Gerardo Maiella per le future mamme",
+"back": "O great St Gerard, beloved servant of Jesus Christ and devoted child of the Mother of God, protector of expectant mothers, preserve me from danger and from excessive pains, and shield the child I now carry, that it may see the light of day and receive the purifying waters of Baptism. Amen."
+},
+{
+"id": "cpl-0428",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración a Nuestra Señora",
+"back": "O Mary, Mother of Jesus and my Mother, you carried the Son of God beneath your heart. Protect me and the child I carry. Grant us both health and strength, and bring this child safely to the light of day. Amen."
+},
+{
+"id": "cpl-0428",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière à Notre-Dame",
+"back": "O Mary, Mother of Jesus and my Mother, you carried the Son of God beneath your heart. Protect me and the child I carry. Grant us both health and strength, and bring this child safely to the light of day. Amen."
+},
+{
+"id": "cpl-0428",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração a Nossa Senhora",
+"back": "O Mary, Mother of Jesus and my Mother, you carried the Son of God beneath your heart. Protect me and the child I carry. Grant us both health and strength, and bring this child safely to the light of day. Amen."
+},
+{
+"id": "cpl-0428",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera alla Madonna",
+"back": "O Mary, Mother of Jesus and my Mother, you carried the Son of God beneath your heart. Protect me and the child I carry. Grant us both health and strength, and bring this child safely to the light of day. Amen."
+},
+{
+"id": "cpl-0429",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en Lucas 1:42",
+"back": "Blessed are you among women, and blessed is the fruit of your womb. Lord, bless the fruit of this womb and keep both mother and child under your care. Amen."
+},
+{
+"id": "cpl-0429",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière d’après Luc 1:42",
+"back": "Blessed are you among women, and blessed is the fruit of your womb. Lord, bless the fruit of this womb and keep both mother and child under your care. Amen."
+},
+{
+"id": "cpl-0429",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada em Lucas 1:42",
+"back": "Blessed are you among women, and blessed is the fruit of your womb. Lord, bless the fruit of this womb and keep both mother and child under your care. Amen."
+},
+{
+"id": "cpl-0429",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera da Luca 1:42",
+"back": "Blessed are you among women, and blessed is the fruit of your womb. Lord, bless the fruit of this womb and keep both mother and child under your care. Amen."
+},
+{
+"id": "cpl-0430",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por la protección de los no nacidos",
+"back": "Heavenly Father, protect those helpless little ones to whom you have given the gift of life. Defend them from all harm and grant that every unborn child may come safely to the day of birth. Amen."
+},
+{
+"id": "cpl-0430",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour la protection des enfants à naître",
+"back": "Heavenly Father, protect those helpless little ones to whom you have given the gift of life. Defend them from all harm and grant that every unborn child may come safely to the day of birth. Amen."
+},
+{
+"id": "cpl-0430",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pela proteção dos nascituros",
+"back": "Heavenly Father, protect those helpless little ones to whom you have given the gift of life. Defend them from all harm and grant that every unborn child may come safely to the day of birth. Amen."
+},
+{
+"id": "cpl-0430",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per la protezione dei nascituri",
+"back": "Heavenly Father, protect those helpless little ones to whom you have given the gift of life. Defend them from all harm and grant that every unborn child may come safely to the day of birth. Amen."
+},
+{
+"id": "cpl-0431",
+"lang": "es",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Oración basada en el Salmo 139:13–16",
+"back": "For you have possessed my reins: you have protected me from my mother’s womb. I will praise you, for you are fearfully magnified: wonderful are your works… Your eyes saw my imperfect being. Lord, watch over this unborn child whom you are forming by your hand. Amen."
+},
+{
+"id": "cpl-0431",
+"lang": "fr",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Prière d’après le Psaume 139:13–16",
+"back": "For you have possessed my reins: you have protected me from my mother’s womb. I will praise you, for you are fearfully magnified: wonderful are your works… Your eyes saw my imperfect being. Lord, watch over this unborn child whom you are forming by your hand. Amen."
+},
+{
+"id": "cpl-0431",
+"lang": "pt",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Oração baseada no Salmo 139:13–16",
+"back": "For you have possessed my reins: you have protected me from my mother’s womb. I will praise you, for you are fearfully magnified: wonderful are your works… Your eyes saw my imperfect being. Lord, watch over this unborn child whom you are forming by your hand. Amen."
+},
+{
+"id": "cpl-0431",
+"lang": "it",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Preghiera dal Salmo 139:13–16",
+"back": "For you have possessed my reins: you have protected me from my mother’s womb. I will praise you, for you are fearfully magnified: wonderful are your works… Your eyes saw my imperfect being. Lord, watch over this unborn child whom you are forming by your hand. Amen."
+},
+{
+"id": "cpl-0432",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración a san Gerardo por los no nacidos",
+"back": "St Gerard, patron of unborn children, intercede for every child still hidden in the womb. Protect them from all danger and grant that they may safely reach the day of their birth and the waters of Baptism. Amen."
+},
+{
+"id": "cpl-0432",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière à saint Gérard pour les enfants à naître",
+"back": "St Gerard, patron of unborn children, intercede for every child still hidden in the womb. Protect them from all danger and grant that they may safely reach the day of their birth and the waters of Baptism. Amen."
+},
+{
+"id": "cpl-0432",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração a São Geraldo pelos nascituros",
+"back": "St Gerard, patron of unborn children, intercede for every child still hidden in the womb. Protect them from all danger and grant that they may safely reach the day of their birth and the waters of Baptism. Amen."
+},
+{
+"id": "cpl-0432",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera a san Gerardo per i nascituri",
+"back": "St Gerard, patron of unborn children, intercede for every child still hidden in the womb. Protect them from all danger and grant that they may safely reach the day of their birth and the waters of Baptism. Amen."
+},
+{
+"id": "cpl-0433",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de los nuevos padres",
+"back": "Lord God, you have entrusted to us the gift of new life. Give us wisdom to guide this child, patience to teach, and love that mirrors your own. Help us to be the first teachers of the faith and to raise this child for your glory. Amen."
+},
+{
+"id": "cpl-0433",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière des jeunes parents",
+"back": "Lord God, you have entrusted to us the gift of new life. Give us wisdom to guide this child, patience to teach, and love that mirrors your own. Help us to be the first teachers of the faith and to raise this child for your glory. Amen."
+},
+{
+"id": "cpl-0433",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração dos novos pais",
+"back": "Lord God, you have entrusted to us the gift of new life. Give us wisdom to guide this child, patience to teach, and love that mirrors your own. Help us to be the first teachers of the faith and to raise this child for your glory. Amen."
+},
+{
+"id": "cpl-0433",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera dei neogenitori",
+"back": "Lord God, you have entrusted to us the gift of new life. Give us wisdom to guide this child, patience to teach, and love that mirrors your own. Help us to be the first teachers of the faith and to raise this child for your glory. Amen."
+},
+{
+"id": "cpl-0434",
+"lang": "es",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Oración a la Sagrada Familia",
+"back": "Jesus, Mary and Joseph, bless us as new parents. Teach us to care for this child with the same love and faithfulness with which you lived in the home of Nazareth. Amen."
+},
+{
+"id": "cpl-0434",
+"lang": "fr",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Prière à la Sainte Famille",
+"back": "Jesus, Mary and Joseph, bless us as new parents. Teach us to care for this child with the same love and faithfulness with which you lived in the home of Nazareth. Amen."
+},
+{
+"id": "cpl-0434",
+"lang": "pt",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Oração à Sagrada Família",
+"back": "Jesus, Mary and Joseph, bless us as new parents. Teach us to care for this child with the same love and faithfulness with which you lived in the home of Nazareth. Amen."
+},
+{
+"id": "cpl-0434",
+"lang": "it",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Preghiera alla Santa Famiglia",
+"back": "Jesus, Mary and Joseph, bless us as new parents. Teach us to care for this child with the same love and faithfulness with which you lived in the home of Nazareth. Amen."
+},
+{
+"id": "cpl-0435",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en el Salmo 127:3",
+"back": "Behold, the inheritance of the Lord are children: the reward, the fruit of the womb. Lord, we thank you for this gift. Help us to receive it with gratitude and to raise this child according to your will. Amen."
+},
+{
+"id": "cpl-0435",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière d’après le Psaume 127:3",
+"back": "Behold, the inheritance of the Lord are children: the reward, the fruit of the womb. Lord, we thank you for this gift. Help us to receive it with gratitude and to raise this child according to your will. Amen."
+},
+{
+"id": "cpl-0435",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada no Salmo 127:3",
+"back": "Behold, the inheritance of the Lord are children: the reward, the fruit of the womb. Lord, we thank you for this gift. Help us to receive it with gratitude and to raise this child according to your will. Amen."
+},
+{
+"id": "cpl-0435",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera dal Salmo 127:3",
+"back": "Behold, the inheritance of the Lord are children: the reward, the fruit of the womb. Lord, we thank you for this gift. Help us to receive it with gratitude and to raise this child according to your will. Amen."
+},
+{
+"id": "cpl-0436",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración a la Sagrada Familia por la unidad",
+"back": "Holy Family of Nazareth, Jesus, Mary and Joseph, keep our family in peace and unity. Help us to love one another as you loved one another, to forgive as you forgave, and to remain faithful in all things. Amen."
+},
+{
+"id": "cpl-0436",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière à la Sainte Famille pour l’unité",
+"back": "Holy Family of Nazareth, Jesus, Mary and Joseph, keep our family in peace and unity. Help us to love one another as you loved one another, to forgive as you forgave, and to remain faithful in all things. Amen."
+},
+{
+"id": "cpl-0436",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração à Sagrada Família pela unidade",
+"back": "Holy Family of Nazareth, Jesus, Mary and Joseph, keep our family in peace and unity. Help us to love one another as you loved one another, to forgive as you forgave, and to remain faithful in all things. Amen."
+},
+{
+"id": "cpl-0436",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera alla Santa Famiglia per l’unità",
+"back": "Holy Family of Nazareth, Jesus, Mary and Joseph, keep our family in peace and unity. Help us to love one another as you loved one another, to forgive as you forgave, and to remain faithful in all things. Amen."
+},
+{
+"id": "cpl-0437",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en Juan 17:21",
+"back": "That they all may be one, as you, Father, in me, and I in you. Lord Jesus, grant unity to our family according to the unity that exists in the Holy Trinity. Amen."
+},
+{
+"id": "cpl-0437",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière d’après Jean 17:21",
+"back": "That they all may be one, as you, Father, in me, and I in you. Lord Jesus, grant unity to our family according to the unity that exists in the Holy Trinity. Amen."
+},
+{
+"id": "cpl-0437",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada em João 17:21",
+"back": "That they all may be one, as you, Father, in me, and I in you. Lord Jesus, grant unity to our family according to the unity that exists in the Holy Trinity. Amen."
+},
+{
+"id": "cpl-0437",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera da Giovanni 17:21",
+"back": "That they all may be one, as you, Father, in me, and I in you. Lord Jesus, grant unity to our family according to the unity that exists in the Holy Trinity. Amen."
+},
+{
+"id": "cpl-0438",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en el Salmo 133:1",
+"back": "Behold how good and how pleasant it is for brethren to dwell in unity. Lord, grant that our family may live in the unity and peace that come from you. Amen."
+},
+{
+"id": "cpl-0438",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière d’après le Psaume 133:1",
+"back": "Behold how good and how pleasant it is for brethren to dwell in unity. Lord, grant that our family may live in the unity and peace that come from you. Amen."
+},
+{
+"id": "cpl-0438",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada no Salmo 133:1",
+"back": "Behold how good and how pleasant it is for brethren to dwell in unity. Lord, grant that our family may live in the unity and peace that come from you. Amen."
+},
+{
+"id": "cpl-0438",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera dal Salmo 133:1",
+"back": "Behold how good and how pleasant it is for brethren to dwell in unity. Lord, grant that our family may live in the unity and peace that come from you. Amen."
+},
+{
+"id": "cpl-0439",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por los afectados por el divorcio",
+"back": "Lord Jesus Christ, you know the suffering of the broken-hearted. Look with mercy upon all who have experienced the wound of divorce. Heal their pain, preserve them from bitterness and despair, and keep them close to your Sacred Heart. Amen."
+},
+{
+"id": "cpl-0439",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour les personnes touchées par le divorce",
+"back": "Lord Jesus Christ, you know the suffering of the broken-hearted. Look with mercy upon all who have experienced the wound of divorce. Heal their pain, preserve them from bitterness and despair, and keep them close to your Sacred Heart. Amen."
+},
+{
+"id": "cpl-0439",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pelos afetados pelo divórcio",
+"back": "Lord Jesus Christ, you know the suffering of the broken-hearted. Look with mercy upon all who have experienced the wound of divorce. Heal their pain, preserve them from bitterness and despair, and keep them close to your Sacred Heart. Amen."
+},
+{
+"id": "cpl-0439",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per chi è segnato dal divorzio",
+"back": "Lord Jesus Christ, you know the suffering of the broken-hearted. Look with mercy upon all who have experienced the wound of divorce. Heal their pain, preserve them from bitterness and despair, and keep them close to your Sacred Heart. Amen."
+},
+{
+"id": "cpl-0440",
+"lang": "es",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Oración basada en el Salmo 34:18",
+"back": "The Lord is near to those who are of a contrite heart: and he will save the humble of spirit. Lord, draw near to all who are crushed by the pain of divorce. Console and strengthen them by your presence. Amen."
+},
+{
+"id": "cpl-0440",
+"lang": "fr",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Prière d’après le Psaume 34:18",
+"back": "The Lord is near to those who are of a contrite heart: and he will save the humble of spirit. Lord, draw near to all who are crushed by the pain of divorce. Console and strengthen them by your presence. Amen."
+},
+{
+"id": "cpl-0440",
+"lang": "pt",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Oração baseada no Salmo 34:18",
+"back": "The Lord is near to those who are of a contrite heart: and he will save the humble of spirit. Lord, draw near to all who are crushed by the pain of divorce. Console and strengthen them by your presence. Amen."
+},
+{
+"id": "cpl-0440",
+"lang": "it",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Preghiera dal Salmo 34:18",
+"back": "The Lord is near to those who are of a contrite heart: and he will save the humble of spirit. Lord, draw near to all who are crushed by the pain of divorce. Console and strengthen them by your presence. Amen."
+},
+{
+"id": "cpl-0441",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por la fidelidad después del divorcio",
+"back": "Lord, you remain faithful even when we are unfaithful. Grant to all who have suffered divorce the grace to remain faithful to you, to live chastely according to their state, and to find their peace in your will. Amen."
+},
+{
+"id": "cpl-0441",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour la fidélité après le divorce",
+"back": "Lord, you remain faithful even when we are unfaithful. Grant to all who have suffered divorce the grace to remain faithful to you, to live chastely according to their state, and to find their peace in your will. Amen."
+},
+{
+"id": "cpl-0441",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pela fidelidade depois do divórcio",
+"back": "Lord, you remain faithful even when we are unfaithful. Grant to all who have suffered divorce the grace to remain faithful to you, to live chastely according to their state, and to find their peace in your will. Amen."
+},
+{
+"id": "cpl-0441",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per la fedeltà dopo il divorzio",
+"back": "Lord, you remain faithful even when we are unfaithful. Grant to all who have suffered divorce the grace to remain faithful to you, to live chastely according to their state, and to find their peace in your will. Amen."
+},
+{
+"id": "cpl-0442",
+"lang": "es",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Oración basada en Mateo 5:23–24",
+"back": "If therefore you offer your gift at the altar, and there you remember that your brother has anything against you; leave there your offering before the altar, and go first to be reconciled to your brother. Lord, give us the humility and courage to seek reconciliation with those from whom we are estranged. Amen."
+},
+{
+"id": "cpl-0442",
+"lang": "fr",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Prière d’après Matthieu 5:23–24",
+"back": "If therefore you offer your gift at the altar, and there you remember that your brother has anything against you; leave there your offering before the altar, and go first to be reconciled to your brother. Lord, give us the humility and courage to seek reconciliation with those from whom we are estranged. Amen."
+},
+{
+"id": "cpl-0442",
+"lang": "pt",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Oração baseada em Mateus 5:23–24",
+"back": "If therefore you offer your gift at the altar, and there you remember that your brother has anything against you; leave there your offering before the altar, and go first to be reconciled to your brother. Lord, give us the humility and courage to seek reconciliation with those from whom we are estranged. Amen."
+},
+{
+"id": "cpl-0442",
+"lang": "it",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Preghiera da Matteo 5:23–24",
+"back": "If therefore you offer your gift at the altar, and there you remember that your brother has anything against you; leave there your offering before the altar, and go first to be reconciled to your brother. Lord, give us the humility and courage to seek reconciliation with those from whom we are estranged. Amen."
+},
+{
+"id": "cpl-0443",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por la gracia del perdón",
+"back": "Forgive us our trespasses, as we forgive those who trespass against us. Lord, grant us the grace both to ask forgiveness and to grant it from the heart, so that your peace may be established among us. Amen."
+},
+{
+"id": "cpl-0443",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour la grâce du pardon",
+"back": "Forgive us our trespasses, as we forgive those who trespass against us. Lord, grant us the grace both to ask forgiveness and to grant it from the heart, so that your peace may be established among us. Amen."
+},
+{
+"id": "cpl-0443",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pela graça do perdão",
+"back": "Forgive us our trespasses, as we forgive those who trespass against us. Lord, grant us the grace both to ask forgiveness and to grant it from the heart, so that your peace may be established among us. Amen."
+},
+{
+"id": "cpl-0443",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per la grazia del perdono",
+"back": "Forgive us our trespasses, as we forgive those who trespass against us. Lord, grant us the grace both to ask forgiveness and to grant it from the heart, so that your peace may be established among us. Amen."
+},
+{
+"id": "cpl-0444",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en 2 Corintios 5:18–19",
+"back": "God… has reconciled us to himself by Christ; and has given to us the ministry of reconciliation. Lord, make us instruments of your reconciliation in our families and among those who are divided. Amen."
+},
+{
+"id": "cpl-0444",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière d’après 2 Corinthiens 5:18–19",
+"back": "God… has reconciled us to himself by Christ; and has given to us the ministry of reconciliation. Lord, make us instruments of your reconciliation in our families and among those who are divided. Amen."
+},
+{
+"id": "cpl-0444",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada em 2 Coríntios 5:18–19",
+"back": "God… has reconciled us to himself by Christ; and has given to us the ministry of reconciliation. Lord, make us instruments of your reconciliation in our families and among those who are divided. Amen."
+},
+{
+"id": "cpl-0444",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera da 2 Corinzi 5:18–19",
+"back": "God… has reconciled us to himself by Christ; and has given to us the ministry of reconciliation. Lord, make us instruments of your reconciliation in our families and among those who are divided. Amen."
+},
+{
+"id": "cpl-0445",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en Sirácida 6:14–16",
+"back": "A faithful friend is a strong defence: and he that has found him has found a treasure. Nothing can be compared to a faithful friend… Lord, bless my friendships. Grant that they may be true, loyal and ordered to you. Amen."
+},
+{
+"id": "cpl-0445",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière d’après Siracide 6:14–16",
+"back": "A faithful friend is a strong defence: and he that has found him has found a treasure. Nothing can be compared to a faithful friend… Lord, bless my friendships. Grant that they may be true, loyal and ordered to you. Amen."
+},
+{
+"id": "cpl-0445",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada em Ben Sira 6:14–16",
+"back": "A faithful friend is a strong defence: and he that has found him has found a treasure. Nothing can be compared to a faithful friend… Lord, bless my friendships. Grant that they may be true, loyal and ordered to you. Amen."
+},
+{
+"id": "cpl-0445",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera dal Siracide 6:14–16",
+"back": "A faithful friend is a strong defence: and he that has found him has found a treasure. Nothing can be compared to a faithful friend… Lord, bless my friendships. Grant that they may be true, loyal and ordered to you. Amen."
+},
+{
+"id": "cpl-0446",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en Juan 15:13–15",
+"back": "Greater love than this no man has, that a man lay down his life for his friends. You are my friends, if you do the things that I command you. Lord, teach me to love my friends with the selfless love with which you have loved us. Amen."
+},
+{
+"id": "cpl-0446",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière d’après Jean 15:13–15",
+"back": "Greater love than this no man has, that a man lay down his life for his friends. You are my friends, if you do the things that I command you. Lord, teach me to love my friends with the selfless love with which you have loved us. Amen."
+},
+{
+"id": "cpl-0446",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada em João 15:13–15",
+"back": "Greater love than this no man has, that a man lay down his life for his friends. You are my friends, if you do the things that I command you. Lord, teach me to love my friends with the selfless love with which you have loved us. Amen."
+},
+{
+"id": "cpl-0446",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera da Giovanni 15:13–15",
+"back": "Greater love than this no man has, that a man lay down his life for his friends. You are my friends, if you do the things that I command you. Lord, teach me to love my friends with the selfless love with which you have loved us. Amen."
+},
+{
+"id": "cpl-0447",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "3. Oración por los amigos",
+"back": "Lord, bless those you have given me as friends. Keep them in your grace, protect them from evil, and grant that our friendship may help us both to grow in holiness and to reach eternal life. Amen."
+},
+{
+"id": "cpl-0447",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "3. Prière pour ses amis",
+"back": "Lord, bless those you have given me as friends. Keep them in your grace, protect them from evil, and grant that our friendship may help us both to grow in holiness and to reach eternal life. Amen."
+},
+{
+"id": "cpl-0447",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "3. Oração pelos amigos",
+"back": "Lord, bless those you have given me as friends. Keep them in your grace, protect them from evil, and grant that our friendship may help us both to grow in holiness and to reach eternal life. Amen."
+},
+{
+"id": "cpl-0447",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "3. Preghiera per gli amici",
+"back": "Lord, bless those you have given me as friends. Keep them in your grace, protect them from evil, and grant that our friendship may help us both to grow in holiness and to reach eternal life. Amen."
+},
+{
 "id": "cpl-0135",
 "lang": "es",
 "ok": true,

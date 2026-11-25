@@ -638,7 +638,7 @@ All ye works of the Lord, bless the Lord: praise and exalt him above all for eve
 **New note (“About this prayer”):** Verses from the Canticle of the Three Young Men (Daniel 3), which the Church prays at Morning Prayer on Sundays and feasts. Every creature is called to bless its Creator. The book prints a 2025 prayer of Pope Leo XIV here; its text belongs to the Vatican publisher, so the app gives these public-domain verses instead.
 
 
-## Modern copyrighted Bible translations (70)
+## Modern copyrighted Bible translations (76)
 
 ### cpl-0101 · printed p. 114 (PDF p. 124) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer for Emotional Healing
 
@@ -1027,6 +1027,20 @@ Behold how good and how pleasant it is for brethren to dwell in unity.
 Lord, grant that my brothers and sisters and I may live in the peace and charity that come from You. Amen.
 ```
 
+### cpl-0426 · printed p. 282 (PDF p. 292) · Family and Relationships › Prayer for Adoption
+
+- **Printed title:** Prayer based on Ephesians 1:5
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Ephesians 1:5, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Who hath predestinated us unto the adoption of children through Jesus
+Christ unto himself: according to the purpose of his will.
+Lord, You have made us Your children by adoption.
+Bless every human adoption, that it may reflect the love by which You have adopted us in Christ. Amen.
+```
+
 ### cpl-0429 · printed p. 284 (PDF p. 294) · Family and Relationships › Prayer During Pregnancy
 
 - **Printed title:** Prayer based on Luke 1:42
@@ -1053,6 +1067,17 @@ Thy eyes did see my imperfect being.
 Lord, watch over this unborn child whom You are forming by Your hand. Amen.
 ```
 
+### cpl-0435 · printed p. 287 (PDF p. 297) · Family and Relationships › Prayer for New Parents
+
+- **Printed title:** Prayer based on Psalm 127:3
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Psalm 126:3 (Hebrew numbering 127:3), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Behold the inheritance of the Lord are children: the reward, the fruit of the womb. Lord, we thank You for this gift. Help us to receive it with gratitude and to raise this child according to Your will. Amen.
+```
+
 ### cpl-0437 · printed p. 288 (PDF p. 298) · Family and Relationships › Prayer for Family Unity
 
 - **Printed title:** Prayer based on John 17:21
@@ -1064,6 +1089,29 @@ Lord, watch over this unborn child whom You are forming by Your hand. Amen.
 That they all may be one, as thou, Father, in me, and I in thee. Lord Jesus, grant unity to our family according to the unity that exists in the Holy Trinity. Amen.
 ```
 
+### cpl-0438 · printed p. 289 (PDF p. 299) · Family and Relationships › Prayer for Family Unity
+
+- **Printed title:** Prayer based on Psalm 133:1
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Psalm 132:1 (Hebrew numbering 133:1), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Behold how good and how pleasant it is for brethren to dwell in unity.
+Lord, grant that our family may live in the unity and peace that come from You. Amen.
+```
+
+### cpl-0440 · printed p. 290 (PDF p. 300) · Family and Relationships › Prayer After Divorce
+
+- **Printed title:** Prayer based on Psalm 34:18
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Psalm 33:19 (Hebrew numbering 34:18), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+The Lord is nigh unto them that are of a contrite heart: and he will save the humble of spirit. Lord, draw near to all who are crushed by the pain of divorce. Console and strengthen them by Your presence. Amen.
+```
+
 ### cpl-0442 · printed p. 291 (PDF p. 301) · Family and Relationships › Prayer for Reconciliation
 
 - **Printed title:** Prayer based on Matthew 5:23–24
@@ -1073,6 +1121,28 @@ That they all may be one, as thou, Father, in me, and I in thee. Lord Jesus, gra
 
 ```text
 If therefore thou offer thy gift at the altar, and there thou remember that thy brother hath any thing against thee; leave there thy offering before the altar, and go first to be reconciled to thy brother. Lord, give us the humility and courage to seek reconciliation with those from whom we are estranged. Amen.
+```
+
+### cpl-0444 · printed p. 292 (PDF p. 302) · Family and Relationships › Prayer for Reconciliation
+
+- **Printed title:** Prayer based on 2 Corinthians 5:18–19
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. 2 Corinthians 5:18, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+God… hath reconciled us to himself by Christ; and hath given to us the ministry of reconciliation. Lord, make us instruments of Your reconciliation in our families and among those who are divided. Amen.
+```
+
+### cpl-0445 · printed p. 292 (PDF p. 302) · Family and Relationships › Prayer for Friendships
+
+- **Printed title:** Prayer based on Sirach 6:14–16
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Ecclesiasticus (Sirach) 6:14–15, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+A faithful friend is a strong defence: and he that hath found him, hath found a treasure. Nothing can be compared to a faithful friend… Lord, bless my friendships. Grant that they may be true, loyal, and ordered to You. Amen.
 ```
 
 ### cpl-0446 · printed p. 293 (PDF p. 303) · Family and Relationships › Prayer for Friendships
