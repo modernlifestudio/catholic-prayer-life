@@ -61,7 +61,12 @@ build:
           LOG=/Users/expo/workingdir/logs/Runner-Runner.log
           if [ -f "$LOG" ]; then
             grep -nE "error:|warning: .*(actool|xcassets|appiconset)|actool|No simulator runtime" "$LOG" | tail -80 || true
+            grep -nE "PrayerLifeWatch" "$LOG" | grep -vE "^[0-9]+: +/" | head -40 || true
           fi
+          cd ios
+          git diff --stat Runner.xcodeproj || true
+          git diff Runner.xcodeproj | grep -E "^[+-].*(SDKROOT|PLATFORM|DEVICE_FAMILY|DEPLOYMENT)" || true
+          xcodebuild -workspace Runner.xcworkspace -scheme Runner -configuration Release -destination 'generic/platform=iOS' -showBuildSettings 2>/dev/null | grep -E "^Build settings for|^ +(SDKROOT|PLATFORM_NAME|SUPPORTED_PLATFORMS|TARGETED_DEVICE_FAMILY|EFFECTIVE_PLATFORM_NAME) =" || true
     - run:
         name: Launch smoke test on iOS simulators (iPhone and iPad)
         command: |
