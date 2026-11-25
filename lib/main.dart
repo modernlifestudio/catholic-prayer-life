@@ -6,6 +6,7 @@ import 'core/app_colors.dart';
 import 'core/app_refresh.dart';
 import 'core/app_strings.dart';
 import 'core/app_text_styles.dart';
+import 'core/entitlement.dart';
 import 'core/intentions_controller.dart';
 import 'screens/today_screen.dart';
 import 'core/saved_prayers_controller.dart';
@@ -19,6 +20,7 @@ import 'screens/section_detail_screen.dart';
 import 'data/app_storage.dart';
 import 'data/notification_service.dart';
 import 'data/prayer_repository.dart';
+import 'data/watch_sync.dart';
 import 'models/need.dart';
 import 'screens/advent_christmas_screen.dart';
 import 'screens/prayer_detail_screen.dart';
@@ -70,11 +72,29 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
       final String? pending = NotificationService.instance.takePendingPayload();
       if (pending != null) _openPrayer(pending);
       _topUpSchedule();
+      _pushWatch();
     });
+    _intentions.addListener(_pushWatch);
+    Entitlement.instance.addListener(_pushWatch);
+  }
+
+  /// Keeps the Apple Watch companion current (phone → watch only, on-device).
+  void _pushWatch() {
+    WatchSync.push(
+      intentions: _intentions.items,
+      complete: Entitlement.instance.isComplete,
+    );
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state == AppLifecycleState.resumed) _pushWatch();
   }
 
   @override
   void dispose() {
+    _intentions.removeListener(_pushWatch);
+    Entitlement.instance.removeListener(_pushWatch);
     WidgetsBinding.instance.removeObserver(this);
     super.dispose();
   }

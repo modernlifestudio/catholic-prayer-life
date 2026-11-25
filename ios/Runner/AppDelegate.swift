@@ -2,10 +2,12 @@ import Flutter
 import Security
 import StoreKit
 import UIKit
+import WatchConnectivity
 
 @main
 @objc class AppDelegate: FlutterAppDelegate, FlutterImplicitEngineDelegate {
   private var entitlementBridge: EntitlementBridge?
+  private var watchBridge: WatchBridge?
 
   override func application(
     _ application: UIApplication,
@@ -23,6 +25,9 @@ import UIKit
     GeneratedPluginRegistrant.register(with: engineBridge.pluginRegistry)
     if let registrar = engineBridge.pluginRegistry.registrar(forPlugin: "PrayerLifeEntitlementBridge") {
       entitlementBridge = EntitlementBridge(messenger: registrar.messenger())
+    }
+    if let registrar = engineBridge.pluginRegistry.registrar(forPlugin: "PrayerLifeWatchBridge") {
+      watchBridge = WatchBridge(messenger: registrar.messenger())
     }
   }
 }
@@ -262,5 +267,83 @@ enum EntitlementKeychain {
     add[kSecValueData as String] = Data([value ? 1 : 0])
     add[kSecAttrAccessible as String] = kSecAttrAccessibleAfterFirstUnlock
     SecItemAdd(add as CFDictionary, nil)
+  }
+}
+
+/// Phone side of the Apple Watch companion (channel "prayerlife/watch").
+/// Dart (lib/data/watch_sync.dart) builds the payload; this passes it to the
+/// paired watch with updateApplicationContext, which only keeps the latest
+/// copy and delivers it when the watch app next runs. Device to device only;
+/// nothing is sent to a server. UNTESTED on a real watch.
+final class WatchBridge: NSObject, WCSessionDelegate {
+  private let channel: FlutterMethodChannel
+  private var pending: [String: Any]?
+
+  init(messenger: FlutterBinaryMessenger) {
+    channel = FlutterMethodChannel(name: "prayerlife/watch", binaryMessenger: messenger)
+    super.init()
+    if WCSession.isSupported() {
+      WCSession.default.delegate = self
+      WCSession.default.activate()
+    }
+    channel.setMethodCallHandler { [weak self] call, result in
+      guard let bridge = self, call.method == "update" else {
+        result(FlutterMethodNotImplemented)
+        return
+      }
+      if let payload = call.arguments as? [String: Any] {
+        bridge.send(WatchBridge.plistSafe(payload) as? [String: Any] ?? [:])
+      }
+      result(nil)
+    }
+  }
+
+  /// Application context must be property-list types only.
+  static func plistSafe(_ value: Any) -> Any? {
+    switch value {
+    case let dict as [String: Any]:
+      var out: [String: Any] = [:]
+      for (k, v) in dict { if let safe = plistSafe(v) { out[k] = safe } }
+      return out
+    case let list as [Any]:
+      return list.compactMap { plistSafe($0) }
+    case is NSNull:
+      return nil
+    case is String, is NSNumber, is Bool, is Int, is Double, is Date, is Data:
+      return value
+    default:
+      return nil
+    }
+  }
+
+  private func send(_ payload: [String: Any]) {
+    guard WCSession.isSupported(), !payload.isEmpty else { return }
+    let session = WCSession.default
+    guard session.activationState == .activated else {
+      pending = payload
+      return
+    }
+    guard session.isPaired, session.isWatchAppInstalled else { return }
+    do {
+      try session.updateApplicationContext(payload)
+    } catch {
+      // Too large or session unavailable; the next sync tries again.
+    }
+  }
+
+  func session(
+    _ session: WCSession, activationDidCompleteWith activationState: WCSessionActivationState,
+    error: Error?
+  ) {
+    guard activationState == .activated, let payload = pending else { return }
+    pending = nil
+    DispatchQueue.main.async { self.send(payload) }
+  }
+
+  func sessionDidBecomeInactive(_ session: WCSession) {}
+
+  func sessionDidDeactivate(_ session: WCSession) {
+    // The user switched watches; activate again for the new one.
+    WCSession.default.activate()
   }
 }

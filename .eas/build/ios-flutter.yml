@@ -27,6 +27,18 @@ build:
         name: Install pods
         working_directory: ./ios
         command: pod install
+    - run:
+        name: Make sure the watchOS SDK is installed (Apple Watch companion, 1.2.0)
+        command: |
+          set -euo pipefail
+          xcodebuild -version
+          if xcodebuild -showsdks | grep -q 'watchos'; then
+            echo "watchOS SDK present"
+          else
+            echo "watchOS SDK missing; downloading the watchOS platform"
+            xcodebuild -downloadPlatform watchOS
+          fi
+          xcodebuild -showsdks | grep -E 'watch(os|simulator)'
     - eas/resolve_apple_team_id_from_credentials
     - eas/configure_ios_credentials
     - eas/generate_gymfile_from_template:
@@ -41,9 +53,16 @@ build:
           set +e
           xcodebuild -version
           mkdir -p ios/build/smoke
-          flutter build ios --simulator --debug > ios/build/smoke/sim-build.log 2>&1
+          for IPA in ios/build/*.ipa; do unzip -l "$IPA" | grep -q 'Watch/PrayerLifeWatch.app/' && echo "ARCHIVE watch app present in $IPA" || echo "ARCHIVE watch app MISSING in $IPA"; done
+          # With a watch companion, `flutter build ios --simulator` needs a
+          # device id, so configure with Flutter and build with xcodebuild.
+          flutter build ios --simulator --debug --config-only > ios/build/smoke/sim-build.log 2>&1
+          xcodebuild -workspace ios/Runner.xcworkspace -scheme Runner -configuration Debug \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath ios/build/dd \
+            CODE_SIGNING_ALLOWED=NO >> ios/build/smoke/sim-build.log 2>&1
           echo "simulator build exit: $?"; tail -5 ios/build/smoke/sim-build.log
-          APP=build/ios/iphonesimulator/Runner.app
+          APP=ios/build/dd/Build/Products/Debug-iphonesimulator/Runner.app
+          ls "$APP/Watch" && echo "SMOKE watch app embedded" || echo "SMOKE watch app NOT embedded"
           /usr/libexec/PlistBuddy -c 'Print :UIApplicationSceneManifest' "$APP/Info.plist"
           for KIND in iPhone iPad; do
             UDID=$(xcrun simctl list devices available -j | python3 -c "import json,sys;d=json.load(sys.stdin)['devices'];c=[x['udid'] for k,v in sorted(d.items(),reverse=True) if 'iOS' in k for x in v if x['name'].startswith('$KIND')];print(c[0] if c else '')")

@@ -1,0 +1,4 @@
+// Version and build number come from pubspec.yaml through Flutter's
+// generated settings, so the watch app always matches the iPhone app
+// (App Store requirement). No CocoaPods here: the watch target has no pods.
+#include? "../Flutter/Generated.xcconfig"
