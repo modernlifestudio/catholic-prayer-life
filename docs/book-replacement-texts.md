@@ -8,7 +8,8 @@ Written Wed 25 Nov 2026, Europe/London (GMT), on branch release/1.2. Tom’s dec
 - Fresh translations were made by us from the Latin (or Polish, Spanish, Umbrian) original as I know it; I did not check each Latin text against a printed edition today. A Latin-literate reviewer should compare them with the Missale Romanum (2002/1962), Liturgia Horarum and Rituale Romanum before the book goes to print.
 - Short liturgical formulas translate almost the same way whoever translates them; resemblance to the ICEL wording in a few phrases is unavoidable and is not copying.
 - Where the printed prayer was written in English by a publisher and has no Latin original (several Book of Blessings prayers, Catholic Charities, Pope Francis, Pope Leo XIV, the bishops’ conference prayer, the Faustina Diary 950 prayer), I could not translate an original, so the replacement is a different traditional prayer or Scripture passage for the same need. Each note says so, and the titles were changed where the old title no longer fits.
-- Traditional public-domain wording (Douay-Rheims, the pre-1970 Creed, the traditional Act of Contrition, old missal prayers) is quoted from memory of the standard texts and should be proofread against a printed copy.
+- Douay-Rheims quotations in the Scripture section were checked word for word against the 1899 American edition (eBible.org engDRA, public domain); entries found in the second pass (part C) were taken directly from that text, and gaps inside a verse are marked with “…”.
+- Other traditional public-domain wording (the pre-1970 Creed, the traditional Act of Contrition, old missal prayers) is quoted from memory of the standard texts and should be proofread against a printed copy.
 - Not legal advice.
 
 **Not replaced (outside Tom’s categories; still need a decision):** cpl-0123 (Gregory the Great attribution uncertain), cpl-0335 (modernised Book of Common Prayer General Thanksgiving; Crown rights in the UK), cpl-0393 (Thérèse of Lisieux quotation, source unconfirmed), cpl-0515 (St Ambrose prayer, translation source uncertain), cpl-0580 (St Christopher verse, author unknown), cpl-0585 (attribution to St Francis de Sales unconfirmed). The ELLC canticles (cpl-0566, 0569, 0575) are free to use with an acknowledgement and are kept; the book needs the ELLC credit line (see the end).
@@ -637,7 +638,7 @@ All ye works of the Lord, bless the Lord: praise and exalt him above all for eve
 **New note (“About this prayer”):** Verses from the Canticle of the Three Young Men (Daniel 3), which the Church prays at Morning Prayer on Sundays and feasts. Every creature is called to bless its Creator. The book prints a 2025 prayer of Pope Leo XIV here; its text belongs to the Vatican publisher, so the app gives these public-domain verses instead.
 
 
-## Modern copyrighted Bible translations (11)
+## Modern copyrighted Bible translations (70)
 
 ### cpl-0101 · printed p. 114 (PDF p. 124) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer for Emotional Healing
 
@@ -650,6 +651,51 @@ All ye works of the Lord, bless the Lord: praise and exalt him above all for eve
 Be nothing solicitous; but in every thing, by prayer and supplication, with thanksgiving, let your petitions be made known to God. And the peace of God, which surpasseth all understanding, keep your hearts and minds in Christ Jesus. (Philippians 4:6–7, Douay-Rheims)
 ```
 
+### cpl-0110 · printed p. 123 (PDF p. 133) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer for Heartbreak
+
+- **Printed title:** Prayer Based on Lamentations 3:22–23
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Lamentations 3:22–23, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+The mercies of the Lord that we are not consumed: because his commiserations have not failed.
+They are new every morning, great is thy faithfulness. Lord, in this heartbreak, let me hope in You, for You alone renew my heart each day.
+```
+
+### cpl-0113 · printed p. 125 (PDF p. 135) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer After Betrayal
+
+- **Printed title:** Scripture – Matthew 5:44 & Luke 23:34
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Matthew 5:44 and Luke 23:34, Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+But I say to you, Love your enemies… and pray for them that persecute and calumniate you… And Jesus said: Father, forgive them, for they know not what they do.
+```
+
+### cpl-0114 · printed p. 125 (PDF p. 135) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer After Betrayal
+
+- **Printed title:** Scripture – Psalm 55:12-14, 16, 22
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Psalm 54:13–15, 17, 23 (Hebrew numbering 55:12–14, 16, 22), Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+For if my enemy had reviled me, I would verily have borne with it. And if he that hated me had spoken great things against me, I would perhaps have hidden myself from him. But thou a man of one mind, my guide, and my familiar, who didst take sweetmeats together with me: in the house of God we walked with consent… But I have cried to God: and the Lord will save me… Cast thy care upon the Lord, and he shall sustain thee: he shall not suffer the just to waver for ever.
+```
+
+### cpl-0120 · printed p. 130 (PDF p. 140) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer for Hope
+
+- **Printed title:** Scripture – Romans 15:13
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Romans 15:13, Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Now the God of hope fill you with all joy and peace in believing; that you may abound in hope, and in the power of the Holy Ghost.
+```
+
 ### cpl-0223 · printed p. 185 (PDF p. 195) · GUIDANCE AND WISDOM PRAYERS › Prayer Before Travelling
 
 - **Printed title:** Prayer Based on the Canticle of Zechariah
@@ -660,6 +706,50 @@ Be nothing solicitous; but in every thing, by prayer and supplication, with than
 ```text
 (Luke 1:78–79)
 Through the bowels of the mercy of our God, in which the Orient from on high hath visited us, to enlighten them that sit in darkness and in the shadow of death, to direct our feet into the way of peace. Lord, guide our steps on this journey and bring us home in peace.
+```
+
+### cpl-0224 · printed p. 186 (PDF p. 196) · GUIDANCE AND WISDOM PRAYERS › Prayer Before Travelling
+
+- **Printed title:** Prayer Based on Genesis 24:7
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Genesis 24:7, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+The Lord God of heaven… will send his angel before thee. Lord, go before us and clear our path.
+```
+
+### cpl-0225 · printed p. 186 (PDF p. 196) · GUIDANCE AND WISDOM PRAYERS › Prayer Before Travelling
+
+- **Printed title:** Prayer Based on Tobit 5:17
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Tobias (Tobit) 5:21 (Vulgate numbering), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+May you have a good journey, and God be with you in your way, and his angel accompany you. Lord, bless this journey as You blessed the road of Tobias.
+```
+
+### cpl-0226 · printed p. 187 (PDF p. 197) · GUIDANCE AND WISDOM PRAYERS › Prayer Before a Difficult Conversation
+
+- **Printed title:** Prayer for Guidance in Difficult Speech
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Psalm 140:3 (Hebrew numbering 141:3), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Set a watch, O Lord, before my mouth: and a door round about my lips. Help me to speak the truth in love, with clarity, humility, and charity. Give me the right words and the right silence. Amen.
+```
+
+### cpl-0231 · printed p. 189 (PDF p. 199) · GUIDANCE AND WISDOM PRAYERS › Prayer Before Public Speaking
+
+- **Printed title:** Traditional Prayer Before Speaking
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Psalm 50:17 and 140:3 (Hebrew numbering 51:15 and 141:3), Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+O Lord, thou wilt open my lips: and my mouth shall declare thy praise. (Psalm 50:17) Set a watch, O Lord, before my mouth: and a door round about my lips. (Psalm 140:3) Amen.
 ```
 
 ### cpl-0241 · printed p. 194 (PDF p. 204) · FORGIVENESS AND MERCY PRAYERS › FORGIVENESS AND MERCY PRAYERS
@@ -676,6 +766,29 @@ Have mercy on me, O God, according to thy great mercy. And according to the mult
 
 **New note (“About this prayer”):** Psalm 51 (the Miserere), traditionally attributed to King David after his sin with Bathsheba, is the Church’s principal penitential psalm. It has been prayed for centuries in the Liturgy of the Hours, in preparation for Confession, and in times of personal repentance. Its plea for a clean heart and the restoration of joy remains the model of true contrition.
 
+### cpl-0251 · printed p. 199 (PDF p. 209) · FORGIVENESS AND MERCY PRAYERS › Prayer for Forgiveness
+
+- **Printed title:** Prayer of the Prodigal Son (Luke 15:18–19)
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Luke 15:18–19, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Father, I have sinned against heaven, and before thee:
+I am not worthy to be called thy son: make me as one of thy hired servants. Lord, receive me back as You received the prodigal, and clothe me again in the robe of Your grace. Amen.
+```
+
+### cpl-0255 · printed p. 201 (PDF p. 211) · FORGIVENESS AND MERCY PRAYERS › Prayer to Forgive Others
+
+- **Printed title:** Prayer Based on the Beatitudes
+- **Printed text was:** RSV/NAB wording (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Matthew 5:7, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Lord Jesus Christ, You said, “Blessed are the merciful: for they shall obtain mercy.” Yet I am so quick to condemn and so slow to forgive. Have mercy on me and teach me to show mercy. Amen.
+```
+
 ### cpl-0265 · printed p. 205 (PDF p. 215) · FORGIVENESS AND MERCY PRAYERS › Prayer for Purity of Heart
 
 - **Printed title:** Prayer for a Clean Heart
@@ -687,6 +800,17 @@ Have mercy on me, O God, according to thy great mercy. And according to the mult
 Create a clean heart in me, O God: and renew a right spirit within my bowels. Cast me not away from thy face; and take not thy holy spirit from me. Restore unto me the joy of thy salvation, and strengthen me with a perfect spirit. Amen.
 ```
 
+### cpl-0272 · printed p. 209 (PDF p. 219) · FORGIVENESS AND MERCY PRAYERS › 1. Prayer Against Anger
+
+- **Printed title:** Prayer for Meekness
+- **Printed text was:** RSV © NCC / KJV (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Matthew 5:4 (Vulgate numbering; 5:5 in modern Bibles), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Lord Jesus, You said, “Blessed are the meek: for they shall possess the land.” Deliver me from the spirit of anger and retaliation. Teach me to be slow to wrath and quick to forgive, that I may find rest for my soul in You. Amen.
+```
+
 ### cpl-0278 · printed p. 211 (PDF p. 221) · FORGIVENESS AND MERCY PRAYERS › Prayer Against Greed
 
 - **Printed title:** Prayer for Detachment
@@ -696,6 +820,95 @@ Create a clean heart in me, O God: and renew a right spirit within my bowels. Ca
 
 ```text
 Lord Jesus, You said, “Take heed and beware of all covetousness; for a man’s life doth not consist in the abundance of things which he possesseth.” Free me from the love of money and the desire to possess. Teach me to seek first the Kingdom of God. Amen.
+```
+
+### cpl-0282 · printed p. 213 (PDF p. 223) · FORGIVENESS AND MERCY PRAYERS › 1. Prayer Against Lust
+
+- **Printed title:** Traditional Aspiration for Purity of Heart
+- **Printed text was:** KJV/ESV wording (KJV is under Crown rights in the UK) (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Psalm 50:12 (Hebrew numbering 51:10), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Create a clean heart in me, O God: and renew a right spirit within my bowels. (Psalm 50:12) Jesus, meek and humble of heart, make my heart like unto Thine. Amen.
+```
+
+### cpl-0311 · printed p. 226 (PDF p. 236) · PROTECTION PRAYERS › Prayer for Safe Travel
+
+- **Printed title:** Prayer Based on Exodus 23:20
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Exodus 23:20, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Behold I will send my angel, who shall go before thee, and keep thee in thy journey, and bring thee into the place that I have prepared. Lord, send Your angel before us on this journey.
+```
+
+### cpl-0337 · printed p. 239 (PDF p. 249) · GRATITUDE AND THANKSGIVING PRAYERS › Prayer of Gratitude
+
+- **Printed title:** Prayer of Grateful Praise
+- **Printed text was:** RSV © NCC / KJV (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Psalm 102:1–2 (Hebrew numbering 103:1–2), Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Bless the Lord, O my soul: and let all that is within me bless
+his holy name. Bless the Lord, O my soul, and never forget all he hath done for thee. Amen.
+```
+
+### cpl-0339 · printed p. 239 (PDF p. 249) · GRATITUDE AND THANKSGIVING PRAYERS › Prayer of Gratitude
+
+- **Printed title:** Prayer Based on 1 Thessalonians 5:16–18
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. 1 Thessalonians 5:16–18, Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Always rejoice. Pray without ceasing. In all things give thanks; for this is the will of God in Christ Jesus concerning you all.
+```
+
+### cpl-0371 · printed p. 254 (PDF p. 264) · HOPE AND JOY PRAYERS › Prayer for Hope
+
+- **Printed title:** Prayer Based on Isaiah 40:31
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Isaiah 40:31, Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+But they that hope in the Lord shall renew their strength, they shall take wings as eagles, they shall run and not be weary, they shall walk and not faint.
+```
+
+### cpl-0381 · printed p. 259 (PDF p. 269) · HOPE AND JOY PRAYERS › Prayer for New Beginnings
+
+- **Printed title:** Traditional Prayer for New Beginnings
+- **Printed text was:** KJV/ESV wording (KJV is under Crown rights in the UK) (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Psalm 50:12 (Hebrew numbering 51:10), Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Create a clean heart in me, O God: and renew a right spirit within my bowels. (Psalm 50:12) Amen.
+```
+
+### cpl-0383 · printed p. 260 (PDF p. 270) · HOPE AND JOY PRAYERS › Prayer During Waiting
+
+- **Printed title:** Prayer While Waiting on God’s Timing
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Psalm 30:16 (Hebrew numbering 31:15), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Lord, my lots are in thy hands. While I wait, purify my desires, strengthen my faith, and prepare me for whatever You will give or withhold. Help me to use this waiting time well. Amen.
+```
+
+### cpl-0384 · printed p. 260 (PDF p. 270) · HOPE AND JOY PRAYERS › Prayer During Waiting
+
+- **Printed title:** Traditional Prayer of Patient Waiting
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Psalm 129:5–6 (Hebrew numbering 130:5–6), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+My soul hath hoped in the Lord. From the morning watch even until night, let Israel hope in the Lord. (Psalm 129:5–6) Jesus, I trust in You. Amen.
 ```
 
 ### cpl-0395 · printed p. 265 (PDF p. 275) · HOPE AND JOY PRAYERS › Prayer for Renewal
@@ -720,6 +933,332 @@ Create a clean heart in me, O God: and renew a right spirit within my bowels. Re
 The light of thy countenance, O Lord, is signed upon us: thou hast given gladness in my heart. In peace in the selfsame I will sleep, and I will rest: for thou, O Lord, singularly hast settled me in hope. Grant me the peace that the world cannot give.
 ```
 
+### cpl-0402 · printed p. 270 (PDF p. 280) · Family and Relationships › Prayer for Marriage
+
+- **Printed title:** Prayer based on Matthew 19:6
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Matthew 19:6, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+What therefore God hath joined together, let no man put asunder.
+Lord, preserve in perfect unity the bond You have established between husband and wife, and keep this marriage faithful until death. Amen.
+```
+
+### cpl-0404 · printed p. 271 (PDF p. 281) · Family and Relationships › Prayer for Husband
+
+- **Printed title:** Prayer based on Ephesians 5:25
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Ephesians 5:25, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Husbands, love your wives, as Christ also loved the church, and delivered himself up for it. Lord, grant my husband the grace to love with this same self-sacrificing love. Amen.
+```
+
+### cpl-0407 · printed p. 273 (PDF p. 283) · Family and Relationships › Prayer for Wife
+
+- **Printed title:** Prayer based on Proverbs 31:10–12
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Proverbs 31:10–12, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Who shall find a valiant woman?
+Far and from the uttermost coasts is the price of her.
+The heart of her husband trusteth in her…
+She will render him good, and not evil, all the days of her life.
+Lord, grant my wife the grace to be such a woman in Your sight. Amen.
+```
+
+### cpl-0411 · printed p. 275 (PDF p. 285) · Family and Relationships › Prayer for Children
+
+- **Printed title:** Prayer based on Mark 10:14
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Mark 10:14, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Suffer the little children to come unto me, and forbid them not; for of such is the kingdom of God. Lord Jesus, bless my children and keep them close to Your Heart. Amen.
+```
+
+### cpl-0414 · printed p. 277 (PDF p. 287) · Family and Relationships › Prayer for Parents
+
+- **Printed title:** Prayer based on Sirach 3:2–6
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Ecclesiasticus (Sirach) 3:4–5 (Vulgate numbering), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+He that loveth God, shall obtain pardon for his sins by prayer… And he that honoureth his mother is as one that layeth up a treasure. Lord, grant me the grace to honour my parents, and bless them abundantly for my sake. Amen.
+```
+
+### cpl-0416 · printed p. 278 (PDF p. 288) · Family and Relationships › Prayer for Grandparents
+
+- **Printed title:** Prayer based on Psalm 92:14
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Psalm 91:15 (Hebrew numbering 92:14), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+They shall still increase in a fruitful old age: and shall be well treated. Lord, bless my grandparents; may their later years be fruitful in prayer, example, and love. Amen.
+```
+
+### cpl-0420 · printed p. 279 (PDF p. 289) · Family and Relationships › Prayer for Grandchildren
+
+- **Printed title:** Prayer based on Psalm 103:17
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Psalm 102:17 (Hebrew numbering 103:17), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+But the mercy of the Lord is from eternity and unto eternity upon them that fear him: and his justice unto children’s children. Lord, extend Your mercy to my grandchildren. Amen.
+```
+
+### cpl-0421 · printed p. 280 (PDF p. 290) · Family and Relationships › Prayer for Siblings
+
+- **Printed title:** Prayer based on Psalm 133
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Psalm 132:1 (Hebrew numbering 133:1), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Behold how good and how pleasant it is for brethren to dwell in unity.
+Lord, grant that my brothers and sisters and I may live in the peace and charity that come from You. Amen.
+```
+
+### cpl-0429 · printed p. 284 (PDF p. 294) · Family and Relationships › Prayer During Pregnancy
+
+- **Printed title:** Prayer based on Luke 1:42
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Luke 1:42, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Blessed art thou among women, and blessed is the fruit of thy womb.
+Lord, bless the fruit of this womb and keep both mother and child under Your care. Amen.
+```
+
+### cpl-0431 · printed p. 285 (PDF p. 295) · Family and Relationships › Prayer for an Unborn Child
+
+- **Printed title:** Prayer based on Psalm 139:13–16
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Psalm 138:13–14, 16 (Hebrew numbering 139:13–14, 16), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+For thou hast possessed my reins: thou hast protected me from my mother’s womb.
+I will praise thee, for thou art fearfully magnified: wonderful are thy works…
+Thy eyes did see my imperfect being.
+Lord, watch over this unborn child whom You are forming by Your hand. Amen.
+```
+
+### cpl-0437 · printed p. 288 (PDF p. 298) · Family and Relationships › Prayer for Family Unity
+
+- **Printed title:** Prayer based on John 17:21
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. John 17:21, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+That they all may be one, as thou, Father, in me, and I in thee. Lord Jesus, grant unity to our family according to the unity that exists in the Holy Trinity. Amen.
+```
+
+### cpl-0442 · printed p. 291 (PDF p. 301) · Family and Relationships › Prayer for Reconciliation
+
+- **Printed title:** Prayer based on Matthew 5:23–24
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Matthew 5:23–24, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+If therefore thou offer thy gift at the altar, and there thou remember that thy brother hath any thing against thee; leave there thy offering before the altar, and go first to be reconciled to thy brother. Lord, give us the humility and courage to seek reconciliation with those from whom we are estranged. Amen.
+```
+
+### cpl-0446 · printed p. 293 (PDF p. 303) · Family and Relationships › Prayer for Friendships
+
+- **Printed title:** Prayer based on John 15:13–15
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. John 15:13–14, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Greater love than this no man hath, that a man lay down his life for his friends. You are my friends, if you do the things that I command you. Lord, teach me to love my friends with the selfless love with which You have loved us. Amen.
+```
+
+### cpl-0450 · printed p. 296 (PDF p. 306) · WORK AND FINANCES PRAYERS › Prayer for Employment
+
+- **Printed title:** Prayer based on Psalm 90:17
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Psalm 89:17 (Hebrew numbering 90:17), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+And let the brightness of the Lord our God be upon us: and direct thou the works of our hands over us; yea, the work of our hands do thou direct. Lord, grant me suitable employment and bless the work You entrust to me. Amen.
+```
+
+### cpl-0452 · printed p. 297 (PDF p. 307) · WORK AND FINANCES PRAYERS › Prayer While Unemployed
+
+- **Printed title:** Prayer of Trust in Divine Providence
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Matthew 6:33, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Lord, You have said: “Seek ye therefore first the kingdom of God,
+and his justice, and all these things shall be added unto you.” In this time without work, I place my needs and the needs of those who depend on me into Your hands. Strengthen my faith and keep me from anxiety. Amen.
+```
+
+### cpl-0453 · printed p. 298 (PDF p. 308) · WORK AND FINANCES PRAYERS › Prayer While Unemployed
+
+- **Printed title:** Prayer based on Philippians 4:19
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Philippians 4:19, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+And may my God supply all your want, according to his riches in glory in Christ Jesus. Lord, in this time of unemployment, I trust that You will provide what is necessary for me and for those entrusted to my care. Amen.
+```
+
+### cpl-0459 · printed p. 301 (PDF p. 311) · WORK AND FINANCES PRAYERS › Prayer After Work
+
+- **Printed title:** Prayer based on Psalm 128
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Psalm 127:1–2 (Hebrew numbering 128:1–2), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Blessed are all they that fear the Lord: that walk in his ways.
+For thou shalt eat the labours of thy hands: blessed art thou, and it shall be well with thee. Lord, grant that the work of this day may bear good fruit for time and for eternity. Amen.
+```
+
+### cpl-0462 · printed p. 303 (PDF p. 313) · WORK AND FINANCES PRAYERS › Prayer for Business
+
+- **Printed title:** Prayer based on Proverbs 16:11
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Proverbs 16:11, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Weight and balance are judgments of the Lord: and his work all the weights of the bag. Lord, grant that all business dealings may be conducted with honesty and justice, as in Your sight. Amen.
+```
+
+### cpl-0468 · printed p. 306 (PDF p. 316) · WORK AND FINANCES PRAYERS › Prayer for Financial Wisdom
+
+- **Printed title:** Prayer based on Proverbs 3:9–10
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Proverbs 3:9–10, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Honour the Lord with thy substance, and give him of the first of all thy fruits: and thy barns shall be filled with abundance. Lord, grant me the wisdom to put You first in the use of all that You have given me. Amen.
+```
+
+### cpl-0471 · printed p. 308 (PDF p. 318) · WORK AND FINANCES PRAYERS › Prayer During Debt
+
+- **Printed title:** Prayer based on Romans 13:8
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Romans 13:8, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Owe no man any thing, but to love one another.
+Lord, help me to discharge my debts as soon as I am able, and grant that in all things I may walk in justice and charity. Amen.
+```
+
+### cpl-0486 · printed p. 316 (PDF p. 326) · WORK AND FINANCES PRAYERS › Prayer for Farmers
+
+- **Printed title:** Prayer based on Psalm 104
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Psalm 103:14 (Hebrew numbering 104:14), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Bringing forth grass for cattle, and herb for the service of men. That thou mayst bring bread out of the earth. Lord, bless the work of farmers and make the earth yield its increase for the good of all. Amen.
+```
+
+### cpl-0495 · printed p. 321 (PDF p. 331) · WORK AND FINANCES PRAYERS › Prayer for Emergency Services
+
+- **Printed title:** Prayer based on John 15:13
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. John 15:13, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Greater love than this no man hath, that a man lay down his life for his friends. Lord, bless all who are ready to risk their lives for the safety of others, and grant them the reward of their selfless love. Amen.
+```
+
+### cpl-0501 · printed p. 324 (PDF p. 334) · FAITH AND SPIRITUAL GROWTH PRAYERS › Prayer for Love of God
+
+- **Printed title:** Prayer Based on 1 John 4:19
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. 1 John 4:19, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Let us therefore love God, because God first hath loved us.
+Lord, increase my love for You each day, that my heart may respond ever more fully to the love You have already given me.
+```
+
+### cpl-0507 · printed p. 328 (PDF p. 338) · FAITH AND SPIRITUAL GROWTH PRAYERS › Prayer for Obedience
+
+- **Printed title:** Prayer based on the words of Christ
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Luke 22:42, Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Father, if thou wilt, remove this chalice from me: but yet not my will, but thine be done.
+```
+
+### cpl-0534 · printed p. 344 (PDF p. 354) · FAITH AND SPIRITUAL GROWTH PRAYERS › Prayer Before Reading Scripture
+
+- **Printed title:** Prayer based on Psalm 119
+- **Printed text was:** RSV © NCC / KJV (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Psalm 118:105, 18, 34 (Hebrew numbering 119), Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Thy word is a lamp to my feet, and a light to my paths.
+Open thou my eyes: and I will consider the wondrous things of
+thy law.
+Give me understanding, and I will search thy law; and I will keep it with my whole heart. Amen.
+```
+
+### cpl-0549 · printed p. 353 (PDF p. 363) · FAITH AND SPIRITUAL GROWTH PRAYERS › 1. Prayer for Seminarians
+
+- **Printed title:** Prayer for Vocations (based on the words of Christ)
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Matthew 9:37–38, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Lord, You told us: “The harvest indeed is great, but the labourers are few. Pray ye therefore the Lord of the harvest, that he send forth labourers into his harvest.” Strengthen those You have already called to the priesthood, and raise up many more labourers for Your vineyard. Amen.
+```
+
+### cpl-0555 · printed p. 357 (PDF p. 367) · FAITH AND SPIRITUAL GROWTH PRAYERS › 2. Prayer for Missionaries
+
+- **Printed title:** Prayer based on the Great Commission
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Matthew 28:19–20, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Going therefore, teach ye all nations; baptizing them in the name of the Father, and of the Son, and of the Holy Ghost. Teaching them to observe all things whatsoever I have commanded you: and behold I am with you all days, even to the consummation of the world. Lord, strengthen all missionaries with this promise of Your presence. Amen.
+```
+
+### cpl-0558 · printed p. 359 (PDF p. 369) · FAITH AND SPIRITUAL GROWTH PRAYERS › 2. Prayer for Missionaries
+
+- **Printed title:** Prayer based on the words of Christ
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Matthew 5:14, 16, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+You are the light of the world…
+So let your light shine before men, that they may see your good works, and glorify your Father who is in heaven. Lord, make all catechists true lights of faith. Amen.
+```
+
 ### cpl-0573 · printed p. 368 (PDF p. 378) · THE CHRISTIAN LIFE PRAYERS › Prayer at Noon
 
 - **Printed title:** Prayer Based on Psalm 121:5–6
@@ -734,6 +1273,28 @@ The sun shall not burn thee by day: nor the moon by night.
 Lord, be my shelter in the heat of this day.
 ```
 
+### cpl-0586 · printed p. 374 (PDF p. 384) · THE CHRISTIAN LIFE PRAYERS › Prayer Before a Meal
+
+- **Printed title:** Grace Based on Psalm 145
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Psalm 144:15–16 (Hebrew numbering 145:15–16), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+The eyes of all hope in thee, O Lord: and thou givest them meat in due season. Thou openest thy hand, and fillest with blessing every living creature. Bless us and these Your gifts. Amen.
+```
+
+### cpl-0594 · printed p. 379 (PDF p. 389) · THE CHRISTIAN LIFE PRAYERS › Prayer Before Studying
+
+- **Printed title:** Scriptural Petition
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Proverbs 9:10, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+The fear of the Lord is the beginning of wisdom: and the knowledge of the holy is prudence (Proverbs 9:10). Lord, grant me this holy fear and this true knowledge, that all I learn may lead me to You. Amen.
+```
+
 ### cpl-0596 · printed p. 380 (PDF p. 390) · THE CHRISTIAN LIFE PRAYERS › Prayer Before Exercise
 
 - **Printed title:** Words of St. Paul
@@ -744,6 +1305,17 @@ Lord, be my shelter in the heat of this day.
 ```text
 I chastise my body, and bring it into subjection…
 I can do all these things in him who strengtheneth me.
+```
+
+### cpl-0598 · printed p. 381 (PDF p. 391) · THE CHRISTIAN LIFE PRAYERS › Prayer Before Important Events
+
+- **Printed title:** Prayer Based on 2 Timothy 1:7
+- **Printed text was:** KJV wording (Crown rights in the UK) (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. 2 Timothy 1:7, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+For God hath not given us the spirit of fear: but of power, and of love, and of sobriety. Lord, steady my spirit before this event, and let Your power, not my fear, take the lead.
 ```
 
 ### cpl-0599 · printed p. 381 (PDF p. 391) · THE CHRISTIAN LIFE PRAYERS › Prayer Before Important Events
@@ -766,6 +1338,114 @@ Take courage, and be strong. Fear not and be not dismayed: because the Lord thy 
 
 ```text
 Sing joyfully to God, all the earth: serve ye the Lord with gladness. Come in before his presence with exceeding great joy. Know ye that the Lord he is God: he made us, and not we ourselves. We are his people and the sheep of his pasture. Go ye into his gates with praise, into his courts with hymns: and give glory to him. Praise ye his name: for the Lord is sweet, his mercy endureth for ever, and his truth to generation and generation. Amen.
+```
+
+### cpl-0608 · printed p. 386 (PDF p. 396) · THE CHRISTIAN LIFE PRAYERS › Birthday Prayer
+
+- **Printed title:** Prayer Based on Psalm 90:12
+- **Printed text was:** RSV/NAB wording (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Psalm 89:12 (Hebrew numbering 90:12), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Make thy right hand known: and men learned in heart, in wisdom.
+Let Your favour be upon me, Lord, and establish the work of my hands for this new year of life.
+```
+
+### cpl-0609 · printed p. 387 (PDF p. 397) · THE CHRISTIAN LIFE PRAYERS › Birthday Prayer
+
+- **Printed title:** Priestly Blessing
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Numbers 6:24–26, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+The Lord bless thee, and keep thee.
+The Lord shew his face to thee, and have mercy on thee.
+The Lord turn his countenance to thee, and give thee peace throughout this new year of your life. Amen.
+```
+
+### cpl-0613 · printed p. 390 (PDF p. 400) · TIMES OF LOSS PRAYERS › Prayer at the Death of a Loved One
+
+- **Printed title:** Prayer Based on John 11:25–26
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. John 11:25–26, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+“I am the resurrection and the life,” says the Lord.
+“He that believeth in me, although he be dead, shall live: and every one that liveth, and believeth in me, shall not die for ever.” Lord, into Your hands we commend the soul of our beloved, trusting in Your promise of eternal life.
+```
+
+### cpl-0632 · printed p. 402 (PDF p. 412) · TIMES OF LOSS PRAYERS › Prayer for Souls in Purgatory
+
+- **Printed title:** De Profundis (Psalm 130) for the Holy Souls
+- **Printed text was:** A modern copyrighted psalter (Grail/NABRE-style) (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Psalm 129:1–6 (Hebrew numbering 130), Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Out of the depths I have cried to thee, O Lord: Lord, hear my voice.
+Let thy ears be attentive to the voice of my supplication.
+If thou, O Lord, wilt mark iniquities: Lord, who shall stand it?
+For with thee there is merciful forgiveness: and by reason of thy law, I have waited for thee, O Lord.
+My soul hath relied on his word: my soul hath hoped in the Lord. From the morning watch even until night, let Israel hope in the Lord. Amen.
+```
+
+### cpl-0654 · printed p. 416 (PDF p. 426) · SOCIETY AND THE WORLD PRAYERS › Prayer for the Sick
+
+- **Printed title:** Prayer Based on James 5:14–15
+- **Printed text was:** RSV © NCC (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. James 5:14–15, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Is any man sick among you?
+Let him bring in the priests of the church, and let them pray over him, anointing him with oil in the name of the Lord. And the prayer of faith shall save the sick man: and the Lord shall raise him up. Lord, raise up this sick one according to Your will. Amen.
+```
+
+### cpl-0658 · printed p. 418 (PDF p. 428) · SOCIETY AND THE WORLD PRAYERS › Prayer for World Leaders
+
+- **Printed title:** Prayer for Those in Authority (inspired by 1 Timothy 2)
+- **Printed text was:** NABRE © CCD (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. 1 Timothy 2:2, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+We pray, as the Apostle asks, for kings, and for all that are in high station: that we may lead a quiet and a peaceable life in all piety and chastity. Lord, grant our world leaders the wisdom to govern for the common good, the courage to pursue peace, and the humility to serve rather than dominate. May they protect the dignity of every human person, especially the weakest. Amen.
+```
+
+### cpl-0702 · printed p. 446 (PDF p. 456) · Seasonal and Liturgical Prayers › Prayer During Holy Week
+
+- **Printed title:** Short Aspiration Based on Philippians 2:8
+- **Printed text was:** RSV/NAB wording (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Philippians 2:8, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+He humbled himself, becoming obedient unto death, even to the death of the cross. Lord, may I follow You in humble obedience this Holy Week.
+```
+
+### cpl-0705 · printed p. 448 (PDF p. 458) · Seasonal and Liturgical Prayers › Prayer for Palm Sunday
+
+- **Printed title:** Short Palm Sunday Aspiration
+- **Printed text was:** RSV wording (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Matthew 21:9, Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Hosanna to the son of David: Blessed is he that cometh in the name of the Lord. Amen.
+```
+
+### cpl-0729 · printed p. 458 (PDF p. 468) · Seasonal and Liturgical Prayers › Prayer for All Souls’ Day
+
+- **Printed title:** Prayer Based on Wisdom 3:1–3
+- **Printed text was:** RSV/NAB wording (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Wisdom 3:1–3, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+But the souls of the just are in the hand of God, and the torment of death shall not touch them. In the sight of the unwise they seemed to die… but they are in peace. Lord, grant this peace to all the faithful departed.
 ```
 
 
@@ -827,4 +1507,4 @@ The app’s own small library (lib/data/prayer_library.dart) also used copyright
 - Scripture quotations marked Douay-Rheims are from the Douay-Rheims Bible, Challoner revision, which is in the public domain.
 - Translations from the Latin, Polish, Spanish and Umbrian originals marked as ours © Modern Life Press.
 - Splendor Paternae Gloriae tr. Robert Bridges (1899); Veni Sancte Spiritus tr. Edward Caswall (1849); “All creatures of our God and King”, William H. Draper (1919): public domain.
-- Check still needed: King James Version quotations (Crown rights in the UK, administered by Cambridge University Press) and the other short NRSV/RSV quotations not listed above.
+- The second pass (part C) switched every Scripture quotation I could identify in RSV, ESV, NABRE, a modern psalter or the King James Version to the Douay-Rheims. Short Gospel phrases used as ordinary prayer language (for example “Not my will but Yours be done”) and the ELLC canticles were left as they are.

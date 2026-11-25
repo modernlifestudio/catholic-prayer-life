@@ -78,34 +78,34 @@
 "recall": 0.91,
 "problems": [],
 "title": "Oración basada en Juan 11:25–26",
-"back": "\"I am the resurrection and the life,\" says the Lord. \"Whoever believes in me, though he die, shall live, and everyone who lives and believes in me shall never die.\" Lord, into your hands we commend the soul of our loved one, trusting in your promise of eternal life."
+"back": "“I am the resurrection and the life,” says the Lord. “He who believes in me, although he be dead, shall live: and everyone who lives and believes in me shall not die for ever.” Lord, into your hands we commend the soul of our beloved, trusting in your promise of eternal life."
 },
 {
 "id": "cpl-0613",
 "lang": "fr",
 "ok": true,
-"recall": 0.77,
+"recall": 0.91,
 "problems": [],
-"title": "Prière fondée sur Jean 11, 25–26",
-"back": "\"I am the resurrection and the life,\" says the Lord. \"Whoever believes in me, even if he dies, will live; and whoever lives and believes in me will never die.\" Lord, into your hands we commend the soul of the one we love, trusting in your promise of eternal life."
+"title": "Prière d’après Jean 11:25–26",
+"back": "“I am the resurrection and the life,” says the Lord. “He who believes in me, although he be dead, shall live: and everyone who lives and believes in me shall not die for ever.” Lord, into your hands we commend the soul of our beloved, trusting in your promise of eternal life."
 },
 {
 "id": "cpl-0613",
 "lang": "pt",
 "ok": true,
-"recall": 0.82,
+"recall": 0.91,
 "problems": [],
-"title": "Oração baseada em João 11,25–26",
-"back": "\"I am the resurrection and the life,\" says the Lord. \"Whoever believes in me, even if he dies, will live, and everyone who lives and believes in me will never die.\" Lord, into your hands we commend the soul of our loved one, trusting in your promise of eternal life."
+"title": "Oração baseada em João 11:25–26",
+"back": "“I am the resurrection and the life,” says the Lord. “He who believes in me, although he be dead, shall live: and everyone who lives and believes in me shall not die for ever.” Lord, into your hands we commend the soul of our beloved, trusting in your promise of eternal life."
 },
 {
 "id": "cpl-0613",
 "lang": "it",
 "ok": true,
-"recall": 0.77,
+"recall": 0.91,
 "problems": [],
-"title": "Preghiera basata su Giovanni 11,25–26",
-"back": "\"I am the resurrection and the life,\" says the Lord. \"Whoever believes in me, even if he dies, will live; and whoever lives and believes in me will never die.\" Lord, into your hands we commend the soul of the person we love, trusting in your promise of eternal life."
+"title": "Preghiera da Giovanni 11:25–26",
+"back": "“I am the resurrection and the life,” says the Lord. “He who believes in me, although he be dead, shall live: and everyone who lives and believes in me shall not die for ever.” Lord, into your hands we commend the soul of our beloved, trusting in your promise of eternal life."
 },
 {
 "id": "cpl-0614",
@@ -719,37 +719,37 @@
 "id": "cpl-0632",
 "lang": "es",
 "ok": true,
-"recall": 0.83,
+"recall": 0.97,
 "problems": [],
-"title": "De profundis (Salmo 130) por las almas santas",
-"back": "From the depths I cry to you, Lord; Lord, hear my voice! Let your ears be attentive to the voice of my pleading. If you keep account of offenses, Lord, who can stand? But from you comes forgiveness, that you may be revered. I trust in the Lord; my soul waits on his word, more than the watchman waits for the dawn. Amen."
+"title": "De profundis (Salmo 130) por las almas del purgatorio",
+"back": "Out of the depths I have cried to you, O Lord: Lord, hear my voice. Let your ears be attentive to the voice of my supplication. If you, O Lord, will mark iniquities: Lord, who shall stand it? For with you there is merciful forgiveness: and by reason of your law, I have waited for you, O Lord. My soul has relied on his word: my soul has hoped in the Lord. From the morning watch even until night, let Israel hope in the Lord. Amen."
 },
 {
 "id": "cpl-0632",
 "lang": "fr",
 "ok": true,
-"recall": 0.75,
+"recall": 0.97,
 "problems": [],
-"title": "De profundis (Psaume 130) pour les âmes du Purgatoire",
-"back": "From the depths I cry to you, Lord; Lord, hear my voice! Let your ear be attentive to the voice of my pleading. If you keep account of faults, Lord, who then will stand? But with you is forgiveness, so that you may be revered. I hope in the Lord; my soul waits for his word, more than watchmen wait for the dawn. Amen."
+"title": "De profundis (Psaume 130) pour les âmes du purgatoire",
+"back": "Out of the depths I have cried to you, O Lord: Lord, hear my voice. Let your ears be attentive to the voice of my supplication. If you, O Lord, will mark iniquities: Lord, who shall stand it? For with you there is merciful forgiveness: and by reason of your law, I have waited for you, O Lord. My soul has relied on his word: my soul has hoped in the Lord. From the morning watch even until night, let Israel hope in the Lord. Amen."
 },
 {
 "id": "cpl-0632",
 "lang": "pt",
 "ok": true,
-"recall": 0.92,
+"recall": 0.97,
 "problems": [],
-"title": "De profundis (Salmo 130) pelas almas do Purgatório",
-"back": "From the depths I cry to you, Lord; Lord, hear my voice! Let your ears be attentive to the voice of my pleading. If you, Lord, take account of iniquities, Lord, who can stand? But with you is forgiveness, that you may be revered. I trust in the Lord; my soul waits for his word, more than the watchmen wait for the dawn. Amen."
+"title": "De profundis (Salmo 130) pelas almas do purgatório",
+"back": "Out of the depths I have cried to you, O Lord: Lord, hear my voice. Let your ears be attentive to the voice of my supplication. If you, O Lord, will mark iniquities: Lord, who shall stand it? For with you there is merciful forgiveness: and by reason of your law, I have waited for you, O Lord. My soul has relied on his word: my soul has hoped in the Lord. From the morning watch even until night, let Israel hope in the Lord. Amen."
 },
 {
 "id": "cpl-0632",
 "lang": "it",
 "ok": true,
-"recall": 0.92,
+"recall": 0.97,
 "problems": [],
-"title": "De profundis (Salmo 130) per le anime del Purgatorio",
-"back": "From the depths I cry to you, O Lord; Lord, hear my voice! Let your ears be attentive to the voice of my pleading. If you mark iniquities, Lord, who can stand? But with you is forgiveness, that you may be revered. I trust in the Lord; my soul waits for his word, more than watchmen for the dawn. Amen."
+"title": "De profundis (Salmo 130) per le anime del purgatorio",
+"back": "Out of the depths I have cried to you, O Lord: Lord, hear my voice. Let your ears be attentive to the voice of my supplication. If you, O Lord, will mark iniquities: Lord, who shall stand it? For with you there is merciful forgiveness: and by reason of your law, I have waited for you, O Lord. My soul has relied on his word: my soul has hoped in the Lord. From the morning watch even until night, let Israel hope in the Lord. Amen."
 },
 {
 "id": "cpl-0634",
@@ -1187,37 +1187,37 @@
 "id": "cpl-0702",
 "lang": "es",
 "ok": true,
-"recall": 0.92,
+"recall": 1.0,
 "problems": [],
-"title": "Breve jaculatoria basada en Filipenses 2:8",
-"back": "Christ humbled himself, becoming obedient to death, even death on a cross. Lord, may I follow you in humble obedience this Holy Week."
+"title": "Breve aspiración basada en Filipenses 2:8",
+"back": "He humbled himself, becoming obedient unto death, even to the death of the cross. Lord, may I follow you in humble obedience this Holy Week."
 },
 {
 "id": "cpl-0702",
 "lang": "fr",
 "ok": true,
-"recall": 0.92,
+"recall": 1.0,
 "problems": [],
-"title": "Courte invocation d’après Philippiens 2, 8",
-"back": "Christ humbled himself, becoming obedient to death, even death on the cross. Lord, may I follow you in humble obedience in this Holy Week."
+"title": "Brève invocation d’après Philippiens 2:8",
+"back": "He humbled himself, becoming obedient unto death, even to the death of the cross. Lord, may I follow you in humble obedience this Holy Week."
 },
 {
 "id": "cpl-0702",
 "lang": "pt",
 "ok": true,
-"recall": 0.92,
+"recall": 1.0,
 "problems": [],
-"title": "Breve jaculatória baseada em Filipenses 2,8",
-"back": "Christ humbled himself, becoming obedient to death, even death on a cross. Lord, may I follow you in humble obedience this Holy Week."
+"title": "Breve jaculatória baseada em Filipenses 2:8",
+"back": "He humbled himself, becoming obedient unto death, even to the death of the cross. Lord, may I follow you in humble obedience this Holy Week."
 },
 {
 "id": "cpl-0702",
 "lang": "it",
 "ok": true,
-"recall": 0.92,
+"recall": 1.0,
 "problems": [],
-"title": "Breve giaculatoria da Filippesi 2,8",
-"back": "Christ humbled himself, becoming obedient to death, even death on a cross. Lord, may I follow you in humble obedience in this Holy Week."
+"title": "Breve giaculatoria da Filippesi 2:8",
+"back": "He humbled himself, becoming obedient unto death, even to the death of the cross. Lord, may I follow you in humble obedience this Holy Week."
 },
 {
 "id": "cpl-0704",
@@ -1259,37 +1259,37 @@
 "id": "cpl-0705",
 "lang": "es",
 "ok": true,
-"recall": 1.0,
+"recall": 0.86,
 "problems": [],
-"title": "Breve jaculatoria del Domingo de Ramos",
-"back": "Hosanna to the Son of David! Blessed is he who comes in the name of the Lord. Amen."
+"title": "Breve aspiración del Domingo de Ramos",
+"back": "Hosanna to the Son of David: Blessed is he who comes in the name of the Lord. Amen."
 },
 {
 "id": "cpl-0705",
 "lang": "fr",
 "ok": true,
-"recall": 1.0,
+"recall": 0.86,
 "problems": [],
-"title": "Courte invocation du dimanche des Rameaux",
-"back": "Hosanna to the Son of David! Blessed be he who comes in the name of the Lord. Amen."
+"title": "Brève invocation du dimanche des Rameaux",
+"back": "Hosanna to the Son of David: Blessed is he who comes in the name of the Lord. Amen."
 },
 {
 "id": "cpl-0705",
 "lang": "pt",
 "ok": true,
-"recall": 1.0,
+"recall": 0.86,
 "problems": [],
 "title": "Breve jaculatória do Domingo de Ramos",
-"back": "Hosanna to the Son of David! Blessed is he who comes in the name of the Lord. Amen."
+"back": "Hosanna to the Son of David: Blessed is he who comes in the name of the Lord. Amen."
 },
 {
 "id": "cpl-0705",
 "lang": "it",
 "ok": true,
-"recall": 1.0,
+"recall": 0.86,
 "problems": [],
 "title": "Breve giaculatoria della Domenica delle Palme",
-"back": "Hosanna to the Son of David! Blessed is he who comes in the name of the Lord. Amen."
+"back": "Hosanna to the Son of David: Blessed is he who comes in the name of the Lord. Amen."
 },
 {
 "id": "cpl-0707",
@@ -1835,37 +1835,37 @@
 "id": "cpl-0729",
 "lang": "es",
 "ok": true,
-"recall": 0.88,
+"recall": 1.0,
 "problems": [],
 "title": "Oración basada en Sabiduría 3:1–3",
-"back": "The souls of the righteous are in the hand of God, and no torment will reach them. In the eyes of the foolish they seemed to have died, but they are at peace. Lord, grant this peace to all the faithful departed."
+"back": "But the souls of the just are in the hand of God, and the torment of death shall not touch them. In the sight of the unwise they seemed to die… but they are in peace. Lord, grant this peace to all the faithful departed."
 },
 {
 "id": "cpl-0729",
 "lang": "fr",
 "ok": true,
-"recall": 0.82,
+"recall": 1.0,
 "problems": [],
-"title": "Prière d’après Sagesse 3, 1–3",
-"back": "The souls of the righteous are in the hand of God, and no torment will touch them. In the eyes of the foolish they seemed to die, but they are at peace. Lord, grant this peace to all the faithful departed."
+"title": "Prière d’après Sagesse 3:1–3",
+"back": "But the souls of the just are in the hand of God, and the torment of death shall not touch them. In the sight of the unwise they seemed to die… but they are in peace. Lord, grant this peace to all the faithful departed."
 },
 {
 "id": "cpl-0729",
 "lang": "pt",
 "ok": true,
-"recall": 0.94,
+"recall": 1.0,
 "problems": [],
-"title": "Oração baseada em Sabedoria 3,1–3",
-"back": "The souls of the righteous are in the hand of God, and no torment will touch them. In the eyes of the foolish they seemed to have died, but they are at peace. Lord, grant this peace to all the faithful departed."
+"title": "Oração baseada em Sabedoria 3:1–3",
+"back": "But the souls of the just are in the hand of God, and the torment of death shall not touch them. In the sight of the unwise they seemed to die… but they are in peace. Lord, grant this peace to all the faithful departed."
 },
 {
 "id": "cpl-0729",
 "lang": "it",
 "ok": true,
-"recall": 0.76,
+"recall": 1.0,
 "problems": [],
-"title": "Preghiera basata su Sapienza 3,1–3",
-"back": "The souls of the righteous are in the hands of God, and no torment will touch them. In the eyes of the foolish they seemed to die, but they are at peace. Lord, grant this peace to all the faithful departed."
+"title": "Preghiera da Sapienza 3:1–3",
+"back": "But the souls of the just are in the hand of God, and the torment of death shall not touch them. In the sight of the unwise they seemed to die… but they are in peace. Lord, grant this peace to all the faithful departed."
 },
 {
 "id": "cpl-0622",
@@ -3783,37 +3783,37 @@
 "id": "cpl-0337",
 "lang": "es",
 "ok": true,
-"recall": 0.88,
+"recall": 1.0,
 "problems": [],
 "title": "Oración de alabanza agradecida",
-"back": "Bless the Lord, my soul, and let all my being bless his holy name. Bless the Lord, my soul, and do not forget any of his benefits. Amen."
+"back": "Bless the Lord, O my soul: and let all that is within me bless his holy name. Bless the Lord, O my soul, and never forget all he has done for you. Amen."
 },
 {
 "id": "cpl-0337",
 "lang": "fr",
 "ok": true,
-"recall": 0.88,
+"recall": 1.0,
 "problems": [],
 "title": "Prière de louange reconnaissante",
-"back": "Bless the Lord, O my soul, and let all my being bless his holy name. Bless the Lord, O my soul, and forget none of his benefits. Amen."
+"back": "Bless the Lord, O my soul: and let all that is within me bless his holy name. Bless the Lord, O my soul, and never forget all he has done for you. Amen."
 },
 {
 "id": "cpl-0337",
 "lang": "pt",
 "ok": true,
-"recall": 0.88,
+"recall": 1.0,
 "problems": [],
 "title": "Oração de louvor agradecido",
-"back": "Bless, O my soul, the Lord, and all that is in me bless his holy name. Bless, O my soul, the Lord, and do not forget any of his benefits. Amen."
+"back": "Bless the Lord, O my soul: and let all that is within me bless his holy name. Bless the Lord, O my soul, and never forget all he has done for you. Amen."
 },
 {
 "id": "cpl-0337",
 "lang": "it",
 "ok": true,
-"recall": 0.88,
+"recall": 1.0,
 "problems": [],
 "title": "Preghiera di lode riconoscente",
-"back": "Bless the Lord, my soul, and all that is in me bless his holy name. Bless the Lord, my soul, and do not forget all his benefits. Amen."
+"back": "Bless the Lord, O my soul: and let all that is within me bless his holy name. Bless the Lord, O my soul, and never forget all he has done for you. Amen."
 },
 {
 "id": "cpl-0338",
@@ -3855,37 +3855,37 @@
 "id": "cpl-0339",
 "lang": "es",
 "ok": true,
-"recall": 0.92,
+"recall": 1.0,
 "problems": [],
 "title": "Oración basada en 1 Tesalonicenses 5:16–18",
-"back": "Be always joyful, pray without ceasing, give thanks in every circumstance; because this is the will of God in Christ Jesus for you."
+"back": "Always rejoice. Pray without ceasing. In all things give thanks; for this is the will of God in Christ Jesus concerning you all."
 },
 {
 "id": "cpl-0339",
 "lang": "fr",
 "ok": true,
-"recall": 0.92,
+"recall": 1.0,
 "problems": [],
-"title": "Prière inspirée de 1 Thessaloniciens 5, 16–18",
-"back": "Be always in joy, pray without ceasing, give thanks in every circumstance; for this is the will of God for you in Christ Jesus."
+"title": "Prière d’après 1 Thessaloniciens 5:16–18",
+"back": "Always rejoice. Pray without ceasing. In all things give thanks; for this is the will of God in Christ Jesus concerning you all."
 },
 {
 "id": "cpl-0339",
 "lang": "pt",
 "ok": true,
-"recall": 0.92,
+"recall": 1.0,
 "problems": [],
-"title": "Oração baseada em 1 Tessalonicenses 5,16–18",
-"back": "Be always joyful, pray without ceasing, give thanks in all circumstances; because this is the will of God in Christ Jesus for you."
+"title": "Oração baseada em 1 Tessalonicenses 5:16–18",
+"back": "Always rejoice. Pray without ceasing. In all things give thanks; for this is the will of God in Christ Jesus concerning you all."
 },
 {
 "id": "cpl-0339",
 "lang": "it",
 "ok": true,
-"recall": 0.92,
+"recall": 1.0,
 "problems": [],
-"title": "Preghiera da 1 Tessalonicesi 5,16–18",
-"back": "Be always joyful, pray without ceasing, in every circumstance give thanks; for this is the will of God in Christ Jesus for you."
+"title": "Preghiera da 1 Tessalonicesi 5:16–18",
+"back": "Always rejoice. Pray without ceasing. In all things give thanks; for this is the will of God in Christ Jesus concerning you all."
 },
 {
 "id": "cpl-0340",
@@ -5027,37 +5027,37 @@
 "id": "cpl-0371",
 "lang": "es",
 "ok": true,
-"recall": 0.77,
+"recall": 1.0,
 "problems": [],
 "title": "Oración basada en Isaías 40:31",
-"back": "Those who wait for the Lord will renew their strength; they will rise up in flight like eagles; they will run and not grow weary; they will walk and not grow faint."
+"back": "But those who hope in the Lord shall renew their strength, they shall take wings as eagles, they shall run and not be weary, they shall walk and not faint."
 },
 {
 "id": "cpl-0371",
 "lang": "fr",
 "ok": true,
-"recall": 0.77,
+"recall": 1.0,
 "problems": [],
-"title": "Prière inspirée d’Isaïe 40, 31",
-"back": "Those who hope in the Lord renew their strength; they spread their wings like eagles; they run without growing weary; they walk without fainting."
+"title": "Prière d’après Isaïe 40:31",
+"back": "But those who hope in the Lord shall renew their strength, they shall take wings as eagles, they shall run and not be weary, they shall walk and not faint."
 },
 {
 "id": "cpl-0371",
 "lang": "pt",
 "ok": true,
-"recall": 0.77,
+"recall": 1.0,
 "problems": [],
-"title": "Oração baseada em Isaías 40,31",
-"back": "Those who wait for the Lord renew their strength; they rise up like eagles; they run and do not grow weary; they walk and do not faint."
+"title": "Oração baseada em Isaías 40:31",
+"back": "But those who hope in the Lord shall renew their strength, they shall take wings as eagles, they shall run and not be weary, they shall walk and not faint."
 },
 {
 "id": "cpl-0371",
 "lang": "it",
 "ok": true,
-"recall": 0.62,
+"recall": 1.0,
 "problems": [],
-"title": "Preghiera da Isaia 40,31",
-"back": "Those who hope in the Lord regain strength; they put on wings like eagles; they run without growing weary; they walk without tiring."
+"title": "Preghiera da Isaia 40:31",
+"back": "But those who hope in the Lord shall renew their strength, they shall take wings as eagles, they shall run and not be weary, they shall walk and not faint."
 },
 {
 "id": "cpl-0372",
@@ -5351,37 +5351,37 @@
 "id": "cpl-0381",
 "lang": "es",
 "ok": true,
-"recall": 0.78,
+"recall": 0.9,
 "problems": [],
 "title": "Oración tradicional para los nuevos comienzos",
-"back": "Create in me, O God, a pure heart, and renew within me a firm spirit. (Psalm 51:10) Amen."
+"back": "Create a clean heart in me, O God: and renew a right spirit within me. (Psalm 50:12) Amen."
 },
 {
 "id": "cpl-0381",
 "lang": "fr",
 "ok": true,
-"recall": 0.89,
+"recall": 0.9,
 "problems": [],
-"title": "Prière traditionnelle pour les nouveaux commencements",
-"back": "Create in me a pure heart, O God, and renew deep within me a right spirit. (Psalm 51:10) Amen."
+"title": "Prière traditionnelle pour un nouveau départ",
+"back": "Create a clean heart in me, O God: and renew a right spirit within me. (Psalm 50:12) Amen."
 },
 {
 "id": "cpl-0381",
 "lang": "pt",
 "ok": true,
-"recall": 0.89,
+"recall": 0.9,
 "problems": [],
 "title": "Oração tradicional para os novos começos",
-"back": "Create in me, O God, a pure heart, and renew within me a right spirit. (Psalm 51:10) Amen."
+"back": "Create a clean heart in me, O God: and renew a right spirit within me. (Psalm 50:12) Amen."
 },
 {
 "id": "cpl-0381",
 "lang": "it",
 "ok": true,
-"recall": 0.67,
+"recall": 0.9,
 "problems": [],
 "title": "Preghiera tradizionale per i nuovi inizi",
-"back": "Create in me, O God, a pure heart, renew in me a firm spirit. (Psalm 51:10) Amen."
+"back": "Create a clean heart in me, O God: and renew a right spirit within me. (Psalm 50:12) Amen."
 },
 {
 "id": "cpl-0382",
@@ -5423,73 +5423,73 @@
 "id": "cpl-0383",
 "lang": "es",
 "ok": true,
-"recall": 0.74,
+"recall": 0.95,
 "problems": [],
-"title": "Oración mientras espero los tiempos de Dios",
-"back": "Lord, my times are in your hands. While I wait, purify my desires, strengthen my faith and prepare me for all that you want to give me or deny me. Help me to make good use of this time of waiting. Amen."
+"title": "Oración mientras espero el tiempo de Dios",
+"back": "Lord, my lot is in your hands. While I wait, purify my desires, strengthen my faith, and prepare me for whatever you will give or withhold. Help me to use this waiting time well. Amen."
 },
 {
 "id": "cpl-0383",
 "lang": "fr",
 "ok": true,
-"recall": 0.84,
+"recall": 0.95,
 "problems": [],
 "title": "Prière en attendant l’heure de Dieu",
-"back": "Lord, my times are in your hand. While I wait, purify my desires, strengthen my faith and prepare me for all that you will want to give or refuse. Help me to live this time of waiting well. Amen."
+"back": "Lord, my lot is in your hands. While I wait, purify my desires, strengthen my faith, and prepare me for whatever you will give or withhold. Help me to use this waiting time well. Amen."
 },
 {
 "id": "cpl-0383",
 "lang": "pt",
 "ok": true,
-"recall": 0.68,
+"recall": 0.95,
 "problems": [],
 "title": "Oração enquanto espero o tempo de Deus",
-"back": "Lord, my days are in your hands. While I wait, purify my desires, strengthen my faith and prepare me for all that you want to give or deny. Help me to make good use of this time of waiting. Amen."
+"back": "Lord, my lot is in your hands. While I wait, purify my desires, strengthen my faith, and prepare me for whatever you will give or withhold. Help me to use this waiting time well. Amen."
 },
 {
 "id": "cpl-0383",
 "lang": "it",
 "ok": true,
-"recall": 0.74,
+"recall": 0.95,
 "problems": [],
 "title": "Preghiera nell’attesa dei tempi di Dio",
-"back": "Lord, my days are in your hands. While I wait, purify my desires, strengthen my faith and prepare me for all that you will want to give me or deny me. Help me to live this time of waiting well. Amen."
+"back": "Lord, my lot is in your hands. While I wait, purify my desires, strengthen my faith, and prepare me for whatever you will give or withhold. Help me to use this waiting time well. Amen."
 },
 {
 "id": "cpl-0384",
 "lang": "es",
 "ok": true,
-"recall": 0.9,
+"recall": 1.0,
 "problems": [],
 "title": "Oración tradicional de espera paciente",
-"back": "My soul waits for the Lord more than the watchmen for the dawn. (Psalm 130:6) Jesus, I trust in you. Amen."
+"back": "My soul has hoped in the Lord. From the morning watch even until night, let Israel hope in the Lord. (Psalm 129:5–6) Jesus, I trust in you. Amen."
 },
 {
 "id": "cpl-0384",
 "lang": "fr",
 "ok": true,
-"recall": 0.9,
+"recall": 1.0,
 "problems": [],
 "title": "Prière traditionnelle d’attente patiente",
-"back": "My soul waits for the Lord more than the watchmen wait for the dawn. (Psalm 130:6) Jesus, I trust in you. Amen."
+"back": "My soul has hoped in the Lord. From the morning watch even until night, let Israel hope in the Lord. (Psalm 129:5–6) Jesus, I trust in you. Amen."
 },
 {
 "id": "cpl-0384",
 "lang": "pt",
 "ok": true,
-"recall": 0.9,
+"recall": 1.0,
 "problems": [],
 "title": "Oração tradicional de espera paciente",
-"back": "My soul waits for the Lord more than the watchmen the dawn. (Psalm 130:6) Jesus, I trust in you. Amen."
+"back": "My soul has hoped in the Lord. From the morning watch even until night, let Israel hope in the Lord. (Psalm 129:5–6) Jesus, I trust in you. Amen."
 },
 {
 "id": "cpl-0384",
 "lang": "it",
 "ok": true,
-"recall": 0.9,
+"recall": 1.0,
 "problems": [],
-"title": "Preghiera tradizionale di paziente attesa",
-"back": "My soul waits for the Lord more than the watchmen the dawn. (Psalm 130:6) Jesus, I trust in you. Amen."
+"title": "Preghiera tradizionale di attesa paziente",
+"back": "My soul has hoped in the Lord. From the morning watch even until night, let Israel hope in the Lord. (Psalm 129:5–6) Jesus, I trust in you. Amen."
 },
 {
 "id": "cpl-0385",
@@ -6730,25 +6730,25 @@
 "recall": 1.0,
 "problems": [],
 "title": "Oración basada en Éxodo 23:20",
-"back": "Behold, I send an angel before you to guard you on the way and to bring you to the place I have prepared for you. Lord, send your angel before us on this journey."
+"back": "Behold, I will send my angel, who shall go before you, and keep you on your journey, and bring you into the place that I have prepared. Lord, send your angel before us on this journey."
 },
 {
 "id": "cpl-0311",
 "lang": "fr",
 "ok": true,
-"recall": 0.92,
+"recall": 1.0,
 "problems": [],
-"title": "Prière inspirée de l’Exode 23, 20",
-"back": "Behold, I send an angel before you to guard you on the way and to lead you to the place I have prepared. Lord, send your angel before us during this journey."
+"title": "Prière d’après Exode 23:20",
+"back": "Behold, I will send my angel, who shall go before you, and keep you on your journey, and bring you into the place that I have prepared. Lord, send your angel before us on this journey."
 },
 {
 "id": "cpl-0311",
 "lang": "pt",
 "ok": true,
-"recall": 0.92,
+"recall": 1.0,
 "problems": [],
-"title": "Oração baseada em Êxodo 23,20",
-"back": "Behold, I send an angel before you to guard you on the way and to lead you to the place I have prepared. Lord, send your angel before us on this journey."
+"title": "Oração baseada em Êxodo 23:20",
+"back": "Behold, I will send my angel, who shall go before you, and keep you on your journey, and bring you into the place that I have prepared. Lord, send your angel before us on this journey."
 },
 {
 "id": "cpl-0311",
@@ -6756,8 +6756,8 @@
 "ok": true,
 "recall": 1.0,
 "problems": [],
-"title": "Preghiera da Esodo 23,20",
-"back": "Behold, I send an angel before you to guard you on the way and to bring you into the place I have prepared. Lord, send your angel before us on this journey."
+"title": "Preghiera da Esodo 23:20",
+"back": "Behold, I will send my angel, who shall go before you, and keep you on your journey, and bring you into the place that I have prepared. Lord, send your angel before us on this journey."
 },
 {
 "id": "cpl-0312",
@@ -8175,37 +8175,37 @@
 "id": "cpl-0586",
 "lang": "es",
 "ok": true,
-"recall": 0.94,
+"recall": 0.73,
 "problems": [],
 "title": "Bendición de la mesa basada en el Salmo 145",
-"back": "The eyes of all look to you, Lord, and you give them their food in due season. You open your hand and satisfy every living thing with favours. Bless us and these your gifts. Amen."
+"back": "The eyes of all hope in you, O Lord: and you give them food in due season. You open your hand, and fill with blessing every living creature. Bless us and these your gifts. Amen."
 },
 {
 "id": "cpl-0586",
 "lang": "fr",
 "ok": true,
-"recall": 0.88,
+"recall": 0.73,
 "problems": [],
-"title": "Bénédicité inspiré du Psaume 145",
-"back": "The eyes of all are turned to you, Lord, and you give them food in due season. You open your hand and satisfy with goodness every living thing. Bless us, and these gifts that come from you. Amen."
+"title": "Bénédicité d’après le Psaume 145",
+"back": "The eyes of all hope in you, O Lord: and you give them food in due season. You open your hand, and fill with blessing every living creature. Bless us and these your gifts. Amen."
 },
 {
 "id": "cpl-0586",
 "lang": "pt",
 "ok": true,
-"recall": 1.0,
+"recall": 0.73,
 "problems": [],
-"title": "Oração à mesa baseada no Salmo 145",
-"back": "The eyes of all look to you, Lord, and you give them their food in due season. You open your hand and satisfy the desire of every living thing. Bless us and these your gifts. Amen."
+"title": "Bênção da mesa baseada no Salmo 145",
+"back": "The eyes of all hope in you, O Lord: and you give them food in due season. You open your hand, and fill with blessing every living creature. Bless us and these your gifts. Amen."
 },
 {
 "id": "cpl-0586",
 "lang": "it",
 "ok": true,
-"recall": 0.94,
+"recall": 0.73,
 "problems": [],
-"title": "Preghiera a tavola dal Salmo 145",
-"back": "The eyes of all are turned to you, Lord, and you give them food in due season. You open your hand and satisfy the desire of every living thing. Bless us and these your gifts. Amen."
+"title": "Benedizione della mensa dal Salmo 145",
+"back": "The eyes of all hope in you, O Lord: and you give them food in due season. You open your hand, and fill with blessing every living creature. Bless us and these your gifts. Amen."
 },
 {
 "id": "cpl-0587",
@@ -8466,7 +8466,7 @@
 "recall": 1.0,
 "problems": [],
 "title": "Petición bíblica",
-"back": "The fear of the Lord is the beginning of wisdom, and knowledge of the Holy One is understanding (Proverbs 9:10). Lord, grant me this holy fear and this true knowledge, that all I learn may lead me to you. Amen."
+"back": "The fear of the Lord is the beginning of wisdom: and the knowledge of the holy is prudence (Proverbs 9:10). Lord, grant me this holy fear and this true knowledge, that all I learn may lead me to you. Amen."
 },
 {
 "id": "cpl-0594",
@@ -8475,7 +8475,7 @@
 "recall": 1.0,
 "problems": [],
 "title": "Demande tirée de l’Écriture",
-"back": "The fear of the Lord is the beginning of wisdom, and the knowledge of the Holy One is understanding (Proverbs 9:10). Lord, grant me this holy fear and this true knowledge, so that all I learn may lead me to you. Amen."
+"back": "The fear of the Lord is the beginning of wisdom: and the knowledge of the holy is prudence (Proverbs 9:10). Lord, grant me this holy fear and this true knowledge, that all I learn may lead me to you. Amen."
 },
 {
 "id": "cpl-0594",
@@ -8483,8 +8483,8 @@
 "ok": true,
 "recall": 1.0,
 "problems": [],
-"title": "Pedido bíblico",
-"back": "The fear of the Lord is the beginning of wisdom, and knowledge of the Holy One is understanding (Proverbs 9:10). Lord, grant me this holy fear and this true knowledge, that all I learn may lead me to you. Amen."
+"title": "Petição bíblica",
+"back": "The fear of the Lord is the beginning of wisdom: and the knowledge of the holy is prudence (Proverbs 9:10). Lord, grant me this holy fear and this true knowledge, that all I learn may lead me to you. Amen."
 },
 {
 "id": "cpl-0594",
@@ -8493,7 +8493,7 @@
 "recall": 1.0,
 "problems": [],
 "title": "Supplica biblica",
-"back": "The fear of the Lord is the beginning of wisdom, and to know the Holy One is understanding (Proverbs 9:10). Lord, grant me this holy fear and this true knowledge, that all I learn may lead me to you. Amen."
+"back": "The fear of the Lord is the beginning of wisdom: and the knowledge of the holy is prudence (Proverbs 9:10). Lord, grant me this holy fear and this true knowledge, that all I learn may lead me to you. Amen."
 },
 {
 "id": "cpl-0595",
@@ -8610,16 +8610,16 @@
 "recall": 1.0,
 "problems": [],
 "title": "Oración basada en 2 Timoteo 1:7",
-"back": "God has not given me a spirit of fear, but of power, of love and of a sound mind. Lord, steady my spirit before this event, and let your power, not my fear, take the lead."
+"back": "For God has not given us the spirit of fear: but of power, and of love, and of sobriety. Lord, steady my spirit before this event, and let your power, not my fear, take the lead."
 },
 {
 "id": "cpl-0598",
 "lang": "fr",
 "ok": true,
-"recall": 0.87,
+"recall": 1.0,
 "problems": [],
-"title": "Prière inspirée de 2 Timothée 1, 7",
-"back": "God has not given me a spirit of fear, but a spirit of power, of love and of self-control. Lord, steady my spirit before this event, and let your power, not my fear, take the lead."
+"title": "Prière d’après 2 Timothée 1:7",
+"back": "For God has not given us the spirit of fear: but of power, and of love, and of sobriety. Lord, steady my spirit before this event, and let your power, not my fear, take the lead."
 },
 {
 "id": "cpl-0598",
@@ -8627,17 +8627,17 @@
 "ok": true,
 "recall": 1.0,
 "problems": [],
-"title": "Oração baseada em 2 Timóteo 1,7",
-"back": "God has not given me a spirit of fear, but of power, of love and of a sound mind. Lord, steady my spirit before this event, and let your power, and not my fear, take the lead."
+"title": "Oração baseada em 2 Timóteo 1:7",
+"back": "For God has not given us the spirit of fear: but of power, and of love, and of sobriety. Lord, steady my spirit before this event, and let your power, not my fear, take the lead."
 },
 {
 "id": "cpl-0598",
 "lang": "it",
 "ok": true,
-"recall": 0.93,
+"recall": 1.0,
 "problems": [],
-"title": "Preghiera da 2 Timoteo 1,7",
-"back": "God has not given me a spirit of fear, but of power, of love and of a sound mind. Lord, steady my spirit before this event, and let your power, not my fear, lead me."
+"title": "Preghiera da 2 Timoteo 1:7",
+"back": "For God has not given us the spirit of fear: but of power, and of love, and of sobriety. Lord, steady my spirit before this event, and let your power, not my fear, take the lead."
 },
 {
 "id": "cpl-0599",
@@ -8859,73 +8859,73 @@
 "id": "cpl-0608",
 "lang": "es",
 "ok": true,
-"recall": 0.87,
+"recall": 1.0,
 "problems": [],
 "title": "Oración basada en el Salmo 90:12",
-"back": "Teach me to number my days, that I may gain a wise heart. Let your favour be upon me, Lord, and establish the work of my hands in this new year of life."
+"back": "Make your right hand known: and men learned in heart, in wisdom. Let your favour be upon me, Lord, and establish the work of my hands for this new year of life."
 },
 {
 "id": "cpl-0608",
 "lang": "fr",
 "ok": true,
-"recall": 0.87,
+"recall": 1.0,
 "problems": [],
-"title": "Prière inspirée du Psaume 90, 12",
-"back": "Teach me to number my days, that I may gain a wise heart. Let your favour be upon me, Lord, and establish the work of my hands in this new year of life."
+"title": "Prière d’après le Psaume 90:12",
+"back": "Make your right hand known: and men learned in heart, in wisdom. Let your favour be upon me, Lord, and establish the work of my hands for this new year of life."
 },
 {
 "id": "cpl-0608",
 "lang": "pt",
 "ok": true,
-"recall": 0.87,
+"recall": 1.0,
 "problems": [],
-"title": "Oração baseada no Salmo 90,12",
-"back": "Teach me to number my days, that I may gain a wise heart. Let your favour be upon me, Lord, and establish the work of my hands in this new year of life."
+"title": "Oração baseada no Salmo 90:12",
+"back": "Make your right hand known: and men learned in heart, in wisdom. Let your favour be upon me, Lord, and establish the work of my hands for this new year of life."
 },
 {
 "id": "cpl-0608",
 "lang": "it",
 "ok": true,
-"recall": 0.93,
+"recall": 1.0,
 "problems": [],
-"title": "Preghiera dal Salmo 90,12",
-"back": "Teach me to number my days and I will gain wisdom of heart. Let your favour be upon me, Lord, and establish the work of my hands in this new year of life."
+"title": "Preghiera dal Salmo 90:12",
+"back": "Make your right hand known: and men learned in heart, in wisdom. Let your favour be upon me, Lord, and establish the work of my hands for this new year of life."
 },
 {
 "id": "cpl-0609",
 "lang": "es",
 "ok": true,
-"recall": 0.88,
+"recall": 0.93,
 "problems": [],
 "title": "Bendición sacerdotal",
-"back": "May the Lord bless you and keep you. May the Lord make his face shine upon you and be gracious to you. May the Lord turn his face toward you and give you peace throughout this new year of your life. Amen."
+"back": "The Lord bless you and keep you. The Lord show his face to you and have mercy on you. The Lord turn his countenance to you and give you peace throughout this new year of your life. Amen."
 },
 {
 "id": "cpl-0609",
 "lang": "fr",
 "ok": true,
-"recall": 0.88,
+"recall": 0.93,
 "problems": [],
 "title": "Bénédiction sacerdotale",
-"back": "May the Lord bless you and keep you. May the Lord make his face shine upon you and be gracious to you. May the Lord turn his face toward you and give you peace throughout this new year of your life. Amen."
+"back": "The Lord bless you and keep you. The Lord show his face to you and have mercy on you. The Lord turn his countenance to you and give you peace throughout this new year of your life. Amen."
 },
 {
 "id": "cpl-0609",
 "lang": "pt",
 "ok": true,
-"recall": 0.88,
+"recall": 0.93,
 "problems": [],
 "title": "Bênção sacerdotal",
-"back": "May the Lord bless you and keep you. May the Lord make his face shine upon you and be gracious to you. May the Lord turn his face toward you and give you peace throughout this new year of your life. Amen."
+"back": "The Lord bless you and keep you. The Lord show his face to you and have mercy on you. The Lord turn his countenance to you and give you peace throughout this new year of your life. Amen."
 },
 {
 "id": "cpl-0609",
 "lang": "it",
 "ok": true,
-"recall": 0.88,
+"recall": 0.93,
 "problems": [],
 "title": "Benedizione sacerdotale",
-"back": "May the Lord bless you and keep you. May the Lord make his face shine upon you and be gracious to you. May the Lord turn his face toward you and give you peace throughout this new year of your life. Amen."
+"back": "The Lord bless you and keep you. The Lord show his face to you and have mercy on you. The Lord turn his countenance to you and give you peace throughout this new year of your life. Amen."
 },
 {
 "id": "cpl-0610",
@@ -9222,7 +9222,7 @@
 "recall": 1.0,
 "problems": [],
 "title": "Oración del hijo pródigo (Lucas 15:18–19)",
-"back": "Father, I have sinned against heaven and before you; I am no longer worthy to be called your son; treat me as one of your hired servants. Lord, receive me back as you received the prodigal, and clothe me again in the robe of your grace. Amen."
+"back": "Father, I have sinned against heaven and before you: I am not worthy to be called your son: make me as one of your hired servants. Lord, receive me back as you received the prodigal, and clothe me again in the robe of your grace. Amen."
 },
 {
 "id": "cpl-0251",
@@ -9231,7 +9231,7 @@
 "recall": 1.0,
 "problems": [],
 "title": "Prière du fils prodigue (Luc 15:18–19)",
-"back": "Father, I have sinned against heaven and before you; I am no longer worthy to be called your son; treat me as one of your hired servants. Lord, receive me back as you received the prodigal, and clothe me again in the robe of your grace. Amen."
+"back": "Father, I have sinned against heaven and before you: I am not worthy to be called your son: make me as one of your hired servants. Lord, receive me back as you received the prodigal, and clothe me again in the robe of your grace. Amen."
 },
 {
 "id": "cpl-0251",
@@ -9240,7 +9240,7 @@
 "recall": 1.0,
 "problems": [],
 "title": "Oração do filho pródigo (Lucas 15:18–19)",
-"back": "Father, I have sinned against heaven and before you; I am no longer worthy to be called your son; treat me as one of your hired servants. Lord, receive me back as you received the prodigal, and clothe me again in the robe of your grace. Amen."
+"back": "Father, I have sinned against heaven and before you: I am not worthy to be called your son: make me as one of your hired servants. Lord, receive me back as you received the prodigal, and clothe me again in the robe of your grace. Amen."
 },
 {
 "id": "cpl-0251",
@@ -9249,7 +9249,7 @@
 "recall": 1.0,
 "problems": [],
 "title": "Preghiera del figlio prodigo (Luca 15:18–19)",
-"back": "Father, I have sinned against heaven and before you; I am no longer worthy to be called your son; treat me as one of your hired servants. Lord, receive me back as you received the prodigal, and clothe me again in the robe of your grace. Amen."
+"back": "Father, I have sinned against heaven and before you: I am not worthy to be called your son: make me as one of your hired servants. Lord, receive me back as you received the prodigal, and clothe me again in the robe of your grace. Amen."
 },
 {
 "id": "cpl-0252",
@@ -9363,37 +9363,37 @@
 "id": "cpl-0255",
 "lang": "es",
 "ok": true,
-"recall": 0.94,
+"recall": 1.0,
 "problems": [],
 "title": "Oración basada en las Bienaventuranzas",
-"back": "Lord Jesus Christ, you said, “Blessed are the merciful, for they shall obtain mercy.” Yet I am so quick to condemn and so slow to forgive. Have mercy on me and teach me to show mercy. Amen."
+"back": "Lord Jesus Christ, you said, “Blessed are the merciful: for they shall obtain mercy.” Yet I am so quick to condemn and so slow to forgive. Have mercy on me and teach me to show mercy. Amen."
 },
 {
 "id": "cpl-0255",
 "lang": "fr",
 "ok": true,
-"recall": 0.94,
+"recall": 1.0,
 "problems": [],
 "title": "Prière d’après les Béatitudes",
-"back": "Lord Jesus Christ, you said, “Blessed are the merciful, for they shall obtain mercy.” Yet I am so quick to condemn and so slow to forgive. Have mercy on me and teach me to show mercy. Amen."
+"back": "Lord Jesus Christ, you said, “Blessed are the merciful: for they shall obtain mercy.” Yet I am so quick to condemn and so slow to forgive. Have mercy on me and teach me to show mercy. Amen."
 },
 {
 "id": "cpl-0255",
 "lang": "pt",
 "ok": true,
-"recall": 0.94,
+"recall": 1.0,
 "problems": [],
 "title": "Oração baseada nas Bem-aventuranças",
-"back": "Lord Jesus Christ, you said, “Blessed are the merciful, for they shall obtain mercy.” Yet I am so quick to condemn and so slow to forgive. Have mercy on me and teach me to show mercy. Amen."
+"back": "Lord Jesus Christ, you said, “Blessed are the merciful: for they shall obtain mercy.” Yet I am so quick to condemn and so slow to forgive. Have mercy on me and teach me to show mercy. Amen."
 },
 {
 "id": "cpl-0255",
 "lang": "it",
 "ok": true,
-"recall": 0.94,
+"recall": 1.0,
 "problems": [],
 "title": "Preghiera dalle Beatitudini",
-"back": "Lord Jesus Christ, you said, “Blessed are the merciful, for they shall obtain mercy.” Yet I am so quick to condemn and so slow to forgive. Have mercy on me and teach me to show mercy. Amen."
+"back": "Lord Jesus Christ, you said, “Blessed are the merciful: for they shall obtain mercy.” Yet I am so quick to condemn and so slow to forgive. Have mercy on me and teach me to show mercy. Amen."
 },
 {
 "id": "cpl-0256",
@@ -9903,37 +9903,37 @@
 "id": "cpl-0272",
 "lang": "es",
 "ok": true,
-"recall": 0.85,
+"recall": 1.0,
 "problems": [],
 "title": "Oración por la mansedumbre",
-"back": "Lord Jesus, you said, “Blessed are the meek, for they shall possess the land.” Deliver me from the spirit of anger and retaliation. Teach me to be slow to anger and quick to forgive, that I may find rest for my soul in you. Amen."
+"back": "Lord Jesus, you said, “Blessed are the meek: for they shall possess the land.” Deliver me from the spirit of anger and retaliation. Teach me to be slow to wrath and quick to forgive, that I may find rest for my soul in you. Amen."
 },
 {
 "id": "cpl-0272",
 "lang": "fr",
 "ok": true,
-"recall": 0.85,
+"recall": 1.0,
 "problems": [],
 "title": "Prière pour la douceur",
-"back": "Lord Jesus, you said, “Blessed are the meek, for they shall possess the land.” Deliver me from the spirit of anger and retaliation. Teach me to be slow to anger and quick to forgive, that I may find rest for my soul in you. Amen."
+"back": "Lord Jesus, you said, “Blessed are the meek: for they shall possess the land.” Deliver me from the spirit of anger and retaliation. Teach me to be slow to wrath and quick to forgive, that I may find rest for my soul in you. Amen."
 },
 {
 "id": "cpl-0272",
 "lang": "pt",
 "ok": true,
-"recall": 0.85,
+"recall": 1.0,
 "problems": [],
 "title": "Oração pela mansidão",
-"back": "Lord Jesus, you said, “Blessed are the meek, for they shall possess the land.” Deliver me from the spirit of anger and retaliation. Teach me to be slow to anger and quick to forgive, that I may find rest for my soul in you. Amen."
+"back": "Lord Jesus, you said, “Blessed are the meek: for they shall possess the land.” Deliver me from the spirit of anger and retaliation. Teach me to be slow to wrath and quick to forgive, that I may find rest for my soul in you. Amen."
 },
 {
 "id": "cpl-0272",
 "lang": "it",
 "ok": true,
-"recall": 0.85,
+"recall": 1.0,
 "problems": [],
 "title": "Preghiera per la mitezza",
-"back": "Lord Jesus, you said, “Blessed are the meek, for they shall possess the land.” Deliver me from the spirit of anger and retaliation. Teach me to be slow to anger and quick to forgive, that I may find rest for my soul in you. Amen."
+"back": "Lord Jesus, you said, “Blessed are the meek: for they shall possess the land.” Deliver me from the spirit of anger and retaliation. Teach me to be slow to wrath and quick to forgive, that I may find rest for my soul in you. Amen."
 },
 {
 "id": "cpl-0273",
@@ -10227,37 +10227,37 @@
 "id": "cpl-0282",
 "lang": "es",
 "ok": true,
-"recall": 0.93,
+"recall": 0.88,
 "problems": [],
 "title": "Aspiración tradicional por la pureza de corazón",
-"back": "Create in me a clean heart, O God, and renew a right spirit within me. (Psalm 51:10) Jesus, meek and humble of heart, make my heart like yours. Amen."
+"back": "Create a clean heart in me, O God: and renew a right spirit within me. (Psalm 50:12) Jesus, meek and humble of heart, make my heart like yours. Amen."
 },
 {
 "id": "cpl-0282",
 "lang": "fr",
 "ok": true,
-"recall": 0.93,
+"recall": 0.88,
 "problems": [],
 "title": "Invocation traditionnelle pour la pureté du cœur",
-"back": "Create in me a clean heart, O God, and renew a right spirit within me. (Psalm 51:10) Jesus, meek and humble of heart, make my heart like yours. Amen."
+"back": "Create a clean heart in me, O God: and renew a right spirit within me. (Psalm 50:12) Jesus, meek and humble of heart, make my heart like yours. Amen."
 },
 {
 "id": "cpl-0282",
 "lang": "pt",
 "ok": true,
-"recall": 0.93,
+"recall": 0.88,
 "problems": [],
 "title": "Jaculatória tradicional pela pureza de coração",
-"back": "Create in me a clean heart, O God, and renew a right spirit within me. (Psalm 51:10) Jesus, meek and humble of heart, make my heart like yours. Amen."
+"back": "Create a clean heart in me, O God: and renew a right spirit within me. (Psalm 50:12) Jesus, meek and humble of heart, make my heart like yours. Amen."
 },
 {
 "id": "cpl-0282",
 "lang": "it",
 "ok": true,
-"recall": 0.93,
+"recall": 0.88,
 "problems": [],
 "title": "Giaculatoria tradizionale per la purezza di cuore",
-"back": "Create in me a clean heart, O God, and renew a right spirit within me. (Psalm 51:10) Jesus, meek and humble of heart, make my heart like yours. Amen."
+"back": "Create a clean heart in me, O God: and renew a right spirit within me. (Psalm 50:12) Jesus, meek and humble of heart, make my heart like yours. Amen."
 },
 {
 "id": "cpl-0283",

@@ -1,7 +1,7 @@
 """Add/refresh the 'Replacements made' section in both copies of liturgical-copyright-audit.md."""
 import os
 here=os.path.dirname(os.path.abspath(__file__)); root=os.path.abspath(os.path.join(here,'..','..'))
-ns={}; exec(open(os.path.join(here,'replacements_a.py')).read(),ns); exec(open(os.path.join(here,'replacements_b.py')).read(),ns); R=ns['R']
+ns={}; exec(open(os.path.join(here,'replacements_a.py')).read(),ns); exec(open(os.path.join(here,'replacements_b.py')).read(),ns); exec(open(os.path.join(here,'replacements_c.py')).read(),ns); R=ns['R']
 H='## Replacements made (Tom’s decision, 25 Nov 2026 11:00 GMT)'
 rows=[H,'',
 'On release/1.2 (not built or released) the app now shows the texts below instead of the printed wording. Full texts, page numbers and new notes: /workspace/aso/book-replacement-texts.md (copy in docs/). Each replaced prayer shows its source under the title and the line “Not as printed in the book”, and Settings › Acknowledgements gives the credit lines. The Creed and the Acts of Contrition stay in English only (not machine-translated); the other replaced prayers are machine-translated like the rest. The app’s own library (lib/data/prayer_library.dart) also had ICEL or other copyrighted wording in the Nicene Creed, Compline, the Confiteor, Psalm 4 (NRSV) and the Divine Mercy Chaplet; these were replaced the same way.','',

@@ -142,6 +142,10 @@ On release/1.2 (not built or released) the app now shows the texts below instead
 | cpl-0015 | ICEL, The Roman Missal © 2010 (Creed) | public domain | Traditional English Nicene Creed of the pre-1970 Roman Missal (Credo in unum Deum), public domain |
 | cpl-0017 | ICEL, Rite of Penance © 1974 (Act of Contrition “My God, I am sorry for my sins with all my heart…”) | public domain | Traditional English Act of Contrition, as cpl-0016, public domain |
 | cpl-0101 | RSV-2CE (© NCC/Ignatius), and the label did not match the wording quoted in the note | public domain | Philippians 4:6–7, Douay-Rheims (Challoner), public domain |
+| cpl-0110 | RSV © NCC (found while translating the remaining chapters) | public domain | Lamentations 3:22–23, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0113 | RSV © NCC (found while translating the remaining chapters) | public domain | Matthew 5:44 and Luke 23:34, Douay-Rheims (Challoner), public domain |
+| cpl-0114 | RSV © NCC (found while translating the remaining chapters) | public domain | Psalm 54:13–15, 17, 23 (Hebrew numbering 55:12–14, 16, 22), Douay-Rheims (Challoner), public domain |
+| cpl-0120 | RSV © NCC (found while translating the remaining chapters) | public domain | Romans 15:13, Douay-Rheims (Challoner), public domain |
 | cpl-0135 | ICEL, The Liturgy of the Hours © 1973–75 (Night Prayer responsory and antiphon) | our translation | Compline: responsory “In manus tuas, Domine”, versicle “Custodi nos, Domine, ut pupillam oculi”, antiphon “Salva nos, Domine, vigilantes” |
 | cpl-0139 | ICEL, Book of Blessings © 1987 (Order for the Blessing of the Sick) | our translation | Rituale Romanum (1614, editio typica 1952), visitation of the sick, prayer “Respice, Domine, famulum tuum in infirmitate sui corporis laborantem” |
 | cpl-0173 | ICEL, The Roman Missal © 2010 (first sentence only) | public domain | First sentence: traditional “Domine, non sum dignus” (public domain); the rest is the book’s own wording, unchanged |
@@ -149,27 +153,70 @@ On release/1.2 (not built or released) the app now shows the texts below instead
 | cpl-0181 | ICEL, Pastoral Care of the Sick © 1982 (Commendation of the Dying) | our translation | Ordo unctionis infirmorum (1972) and Rituale Romanum, commendation of the dying: “Proficiscere, anima christiana, de hoc mundo” |
 | cpl-0214 | ICEL, Book of Blessings © 1987 (Blessing of a New Home) | our translation | Rituale Romanum (1614, editio typica 1952), blessing of homes, “Benedic, Domine Deus omnipotens, domum istam” |
 | cpl-0223 | Modern translation (uncertain; close to ICET/ELLC) | public domain | Luke 1:78–79, Douay-Rheims (Challoner), public domain; last sentence is the book’s own wording |
+| cpl-0224 | RSV © NCC (found while translating the remaining chapters) | public domain | Genesis 24:7, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0225 | RSV © NCC (found while translating the remaining chapters) | public domain | Tobias (Tobit) 5:21 (Vulgate numbering), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0226 | RSV © NCC (found while translating the remaining chapters) | public domain | Psalm 140:3 (Hebrew numbering 141:3), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0231 | RSV © NCC (found while translating the remaining chapters) | public domain | Psalm 50:17 and 140:3 (Hebrew numbering 51:15 and 141:3), Douay-Rheims (Challoner), public domain |
 | cpl-0241 | RSV © NCC (found during this pass); the text also began with a stray heading line | public domain | Psalm 50:3–6, 12–14 (Hebrew numbering 51), Douay-Rheims (Challoner), public domain |
 | cpl-0242 | (no change of wording; title and text were garbled by extraction) | label/extraction fix | The book’s own text, unchanged; the commentary on Psalm 51 that had been merged into it now sits with the psalm (cpl-0241) |
 | cpl-0250 | ICEL, Rite of Penance © 1974 (Act of Contrition) | public domain | Traditional English Act of Contrition, as cpl-0016, public domain |
+| cpl-0251 | RSV © NCC (found while translating the remaining chapters) | public domain | Luke 15:18–19, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0255 | RSV/NAB wording (found while translating the remaining chapters) | public domain | Matthew 5:7, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
 | cpl-0258 | Marians of the Immaculate Conception, Diary of St Faustina (English) © 1987, no. 476 | our translation | St Faustina Kowalska, “Jezu, ufam Tobie” and Diary 476 (Polish original) |
 | cpl-0259 | Marians of the Immaculate Conception, Diary of St Faustina (English) © 1987, no. 476 | our translation | St Faustina Kowalska (d. 1938), Diary 476, Polish original: “Ojcze Przedwieczny, ofiaruję Ci Ciało i Krew, Duszę i Bóstwo…” and “Dla Jego bolesnej męki miej miłosierdzie dla nas i całego świata” |
 | cpl-0265 | ESV © Crossway, Psalm 51:10–12 verbatim (found while translating the Forgiveness chapter) | public domain | Psalm 50:12–14 (Hebrew numbering 51:10–12), Douay-Rheims (Challoner), public domain |
+| cpl-0272 | RSV © NCC / KJV (found while translating the remaining chapters) | public domain | Matthew 5:4 (Vulgate numbering; 5:5 in modern Bibles), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
 | cpl-0278 | ESV © Crossway (found during this pass) | public domain | Luke 12:15, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0282 | KJV/ESV wording (KJV is under Crown rights in the UK) (found while translating the remaining chapters) | public domain | Psalm 50:12 (Hebrew numbering 51:10), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
 | cpl-0297 | ICEL, The Liturgy of the Hours © 1973–75 (Night Prayer) | our translation | Compline: “In manus tuas, Domine… Redemisti nos, Domine, Deus veritatis”; antiphon “Salva nos, Domine, vigilantes, custodi nos dormientes, ut vigilemus cum Christo et requiescamus in pace” |
+| cpl-0311 | RSV © NCC (found while translating the remaining chapters) | public domain | Exodus 23:20, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
 | cpl-0325 | ICEL, Book of Blessings © 1987 (Blessing of a Home) | our translation | Rituale Romanum (1614, editio typica 1952), blessing of a house and the Asperges, prayer “Exaudi nos, Domine sancte, Pater omnipotens, aeterne Deus” |
+| cpl-0337 | RSV © NCC / KJV (found while translating the remaining chapters) | public domain | Psalm 102:1–2 (Hebrew numbering 103:1–2), Douay-Rheims (Challoner), public domain |
+| cpl-0339 | RSV © NCC (found while translating the remaining chapters) | public domain | 1 Thessalonians 5:16–18, Douay-Rheims (Challoner), public domain |
 | cpl-0362 | Marians of the Immaculate Conception, Diary of St Faustina (English) © 1987, no. 950 | our translation | Roman Missal (1962), orationes diversae, “Deus, cui proprium est misereri semper et parcere” |
 | cpl-0363 | Marians of the Immaculate Conception, Diary of St Faustina (English) © 1987, no. 476 (second sentence; found during this pass) | our translation | First sentence: the book’s own wording; second: St Faustina, Diary 476, Polish original “Dla Jego bolesnej męki miej miłosierdzie dla nas i całego świata” |
 | cpl-0365 | Short quotation of the Vatican (Laudato si’) English translation | our translation | First line: William H. Draper, “All creatures of our God and King” (published 1919; Draper d. 1933), public domain; second sentence: our translation of the Cantico delle creature |
 | cpl-0366 | Likely the Vatican (Laudato si’) English translation | our translation | Cantico delle creature (Umbrian original) |
+| cpl-0371 | RSV © NCC (found while translating the remaining chapters) | public domain | Isaiah 40:31, Douay-Rheims (Challoner), public domain |
 | cpl-0376 | Kavanaugh and Rodriguez, The Collected Works of St John of the Cross (ICS Publications ©), Letter 19 | our translation | St John of the Cross, Letter 19 to Doña Juana de Pedraza (Segovia, 12 October 1589), Spanish original: “Viva en fe y esperanza, aunque sea a oscuras, que en esas tinieblas ampara Dios al alma…” |
+| cpl-0381 | KJV/ESV wording (KJV is under Crown rights in the UK) (found while translating the remaining chapters) | public domain | Psalm 50:12 (Hebrew numbering 51:10), Douay-Rheims (Challoner), public domain |
+| cpl-0383 | RSV © NCC (found while translating the remaining chapters) | public domain | Psalm 30:16 (Hebrew numbering 31:15), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0384 | RSV © NCC (found while translating the remaining chapters) | public domain | Psalm 129:5–6 (Hebrew numbering 130:5–6), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
 | cpl-0395 | ESV © Crossway, Psalm 51:10, 12 (found while translating the Forgiveness chapter) | public domain | Psalm 50:12, 14 (Hebrew numbering 51:10, 12), Douay-Rheims (Challoner), public domain |
 | cpl-0399 | RSV/NRSV (adapted) | public domain | Psalm 4:7, 9, Douay-Rheims (Challoner), public domain; last sentence is the book’s own wording |
+| cpl-0402 | RSV © NCC (found while translating the remaining chapters) | public domain | Matthew 19:6, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0404 | RSV © NCC (found while translating the remaining chapters) | public domain | Ephesians 5:25, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0407 | RSV © NCC (found while translating the remaining chapters) | public domain | Proverbs 31:10–12, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0411 | RSV © NCC (found while translating the remaining chapters) | public domain | Mark 10:14, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0414 | RSV © NCC (found while translating the remaining chapters) | public domain | Ecclesiasticus (Sirach) 3:4–5 (Vulgate numbering), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0416 | RSV © NCC (found while translating the remaining chapters) | public domain | Psalm 91:15 (Hebrew numbering 92:14), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0420 | RSV © NCC (found while translating the remaining chapters) | public domain | Psalm 102:17 (Hebrew numbering 103:17), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0421 | RSV © NCC (found while translating the remaining chapters) | public domain | Psalm 132:1 (Hebrew numbering 133:1), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
 | cpl-0424 | ICEL, Book of Blessings © 1987 (Blessing of Parents and an Adopted Child) | our translation | Roman Missal (1962), Feast of the Holy Family, collect “Domine Iesu Christe, qui Mariae et Ioseph subditus” |
+| cpl-0429 | RSV © NCC (found while translating the remaining chapters) | public domain | Luke 1:42, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0431 | RSV © NCC (found while translating the remaining chapters) | public domain | Psalm 138:13–14, 16 (Hebrew numbering 139:13–14, 16), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0437 | RSV © NCC (found while translating the remaining chapters) | public domain | John 17:21, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0442 | RSV © NCC (found while translating the remaining chapters) | public domain | Matthew 5:23–24, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0446 | RSV © NCC (found while translating the remaining chapters) | public domain | John 15:13–14, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0450 | RSV © NCC (found while translating the remaining chapters) | public domain | Psalm 89:17 (Hebrew numbering 90:17), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0452 | RSV © NCC (found while translating the remaining chapters) | public domain | Matthew 6:33, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0453 | RSV © NCC (found while translating the remaining chapters) | public domain | Philippians 4:19, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0459 | RSV © NCC (found while translating the remaining chapters) | public domain | Psalm 127:1–2 (Hebrew numbering 128:1–2), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0462 | RSV © NCC (found while translating the remaining chapters) | public domain | Proverbs 16:11, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0468 | RSV © NCC (found while translating the remaining chapters) | public domain | Proverbs 3:9–10, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0471 | RSV © NCC (found while translating the remaining chapters) | public domain | Romans 13:8, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0486 | RSV © NCC (found while translating the remaining chapters) | public domain | Psalm 103:14 (Hebrew numbering 104:14), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0495 | RSV © NCC (found while translating the remaining chapters) | public domain | John 15:13, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0501 | RSV © NCC (found while translating the remaining chapters) | public domain | 1 John 4:19, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0507 | RSV © NCC (found while translating the remaining chapters) | public domain | Luke 22:42, Douay-Rheims (Challoner), public domain |
 | cpl-0516 | ICEL, The Roman Missal © 2010 | public domain | Corpus Christi collect “Deus, qui nobis sub sacramento mirabili” (St Thomas Aquinas) in the traditional English of pre-1960 missals, public domain |
 | cpl-0527 | ICEL, The Roman Missal © 2010 (Communion Rite) | public domain | “Domine, non sum dignus” in the traditional English of pre-1970 missals (after Matthew 8:8), public domain |
+| cpl-0534 | RSV © NCC / KJV (found while translating the remaining chapters) | public domain | Psalm 118:105, 18, 34 (Hebrew numbering 119), Douay-Rheims (Challoner), public domain |
 | cpl-0543 | ICEL, The Roman Missal © 2010 | our translation | Roman Missal (2002), Masses for the Dead, for a deceased Bishop, collect “Deus, qui inter apostolicos sacerdotes famulum tuum N. episcopum” |
+| cpl-0549 | RSV © NCC (found while translating the remaining chapters) | public domain | Matthew 9:37–38, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
 | cpl-0553 | ICEL, Book of Blessings © 1987 (Blessing of Missionaries) | our translation | Roman Missal (1962), votive Mass for the Propagation of the Faith, collect “Deus, qui omnes homines vis salvos fieri” |
+| cpl-0555 | RSV © NCC (found while translating the remaining chapters) | public domain | Matthew 28:19–20, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0558 | RSV © NCC (found while translating the remaining chapters) | public domain | Matthew 5:14, 16, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
 | cpl-0565 | ICEL, The Liturgy of the Hours © 1973–75 (opening verse) with the ICET/ELLC doxology | public domain | Traditional “O God, come to my assistance; O Lord, make haste to help me” (Deus, in adiutorium meum intende, Ps 69/70:2) and the traditional Glory Be, as cpl-0333 |
 | cpl-0566 | (no change of wording; title and text were garbled by extraction) | label/extraction fix | ELLC 1988 Benedictus (unchanged wording); a stray commentary line and heading were removed from the text |
 | cpl-0568 | ICEL, The Liturgy of the Hours © 1973–75 (opening verse) | public domain | As cpl-0565 |
@@ -177,15 +224,24 @@ On release/1.2 (not built or released) the app now shows the texts below instead
 | cpl-0573 | NRSV © 1989 NCC | public domain | Psalm 120:5–6 (Hebrew numbering 121), Douay-Rheims (Challoner), public domain; last line is the book’s own wording |
 | cpl-0574 | ICEL, The Liturgy of the Hours © 1973–75 (Night Prayer antiphon) | our translation | Compline antiphon to the Nunc dimittis: “Salva nos, Domine, vigilantes, custodi nos dormientes, ut vigilemus cum Christo et requiescamus in pace” |
 | cpl-0576 | (no change of wording; title and text were garbled by extraction) | label/extraction fix | The book’s own text, unchanged; a stray commentary sentence and heading were removed from the text |
+| cpl-0586 | RSV © NCC (found while translating the remaining chapters) | public domain | Psalm 144:15–16 (Hebrew numbering 145:15–16), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0594 | RSV © NCC (found while translating the remaining chapters) | public domain | Proverbs 9:10, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
 | cpl-0596 | NKJV © Thomas Nelson (found during this pass) | public domain | 1 Corinthians 9:27 and Philippians 4:13, Douay-Rheims (Challoner), public domain |
+| cpl-0598 | KJV wording (Crown rights in the UK) (found while translating the remaining chapters) | public domain | 2 Timothy 1:7, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
 | cpl-0599 | ESV © Crossway (found during this pass) | public domain | Josue (Joshua) 1:9, Douay-Rheims (Challoner), public domain; last sentence is the book’s own wording |
 | cpl-0602 | New American Bible © CCD (likely) | public domain | Psalm 99:2–5 (Hebrew numbering 100), Douay-Rheims (Challoner), public domain (the app’s library already uses it) |
 | cpl-0604 | USCCB/ICEL, Book of Blessings © 1987 (New Year prayer) | our translation | Roman Missal (1962), prayer of thanksgiving “Deus, cuius misericordiae non est numerus” (traditionally said with the Te Deum on 31 December) |
 | cpl-0605 | ICEL, The Roman Missal © 2010 | our translation | Roman Missal (2002), Solemnity of Mary, Mother of God, collect “Deus, qui salutis aeternae, beatae Mariae virginitate fecunda” |
+| cpl-0608 | RSV/NAB wording (found while translating the remaining chapters) | public domain | Psalm 89:12 (Hebrew numbering 90:12), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0609 | RSV © NCC (found while translating the remaining chapters) | public domain | Numbers 6:24–26, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0613 | RSV © NCC (found while translating the remaining chapters) | public domain | John 11:25–26, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
 | cpl-0627 | ICEL, Order of Christian Funerals © 1985 | our translation | Funeral rite, responsory “Subvenite, Sancti Dei, occurrite, Angeli Domini” |
+| cpl-0632 | A modern copyrighted psalter (Grail/NABRE-style) (found while translating the remaining chapters) | public domain | Psalm 129:1–6 (Hebrew numbering 130), Douay-Rheims (Challoner), public domain |
 | cpl-0642 | ICEL, Book of Blessings © 1987 (prayer for victims of crime or oppression) | our translation | Roman Missal (1962), Mass in any tribulation, collect “Ne despicias, omnipotens Deus, populum tuum in afflictione clamantem” |
 | cpl-0646 | Pope Francis, Message for the World Day of Migrants and Refugees (© Libreria Editrice Vaticana) | public domain | Memorare to St Joseph, traditional (19th century), public domain |
 | cpl-0650 | Catholic Charities USA (adapted from the Roman Missal, ICEL © 2010) | public domain | Psalm 145:7–9 (Hebrew numbering 146), Douay-Rheims (Challoner), public domain |
+| cpl-0654 | RSV © NCC (found while translating the remaining chapters) | public domain | James 5:14–15, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
+| cpl-0658 | NABRE © CCD (found while translating the remaining chapters) | public domain | 1 Timothy 2:2, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
 | cpl-0676 | Likely the Vatican (Laudato si’) or a Franciscan English translation | our translation | St Francis of Assisi, Cantico delle creature (c. 1224–1226), Umbrian original “Altissimu, onnipotente, bon Signore” |
 | cpl-0677 | A bishops’ conference prayer for creation (copyright holder not confirmed) | public domain | Psalm 103:24, 30 (Hebrew numbering 104), Douay-Rheims (Challoner), public domain |
 | cpl-0678 | Pope Leo XIV, prayer intention for September 2025 (© Libreria Editrice Vaticana) | public domain | Daniel 3:57, 59, 74, 76 (Canticle of the Three Young Men), Douay-Rheims (Challoner), public domain |
@@ -194,7 +250,9 @@ On release/1.2 (not built or released) the app now shows the texts below instead
 | cpl-0692 | ICEL, The Liturgy of the Hours © 1973–75 (Office of Readings, Christmas) | our translation | St Leo the Great, Sermon 21 (1 on the Nativity), 3: “Agnosce, o christiane, dignitatem tuam” |
 | cpl-0693 | ICEL, The Roman Missal © 2010 (Gloria, first line) | public domain | Luke 2:14, Douay-Rheims (Challoner), public domain |
 | cpl-0697 | ICEL, The Roman Missal © 2010 | our translation | Roman Missal (2002), Ash Wednesday, collect “Concede nobis, Domine, praesidia militiae christianae sanctis inchoare ieiuniis” |
+| cpl-0702 | RSV/NAB wording (found while translating the remaining chapters) | public domain | Philippians 2:8, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
 | cpl-0703 | ICEL, The Roman Missal © 2010 | our translation | Roman Missal (2002), Palm Sunday of the Passion of the Lord, collect “Omnipotens sempiterne Deus, qui humano generi, ad imitandum humilitatis exemplum” |
+| cpl-0705 | RSV wording (found while translating the remaining chapters) | public domain | Matthew 21:9, Douay-Rheims (Challoner), public domain |
 | cpl-0706 | ICEL, The Roman Missal © 2010 | our translation | Roman Missal (2002), Evening Mass of the Lord’s Supper, collect “Sacratissimam, Deus, frequentantibus Cenam” |
 | cpl-0709 | ICEL, The Roman Missal © 2010 (Order of Mass) | our translation | Roman Missal (2002), Order of Mass, prayer before Communion “Domine Iesu Christe, Fili Dei vivi, qui ex voluntate Patris” |
 | cpl-0712 | ICEL, The Liturgy of the Hours © 1973–75 (likely) | our translation | Liturgia Horarum, Holy Saturday, collect “Omnipotens sempiterne Deus, cuius Unigenitus ad inferiora terrae descendit” |
@@ -203,5 +261,6 @@ On release/1.2 (not built or released) the app now shows the texts below instead
 | cpl-0721 | ICEL, The Roman Missal © 2010 (adapted) | our translation | Roman Missal (2002), Sixth Sunday in Ordinary Time, collect “Deus, qui te in rectis et sinceris manere pectoribus asseris” |
 | cpl-0724 | ICEL, The Roman Missal © 2010 | our translation | Roman Missal (2002), All Saints, collect “Omnipotens sempiterne Deus, qui nos omnium Sanctorum tuorum merita sub una tribuisti celebritate venerari” |
 | cpl-0728 | ICEL, The Roman Missal © 2010 | our translation | Roman Missal (2002), Commemoration of All the Faithful Departed, first Mass, collect “Preces nostras, quaesumus, Domine, benignus exaudi” |
+| cpl-0729 | RSV/NAB wording (found while translating the remaining chapters) | public domain | Wisdom 3:1–3, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
 
 Still undecided (not in Tom’s categories): cpl-0123, cpl-0335, cpl-0393, cpl-0515, cpl-0580, cpl-0585. Notes corrected: cpl-0316, cpl-0559 (the prayers are the book’s own wording).

@@ -2452,7 +2452,7 @@
       "chapter": "MENTAL AND EMOTIONAL WELLBEING PRAYERS",
       "section": "Prayer for Heartbreak",
       "category": "Prayer for Heartbreak",
-      "text": "The steadfast love of the Lord never ceases;\nHis mercies never come to an end; they are new every morning; great is Your faithfulness. Lord, in this heartbreak, let me hope in You, for You alone renew my heart each day.",
+      "text": "The mercies of the Lord that we are not consumed: because his commiserations have not failed.\nThey are new every morning, great is thy faithfulness. Lord, in this heartbreak, let me hope in You, for You alone renew my heart each day.",
       "rubric": null,
       "about": "Drawn from the Book of Lamentations (3:22–23), written amid the devastation of Jerusalem's fall, this passage has comforted the brokenhearted for centuries. The Church has long used it as a scriptural prayer of hope for those grieving loss or betrayal, trusting that God's mercy is renewed every morning regardless of the pain of the past.",
       "pdf_page_start": 133,
@@ -2464,8 +2464,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "1433d8e351e09dc2780b80da5e271c50fe27bb33347abc6632d8df6b77440d73",
-      "also_placed_as": []
+      "text_sha256": "dd38d920bfdba9df9a31e706443685846deeb8fa4e1217050a688f68c0263af3",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer Based on Lamentations 3:22–23",
+        "printed_sha256": "1433d8e351e09dc2780b80da5e271c50fe27bb33347abc6632d8df6b77440d73",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Lamentations 3:22–23, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0111",
@@ -2518,7 +2526,7 @@
       "chapter": "MENTAL AND EMOTIONAL WELLBEING PRAYERS",
       "section": "Prayer After Betrayal",
       "category": "Prayer After Betrayal",
-      "text": "But I say to you, Love your enemies and pray for those who persecute you… And Jesus said, “Father, forgive them, for they know not what they do.”",
+      "text": "But I say to you, Love your enemies… and pray for them that persecute and calumniate you… And Jesus said: Father, forgive them, for they know not what they do.",
       "rubric": null,
       "about": "Directly from Sacred Scripture — the words of Our Lord\nJesus Christ in the Sermon on the Mount and from the\nCross. These verses have been prayed by saints throughout history in response to betrayal (including Judas’ betrayal). They provide the highest model of forgiveness and are among the most powerful passages for healing after being betrayed.",
       "pdf_page_start": 135,
@@ -2530,8 +2538,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": true,
-      "text_sha256": "bce2e30c89e347e37a434dbc2366f10c0fba8de9c3878e47e7c914ae23187105",
-      "also_placed_as": []
+      "text_sha256": "c06842c1af904a1e3337740c6a9adcf802bb699de338df29dddb017079b56251",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Scripture – Matthew 5:44 & Luke 23:34",
+        "printed_sha256": "bce2e30c89e347e37a434dbc2366f10c0fba8de9c3878e47e7c914ae23187105",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Matthew 5:44 and Luke 23:34, Douay-Rheims (Challoner), public domain",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0114",
@@ -2540,7 +2556,7 @@
       "chapter": "MENTAL AND EMOTIONAL WELLBEING PRAYERS",
       "section": "Prayer After Betrayal",
       "category": "Prayer After Betrayal",
-      "text": "For it is not an enemy who taunts me — then I could bear it; it is not an adversary who deals insolently with me — then I could hide from him. But it is you, a man, my equal, my companion, my familiar friend. We used to hold sweet converse together; within God’s house we walked in fellowship… But I call upon God, and the Lord will save me… Cast your burden on the Lord, and He will sustain you; He will never permit the righteous to be moved.",
+      "text": "For if my enemy had reviled me, I would verily have borne with it. And if he that hated me had spoken great things against me, I would perhaps have hidden myself from him. But thou a man of one mind, my guide, and my familiar, who didst take sweetmeats together with me: in the house of God we walked with consent… But I have cried to God: and the Lord will save me… Cast thy care upon the Lord, and he shall sustain thee: he shall not suffer the just to waver for ever.",
       "rubric": null,
       "about": "This is Sacred Scripture (Psalm 55), traditionally prayed by the Church in times of betrayal by close friends or companions. It powerfully expresses the pain of broken trust while directing the wounded heart to cast its burden on the Lord, who sustains and delivers.",
       "pdf_page_start": 135,
@@ -2552,8 +2568,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": true,
-      "text_sha256": "9adf7ab8498dfc47d34781c2181da10e2ef79ff6e89fcb12c25e11426ceaf442",
-      "also_placed_as": []
+      "text_sha256": "0cca45455d1e532c530a59325b3dc5c2bc24f5ce1d26c3a2824d01a075ad4c24",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Scripture – Psalm 55:12-14, 16, 22",
+        "printed_sha256": "9adf7ab8498dfc47d34781c2181da10e2ef79ff6e89fcb12c25e11426ceaf442",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Psalm 54:13–15, 17, 23 (Hebrew numbering 55:12–14, 16, 22), Douay-Rheims (Challoner), public domain",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0115",
@@ -2672,7 +2696,7 @@
       "chapter": "MENTAL AND EMOTIONAL WELLBEING PRAYERS",
       "section": "Prayer for Hope",
       "category": "Prayer for Hope",
-      "text": "May the God of hope fill you with all joy and peace in believing, so that by the power of the Holy Spirit you may abound in hope.",
+      "text": "Now the God of hope fill you with all joy and peace in believing; that you may abound in hope, and in the power of the Holy Ghost.",
       "rubric": null,
       "about": "This is Sacred Scripture (St. Paul’s Letter to the Romans 15:13). It is a direct apostolic blessing and one of the most powerful Scriptural prayers for hope. The Church has prayed these words for centuries to invoke the Holy Spirit’s gift of abundant hope, especially in times of darkness or despair.",
       "pdf_page_start": 140,
@@ -2684,8 +2708,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "3a234d800fb3c58a7c69233feca7cd237057bd4069c9d7bd75799778019f2459",
-      "also_placed_as": []
+      "text_sha256": "c5c2aa6c3d0d46225e3cf32d834248d3996df7f4bf7b2a379a93e0c7260cae22",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Scripture – Romans 15:13",
+        "printed_sha256": "3a234d800fb3c58a7c69233feca7cd237057bd4069c9d7bd75799778019f2459",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Romans 15:13, Douay-Rheims (Challoner), public domain",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0121",
@@ -5016,7 +5048,7 @@
       "chapter": "GUIDANCE AND WISDOM PRAYERS",
       "section": "Prayer Before Travelling",
       "category": "Prayer Before Travelling",
-      "text": "The Lord, the God of heaven, will send His angel before you, so that you may go forth on your way in safety. Lord, go before us and clear our path.",
+      "text": "The Lord God of heaven… will send his angel before thee. Lord, go before us and clear our path.",
       "rubric": null,
       "about": "Drawn from Genesis 24:7, spoken as Abraham sent his servant on a long journey to find a bride for Isaac. This ancient assurance of divine guidance has long inspired the faithful to entrust their own travels to God's providence.",
       "pdf_page_start": 196,
@@ -5027,9 +5059,17 @@
       "about_printed_page": 186,
       "content_language": "en",
       "content_language_label": "English",
-      "excerpt_in_book": false,
-      "text_sha256": "3c5891bf254c8856867536d9201f13c0ac878d6d7af1802e4a59e81d4e01b27c",
-      "also_placed_as": []
+      "excerpt_in_book": true,
+      "text_sha256": "ff8f873e3337ad8a0e45a7d81c812be1cf7cc0e527b56bb789c42d1fc5d12fdc",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer Based on Genesis 24:7",
+        "printed_sha256": "3c5891bf254c8856867536d9201f13c0ac878d6d7af1802e4a59e81d4e01b27c",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Genesis 24:7, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0225",
@@ -5038,7 +5078,7 @@
       "chapter": "GUIDANCE AND WISDOM PRAYERS",
       "section": "Prayer Before Travelling",
       "category": "Prayer Before Travelling",
-      "text": "Go in safety; may God who is in heaven prosper your journey, and may His angel go with you. Lord, bless this journey as You blessed the road of Tobias.",
+      "text": "May you have a good journey, and God be with you in your way, and his angel accompany you. Lord, bless this journey as You blessed the road of Tobias.",
       "rubric": null,
       "about": "Drawn from Tobit 5:17, spoken as young Tobias set out on his journey accompanied unknowingly by the Archangel Raphael. The Book of Tobit has long been the Church's principal scriptural source for prayers of protection during travel.",
       "pdf_page_start": 196,
@@ -5050,8 +5090,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "6a225c36a4bd1d6f0ad9653bcf4bffc30d105f5e4f1e5fb8ed6a10b359bb88bd",
-      "also_placed_as": []
+      "text_sha256": "213c834d3881e991a61d7a6bdc1db9dc38003f020fbe78fff5e292b076583bde",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer Based on Tobit 5:17",
+        "printed_sha256": "6a225c36a4bd1d6f0ad9653bcf4bffc30d105f5e4f1e5fb8ed6a10b359bb88bd",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Tobias (Tobit) 5:21 (Vulgate numbering), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0226",
@@ -5060,7 +5108,7 @@
       "chapter": "GUIDANCE AND WISDOM PRAYERS",
       "section": "Prayer Before a Difficult Conversation",
       "category": "Prayer Before a Difficult Conversation",
-      "text": "Set a guard over my mouth, O Lord; keep watch over the door of my lips. Help me to speak the truth in love, with clarity, humility, and charity. Give me the right words and the right silence. Amen.",
+      "text": "Set a watch, O Lord, before my mouth: and a door round about my lips. Help me to speak the truth in love, with clarity, humility, and charity. Give me the right words and the right silence. Amen.",
       "rubric": null,
       "about": "Drawn from Psalm 141:3 and Ephesians 4:15, this prayer asks for control of the tongue and the grace to speak truthfully yet charitably. It is especially suited to conversations that risk conflict or misunderstanding.",
       "pdf_page_start": 197,
@@ -5072,8 +5120,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "b8e3ee2ce1255219316f0c452b9d989baad5451acf132c573b97236a649c6253",
-      "also_placed_as": []
+      "text_sha256": "839da39557c384830763d643ea5545ec46d49713eddf12d26dcbd219b5137448",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer for Guidance in Difficult Speech",
+        "printed_sha256": "b8e3ee2ce1255219316f0c452b9d989baad5451acf132c573b97236a649c6253",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Psalm 140:3 (Hebrew numbering 141:3), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0227",
@@ -5170,7 +5226,7 @@
       "chapter": "GUIDANCE AND WISDOM PRAYERS",
       "section": "Prayer Before Public Speaking",
       "category": "Prayer Before Public Speaking",
-      "text": "O Lord, open my lips, and my mouth shall declare Your praise. (Psalm 51:15) Place a guard over my mouth, O Lord; keep watch over the door of my lips. (Psalm 141:3) Amen.",
+      "text": "O Lord, thou wilt open my lips: and my mouth shall declare thy praise. (Psalm 50:17) Set a watch, O Lord, before my mouth: and a door round about my lips. (Psalm 140:3) Amen.",
       "rubric": null,
       "about": "These verses from the Psalms have been used for centuries in the Liturgy of the Hours and by the faithful before speaking, preaching, or important conversations.",
       "pdf_page_start": 199,
@@ -5182,8 +5238,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "444490a2089a6c8271119db908e226d14ff9d0deabd3d530be627b90f745195d",
-      "also_placed_as": []
+      "text_sha256": "d77d8705fd8cfa8a48cc00267d6563e8595541b52259159515d9f5e2c302e14b",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Traditional Prayer Before Speaking",
+        "printed_sha256": "444490a2089a6c8271119db908e226d14ff9d0deabd3d530be627b90f745195d",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Psalm 50:17 and 140:3 (Hebrew numbering 51:15 and 141:3), Douay-Rheims (Challoner), public domain",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0232",
@@ -5634,7 +5698,7 @@
       "chapter": "FORGIVENESS AND MERCY PRAYERS",
       "section": "Prayer for Forgiveness",
       "category": "Prayer for Forgiveness",
-      "text": "Father, I have sinned against heaven and before you;\nI am no longer worthy to be called your son; treat me as one of your hired servants. Lord, receive me back as You received the prodigal, and clothe me again in the robe of Your grace. Amen.",
+      "text": "Father, I have sinned against heaven, and before thee:\nI am not worthy to be called thy son: make me as one of thy hired servants. Lord, receive me back as You received the prodigal, and clothe me again in the robe of Your grace. Amen.",
       "rubric": null,
       "about": "Taken from the words of the returning prodigal son in\nLuke 15:18–19, this prayer echoes the parable Christ told to reveal the Father's eagerness to forgive. The Church has long recommended this scriptural cry as a model of humble confession and confident hope in God's mercy.",
       "pdf_page_start": 209,
@@ -5646,8 +5710,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "26a027785458d091f0fd561ccaefd059b421aebc23774ceab7c04586f8e76985",
-      "also_placed_as": []
+      "text_sha256": "6cc0f9696b7e00c42724ed97c45650de7467c434d1aacfac641c2d2bcac9d189",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer of the Prodigal Son (Luke 15:18–19)",
+        "printed_sha256": "26a027785458d091f0fd561ccaefd059b421aebc23774ceab7c04586f8e76985",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Luke 15:18–19, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0252",
@@ -5724,7 +5796,7 @@
       "chapter": "FORGIVENESS AND MERCY PRAYERS",
       "section": "Prayer to Forgive Others",
       "category": "Prayer to Forgive Others",
-      "text": "Lord Jesus Christ, You said, “Blessed are the merciful, for they shall receive mercy.” Yet I am so quick to condemn and so slow to forgive. Have mercy on me and teach me to show mercy. Amen.",
+      "text": "Lord Jesus Christ, You said, “Blessed are the merciful: for they shall obtain mercy.” Yet I am so quick to condemn and so slow to forgive. Have mercy on me and teach me to show mercy. Amen.",
       "rubric": null,
       "about": "Drawn from the spirit of the Beatitudes (Matthew 5:7) and used in litanies of mercy and forgiveness, this prayer confronts the penitent with Christ’s standard and asks for the grace to live it. It is especially useful when forgiveness feels difficult.",
       "pdf_page_start": 211,
@@ -5736,8 +5808,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "1a9704b45f972a86f206379bfbcf673f67d9acc946ced1a531ea40e7806a681e",
-      "also_placed_as": []
+      "text_sha256": "5203c8f860f66fee26e657458ac2b43d76334d804f9a6b6fb8de02fad50c5762",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer Based on the Beatitudes",
+        "printed_sha256": "1a9704b45f972a86f206379bfbcf673f67d9acc946ced1a531ea40e7806a681e",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Matthew 5:7, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV/NAB wording (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0256",
@@ -6122,7 +6202,7 @@
       "chapter": "FORGIVENESS AND MERCY PRAYERS",
       "section": "1. Prayer Against Anger",
       "category": "1. Prayer Against Anger",
-      "text": "Lord Jesus, You said, “Blessed are the meek, for they shall inherit the earth.” Deliver me from the spirit of anger and retaliation. Teach me to be slow to wrath and quick to forgive, that I may find rest for my soul in You. Amen.",
+      "text": "Lord Jesus, You said, “Blessed are the meek: for they shall possess the land.” Deliver me from the spirit of anger and retaliation. Teach me to be slow to wrath and quick to forgive, that I may find rest for my soul in You. Amen.",
       "rubric": null,
       "about": "Rooted in the Beatitude of meekness (Matthew 5:5) and\nChrist’s invitation to learn from His gentle heart (Matthew 11:29), this prayer seeks the interior freedom that comes from renouncing angry self-assertion.",
       "pdf_page_start": 219,
@@ -6134,8 +6214,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "e649abc4b4693e7116e55822f97bcd6530301ff470ffa87b78303e7df86fef30",
-      "also_placed_as": []
+      "text_sha256": "7b57ae95a733e912a226fe9e5b26d1b5f39b77aa0e53793a38af857f5b8447b8",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer for Meekness",
+        "printed_sha256": "e649abc4b4693e7116e55822f97bcd6530301ff470ffa87b78303e7df86fef30",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Matthew 5:4 (Vulgate numbering; 5:5 in modern Bibles), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC / KJV (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0273",
@@ -6350,7 +6438,7 @@
       "chapter": "FORGIVENESS AND MERCY PRAYERS",
       "section": "1. Prayer Against Lust",
       "category": "1. Prayer Against Lust",
-      "text": "Create in me a clean heart, O God, and renew a right spirit within me. (Psalm 51:10) Jesus, meek and humble of heart, make my heart like unto Thine. Amen.",
+      "text": "Create a clean heart in me, O God: and renew a right spirit within my bowels. (Psalm 50:12) Jesus, meek and humble of heart, make my heart like unto Thine. Amen.",
       "rubric": null,
       "about": "This combines the classic prayer of Psalm 51 (the Miserere) with the traditional Sacred Heart aspiration for humility and purity of heart. Both are long-standing texts in Catholic spiritual practice.",
       "pdf_page_start": 223,
@@ -6362,8 +6450,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "ef5c62b14cf363b53b069daabaeaf44219aabb79fecd39777f62b3ed690c99af",
-      "also_placed_as": []
+      "text_sha256": "f6e4445d9d281f2dde1be5ad8c6fb5e5acc6ff8f1c1adeaf3c234977f5a23def",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Traditional Aspiration for Purity of Heart",
+        "printed_sha256": "ef5c62b14cf363b53b069daabaeaf44219aabb79fecd39777f62b3ed690c99af",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Psalm 50:12 (Hebrew numbering 51:10), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "KJV/ESV wording (KJV is under Crown rights in the UK) (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0283",
@@ -6996,7 +7092,7 @@
       "chapter": "PROTECTION PRAYERS",
       "section": "Prayer for Safe Travel",
       "category": "Prayer for Safe Travel",
-      "text": "Behold, I send an angel before you to guard you on the way and to bring you to the place I have prepared. Lord, send Your angel before us on this journey.",
+      "text": "Behold I will send my angel, who shall go before thee, and keep thee in thy journey, and bring thee into the place that I have prepared. Lord, send Your angel before us on this journey.",
       "rubric": null,
       "about": "God's promise to Israel during the Exodus (23:20) assures His people of angelic guidance through unfamiliar and difficult terrain. The Church has long applied this verse to the protection of travelers on any journey.",
       "pdf_page_start": 236,
@@ -7008,8 +7104,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "eaf889aa8f373263c32a4cfd2cede3b69bf5513a1ad0f311823f4af37f5c2594",
-      "also_placed_as": []
+      "text_sha256": "55d572f3593c70e4260b687975cd816db6c416600c3ffda01290108f7d61e073",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer Based on Exodus 23:20",
+        "printed_sha256": "eaf889aa8f373263c32a4cfd2cede3b69bf5513a1ad0f311823f4af37f5c2594",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Exodus 23:20, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0312",
@@ -7584,7 +7688,7 @@
       "chapter": "GRATITUDE AND THANKSGIVING PRAYERS",
       "section": "Prayer of Gratitude",
       "category": "Prayer of Gratitude",
-      "text": "Bless the Lord, O my soul, and all that is within me, bless\nHis holy name. Bless the Lord, O my soul, and forget not all His benefits. Amen.",
+      "text": "Bless the Lord, O my soul: and let all that is within me bless\nhis holy name. Bless the Lord, O my soul, and never forget all he hath done for thee. Amen.",
       "rubric": null,
       "about": "Taken from the opening of Psalm 103, this prayer is one of the Church’s most beloved expressions of gratitude. It is prayed in the Liturgy of the Hours and has been used for centuries to stir the soul to remember and praise God for His countless gifts.",
       "pdf_page_start": 249,
@@ -7596,8 +7700,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "959a13876e624872de4a7a4ca4ed4d68a2031d90c2f202c119310ceef513407f",
-      "also_placed_as": []
+      "text_sha256": "4a2b23a29418b6e7a97393c71de4a8d26b7f19391d79b23517c566a1a772a323",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer of Grateful Praise",
+        "printed_sha256": "959a13876e624872de4a7a4ca4ed4d68a2031d90c2f202c119310ceef513407f",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Psalm 102:1–2 (Hebrew numbering 103:1–2), Douay-Rheims (Challoner), public domain",
+        "replaced": "RSV © NCC / KJV (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0338",
@@ -7628,7 +7740,7 @@
       "chapter": "GRATITUDE AND THANKSGIVING PRAYERS",
       "section": "Prayer of Gratitude",
       "category": "Prayer of Gratitude",
-      "text": "Rejoice always, pray without ceasing, give thanks in all circumstances; for this is the will of God in Christ Jesus for you.",
+      "text": "Always rejoice. Pray without ceasing. In all things give thanks; for this is the will of God in Christ Jesus concerning you all.",
       "rubric": null,
       "about": "St. Paul's threefold instruction to the Thessalonians\n(5:16–18) has long served the Church as a compact rule of life. It grounds gratitude not in favorable circumstances but in the constant will of God, making it a fitting prayer of thanksgiving for any moment, easy or hard.",
       "pdf_page_start": 249,
@@ -7640,8 +7752,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "3a5b2779d792fac35e5c6411cc3c9a11ab683309985bc48cad3d0af24203e02e",
-      "also_placed_as": []
+      "text_sha256": "d9160dbcc52a2ac11350ea44803bbfbd62b4c1e5a6b598528d7dd605af85d0b0",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer Based on 1 Thessalonians 5:16–18",
+        "printed_sha256": "3a5b2779d792fac35e5c6411cc3c9a11ab683309985bc48cad3d0af24203e02e",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "1 Thessalonians 5:16–18, Douay-Rheims (Challoner), public domain",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0340",
@@ -8364,7 +8484,7 @@
       "chapter": "HOPE AND JOY PRAYERS",
       "section": "Prayer for Hope",
       "category": "Prayer for Hope",
-      "text": "They who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
+      "text": "But they that hope in the Lord shall renew their strength, they shall take wings as eagles, they shall run and not be weary, they shall walk and not faint.",
       "rubric": null,
       "about": "Drawn from Isaiah 40:31, spoken to a people wearied by exile, this promise has long sustained the faithful in seasons when hope must be renewed through patient waiting on God rather than through visible progress.",
       "pdf_page_start": 264,
@@ -8376,8 +8496,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "82b68b8d5740bd1390dca26b82262d2324a2ead25d7ec2477853400f92d8b13f",
-      "also_placed_as": []
+      "text_sha256": "5cd68ffcd741aa2c5c91c7c8799356069cdfc81796506b7c1b9ce0288c6be86f",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer Based on Isaiah 40:31",
+        "printed_sha256": "82b68b8d5740bd1390dca26b82262d2324a2ead25d7ec2477853400f92d8b13f",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Isaiah 40:31, Douay-Rheims (Challoner), public domain",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0372",
@@ -8592,7 +8720,7 @@
       "chapter": "HOPE AND JOY PRAYERS",
       "section": "Prayer for New Beginnings",
       "category": "Prayer for New Beginnings",
-      "text": "Create in me a clean heart, O God, and renew a right spirit within me. (Psalm 51:10) Amen.",
+      "text": "Create a clean heart in me, O God: and renew a right spirit within my bowels. (Psalm 50:12) Amen.",
       "rubric": null,
       "about": "From Psalm 51 (the Miserere), the Church’s classic prayer of renewal and new beginning after sin or failure.",
       "pdf_page_start": 269,
@@ -8604,8 +8732,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "89ba8f9338dba8bb0115200a485e9b4a5c1d60291adc9ddadb30abd5b0b8500b",
-      "also_placed_as": []
+      "text_sha256": "d9ba0fd5a9ad3cd9b2f92cea2bfd563939a2371345c166ad215cc9af45d5baa2",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Traditional Prayer for New Beginnings",
+        "printed_sha256": "89ba8f9338dba8bb0115200a485e9b4a5c1d60291adc9ddadb30abd5b0b8500b",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Psalm 50:12 (Hebrew numbering 51:10), Douay-Rheims (Challoner), public domain",
+        "replaced": "KJV/ESV wording (KJV is under Crown rights in the UK) (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0382",
@@ -8636,7 +8772,7 @@
       "chapter": "HOPE AND JOY PRAYERS",
       "section": "Prayer During Waiting",
       "category": "Prayer During Waiting",
-      "text": "Lord, my times are in Your hand. While I wait, purify my desires, strengthen my faith, and prepare me for whatever You will give or withhold. Help me to use this waiting time well. Amen.",
+      "text": "Lord, my lots are in thy hands. While I wait, purify my desires, strengthen my faith, and prepare me for whatever You will give or withhold. Help me to use this waiting time well. Amen.",
       "rubric": null,
       "about": "Inspired by Psalm 31:15 and the spiritual counsel of St.\nFrancis de Sales, this prayer asks that the season of delay itself become a means of purification. It refuses to treat waiting as wasted time and seeks instead the fruit that only patient trust can bear.",
       "pdf_page_start": 270,
@@ -8648,8 +8784,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "7dcc5fe3f9ca6da35c84b1641d44cf31cea4cc761f51238d2a135575ab78a7ca",
-      "also_placed_as": []
+      "text_sha256": "2397d8088843085bf4da75dd77baa59037e74c9b6d57467c0ba449e545611db8",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer While Waiting on God’s Timing",
+        "printed_sha256": "7dcc5fe3f9ca6da35c84b1641d44cf31cea4cc761f51238d2a135575ab78a7ca",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Psalm 30:16 (Hebrew numbering 31:15), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0384",
@@ -8658,7 +8802,7 @@
       "chapter": "HOPE AND JOY PRAYERS",
       "section": "Prayer During Waiting",
       "category": "Prayer During Waiting",
-      "text": "My soul waits for the Lord more than watchmen for the morning. (Psalm 130:6) Jesus, I trust in You. Amen.",
+      "text": "My soul hath hoped in the Lord. From the morning watch even until night, let Israel hope in the Lord. (Psalm 129:5–6) Jesus, I trust in You. Amen.",
       "rubric": null,
       "about": "Combines a verse from the De profundis (Psalm 130) with the Divine Mercy aspiration, both traditional expressions of patient trust while waiting.",
       "pdf_page_start": 270,
@@ -8670,8 +8814,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "d680d608b0de6017a955d2698f7ccc5780821a641809471e7e757233ad4da9c8",
-      "also_placed_as": []
+      "text_sha256": "1af9088281bb01e50e02a9a046a9d2bd28e4b17df121a035635e2a5880c1ae92",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Traditional Prayer of Patient Waiting",
+        "printed_sha256": "d680d608b0de6017a955d2698f7ccc5780821a641809471e7e757233ad4da9c8",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Psalm 129:5–6 (Hebrew numbering 130:5–6), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0385",
@@ -9070,7 +9222,7 @@
       "chapter": "Family and Relationships",
       "section": "Prayer for Marriage",
       "category": "Prayer for Marriage",
-      "text": "What therefore God has joined together, let no man put asunder.\nLord, preserve in perfect unity the bond You have established between husband and wife, and keep this marriage faithful until death. Amen.",
+      "text": "What therefore God hath joined together, let no man put asunder.\nLord, preserve in perfect unity the bond You have established between husband and wife, and keep this marriage faithful until death. Amen.",
       "rubric": null,
       "about": "Drawn directly from the words of Christ in Matthew 19:6.\nThe Church has always used this text when praying for the indissolubility and fidelity of Christian marriage.",
       "pdf_page_start": 280,
@@ -9082,8 +9234,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "3b5c91e7c161f16f73450e1fe0911e40e71bd5745e40eb617f910854fba8cae5",
-      "also_placed_as": []
+      "text_sha256": "d283fa5f019dc17c5f3e1c6ccb915337ac5e0cd08686d605b6ec62bf924a3cc7",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer based on Matthew 19:6",
+        "printed_sha256": "3b5c91e7c161f16f73450e1fe0911e40e71bd5745e40eb617f910854fba8cae5",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Matthew 19:6, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0403",
@@ -9114,7 +9274,7 @@
       "chapter": "Family and Relationships",
       "section": "Prayer for Husband",
       "category": "Prayer for Husband",
-      "text": "Husbands, love your wives, as Christ loved the Church and gave Himself up for her. Lord, grant my husband the grace to love with this same self-sacrificing love. Amen.",
+      "text": "Husbands, love your wives, as Christ also loved the church, and delivered himself up for it. Lord, grant my husband the grace to love with this same self-sacrificing love. Amen.",
       "rubric": null,
       "about": "Taken directly from Ephesians 5:25. This is the Church’s primary scriptural text for the duty of husbands and has long been used as a prayer for them.",
       "pdf_page_start": 281,
@@ -9126,8 +9286,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "c9097e8f60cafc85cea54fee96592c4c90404497789edfdf1283ea937d8740c8",
-      "also_placed_as": []
+      "text_sha256": "c9c33deb98f34c9044206562a4848d7aad035af94a42b9a1d57fb100a935da94",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer based on Ephesians 5:25",
+        "printed_sha256": "c9097e8f60cafc85cea54fee96592c4c90404497789edfdf1283ea937d8740c8",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Ephesians 5:25, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0405",
@@ -9180,7 +9348,7 @@
       "chapter": "Family and Relationships",
       "section": "Prayer for Wife",
       "category": "Prayer for Wife",
-      "text": "A good wife who can find?\nShe is far more precious than jewels.\nThe heart of her husband trusts in her…\nShe does him good, and not harm, all the days of her life.\nLord, grant my wife the grace to be such a woman in Your sight. Amen.",
+      "text": "Who shall find a valiant woman?\nFar and from the uttermost coasts is the price of her.\nThe heart of her husband trusteth in her…\nShe will render him good, and not evil, all the days of her life.\nLord, grant my wife the grace to be such a woman in Your sight. Amen.",
       "rubric": null,
       "about": "Drawn from Proverbs 31, the classic Old Testament description of the valiant woman. The Church has traditionally used this text when praying for wives and mothers.",
       "pdf_page_start": 283,
@@ -9192,8 +9360,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": true,
-      "text_sha256": "d05ad8c16e789fc5241ab3d454360fce02f7913ee68089eaaf45ecc20f36fbdc",
-      "also_placed_as": []
+      "text_sha256": "ddf7c43c7389e56056685f58ac66fa1769ee1a5244c89f24453f65945558afad",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer based on Proverbs 31:10–12",
+        "printed_sha256": "d05ad8c16e789fc5241ab3d454360fce02f7913ee68089eaaf45ecc20f36fbdc",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Proverbs 31:10–12, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0408",
@@ -9268,7 +9444,7 @@
       "chapter": "Family and Relationships",
       "section": "Prayer for Children",
       "category": "Prayer for Children",
-      "text": "Let the children come to Me, do not hinder them; for to such belongs the kingdom of God. Lord Jesus, bless my children and keep them close to Your Heart. Amen.",
+      "text": "Suffer the little children to come unto me, and forbid them not; for of such is the kingdom of God. Lord Jesus, bless my children and keep them close to Your Heart. Amen.",
       "rubric": null,
       "about": "Taken from the words of Christ in Mark 10:14. This Gospel text has always been used by the Church when praying for children.",
       "pdf_page_start": 285,
@@ -9280,8 +9456,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "3aa2f684aaf4777c1f8dc6534272e8241246dea5c16945822fbec203c69a3808",
-      "also_placed_as": []
+      "text_sha256": "85ad8d82b5218486c704785d8dd5fb4351f2c334dfe18bba7047362553f9d11e",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer based on Mark 10:14",
+        "printed_sha256": "3aa2f684aaf4777c1f8dc6534272e8241246dea5c16945822fbec203c69a3808",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Mark 10:14, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0412",
@@ -9334,7 +9518,7 @@
       "chapter": "Family and Relationships",
       "section": "Prayer for Parents",
       "category": "Prayer for Parents",
-      "text": "Whoever honors his father atones for sins, and whoever glorifies his mother is like one who lays up treasure… Lord, grant me the grace to honor my parents, and bless them abundantly for my sake. Amen.",
+      "text": "He that loveth God, shall obtain pardon for his sins by prayer… And he that honoureth his mother is as one that layeth up a treasure. Lord, grant me the grace to honour my parents, and bless them abundantly for my sake. Amen.",
       "rubric": null,
       "about": "Drawn from Sirach 3, the classic Old Testament text on the duty of honoring parents. The Church has used this passage for centuries in praying for parents.",
       "pdf_page_start": 287,
@@ -9346,8 +9530,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": true,
-      "text_sha256": "32b7e4cec0f0ff374e1985555c8544ac8fb5300f761a88922fa316e1d2ea71b4",
-      "also_placed_as": []
+      "text_sha256": "31d45261f0823329b274fd12d7fab2ea065304f0855b97f97e4adfb5bcac86ce",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer based on Sirach 3:2–6",
+        "printed_sha256": "32b7e4cec0f0ff374e1985555c8544ac8fb5300f761a88922fa316e1d2ea71b4",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Ecclesiasticus (Sirach) 3:4–5 (Vulgate numbering), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0415",
@@ -9378,7 +9570,7 @@
       "chapter": "Family and Relationships",
       "section": "Prayer for Grandparents",
       "category": "Prayer for Grandparents",
-      "text": "They still bring forth fruit in old age, they are ever full of sap and green. Lord, bless my grandparents; may their later years be fruitful in prayer, example, and love. Amen.",
+      "text": "They shall still increase in a fruitful old age: and shall be well treated. Lord, bless my grandparents; may their later years be fruitful in prayer, example, and love. Amen.",
       "rubric": null,
       "about": "Taken from Psalm 92:14. The Church has long used this verse when praying for the elderly and for grandparents.",
       "pdf_page_start": 288,
@@ -9390,8 +9582,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "b4e033f1d941930988998bc3e834d963946ef8db1d79304fc3a64f588de37768",
-      "also_placed_as": []
+      "text_sha256": "03075516c2b9966caa20ad3ac58e889010d6979514f1345cf7871490345d61e3",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer based on Psalm 92:14",
+        "printed_sha256": "b4e033f1d941930988998bc3e834d963946ef8db1d79304fc3a64f588de37768",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Psalm 91:15 (Hebrew numbering 92:14), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0417",
@@ -9466,7 +9666,7 @@
       "chapter": "Family and Relationships",
       "section": "Prayer for Grandchildren",
       "category": "Prayer for Grandchildren",
-      "text": "The steadfast love of the Lord is from everlasting to everlasting upon those who fear Him, and His righteousness to children’s children. Lord, extend Your mercy to my grandchildren. Amen.",
+      "text": "But the mercy of the Lord is from eternity and unto eternity upon them that fear him: and his justice unto children’s children. Lord, extend Your mercy to my grandchildren. Amen.",
       "rubric": null,
       "about": "Drawn from Psalm 103:17. This verse has traditionally been used when praying for God’s blessings to continue across generations.",
       "pdf_page_start": 289,
@@ -9478,8 +9678,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "cd877f86968cf2f1495a7cf65fd82f6bb561e0e549bbda0c6bd24ac77216aba0",
-      "also_placed_as": []
+      "text_sha256": "67d4e55b5624a7b11e021bacc9933f48cfc5994062b43eb7c48bb36e2cc5b5d4",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer based on Psalm 103:17",
+        "printed_sha256": "cd877f86968cf2f1495a7cf65fd82f6bb561e0e549bbda0c6bd24ac77216aba0",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Psalm 102:17 (Hebrew numbering 103:17), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0421",
@@ -9488,7 +9696,7 @@
       "chapter": "Family and Relationships",
       "section": "Prayer for Siblings",
       "category": "Prayer for Siblings",
-      "text": "Behold, how good and pleasant it is when brothers dwell in unity!\nLord, grant that my brothers and sisters and I may live in the peace and charity that come from You. Amen.",
+      "text": "Behold how good and how pleasant it is for brethren to dwell in unity.\nLord, grant that my brothers and sisters and I may live in the peace and charity that come from You. Amen.",
       "rubric": null,
       "about": "Taken from Psalm 133:1. The Church has long used this psalm when praying for harmony among siblings.",
       "pdf_page_start": 290,
@@ -9500,8 +9708,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "adfb8cd3ca7719854e2ab57c380272636f651a22d4f8dc6e6fe019268175f260",
-      "also_placed_as": []
+      "text_sha256": "9153a12f6babed43505d22f2cd24d9aa07aab249782028639af17f90bf82ba25",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer based on Psalm 133",
+        "printed_sha256": "adfb8cd3ca7719854e2ab57c380272636f651a22d4f8dc6e6fe019268175f260",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Psalm 132:1 (Hebrew numbering 133:1), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0422",
@@ -9672,7 +9888,7 @@
       "chapter": "Family and Relationships",
       "section": "Prayer During Pregnancy",
       "category": "Prayer During Pregnancy",
-      "text": "Blessed are you among women, and blessed is the fruit of your womb.\nLord, bless the fruit of this womb and keep both mother and child under Your care. Amen.",
+      "text": "Blessed art thou among women, and blessed is the fruit of thy womb.\nLord, bless the fruit of this womb and keep both mother and child under Your care. Amen.",
       "rubric": null,
       "about": "Taken from Elizabeth’s words to Mary in Luke 1:42. The\nChurch has always used this greeting when praying for mothers and the children they carry.",
       "pdf_page_start": 294,
@@ -9684,8 +9900,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "e27e84fb0e4110de7e73c5b35b391781114e06c03b2c25767016e6700b6a165e",
-      "also_placed_as": []
+      "text_sha256": "60714155053e7c82c7e3f4ddf73de94fa3fcee4cd1331385164271a535a4808f",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer based on Luke 1:42",
+        "printed_sha256": "e27e84fb0e4110de7e73c5b35b391781114e06c03b2c25767016e6700b6a165e",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Luke 1:42, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0430",
@@ -9716,7 +9940,7 @@
       "chapter": "Family and Relationships",
       "section": "Prayer for an Unborn Child",
       "category": "Prayer for an Unborn Child",
-      "text": "You formed my inward parts,\nYou knitted me together in my mother’s womb.\nI praise You, for I am fearfully and wonderfully made…\nYour eyes beheld my unformed substance.\nLord, watch over this unborn child whom You are forming by Your hand. Amen.",
+      "text": "For thou hast possessed my reins: thou hast protected me from my mother’s womb.\nI will praise thee, for thou art fearfully magnified: wonderful are thy works…\nThy eyes did see my imperfect being.\nLord, watch over this unborn child whom You are forming by Your hand. Amen.",
       "rubric": null,
       "about": "Drawn from Psalm 139:13–16. This is one of the principal scriptural texts the Church uses when affirming and praying for the dignity of the unborn child.",
       "pdf_page_start": 295,
@@ -9728,8 +9952,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": true,
-      "text_sha256": "2469ce41906205c49e938bb31be0efcf57a4cf94a4c89005e392214970b55cdf",
-      "also_placed_as": []
+      "text_sha256": "4b3d028d19006ae9936b900566a7561e2f8ce8fad2f97a18b1753336c41ea5ee",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer based on Psalm 139:13–16",
+        "printed_sha256": "2469ce41906205c49e938bb31be0efcf57a4cf94a4c89005e392214970b55cdf",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Psalm 138:13–14, 16 (Hebrew numbering 139:13–14, 16), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0432",
@@ -9848,7 +10080,7 @@
       "chapter": "Family and Relationships",
       "section": "Prayer for Family Unity",
       "category": "Prayer for Family Unity",
-      "text": "That they may all be one, even as You, Father, are in Me, and I in You. Lord Jesus, grant unity to our family according to the unity that exists in the Holy Trinity. Amen.",
+      "text": "That they all may be one, as thou, Father, in me, and I in thee. Lord Jesus, grant unity to our family according to the unity that exists in the Holy Trinity. Amen.",
       "rubric": null,
       "about": "Drawn from Christ’s high-priestly prayer in John 17:21.\nThe Church has long applied this prayer for unity to the family, the domestic church.",
       "pdf_page_start": 298,
@@ -9860,8 +10092,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "0d53aee46de3c08a4cf15a4e76997994267ff29195da222a0fd00a22bf9c57b8",
-      "also_placed_as": []
+      "text_sha256": "4769ab8109f0168a31b5a9ee03d73323c1c98ac4b201dbcfbaa3f8009bcaf673",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer based on John 17:21",
+        "printed_sha256": "0d53aee46de3c08a4cf15a4e76997994267ff29195da222a0fd00a22bf9c57b8",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "John 17:21, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0438",
@@ -9958,7 +10198,7 @@
       "chapter": "Family and Relationships",
       "section": "Prayer for Reconciliation",
       "category": "Prayer for Reconciliation",
-      "text": "If you are offering your gift at the altar and there remember that your brother has something against you, leave your gift there before the altar and go; first be reconciled to your brother. Lord, give us the humility and courage to seek reconciliation with those from whom we are estranged. Amen.",
+      "text": "If therefore thou offer thy gift at the altar, and there thou remember that thy brother hath any thing against thee; leave there thy offering before the altar, and go first to be reconciled to thy brother. Lord, give us the humility and courage to seek reconciliation with those from whom we are estranged. Amen.",
       "rubric": null,
       "about": "Taken directly from the words of Christ in Matthew 5:23–\n24. This is the Church’s foundational Gospel text on the necessity of reconciliation.",
       "pdf_page_start": 301,
@@ -9970,8 +10210,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "ac376de2f1750c44197fc507eeb40e322f196d1778390fc21b04f7140e1c71f8",
-      "also_placed_as": []
+      "text_sha256": "6092cd7d662f6e485caf72772e9327a0142609cf6f3ed76a68ee1770af74345e",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer based on Matthew 5:23–24",
+        "printed_sha256": "ac376de2f1750c44197fc507eeb40e322f196d1778390fc21b04f7140e1c71f8",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Matthew 5:23–24, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0443",
@@ -10046,7 +10294,7 @@
       "chapter": "Family and Relationships",
       "section": "Prayer for Friendships",
       "category": "Prayer for Friendships",
-      "text": "Greater love has no man than this, that a man lay down his life for his friends. You are my friends if you do what I command you. Lord, teach me to love my friends with the selfless love with which You have loved us. Amen.",
+      "text": "Greater love than this no man hath, that a man lay down his life for his friends. You are my friends, if you do the things that I command you. Lord, teach me to love my friends with the selfless love with which You have loved us. Amen.",
       "rubric": null,
       "about": "Taken from Christ’s words in John 15:13–15. This is the highest New Testament teaching on friendship and is traditionally used in Catholic prayer for the sanctification of human friendships.",
       "pdf_page_start": 303,
@@ -10058,8 +10306,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "cbd9f68eacf70e6ec4941a9bce2b11a3035907ab431240b07bbe978524a06725",
-      "also_placed_as": []
+      "text_sha256": "9662831f1a0340a7c0ad00484bfebc862cdda63feade7380de3d23b8101fbc53",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer based on John 15:13–15",
+        "printed_sha256": "cbd9f68eacf70e6ec4941a9bce2b11a3035907ab431240b07bbe978524a06725",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "John 15:13–14, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0447",
@@ -10134,7 +10390,7 @@
       "chapter": "WORK AND FINANCES PRAYERS",
       "section": "Prayer for Employment",
       "category": "Prayer for Employment",
-      "text": "May the favor of the Lord our God be upon us, and establish the work of our hands upon us; yes, establish the work of our hands! Lord, grant me suitable employment and bless the work You entrust to me. Amen.",
+      "text": "And let the brightness of the Lord our God be upon us: and direct thou the works of our hands over us; yea, the work of our hands do thou direct. Lord, grant me suitable employment and bless the work You entrust to me. Amen.",
       "rubric": null,
       "about": "Drawn from Psalm 90:17. The Church has long used this verse when praying for the blessing of one’s labor and for the obtaining of work that is according to God’s will.",
       "pdf_page_start": 306,
@@ -10146,8 +10402,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "181266202aff51667134f12014acdcb99f7b57a3b668b6557835667db00c9a8a",
-      "also_placed_as": []
+      "text_sha256": "e324fb304729405f884afd2158d8d1bd75d3eef3a99193bab833b88acf9e2026",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer based on Psalm 90:17",
+        "printed_sha256": "181266202aff51667134f12014acdcb99f7b57a3b668b6557835667db00c9a8a",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Psalm 89:17 (Hebrew numbering 90:17), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0451",
@@ -10178,7 +10442,7 @@
       "chapter": "WORK AND FINANCES PRAYERS",
       "section": "Prayer While Unemployed",
       "category": "Prayer While Unemployed",
-      "text": "Lord, You have said: “Seek first the kingdom of God and\nHis righteousness, and all these things shall be yours as well.” In this time without work, I place my needs and the needs of those who depend on me into Your hands. Strengthen my faith and keep me from anxiety. Amen.",
+      "text": "Lord, You have said: “Seek ye therefore first the kingdom of God,\nand his justice, and all these things shall be added unto you.” In this time without work, I place my needs and the needs of those who depend on me into Your hands. Strengthen my faith and keep me from anxiety. Amen.",
       "rubric": null,
       "about": "Rooted in Christ’s words in Matthew 6:33. The Church recommends this attitude of trust in Providence especially in times of material need and unemployment.",
       "pdf_page_start": 307,
@@ -10190,8 +10454,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "203ef942fdfccaccbd69854b960a3a5c456a8eea964139c92b449d9e91bbd995",
-      "also_placed_as": []
+      "text_sha256": "7bbaf834a0eb6942ba090a69616990e48144f8e5aacce08d875d4e56924e6518",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer of Trust in Divine Providence",
+        "printed_sha256": "203ef942fdfccaccbd69854b960a3a5c456a8eea964139c92b449d9e91bbd995",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Matthew 6:33, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0453",
@@ -10200,7 +10472,7 @@
       "chapter": "WORK AND FINANCES PRAYERS",
       "section": "Prayer While Unemployed",
       "category": "Prayer While Unemployed",
-      "text": "My God will supply every need of yours according to His riches in glory in Christ Jesus. Lord, in this time of unemployment, I trust that You will provide what is necessary for me and for those entrusted to my care. Amen.",
+      "text": "And may my God supply all your want, according to his riches in glory in Christ Jesus. Lord, in this time of unemployment, I trust that You will provide what is necessary for me and for those entrusted to my care. Amen.",
       "rubric": null,
       "about": "Taken from St. Paul’s assurance in Philippians 4:19. This verse has long been used by the faithful as a prayer of confidence when facing financial or employment difficulties.",
       "pdf_page_start": 308,
@@ -10212,8 +10484,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "26e974c6268bbed56c683f55e48ee870f5265bfcf9e604933060ec3393683bf8",
-      "also_placed_as": []
+      "text_sha256": "ad6dea107ef8a871794f9e89854e3971ff7b376addaed4cfbcdc5d40a5be6760",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer based on Philippians 4:19",
+        "printed_sha256": "26e974c6268bbed56c683f55e48ee870f5265bfcf9e604933060ec3393683bf8",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Philippians 4:19, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0454",
@@ -10332,7 +10612,7 @@
       "chapter": "WORK AND FINANCES PRAYERS",
       "section": "Prayer After Work",
       "category": "Prayer After Work",
-      "text": "Blessed is every one who fears the Lord, who walks in His ways!\nYou shall eat the fruit of the labor of your hands; you shall be happy, and it shall be well with you. Lord, grant that the work of this day may bear good fruit for time and for eternity. Amen.",
+      "text": "Blessed are all they that fear the Lord: that walk in his ways.\nFor thou shalt eat the labours of thy hands: blessed art thou, and it shall be well with thee. Lord, grant that the work of this day may bear good fruit for time and for eternity. Amen.",
       "rubric": null,
       "about": "Taken from Psalm 128:1–2. The Church has used this psalm as a prayer of blessing and thanksgiving for the fruit of honest labor.",
       "pdf_page_start": 311,
@@ -10344,8 +10624,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "7ef4e768e8812475bd1cf81c43ee21a25ba23aa028859fcebfa3bfaf4970cb63",
-      "also_placed_as": []
+      "text_sha256": "5f7b2151aa848788cbac088747f38344704470fcb1f1fea72c318d478fee96e0",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer based on Psalm 128",
+        "printed_sha256": "7ef4e768e8812475bd1cf81c43ee21a25ba23aa028859fcebfa3bfaf4970cb63",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Psalm 127:1–2 (Hebrew numbering 128:1–2), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0460",
@@ -10398,7 +10686,7 @@
       "chapter": "WORK AND FINANCES PRAYERS",
       "section": "Prayer for Business",
       "category": "Prayer for Business",
-      "text": "A just balance and scales are the Lord’s; all the weights in the bag are His work. Lord, grant that all business dealings may be conducted with honesty and justice, as in Your sight. Amen.",
+      "text": "Weight and balance are judgments of the Lord: and his work all the weights of the bag. Lord, grant that all business dealings may be conducted with honesty and justice, as in Your sight. Amen.",
       "rubric": null,
       "about": "Drawn from Proverbs 16:11. The Church has long used this verse when praying for integrity in commercial and financial affairs.",
       "pdf_page_start": 313,
@@ -10410,8 +10698,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "c07e03286dff2297bfeb961343ddc8ce674a3a1f3a766cf6dadc14db3f7764e1",
-      "also_placed_as": []
+      "text_sha256": "6e21525087eed4b9f9383814981cb92832febf876b6b2f7daad351b1aa4fb8ce",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer based on Proverbs 16:11",
+        "printed_sha256": "c07e03286dff2297bfeb961343ddc8ce674a3a1f3a766cf6dadc14db3f7764e1",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Proverbs 16:11, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0463",
@@ -10530,7 +10826,7 @@
       "chapter": "WORK AND FINANCES PRAYERS",
       "section": "Prayer for Financial Wisdom",
       "category": "Prayer for Financial Wisdom",
-      "text": "Honor the Lord with your substance and with the first fruits of all your produce; then your barns will be filled with plenty. Lord, grant me the wisdom to put You first in the use of all that You have given me. Amen.",
+      "text": "Honour the Lord with thy substance, and give him of the first of all thy fruits: and thy barns shall be filled with abundance. Lord, grant me the wisdom to put You first in the use of all that You have given me. Amen.",
       "rubric": null,
       "about": "Drawn from Proverbs 3:9–10. The Church has long recommended this counsel when praying for the right ordering of one’s financial life.",
       "pdf_page_start": 316,
@@ -10542,8 +10838,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "79468927d7cecf5e091882a3af11587eaecd1fcda216fab54af21b0c68156ec3",
-      "also_placed_as": []
+      "text_sha256": "1cdf90adbdd926699464889dc2aa95ea63e23d82c2e5539bb7593073b77f0cef",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer based on Proverbs 3:9–10",
+        "printed_sha256": "79468927d7cecf5e091882a3af11587eaecd1fcda216fab54af21b0c68156ec3",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Proverbs 3:9–10, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0469",
@@ -10596,7 +10900,7 @@
       "chapter": "WORK AND FINANCES PRAYERS",
       "section": "Prayer During Debt",
       "category": "Prayer During Debt",
-      "text": "Owe no one anything, except to love one another.\nLord, help me to discharge my debts as soon as I am able, and grant that in all things I may walk in justice and charity. Amen.",
+      "text": "Owe no man any thing, but to love one another.\nLord, help me to discharge my debts as soon as I am able, and grant that in all things I may walk in justice and charity. Amen.",
       "rubric": null,
       "about": "Taken from St. Paul’s counsel in Romans 13:8. The\nChurch has used this verse when praying for the grace to live free from unjust debt and to fulfill all financial obligations in justice.",
       "pdf_page_start": 318,
@@ -10608,8 +10912,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "ea4db376ba40f42fe1b91f09df9d40c329893bab51a772e8d61832ec0c3d898d",
-      "also_placed_as": []
+      "text_sha256": "8126d5759944d9ef311d0f05137afc301cf1c3cab375347c98f08efd77d84c35",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer based on Romans 13:8",
+        "printed_sha256": "ea4db376ba40f42fe1b91f09df9d40c329893bab51a772e8d61832ec0c3d898d",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Romans 13:8, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0472",
@@ -10926,7 +11238,7 @@
       "chapter": "WORK AND FINANCES PRAYERS",
       "section": "Prayer for Farmers",
       "category": "Prayer for Farmers",
-      "text": "You cause the grass to grow for the cattle, and plants for man to cultivate, that he may bring forth food from the earth. Lord, bless the work of farmers and make the earth yield its increase for the good of all. Amen.",
+      "text": "Bringing forth grass for cattle, and herb for the service of men. That thou mayst bring bread out of the earth. Lord, bless the work of farmers and make the earth yield its increase for the good of all. Amen.",
       "rubric": null,
       "about": "Drawn from Psalm 104:14. The Church has long used the\nPsalms of creation when praying for those who work the land and depend upon the fruitfulness of the earth.",
       "pdf_page_start": 326,
@@ -10938,8 +11250,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "5eb6b65f7242eae5fc2d66eb7cbfbf207f19a092c84d63df94da10f7f380fdde",
-      "also_placed_as": []
+      "text_sha256": "54f871d1445e183f18ee82ea9040b5f30e288fb9e62449b7a22b1f0ad52e4939",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer based on Psalm 104",
+        "printed_sha256": "5eb6b65f7242eae5fc2d66eb7cbfbf207f19a092c84d63df94da10f7f380fdde",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Psalm 103:14 (Hebrew numbering 104:14), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0487",
@@ -11124,7 +11444,7 @@
       "chapter": "WORK AND FINANCES PRAYERS",
       "section": "Prayer for Emergency Services",
       "category": "Prayer for Emergency Services",
-      "text": "Greater love has no man than this, that a man lay down his life for his friends. Lord, bless all who are ready to risk their lives for the safety of others, and grant them the reward of their selfless love. Amen.",
+      "text": "Greater love than this no man hath, that a man lay down his life for his friends. Lord, bless all who are ready to risk their lives for the safety of others, and grant them the reward of their selfless love. Amen.",
       "rubric": null,
       "about": "Drawn from the words of Christ in John 15:13. The Church sees the willingness of emergency workers to endanger themselves for others as a reflection of this greatest love, and prays that they may be strengthened and rewarded by God.",
       "pdf_page_start": 331,
@@ -11136,8 +11456,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "8cf77a80cbdf69502598bb4527210bdaa1a755325b1d7d0675a5b066627ed204",
-      "also_placed_as": []
+      "text_sha256": "85684df60b12752d9327a626d87a3e84853d7e95133ee68956e4d523ab7deed9",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer based on John 15:13",
+        "printed_sha256": "8cf77a80cbdf69502598bb4527210bdaa1a755325b1d7d0675a5b066627ed204",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "John 15:13, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0496",
@@ -11256,7 +11584,7 @@
       "chapter": "FAITH AND SPIRITUAL GROWTH PRAYERS",
       "section": "Prayer for Love of God",
       "category": "Prayer for Love of God",
-      "text": "We love, because He first loved us.\nLord, increase my love for You each day, that my heart may respond ever more fully to the love You have already given me.",
+      "text": "Let us therefore love God, because God first hath loved us.\nLord, increase my love for You each day, that my heart may respond ever more fully to the love You have already given me.",
       "rubric": null,
       "about": "Taken from 1 John 4:19, this verse grounds all human love of God in the prior, unconditional love God has shown us in Christ. The Church has long used this text as a prayer for growth in the love of God, recognizing that our very capacity to love Him is itself His gift.",
       "pdf_page_start": 334,
@@ -11268,8 +11596,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "2869c8a7637cf33fd019c3c6ab10fe911690eb04ef7c22150f5374f2b997bbdf",
-      "also_placed_as": []
+      "text_sha256": "34863d5c7803ce144cf16e634202a4e3114f6523901997efd0fe041bada48dc7",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer Based on 1 John 4:19",
+        "printed_sha256": "2869c8a7637cf33fd019c3c6ab10fe911690eb04ef7c22150f5374f2b997bbdf",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "1 John 4:19, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0502",
@@ -11388,7 +11724,7 @@
       "chapter": "FAITH AND SPIRITUAL GROWTH PRAYERS",
       "section": "Prayer for Obedience",
       "category": "Prayer for Obedience",
-      "text": "Father, if You are willing, remove this cup from me; yet not my will, but Yours be done.",
+      "text": "Father, if thou wilt, remove this chalice from me: but yet not my will, but thine be done.",
       "rubric": null,
       "about": "Taken from Christ’s prayer in the Garden of Gethsemane\n(Luke 22:42). The Church holds this as the perfect model of obedience, and the faithful have long used it when asking for the grace to submit to God’s will.",
       "pdf_page_start": 338,
@@ -11400,8 +11736,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "3d3480a73afd2dc15fc80838f603334a3713465b09606e7e8642bbe52d430d5d",
-      "also_placed_as": []
+      "text_sha256": "8bf68addad090b43eb931501632aba5abfa9b466468ba6550dda908abccbbcd4",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer based on the words of Christ",
+        "printed_sha256": "3d3480a73afd2dc15fc80838f603334a3713465b09606e7e8642bbe52d430d5d",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Luke 22:42, Douay-Rheims (Challoner), public domain",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0508",
@@ -11998,7 +12342,7 @@
       "chapter": "FAITH AND SPIRITUAL GROWTH PRAYERS",
       "section": "Prayer Before Reading Scripture",
       "category": "Prayer Before Reading Scripture",
-      "text": "Thy word is a lamp to my feet and a light to my path.\nOpen my eyes, that I may behold wondrous things out of\nThy law.\nGive me understanding, that I may keep Thy law and observe it with my whole heart. Amen.",
+      "text": "Thy word is a lamp to my feet, and a light to my paths.\nOpen thou my eyes: and I will consider the wondrous things of\nthy law.\nGive me understanding, and I will search thy law; and I will keep it with my whole heart. Amen.",
       "rubric": null,
       "about": "Drawn directly from Psalm 119 (verses 105, 18, and 34).\nThe Church has always used these verses when beginning the reading of Scripture, asking for light and understanding.",
       "pdf_page_start": 354,
@@ -12010,8 +12354,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "651dc6d7b74a0aeb28281a53a4f526724d4c2b347c6a1e0984fb2e6440f22ded",
-      "also_placed_as": []
+      "text_sha256": "68e20955aaec730e4d3e51afe74ab94d6c336c9067c6b41d6c6714e9e4f3614f",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer based on Psalm 119",
+        "printed_sha256": "651dc6d7b74a0aeb28281a53a4f526724d4c2b347c6a1e0984fb2e6440f22ded",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Psalm 118:105, 18, 34 (Hebrew numbering 119), Douay-Rheims (Challoner), public domain",
+        "replaced": "RSV © NCC / KJV (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0535",
@@ -12336,7 +12688,7 @@
       "chapter": "FAITH AND SPIRITUAL GROWTH PRAYERS",
       "section": "1. Prayer for Seminarians",
       "category": "1. Prayer for Seminarians",
-      "text": "Lord, You told us: “The harvest is plentiful, but the laborers are few; pray therefore the Lord of the harvest to send out laborers into his harvest.” Strengthen those You have already called to the priesthood, and raise up many more laborers for Your vineyard. Amen.",
+      "text": "Lord, You told us: “The harvest indeed is great, but the labourers are few. Pray ye therefore the Lord of the harvest, that he send forth labourers into his harvest.” Strengthen those You have already called to the priesthood, and raise up many more labourers for Your vineyard. Amen.",
       "rubric": null,
       "about": "Rooted directly in the words of Christ in Matthew 9:37–38 and Luke 10:2. The Church has used this petition for centuries when praying for seminarians and priestly vocations.",
       "pdf_page_start": 363,
@@ -12348,8 +12700,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "a4e4862c23e66353ad438ecefca20499ffd8e19ee91e7d0c5a863a44ac83a66f",
-      "also_placed_as": []
+      "text_sha256": "3793bc8530b2124f35bf1d535222dc0ef15d7218c2f0bd590b642f6431d4debd",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer for Vocations (based on the words of Christ)",
+        "printed_sha256": "a4e4862c23e66353ad438ecefca20499ffd8e19ee91e7d0c5a863a44ac83a66f",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Matthew 9:37–38, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0550",
@@ -12476,7 +12836,7 @@
       "chapter": "FAITH AND SPIRITUAL GROWTH PRAYERS",
       "section": "2. Prayer for Missionaries",
       "category": "2. Prayer for Missionaries",
-      "text": "Go therefore and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, teaching them to observe all that I have commanded you. And behold, I am with you always, to the end of the age. Lord, strengthen all missionaries with this promise of Your presence. Amen.",
+      "text": "Going therefore, teach ye all nations; baptizing them in the name of the Father, and of the Son, and of the Holy Ghost. Teaching them to observe all things whatsoever I have commanded you: and behold I am with you all days, even to the consummation of the world. Lord, strengthen all missionaries with this promise of Your presence. Amen.",
       "rubric": null,
       "about": "Taken directly from the words of Christ in Matthew 28:19–",
       "pdf_page_start": 367,
@@ -12488,8 +12848,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "ae41e056e57b940c81db3382f2f4170669c625282c795da253ef64eafe05885e",
-      "also_placed_as": []
+      "text_sha256": "1accc75b84079cb8f9203dd9a7f5cb1b2363704efd5d0e575bb8a8d88b9a0a74",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer based on the Great Commission",
+        "printed_sha256": "ae41e056e57b940c81db3382f2f4170669c625282c795da253ef64eafe05885e",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Matthew 28:19–20, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0556",
@@ -12542,7 +12910,7 @@
       "chapter": "FAITH AND SPIRITUAL GROWTH PRAYERS",
       "section": "2. Prayer for Missionaries",
       "category": "2. Prayer for Missionaries",
-      "text": "You are the light of the world…\nLet your light so shine before men, that they may see your good works and give glory to your Father who is in heaven. Lord, make all catechists true lights of faith. Amen.",
+      "text": "You are the light of the world…\nSo let your light shine before men, that they may see your good works, and glorify your Father who is in heaven. Lord, make all catechists true lights of faith. Amen.",
       "rubric": null,
       "about": "Taken from Matthew 5:14–16. The Church has long used these words when praying for those who teach the Faith, asking that their lives and words give glory to God.",
       "pdf_page_start": 369,
@@ -12554,8 +12922,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": true,
-      "text_sha256": "cc714c63ec69e38053cdfbad7b982807f4a3d8a405cd66a7dc7458605606c449",
-      "also_placed_as": []
+      "text_sha256": "2a423ad173c10b2577a8794ac5a89199b10a717afe4e785adadbf1cef1ef759b",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer based on the words of Christ",
+        "printed_sha256": "cc714c63ec69e38053cdfbad7b982807f4a3d8a405cd66a7dc7458605606c449",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Matthew 5:14, 16, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0559",
@@ -13222,7 +13598,7 @@
       "chapter": "THE CHRISTIAN LIFE PRAYERS",
       "section": "Prayer Before a Meal",
       "category": "Prayer Before a Meal",
-      "text": "The eyes of all look to You, O Lord, and You give them their food in due season. You open Your hand and satisfy the desire of every living thing. Bless us and these Your gifts. Amen.",
+      "text": "The eyes of all hope in thee, O Lord: and thou givest them meat in due season. Thou openest thy hand, and fillest with blessing every living creature. Bless us and these Your gifts. Amen.",
       "rubric": null,
       "about": "Drawn from Psalm 145:15–16, this scriptural grace has long been used as a table blessing, reminding the faithful that all food is a gift from God's provident hand.",
       "pdf_page_start": 384,
@@ -13234,8 +13610,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "0c549afdc40ba2e5eff35d60773c08292499ef5da921cbfad018352c5c6e4f3f",
-      "also_placed_as": []
+      "text_sha256": "986f94e649db19b00726f5168f935268f11c9633392595352dfea9762313ee9d",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Grace Based on Psalm 145",
+        "printed_sha256": "0c549afdc40ba2e5eff35d60773c08292499ef5da921cbfad018352c5c6e4f3f",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Psalm 144:15–16 (Hebrew numbering 145:15–16), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0587",
@@ -13398,7 +13782,7 @@
       "chapter": "THE CHRISTIAN LIFE PRAYERS",
       "section": "Prayer Before Studying",
       "category": "Prayer Before Studying",
-      "text": "The fear of the Lord is the beginning of wisdom, and knowledge of the Holy One is understanding (Proverbs 9:10). Lord, grant me this holy fear and this true knowledge, that all I learn may lead me to You. Amen.",
+      "text": "The fear of the Lord is the beginning of wisdom: and the knowledge of the holy is prudence (Proverbs 9:10). Lord, grant me this holy fear and this true knowledge, that all I learn may lead me to You. Amen.",
       "rubric": null,
       "about": "Drawn directly from Proverbs 9:10. The Church Fathers and Doctors, especially St. Augustine and St. Thomas, constantly returned to this verse as the foundation of all genuine study.",
       "pdf_page_start": 389,
@@ -13410,8 +13794,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "c1926bccbaea317d7a2007f1be80a989e65496c5dbfc9efd5323e80a2ec0ecc9",
-      "also_placed_as": []
+      "text_sha256": "3a822af5de2bda58d1187b97ea7f0b4770b66c0c76978bf1120bdc0b19d9d414",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Scriptural Petition",
+        "printed_sha256": "c1926bccbaea317d7a2007f1be80a989e65496c5dbfc9efd5323e80a2ec0ecc9",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Proverbs 9:10, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0595",
@@ -13494,7 +13886,7 @@
       "chapter": "THE CHRISTIAN LIFE PRAYERS",
       "section": "Prayer Before Important Events",
       "category": "Prayer Before Important Events",
-      "text": "God has not given me a spirit of fear, but of power, and of love, and of a sound mind. Lord, steady my spirit before this event, and let Your power, not my fear, take the lead.",
+      "text": "For God hath not given us the spirit of fear: but of power, and of love, and of sobriety. Lord, steady my spirit before this event, and let Your power, not my fear, take the lead.",
       "rubric": null,
       "about": "Drawn from St. Paul's second letter to Timothy (1:7), written to strengthen a young leader facing daunting responsibility. The Church has long used this verse to encourage confidence grounded in God's grace rather than in one's own capacities alone, fitting for any significant undertaking.",
       "pdf_page_start": 391,
@@ -13506,8 +13898,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "c924255d25d4543c416d26a8ab4907c61c5da4bf38fb995a450b40fc5ce4fcae",
-      "also_placed_as": []
+      "text_sha256": "88005895d3daf0babfae07fbbb97c1256d7047394fb2f7d1d2c6b137e06ba394",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer Based on 2 Timothy 1:7",
+        "printed_sha256": "c924255d25d4543c416d26a8ab4907c61c5da4bf38fb995a450b40fc5ce4fcae",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "2 Timothy 1:7, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "KJV wording (Crown rights in the UK) (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0599",
@@ -13746,7 +14146,7 @@
       "chapter": "THE CHRISTIAN LIFE PRAYERS",
       "section": "Birthday Prayer",
       "category": "Birthday Prayer",
-      "text": "Teach me to number my days that I may gain a heart of wisdom.\nLet Your favor be upon me, Lord, and establish the work of my hands for this new year of life.",
+      "text": "Make thy right hand known: and men learned in heart, in wisdom.\nLet Your favour be upon me, Lord, and establish the work of my hands for this new year of life.",
       "rubric": null,
       "about": "Drawn from Psalm 90:12, part of the 'Prayer of Moses,' this verse asks God for the wisdom that comes from recognizing the brevity of life. Fittingly used on a birthday, it turns the marking of another year into a prayer for a heart formed by God's wisdom rather than by worldly measures of age.",
       "pdf_page_start": 396,
@@ -13758,8 +14158,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "6a78e704c88fed739dca57d97c9952b58cc813353e6ba09c3a675d84f4d78b0b",
-      "also_placed_as": []
+      "text_sha256": "409081caa593ec18b1b94bf1da5e7ac8a7d7fc849c8331fd1834aca58656feea",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer Based on Psalm 90:12",
+        "printed_sha256": "6a78e704c88fed739dca57d97c9952b58cc813353e6ba09c3a675d84f4d78b0b",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Psalm 89:12 (Hebrew numbering 90:12), Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV/NAB wording (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0609",
@@ -13768,7 +14176,7 @@
       "chapter": "THE CHRISTIAN LIFE PRAYERS",
       "section": "Birthday Prayer",
       "category": "Birthday Prayer",
-      "text": "May the Lord bless you and keep you.\nMay the Lord make His face shine upon you and be gracious to you.\nMay the Lord lift up His countenance upon you and give you peace throughout this new year of your life. Amen.",
+      "text": "The Lord bless thee, and keep thee.\nThe Lord shew his face to thee, and have mercy on thee.\nThe Lord turn his countenance to thee, and give thee peace throughout this new year of your life. Amen.",
       "rubric": null,
       "about": "The priestly blessing from Numbers 6:24–26, given by\nGod Himself to Moses for Aaron and his sons. The\nChurch has long used it for birthdays and other personal anniversaries as a solemn invocation of divine favor.",
       "pdf_page_start": 397,
@@ -13780,8 +14188,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "af8f309f01c4e428c28c8cbc50bb96a2cb65740436e266d347eb0e1087b39339",
-      "also_placed_as": []
+      "text_sha256": "40f2839000b72083b243a7066cdd4de4f6b9f68fb19052f50143e54a8e96c999",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Priestly Blessing",
+        "printed_sha256": "af8f309f01c4e428c28c8cbc50bb96a2cb65740436e266d347eb0e1087b39339",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Numbers 6:24–26, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0610",
@@ -13856,7 +14272,7 @@
       "chapter": "TIMES OF LOSS PRAYERS",
       "section": "Prayer at the Death of a Loved One",
       "category": "Prayer at the Death of a Loved One",
-      "text": "“I am the resurrection and the life,” says the Lord.\n“Whoever believes in Me, though he die, yet shall he live, and everyone who lives and believes in Me shall never die.” Lord, into Your hands we commend the soul of our beloved, trusting in Your promise of eternal life.",
+      "text": "“I am the resurrection and the life,” says the Lord.\n“He that believeth in me, although he be dead, shall live: and every one that liveth, and believeth in me, shall not die for ever.” Lord, into Your hands we commend the soul of our beloved, trusting in Your promise of eternal life.",
       "rubric": null,
       "about": "Christ's words to Martha before raising Lazarus (John 11:25–26) are among the most consoling in Scripture and are read at nearly every Catholic funeral. They affirm that death is not the final word for those who believe in Christ, and this prayer entrusts a departed loved one to His promise of resurrection.",
       "pdf_page_start": 400,
@@ -13868,8 +14284,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "c0d285b84d6e71a6b490e8ee9e3693ef2c87f6d8e7babbfaf8227133da85e28a",
-      "also_placed_as": []
+      "text_sha256": "f50f84f725943edf9d86eab7dd57f9d066a2e5bd19044d59930f11c91f3a11a4",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer Based on John 11:25–26",
+        "printed_sha256": "c0d285b84d6e71a6b490e8ee9e3693ef2c87f6d8e7babbfaf8227133da85e28a",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "John 11:25–26, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0614",
@@ -14282,7 +14706,7 @@
       "chapter": "TIMES OF LOSS PRAYERS",
       "section": "Prayer for Souls in Purgatory",
       "category": "Prayer for Souls in Purgatory",
-      "text": "Out of the depths I cry to You, O Lord; Lord, hear my voice!\nLet Your ears be attentive to the voice of my pleading.\nIf You, O Lord, mark iniquities, Lord, who can stand?\nBut with You is forgiveness, that You may be revered.\nI trust in the Lord; my soul waits for His word, more than watchmen wait for the dawn. Amen.",
+      "text": "Out of the depths I have cried to thee, O Lord: Lord, hear my voice.\nLet thy ears be attentive to the voice of my supplication.\nIf thou, O Lord, wilt mark iniquities: Lord, who shall stand it?\nFor with thee there is merciful forgiveness: and by reason of thy law, I have waited for thee, O Lord.\nMy soul hath relied on his word: my soul hath hoped in the Lord. From the morning watch even until night, let Israel hope in the Lord. Amen.",
       "rubric": null,
       "about": "",
       "pdf_page_start": 412,
@@ -14294,8 +14718,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "c1c68637817e08f610d7c64ddb16da411c7fdc2f245ce044fb7db94576e24f3f",
-      "also_placed_as": []
+      "text_sha256": "20f0bcef475c016bedf6e2521db40e56fffd4988409941d2de529a4953425399",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "De Profundis (Psalm 130) for the Holy Souls",
+        "printed_sha256": "c1c68637817e08f610d7c64ddb16da411c7fdc2f245ce044fb7db94576e24f3f",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Psalm 129:1–6 (Hebrew numbering 130), Douay-Rheims (Challoner), public domain",
+        "replaced": "A modern copyrighted psalter (Grail/NABRE-style) (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0633",
@@ -14790,7 +15222,7 @@
       "chapter": "SOCIETY AND THE WORLD PRAYERS",
       "section": "Prayer for the Sick",
       "category": "Prayer for the Sick",
-      "text": "Is any among you sick?\nLet him call for the elders of the church, and let them pray over him, anointing him with oil in the name of the Lord. And the prayer of faith will save the one who is sick, and the Lord will raise him up. Lord, raise up this sick one according to Your will. Amen.",
+      "text": "Is any man sick among you?\nLet him bring in the priests of the church, and let them pray over him, anointing him with oil in the name of the Lord. And the prayer of faith shall save the sick man: and the Lord shall raise him up. Lord, raise up this sick one according to Your will. Amen.",
       "rubric": null,
       "about": "Drawn from James 5:14–15, this passage is the scriptural foundation for the Church's Sacrament of the Anointing of the Sick. It has long been used in prayer for the sick, entrusting bodily healing and spiritual strengthening to the same Lord who commissioned the elders of the Church to pray over the afflicted.",
       "pdf_page_start": 426,
@@ -14802,8 +15234,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "fc29d9464a9cc9c75f1a936bc935be0ea63a3f467894cebe542e1de4afe32683",
-      "also_placed_as": []
+      "text_sha256": "3b77ed5283b5fc8b8027ed34d7fe18d0235cca1afd2bfb99c485b53c465d03c1",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer Based on James 5:14–15",
+        "printed_sha256": "fc29d9464a9cc9c75f1a936bc935be0ea63a3f467894cebe542e1de4afe32683",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "James 5:14–15, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV © NCC (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0655",
@@ -14878,7 +15318,7 @@
       "chapter": "SOCIETY AND THE WORLD PRAYERS",
       "section": "Prayer for World Leaders",
       "category": "Prayer for World Leaders",
-      "text": "We pray for kings and for all in authority, that we may lead a quiet and tranquil life in all devotion and dignity. Lord, grant our world leaders the wisdom to govern for the common good, the courage to pursue peace, and the humility to serve rather than dominate. May they protect the dignity of every human person, especially the weakest. Amen.",
+      "text": "We pray, as the Apostle asks, for kings, and for all that are in high station: that we may lead a quiet and a peaceable life in all piety and chastity. Lord, grant our world leaders the wisdom to govern for the common good, the courage to pursue peace, and the humility to serve rather than dominate. May they protect the dignity of every human person, especially the weakest. Amen.",
       "rubric": null,
       "about": "Rooted in St. Paul’s explicit command in 1 Timothy 2:1–2 and frequently urged by recent popes, this intercession asks for the interior dispositions needed by those who hold political power.",
       "pdf_page_start": 428,
@@ -14890,8 +15330,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "c7c6249d66f7aa1e5d09d57366bd590a30d9223d6add3caca4bb5aaedc73049f",
-      "also_placed_as": []
+      "text_sha256": "7f8f5ad811d4307ccb064fde292ca1825621a4a9f604223a7bfad06d80165a71",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer for Those in Authority (inspired by 1 Timothy 2)",
+        "printed_sha256": "c7c6249d66f7aa1e5d09d57366bd590a30d9223d6add3caca4bb5aaedc73049f",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "1 Timothy 2:2, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "NABRE © CCD (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0659",
@@ -15910,7 +16358,7 @@
       "chapter": "Seasonal and Liturgical Prayers",
       "section": "Prayer During Holy Week",
       "category": "Prayer During Holy Week",
-      "text": "Christ humbled himself, becoming obedient unto death, even death on a cross. Lord, may I follow You in humble obedience this Holy Week.",
+      "text": "He humbled himself, becoming obedient unto death, even to the death of the cross. Lord, may I follow You in humble obedience this Holy Week.",
       "rubric": null,
       "about": "Drawn from St. Paul's hymn to Christ's self-emptying in\nPhilippians 2:8, prayed throughout Holy Week as the\nChurch recalls Christ's journey from the triumph of Palm\nSunday to the humility of the Cross.",
       "pdf_page_start": 456,
@@ -15922,8 +16370,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "b3b8c585470fb6c2ca19a640016c36a38cd5d4efe6ab1c4f8a0764c649be8f91",
-      "also_placed_as": []
+      "text_sha256": "74967e18b3d13f4a1d3ecc3e687533aefdeac325ea27a5e9707c38c9e6ebba68",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Short Aspiration Based on Philippians 2:8",
+        "printed_sha256": "b3b8c585470fb6c2ca19a640016c36a38cd5d4efe6ab1c4f8a0764c649be8f91",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Philippians 2:8, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV/NAB wording (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0703",
@@ -15984,7 +16440,7 @@
       "chapter": "Seasonal and Liturgical Prayers",
       "section": "Prayer for Palm Sunday",
       "category": "Prayer for Palm Sunday",
-      "text": "Hosanna to the Son of David! Blessed is He who comes in the name of the Lord. Amen.",
+      "text": "Hosanna to the son of David: Blessed is he that cometh in the name of the Lord. Amen.",
       "rubric": null,
       "about": "The cry of the crowd in Matthew 21:9, still sung in the\nPalm Sunday liturgy. It is both an acclamation of Christ’s kingship and a prayer that He may enter the heart of the one who prays it.",
       "pdf_page_start": 458,
@@ -15996,8 +16452,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "afd90538d76b44d7b6bd8f272230fe042c85d157354dadb97f90e73440629502",
-      "also_placed_as": []
+      "text_sha256": "5cc18efa23bc1fefcbc72ffe39efcd836a83705fcff7de8a540a2bb4ca04c7c5",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Short Palm Sunday Aspiration",
+        "printed_sha256": "afd90538d76b44d7b6bd8f272230fe042c85d157354dadb97f90e73440629502",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Matthew 21:9, Douay-Rheims (Challoner), public domain",
+        "replaced": "RSV wording (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0706",
@@ -16576,7 +17040,7 @@
       "chapter": "Seasonal and Liturgical Prayers",
       "section": "Prayer for All Souls’ Day",
       "category": "Prayer for All Souls’ Day",
-      "text": "The souls of the righteous are in the hand of God, and no torment shall touch them. In the eyes of the foolish they seemed to have died, but they are at peace. Lord, grant this peace to all the faithful departed.",
+      "text": "But the souls of the just are in the hand of God, and the torment of death shall not touch them. In the sight of the unwise they seemed to die… but they are in peace. Lord, grant this peace to all the faithful departed.",
       "rubric": null,
       "about": "Drawn from the Book of Wisdom (3:1–3), long read at\nCatholic funerals and on All Souls' Day. It affirms the\nChurch's faith that those who have died in God's friendship rest secure in His hand, beyond all suffering, and asks that this peace be extended to all the faithful departed.",
       "pdf_page_start": 468,
@@ -16587,9 +17051,17 @@
       "about_printed_page": 458,
       "content_language": "en",
       "content_language_label": "English",
-      "excerpt_in_book": false,
-      "text_sha256": "9722f7506e59c5d875c23d9ce7e43e0dda7ba59cc79bf33c5bcefb1b3c6d2777",
-      "also_placed_as": []
+      "excerpt_in_book": true,
+      "text_sha256": "82ad820484b9df093be501e83c189d95ae3de50798d177b2aeb1af173b4cc369",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer Based on Wisdom 3:1–3",
+        "printed_sha256": "9722f7506e59c5d875c23d9ce7e43e0dda7ba59cc79bf33c5bcefb1b3c6d2777",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Wisdom 3:1–3, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "RSV/NAB wording (found while translating the remaining chapters)"
+      }
     }
   ]
 }

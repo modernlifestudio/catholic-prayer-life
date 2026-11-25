@@ -1,11 +1,11 @@
 """Apply Tom's 25 Nov 2026 replacement decision to assets/data/book_prayers.json.
-Single source: replacements_a.py + replacements_b.py. Also writes /workspace/aso/book-replacement-texts.md
+Single source: replacements_a.py + replacements_b.py + replacements_c.py. Also writes /workspace/aso/book-replacement-texts.md
 and the audit section. Re-running is safe (the original text is kept in 'replacement.printed_sha256')."""
 import json,hashlib,os,sys
 here=os.path.dirname(os.path.abspath(__file__)); root=os.path.abspath(os.path.join(here,'..','..'))
 ns={}
 exec(open(os.path.join(here,'replacements_a.py')).read(),ns)
-exec(open(os.path.join(here,'replacements_b.py')).read(),ns)
+exec(open(os.path.join(here,'replacements_b.py')).read(),ns); exec(open(os.path.join(here,'replacements_c.py')).read(),ns)
 R=ns['R']
 LABEL_ABOUT={
  'cpl-0316':'Written for this book in the spirit of the Church’s prayers in time of calamity. It acknowledges God’s sovereignty over creation while pleading for protection and trust, echoing the confidence of Psalm 46 that God remains our refuge even when the mountains shake and the waters rage.',
