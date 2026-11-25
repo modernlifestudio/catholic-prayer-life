@@ -3294,36 +3294,44 @@
 {
 "id": "cpl-0181",
 "lang": "es",
-"ok": true,
+"ok": false,
 "recall": 1.0,
-"problems": [],
+"problems": [
+"sentences 3≠4"
+],
 "title": "Oración tradicional por los moribundos",
 "back": "Go forth, Christian soul, from this world, in the name of God the Father almighty, who created you; in the name of Jesus Christ, the Son of the living God, who suffered for you; in the name of the Holy Spirit, who was poured out upon you. May your place be in peace this day, and your dwelling in holy Zion, with the holy Mother of God, the Virgin Mary, with blessed Joseph, and with all the Angels and Saints of God. Through Christ our Lord. Amen."
 },
 {
 "id": "cpl-0181",
 "lang": "fr",
-"ok": true,
+"ok": false,
 "recall": 1.0,
-"problems": [],
+"problems": [
+"sentences 3≠4"
+],
 "title": "Prière traditionnelle pour les mourants",
 "back": "Go forth, Christian soul, from this world, in the name of God the Father almighty, who created you; in the name of Jesus Christ, the Son of the living God, who suffered for you; in the name of the Holy Spirit, who was poured out upon you. May your place be in peace this day, and your dwelling in holy Zion, with the holy Mother of God, the Virgin Mary, with blessed Joseph, and with all the Angels and Saints of God. Through Christ our Lord. Amen."
 },
 {
 "id": "cpl-0181",
 "lang": "pt",
-"ok": true,
+"ok": false,
 "recall": 1.0,
-"problems": [],
+"problems": [
+"sentences 3≠4"
+],
 "title": "Oração tradicional pelos moribundos",
 "back": "Go forth, Christian soul, from this world, in the name of God the Father almighty, who created you; in the name of Jesus Christ, the Son of the living God, who suffered for you; in the name of the Holy Spirit, who was poured out upon you. May your place be in peace this day, and your dwelling in holy Zion, with the holy Mother of God, the Virgin Mary, with blessed Joseph, and with all the Angels and Saints of God. Through Christ our Lord. Amen."
 },
 {
 "id": "cpl-0181",
 "lang": "it",
-"ok": true,
+"ok": false,
 "recall": 1.0,
-"problems": [],
+"problems": [
+"sentences 3≠4"
+],
 "title": "Preghiera tradizionale per i morenti",
 "back": "Go forth, Christian soul, from this world, in the name of God the Father almighty, who created you; in the name of Jesus Christ, the Son of the living God, who suffered for you; in the name of the Holy Spirit, who was poured out upon you. May your place be in peace this day, and your dwelling in holy Zion, with the holy Mother of God, the Virgin Mary, with blessed Joseph, and with all the Angels and Saints of God. Through Christ our Lord. Amen."
 },
@@ -17862,7 +17870,7 @@
 "recall": 1.0,
 "problems": [],
 "title": "Oración de abandono (san Carlos de Foucauld)",
-"back": "Father, I abandon myself into your hands; do with me what you please.\nWhatever you do with me, I thank you:\nI am ready for everything, I accept everything.\nProvided that your will is done in me and in all your creatures,\nI desire nothing else, my God.\nI put my soul into your hands;\nI give it to you, my God, with all the love of my heart, because I love you, and because for me it is a need of love to give myself, to put myself into your hands without measure, with infinite confidence, for you are my Father."
+"back": "My Father, I abandon myself to you; do with me what you please.\nWhatever you do with me, I thank you:\nI am ready for everything, I accept everything.\nProvided that your will is done in me and in all your creatures,\nI desire nothing else, my God.\nI put my soul into your hands;\nI give it to you, my God, with all the love of my heart, because I love you, and because for me it is a need of love to give myself, to put myself into your hands without measure, with infinite confidence, for you are my Father."
 },
 {
 "id": "cpl-0033",
@@ -17871,7 +17879,7 @@
 "recall": 1.0,
 "problems": [],
 "title": "Prière d’abandon (saint Charles de Foucauld)",
-"back": "Father, I abandon myself into your hands; do with me what you please.\nWhatever you do with me, I thank you:\nI am ready for everything, I accept everything.\nProvided that your will is done in me and in all your creatures,\nI desire nothing else, my God.\nI put my soul into your hands;\nI give it to you, my God, with all the love of my heart, because I love you, and because for me it is a need of love to give myself, to put myself into your hands without measure, with infinite confidence, for you are my Father."
+"back": "My Father, I abandon myself to you; do with me what you please.\nWhatever you do with me, I thank you:\nI am ready for everything, I accept everything.\nProvided that your will is done in me and in all your creatures,\nI desire nothing else, my God.\nI put my soul into your hands;\nI give it to you, my God, with all the love of my heart, because I love you, and because for me it is a need of love to give myself, to put myself into your hands without measure, with infinite confidence, for you are my Father."
 },
 {
 "id": "cpl-0033",
@@ -17880,7 +17888,7 @@
 "recall": 1.0,
 "problems": [],
 "title": "Oração de abandono (São Carlos de Foucauld)",
-"back": "Father, I abandon myself into your hands; do with me what you please.\nWhatever you do with me, I thank you:\nI am ready for everything, I accept everything.\nProvided that your will is done in me and in all your creatures,\nI desire nothing else, my God.\nI put my soul into your hands;\nI give it to you, my God, with all the love of my heart, because I love you, and because for me it is a need of love to give myself, to put myself into your hands without measure, with infinite confidence, for you are my Father."
+"back": "My Father, I abandon myself to you; do with me what you please.\nWhatever you do with me, I thank you:\nI am ready for everything, I accept everything.\nProvided that your will is done in me and in all your creatures,\nI desire nothing else, my God.\nI put my soul into your hands;\nI give it to you, my God, with all the love of my heart, because I love you, and because for me it is a need of love to give myself, to put myself into your hands without measure, with infinite confidence, for you are my Father."
 },
 {
 "id": "cpl-0033",
@@ -17889,7 +17897,7 @@
 "recall": 1.0,
 "problems": [],
 "title": "Preghiera di abbandono (san Charles de Foucauld)",
-"back": "Father, I abandon myself into your hands; do with me what you please.\nWhatever you do with me, I thank you:\nI am ready for everything, I accept everything.\nProvided that your will is done in me and in all your creatures,\nI desire nothing else, my God.\nI put my soul into your hands;\nI give it to you, my God, with all the love of my heart, because I love you, and because for me it is a need of love to give myself, to put myself into your hands without measure, with infinite confidence, for you are my Father."
+"back": "My Father, I abandon myself to you; do with me what you please.\nWhatever you do with me, I thank you:\nI am ready for everything, I accept everything.\nProvided that your will is done in me and in all your creatures,\nI desire nothing else, my God.\nI put my soul into your hands;\nI give it to you, my God, with all the love of my heart, because I love you, and because for me it is a need of love to give myself, to put myself into your hands without measure, with infinite confidence, for you are my Father."
 },
 {
 "id": "cpl-0034",
@@ -18402,7 +18410,7 @@
 "recall": 1.0,
 "problems": [],
 "title": "El caminito (santa Teresa de Lisieux)",
-"back": "I want to look for a way of going to Heaven by a little way, very straight, very short, a little way that is quite new. We are in an age of inventions; now there is no need to climb the steps of a staircase, for in the houses of the rich a lift does it better. I too would like to find a lift to raise me up to Jesus, for I am too little to climb the rough stairway of perfection. The lift that is to raise me up to Heaven is your arms, O Jesus! For that I have no need to grow up; on the contrary, I must stay little, and become so more and more."
+"back": "I want to look for a way of going to Heaven by a little way, very straight, very short, a little way that is quite new. We are in an age of inventions; now there is no need to climb the steps of a staircase, for in the houses of the rich a lift does it better. I too would like to find a lift to raise me up to Jesus, for I am too little to climb the rough stairway of perfection. … The lift that is to raise me up to Heaven is your arms, O Jesus! For that I have no need to grow up; on the contrary, I must stay little, and become so more and more."
 },
 {
 "id": "cpl-0050",
@@ -18411,7 +18419,7 @@
 "recall": 1.0,
 "problems": [],
 "title": "La petite voie (sainte Thérèse de Lisieux)",
-"back": "I want to look for a way of going to Heaven by a little way, very straight, very short, a little way that is quite new. We are in an age of inventions; now there is no need to climb the steps of a staircase, for in the houses of the rich a lift does it better. I too would like to find a lift to raise me up to Jesus, for I am too little to climb the rough stairway of perfection. The lift that is to raise me up to Heaven is your arms, O Jesus! For that I have no need to grow up; on the contrary, I must stay little, and become so more and more."
+"back": "I want to look for a way of going to Heaven by a little way, very straight, very short, a little way that is quite new. We are in an age of inventions; now there is no need to climb the steps of a staircase, for in the houses of the rich a lift does it better. I too would like to find a lift to raise me up to Jesus, for I am too little to climb the rough stairway of perfection. … The lift that is to raise me up to Heaven is your arms, O Jesus! For that I have no need to grow up; on the contrary, I must stay little, and become so more and more."
 },
 {
 "id": "cpl-0050",
@@ -18420,7 +18428,7 @@
 "recall": 1.0,
 "problems": [],
 "title": "O pequeno caminho (Santa Teresinha do Menino Jesus)",
-"back": "I want to look for a way of going to Heaven by a little way, very straight, very short, a little way that is quite new. We are in an age of inventions; now there is no need to climb the steps of a staircase, for in the houses of the rich a lift does it better. I too would like to find a lift to raise me up to Jesus, for I am too little to climb the rough stairway of perfection. The lift that is to raise me up to Heaven is your arms, O Jesus! For that I have no need to grow up; on the contrary, I must stay little, and become so more and more."
+"back": "I want to look for a way of going to Heaven by a little way, very straight, very short, a little way that is quite new. We are in an age of inventions; now there is no need to climb the steps of a staircase, for in the houses of the rich a lift does it better. I too would like to find a lift to raise me up to Jesus, for I am too little to climb the rough stairway of perfection. … The lift that is to raise me up to Heaven is your arms, O Jesus! For that I have no need to grow up; on the contrary, I must stay little, and become so more and more."
 },
 {
 "id": "cpl-0050",
@@ -18429,7 +18437,7 @@
 "recall": 1.0,
 "problems": [],
 "title": "La piccola via (santa Teresa di Lisieux)",
-"back": "I want to look for a way of going to Heaven by a little way, very straight, very short, a little way that is quite new. We are in an age of inventions; now there is no need to climb the steps of a staircase, for in the houses of the rich a lift does it better. I too would like to find a lift to raise me up to Jesus, for I am too little to climb the rough stairway of perfection. The lift that is to raise me up to Heaven is your arms, O Jesus! For that I have no need to grow up; on the contrary, I must stay little, and become so more and more."
+"back": "I want to look for a way of going to Heaven by a little way, very straight, very short, a little way that is quite new. We are in an age of inventions; now there is no need to climb the steps of a staircase, for in the houses of the rich a lift does it better. I too would like to find a lift to raise me up to Jesus, for I am too little to climb the rough stairway of perfection. … The lift that is to raise me up to Heaven is your arms, O Jesus! For that I have no need to grow up; on the contrary, I must stay little, and become so more and more."
 },
 {
 "id": "cpl-0052",
@@ -20118,7 +20126,7 @@
 "recall": 1.0,
 "problems": [],
 "title": "Oración de abandono (san Carlos de Foucauld)",
-"back": "Father,\nI abandon myself into your hands; do with me what you please.\nWhatever you do with me, I thank you.\nI am ready for everything, I accept everything.\nProvided that your will is done in me and in all your creatures,\nI desire nothing else, my God.\nI put my soul into your hands; I give it to you, my God, with all the love of my heart, because I love you, and because for me it is a need of love to give myself, to put myself into your hands without measure, with infinite confidence, for you are my Father. Amen."
+"back": "My Father,\nI abandon myself to you; do with me what you please.\nWhatever you do with me, I thank you.\nI am ready for everything, I accept everything.\nProvided that your will is done in me and in all your creatures,\nI desire nothing else, my God.\nI put my soul into your hands; I give it to you, my God, with all the love of my heart, because I love you, and because for me it is a need of love to give myself, to put myself into your hands without measure, with infinite confidence, for you are my Father. Amen."
 },
 {
 "id": "cpl-0092",
@@ -20127,7 +20135,7 @@
 "recall": 1.0,
 "problems": [],
 "title": "Prière d’abandon (saint Charles de Foucauld)",
-"back": "Father,\nI abandon myself into your hands; do with me what you please.\nWhatever you do with me, I thank you.\nI am ready for everything, I accept everything.\nProvided that your will is done in me and in all your creatures,\nI desire nothing else, my God.\nI put my soul into your hands; I give it to you, my God, with all the love of my heart, because I love you, and because for me it is a need of love to give myself, to put myself into your hands without measure, with infinite confidence, for you are my Father. Amen."
+"back": "My Father,\nI abandon myself to you; do with me what you please.\nWhatever you do with me, I thank you.\nI am ready for everything, I accept everything.\nProvided that your will is done in me and in all your creatures,\nI desire nothing else, my God.\nI put my soul into your hands; I give it to you, my God, with all the love of my heart, because I love you, and because for me it is a need of love to give myself, to put myself into your hands without measure, with infinite confidence, for you are my Father. Amen."
 },
 {
 "id": "cpl-0092",
@@ -20136,7 +20144,7 @@
 "recall": 1.0,
 "problems": [],
 "title": "Oração de abandono (São Carlos de Foucauld)",
-"back": "Father,\nI abandon myself into your hands; do with me what you please.\nWhatever you do with me, I thank you.\nI am ready for everything, I accept everything.\nProvided that your will is done in me and in all your creatures,\nI desire nothing else, my God.\nI put my soul into your hands; I give it to you, my God, with all the love of my heart, because I love you, and because for me it is a need of love to give myself, to put myself into your hands without measure, with infinite confidence, for you are my Father. Amen."
+"back": "My Father,\nI abandon myself to you; do with me what you please.\nWhatever you do with me, I thank you.\nI am ready for everything, I accept everything.\nProvided that your will is done in me and in all your creatures,\nI desire nothing else, my God.\nI put my soul into your hands; I give it to you, my God, with all the love of my heart, because I love you, and because for me it is a need of love to give myself, to put myself into your hands without measure, with infinite confidence, for you are my Father. Amen."
 },
 {
 "id": "cpl-0092",
@@ -20145,7 +20153,7 @@
 "recall": 1.0,
 "problems": [],
 "title": "Preghiera di abbandono (san Charles de Foucauld)",
-"back": "Father,\nI abandon myself into your hands; do with me what you please.\nWhatever you do with me, I thank you.\nI am ready for everything, I accept everything.\nProvided that your will is done in me and in all your creatures,\nI desire nothing else, my God.\nI put my soul into your hands; I give it to you, my God, with all the love of my heart, because I love you, and because for me it is a need of love to give myself, to put myself into your hands without measure, with infinite confidence, for you are my Father. Amen."
+"back": "My Father,\nI abandon myself to you; do with me what you please.\nWhatever you do with me, I thank you.\nI am ready for everything, I accept everything.\nProvided that your will is done in me and in all your creatures,\nI desire nothing else, my God.\nI put my soul into your hands; I give it to you, my God, with all the love of my heart, because I love you, and because for me it is a need of love to give myself, to put myself into your hands without measure, with infinite confidence, for you are my Father. Amen."
 },
 {
 "id": "cpl-0095",
@@ -22202,7 +22210,7 @@
 "recall": 1.0,
 "problems": [],
 "title": "Oración de santa Faustina por la misericordia y la santidad",
-"back": "Help me, O Lord, that my eyes may be merciful, so that I may never suspect or judge by outward appearances, but see what is beautiful in my neighbours’ souls and come to their help. Help me, Lord, that my hands may be merciful and full of good deeds, so that I may know only how to do good to my neighbour, and take upon myself the heavier and more toilsome tasks."
+"back": "Help me, O Lord, that my eyes may be merciful, so that I may never suspect or judge by outward appearances, but see what is beautiful in my neighbours’ souls and come to their help. … Help me, Lord, that my hands may be merciful and full of good deeds, so that I may know only how to do good to my neighbour, and take upon myself the heavier and more toilsome tasks."
 },
 {
 "id": "cpl-0509",
@@ -22211,7 +22219,7 @@
 "recall": 1.0,
 "problems": [],
 "title": "Prière de sainte Faustine pour la miséricorde et la sainteté",
-"back": "Help me, O Lord, that my eyes may be merciful, so that I may never suspect or judge by outward appearances, but see what is beautiful in my neighbours’ souls and come to their help. Help me, Lord, that my hands may be merciful and full of good deeds, so that I may know only how to do good to my neighbour, and take upon myself the heavier and more toilsome tasks."
+"back": "Help me, O Lord, that my eyes may be merciful, so that I may never suspect or judge by outward appearances, but see what is beautiful in my neighbours’ souls and come to their help. … Help me, Lord, that my hands may be merciful and full of good deeds, so that I may know only how to do good to my neighbour, and take upon myself the heavier and more toilsome tasks."
 },
 {
 "id": "cpl-0509",
@@ -22220,7 +22228,7 @@
 "recall": 1.0,
 "problems": [],
 "title": "Oração de Santa Faustina pela misericórdia e pela santidade",
-"back": "Help me, O Lord, that my eyes may be merciful, so that I may never suspect or judge by outward appearances, but see what is beautiful in my neighbours’ souls and come to their help. Help me, Lord, that my hands may be merciful and full of good deeds, so that I may know only how to do good to my neighbour, and take upon myself the heavier and more toilsome tasks."
+"back": "Help me, O Lord, that my eyes may be merciful, so that I may never suspect or judge by outward appearances, but see what is beautiful in my neighbours’ souls and come to their help. … Help me, Lord, that my hands may be merciful and full of good deeds, so that I may know only how to do good to my neighbour, and take upon myself the heavier and more toilsome tasks."
 },
 {
 "id": "cpl-0509",
@@ -22229,7 +22237,7 @@
 "recall": 1.0,
 "problems": [],
 "title": "Preghiera di santa Faustina per la misericordia e la santità",
-"back": "Help me, O Lord, that my eyes may be merciful, so that I may never suspect or judge by outward appearances, but see what is beautiful in my neighbours’ souls and come to their help. Help me, Lord, that my hands may be merciful and full of good deeds, so that I may know only how to do good to my neighbour, and take upon myself the heavier and more toilsome tasks."
+"back": "Help me, O Lord, that my eyes may be merciful, so that I may never suspect or judge by outward appearances, but see what is beautiful in my neighbours’ souls and come to their help. … Help me, Lord, that my hands may be merciful and full of good deeds, so that I may know only how to do good to my neighbour, and take upon myself the heavier and more toilsome tasks."
 },
 {
 "id": "cpl-0510",
@@ -23570,7 +23578,7 @@
 "recall": 1.0,
 "problems": [],
 "title": "Oración de un seminarista, de san John Henry Newman",
-"back": "Dear Jesus, help me to spread Your fragrance everywhere\nI go.\nFlood my soul with Your spirit and life; penetrate and possess my whole being so utterly that all my life may be a radiance of Yours; shine through me and be so in me that every soul I come in contact with may feel Your presence in my soul. Let them look up and see no longer me, but only Jesus. Amen."
+"back": "Stay with me, and then I shall begin to shine as You shinest: so to shine as to be a light to others. The light, O Jesus, will be all from You. None of it will be mine. No merit to me. It will be You who shinest through me upon others. O let me thus praise You, in the way which You dost love best, by shining on all those around me. Give light to them as well as to me; light them with me, through me. Teach me to show forth Your praise, Your truth, Your will. Make me preach You without preaching, not by words, but by my example and by the catching force, the sympathetic influence, of what I do, by my visible resemblance to Your saints, and the evident fulness of the love which my heart bears to You. Amen."
 },
 {
 "id": "cpl-0548",
@@ -23579,7 +23587,7 @@
 "recall": 1.0,
 "problems": [],
 "title": "Prière d’un séminariste, de saint John Henry Newman",
-"back": "Dear Jesus, help me to spread Your fragrance everywhere\nI go.\nFlood my soul with Your spirit and life; penetrate and possess my whole being so utterly that all my life may be a radiance of Yours; shine through me and be so in me that every soul I come in contact with may feel Your presence in my soul. Let them look up and see no longer me, but only Jesus. Amen."
+"back": "Stay with me, and then I shall begin to shine as You shinest: so to shine as to be a light to others. The light, O Jesus, will be all from You. None of it will be mine. No merit to me. It will be You who shinest through me upon others. O let me thus praise You, in the way which You dost love best, by shining on all those around me. Give light to them as well as to me; light them with me, through me. Teach me to show forth Your praise, Your truth, Your will. Make me preach You without preaching, not by words, but by my example and by the catching force, the sympathetic influence, of what I do, by my visible resemblance to Your saints, and the evident fulness of the love which my heart bears to You. Amen."
 },
 {
 "id": "cpl-0548",
@@ -23588,7 +23596,7 @@
 "recall": 1.0,
 "problems": [],
 "title": "Oração de um seminarista, de São John Henry Newman",
-"back": "Dear Jesus, help me to spread Your fragrance everywhere\nI go.\nFlood my soul with Your spirit and life; penetrate and possess my whole being so utterly that all my life may be a radiance of Yours; shine through me and be so in me that every soul I come in contact with may feel Your presence in my soul. Let them look up and see no longer me, but only Jesus. Amen."
+"back": "Stay with me, and then I shall begin to shine as You shinest: so to shine as to be a light to others. The light, O Jesus, will be all from You. None of it will be mine. No merit to me. It will be You who shinest through me upon others. O let me thus praise You, in the way which You dost love best, by shining on all those around me. Give light to them as well as to me; light them with me, through me. Teach me to show forth Your praise, Your truth, Your will. Make me preach You without preaching, not by words, but by my example and by the catching force, the sympathetic influence, of what I do, by my visible resemblance to Your saints, and the evident fulness of the love which my heart bears to You. Amen."
 },
 {
 "id": "cpl-0548",
@@ -23597,7 +23605,7 @@
 "recall": 1.0,
 "problems": [],
 "title": "Preghiera di un seminarista, di san John Henry Newman",
-"back": "Dear Jesus, help me to spread Your fragrance everywhere\nI go.\nFlood my soul with Your spirit and life; penetrate and possess my whole being so utterly that all my life may be a radiance of Yours; shine through me and be so in me that every soul I come in contact with may feel Your presence in my soul. Let them look up and see no longer me, but only Jesus. Amen."
+"back": "Stay with me, and then I shall begin to shine as You shinest: so to shine as to be a light to others. The light, O Jesus, will be all from You. None of it will be mine. No merit to me. It will be You who shinest through me upon others. O let me thus praise You, in the way which You dost love best, by shining on all those around me. Give light to them as well as to me; light them with me, through me. Teach me to show forth Your praise, Your truth, Your will. Make me preach You without preaching, not by words, but by my example and by the catching force, the sympathetic influence, of what I do, by my visible resemblance to Your saints, and the evident fulness of the love which my heart bears to You. Amen."
 },
 {
 "id": "cpl-0549",
@@ -24140,6 +24148,194 @@
 "back": "Amen, amen I say to you: if you ask the Father any thing in my name, he will give it you. But he that shall persevere to the end, he shall be saved."
 },
 {
+"id": "cpl-0139",
+"lang": "es",
+"ok": true,
+"recall": 0.8,
+"problems": [],
+"title": "Oración por la curación física",
+"back": "Look down, O Lord, upon your servant N., who is suffering in bodily sickness, and refresh the soul you created, so that, made better by his/her chastening, he/she may soon know himself/herself saved by your healing. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0139",
+"lang": "fr",
+"ok": true,
+"recall": 0.8,
+"problems": [],
+"title": "Prière pour la guérison physique",
+"back": "Look down, O Lord, upon your servant N., who is suffering in bodily sickness, and refresh the soul you created, so that, made better by his/her chastening, he/she may soon know himself/herself saved by your healing. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0139",
+"lang": "pt",
+"ok": true,
+"recall": 0.8,
+"problems": [],
+"title": "Oração pela cura física",
+"back": "Look down, O Lord, upon your servant N., who is suffering in bodily sickness, and refresh the soul you created, so that, made better by his/her chastening, he/she may soon know himself/herself saved by your healing. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0139",
+"lang": "it",
+"ok": true,
+"recall": 0.8,
+"problems": [],
+"title": "Preghiera per la guarigione fisica",
+"back": "Look down, O Lord, upon your servant N., who is suffering in bodily sickness, and refresh the soul you created, so that, made better by his/her chastening, he/she may soon know himself/herself saved by your healing. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0692",
+"lang": "es",
+"ok": false,
+"recall": 1.0,
+"problems": [
+"sentences 3≠4"
+],
+"title": "Oración de san León Magno sobre la Natividad",
+"back": "Recognise, O Christian, your dignity, and, having been made a sharer in the divine nature, do not return by unworthy conduct to your former baseness. Remember of what Head and of what Body you are a member. Recall that you have been rescued from the power of darkness and brought over into the light and kingdom of God. Amen."
+},
+{
+"id": "cpl-0692",
+"lang": "fr",
+"ok": false,
+"recall": 1.0,
+"problems": [
+"sentences 3≠4"
+],
+"title": "Prière de saint Léon le Grand sur la Nativité",
+"back": "Recognise, O Christian, your dignity, and, having been made a sharer in the divine nature, do not return by unworthy conduct to your former baseness. Remember of what Head and of what Body you are a member. Recall that you have been rescued from the power of darkness and brought over into the light and kingdom of God. Amen."
+},
+{
+"id": "cpl-0692",
+"lang": "pt",
+"ok": false,
+"recall": 1.0,
+"problems": [
+"sentences 3≠4"
+],
+"title": "Oração de São Leão Magno sobre a Natividade",
+"back": "Recognise, O Christian, your dignity, and, having been made a sharer in the divine nature, do not return by unworthy conduct to your former baseness. Remember of what Head and of what Body you are a member. Recall that you have been rescued from the power of darkness and brought over into the light and kingdom of God. Amen."
+},
+{
+"id": "cpl-0692",
+"lang": "it",
+"ok": false,
+"recall": 1.0,
+"problems": [
+"sentences 3≠4"
+],
+"title": "Preghiera di san Leone Magno sul Natale",
+"back": "Recognise, O Christian, your dignity, and, having been made a sharer in the divine nature, do not return by unworthy conduct to your former baseness. Remember of what Head and of what Body you are a member. Recall that you have been rescued from the power of darkness and brought over into the light and kingdom of God. Amen."
+},
+{
+"id": "cpl-0175",
+"lang": "es",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Oración por una persona que sufre una adicción",
+"back": "O God, the singular protection of human weakness, show the power of your help upon your servant N., that, aided by your mercy, he/she may be restored safe and sound to your holy Church. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0175",
+"lang": "fr",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Prière pour une personne souffrant d’une addiction",
+"back": "O God, the singular protection of human weakness, show the power of your help upon your servant N., that, aided by your mercy, he/she may be restored safe and sound to your holy Church. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0175",
+"lang": "pt",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Oração por uma pessoa que sofre de dependência",
+"back": "O God, the singular protection of human weakness, show the power of your help upon your servant N., that, aided by your mercy, he/she may be restored safe and sound to your holy Church. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0175",
+"lang": "it",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Preghiera per una persona che soffre di dipendenza",
+"back": "O God, the singular protection of human weakness, show the power of your help upon your servant N., that, aided by your mercy, he/she may be restored safe and sound to your holy Church. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0728",
+"lang": "es",
+"ok": true,
+"recall": 0.74,
+"problems": [],
+"title": "Colecta de los Fieles Difuntos (Misal Romano)",
+"back": "Graciously hear our prayers, O Lord, we beseech you, that as our faith in your Son, raised from the dead, grows stronger, so our hope may wait more firmly for the resurrection of your servants. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0728",
+"lang": "fr",
+"ok": true,
+"recall": 0.74,
+"problems": [],
+"title": "Collecte de la Commémoration des fidèles défunts (Missel romain)",
+"back": "Graciously hear our prayers, O Lord, we beseech you, that as our faith in your Son, raised from the dead, grows stronger, so our hope may wait more firmly for the resurrection of your servants. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0728",
+"lang": "pt",
+"ok": true,
+"recall": 0.74,
+"problems": [],
+"title": "Coleta dos Fiéis Defuntos (Missal Romano)",
+"back": "Graciously hear our prayers, O Lord, we beseech you, that as our faith in your Son, raised from the dead, grows stronger, so our hope may wait more firmly for the resurrection of your servants. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0728",
+"lang": "it",
+"ok": true,
+"recall": 0.74,
+"problems": [],
+"title": "Colletta della Commemorazione dei fedeli defunti (Messale Romano)",
+"back": "Graciously hear our prayers, O Lord, we beseech you, that as our faith in your Son, raised from the dead, grows stronger, so our hope may wait more firmly for the resurrection of your servants. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0605",
+"lang": "es",
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "Colecta de Santa María, Madre de Dios",
+"back": "O God, who through the fruitful virginity of blessed Mary bestowed on the human race the rewards of eternal salvation, grant, we beseech you, that we may know the help of her intercession, through whom we were found worthy to receive the Author of life, our Lord Jesus Christ, your Son. Who lives and reigns with you in the unity of the Holy Spirit, God, world without end. Amen."
+},
+{
+"id": "cpl-0605",
+"lang": "fr",
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "Collecte de sainte Marie, Mère de Dieu",
+"back": "O God, who through the fruitful virginity of blessed Mary bestowed on the human race the rewards of eternal salvation, grant, we beseech you, that we may know the help of her intercession, through whom we were found worthy to receive the Author of life, our Lord Jesus Christ, your Son. Who lives and reigns with you in the unity of the Holy Spirit, God, world without end. Amen."
+},
+{
+"id": "cpl-0605",
+"lang": "pt",
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "Coleta de Santa Maria, Mãe de Deus",
+"back": "O God, who through the fruitful virginity of blessed Mary bestowed on the human race the rewards of eternal salvation, grant, we beseech you, that we may know the help of her intercession, through whom we were found worthy to receive the Author of life, our Lord Jesus Christ, your Son. Who lives and reigns with you in the unity of the Holy Spirit, God, world without end. Amen."
+},
+{
+"id": "cpl-0605",
+"lang": "it",
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "Colletta di Maria Santissima Madre di Dio",
+"back": "O God, who through the fruitful virginity of blessed Mary bestowed on the human race the rewards of eternal salvation, grant, we beseech you, that we may know the help of her intercession, through whom we were found worthy to receive the Author of life, our Lord Jesus Christ, your Son. Who lives and reigns with you in the unity of the Holy Spirit, God, world without end. Amen."
+},
+{
 "id": "cpl-0135",
 "lang": "es",
 "ok": true,
@@ -24426,42 +24622,6 @@
 "problems": [],
 "title": "Colletta della Natività del Signore (Messa della notte)",
 "back": "O God, who made this most holy night shine with the brightness of the true Light, grant, we beseech you, that we who have known the mysteries of his light on earth may also delight in his joys in heaven. Who lives and reigns with you in the unity of the Holy Spirit, God, world without end. Amen."
-},
-{
-"id": "cpl-0605",
-"lang": "es",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Colecta de Santa María, Madre de Dios",
-"back": "O God, who through the fruitful virginity of blessed Mary bestowed on the human race the rewards of eternal salvation, grant, we beseech you, that we may know the help of her intercession, through whom we were found worthy to receive the Author of life, our Lord Jesus Christ, your Son. Who lives and reigns with you in the unity of the Holy Spirit, God, world without end. Amen."
-},
-{
-"id": "cpl-0605",
-"lang": "fr",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Collecte de sainte Marie, Mère de Dieu",
-"back": "O God, who through the fruitful virginity of blessed Mary bestowed on the human race the rewards of eternal salvation, grant, we beseech you, that we may know the help of her intercession, through whom we were found worthy to receive the Author of life, our Lord Jesus Christ, your Son. Who lives and reigns with you in the unity of the Holy Spirit, God, world without end. Amen."
-},
-{
-"id": "cpl-0605",
-"lang": "pt",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Coleta de Santa Maria, Mãe de Deus",
-"back": "O God, who through the fruitful virginity of blessed Mary bestowed on the human race the rewards of eternal salvation, grant, we beseech you, that we may know the help of her intercession, through whom we were found worthy to receive the Author of life, our Lord Jesus Christ, your Son. Who lives and reigns with you in the unity of the Holy Spirit, God, world without end. Amen."
-},
-{
-"id": "cpl-0605",
-"lang": "it",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Colletta di Maria Santissima Madre di Dio",
-"back": "O God, who through the fruitful virginity of blessed Mary bestowed on the human race the rewards of eternal salvation, grant, we beseech you, that we may know the help of her intercession, through whom we were found worthy to receive the Author of life, our Lord Jesus Christ, your Son. Who lives and reigns with you in the unity of the Holy Spirit, God, world without end. Amen."
 },
 {
 "id": "cpl-0697",
@@ -24788,42 +24948,6 @@
 "back": "Almighty and eternal God, who have granted us to honour in one solemn feast the merits of all your Saints, grant us, we beseech you, through so many intercessors, the abundance of your mercy for which we long. Through Christ our Lord. Amen."
 },
 {
-"id": "cpl-0728",
-"lang": "es",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Colecta de los Fieles Difuntos (Misal Romano)",
-"back": "Graciously hear our prayers, O Lord, we beseech you, that as our faith in your Son, raised from the dead, grows stronger, so our hope may wait more firmly for the resurrection of your servants. Through Christ our Lord. Amen."
-},
-{
-"id": "cpl-0728",
-"lang": "fr",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Collecte de la Commémoration des fidèles défunts (Missel romain)",
-"back": "Graciously hear our prayers, O Lord, we beseech you, that as our faith in your Son, raised from the dead, grows stronger, so our hope may wait more firmly for the resurrection of your servants. Through Christ our Lord. Amen."
-},
-{
-"id": "cpl-0728",
-"lang": "pt",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Coleta dos Fiéis Defuntos (Missal Romano)",
-"back": "Graciously hear our prayers, O Lord, we beseech you, that as our faith in your Son, raised from the dead, grows stronger, so our hope may wait more firmly for the resurrection of your servants. Through Christ our Lord. Amen."
-},
-{
-"id": "cpl-0728",
-"lang": "it",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Colletta della Commemorazione dei fedeli defunti (Messale Romano)",
-"back": "Graciously hear our prayers, O Lord, we beseech you, that as our faith in your Son, raised from the dead, grows stronger, so our hope may wait more firmly for the resurrection of your servants. Through Christ our Lord. Amen."
-},
-{
 "id": "cpl-0173",
 "lang": "es",
 "ok": true,
@@ -24896,42 +25020,6 @@
 "back": "Glory to God in the highest; and on earth peace to men of good will. Amen."
 },
 {
-"id": "cpl-0692",
-"lang": "es",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Oración de san León Magno sobre la Natividad",
-"back": "Recognise, O Christian, your dignity, and, having been made a sharer in the divine nature, do not return by unworthy conduct to your former baseness. Remember of what Head and of what Body you are a member. Recall that you have been rescued from the power of darkness and brought over into the light and kingdom of God. Amen."
-},
-{
-"id": "cpl-0692",
-"lang": "fr",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Prière de saint Léon le Grand sur la Nativité",
-"back": "Recognise, O Christian, your dignity, and, having been made a sharer in the divine nature, do not return by unworthy conduct to your former baseness. Remember of what Head and of what Body you are a member. Recall that you have been rescued from the power of darkness and brought over into the light and kingdom of God. Amen."
-},
-{
-"id": "cpl-0692",
-"lang": "pt",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Oração de São Leão Magno sobre a Natividade",
-"back": "Recognise, O Christian, your dignity, and, having been made a sharer in the divine nature, do not return by unworthy conduct to your former baseness. Remember of what Head and of what Body you are a member. Recall that you have been rescued from the power of darkness and brought over into the light and kingdom of God. Amen."
-},
-{
-"id": "cpl-0692",
-"lang": "it",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Preghiera di san Leone Magno sul Natale",
-"back": "Recognise, O Christian, your dignity, and, having been made a sharer in the divine nature, do not return by unworthy conduct to your former baseness. Remember of what Head and of what Body you are a member. Recall that you have been rescued from the power of darkness and brought over into the light and kingdom of God. Amen."
-},
-{
 "id": "cpl-0627",
 "lang": "es",
 "ok": true,
@@ -24966,78 +25054,6 @@
 "problems": [],
 "title": "Subvenite: Venite in suo aiuto, santi di Dio (responsorio delle esequie)",
 "back": "Come to his/her aid, you Saints of God; hasten to meet him/her, you Angels of the Lord, receiving his/her soul and offering it in the sight of the Most High. May Christ, who called you, receive you, and may the Angels lead you into Abraham’s bosom."
-},
-{
-"id": "cpl-0139",
-"lang": "es",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Oración por la curación física",
-"back": "Look down, O Lord, upon your servant N., who is suffering in bodily sickness, and refresh the soul you created, so that, made better by his/her chastening, he/she may soon know himself/herself saved by your healing. Through Christ our Lord. Amen."
-},
-{
-"id": "cpl-0139",
-"lang": "fr",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Prière pour la guérison physique",
-"back": "Look down, O Lord, upon your servant N., who is suffering in bodily sickness, and refresh the soul you created, so that, made better by his/her chastening, he/she may soon know himself/herself saved by your healing. Through Christ our Lord. Amen."
-},
-{
-"id": "cpl-0139",
-"lang": "pt",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Oração pela cura física",
-"back": "Look down, O Lord, upon your servant N., who is suffering in bodily sickness, and refresh the soul you created, so that, made better by his/her chastening, he/she may soon know himself/herself saved by your healing. Through Christ our Lord. Amen."
-},
-{
-"id": "cpl-0139",
-"lang": "it",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Preghiera per la guarigione fisica",
-"back": "Look down, O Lord, upon your servant N., who is suffering in bodily sickness, and refresh the soul you created, so that, made better by his/her chastening, he/she may soon know himself/herself saved by your healing. Through Christ our Lord. Amen."
-},
-{
-"id": "cpl-0175",
-"lang": "es",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Oración por una persona que sufre una adicción",
-"back": "O God, the singular protection of human weakness, show the power of your help upon your servant N., that, aided by your mercy, he/she may be restored safe and sound to your holy Church. Through Christ our Lord. Amen."
-},
-{
-"id": "cpl-0175",
-"lang": "fr",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Prière pour une personne souffrant d’une addiction",
-"back": "O God, the singular protection of human weakness, show the power of your help upon your servant N., that, aided by your mercy, he/she may be restored safe and sound to your holy Church. Through Christ our Lord. Amen."
-},
-{
-"id": "cpl-0175",
-"lang": "pt",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Oração por uma pessoa que sofre de dependência",
-"back": "O God, the singular protection of human weakness, show the power of your help upon your servant N., that, aided by your mercy, he/she may be restored safe and sound to your holy Church. Through Christ our Lord. Amen."
-},
-{
-"id": "cpl-0175",
-"lang": "it",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Preghiera per una persona che soffre di dipendenza",
-"back": "O God, the singular protection of human weakness, show the power of your help upon your servant N., that, aided by your mercy, he/she may be restored safe and sound to your holy Church. Through Christ our Lord. Amen."
 },
 {
 "id": "cpl-0214",

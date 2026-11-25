@@ -1,12 +1,12 @@
 # Replacement texts, part B: Book of Blessings, other publishers, Bible versions, extraction and label fixes.
 OURS_LATIN='Our translation from the Latin'
 RR='Rituale Romanum (1614, editio typica 1952), '
-add('cpl-0139','Look down, O Lord, upon Your servant N., who is suffering in bodily sickness, and refresh the soul that You created, so that, made better by his/her chastening, he/she may soon know himself/herself saved by Your healing. Through Christ our Lord. Amen.',
+add('cpl-0139','Look down, O Lord, upon Your servant N., who is suffering in bodily sickness, and refresh the soul that You created, so that, amended by chastisements, it may at once feel itself saved by Your healing. Through Christ our Lord. Amen.',
  OURS_LATIN+' (Roman Ritual)',RR+'visitation of the sick, prayer “Respice, Domine, famulum tuum in infirmitate sui corporis laborantem”','OURS',
  'ICEL, Book of Blessings © 1987 (Order for the Blessing of the Sick)',
  about='An ancient prayer for the sick from the Roman Ritual, said when visiting someone who is ill. It asks God to look on the sick person, to refresh the soul He created, and to let the trial of sickness lead to healing. The book prints a prayer from the Book of Blessings here; its English wording is copyrighted, so the app gives this traditional prayer in its own translation from the Latin.')
-add('cpl-0175','O God, the singular protection of human weakness, show the power of Your help upon Your servant N., that, aided by Your mercy, he/she may be restored safe and sound to Your holy Church. Through Christ our Lord. Amen.',
- OURS_LATIN+' (Roman Ritual)',RR+'prayers for the sick, “Deus, infirmitatis humanae singulare praesidium” (also the collect of the votive Mass for the sick)','OURS',
+add('cpl-0175','O God, the singular protection of human weakness, show the power of Your help upon Your servant N., that, aided by Your mercy, he/she may be found worthy to be restored safe and sound to Your holy Church. Through Christ our Lord. Amen.',
+ OURS_LATIN+' (Roman Ritual)',RR+'prayers for the sick, “Deus, infirmitatis humanae singulare praesidium” (Ordo ad visitandum infirmos; the same prayer, in the plural, is the post-communion of the Mass for the sick)','OURS',
  'ICEL/USCCB, Book of Blessings © 1987 (Blessing of a Person Suffering from Addiction)',
  title='Prayer for a Person Suffering from Addiction',
  about='The book prints the Book of Blessings prayer for a person suffering from addiction; its English wording is copyrighted and it has no Latin original. The app gives instead the Church’s ancient prayer for those who are sick or weak, from the Roman Ritual, in its own translation from the Latin. Pray it naming the person who is struggling, together with those who care for them.')

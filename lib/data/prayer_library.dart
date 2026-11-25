@@ -807,7 +807,7 @@ class PrayerLibrary {
     category: 'Asking Forgiveness',
     paragraphs: <String>[
       'I confess to almighty God, and to you, my brethren, that I have sinned exceedingly in thought, word, deed and omission: through my fault, through my fault, through my most grievous fault.',
-      'Therefore I ask blessed Mary ever Virgin, all the Angels and Saints, and you, my brethren, to pray for me to the Lord our God. Amen.',
+      'Therefore I ask blessed Mary ever Virgin, all the Angels and Saints, and you, my brethren, to pray for me to the Lord our God.',
     ],
     aboutText:
         'Said at the beginning of Mass, before anything else is '
@@ -1008,7 +1008,7 @@ class PrayerLibrary {
 
   static const Prayer teDeum = Prayer(
     title: 'Te Deum',
-    attribution: 'Traditional, fourth century · our translation from the Latin',
+    attribution: 'Traditional, fourth century · our translation from the Latin (excerpt)',
     category: 'Thanksgiving',
     paragraphs: <String>[
       'We praise You, O God; we acknowledge You to be the Lord. All the earth worships You, the Father everlasting.',
@@ -1023,7 +1023,7 @@ class PrayerLibrary {
   static const Prayer canticleOfTheSun = Prayer(
     title: 'Canticle of the Sun',
     attribution:
-        'St. Francis of Assisi, 1224 · our translation from the Umbrian',
+        'St. Francis of Assisi, 1224 · our translation from the Umbrian (excerpt)',
     category: 'Thanksgiving',
     paragraphs: <String>[
       'Most High, all-powerful, good Lord, Yours are the praises, the glory and the honour and every blessing.',

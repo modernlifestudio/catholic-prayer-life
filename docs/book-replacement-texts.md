@@ -1,4 +1,4 @@
-**STATUS: FINAL** (25 Nov 2026, 13:05 GMT). Every chapter of the book has now been screened, and this list is complete: the book and the app use exactly the same replacement texts listed here. The proofreading points under Caveats still apply before printing.
+**STATUS: FINAL** (25 Nov 2026, 13:05 GMT). **Checked (automated) 25 Nov 2026, 13:20–14:00 GMT:** every fresh translation was compared word for word with a published original found online, back-translated and checked for fidelity; fixes and sources are logged in `prayer-life-1.2.0-translation-verification-log.md` (copy in docs/). This was an automated check, not a human one. Every chapter of the book has now been screened, and this list is complete: the book and the app use exactly the same replacement texts listed here. The proofreading points under Caveats still apply before printing.
 
 # Catholic Prayer Life: replacement texts for the book and app (FINAL)
 
@@ -13,7 +13,8 @@ Written Wed 25 Nov 2026, Europe/London (GMT), on branch release/1.2. Tom’s dec
 - **App-only texts outside the book:** the library Apostles’ Creed (traditional pre-1970), the Suscipe (our translation from the Spanish) and the Chaplet of Divine Mercy (our translation from the Polish).
 
 **Caveats (please read):**
-- Fresh translations were made by us from the Latin (or Polish, Spanish, Greek, Umbrian) original. The Latin of cpl-0078 and of St Thomas Aquinas’ thanksgiving (cpl-0517 and 0530) and the Polish of Diary 476 were checked against published texts today; the others were not each checked against a printed edition. A Latin-literate reviewer should compare them with the Missale Romanum (2002/1962), Liturgia Horarum and Rituale Romanum before the book goes to print.
+- Fresh translations were made by us from the Latin (or Polish, Spanish, French, Church Slavonic, Umbrian) original. On 25 Nov every one was compared by an automated check with a published original found online (Missale Romanum 2002 and 1962, Liturgia Horarum, Rituale Romanum, the Catechism, Faustina’s Dzienniczek, Foucauld, Thérèse, Ignatius, Teresa, John of the Cross, Francis); see the verification log. A human Latin-literate proofread before printing is still advisable.
+- Endings: where the Latin collect ends with the long conclusion (“Per Dominum nostrum…”), several texts use the short ending “Through Christ our Lord. Amen.” This is a deliberate devotional convention for private prayer, not a translation error.
 - Short liturgical formulas translate almost the same way whoever translates them; resemblance to the ICEL or Marian Fathers wording in a few phrases is unavoidable and is not copying.
 - Where the printed prayer was written in English by a publisher and has no Latin original (several Book of Blessings prayers, Catholic Charities, Pope Francis, Pope Leo XIV, the bishops’ conference prayer, the Faustina Diary 950 prayer, Thomas Merton, the Sisters of Life’s Litany of Trust, St Teresa of Calcutta, Mother Angelica, and modern prayers wrongly or untraceably attributed to older saints), I could not translate an original, so the replacement is a different traditional prayer or Scripture passage for the same need. Each note says so, and the titles were changed where the old title no longer fits.
 - Douay-Rheims quotations were checked word for word against the 1899 American edition (eBible.org engDRA, public domain); gaps inside a verse are marked with “…”.
@@ -63,6 +64,7 @@ I believe in one God, the Father Almighty, Maker of heaven and earth, and of all
 ```text
 O my God, I am heartily sorry for having offended Thee, and I detest all my sins because of Thy just punishments, but most of all because they offend Thee, my God, who art all good and deserving of all my love. I firmly resolve, with the help of Thy grace, to sin no more and to avoid the near occasions of sin. Amen.
 ```
+- **For the book:** Drop the ICEL short form (“My God, I am sorry for my sins with all my heart…”, Rite of Penance © 1974) and print the traditional Act of Contrition below in its place, under the title “Act of Contrition”.
 
 **New note (“About this prayer”):** The book also prints a shorter modern Act of Contrition from the Rite of Penance. That wording is copyrighted, so the app gives the traditional Act of Contrition here instead (the same text as the traditional form above). Any sincere act of contrition that expresses sorrow, the resolve to sin no more and trust in God’s mercy may be used in Confession.
 
@@ -100,7 +102,7 @@ Keep us, O Lord, as the apple of Your eye; protect us under the shadow of Your w
 - **Credit line in the app:** Our translation from the Latin (Roman Ritual)
 
 ```text
-Look down, O Lord, upon Your servant N., who is suffering in bodily sickness, and refresh the soul that You created, so that, made better by his/her chastening, he/she may soon know himself/herself saved by Your healing. Through Christ our Lord. Amen.
+Look down, O Lord, upon Your servant N., who is suffering in bodily sickness, and refresh the soul that You created, so that, amended by chastisements, it may at once feel itself saved by Your healing. Through Christ our Lord. Amen.
 ```
 
 **New note (“About this prayer”):** An ancient prayer for the sick from the Roman Ritual, said when visiting someone who is ill. It asks God to look on the sick person, to refresh the soul He created, and to let the trial of sickness lead to healing. The book prints a prayer from the Book of Blessings here; its English wording is copyrighted, so the app gives this traditional prayer in its own translation from the Latin.
@@ -121,11 +123,11 @@ Lord, I am not worthy that Thou shouldst enter under my roof; say but the word, 
 - **Printed title:** Blessing for a Person Suffering from Addiction
 - **New title:** Prayer for a Person Suffering from Addiction
 - **Printed text was:** ICEL/USCCB, Book of Blessings © 1987 (Blessing of a Person Suffering from Addiction)
-- **Replacement:** Fresh translation from the original (ours, may be used in the book). Rituale Romanum (1614, editio typica 1952), prayers for the sick, “Deus, infirmitatis humanae singulare praesidium” (also the collect of the votive Mass for the sick).
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Rituale Romanum (1614, editio typica 1952), prayers for the sick, “Deus, infirmitatis humanae singulare praesidium” (Ordo ad visitandum infirmos; the same prayer, in the plural, is the post-communion of the Mass for the sick).
 - **Credit line in the app:** Our translation from the Latin (Roman Ritual)
 
 ```text
-O God, the singular protection of human weakness, show the power of Your help upon Your servant N., that, aided by Your mercy, he/she may be restored safe and sound to Your holy Church. Through Christ our Lord. Amen.
+O God, the singular protection of human weakness, show the power of Your help upon Your servant N., that, aided by Your mercy, he/she may be found worthy to be restored safe and sound to Your holy Church. Through Christ our Lord. Amen.
 ```
 
 **New note (“About this prayer”):** The book prints the Book of Blessings prayer for a person suffering from addiction; its English wording is copyrighted and it has no Latin original. The app gives instead the Church’s ancient prayer for those who are sick or weak, from the Roman Ritual, in its own translation from the Latin. Pray it naming the person who is struggling, together with those who care for them.
@@ -138,7 +140,7 @@ O God, the singular protection of human weakness, show the power of Your help up
 - **Credit line in the app:** Our translation from the Latin (Commendation of the Dying)
 
 ```text
-Go forth, Christian soul, from this world, in the name of God the Father almighty, who created you; in the name of Jesus Christ, the Son of the living God, who suffered for you; in the name of the Holy Spirit, who was poured out upon you. May your place be in peace this day, and your dwelling in holy Zion, with the holy Mother of God, the Virgin Mary, with blessed Joseph, and with all the Angels and Saints of God. Through Christ our Lord. Amen.
+Go forth, Christian soul, from this world, in the name of God the Father almighty, who created you; in the name of Jesus Christ, the Son of the living God, who suffered for you; in the name of the Holy Spirit, who was poured out upon you. May your place be in peace this day, and your dwelling with God in holy Zion, with the holy Mother of God, the Virgin Mary, with blessed Joseph, and with all the Angels and Saints of God. Amen.
 ```
 
 ### cpl-0214 · printed p. 181 (PDF p. 191) · GUIDANCE AND WISDOM PRAYERS › Prayer Before Moving Home
@@ -166,6 +168,7 @@ Bless, O Lord God almighty, this home, that in it there may be health, purity, t
 ```text
 O my God, I am heartily sorry for having offended Thee, and I detest all my sins because of Thy just punishments, but most of all because they offend Thee, my God, who art all good and deserving of all my love. I firmly resolve, with the help of Thy grace, to sin no more and to avoid the near occasions of sin. Amen.
 ```
+- **For the book:** Drop the ICEL Rite of Penance form and print the traditional Act of Contrition below in its place.
 
 **New note (“About this prayer”):** The book prints here the modern Act of Contrition from the Order of Penance. That wording is copyrighted, so the app gives the traditional Act of Contrition instead. It expresses sorrow rooted in love of God, the firm resolve to sin no more and the help of grace, and may be used in the Sacrament and in private prayer.
 
@@ -353,7 +356,7 @@ O God, whose mercies are without number and whose goodness is an infinite treasu
 - **Credit line in the app:** Our translation from the Latin (Roman Missal)
 
 ```text
-O God, who through the fruitful virginity of blessed Mary bestowed on the human race the rewards of eternal salvation, grant, we beseech You, that we may know the help of her intercession, through whom we were found worthy to receive the Author of life, our Lord Jesus Christ, Your Son. Who lives and reigns with You in the unity of the Holy Spirit, God, world without end. Amen.
+O God, who through the fruitful virginity of blessed Mary bestowed on the human race the rewards of eternal salvation, grant, we beseech You, that we may experience her interceding for us, through whom we were found worthy to receive the Author of life, our Lord Jesus Christ, Your Son. Who lives and reigns with You in the unity of the Holy Spirit, God, world without end. Amen.
 ```
 
 ### cpl-0627 · printed p. 399 (PDF p. 409) · TIMES OF LOSS PRAYERS › Prayer at a Funeral
@@ -432,7 +435,7 @@ O God, who made this most holy night shine with the brightness of the true Light
 - **Credit line in the app:** Our translation from the Latin (St Leo the Great)
 
 ```text
-Recognise, O Christian, your dignity, and, having been made a sharer in the divine nature, do not return by unworthy conduct to your former baseness. Remember of what Head and of what Body you are a member. Recall that you have been rescued from the power of darkness and brought over into the light and kingdom of God. Amen.
+Recognise, O Christian, your dignity, and, having been made a sharer in the divine nature, do not return by unworthy conduct to your former baseness. Remember of what Head and of what Body you are a member. Recall that you have been rescued from the power of darkness and brought over into the light and kingdom of God.
 ```
 
 ### cpl-0693 · printed p. 443 (PDF p. 453) · Seasonal and Liturgical Prayers › Prayer for Christmas
@@ -559,7 +562,7 @@ Almighty and eternal God, who have granted us to honour in one solemn feast the 
 - **Credit line in the app:** Our translation from the Latin (Roman Missal)
 
 ```text
-Graciously hear our prayers, O Lord, we beseech You, that as our faith in Your Son, raised from the dead, grows stronger, so our hope may wait more firmly for the resurrection of Your servants. Through Christ our Lord. Amen.
+Graciously hear our prayers, O Lord, we beseech You, that, as our faith in Your Son, raised from the dead, is deepened, our hope too may be made firm in the awaited resurrection of Your servants. Through Christ our Lord. Amen.
 ```
 
 
@@ -777,7 +780,7 @@ Take, Lord, and receive all my liberty, my memory, my understanding and all my w
 - **Credit line in the app:** Our translation from the Polish (St Faustina Kowalska)
 
 ```text
-Help me, O Lord, that my eyes may be merciful, so that I may never suspect or judge by outward appearances, but see what is beautiful in my neighbours’ souls and come to their help. Help me, Lord, that my hands may be merciful and full of good deeds, so that I may know only how to do good to my neighbour, and take upon myself the heavier and more toilsome tasks.
+Help me, O Lord, that my eyes may be merciful, so that I may never suspect or judge by outward appearances, but see what is beautiful in my neighbours’ souls and come to their help. … Help me, Lord, that my hands may be merciful and full of good deeds, so that I may know only how to do good to my neighbour, and take upon myself the heavier and more toilsome tasks.
 ```
 
 **New note (“About this prayer”):** Part of St Faustina’s prayer to be transformed into mercy: merciful eyes that do not judge by appearances and merciful hands that take on the heavier work. The book’s wording follows the Marian Fathers’ copyrighted English translation of the Diary, so the app gives its own translation of her Polish.
@@ -1946,7 +1949,7 @@ But the souls of the just are in the hand of God, and the torment of death shall
 ```
 
 
-## Texts whose owner could not be traced, and the Book of Common Prayer General Thanksgiving (treated as copyrighted; replaced 25 Nov) (53)
+## Texts whose owner could not be traced, and the Book of Common Prayer General Thanksgiving (treated as copyrighted; replaced 25 Nov) (54)
 
 ### cpl-0023 · printed p. 25 (PDF p. 35) · Strength, Courage and Endurance › 1. Prayer for Strength
 
@@ -1988,7 +1991,7 @@ Amen, amen I say to you: if you ask the Father any thing in my name, he will giv
 - **Credit line in the app:** Our translation from the French (St Charles de Foucauld)
 
 ```text
-Father, I abandon myself into your hands; do with me what you please.
+My Father, I abandon myself to you; do with me what you please.
 Whatever you do with me, I thank you:
 I am ready for everything, I accept everything.
 Provided that your will is done in me and in all your creatures,
@@ -2007,7 +2010,7 @@ I give it to you, my God, with all the love of my heart, because I love you, and
 - **Credit line in the app:** Our translation from the French (St Thérèse of Lisieux)
 
 ```text
-I want to look for a way of going to Heaven by a little way, very straight, very short, a little way that is quite new. We are in an age of inventions; now there is no need to climb the steps of a staircase, for in the houses of the rich a lift does it better. I too would like to find a lift to raise me up to Jesus, for I am too little to climb the rough stairway of perfection. The lift that is to raise me up to Heaven is your arms, O Jesus! For that I have no need to grow up; on the contrary, I must stay little, and become so more and more.
+I want to look for a way of going to Heaven by a little way, very straight, very short, a little way that is quite new. We are in an age of inventions; now there is no need to climb the steps of a staircase, for in the houses of the rich a lift does it better. I too would like to find a lift to raise me up to Jesus, for I am too little to climb the rough stairway of perfection. … The lift that is to raise me up to Heaven is your arms, O Jesus! For that I have no need to grow up; on the contrary, I must stay little, and become so more and more.
 ```
 
 **New note (“About this prayer”):** St Thérèse describes her “little way”: instead of climbing the steep stairs of perfection, she lets Jesus lift her in His arms like the new lifts of her day. The book prints an English translation whose rights could not be confirmed, so the app gives the app’s own translation of her French.
@@ -2108,8 +2111,8 @@ Teach me to seek Thee, and reveal Thyself to me when I seek Thee; for I cannot s
 - **Credit line in the app:** Our translation from the French (St Charles de Foucauld)
 
 ```text
-Father,
-I abandon myself into your hands; do with me what you please.
+My Father,
+I abandon myself to you; do with me what you please.
 Whatever you do with me, I thank you.
 I am ready for everything, I accept everything.
 Provided that your will is done in me and in all your creatures,
@@ -2249,14 +2252,14 @@ And I said: Perhaps darkness shall cover me: and night shall be my light in my p
 
 - **Printed title:** Traditional Prayer for Peaceful Sleep
 - **Printed text was:** English translation from an Eastern prayer book, translator untraced (owner untraced, so treated as copyrighted)
-- **Replacement:** Fresh translation from the original (ours, may be used in the book). Byzantine prayers before sleep, “Κύριε ὁ Θεὸς ἡμῶν, ὅσα ἥμαρτον ἐν ταύτῃ τῇ ἡμέρᾳ”.
-- **Credit line in the app:** Our translation from the Greek (Byzantine evening prayers)
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Byzantine prayers before sleep, fifth prayer, as printed in the Church Slavonic prayer book: “Господи Боже наш, еже согреших во дни сем словом, делом и помышлением”.
+- **Credit line in the app:** Our translation from the Church Slavonic (Byzantine evening prayers)
 
 ```text
 O Lord our God, in whatever I have sinned this day in word, deed and thought, forgive me, for you are good and love mankind. Give me peaceful and untroubled sleep. Send your guardian angel to shelter me and guard me from all evil. For you are the guardian of our souls and bodies, and to you we give glory, to the Father and to the Son and to the Holy Spirit, now and for ever, and to the ages of ages. Amen.
 ```
 
-**New note (“About this prayer”):** A prayer from the Byzantine prayers before sleep, used by Eastern Catholics and Orthodox alike: forgiveness for the day, peaceful sleep and the protection of the guardian angel. The book prints an English translation whose translator could not be traced, so the app gives its own translation of the Greek.
+**New note (“About this prayer”):** A prayer from the Byzantine prayers before sleep, used by Eastern Catholics and Orthodox alike: forgiveness for the day, peaceful sleep and the protection of the guardian angel. The book prints an English translation whose translator could not be traced, so the app gives its own translation of the prayer as printed in the Church Slavonic prayer book.
 
 ### cpl-0335 · printed p. 238 (PDF p. 248) · GRATITUDE AND THANKSGIVING PRAYERS › Prayer of Thanksgiving
 
@@ -2336,7 +2339,7 @@ My son, give me thy heart: and let thy eyes keep my ways. Incline my heart into 
 - **Credit line in the app:** Our translation from the Latin
 
 ```text
-To the table of Your most sweet banquet, O loving Lord Jesus Christ, I, a sinner, presuming nothing on my own merits but trusting in Your mercy and goodness, approach with fear and trembling. Amen.
+To the table of Your most sweet banquet, O loving Lord Jesus Christ, I, a sinner, presuming nothing on my own merits but trusting in Your mercy and goodness, fear and tremble to approach. Amen.
 ```
 
 **New note (“About this prayer”):** The opening of the prayer before Mass long attributed to St Ambrose and printed among the priest’s prayers of preparation in the Roman Missal. The book prints an excerpt in a modern English translation that could not be traced, so the app gives the opening in its own translation from the Latin.
@@ -2452,6 +2455,19 @@ Let no man despise thy youth: but be thou an example of the faithful in word, in
 ```
 
 **New note (“About this prayer”):** St Paul’s advice to the young Timothy: be an example to the faithful, give yourself wholly to these things, and so save yourself and those who hear you. The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.
+
+### cpl-0548 · printed p. 353 (PDF p. 363) · FAITH AND SPIRITUAL GROWTH PRAYERS › 1. Prayer for Seminarians
+
+- **Printed title:** A Seminarian’s Prayer by St. John Henry Newman
+- **Printed text was:** The prayer “Radiating Christ” (“Dear Jesus, help me to spread Thy fragrance…”), printed as Newman’s; only its second half is adapted from Newman, and the author of the first part could not be traced (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. St John Henry Newman, Meditations and Devotions (1893), Part III, VII “Jesus the Light of the Soul”, section 3, public domain (dashes in the 1893 text given as commas).
+- **Credit line in the app:** St John Henry Newman, Meditations and Devotions (1893), public domain
+
+```text
+Stay with me, and then I shall begin to shine as Thou shinest: so to shine as to be a light to others. The light, O Jesus, will be all from Thee. None of it will be mine. No merit to me. It will be Thou who shinest through me upon others. O let me thus praise Thee, in the way which Thou dost love best, by shining on all those around me. Give light to them as well as to me; light them with me, through me. Teach me to show forth Thy praise, Thy truth, Thy will. Make me preach Thee without preaching, not by words, but by my example and by the catching force, the sympathetic influence, of what I do, by my visible resemblance to Thy saints, and the evident fulness of the love which my heart bears to Thee. Amen.
+```
+
+**New note (“About this prayer”):** Written by St John Henry Newman (1801–1890), Cardinal and Doctor of the Church, in his meditation “Jesus the Light of the Soul”: a prayer that Christ may shine through the one who prays, so that he preaches without preaching, by example. The book prints the later prayer “Radiating Christ”, which is often credited to Newman but only partly comes from him, and whose first part could not be traced, so the app gives Newman’s own words.
 
 ### cpl-0551 · printed p. 355 (PDF p. 365) · FAITH AND SPIRITUAL GROWTH PRAYERS › Prayer for Religious Sisters and Brothers
 
@@ -2748,6 +2764,8 @@ O Lord Jesus, I accept this sleep in the love with which Thou didst sanctify it 
 
 ## Notes corrected without changing the prayer
 
+- cpl-0500 (Prayer of St. Augustine): only the first sentence is St Augustine’s (Confessions I, 1); the petition after it is not his. New note: “The first sentence is from the opening of St Augustine’s Confessions (Book I, 1): “You have made us for Yourself, and our heart is restless until it rests in You.” The petition that follows is not Augustine’s own words but a prayer in the same spirit. The great Doctor of the Church expresses the fundamental truth that the human heart is made for God and can find lasting peace only in loving Him.”
+- cpl-0117 (Prayer in Time of Abandonment): title and note now say St. John Henry Newman (canonised 13 Oct 2019), not Bl.; the notes of cpl-0194 and cpl-0386 likewise.
 - cpl-0316 (Prayer in Time of Natural Disaster): the note said it draws on the Roman Ritual; it is the book’s own prayer. New note: “Written for this book in the spirit of the Church’s prayers in time of calamity. It acknowledges God’s sovereignty over creation while pleading for protection and trust, echoing the confidence of Psalm 46 that God remains our refuge even when the mountains shake and the waters rage.”
 - cpl-0559 (Prayer for Catechumens and Candidates): the note implied it is from the Rite of Christian Initiation; it is the book’s own prayer. New note: “Written for this book, rooted in 1 Timothy 2:4 and the Church’s ancient prayers for catechumens. It asks God to guide those preparing for Baptism or full communion (through the Order of Christian Initiation of Adults) toward the fullness of Catholic faith and the sacraments.”
 

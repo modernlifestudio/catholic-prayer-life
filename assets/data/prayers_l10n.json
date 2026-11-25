@@ -1240,11 +1240,6 @@
 "title": "Breve acto de acción de gracias",
 "text": "Te damos gracias, Señor, por los años de tu amor fiel.\nConsérvanos en ese mismo amor hasta que te veamos cara a cara. Amén."
 },
-"cpl-0181": {
-"src": "M",
-"title": "Oración tradicional por los moribundos",
-"text": "Sal, alma cristiana, de este mundo, en el nombre de Dios Padre todopoderoso, que te creó; en el nombre de Jesucristo, Hijo de Dios vivo, que padeció por ti; en el nombre del Espíritu Santo, que fue derramado sobre ti. Que tu lugar sea hoy en la paz y tu morada en la santa Sión, con la santa Madre de Dios, la Virgen María, con san José y con todos los ángeles y santos de Dios. Por Cristo nuestro Señor. Amén."
-},
 "cpl-0135": {
 "src": "M",
 "title": "Breve invocación de Completas para el sueño",
@@ -1359,11 +1354,6 @@
 "src": "M",
 "title": "Breve oración de Navidad",
 "text": "Gloria a Dios en las alturas, y en la tierra paz a los hombres de buena voluntad. Amén."
-},
-"cpl-0692": {
-"src": "M",
-"title": "Oración de san León Magno sobre la Natividad",
-"text": "Reconoce, cristiano, tu dignidad y, hecho partícipe de la naturaleza divina, no vuelvas con una conducta indigna a tu antigua bajeza. Recuerda de qué Cabeza y de qué Cuerpo eres miembro. Acuérdate de que, arrancado del poder de las tinieblas, has sido trasladado a la luz y al reino de Dios. Amén."
 },
 "cpl-0565": {
 "src": "M",
@@ -2748,7 +2738,7 @@
 "cpl-0033": {
 "src": "M",
 "title": "Oración de abandono (san Carlos de Foucauld)",
-"text": "Padre mío, me abandono a ti; haz de mí lo que quieras.\nLo que hagas de mí, te lo agradezco:\nestoy dispuesto a todo, lo acepto todo.\nCon tal que tu voluntad se haga en mí y en todas tus criaturas,\nno deseo nada más, Dios mío.\nPongo mi alma en tus manos;\nte la doy, Dios mío, con todo el amor de mi corazón, porque te amo, y porque para mí amarte es darme, entregarme en tus manos sin medida, con una confianza infinita, porque tú eres mi Padre."
+"text": "Padre mío, me abandono a ti; haz de mí lo que quieras.\nLo que hagas de mí, te lo agradezco:\nestoy dispuesto a todo, lo acepto todo.\nCon tal que tu voluntad se haga en mí y en todas tus criaturas,\nno deseo nada más, Dios mío.\nPongo mi alma en tus manos;\nte la doy, Dios mío, con todo el amor de mi corazón, porque te amo, y porque para mí es una necesidad de amor darme, entregarme en tus manos sin medida, con una confianza infinita, porque tú eres mi Padre."
 },
 "cpl-0034": {
 "src": "M",
@@ -2818,7 +2808,7 @@
 "cpl-0050": {
 "src": "M",
 "title": "El caminito (santa Teresa de Lisieux)",
-"text": "Quiero buscar el modo de ir al Cielo por un caminito muy recto, muy corto, un caminito completamente nuevo. Estamos en un siglo de inventos; ahora ya no hace falta subir los peldaños de una escalera, pues en las casas de los ricos un ascensor lo hace mejor. También yo quisiera encontrar un ascensor para elevarme hasta Jesús, porque soy demasiado pequeña para subir la ruda escalera de la perfección. ¡El ascensor que ha de elevarme hasta el Cielo son tus brazos, oh Jesús! Para eso no necesito crecer; al contrario, tengo que seguir siendo pequeña, y serlo cada vez más."
+"text": "Quiero buscar el modo de ir al Cielo por un caminito muy recto, muy corto, un caminito completamente nuevo. Estamos en un siglo de inventos; ahora ya no hace falta subir los peldaños de una escalera, pues en las casas de los ricos un ascensor lo hace mejor. También yo quisiera encontrar un ascensor para elevarme hasta Jesús, porque soy demasiado pequeña para subir la ruda escalera de la perfección. … ¡El ascensor que ha de elevarme hasta el Cielo son tus brazos, oh Jesús! Para eso no necesito crecer; al contrario, tengo que seguir siendo pequeña, y serlo cada vez más."
 },
 "cpl-0051": {
 "src": "M",
@@ -3013,7 +3003,7 @@
 "cpl-0092": {
 "src": "M",
 "title": "Oración de abandono (san Carlos de Foucauld)",
-"text": "Padre mío,\nme abandono a ti; haz de mí lo que quieras.\nLo que hagas de mí, te lo agradezco.\nEstoy dispuesto a todo, lo acepto todo.\nCon tal que tu voluntad se haga en mí y en todas tus criaturas,\nno deseo nada más, Dios mío.\nPongo mi alma en tus manos; te la doy, Dios mío, con todo el amor de mi corazón, porque te amo, y porque para mí amarte es darme, entregarme en tus manos sin medida, con una confianza infinita, porque tú eres mi Padre. Amén."
+"text": "Padre mío,\nme abandono a ti; haz de mí lo que quieras.\nLo que hagas de mí, te lo agradezco.\nEstoy dispuesto a todo, lo acepto todo.\nCon tal que tu voluntad se haga en mí y en todas tus criaturas,\nno deseo nada más, Dios mío.\nPongo mi alma en tus manos; te la doy, Dios mío, con todo el amor de mi corazón, porque te amo, y porque para mí es una necesidad de amor darme, entregarme en tus manos sin medida, con una confianza infinita, porque tú eres mi Padre. Amén."
 },
 "cpl-0095": {
 "src": "M",
@@ -3278,7 +3268,7 @@
 "cpl-0509": {
 "src": "M",
 "title": "Oración de santa Faustina por la misericordia y la santidad",
-"text": "Ayúdame, oh Señor, a que mis ojos sean misericordiosos, para que nunca sospeche ni juzgue por las apariencias exteriores, sino que vea lo que hay de hermoso en las almas de mi prójimo y acuda en su ayuda. Ayúdame, Señor, a que mis manos sean misericordiosas y llenas de buenas obras, para que sepa solo hacer el bien a mi prójimo y tome sobre mí los trabajos más pesados y penosos."
+"text": "Ayúdame, oh Señor, a que mis ojos sean misericordiosos, para que nunca sospeche ni juzgue por las apariencias exteriores, sino que vea lo que hay de hermoso en las almas de mi prójimo y acuda en su ayuda. … Ayúdame, Señor, a que mis manos sean misericordiosas y llenas de buenas obras, para que sepa solo hacer el bien a mi prójimo y tome sobre mí los trabajos más pesados y penosos."
 },
 "cpl-0510": {
 "src": "M",
@@ -3448,7 +3438,7 @@
 "cpl-0548": {
 "src": "M",
 "title": "Oración de un seminarista, de san John Henry Newman",
-"text": "Querido Jesús, ayúdame a esparcir tu fragancia dondequiera que\nvaya.\nInunda mi alma de tu espíritu y de tu vida; penetra y posee todo mi ser tan por completo que toda mi vida sea un reflejo de la tuya; brilla a través de mí y permanece en mí de tal modo que cada alma con la que me encuentre sienta tu presencia en mi alma. Que levanten la mirada y ya no me vean a mí, sino solo a Jesús. Amén."
+"text": "Quédate conmigo, y entonces empezaré a brillar como tú brillas: a brillar de tal modo que sea luz para los demás. La luz, oh Jesús, vendrá toda de ti. Nada de ella será mía. Ningún mérito para mí. Serás tú quien brille a través de mí sobre los demás. Oh, déjame alabarte así, del modo que más amas, brillando sobre todos los que me rodean. Da luz a ellos tanto como a mí; ilumínalos conmigo, por medio de mí. Enséñame a mostrar tu alabanza, tu verdad, tu voluntad. Haz que te predique sin predicar, no con palabras, sino con mi ejemplo y con la fuerza contagiosa, la influencia comprensiva, de lo que hago, con mi semejanza visible a tus santos y la plenitud evidente del amor que mi corazón te tiene. Amén."
 },
 "cpl-0549": {
 "src": "M",
@@ -4762,11 +4752,6 @@
 "title": "Bref acte d’action de grâce",
 "text": "Nous te rendons grâce, Seigneur, pour les années de ton amour fidèle.\nGarde-nous dans ce même amour jusqu’à ce que nous te voyions face à face. Amen."
 },
-"cpl-0181": {
-"src": "M",
-"title": "Prière traditionnelle pour les mourants",
-"text": "Pars de ce monde, âme chrétienne, au nom de Dieu le Père tout-puissant, qui t’a créée ; au nom de Jésus-Christ, le Fils du Dieu vivant, qui a souffert pour toi ; au nom de l’Esprit Saint, qui a été répandu en toi. Que ta demeure soit aujourd’hui dans la paix et ton séjour dans la sainte Sion, avec la sainte Mère de Dieu, la Vierge Marie, avec saint Joseph et avec tous les anges et les saints de Dieu. Par le Christ notre Seigneur. Amen."
-},
 "cpl-0135": {
 "src": "M",
 "title": "Brève invocation des Complies pour le sommeil",
@@ -4886,11 +4871,6 @@
 "src": "M",
 "title": "Brève prière de Noël",
 "text": "Gloire à Dieu au plus haut des cieux, et paix sur la terre aux hommes de bonne volonté. Amen."
-},
-"cpl-0692": {
-"src": "M",
-"title": "Prière de saint Léon le Grand sur la Nativité",
-"text": "Reconnais, ô chrétien, ta dignité et, devenu participant de la nature divine, ne retourne pas par une conduite indigne à ton ancienne bassesse. Souviens-toi de quelle Tête et de quel Corps tu es membre. Rappelle-toi que, arraché au pouvoir des ténèbres, tu as été transféré dans la lumière et le royaume de Dieu. Amen."
 },
 "cpl-0627": {
 "src": "M",
@@ -6340,7 +6320,7 @@
 "cpl-0050": {
 "src": "M",
 "title": "La petite voie (sainte Thérèse de Lisieux)",
-"text": "Je veux chercher le moyen d’aller au Ciel par une petite voie bien droite, bien courte, une petite voie toute nouvelle. Nous sommes dans un siècle d’inventions ; maintenant ce n’est plus la peine de gravir les marches d’un escalier, chez les riches un ascenseur le remplace avantageusement. Moi je voudrais aussi trouver un ascenseur pour m’élever jusqu’à Jésus, car je suis trop petite pour monter le rude escalier de la perfection. L’ascenseur qui doit m’élever jusqu’au Ciel, ce sont vos bras, ô Jésus ! Pour cela je n’ai pas besoin de grandir ; au contraire, il faut que je reste petite, que je le devienne de plus en plus."
+"text": "Je veux chercher le moyen d’aller au Ciel par une petite voie bien droite, bien courte, une petite voie toute nouvelle. Nous sommes dans un siècle d’inventions ; maintenant ce n’est plus la peine de gravir les marches d’un escalier, chez les riches un ascenseur le remplace avantageusement. Moi je voudrais aussi trouver un ascenseur pour m’élever jusqu’à Jésus, car je suis trop petite pour monter le rude escalier de la perfection. … L’ascenseur qui doit m’élever jusqu’au Ciel, ce sont vos bras, ô Jésus ! Pour cela je n’ai pas besoin de grandir ; au contraire, il faut que je reste petite, que je le devienne de plus en plus."
 },
 "cpl-0051": {
 "src": "M",
@@ -6800,7 +6780,7 @@
 "cpl-0509": {
 "src": "M",
 "title": "Prière de sainte Faustine pour la miséricorde et la sainteté",
-"text": "Aide-moi, ô Seigneur, à ce que mes yeux soient miséricordieux, afin que je ne soupçonne et ne juge jamais d’après les apparences extérieures, mais que je voie ce qu’il y a de beau dans l’âme de mon prochain et que je lui vienne en aide. Aide-moi, Seigneur, à ce que mes mains soient miséricordieuses et pleines de bonnes œuvres, afin que je sache seulement faire du bien à mon prochain et que je prenne sur moi les tâches les plus lourdes et les plus pénibles."
+"text": "Aide-moi, ô Seigneur, à ce que mes yeux soient miséricordieux, afin que je ne soupçonne et ne juge jamais d’après les apparences extérieures, mais que je voie ce qu’il y a de beau dans l’âme de mon prochain et que je lui vienne en aide. … Aide-moi, Seigneur, à ce que mes mains soient miséricordieuses et pleines de bonnes œuvres, afin que je sache seulement faire du bien à mon prochain et que je prenne sur moi les tâches les plus lourdes et les plus pénibles."
 },
 "cpl-0510": {
 "src": "M",
@@ -6970,7 +6950,7 @@
 "cpl-0548": {
 "src": "M",
 "title": "Prière d’un séminariste, de saint John Henry Newman",
-"text": "Cher Jésus, aide-moi à répandre ton parfum partout où\nje vais.\nInonde mon âme de ton esprit et de ta vie ; pénètre et possède tout mon être si complètement que toute ma vie soit un rayonnement de la tienne ; brille à travers moi et sois en moi de telle sorte que chaque âme que je rencontre sente ta présence dans mon âme. Qu’ils lèvent les yeux et ne voient plus moi, mais Jésus seul. Amen."
+"text": "Reste avec moi, et alors je commencerai à briller comme tu brilles : à briller de telle sorte que je sois une lumière pour les autres. La lumière, ô Jésus, viendra toute de toi. Rien d’elle ne sera à moi. Aucun mérite pour moi. Ce sera toi qui brilleras à travers moi sur les autres. Oh, laisse-moi te louer ainsi, de la manière que tu aimes le plus, en brillant sur tous ceux qui m’entourent. Donne-leur la lumière autant qu’à moi ; éclaire-les avec moi, par moi. Apprends-moi à montrer ta louange, ta vérité, ta volonté. Fais que je te prêche sans prêcher, non par des paroles, mais par mon exemple et par la force contagieuse, l’influence bienveillante, de ce que je fais, par ma ressemblance visible avec tes saints et la plénitude évidente de l’amour que mon cœur te porte. Amen."
 },
 "cpl-0549": {
 "src": "M",
@@ -8284,11 +8264,6 @@
 "title": "Breve ato de ação de graças",
 "text": "Damos-Te graças, Senhor, pelos anos do Teu amor fiel.\nConserva-nos nesse mesmo amor até que Te vejamos face a face. Amém."
 },
-"cpl-0181": {
-"src": "M",
-"title": "Oração tradicional pelos moribundos",
-"text": "Parte deste mundo, alma cristã, em nome de Deus Pai todo-poderoso, que te criou; em nome de Jesus Cristo, Filho de Deus vivo, que padeceu por ti; em nome do Espírito Santo, que foi derramado sobre ti. Que hoje o teu lugar seja na paz e a tua morada na santa Sião, com a santa Mãe de Deus, a Virgem Maria, com São José e com todos os anjos e santos de Deus. Por Cristo, Nosso Senhor. Amém."
-},
 "cpl-0135": {
 "src": "M",
 "title": "Breve invocação de Completas para o sono",
@@ -8408,11 +8383,6 @@
 "src": "M",
 "title": "Breve oração de Natal",
 "text": "Glória a Deus nas alturas, e paz na terra aos homens de boa vontade. Amém."
-},
-"cpl-0692": {
-"src": "M",
-"title": "Oração de São Leão Magno sobre a Natividade",
-"text": "Reconhece, ó cristão, a tua dignidade e, feito participante da natureza divina, não voltes por uma conduta indigna à tua antiga baixeza. Lembra-te de que Cabeça e de que Corpo és membro. Recorda que, arrancado ao poder das trevas, foste transferido para a luz e o reino de Deus. Amém."
 },
 "cpl-0627": {
 "src": "M",
@@ -9862,7 +9832,7 @@
 "cpl-0050": {
 "src": "M",
 "title": "O pequeno caminho (Santa Teresinha do Menino Jesus)",
-"text": "Quero procurar o meio de ir para o Céu por um caminho pequenino, bem direito, bem curto, um caminho pequenino totalmente novo. Estamos num século de invenções; agora já não é preciso subir os degraus de uma escada, pois nas casas dos ricos um elevador faz isso melhor. Também eu queria encontrar um elevador para me erguer até Jesus, porque sou pequena demais para subir a áspera escada da perfeição. O elevador que me há de erguer até ao Céu são os vossos braços, ó Jesus! Para isso não preciso de crescer; pelo contrário, tenho de continuar pequena, e tornar-me cada vez mais pequena."
+"text": "Quero procurar o meio de ir para o Céu por um caminho pequenino, bem direito, bem curto, um caminho pequenino totalmente novo. Estamos num século de invenções; agora já não é preciso subir os degraus de uma escada, pois nas casas dos ricos um elevador faz isso melhor. Também eu queria encontrar um elevador para me erguer até Jesus, porque sou pequena demais para subir a áspera escada da perfeição. … O elevador que me há de erguer até ao Céu são os vossos braços, ó Jesus! Para isso não preciso de crescer; pelo contrário, tenho de continuar pequena, e tornar-me cada vez mais pequena."
 },
 "cpl-0051": {
 "src": "M",
@@ -10322,7 +10292,7 @@
 "cpl-0509": {
 "src": "M",
 "title": "Oração de Santa Faustina pela misericórdia e pela santidade",
-"text": "Ajuda-me, ó Senhor, a que os meus olhos sejam misericordiosos, para que nunca suspeite nem julgue pelas aparências exteriores, mas veja o que há de belo nas almas do meu próximo e lhe venha em auxílio. Ajuda-me, Senhor, a que as minhas mãos sejam misericordiosas e cheias de boas obras, para que eu saiba apenas fazer o bem ao meu próximo e tome sobre mim os trabalhos mais pesados e penosos."
+"text": "Ajuda-me, ó Senhor, a que os meus olhos sejam misericordiosos, para que nunca suspeite nem julgue pelas aparências exteriores, mas veja o que há de belo nas almas do meu próximo e lhe venha em auxílio. … Ajuda-me, Senhor, a que as minhas mãos sejam misericordiosas e cheias de boas obras, para que eu saiba apenas fazer o bem ao meu próximo e tome sobre mim os trabalhos mais pesados e penosos."
 },
 "cpl-0510": {
 "src": "M",
@@ -10492,7 +10462,7 @@
 "cpl-0548": {
 "src": "M",
 "title": "Oração de um seminarista, de São John Henry Newman",
-"text": "Querido Jesus, ajuda-me a espalhar a tua fragrância por onde quer que\neu vá.\nInunda a minha alma com o teu espírito e a tua vida; penetra e possui todo o meu ser tão completamente que toda a minha vida seja um reflexo da tua; brilha através de mim e está em mim de tal modo que cada alma com quem me encontre sinta a tua presença na minha alma. Que levantem os olhos e já não me vejam a mim, mas só a Jesus. Amém."
+"text": "Fica comigo, e então começarei a brilhar como tu brilhas: a brilhar de tal modo que seja luz para os outros. A luz, ó Jesus, virá toda de ti. Nada dela será meu. Nenhum mérito para mim. Serás tu quem brilha através de mim sobre os outros. Oh, deixa-me louvar-te assim, do modo que mais amas, brilhando sobre todos os que me rodeiam. Dá luz a eles tanto como a mim; ilumina-os comigo, por meio de mim. Ensina-me a mostrar o teu louvor, a tua verdade, a tua vontade. Faz que eu te pregue sem pregar, não por palavras, mas pelo meu exemplo e pela força contagiante, a influência compreensiva, do que faço, pela minha semelhança visível com os teus santos e pela plenitude evidente do amor que o meu coração te tem. Amém."
 },
 "cpl-0549": {
 "src": "M",
@@ -11806,11 +11776,6 @@
 "title": "Breve atto di ringraziamento",
 "text": "Ti rendiamo grazie, Signore, per gli anni del tuo amore fedele.\nCustodiscici in questo stesso amore finché ti vedremo faccia a faccia. Amen."
 },
-"cpl-0181": {
-"src": "M",
-"title": "Preghiera tradizionale per i morenti",
-"text": "Parti, anima cristiana, da questo mondo, nel nome di Dio Padre onnipotente, che ti ha creato; nel nome di Gesù Cristo, Figlio del Dio vivo, che ha patito per te; nel nome dello Spirito Santo, che è stato effuso su di te. Oggi sia nella pace il tuo luogo e la tua dimora nella santa Sion, con la santa Madre di Dio, la Vergine Maria, con san Giuseppe e con tutti gli angeli e i santi di Dio. Per Cristo nostro Signore. Amen."
-},
 "cpl-0135": {
 "src": "M",
 "title": "Breve invocazione di Compieta per il sonno",
@@ -11930,11 +11895,6 @@
 "src": "M",
 "title": "Breve preghiera di Natale",
 "text": "Gloria a Dio nell’alto dei cieli, e pace in terra agli uomini di buona volontà. Amen."
-},
-"cpl-0692": {
-"src": "M",
-"title": "Preghiera di san Leone Magno sul Natale",
-"text": "Riconosci, o cristiano, la tua dignità e, reso partecipe della natura divina, non voler tornare con una condotta indegna all’antica bassezza. Ricorda di quale Capo e di quale Corpo sei membro. Ricorda che, strappato al potere delle tenebre, sei stato trasferito nella luce e nel regno di Dio. Amen."
 },
 "cpl-0627": {
 "src": "M",
@@ -13384,7 +13344,7 @@
 "cpl-0050": {
 "src": "M",
 "title": "La piccola via (santa Teresa di Lisieux)",
-"text": "Voglio cercare il modo di andare in Cielo per una piccola via, molto diritta, molto corta, una piccola via del tutto nuova. Siamo in un secolo di invenzioni; ora non c’è più bisogno di salire i gradini di una scala, perché nelle case dei ricchi un ascensore la sostituisce vantaggiosamente. Anch’io vorrei trovare un ascensore per innalzarmi fino a Gesù, perché sono troppo piccola per salire la ripida scala della perfezione. L’ascensore che deve innalzarmi fino al Cielo sono le tue braccia, o Gesù! Per questo non ho bisogno di crescere; al contrario, bisogna che io resti piccola, che lo diventi sempre più."
+"text": "Voglio cercare il modo di andare in Cielo per una piccola via, molto diritta, molto corta, una piccola via del tutto nuova. Siamo in un secolo di invenzioni; ora non c’è più bisogno di salire i gradini di una scala, perché nelle case dei ricchi un ascensore la sostituisce vantaggiosamente. Anch’io vorrei trovare un ascensore per innalzarmi fino a Gesù, perché sono troppo piccola per salire la ripida scala della perfezione. … L’ascensore che deve innalzarmi fino al Cielo sono le tue braccia, o Gesù! Per questo non ho bisogno di crescere; al contrario, bisogna che io resti piccola, che lo diventi sempre più."
 },
 "cpl-0051": {
 "src": "M",
@@ -13844,7 +13804,7 @@
 "cpl-0509": {
 "src": "M",
 "title": "Preghiera di santa Faustina per la misericordia e la santità",
-"text": "Aiutami, o Signore, a far sì che i miei occhi siano misericordiosi, perché io non sospetti mai e non giudichi secondo le apparenze esteriori, ma veda ciò che c’è di bello nelle anime del mio prossimo e venga in suo aiuto. Aiutami, Signore, a far sì che le mie mani siano misericordiose e piene di opere buone, perché io sappia soltanto fare del bene al prossimo e prenda su di me i lavori più pesanti e faticosi."
+"text": "Aiutami, o Signore, a far sì che i miei occhi siano misericordiosi, perché io non sospetti mai e non giudichi secondo le apparenze esteriori, ma veda ciò che c’è di bello nelle anime del mio prossimo e venga in suo aiuto. … Aiutami, Signore, a far sì che le mie mani siano misericordiose e piene di opere buone, perché io sappia soltanto fare del bene al prossimo e prenda su di me i lavori più pesanti e faticosi."
 },
 "cpl-0510": {
 "src": "M",
@@ -14014,7 +13974,7 @@
 "cpl-0548": {
 "src": "M",
 "title": "Preghiera di un seminarista, di san John Henry Newman",
-"text": "Caro Gesù, aiutami a diffondere il tuo profumo ovunque\nio vada.\nInonda la mia anima del tuo spirito e della tua vita; penetra e possiedi tutto il mio essere così pienamente che tutta la mia vita sia un riflesso della tua; risplendi attraverso di me e sii in me in modo che ogni anima che incontro senta la tua presenza nella mia anima. Alzino lo sguardo e non vedano più me, ma soltanto Gesù. Amen."
+"text": "Resta con me, e allora comincerò a risplendere come tu risplendi: a risplendere così da essere luce per gli altri. La luce, o Gesù, verrà tutta da te. Nulla di essa sarà mio. Nessun merito per me. Sarai tu a risplendere attraverso di me sugli altri. Oh, lascia che ti lodi così, nel modo che tu ami di più, risplendendo su tutti quelli che mi circondano. Da’ luce a loro come a me; illuminali con me, per mezzo di me. Insegnami a mostrare la tua lode, la tua verità, la tua volontà. Fa’ che io ti predichi senza predicare, non con le parole, ma con il mio esempio e con la forza contagiosa, l’influenza partecipe, di ciò che faccio, con la mia visibile somiglianza ai tuoi santi e la pienezza evidente dell’amore che il mio cuore ti porta. Amen."
 },
 "cpl-0549": {
 "src": "M",

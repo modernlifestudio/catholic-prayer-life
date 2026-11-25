@@ -82,6 +82,11 @@ void main() {
       'marvels which Thou didst once work',
       'enthusiasm for the Gospel, zeal for the salvation',
       'relying on the promise made us by Thy',
+      'help me to spread Thy fragrance',
+      'that we may know the help of her intercession',
+      'approach with fear and trembling',
+      'made better by his/her chastening',
+      'Father, I abandon myself into your hands',
     ];
     for (final dynamic r in rows) {
       final String text = (r as Map<String, dynamic>)['text'] as String;
