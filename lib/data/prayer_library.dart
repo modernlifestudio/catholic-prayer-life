@@ -90,29 +90,14 @@ class PrayerLibrary {
     attribution: 'The Councils of Nicaea and Constantinople, 325 and 381',
     category: 'The Creeds',
     paragraphs: <String>[
-      'I believe in one God, the Father almighty, maker of heaven and earth, '
-          'of all things visible and invisible.',
-      'I believe in one Lord Jesus Christ, the Only Begotten Son of God, born '
-          'of the Father before all ages: God from God, Light from Light, '
-          'true God from true God, begotten, not made, consubstantial with '
-          'the Father; through him all things were made. For us men and for '
-          'our salvation he came down from heaven, and was incarnate of the '
-          'Holy Spirit and the Virgin Mary, and became man.',
-      'For our sake he was crucified under Pontius Pilate, he suffered death '
-          'and was buried, and rose again on the third day in accordance with '
-          'the Scriptures. He ascended into heaven and is seated at the right '
-          'hand of the Father. He will come again in glory to judge the '
-          'living and the dead, and his kingdom will have no end.',
-      'I believe in the Holy Spirit, the Lord, the giver of life, who '
-          'proceeds from the Father and the Son, who with the Father and the '
-          'Son is adored and glorified, who has spoken through the prophets.',
-      'I believe in one, holy, catholic and apostolic Church. I confess one '
-          'Baptism for the forgiveness of sins and I look forward to the '
-          'resurrection of the dead and the life of the world to come. Amen.',
+      'I believe in one God, the Father Almighty, Maker of heaven and earth, and of all things visible and invisible.',
+      'And in one Lord Jesus Christ, the only-begotten Son of God, born of the Father before all ages; God of God, Light of Light, true God of true God; begotten, not made; of one substance with the Father; by whom all things were made. Who for us men and for our salvation came down from heaven, and became incarnate by the Holy Ghost of the Virgin Mary, and was made man.',
+      'He was crucified also for us, suffered under Pontius Pilate, and was buried. And on the third day He rose again according to the Scriptures; and ascended into heaven, and sitteth at the right hand of the Father; and He shall come again with glory to judge the living and the dead; of whose kingdom there shall be no end.',
+      'And I believe in the Holy Ghost, the Lord and Giver of life, who proceedeth from the Father and the Son; who together with the Father and the Son is adored and glorified; who spoke by the Prophets.',
+      'And one holy, catholic and apostolic Church. I confess one baptism for the remission of sins. And I look for the resurrection of the dead, and the life of the world to come. Amen.',
     ],
     aboutText:
-        'Hammered out at two councils against the Arian crisis, and '
-        'said at Mass on Sundays ever since.',
+        'Hammered out at two councils against the Arian crisis, and said at Mass on Sundays ever since. Given here in the traditional English used before 1970, which is in the public domain.',
   );
 
   static const Prayer guardianAngel = Prayer(
@@ -449,12 +434,11 @@ class PrayerLibrary {
 
   static const Prayer compline = Prayer(
     title: 'Compline',
-    attribution: 'Liturgy of the Hours',
+    attribution: 'Liturgy of the Hours · our translation from the Latin',
     category: 'Sleeplessness',
     paragraphs: <String>[
       'Into your hands, O Lord, I commend my spirit.',
-      'Protect us, Lord, as we stay awake; watch over us as we sleep, that '
-          'awake we may keep watch with Christ, and asleep, rest in his peace.',
+      'Save us, O Lord, while we are awake, and guard us while we sleep, that we may keep watch with Christ and rest in peace.',
     ],
     aboutText:
         "The Church's prayer at day's end, when sleep will not come. "
@@ -463,13 +447,11 @@ class PrayerLibrary {
 
   static const Prayer psalmFour = Prayer(
     title: 'Psalm 4',
-    attribution: 'The Psalter',
+    attribution: 'The Psalter · Douay-Rheims',
     category: 'Sleeplessness',
     paragraphs: <String>[
-      'Answer me when I call, O God of my right; you gave me room when I was '
-          'in distress.',
-      'In peace I will lie down and sleep, for you alone, O Lord, make me lie '
-          'down in safety.',
+      'When I called upon him, the God of my justice heard me: when I was in distress, thou hast enlarged me.',
+      'In peace in the selfsame I will sleep, and I will rest: for thou, O Lord, singularly hast settled me in hope.',
     ],
     aboutText:
         'The night psalm of Compline, prayed at the close of the day '
@@ -834,15 +816,11 @@ class PrayerLibrary {
 
   static const Prayer confiteor = Prayer(
     title: 'The Confiteor',
-    attribution: 'Traditional',
+    attribution: 'The Order of Mass · our translation from the Latin',
     category: 'Asking Forgiveness',
     paragraphs: <String>[
-      'I confess to almighty God, and to you, my brothers and sisters, that '
-          'I have greatly sinned, in my thoughts and in my words, in what I '
-          'have done and in what I have failed to do.',
-      'Therefore I ask blessed Mary ever-Virgin, all the angels and saints, '
-          'and you, my brothers and sisters, to pray for me to the Lord our '
-          'God. Amen.',
+      'I confess to almighty God, and to you, my brethren, that I have sinned exceedingly in thought, word, deed and omission: through my fault, through my fault, through my most grievous fault.',
+      'Therefore I ask blessed Mary ever Virgin, all the Angels and Saints, and you, my brethren, to pray for me to the Lord our God. Amen.',
     ],
     aboutText:
         'Said at the beginning of Mass, before anything else is '
@@ -869,16 +847,12 @@ class PrayerLibrary {
 
   static const Prayer divineMercyChaplet = Prayer(
     title: 'Chaplet of Divine Mercy',
-    attribution: 'St. Faustina Kowalska, 1935',
+    attribution: 'St. Faustina Kowalska, 1935 · our translation from the Polish',
     category: 'Trusting Mercy',
     paragraphs: <String>[
-      'Eternal Father, I offer you the Body and Blood, Soul and Divinity of '
-          'your dearly beloved Son, our Lord Jesus Christ, in atonement for '
-          'our sins and those of the whole world.',
-      'For the sake of his sorrowful Passion, have mercy on us and on the '
-          'whole world.',
-      'Holy God, Holy Mighty One, Holy Immortal One, have mercy on us and on '
-          'the whole world.',
+      'Eternal Father, I offer you the Body and Blood, the Soul and Divinity of your most beloved Son, our Lord Jesus Christ, in propitiation for our sins and those of the whole world.',
+      'Through his sorrowful Passion, have mercy on us and on the whole world.',
+      'Holy God, Holy Strong One, Holy Immortal One, have mercy on us and on the whole world.',
     ],
     aboutText:
         'Prayed on rosary beads, most often at three in the '

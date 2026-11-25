@@ -324,9 +324,9 @@
       "chapter": "Essential prayers",
       "section": "1. The Nicene Creed",
       "category": "1. The Nicene Creed",
-      "text": "I believe in one God, the Father almighty, maker of heaven and earth, of all things visible and invisible. I believe in one Lord Jesus Christ, the Only Begotten Son of God, born of the Father before all ages. God from God, Light from Light, true God from true God, begotten, not made, consubstantial with the Father; through Him all things were made. For us men and for our salvation He came down from heaven, and by the Holy Spirit was incarnate of the Virgin Mary, and became man. For our sake He was crucified under Pontius Pilate, He suffered death and was buried, and rose again on the third day in accordance with the Scriptures. He ascended into heaven and is seated at the right hand of the Father. He will come again in glory to judge the living and the dead and His kingdom will have no end. I believe in the Holy Spirit, the Lord, the giver of life, who proceeds from the Father and the Son, who with the Father and the Son is adored and glorified, who has spoken through the prophets. I believe in one, holy, catholic and apostolic Church. I confess one Baptism for the forgiveness of sins and I look forward to the resurrection of the dead and the life of the world to come. Amen.",
+      "text": "I believe in one God, the Father Almighty, Maker of heaven and earth, and of all things visible and invisible. And in one Lord Jesus Christ, the only-begotten Son of God, born of the Father before all ages; God of God, Light of Light, true God of true God; begotten, not made; of one substance with the Father; by whom all things were made. Who for us men and for our salvation came down from heaven, and became incarnate by the Holy Ghost of the Virgin Mary, and was made man. He was crucified also for us, suffered under Pontius Pilate, and was buried. And on the third day He rose again according to the Scriptures; and ascended into heaven, and sitteth at the right hand of the Father; and He shall come again with glory to judge the living and the dead; of whose kingdom there shall be no end. And I believe in the Holy Ghost, the Lord and Giver of life, who proceedeth from the Father and the Son; who together with the Father and the Son is adored and glorified; who spoke by the Prophets. And one holy, catholic and apostolic Church. I confess one baptism for the remission of sins. And I look for the resurrection of the dead, and the life of the world to come. Amen.",
       "rubric": null,
-      "about": "Formulated at the Council of Nicaea (325 AD) and completed at the Council of Constantinople (381 AD) to defend the divinity of Christ against the Arian heresy, this is the Creed proclaimed at Sunday Mass throughout the world. The word consubstantial (Greek homoousios, “one in being with the Father”) was the decisive term the Council chose to affirm that the Son is truly God, not a created being. It is a direct fruit of the Church’s first two ecumenical councils and remains the fullest common profession of faith shared across East and West.",
+      "about": "Formulated at the Council of Nicaea (325 AD) and completed at the Council of Constantinople (381 AD) to defend the divinity of Christ against the Arian heresy, this is the Creed proclaimed at Sunday Mass throughout the world. The words “of one substance with the Father” (Greek homoousios) were the decisive term the Council chose to affirm that the Son is truly God, not a created being. The app gives it in the traditional English translation used before 1970, which is in the public domain; the wording said at Mass today differs in places.",
       "pdf_page_start": 26,
       "pdf_page_end": 27,
       "printed_page_start": 16,
@@ -336,8 +336,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "9693516b5bbf1fbf1ab6c549289ab8b95ed314c42a6598cc391ee67821e9a7ab",
-      "also_placed_as": []
+      "text_sha256": "12b55df35f2c55458f797dc2c6c0415b9b9830ba125916b30a4b67d827387b59",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "1. The Nicene Creed",
+        "printed_sha256": "9693516b5bbf1fbf1ab6c549289ab8b95ed314c42a6598cc391ee67821e9a7ab",
+        "kind": "PD",
+        "source": "Traditional English translation (public domain)",
+        "basis": "Traditional English Nicene Creed of the pre-1970 Roman Missal (Credo in unum Deum), public domain",
+        "replaced": "ICEL, The Roman Missal © 2010 (Creed)"
+      }
     },
     {
       "id": "cpl-0016",
@@ -363,14 +371,14 @@
     },
     {
       "id": "cpl-0017",
-      "title": "Act of Contrition (Short Form)",
+      "title": "Act of Contrition",
       "book_number": "2",
       "chapter": "Essential prayers",
       "section": "The Act of Contrition",
       "category": "The Act of Contrition",
-      "text": "My God,\nI am sorry for my sins with all my heart.\nIn choosing to do wrong and failing to do good,\nI have sinned against You whom I should love above all things.\nI firmly intend, with Your help, to do penance, to sin no more, and to avoid whatever leads me to sin. Our Saviour Jesus Christ suffered and died for us. In His name, my God, have mercy. Amen.",
+      "text": "O my God, I am heartily sorry for having offended Thee, and I detest all my sins because of Thy just punishments, but most of all because they offend Thee, my God, who art all good and deserving of all my love. I firmly resolve, with the help of Thy grace, to sin no more and to avoid the near occasions of sin. Amen.",
       "rubric": null,
-      "about": "This is one of the forms given in the Rite of Penance itself, commonly used in the confessional today and often taught to those preparing for First Confession. It retains the same essential elements as the traditional form — sorrow, resolution of amendment, and trust in mercy — while grounding that hope explicitly in the Passion of Christ (1 John 1:9; Romans 5:8).",
+      "about": "The book also prints a shorter modern Act of Contrition from the Rite of Penance. That wording is copyrighted, so the app gives the traditional Act of Contrition here instead (the same text as the traditional form above). Any sincere act of contrition that expresses sorrow, the resolve to sin no more and trust in God’s mercy may be used in Confession.",
       "pdf_page_start": 28,
       "pdf_page_end": 29,
       "printed_page_start": 18,
@@ -380,8 +388,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "f981e95fb79fc41c38a99dd097b52af441484d670173afa729ca4df4d48ae0da",
-      "also_placed_as": []
+      "text_sha256": "4970858783bd303a9d7b4144f291aa059bcca3ff57105a063a6dac3b9f345509",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Act of Contrition (Short Form)",
+        "printed_sha256": "f981e95fb79fc41c38a99dd097b52af441484d670173afa729ca4df4d48ae0da",
+        "kind": "PD",
+        "source": "Traditional Act of Contrition (public domain)",
+        "basis": "Traditional English Act of Contrition, as cpl-0016, public domain",
+        "replaced": "ICEL, Rite of Penance © 1974 (Act of Contrition “My God, I am sorry for my sins with all my heart…”)"
+      }
     },
     {
       "id": "cpl-0018",
@@ -2230,7 +2246,7 @@
       "chapter": "MENTAL AND EMOTIONAL WELLBEING PRAYERS",
       "section": "Prayer for Emotional Healing",
       "category": "Prayer for Emotional Healing",
-      "text": "Do not be anxious about anything, but in everything, by prayer and supplication with thanksgiving let your requests be made known to God. And the peace of God, which surpasses all understanding, will guard your hearts and your minds in Christ Jesus. (Philippians 4:6–7, RSV-2CE)",
+      "text": "Be nothing solicitous; but in every thing, by prayer and supplication, with thanksgiving, let your petitions be made known to God. And the peace of God, which surpasseth all understanding, keep your hearts and minds in Christ Jesus. (Philippians 4:6–7, Douay-Rheims)",
       "rubric": null,
       "about": "Philippians 4:6–7 is part of St. Paul's closing exhortations to the Christian community at Philippi. Written while the Apostle was in prison, these verses encourage believers to reject anxiety by bringing every need before God through prayer, supplication, and thanksgiving. In return, St. Paul promises that \"the peace of God, which surpasseth all understanding,\" will guard the hearts and minds of the faithful in Christ Jesus. The Church has long treasured this passage as a source of consolation for those struggling with fear, worry, or emotional distress, and it is frequently used in Catholic prayer, spiritual direction, and meditation. (Translation: Douay-Rheims, 1899 Challoner revision.)",
       "pdf_page_start": 124,
@@ -2242,8 +2258,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "77a7ff0f3b6594e887db016d418685649910e177840b02c813b588043da73aa7",
-      "also_placed_as": []
+      "text_sha256": "47e6f9486ad7c4a760df9148208e64923b77d8b68444415a43f2d4560627ea85",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer from Philippians 4:6–7",
+        "printed_sha256": "77a7ff0f3b6594e887db016d418685649910e177840b02c813b588043da73aa7",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "Philippians 4:6–7, Douay-Rheims (Challoner), public domain",
+        "replaced": "RSV-2CE (© NCC/Ignatius), and the label did not match the wording quoted in the note"
+      }
     },
     {
       "id": "cpl-0102",
@@ -2978,7 +3002,7 @@
       "chapter": "MENTAL AND EMOTIONAL WELLBEING PRAYERS",
       "section": "Prayer for Better Sleep",
       "category": "Prayer for Better Sleep",
-      "text": "Into Your hands, Lord, I commend my spirit.\nYou have redeemed us, Lord God of truth.\nKeep us as the apple of Your eye; hide us under the shadow of Your wings. Protect us, Lord, as we stay awake; watch over us as we sleep, that awake we may keep watch with Christ, and asleep, rest in His peace. Amen.",
+      "text": "Into Your hands, O Lord, I commend my spirit.\nYou have redeemed us, O Lord, God of truth.\nKeep us, O Lord, as the apple of Your eye; protect us under the shadow of Your wings. Save us, O Lord, while we are awake, and guard us while we sleep, that we may keep watch with Christ and rest in peace. Amen.",
       "rubric": null,
       "about": "Drawn from the Church’s official Night Prayer (Compline) in the Liturgy of the Hours, this combination of Scriptural verses and traditional antiphons has been prayed by monks, religious, and lay faithful for centuries as the final preparation for sleep.",
       "pdf_page_start": 150,
@@ -2990,8 +3014,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "93c178896f356ce478f0ff554b8fb2bf19a6e9a80bee379b33323e62aaabde11",
-      "also_placed_as": []
+      "text_sha256": "d7e503bec76c4666147d445d7009cd61a1650e504c6baa0cc1db49ca8c7c79d3",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Short Compline Invocation for Sleep",
+        "printed_sha256": "93c178896f356ce478f0ff554b8fb2bf19a6e9a80bee379b33323e62aaabde11",
+        "kind": "OURS",
+        "source": "Our translation from the Latin (Compline)",
+        "basis": "Compline: responsory “In manus tuas, Domine”, versicle “Custodi nos, Domine, ut pupillam oculi”, antiphon “Salva nos, Domine, vigilantes”",
+        "replaced": "ICEL, The Liturgy of the Hours © 1973–75 (Night Prayer responsory and antiphon)"
+      }
     },
     {
       "id": "cpl-0136",
@@ -3066,9 +3098,9 @@
       "chapter": "HEALING PRAYERS",
       "section": "Prayer for Physical Healing",
       "category": "Prayer for Physical Healing",
-      "text": "Prayer from the Order for the Blessing of the\nSick (Book of Blessings)\nLord, our God, You sent Your Son into the world to bear our infirmities and to endure our sufferings. For Your servant who is sick, we ask that Your blessing will give strength to overcome weakness through the power of patience and the comfort of hope, and that with Your aid he/she will soon be restored to health. We ask this through Christ our Lord. Amen.",
+      "text": "Look down, O Lord, upon Your servant N., who is suffering in bodily sickness, and refresh the soul that You created, so that, made better by his/her chastening, he/she may soon know himself/herself saved by Your healing. Through Christ our Lord. Amen.",
       "rubric": null,
-      "about": "Taken from the official Book of Blessings approved for use in the Church, this prayer is part of the liturgical Order for the Blessing of the Sick. It asks God to grant both physical recovery and the spiritual virtues of patience and hope, reflecting the Church’s understanding that healing involves body and soul.",
+      "about": "An ancient prayer for the sick from the Roman Ritual, said when visiting someone who is ill. It asks God to look on the sick person, to refresh the soul He created, and to let the trial of sickness lead to healing. The book prints a prayer from the Book of Blessings here; its English wording is copyrighted, so the app gives this traditional prayer in its own translation from the Latin.",
       "pdf_page_start": 154,
       "pdf_page_end": 155,
       "printed_page_start": 144,
@@ -3078,8 +3110,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "3734be29385c9f40808eace9c275684981d86ed7c05cf216999a80517d572e62",
-      "also_placed_as": []
+      "text_sha256": "1e97b60cfe5cbf9d04d645b9a254bcaa8f53d286895534e6e07540475aa577be",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer for Physical Healing",
+        "printed_sha256": "3734be29385c9f40808eace9c275684981d86ed7c05cf216999a80517d572e62",
+        "kind": "OURS",
+        "source": "Our translation from the Latin (Roman Ritual)",
+        "basis": "Rituale Romanum (1614, editio typica 1952), visitation of the sick, prayer “Respice, Domine, famulum tuum in infirmitate sui corporis laborantem”",
+        "replaced": "ICEL, Book of Blessings © 1987 (Order for the Blessing of the Sick)"
+      }
     },
     {
       "id": "cpl-0140",
@@ -3814,7 +3854,7 @@
       "chapter": "HEALING PRAYERS",
       "section": "Prayer for Spiritual Healing",
       "category": "Prayer for Spiritual Healing",
-      "text": "Lord, I am not worthy that You should enter under my roof, but only say the word and my soul shall be healed. Heal me of every spiritual wound—pride, unforgiveness, despair, and attachment to sin. Restore me to the freedom of the children of God. Amen.",
+      "text": "Lord, I am not worthy that Thou shouldst enter under my roof; say but the word, and my soul shall be healed. Heal me of every spiritual wound—pride, unforgiveness, despair, and attachment to sin. Restore me to the freedom of the children of God. Amen.",
       "rubric": null,
       "about": "Drawing on the words of the centurion used at every\nMass, this prayer focuses specifically on the healing of the soul, asking Christ to speak the word that restores spiritual health.",
       "pdf_page_start": 170,
@@ -3826,8 +3866,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "fb82a9304736b9197b739fa5f903b769533cde9c9872988f1ea657670e97b358",
-      "also_placed_as": []
+      "text_sha256": "c9f0c2e2d12fc4674e451ea0fcb7675b0cf3392ec847ef49eec16522c5484976",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Act of Spiritual Healing",
+        "printed_sha256": "fb82a9304736b9197b739fa5f903b769533cde9c9872988f1ea657670e97b358",
+        "kind": "PD",
+        "source": "Traditional translation (public domain) and the book’s own words",
+        "basis": "First sentence: traditional “Domine, non sum dignus” (public domain); the rest is the book’s own wording, unchanged",
+        "replaced": "ICEL, The Roman Missal © 2010 (first sentence only)"
+      }
     },
     {
       "id": "cpl-0174",
@@ -3853,14 +3901,14 @@
     },
     {
       "id": "cpl-0175",
-      "title": "Blessing for a Person Suffering from Addiction",
+      "title": "Prayer for a Person Suffering from Addiction",
       "book_number": "1",
       "chapter": "HEALING PRAYERS",
       "section": "Prayer for Healing from Addiction",
       "category": "Prayer for Healing from Addiction",
-      "text": "(Book of Blessings)\nGod of mercy, we bless You in the name of Your Son,\nJesus Christ, who ministered to all who came to Him.\nGive Your strength to Your servant bound by the chains of addiction. Enfold him/her in Your love and restore him/her to the freedom of God’s children. Lord, look with compassion on all those who have lost their health and freedom. Restore to them the assurance of Your unfailing mercy, and strengthen them in the work of recovery. To those who care for them, grant patient understanding and a love that perseveres. We ask this through Christ our Lord. Amen.",
+      "text": "O God, the singular protection of human weakness, show the power of Your help upon Your servant N., that, aided by Your mercy, he/she may be restored safe and sound to Your holy Church. Through Christ our Lord. Amen.",
       "rubric": null,
-      "about": "Taken from the official Book of Blessings, this liturgical prayer is specifically intended for those suffering from addiction. It asks for strength, freedom, and mercy while also remembering caregivers.",
+      "about": "The book prints the Book of Blessings prayer for a person suffering from addiction; its English wording is copyrighted and it has no Latin original. The app gives instead the Church’s ancient prayer for those who are sick or weak, from the Roman Ritual, in its own translation from the Latin. Pray it naming the person who is struggling, together with those who care for them.",
       "pdf_page_start": 171,
       "pdf_page_end": 171,
       "printed_page_start": 161,
@@ -3870,8 +3918,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "dc5b00712fd44ce588927ef09f51712fa110a0f4255b1e7ed341488b7aa400e8",
-      "also_placed_as": []
+      "text_sha256": "8b9682a14c54d4132bac1f354bf0035accd15e346eddb85971e111f6820caf9b",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Blessing for a Person Suffering from Addiction",
+        "printed_sha256": "dc5b00712fd44ce588927ef09f51712fa110a0f4255b1e7ed341488b7aa400e8",
+        "kind": "OURS",
+        "source": "Our translation from the Latin (Roman Ritual)",
+        "basis": "Rituale Romanum (1614, editio typica 1952), prayers for the sick, “Deus, infirmitatis humanae singulare praesidium” (also the collect of the votive Mass for the sick)",
+        "replaced": "ICEL/USCCB, Book of Blessings © 1987 (Blessing of a Person Suffering from Addiction)"
+      }
     },
     {
       "id": "cpl-0176",
@@ -3990,7 +4046,7 @@
       "chapter": "HEALING PRAYERS",
       "section": "Prayer for the Dying",
       "category": "Prayer for the Dying",
-      "text": "Go forth, Christian soul, from this world in the name of\nGod the Father almighty, who created you; in the name of\nJesus Christ, the Son of the living God, who suffered for you; in the name of the Holy Spirit, who was poured out upon you. Go forth, faithful Christian. May you live in peace this day, may your home be with God in Zion, with Mary the Virgin Mother of God, with Joseph, and all the Angels and Saints. Amen.",
+      "text": "Go forth, Christian soul, from this world, in the name of God the Father almighty, who created you; in the name of Jesus Christ, the Son of the living God, who suffered for you; in the name of the Holy Spirit, who was poured out upon you. May your place be in peace this day, and your dwelling in holy Zion, with the holy Mother of God, the Virgin Mary, with blessed Joseph, and with all the Angels and Saints of God. Through Christ our Lord. Amen.",
       "rubric": null,
       "about": "This ancient prayer, taken from the Commendation of the\nDying in the Church’s ritual, accompanies the soul at the moment of death. It is one of the most solemn and consoling prayers in the Catholic tradition.",
       "pdf_page_start": 174,
@@ -4002,8 +4058,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "da19102d8da143f7c733db367fb39af8d63116690d41ea4f87ae7df418955b95",
-      "also_placed_as": []
+      "text_sha256": "e25bde52ff95a79bd32f1e74ae8bc93669f2e84190dac9ed4add52a5ed773dfb",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Traditional Prayer for the Dying",
+        "printed_sha256": "da19102d8da143f7c733db367fb39af8d63116690d41ea4f87ae7df418955b95",
+        "kind": "OURS",
+        "source": "Our translation from the Latin (Commendation of the Dying)",
+        "basis": "Ordo unctionis infirmorum (1972) and Rituale Romanum, commendation of the dying: “Proficiscere, anima christiana, de hoc mundo”",
+        "replaced": "ICEL, Pastoral Care of the Sick © 1982 (Commendation of the Dying)"
+      }
     },
     {
       "id": "cpl-0182",
@@ -4711,14 +4775,14 @@
     },
     {
       "id": "cpl-0214",
-      "title": "Prayer from the Blessing of a New Home (Book of Blessings)",
+      "title": "Blessing of a Home (Roman Ritual)",
       "book_number": "1",
       "chapter": "GUIDANCE AND WISDOM PRAYERS",
       "section": "Prayer Before Moving Home",
       "category": "Prayer Before Moving Home",
-      "text": "Lord, be close to Your servants who move into this home and ask for Your blessing. Be their shelter when they are at home, their companion when they are away, and their welcome guest when they return. And at last receive them into the dwelling place You have prepared for them in Your Father’s house, where You live for ever and ever. Amen.",
+      "text": "Bless, O Lord God almighty, this home, that in it there may be health, purity, the strength of victory, humility, goodness and gentleness, the fulfilment of the law, and thanksgiving to God the Father, and to the Son, and to the Holy Spirit; and may this blessing remain upon this home and upon all who live in it. Through Christ our Lord. Amen.",
       "rubric": null,
-      "about": "Taken from the official Book of Blessings used in the\nRoman Rite, this prayer is part of the Church’s liturgical blessing of a new home. It asks Christ to dwell with the family in their new dwelling, echoing the Gospel invitation “Peace to this household” (Luke 10:5).",
+      "about": "The traditional blessing of a home from the Roman Ritual, fitting before moving into a new home. It asks that the house may be filled with health, purity, humility, goodness and thanksgiving, and that God’s blessing may remain on all who live there. The book prints a Book of Blessings prayer here; its English wording is copyrighted, so the app gives this traditional blessing in its own translation from the Latin.",
       "pdf_page_start": 191,
       "pdf_page_end": 192,
       "printed_page_start": 181,
@@ -4728,8 +4792,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "d03b40b9a0665913c0c29ab0c4ba615e7b047d5f690b1de05271296a54a5bf34",
-      "also_placed_as": []
+      "text_sha256": "a550fbd99ac273dbf89cb3dc0aebcc6265296480585b08f83cfa38e66a882947",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer from the Blessing of a New Home (Book of Blessings)",
+        "printed_sha256": "d03b40b9a0665913c0c29ab0c4ba615e7b047d5f690b1de05271296a54a5bf34",
+        "kind": "OURS",
+        "source": "Our translation from the Latin (Roman Ritual)",
+        "basis": "Rituale Romanum (1614, editio typica 1952), blessing of homes, “Benedic, Domine Deus omnipotens, domum istam”",
+        "replaced": "ICEL, Book of Blessings © 1987 (Blessing of a New Home)"
+      }
     },
     {
       "id": "cpl-0215",
@@ -4914,7 +4986,7 @@
       "chapter": "GUIDANCE AND WISDOM PRAYERS",
       "section": "Prayer Before Travelling",
       "category": "Prayer Before Travelling",
-      "text": "(Luke 1:79)\nBy the tender mercy of our God, the dawn from on high has broken upon us, to guide our feet into the way of peace. Lord, guide our steps on this journey and bring us home in peace.",
+      "text": "(Luke 1:78–79)\nThrough the bowels of the mercy of our God, in which the Orient from on high hath visited us, to enlighten them that sit in darkness and in the shadow of death, to direct our feet into the way of peace. Lord, guide our steps on this journey and bring us home in peace.",
       "rubric": null,
       "about": "Drawn from the Canticle of Zechariah (Benedictus), prayed each morning in the Liturgy of the Hours, these closing verses (Luke 1:78–79) proclaim Christ as the light who guides every traveler into the way of peace.",
       "pdf_page_start": 195,
@@ -4926,8 +4998,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "405fc9c7a21011d56b2ef81fd003beccf225a03f16bc1159b43c2bd347fca01f",
-      "also_placed_as": []
+      "text_sha256": "b6eb2c24e7525ac1f16beeaccf34be6b843882ca8ec8d5cdd7ed79e97ada9f6a",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer Based on the Canticle of Zechariah",
+        "printed_sha256": "405fc9c7a21011d56b2ef81fd003beccf225a03f16bc1159b43c2bd347fca01f",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Luke 1:78–79, Douay-Rheims (Challoner), public domain; last sentence is the book’s own wording",
+        "replaced": "Modern translation (uncertain; close to ICET/ELLC)"
+      }
     },
     {
       "id": "cpl-0224",
@@ -5305,14 +5385,14 @@
     },
     {
       "id": "cpl-0241",
-      "title": "Prayer for Repentance",
+      "title": "The Miserere (Psalm 51)",
       "book_number": null,
       "chapter": "FORGIVENESS AND MERCY PRAYERS",
       "section": "FORGIVENESS AND MERCY PRAYERS",
       "category": "FORGIVENESS AND MERCY PRAYERS",
-      "text": "1. The Miserere (Psalm 51:1–12, traditional Catholic use)\nHave mercy on me, O God, according to Your steadfast love; according to Your abundant mercy blot out my transgressions. Wash me thoroughly from my iniquity, and cleanse me from my sin. For I know my transgressions, and my sin is ever before me. Against You, You only, have I sinned and done what is evil in Your sight… Create in me a clean heart, O God, and renew a right spirit within me. Cast me not away from Your presence, and take not Your Holy Spirit from me. Restore to me the joy of Your salvation, and uphold me with a willing spirit.",
+      "text": "Have mercy on me, O God, according to thy great mercy. And according to the multitude of thy tender mercies blot out my iniquity. Wash me yet more from my iniquity, and cleanse me from my sin. For I know my iniquity, and my sin is always before me. To thee only have I sinned, and have done evil before thee… Create a clean heart in me, O God: and renew a right spirit within my bowels. Cast me not away from thy face; and take not thy holy spirit from me. Restore unto me the joy of thy salvation, and strengthen me with a perfect spirit.",
       "rubric": null,
-      "about": "",
+      "about": "Psalm 51 (the Miserere), traditionally attributed to King David after his sin with Bathsheba, is the Church’s principal penitential psalm. It has been prayed for centuries in the Liturgy of the Hours, in preparation for Confession, and in times of personal repentance. Its plea for a clean heart and the restoration of joy remains the model of true contrition.",
       "pdf_page_start": 204,
       "pdf_page_end": 205,
       "printed_page_start": 194,
@@ -5322,19 +5402,27 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": true,
-      "text_sha256": "2c775471f471e16c131b49cafb9da66a6e94eb8918f12fa5772f4696199c86ea",
-      "also_placed_as": []
+      "text_sha256": "db0cc529a50cf3d273061c8560efec7da1bcfc0d73a04100a63ab42243d96b22",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer for Repentance",
+        "printed_sha256": "2c775471f471e16c131b49cafb9da66a6e94eb8918f12fa5772f4696199c86ea",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "Psalm 50:3–6, 12–14 (Hebrew numbering 51), Douay-Rheims (Challoner), public domain",
+        "replaced": "RSV © NCC (found during this pass); the text also began with a stray heading line"
+      }
     },
     {
       "id": "cpl-0242",
-      "title": "Psalm 51 (the Miserere), traditionally attributed to King",
+      "title": "Prayer for Sincere Repentance",
       "book_number": null,
       "chapter": "FORGIVENESS AND MERCY PRAYERS",
       "section": "FORGIVENESS AND MERCY PRAYERS",
       "category": "FORGIVENESS AND MERCY PRAYERS",
-      "text": "David after his sin with Bathsheba, is the Church’s principal penitential psalm. It has been prayed for two thousand years in the Liturgy of the Hours, in preparation for Confession, and in times of personal repentance. Its plea for a clean heart and the restoration of joy remains the model of true contrition. 2. Prayer for Sincere Repentance O Lord, show Your mercy to me and gladden my heart. I am like the man on the way to Jericho who was overtaken by robbers, wounded and left for dead. O Good Samaritan, come to my aid. I am like the sheep that went astray. O Good Shepherd, seek me out and bring me home according to Your will. Let me dwell in Your house all the days of my life and praise You for ever and ever. Amen.",
+      "text": "O Lord, show Your mercy to me and gladden my heart. I am like the man on the way to Jericho who was overtaken by robbers, wounded and left for dead. O Good Samaritan, come to my aid. I am like the sheep that went astray. O Good Shepherd, seek me out and bring me home according to Your will. Let me dwell in Your house all the days of my life and praise You for ever and ever. Amen.",
       "rubric": null,
-      "about": "Often attributed to St. Jerome, this prayer uses the\nGospel images of the Good Samaritan and the Good\nShepherd to express the soul’s need for rescue and return. It is a traditional preparation for Confession, stirring the heart to genuine sorrow and trust in Christ’s merciful search for the lost.",
+      "about": "A prayer of repentance built on Christ’s own images of mercy: the Good Samaritan who stops for the wounded traveller (Luke 10:30–35) and the Good Shepherd who seeks the lost sheep (Luke 15:4–7).",
       "pdf_page_start": 205,
       "pdf_page_end": 205,
       "printed_page_start": 195,
@@ -5344,8 +5432,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "5a6c8754280fb323a5ae3ea82280979a4d0c548289fa8ccd089e6fedf1659d1c",
-      "also_placed_as": []
+      "text_sha256": "8406a080c30fad978d049d5a13491f71624882a0e8f774ca81183a9c371e63e9",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Psalm 51 (the Miserere), traditionally attributed to King",
+        "printed_sha256": "5a6c8754280fb323a5ae3ea82280979a4d0c548289fa8ccd089e6fedf1659d1c",
+        "kind": "LABEL",
+        "source": "Catholic Prayers: A Prayer for Every Need",
+        "basis": "The book’s own text, unchanged; the commentary on Psalm 51 that had been merged into it now sits with the psalm (cpl-0241)",
+        "replaced": "(no change of wording; title and text were garbled by extraction)"
+      }
     },
     {
       "id": "cpl-0243",
@@ -5503,14 +5599,14 @@
     },
     {
       "id": "cpl-0250",
-      "title": "Modern Act of Contrition (from the Order of Penance)",
+      "title": "Act of Contrition (Traditional Form)",
       "book_number": "1",
       "chapter": "FORGIVENESS AND MERCY PRAYERS",
       "section": "Prayer for Forgiveness",
       "category": "Prayer for Forgiveness",
-      "text": "My God, I am sorry for my sins with all my heart. In choosing to do wrong and failing to do good, I have sinned against You whom I should love above all things. I firmly intend, with Your help, to do penance, to sin no more, and to avoid whatever leads me to sin. Our Savior Jesus Christ suffered and died for us. In His name, my God, have mercy. Amen.",
+      "text": "O my God, I am heartily sorry for having offended Thee, and I detest all my sins because of Thy just punishments, but most of all because they offend Thee, my God, who art all good and deserving of all my love. I firmly resolve, with the help of Thy grace, to sin no more and to avoid the near occasions of sin. Amen.",
       "rubric": null,
-      "about": "Taken from the Order of Penance promulgated after the\nSecond Vatican Council, this form of the Act of Contrition is fully approved for use in the Sacrament and in private prayer. It emphasizes both the offense against God’s love and the firm intention to change.",
+      "about": "The book prints here the modern Act of Contrition from the Order of Penance. That wording is copyrighted, so the app gives the traditional Act of Contrition instead. It expresses sorrow rooted in love of God, the firm resolve to sin no more and the help of grace, and may be used in the Sacrament and in private prayer.",
       "pdf_page_start": 209,
       "pdf_page_end": 209,
       "printed_page_start": 199,
@@ -5520,8 +5616,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "a7e29511beb7be411776b064c1b0cc07a19319f973ca09d9acfa839028af225b",
-      "also_placed_as": []
+      "text_sha256": "4970858783bd303a9d7b4144f291aa059bcca3ff57105a063a6dac3b9f345509",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Modern Act of Contrition (from the Order of Penance)",
+        "printed_sha256": "a7e29511beb7be411776b064c1b0cc07a19319f973ca09d9acfa839028af225b",
+        "kind": "PD",
+        "source": "Traditional Act of Contrition (public domain)",
+        "basis": "Traditional English Act of Contrition, as cpl-0016, public domain",
+        "replaced": "ICEL, Rite of Penance © 1974 (Act of Contrition)"
+      }
     },
     {
       "id": "cpl-0251",
@@ -5686,7 +5790,7 @@
       "chapter": "FORGIVENESS AND MERCY PRAYERS",
       "section": "Prayer to Forgive Yourself",
       "category": "Prayer to Forgive Yourself",
-      "text": "Jesus, I trust in You. For the sake of His sorrowful\nPassion, have mercy on us and on the whole world.\nAmen.",
+      "text": "Jesus, I trust in You. Through His sorrowful\nPassion, have mercy on us and on the whole world.\nAmen.",
       "rubric": null,
       "about": "These are the core aspirations of the Divine Mercy devotion approved by the Church through St. Faustina Kowalska. They are among the most widely used short prayers of trust in God’s mercy.",
       "pdf_page_start": 212,
@@ -5698,8 +5802,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "91485e1d046738e80aad3b06797a046accddb20a39450c88918d4fee43ad0366",
-      "also_placed_as": []
+      "text_sha256": "fe47daad1f01d6558f385996d6c2c6f1eda58846c23a5a6a9919d9461c00b66b",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Traditional Divine Mercy Aspiration",
+        "printed_sha256": "91485e1d046738e80aad3b06797a046accddb20a39450c88918d4fee43ad0366",
+        "kind": "OURS",
+        "source": "Our translation from the Polish (St Faustina)",
+        "basis": "St Faustina Kowalska, “Jezu, ufam Tobie” and Diary 476 (Polish original)",
+        "replaced": "Marians of the Immaculate Conception, Diary of St Faustina (English) © 1987, no. 476"
+      }
     },
     {
       "id": "cpl-0259",
@@ -5708,7 +5820,7 @@
       "chapter": "FORGIVENESS AND MERCY PRAYERS",
       "section": "Prayer for Mercy",
       "category": "Prayer for Mercy",
-      "text": "Eternal Father, I offer You the Body and Blood, Soul and\nDivinity of Your dearly beloved Son, Our Lord Jesus\nChrist, in atonement for our sins and those of the whole world. For the sake of His sorrowful Passion, have mercy on us and on the whole world. Amen.",
+      "text": "Eternal Father, I offer You the Body and Blood, the Soul and Divinity of Your most beloved Son, our Lord Jesus Christ, in propitiation for our sins and those of the whole world. Through His sorrowful Passion, have mercy on us and on the whole world. Amen.",
       "rubric": null,
       "about": "This is the central prayer of the Chaplet of Divine Mercy, revealed to St. Faustina Kowalska and approved by the Church. It is a powerful intercession for mercy upon oneself and upon all humanity, grounded in the redemptive Passion of Christ.",
       "pdf_page_start": 213,
@@ -5720,8 +5832,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "7dc82e6e457523ff990987fae1691f64033b69f7ddcd064df8acbafda7c43129",
-      "also_placed_as": []
+      "text_sha256": "5297cb30f6ff23f9e32d9ae26343d5909b2c8b765dd6369911292c607456880c",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer for Divine Mercy",
+        "printed_sha256": "7dc82e6e457523ff990987fae1691f64033b69f7ddcd064df8acbafda7c43129",
+        "kind": "OURS",
+        "source": "Our translation from the Polish (St Faustina)",
+        "basis": "St Faustina Kowalska (d. 1938), Diary 476, Polish original: “Ojcze Przedwieczny, ofiaruję Ci Ciało i Krew, Duszę i Bóstwo…” and “Dla Jego bolesnej męki miej miłosierdzie dla nas i całego świata”",
+        "replaced": "Marians of the Immaculate Conception, Diary of St Faustina (English) © 1987, no. 476"
+      }
     },
     {
       "id": "cpl-0260",
@@ -6126,7 +6246,7 @@
       "chapter": "FORGIVENESS AND MERCY PRAYERS",
       "section": "Prayer Against Greed",
       "category": "Prayer Against Greed",
-      "text": "Lord Jesus, You said, “Take care, and be on your guard against all covetousness, for one’s life does not consist in the abundance of possessions.” Free me from the love of money and the desire to possess. Teach me to seek first the Kingdom of God. Amen.",
+      "text": "Lord Jesus, You said, “Take heed and beware of all covetousness; for a man’s life doth not consist in the abundance of things which he possesseth.” Free me from the love of money and the desire to possess. Teach me to seek first the Kingdom of God. Amen.",
       "rubric": null,
       "about": "Drawn from Jesus’ warning in Luke 12:15 and the command of Matthew 6:33, this prayer asks for liberation from the disordered attachment to wealth that Scripture calls the root of many evils (1 Timothy 6:10).",
       "pdf_page_start": 221,
@@ -6138,8 +6258,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "f3844e0122c38f62bcec26ce06df605ae80611076406902951ee0c7a831cb654",
-      "also_placed_as": []
+      "text_sha256": "50eabe782eb1daec20bd1b758a7363227bee9f0e2579b7cfa44a03fe7ca4c9cf",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer for Detachment",
+        "printed_sha256": "f3844e0122c38f62bcec26ce06df605ae80611076406902951ee0c7a831cb654",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Luke 12:15, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording",
+        "replaced": "ESV © Crossway (found during this pass)"
+      }
     },
     {
       "id": "cpl-0279",
@@ -6544,7 +6672,7 @@
       "chapter": "PROTECTION PRAYERS",
       "section": "Evening Prayer for Protection",
       "category": "Evening Prayer for Protection",
-      "text": "Into Your hands, O Lord, I commend my spirit. You have redeemed me, O Lord, O God of truth. Protect us, Lord, as we stay awake; watch over us as we sleep, that awake we may keep watch with Christ, and asleep rest in His peace. Amen.",
+      "text": "Into Your hands, O Lord, I commend my spirit. You have redeemed us, O Lord, God of truth. Save us, O Lord, while we are awake, and guard us while we sleep, that we may keep watch with Christ and rest in peace. Amen.",
       "rubric": null,
       "about": "Drawn from the traditional Compline (Night Prayer) of the\nLiturgy of the Hours. These are pure liturgical texts used by the Church for centuries at the close of the day.",
       "pdf_page_start": 230,
@@ -6556,8 +6684,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "40312e3967f85d3b8871b2b9b70fe27410b81bdbf9f6f16dd16d6d1f6cab16a6",
-      "also_placed_as": []
+      "text_sha256": "c1121814e785bf15668cd799bbd2c1bc5eb86bd986a90030c44e9f6f02e6ed4f",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Traditional Evening Aspiration (from Compline)",
+        "printed_sha256": "40312e3967f85d3b8871b2b9b70fe27410b81bdbf9f6f16dd16d6d1f6cab16a6",
+        "kind": "OURS",
+        "source": "Our translation from the Latin (Compline)",
+        "basis": "Compline: “In manus tuas, Domine… Redemisti nos, Domine, Deus veritatis”; antiphon “Salva nos, Domine, vigilantes, custodi nos dormientes, ut vigilemus cum Christo et requiescamus in pace”",
+        "replaced": "ICEL, The Liturgy of the Hours © 1973–75 (Night Prayer)"
+      }
     },
     {
       "id": "cpl-0298",
@@ -6964,7 +7100,7 @@
       "category": "Prayer During Natural Disasters",
       "text": "Almighty and eternal God, You are the Creator of heaven and earth. In Your wisdom You allow the forces of nature to remind us of our dependence on You. In this time of disaster, protect those in danger, comfort the afflicted, strengthen the rescuers, and grant us the grace to trust in Your providence even when the earth trembles and the waters rise. Through Christ our Lord. Amen.",
       "rubric": null,
-      "about": "This prayer draws on the Church’s traditional response to calamities found in the Roman Ritual and the Collects for times of distress. It acknowledges God’s sovereignty over creation while pleading for protection and trust, echoing the confidence of Psalm 46 that God remains our refuge even when the mountains shake and the waters rage.",
+      "about": "Written for this book in the spirit of the Church’s prayers in time of calamity. It acknowledges God’s sovereignty over creation while pleading for protection and trust, echoing the confidence of Psalm 46 that God remains our refuge even when the mountains shake and the waters rage.",
       "pdf_page_start": 238,
       "pdf_page_end": 238,
       "printed_page_start": 228,
@@ -6975,7 +7111,15 @@
       "content_language_label": "English",
       "excerpt_in_book": false,
       "text_sha256": "395a4bcb6ee90937cf50863bfa651b2bbd4046e20c038326080d4dda2f522814",
-      "also_placed_as": []
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer in Time of Natural Disaster",
+        "printed_sha256": "395a4bcb6ee90937cf50863bfa651b2bbd4046e20c038326080d4dda2f522814",
+        "kind": "ABOUT",
+        "source": "Catholic Prayers: A Prayer for Every Need",
+        "basis": "Note corrected: the text is the book’s own wording, not from the rite it named",
+        "replaced": "(note only)"
+      }
     },
     {
       "id": "cpl-0317",
@@ -7160,9 +7304,9 @@
       "chapter": "PROTECTION PRAYERS",
       "section": "Prayer for the Home",
       "category": "Prayer for the Home",
-      "text": "Lord, be close to Your servants who dwell in this home and ask for Your blessing. Be their shelter when they are at home, their companion when they are away, and their welcome guest when they return. And at last receive them into the dwelling place You have prepared for them in Your Father’s house. Through Christ our Lord. Amen.",
+      "text": "Hear us, holy Lord, almighty Father, eternal God, and be pleased to send Your holy Angel from heaven to guard, cherish, protect, visit and defend all who dwell in this house. Through Christ our Lord. Amen.",
       "rubric": null,
-      "about": "Taken from the official Book of Blessings of the Roman\nRite, this prayer is used when a home is blessed. It asks\nChrist to dwell with the family in every circumstance of daily life and ultimately to welcome them into the eternal home of heaven.",
+      "about": "A traditional prayer of the Roman Ritual, said at the blessing of a house and after the sprinkling with holy water at Sunday Mass in the older rite. It asks God to send His holy Angel to guard and defend all who live in the home. The book prints a Book of Blessings prayer here; its English wording is copyrighted, so the app gives this traditional prayer in its own translation from the Latin.",
       "pdf_page_start": 242,
       "pdf_page_end": 242,
       "printed_page_start": 232,
@@ -7172,8 +7316,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "cbf56052c9085d6a755d6435f5c5bad4138c14e4bf73d802a4ed3bc03fc920af",
-      "also_placed_as": []
+      "text_sha256": "0dd069ea54c609f94da04f8e005294f1401890bc10cf7c5708a2ba0dc672089f",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Blessing Prayer for the Home",
+        "printed_sha256": "cbf56052c9085d6a755d6435f5c5bad4138c14e4bf73d802a4ed3bc03fc920af",
+        "kind": "OURS",
+        "source": "Our translation from the Latin (Roman Ritual)",
+        "basis": "Rituale Romanum (1614, editio typica 1952), blessing of a house and the Asperges, prayer “Exaudi nos, Domine sancte, Pater omnipotens, aeterne Deus”",
+        "replaced": "ICEL, Book of Blessings © 1987 (Blessing of a Home)"
+      }
     },
     {
       "id": "cpl-0326",
@@ -7974,9 +8126,9 @@
       "chapter": "GRATITUDE AND THANKSGIVING PRAYERS",
       "section": "Prayer for God’s Mercy",
       "category": "Prayer for God’s Mercy",
-      "text": "Eternal God, in Whom mercy is endless and the treasury of compassion inexhaustible, look kindly upon us and increase Your mercy in us, that in difficult moments we might not despair nor become despondent, but with great confidence submit ourselves to Your holy will, which is Love and Mercy itself. Amen.",
+      "text": "O God, whose property it is always to have mercy and to spare, receive our petition, that we and all Your servants who are bound by the chain of sins may, by the compassion of Your goodness, be mercifully set free. Through Christ our Lord. Amen.",
       "rubric": null,
-      "about": "This prayer, associated with the Divine Mercy devotion approved by the Church, emphasizes the inexhaustible character of God’s mercy and asks for the grace of confident surrender in times of trial.",
+      "about": "One of the best-known traditional prayers of the Roman Missal, also used in the Litany of the Saints: God’s nature is always to have mercy and to forgive. The book prints a prayer from the English edition of St Faustina’s Diary here; that translation is copyrighted, so the app gives this traditional prayer in its own translation from the Latin.",
       "pdf_page_start": 259,
       "pdf_page_end": 260,
       "printed_page_start": 249,
@@ -7986,8 +8138,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "c02fcc2db8b6825e9bdad5080f3fc2d8488a432ecea29ca151cb2dd957a2b99c",
-      "also_placed_as": []
+      "text_sha256": "cd168772a82f7d3a597039c73484fc5d2aadb31a87daec552d1f1750f980978d",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer for the Mercy of God",
+        "printed_sha256": "c02fcc2db8b6825e9bdad5080f3fc2d8488a432ecea29ca151cb2dd957a2b99c",
+        "kind": "OURS",
+        "source": "Our translation from the Latin (Roman Missal)",
+        "basis": "Roman Missal (1962), orationes diversae, “Deus, cui proprium est misereri semper et parcere”",
+        "replaced": "Marians of the Immaculate Conception, Diary of St Faustina (English) © 1987, no. 950"
+      }
     },
     {
       "id": "cpl-0363",
@@ -7996,7 +8156,7 @@
       "chapter": "GRATITUDE AND THANKSGIVING PRAYERS",
       "section": "Prayer for God’s Mercy",
       "category": "Prayer for God’s Mercy",
-      "text": "Jesus, Son of the living God, have mercy on me. For the sake of His sorrowful Passion, have mercy on us and on the whole world. Amen.",
+      "text": "Jesus, Son of the living God, have mercy on me. Through His sorrowful Passion, have mercy on us and on the whole world. Amen.",
       "rubric": null,
       "about": "Combines a traditional Jesus Prayer-style aspiration with the core refrain of the Divine Mercy Chaplet, both fully approved in Catholic devotion.",
       "pdf_page_start": 260,
@@ -8008,8 +8168,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "20479c75c9a9dd2752fcdcf740388f6de575071bf5120eb9dda7d576c358f0bb",
-      "also_placed_as": []
+      "text_sha256": "10dcd26ac0919c844c556325bf030b32404a2ac2da635e2ca35da6026336439c",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Traditional Aspiration for Mercy",
+        "printed_sha256": "20479c75c9a9dd2752fcdcf740388f6de575071bf5120eb9dda7d576c358f0bb",
+        "kind": "OURS",
+        "source": "The book’s own words and our translation from the Polish (St Faustina)",
+        "basis": "First sentence: the book’s own wording; second: St Faustina, Diary 476, Polish original “Dla Jego bolesnej męki miej miłosierdzie dla nas i całego świata”",
+        "replaced": "Marians of the Immaculate Conception, Diary of St Faustina (English) © 1987, no. 476 (second sentence; found during this pass)"
+      }
     },
     {
       "id": "cpl-0364",
@@ -8040,7 +8208,7 @@
       "chapter": "GRATITUDE AND THANKSGIVING PRAYERS",
       "section": "Prayer for Creation",
       "category": "Prayer for Creation",
-      "text": "All creatures of our God and King, lift up your voice and with us sing: Alleluia! Praise be to You, my Lord, for Sister Mother Earth, who sustains us and governs us. Amen.",
+      "text": "All creatures of our God and King, lift up your voice and with us sing: Alleluia! Praised be You, my Lord, for our sister Mother Earth, who sustains and governs us. Amen.",
       "rubric": null,
       "about": "Inspired by the Canticle of the Creatures of St. Francis of\nAssisi, this prayer joins the human voice to the praise offered by all creation. It expresses the Franciscan vision of the universe as a family of creatures united in giving glory to God.",
       "pdf_page_start": 261,
@@ -8052,8 +8220,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "a770c395094d00f1ebdf650c30779acbc2eea38a81b232fb040472d034f699cc",
-      "also_placed_as": []
+      "text_sha256": "7d86c3e4eb749da300d95141fddcdb3badd91ac84bd58a3c5984f49d766ff66f",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Canticle-Inspired Prayer for Creation",
+        "printed_sha256": "a770c395094d00f1ebdf650c30779acbc2eea38a81b232fb040472d034f699cc",
+        "kind": "OURS",
+        "source": "William H. Draper’s hymn (public domain) and our translation from the Umbrian",
+        "basis": "First line: William H. Draper, “All creatures of our God and King” (published 1919; Draper d. 1933), public domain; second sentence: our translation of the Cantico delle creature",
+        "replaced": "Short quotation of the Vatican (Laudato si’) English translation"
+      }
     },
     {
       "id": "cpl-0366",
@@ -8062,7 +8238,7 @@
       "chapter": "GRATITUDE AND THANKSGIVING PRAYERS",
       "section": "Prayer for Creation",
       "category": "Prayer for Creation",
-      "text": "Praised be You, my Lord, with all Your creatures. Praised be You, my Lord, through our Sister Mother Earth. Amen.",
+      "text": "Praised be You, my Lord, with all Your creatures. Praised be You, my Lord, for our sister Mother Earth. Amen.",
       "rubric": null,
       "about": "Taken from the Canticle of the Creatures by St. Francis of\nAssisi, the foundational Catholic prayer of praise for creation.",
       "pdf_page_start": 261,
@@ -8074,8 +8250,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "e007fb6313326f187e19658822e304a04e6df0f20a58a8cd54840dd3ff3b3c4e",
-      "also_placed_as": []
+      "text_sha256": "a920e115d57e8db441ee67d312311da411b04f6448ec6b98d16a4ce083af50d6",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Traditional Praise of Creation (from the Canticle of the Creatures)",
+        "printed_sha256": "e007fb6313326f187e19658822e304a04e6df0f20a58a8cd54840dd3ff3b3c4e",
+        "kind": "OURS",
+        "source": "Our translation from the Umbrian (St Francis of Assisi)",
+        "basis": "Cantico delle creature (Umbrian original)",
+        "replaced": "Likely the Vatican (Laudato si’) English translation"
+      }
     },
     {
       "id": "cpl-0367",
@@ -8282,7 +8466,7 @@
       "chapter": "HOPE AND JOY PRAYERS",
       "section": "Prayer During Darkness",
       "category": "Prayer During Darkness",
-      "text": "Live in faith and hope, though it be in darkness, for in this darkness God protects the soul. Cast your care upon God for you are His and He will not forget you. Do not think that He is leaving you alone, for that would be to wrong Him.",
+      "text": "Live in faith and hope, even though it be in darkness, for in that darkness God shelters the soul. Cast your care upon God, for He holds you and will not forget you. Do not think that He is leaving you alone, for that would be to wrong Him.",
       "rubric": null,
       "about": "These words of St. John of the Cross (1542–1591) were written to souls experiencing the dark night of sense or spirit. The Mystical Doctor teaches that darkness is not abandonment but a hidden mode of divine protection. The text rests on the conviction that God is more present to the soul when He seems absent, a truth confirmed by the experience of countless contemplatives.",
       "pdf_page_start": 266,
@@ -8294,8 +8478,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "20e9594914e1aeaecdaea5ef7d1c52b3852d5ad0ff7a249c90529cd05960b858",
-      "also_placed_as": []
+      "text_sha256": "277a8afcf8915f684c7bd6163de4a1732f94f8082a512129863bcd80d9dfb4a1",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Counsel of St. John of the Cross in Darkness",
+        "printed_sha256": "20e9594914e1aeaecdaea5ef7d1c52b3852d5ad0ff7a249c90529cd05960b858",
+        "kind": "OURS",
+        "source": "Our translation from the Spanish (St John of the Cross)",
+        "basis": "St John of the Cross, Letter 19 to Doña Juana de Pedraza (Segovia, 12 October 1589), Spanish original: “Viva en fe y esperanza, aunque sea a oscuras, que en esas tinieblas ampara Dios al alma…”",
+        "replaced": "Kavanaugh and Rodriguez, The Collected Works of St John of the Cross (ICS Publications ©), Letter 19"
+      }
     },
     {
       "id": "cpl-0377",
@@ -8788,7 +8980,7 @@
       "chapter": "HOPE AND JOY PRAYERS",
       "section": "Prayer for Inner Peace",
       "category": "Prayer for Inner Peace",
-      "text": "In peace I will both lie down and sleep, for You alone, O Lord, make me dwell in safety. You have put more joy in my heart than they have when their grain and wine abound. Let the light of Your face shine upon me, and grant me the peace that the world cannot give.",
+      "text": "The light of thy countenance, O Lord, is signed upon us: thou hast given gladness in my heart. In peace in the selfsame I will sleep, and I will rest: for thou, O Lord, singularly hast settled me in hope. Grant me the peace that the world cannot give.",
       "rubric": null,
       "about": "Drawn from Psalm 4:7–8, prayed for centuries at\nCompline (Night Prayer) in the Liturgy of the Hours. It expresses the confident peace of a soul that rests securely in God alone, regardless of outward circumstances, and has long been treasured by the Church as a prayer for interior calm.",
       "pdf_page_start": 277,
@@ -8800,8 +8992,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "6963d858c6251a8429ba524688b1782cda22e485bd893d6a90c3d3001691d32f",
-      "also_placed_as": []
+      "text_sha256": "e73e1960957424803579c86b54679764b60348be324926df3974e92b8895ea95",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer for Peace Based on Psalm 4",
+        "printed_sha256": "6963d858c6251a8429ba524688b1782cda22e485bd893d6a90c3d3001691d32f",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Psalm 4:7, 9, Douay-Rheims (Challoner), public domain; last sentence is the book’s own wording",
+        "replaced": "RSV/NRSV (adapted)"
+      }
     },
     {
       "id": "cpl-0400",
@@ -9333,14 +9533,14 @@
     },
     {
       "id": "cpl-0424",
-      "title": "Prayer of Blessing for Parents and an Adopted",
+      "title": "Prayer to the Holy Family for an Adoptive Family",
       "book_number": "1",
       "chapter": "Family and Relationships",
       "section": "Prayer for Adoption",
       "category": "Prayer for Adoption",
-      "text": "Child (Book of Blessings)\nLoving God, Your Son has taught us that whoever welcomes a child in His name welcomes Him. We give You thanks for N., whom N. and N. have welcomed into their family. Bless this family. Confirm a lively sense of Your presence with them and grant to these parents patience and wisdom, that their lives may show forth the love of Christ as they bring N. up to love all that is good. Amen.",
+      "text": "O Lord Jesus Christ, who, being subject to Mary and Joseph, consecrated family life by Your ineffable virtues, grant that we, with the help of them both, may be taught by the example of Your Holy Family and may come to share its everlasting fellowship. Who live and reign with God the Father in the unity of the Holy Spirit, God, world without end. Amen.",
       "rubric": null,
-      "about": "Taken directly from the official Book of Blessings of the\nCatholic Church. This is the liturgical prayer used for the blessing of parents and an adopted child.",
+      "about": "The book prints the Book of Blessings prayer for parents and an adopted child; its English wording is copyrighted. The app gives instead the traditional Collect of the Feast of the Holy Family, in its own translation from the Latin: Jesus Himself grew up in the care of Joseph, His foster father, which makes this prayer especially fitting for a family formed by adoption.",
       "pdf_page_start": 291,
       "pdf_page_end": 292,
       "printed_page_start": 281,
@@ -9350,8 +9550,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "f440b5b4690259ef4e64f436e7326ebc13db92883cb341a778cba43ed8d030b1",
-      "also_placed_as": []
+      "text_sha256": "ef089f5329cdf2b44a40a3f89b92f290eabe8a47c47c85712c28348fedba9802",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer of Blessing for Parents and an Adopted",
+        "printed_sha256": "f440b5b4690259ef4e64f436e7326ebc13db92883cb341a778cba43ed8d030b1",
+        "kind": "OURS",
+        "source": "Our translation from the Latin (Roman Missal)",
+        "basis": "Roman Missal (1962), Feast of the Holy Family, collect “Domine Iesu Christe, qui Mariae et Ioseph subditus”",
+        "replaced": "ICEL, Book of Blessings © 1987 (Blessing of Parents and an Adopted Child)"
+      }
     },
     {
       "id": "cpl-0425",
@@ -11362,7 +11570,7 @@
       "chapter": "FAITH AND SPIRITUAL GROWTH PRAYERS",
       "section": "Prayer Before Mass",
       "category": "Prayer Before Mass",
-      "text": "O God, who in a wonderful Sacrament have left us a memorial of Your Passion, grant us, we pray, so to revere the sacred mysteries of Your Body and Blood that we may always experience in ourselves the fruits of Your redemption. Who live and reign for ever and ever. Amen.",
+      "text": "O God, who under a wonderful Sacrament hast left us a memorial of Thy Passion: grant us, we beseech Thee, so to venerate the sacred mysteries of Thy Body and Blood, that we may ever feel within us the fruit of Thy redemption. Who livest and reignest with God the Father in the unity of the Holy Ghost, God, world without end. Amen.",
       "rubric": null,
       "about": "The traditional Collect for the Feast of Corpus Christi, composed by St. Thomas Aquinas and used by the Church as a prayer of preparation before Mass. It asks that reverence for the Eucharist may produce the fruits of redemption in the soul.",
       "pdf_page_start": 343,
@@ -11374,8 +11582,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "62a56f55989fc52745954b5de382b0f0c7133b33bf263968f7a4c86dc3f17dd3",
-      "also_placed_as": []
+      "text_sha256": "b8c1ade950de21a383b55df6475683369924d548c00226297139bebe8efc7543",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer before Mass (traditional)",
+        "printed_sha256": "62a56f55989fc52745954b5de382b0f0c7133b33bf263968f7a4c86dc3f17dd3",
+        "kind": "PD",
+        "source": "Traditional translation (public domain)",
+        "basis": "Corpus Christi collect “Deus, qui nobis sub sacramento mirabili” (St Thomas Aquinas) in the traditional English of pre-1960 missals, public domain",
+        "replaced": "ICEL, The Roman Missal © 2010"
+      }
     },
     {
       "id": "cpl-0517",
@@ -11604,7 +11820,7 @@
       "chapter": "FAITH AND SPIRITUAL GROWTH PRAYERS",
       "section": "Prayer Before Receiving Holy Communion",
       "category": "Prayer Before Receiving Holy Communion",
-      "text": "Lord, I am not worthy that You should enter under my roof, but only say the word and my soul shall be healed.",
+      "text": "Lord, I am not worthy that Thou shouldst enter under my roof; say but the word, and my soul shall be healed.",
       "rubric": null,
       "about": "Taken from the words of the centurion in Matthew 8:8 and used in the liturgy of the Mass immediately before Communion. It is the Church’s official expression of humility before receiving the Eucharist.",
       "pdf_page_start": 350,
@@ -11616,8 +11832,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "af34562af207dd50c9f1f735c91db5c67c7a71f4c8ae0cbe7fae0c212ebcbed1",
-      "also_placed_as": []
+      "text_sha256": "aaa69a199fc023a4d8ba6018119f384f9b99dbf599f525679d9a3348a6366498",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Act of Humility",
+        "printed_sha256": "af34562af207dd50c9f1f735c91db5c67c7a71f4c8ae0cbe7fae0c212ebcbed1",
+        "kind": "PD",
+        "source": "Traditional translation (public domain)",
+        "basis": "“Domine, non sum dignus” in the traditional English of pre-1970 missals (after Matthew 8:8), public domain",
+        "replaced": "ICEL, The Roman Missal © 2010 (Communion Rite)"
+      }
     },
     {
       "id": "cpl-0528",
@@ -11956,7 +12180,7 @@
       "chapter": "FAITH AND SPIRITUAL GROWTH PRAYERS",
       "section": "Prayer for Bishops",
       "category": "Prayer for Bishops",
-      "text": "O God, who chose your servant Bishop N. from among your Priests and endowed him with pontifical dignity in the apostolic priesthood, grant, we pray, that he may also be admitted to their company for ever. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, for ever and ever. Amen.",
+      "text": "O God, who among the apostolic priests raised Your servant N. to the dignity of bishop, grant, we beseech You, that he may also be joined to their company for ever. Through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end. Amen.",
       "rubric": null,
       "about": "This is the official prayer from the Roman Missal for a deceased bishop. The faithful traditionally use it also in intercession for living bishops, asking that they may one day join the company of the apostles.",
       "pdf_page_start": 359,
@@ -11968,8 +12192,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "7df7df553f7d9d6bc2c2d162e2daedf3001ea9b6f43d2e1b7c6320e0a3f78e8a",
-      "also_placed_as": []
+      "text_sha256": "11c57ed53b7d50138c24d98f60927b691d92dfa863a2a49b502ece7c9a98e5a9",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Collect for a Deceased Bishop (Roman Missal)",
+        "printed_sha256": "7df7df553f7d9d6bc2c2d162e2daedf3001ea9b6f43d2e1b7c6320e0a3f78e8a",
+        "kind": "OURS",
+        "source": "Our translation from the Latin (Roman Missal)",
+        "basis": "Roman Missal (2002), Masses for the Dead, for a deceased Bishop, collect “Deus, qui inter apostolicos sacerdotes famulum tuum N. episcopum”",
+        "replaced": "ICEL, The Roman Missal © 2010"
+      }
     },
     {
       "id": "cpl-0544",
@@ -12171,14 +12403,14 @@
     },
     {
       "id": "cpl-0553",
-      "title": "Prayer of Blessing for Missionaries (Book of Blessings)",
+      "title": "Prayer for Missionaries (Roman Missal)",
       "book_number": "1",
       "chapter": "FAITH AND SPIRITUAL GROWTH PRAYERS",
       "section": "Prayer for Missionaries",
       "category": "Prayer for Missionaries",
-      "text": "Lord, look kindly on Your servants: we send them forth as messengers of salvation and peace, marked with the sign of the cross. Guide their steps with Your mighty arm and with the power of Your grace strengthen them in spirit, so that they will not falter through weariness. We ask this through Christ our Lord. Amen.",
+      "text": "O God, who will all men to be saved and to come to the knowledge of the truth, send, we beseech You, labourers into Your harvest, and grant them to speak Your word with all confidence, that Your word may run and be glorified, and all nations may know You, the only true God, and Him whom You have sent, Jesus Christ, Your Son, our Lord. Who lives and reigns with You in the unity of the Holy Spirit, God, world without end. Amen.",
       "rubric": null,
-      "about": "Taken from the official Book of Blessings of the Catholic\nChurch for missionaries sent to proclaim the Gospel. It places those who go forth under the power of the Cross and asks for perseverance in the missionary mandate.",
+      "about": "The traditional Collect of the Mass for the Propagation of the Faith, drawn from 1 Timothy 2:4, Matthew 9:38 and 2 Thessalonians 3:1. It asks God to send labourers into His harvest and to give them confidence in proclaiming His word. The book prints a Book of Blessings prayer here; its English wording is copyrighted, so the app gives this traditional prayer in its own translation from the Latin.",
       "pdf_page_start": 366,
       "pdf_page_end": 366,
       "printed_page_start": 356,
@@ -12188,8 +12420,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "8f9126927fa05aa979827157728f14041fd3b9c1dcd02d2d16a4e63c37e72ac7",
-      "also_placed_as": []
+      "text_sha256": "1b57ecc1ad703608d5e3059ce941d259f1c403e2667d707174f9be1e44d680a2",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer of Blessing for Missionaries (Book of Blessings)",
+        "printed_sha256": "8f9126927fa05aa979827157728f14041fd3b9c1dcd02d2d16a4e63c37e72ac7",
+        "kind": "OURS",
+        "source": "Our translation from the Latin (Roman Missal)",
+        "basis": "Roman Missal (1962), votive Mass for the Propagation of the Faith, collect “Deus, qui omnes homines vis salvos fieri”",
+        "replaced": "ICEL, Book of Blessings © 1987 (Blessing of Missionaries)"
+      }
     },
     {
       "id": "cpl-0554",
@@ -12310,7 +12550,7 @@
       "category": "Prayer for RCIA Candidates",
       "text": "O God, You who desire that all people come to the knowledge of the truth, look with love upon those who are seeking full communion with Your Church. Grant them a spirit of wisdom and understanding, and lead them by the light of faith to the day of their sacramental initiation. Amen.",
       "rubric": null,
-      "about": "Rooted in 1 Timothy 2:4 and the Church’s ancient prayers for catechumens. It asks God to guide those in the Rite of Christian Initiation toward the fullness of Catholic faith and the sacraments.",
+      "about": "Written for this book, rooted in 1 Timothy 2:4 and the Church’s ancient prayers for catechumens. It asks God to guide those preparing for Baptism or full communion (through the Order of Christian Initiation of Adults) toward the fullness of Catholic faith and the sacraments.",
       "pdf_page_start": 369,
       "pdf_page_end": 370,
       "printed_page_start": 359,
@@ -12321,7 +12561,15 @@
       "content_language_label": "English",
       "excerpt_in_book": false,
       "text_sha256": "6415bbf2fbb3282749ca3de289789ed98caf1f5d93ff8b4e946e917c4ef3c4ce",
-      "also_placed_as": []
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer for Catechumens and Candidates",
+        "printed_sha256": "6415bbf2fbb3282749ca3de289789ed98caf1f5d93ff8b4e946e917c4ef3c4ce",
+        "kind": "ABOUT",
+        "source": "Catholic Prayers: A Prayer for Every Need",
+        "basis": "Note corrected: the text is the book’s own wording, not from the rite it named",
+        "replaced": "(note only)"
+      }
     },
     {
       "id": "cpl-0560",
@@ -12440,7 +12688,7 @@
       "chapter": "THE CHRISTIAN LIFE PRAYERS",
       "section": "Morning Prayer",
       "category": "Morning Prayer",
-      "text": "O God, come to my assistance.\nLord, make haste to help me.\nGlory to the Father, and to the Son, and to the Holy Spirit: as it was in the beginning, is now, and will be for ever. Amen. Alleluia.",
+      "text": "O God, come to my assistance.\nO Lord, make haste to help me.\nGlory be to the Father, and to the Son, and to the Holy Spirit: as it was in the beginning, is now, and ever shall be, world without end. Amen. Alleluia.",
       "rubric": null,
       "about": "This is the traditional opening dialogue of Lauds (Morning Prayer) in the Liturgy of the Hours, the official daily prayer of the Church. Rooted in Psalm 70:2 and formalized in the monastic tradition especially through the Rule of St.",
       "pdf_page_start": 373,
@@ -12452,17 +12700,25 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "7efcf0be117019d7869d3bb84dac26dd8eec0ab24f935cab1136b41d67b1a3d1",
-      "also_placed_as": []
+      "text_sha256": "4836c18b36323ab0a6b3fca3dbe8d3f9e8af9a8152e08de5f17a58422f0dc61d",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Opening of Morning Prayer (Liturgy of the Hours)",
+        "printed_sha256": "7efcf0be117019d7869d3bb84dac26dd8eec0ab24f935cab1136b41d67b1a3d1",
+        "kind": "PD",
+        "source": "Traditional English (public domain)",
+        "basis": "Traditional “O God, come to my assistance; O Lord, make haste to help me” (Deus, in adiutorium meum intende, Ps 69/70:2) and the traditional Glory Be, as cpl-0333",
+        "replaced": "ICEL, The Liturgy of the Hours © 1973–75 (opening verse) with the ICET/ELLC doxology"
+      }
     },
     {
       "id": "cpl-0566",
-      "title": "Benedict (c. 480–547), it places the entire day under",
+      "title": "Benedictus (Canticle of Zechariah)",
       "book_number": null,
       "chapter": "THE CHRISTIAN LIFE PRAYERS",
       "section": "Morning Prayer",
       "category": "Morning Prayer",
-      "text": "God’s help and praise from the first moment of waking.\n2. Benedictus (Canticle of Zechariah)\nBlessed be the Lord, the God of Israel; he has come to his people and set them free… In the tender compassion of our God the dawn from on high shall break upon us, to shine on those who dwell in darkness and the shadow of death, and to guide our feet into the way of peace.",
+      "text": "Blessed be the Lord, the God of Israel; he has come to his people and set them free… In the tender compassion of our God the dawn from on high shall break upon us, to shine on those who dwell in darkness and the shadow of death, and to guide our feet into the way of peace.",
       "rubric": null,
       "about": "The Gospel Canticle of Morning Prayer, taken directly from Luke 1:68–79. Prayed daily in the Liturgy of the Hours since the early centuries, it proclaims God’s fidelity and the coming of the Messiah as the true dawn that enlightens every day.",
       "pdf_page_start": 373,
@@ -12474,8 +12730,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": true,
-      "text_sha256": "2aa44048018eb7c2eb651fedeb182ccde697130f611495b6c4c3d29a59427c2c",
-      "also_placed_as": []
+      "text_sha256": "329c3990b0fb582dfd56c56d4d22e97e23709e13b6952760f56680600350ffe7",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Benedict (c. 480–547), it places the entire day under",
+        "printed_sha256": "2aa44048018eb7c2eb651fedeb182ccde697130f611495b6c4c3d29a59427c2c",
+        "kind": "LABEL",
+        "source": "English translation of the Benedictus © ELLC 1988 (used freely with acknowledgement)",
+        "basis": "ELLC 1988 Benedictus (unchanged wording); a stray commentary line and heading were removed from the text",
+        "replaced": "(no change of wording; title and text were garbled by extraction)"
+      }
     },
     {
       "id": "cpl-0567",
@@ -12506,7 +12770,7 @@
       "chapter": "THE CHRISTIAN LIFE PRAYERS",
       "section": "Evening Prayer",
       "category": "Evening Prayer",
-      "text": "O God, come to my assistance.\nLord, make haste to help me.\nGlory to the Father, and to the Son, and to the Holy\nSpirit…",
+      "text": "O God, come to my assistance.\nO Lord, make haste to help me.\nGlory be to the Father, and to the Son, and to the Holy\nSpirit…",
       "rubric": null,
       "about": "The same traditional opening used at Vespers (Evening Prayer). It marks the transition from the day’s labor to thanksgiving and intercession as the light fades, following the ancient Christian practice of sanctifying the hours that St. Benedict and the early monastic Fathers established.",
       "pdf_page_start": 375,
@@ -12518,8 +12782,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": true,
-      "text_sha256": "5b08ec8577868a715e032a7403f215d3ad136d8f8bfe25b734cd26a083e3f51a",
-      "also_placed_as": []
+      "text_sha256": "65dcf0b188b7d288eff79e00b3a6c1b2b9dbb370b95ac2f79175876b785bc3a6",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Opening of Evening Prayer (Liturgy of the Hours)",
+        "printed_sha256": "5b08ec8577868a715e032a7403f215d3ad136d8f8bfe25b734cd26a083e3f51a",
+        "kind": "PD",
+        "source": "Traditional English (public domain)",
+        "basis": "As cpl-0565",
+        "replaced": "ICEL, The Liturgy of the Hours © 1973–75 (opening verse)"
+      }
     },
     {
       "id": "cpl-0569",
@@ -12594,7 +12866,7 @@
       "chapter": "THE CHRISTIAN LIFE PRAYERS",
       "section": "Prayer at Noon",
       "category": "Prayer at Noon",
-      "text": "O God, come to my assistance.\nLord, make haste to help me…",
+      "text": "O God, come to my assistance.\nO Lord, make haste to help me…",
       "rubric": null,
       "about": "From the Liturgy of the Hours’ Daytime Prayer (Sext). It continues the Church’s ancient practice of praying the Psalms at the third, sixth, and ninth hours, a custom already observed by the Apostles (Acts 3:1; 10:9) and formalized by the early Fathers and St. Benedict.",
       "pdf_page_start": 377,
@@ -12606,17 +12878,25 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": true,
-      "text_sha256": "ee3d1eeef588755ce5a882f31304fa7f8423243b6e59d3ebc7e9057a13d5c9cc",
-      "also_placed_as": []
+      "text_sha256": "1d944a22e0b198ad966f936572586b548ac8451880ea98b6893d91156ca7ea7d",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Daytime Prayer Opening (Liturgy of the Hours)",
+        "printed_sha256": "ee3d1eeef588755ce5a882f31304fa7f8423243b6e59d3ebc7e9057a13d5c9cc",
+        "kind": "PD",
+        "source": "Traditional English (public domain)",
+        "basis": "As cpl-0565",
+        "replaced": "ICEL, The Liturgy of the Hours © 1973–75 (opening verse)"
+      }
     },
     {
       "id": "cpl-0573",
-      "title": "Prayer Based on Psalm 121:5–6",
+      "title": "Prayer Based on Psalm 121(120):5–6",
       "book_number": "3",
       "chapter": "THE CHRISTIAN LIFE PRAYERS",
       "section": "Prayer at Noon",
       "category": "Prayer at Noon",
-      "text": "The Lord is your keeper; the Lord is your shade at your right hand.\nThe sun shall not strike you by day, nor the moon by night.\nLord, be my shelter in the heat of this day.",
+      "text": "The Lord is thy keeper, the Lord is thy protection upon thy right hand.\nThe sun shall not burn thee by day: nor the moon by night.\nLord, be my shelter in the heat of this day.",
       "rubric": null,
       "about": "Drawn from Psalm 121, the great Song of Ascents proclaiming God's constant protection. Its reference to shelter from the noonday sun has made it a fitting prayer for the midday hour, echoed in the Church's tradition of praying Sext (Midday Prayer) in the Liturgy of the Hours.",
       "pdf_page_start": 378,
@@ -12628,8 +12908,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "4d94dedf9be8b9b1dc33c5c591ed093adedf4c041971796a15e61b6d83c932b1",
-      "also_placed_as": []
+      "text_sha256": "8745c61b858b571af0ab1ff452d2b98a6628aeb08c01d4ed0b928f1358cbdbb3",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer Based on Psalm 121:5–6",
+        "printed_sha256": "4d94dedf9be8b9b1dc33c5c591ed093adedf4c041971796a15e61b6d83c932b1",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Psalm 120:5–6 (Hebrew numbering 121), Douay-Rheims (Challoner), public domain; last line is the book’s own wording",
+        "replaced": "NRSV © 1989 NCC"
+      }
     },
     {
       "id": "cpl-0574",
@@ -12638,7 +12926,7 @@
       "chapter": "THE CHRISTIAN LIFE PRAYERS",
       "section": "Prayer Before Sleep",
       "category": "Prayer Before Sleep",
-      "text": "Protect us, Lord, as we stay awake; watch over us as we sleep, that awake, we may keep watch with Christ, and asleep, rest in his peace.",
+      "text": "Save us, O Lord, while we are awake, and guard us while we sleep, that we may keep watch with Christ and rest in peace.",
       "rubric": null,
       "about": "The traditional antiphon of Compline (Night Prayer) in the\nLiturgy of the Hours. It places the sleeper under Christ’s watch and unites the night’s rest with the hope of the final rest in Him, following the Church’s ancient practice of ending the day with trust.",
       "pdf_page_start": 378,
@@ -12650,8 +12938,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "2e39f93a81fec55ee59916d3a0f2ab7c369e8954ddc8e73a35ee4de32f37bcc5",
-      "also_placed_as": []
+      "text_sha256": "1791bd35c6f870582fdf0274202d5f85a48637d2d8ea6553a6090d3c3e39f654",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Night Prayer Antiphon (Compline)",
+        "printed_sha256": "2e39f93a81fec55ee59916d3a0f2ab7c369e8954ddc8e73a35ee4de32f37bcc5",
+        "kind": "OURS",
+        "source": "Our translation from the Latin (Compline)",
+        "basis": "Compline antiphon to the Nunc dimittis: “Salva nos, Domine, vigilantes, custodi nos dormientes, ut vigilemus cum Christo et requiescamus in pace”",
+        "replaced": "ICEL, The Liturgy of the Hours © 1973–75 (Night Prayer antiphon)"
+      }
     },
     {
       "id": "cpl-0575",
@@ -12677,12 +12973,12 @@
     },
     {
       "id": "cpl-0576",
-      "title": "Prayer Before Sleep",
+      "title": "Intention Before Sleep (taught to St. Gertrude)",
       "book_number": "32",
       "chapter": "THE CHRISTIAN LIFE PRAYERS",
       "section": "Prayer Before Sleep",
       "category": "Prayer Before Sleep",
-      "text": "Simeon’s song of peaceful departure is prayed each night as the Church entrusts the day just ended and the night ahead to God’s faithful love. 3. Intention Before Sleep (taught to St. Gertrude) O Lord Jesus, I accept this sleep in the love with which Thou didst sanctify it when Thou didst deign to sleep in Thy most sacred Humanity, to the glory of God the Father, and for the salvation of all the whole human race; beseeching Thee that, in union with Thy Divine Love, it may tend to the increase in grace and glory of all Thine elect… Amen.",
+      "text": "O Lord Jesus, I accept this sleep in the love with which Thou didst sanctify it when Thou didst deign to sleep in Thy most sacred Humanity, to the glory of God the Father, and for the salvation of all the whole human race; beseeching Thee that, in union with Thy Divine Love, it may tend to the increase in grace and glory of all Thine elect… Amen.",
       "rubric": null,
       "about": "Revealed to St. Gertrude the Great (1256–1302). It offers sleep itself as an act of union with Christ’s own rest in His humanity, transforming ordinary sleep into a participation in the mystery of the Incarnation.",
       "pdf_page_start": 379,
@@ -12694,8 +12990,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": true,
-      "text_sha256": "4a6b73c51c3fe33812ddd38ad24c062a36c357df00a714d35b7e51e6ec4e36c5",
-      "also_placed_as": []
+      "text_sha256": "5af3fe4615ca05da9bace190f098f1277b7bf76789e00cbcba29b69dc46c6cfd",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer Before Sleep",
+        "printed_sha256": "4a6b73c51c3fe33812ddd38ad24c062a36c357df00a714d35b7e51e6ec4e36c5",
+        "kind": "LABEL",
+        "source": "Catholic Prayers: A Prayer for Every Need",
+        "basis": "The book’s own text, unchanged; a stray commentary sentence and heading were removed from the text",
+        "replaced": "(no change of wording; title and text were garbled by extraction)"
+      }
     },
     {
       "id": "cpl-0577",
@@ -13122,7 +13426,7 @@
       "chapter": "THE CHRISTIAN LIFE PRAYERS",
       "section": "Prayer Before Exercise",
       "category": "Prayer Before Exercise",
-      "text": "I discipline my body and bring it into subjection…\nI can do all things through Christ who strengthens me.",
+      "text": "I chastise my body, and bring it into subjection…\nI can do all these things in him who strengtheneth me.",
       "rubric": null,
       "about": "Taken from 1 Corinthians 9:27 and Philippians 4:13.\nThese verses have long been used by the saints and the faithful to sanctify physical training and self-discipline, uniting bodily effort with the strength that comes from Christ alone.",
       "pdf_page_start": 390,
@@ -13134,8 +13438,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": true,
-      "text_sha256": "c275e50c18f45970c4839c5cb79942b31e211d192ad73b5fbad3a7c950d1d4a5",
-      "also_placed_as": []
+      "text_sha256": "5b4ece94714481f57e4f328ba57db847610c2a18973678945c0c3a9478ee27a6",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Words of St. Paul",
+        "printed_sha256": "c275e50c18f45970c4839c5cb79942b31e211d192ad73b5fbad3a7c950d1d4a5",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "1 Corinthians 9:27 and Philippians 4:13, Douay-Rheims (Challoner), public domain",
+        "replaced": "NKJV © Thomas Nelson (found during this pass)"
+      }
     },
     {
       "id": "cpl-0597",
@@ -13188,7 +13500,7 @@
       "chapter": "THE CHRISTIAN LIFE PRAYERS",
       "section": "Prayer Before Important Events",
       "category": "Prayer Before Important Events",
-      "text": "Be strong and courageous; do not be frightened, and do not be dismayed, for the Lord your God is with you wherever you go. Lord, steady my heart before this important moment.",
+      "text": "Take courage, and be strong. Fear not and be not dismayed: because the Lord thy God is with thee in all things whatsoever thou shalt go to. Lord, steady my heart before this important moment.",
       "rubric": null,
       "about": "Drawn from God's charge to Joshua as he prepared to lead Israel into unfamiliar and challenging territory (Joshua 1:9), this verse has long been used by the faithful as a source of courage before significant undertakings, trusting in God's abiding presence.",
       "pdf_page_start": 391,
@@ -13200,8 +13512,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "8851289fd7d54503f878d4ccd88013119b8af44dca9234af36afb2d1db6431bc",
-      "also_placed_as": []
+      "text_sha256": "8b6f160cd7121046382750bc7c09ac1e2535340f7b0c8246992f8b37ce8f7014",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer Based on Joshua 1:9",
+        "printed_sha256": "8851289fd7d54503f878d4ccd88013119b8af44dca9234af36afb2d1db6431bc",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Josue (Joshua) 1:9, Douay-Rheims (Challoner), public domain; last sentence is the book’s own wording",
+        "replaced": "ESV © Crossway (found during this pass)"
+      }
     },
     {
       "id": "cpl-0600",
@@ -13254,7 +13574,7 @@
       "chapter": "THE CHRISTIAN LIFE PRAYERS",
       "section": "Prayer Before Important Events",
       "category": "Prayer Before Important Events",
-      "text": "Shout joyfully to the Lord, all the earth; serve the Lord with gladness; come before Him with joyful song. Know that the Lord is God; He made us, His we are; His people, the flock He tends. Enter His gates with thanksgiving, His courts with praise; give thanks to Him, bless His name. The Lord is good, His mercy endures forever, His faithfulness lasts through every generation. Amen.",
+      "text": "Sing joyfully to God, all the earth: serve ye the Lord with gladness. Come in before his presence with exceeding great joy. Know ye that the Lord he is God: he made us, and not we ourselves. We are his people and the sheep of his pasture. Go ye into his gates with praise, into his courts with hymns: and give glory to him. Praise ye his name: for the Lord is sweet, his mercy endureth for ever, and his truth to generation and generation. Amen.",
       "rubric": null,
       "about": "Psalm 100 (Jubilate Deo), one of Scripture’s great hymns of praise, is prayed throughout the Liturgy of the Hours and traditionally used at the close of the day and the year. Its joyful call to thanksgiving fits naturally alongside the Te Deum at the year’s turning.",
       "pdf_page_start": 393,
@@ -13266,8 +13586,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "4b4b93fe38bdc0696df052b67359c228adf3c4b1558153574f57f268da5f26b4",
-      "also_placed_as": []
+      "text_sha256": "e62b77fc8eecb6b763434daa6bf5fb95ea4811f28180574c052afbe3c1afab64",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Jubilate Deo (Psalm 100)",
+        "printed_sha256": "4b4b93fe38bdc0696df052b67359c228adf3c4b1558153574f57f268da5f26b4",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "Psalm 99:2–5 (Hebrew numbering 100), Douay-Rheims (Challoner), public domain (the app’s library already uses it)",
+        "replaced": "New American Bible © CCD (likely)"
+      }
     },
     {
       "id": "cpl-0603",
@@ -13293,14 +13621,14 @@
     },
     {
       "id": "cpl-0604",
-      "title": "Prayer for the New Year (USCCB)",
+      "title": "Prayer of Thanksgiving at the New Year (Roman Missal)",
       "book_number": "1",
       "chapter": "THE CHRISTIAN LIFE PRAYERS",
       "section": "Prayer for the New Year",
       "category": "Prayer for the New Year",
-      "text": "Let us praise the Lord of days and seasons and years…\nRemember us, O God; from age to age be our comforter.\nYou have given us the wonder of time…\nBless Your children at the turning of the year and fill the months ahead with the bright hope that is ours in the coming of Christ.",
+      "text": "O God, whose mercies are without number and whose goodness is an infinite treasure, we give thanks to Your most gracious majesty for the gifts You have bestowed, always beseeching Your clemency, that as You grant the petitions of those who ask You, You will not forsake them but will prepare them for the rewards to come. Through Christ our Lord. Amen.",
       "rubric": null,
-      "about": "The official prayer provided by the United States\nConference of Catholic Bishops for the New Year. It places the turning of the civil year under the light of Christ’s coming and the maternal protection of Mary, Mother of God, whose solemnity the Church celebrates on January 1.",
+      "about": "The traditional prayer of thanksgiving from the Roman Missal, said with the Te Deum at the end of the civil year and fitting for the New Year. It thanks God for gifts received and asks Him to prepare us for the rewards to come. The book prints a New Year prayer published by the US bishops; its wording is copyrighted, so the app gives this traditional prayer in its own translation from the Latin.",
       "pdf_page_start": 394,
       "pdf_page_end": 394,
       "printed_page_start": 384,
@@ -13309,9 +13637,17 @@
       "about_printed_page": 384,
       "content_language": "en",
       "content_language_label": "English",
-      "excerpt_in_book": true,
-      "text_sha256": "99e57f33ecd46d07ab0e1ad6df4fa4b3d1eafb84749bba4cf8bdf1a2a5fdd45b",
-      "also_placed_as": []
+      "excerpt_in_book": false,
+      "text_sha256": "df8e69b7eab5e846825da7da186356245ee286aeffebd01195728bb53439339b",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer for the New Year (USCCB)",
+        "printed_sha256": "99e57f33ecd46d07ab0e1ad6df4fa4b3d1eafb84749bba4cf8bdf1a2a5fdd45b",
+        "kind": "OURS",
+        "source": "Our translation from the Latin (Roman Missal)",
+        "basis": "Roman Missal (1962), prayer of thanksgiving “Deus, cuius misericordiae non est numerus” (traditionally said with the Te Deum on 31 December)",
+        "replaced": "USCCB/ICEL, Book of Blessings © 1987 (New Year prayer)"
+      }
     },
     {
       "id": "cpl-0605",
@@ -13320,7 +13656,7 @@
       "chapter": "THE CHRISTIAN LIFE PRAYERS",
       "section": "Prayer for the New Year",
       "category": "Prayer for the New Year",
-      "text": "O God, who through the fruitful virginity of Blessed Mary bestowed on the human race the grace of eternal salvation, grant, we pray, that we may experience the intercession of her through whom we were found worthy to receive the author of life, our Lord Jesus Christ, Your Son…",
+      "text": "O God, who through the fruitful virginity of blessed Mary bestowed on the human race the rewards of eternal salvation, grant, we beseech You, that we may know the help of her intercession, through whom we were found worthy to receive the Author of life, our Lord Jesus Christ, Your Son. Who lives and reigns with You in the unity of the Holy Spirit, God, world without end. Amen.",
       "rubric": null,
       "about": "The Collect of the Solemnity of Mary, Mother of God, which the Church celebrates on January 1. It begins the year under Mary’s maternal protection and the mystery of the Incarnation.",
       "pdf_page_start": 394,
@@ -13331,9 +13667,17 @@
       "about_printed_page": 385,
       "content_language": "en",
       "content_language_label": "English",
-      "excerpt_in_book": true,
-      "text_sha256": "b1872560e41c95ffa5a9fcaf4fcc9ad7691486862cdaf3e8635b2fb86cb27e90",
-      "also_placed_as": []
+      "excerpt_in_book": false,
+      "text_sha256": "7c0c1b4780332d285c5c3d1cd28c2f6b51dcd990e8f173d6814bcb9e4cfc82cf",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Collect of Mary, Mother of God",
+        "printed_sha256": "b1872560e41c95ffa5a9fcaf4fcc9ad7691486862cdaf3e8635b2fb86cb27e90",
+        "kind": "OURS",
+        "source": "Our translation from the Latin (Roman Missal)",
+        "basis": "Roman Missal (2002), Solemnity of Mary, Mother of God, collect “Deus, qui salutis aeternae, beatae Mariae virginitate fecunda”",
+        "replaced": "ICEL, The Roman Missal © 2010"
+      }
     },
     {
       "id": "cpl-0606",
@@ -13799,14 +14143,14 @@
     },
     {
       "id": "cpl-0627",
-      "title": "Saints of God, Come to His/Her Aid (Order of Christian Funerals)",
+      "title": "Subvenite: Come to His/Her Aid, Saints of God (funeral responsory)",
       "book_number": "3",
       "chapter": "TIMES OF LOSS PRAYERS",
       "section": "Prayer at a Funeral",
       "category": "Prayer at a Funeral",
-      "text": "Saints of God, come to his/her aid!\nCome to meet him/her, Angels of the Lord!\nReceive his/her soul and present him/her to God the\nMost High.\nMay Christ, who called you, take you to himself; may angels lead you to the bosom of Abraham.",
+      "text": "Come to his/her aid, you Saints of God;\nhasten to meet him/her, you Angels of the Lord,\nreceiving his/her soul and offering it in the sight of the Most\nHigh.\nMay Christ, who called you, receive you, and may the Angels lead you into Abraham’s bosom.",
       "rubric": null,
-      "about": "This traditional responsory from the Order of Christian\nFunerals is sung or recited as the body is brought into the church or at the conclusion of the funeral. It invokes the communion of saints and the angels, echoing the parable of Lazarus (Luke 16:22) and the Church’s belief that the faithful are welcomed into the company of the blessed.",
+      "about": "The ancient responsory “Subvenite”, sung or recited in the Church’s funeral rites as the body is received or at the final commendation. It invokes the communion of saints and the angels, echoing the parable of Lazarus (Luke 16:22) and the Church’s belief that the faithful are welcomed into the company of the blessed. The app gives its own translation from the Latin.",
       "pdf_page_start": 409,
       "pdf_page_end": 409,
       "printed_page_start": 399,
@@ -13816,8 +14160,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "c8e5a90e525b0c51ae937eb0bb6790e44fe05c5e056ebace402258ea2f4f77b8",
-      "also_placed_as": []
+      "text_sha256": "08532a9bb71e529129f081041dc464881bc7a4b5a0d89b6ba9e3b751603fa5ff",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Saints of God, Come to His/Her Aid (Order of Christian Funerals)",
+        "printed_sha256": "c8e5a90e525b0c51ae937eb0bb6790e44fe05c5e056ebace402258ea2f4f77b8",
+        "kind": "OURS",
+        "source": "Our translation from the Latin (funeral responsory)",
+        "basis": "Funeral rite, responsory “Subvenite, Sancti Dei, occurrite, Angeli Domini”",
+        "replaced": "ICEL, Order of Christian Funerals © 1985"
+      }
     },
     {
       "id": "cpl-0628",
@@ -14129,14 +14481,14 @@
     },
     {
       "id": "cpl-0642",
-      "title": "Prayer against Oppression (Book of Blessings)",
+      "title": "Prayer in Affliction and Oppression (Roman Missal)",
       "book_number": "3",
       "chapter": "SOCIETY AND THE WORLD PRAYERS",
       "section": "Prayer for Justice",
       "category": "Prayer for Justice",
-      "text": "Lord God, Your own Son was delivered into the hands of the wicked, yet He prayed for His persecutors and overcame hatred with the blood of the Cross. Relieve the suffering of those who are victims of crime or oppression; grant them peace of mind and a renewed faith in Your protection and care. Protect us all from the violence of others, keep us safe from the weapons of hate, and restore to us tranquility and peace. We ask this through Christ our Lord. Amen.",
+      "text": "Despise not, O almighty God, Your people who cry out in their affliction, but for the glory of Your name be appeased and come to the help of those in distress. Through Christ our Lord. Amen.",
       "rubric": null,
-      "about": "Taken from the Church’s official Book of Blessings, this prayer places victims of injustice under the Cross of Christ and asks both for their consolation and for the conversion of those who inflict harm.",
+      "about": "A traditional Collect from the Roman Missal for any time of tribulation. It asks God not to turn away from His people when they cry out under affliction, and to come to the help of all who suffer. The book prints a Book of Blessings prayer here; its English wording is copyrighted, so the app gives this traditional prayer in its own translation from the Latin.",
       "pdf_page_start": 419,
       "pdf_page_end": 420,
       "printed_page_start": 409,
@@ -14146,8 +14498,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "e7fadd56e7e1bc60a9da6d469419eaa5a1fef556d147541b9382f4e96613d393",
-      "also_placed_as": []
+      "text_sha256": "2c08a26e06533ed0fe1aeed2031b747572c0865489195eee71e24175a2dbbe6c",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer against Oppression (Book of Blessings)",
+        "printed_sha256": "e7fadd56e7e1bc60a9da6d469419eaa5a1fef556d147541b9382f4e96613d393",
+        "kind": "OURS",
+        "source": "Our translation from the Latin (Roman Missal)",
+        "basis": "Roman Missal (1962), Mass in any tribulation, collect “Ne despicias, omnipotens Deus, populum tuum in afflictione clamantem”",
+        "replaced": "ICEL, Book of Blessings © 1987 (prayer for victims of crime or oppression)"
+      }
     },
     {
       "id": "cpl-0643",
@@ -14217,14 +14577,14 @@
     },
     {
       "id": "cpl-0646",
-      "title": "Prayer to Saint Joseph for Migrants and Refugees",
+      "title": "Memorare to Saint Joseph, for Migrants and Refugees",
       "book_number": "1",
       "chapter": "SOCIETY AND THE WORLD PRAYERS",
       "section": "Prayer for Refugees",
       "category": "Prayer for Refugees",
-      "text": "Father, You entrusted to Saint Joseph what You held most precious: the child Jesus and His Mother, in order to protect them from the dangers and threats of the wicked. Grant that we may experience his protection and help. May he, who shared in the sufferings of those who flee from the hatred of the powerful, console and protect all our brothers and sisters driven by war, poverty and necessity to leave their homes and their lands… Help them… to find the strength to persevere… Grant to those who welcome them some of the tender love of this just and wise father… May he… obtain for them the dignity of a job and the serenity of a home. We ask this through Jesus Christ, Your Son… Amen.",
+      "text": "Remember, O most pure spouse of Mary, and my dearly beloved guardian, Saint Joseph, that never was it known that anyone who invoked thy care and requested thy help was left without consolation. Inspired with this confidence, I come to thee and fervently commend myself to thee. Despise not my petition, O foster father of the Redeemer, but graciously receive it. Amen.",
       "rubric": null,
-      "about": "Taken from Pope Francis’s Message for the World Day of\nMigrants and Refugees, this prayer places modern refugees under the patronage of St. Joseph, who himself fled with the Holy Family into Egypt.",
+      "about": "St Joseph led the Holy Family into exile in Egypt to save the Child from Herod (Matthew 2:13–15), so the Church entrusts migrants and refugees to his care. This traditional Memorare to St Joseph can be prayed for all who are forced to leave their homes. The book prints a prayer by Pope Francis here; its text belongs to the Vatican publisher, so the app gives this public-domain prayer instead.",
       "pdf_page_start": 422,
       "pdf_page_end": 422,
       "printed_page_start": 412,
@@ -14233,9 +14593,17 @@
       "about_printed_page": 412,
       "content_language": "en",
       "content_language_label": "English",
-      "excerpt_in_book": true,
-      "text_sha256": "ff0794574b62a4353d6dc5c09e44e0f9b272c3a5481a35250d3d1df3553b655b",
-      "also_placed_as": []
+      "excerpt_in_book": false,
+      "text_sha256": "7dafa1919e54ebe5f8c5cee596c6f129d6167148f6be413b2c22f67b372cd351",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer to Saint Joseph for Migrants and Refugees",
+        "printed_sha256": "ff0794574b62a4353d6dc5c09e44e0f9b272c3a5481a35250d3d1df3553b655b",
+        "kind": "PD",
+        "source": "Traditional prayer (public domain)",
+        "basis": "Memorare to St Joseph, traditional (19th century), public domain",
+        "replaced": "Pope Francis, Message for the World Day of Migrants and Refugees (© Libreria Editrice Vaticana)"
+      }
     },
     {
       "id": "cpl-0647",
@@ -14305,14 +14673,14 @@
     },
     {
       "id": "cpl-0650",
-      "title": "Prayer for Those without a Home",
+      "title": "Psalm for Those without a Home (Psalm 146)",
       "book_number": "2",
       "chapter": "SOCIETY AND THE WORLD PRAYERS",
       "section": "Prayer for the Homeless",
       "category": "Prayer for the Homeless",
-      "text": "O Lord, to whom no one is a stranger and from whose help no one is ever distant, look with compassion on those without a place to live; restore them, we pray, to a home of their own, and give us a kind heart to help the homeless in their need. We ask this through Jesus Christ, our Lord. Amen.",
+      "text": "The Lord looseth them that are fettered: the Lord enlighteneth the blind. The Lord lifteth up them that are cast down: the Lord loveth the just. The Lord keepeth the strangers, he will support the fatherless and the widow. (Psalm 145(146):7–9)",
       "rubric": null,
-      "about": "Taken from Catholic Charities USA materials for the Year of Mercy, this short collect echo the biblical affirmation that God is close to the stranger and asks both for housing and for the grace of active charity.",
+      "about": "These verses of Psalm 146 praise the God who lifts up those who are cast down and keeps the stranger, the fatherless and the widow. They make a fitting prayer for all who have no home of their own, and a reminder of our duty to help them. The book prints a prayer from Catholic Charities USA here; its wording is not ours to use, so the app gives these verses from the public-domain Douay-Rheims Bible.",
       "pdf_page_start": 424,
       "pdf_page_end": 424,
       "printed_page_start": 414,
@@ -14322,8 +14690,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "f555229abc9e4bca315254fbecb3be4b7a6bdbd77d3ab73a7a186c1d6bfa50e6",
-      "also_placed_as": []
+      "text_sha256": "b7e0ceced96d461325f32fbcdfc3c26f76e47f9dc7008db49cf43e7a7541d826",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer for Those without a Home",
+        "printed_sha256": "f555229abc9e4bca315254fbecb3be4b7a6bdbd77d3ab73a7a186c1d6bfa50e6",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "Psalm 145:7–9 (Hebrew numbering 146), Douay-Rheims (Challoner), public domain",
+        "replaced": "Catholic Charities USA (adapted from the Roman Missal, ICEL © 2010)"
+      }
     },
     {
       "id": "cpl-0651",
@@ -14882,7 +15258,7 @@
       "chapter": "SOCIETY AND THE WORLD PRAYERS",
       "section": "Prayer for the Environment",
       "category": "Prayer for the Environment",
-      "text": "Most High, all-powerful, all-good Lord, all praise is Yours, all glory, all honor and all blessings. To You alone, Most High, do they belong… Praised be You, my Lord, with all Your creatures, especially Sir Brother Sun… Praised be You, my Lord, through Sister Moon and the stars… Praised be You, my Lord, through Brothers Wind and Air… Praised be You, my Lord, through Sister Water… Praised be You, my Lord, through Brother Fire… Praised be You, my Lord, through our Sister Mother Earth, who sustains and governs us… Praised be You, my Lord, through those who give pardon for Your love… Praised be You, my Lord, through our Sister Bodily Death… Praise and bless my Lord, and give Him thanks, and serve Him with great humility.",
+      "text": "Most High, all-powerful, good Lord, Yours are the praises, the glory and the honour and every blessing. To You alone, Most High, do they belong… Praised be You, my Lord, with all Your creatures, especially my lord Brother Sun… Praised be You, my Lord, for Sister Moon and the stars… Praised be You, my Lord, for Brother Wind and for the air… Praised be You, my Lord, for Sister Water… Praised be You, my Lord, for Brother Fire… Praised be You, my Lord, for our sister Mother Earth, who sustains and governs us… Praised be You, my Lord, for those who forgive for love of You… Praised be You, my Lord, for our Sister Bodily Death… Praise and bless my Lord, and give Him thanks, and serve Him with great humility.",
       "rubric": null,
       "about": "Written by St. Francis of Assisi around 1224, the Canticle of the Creatures (or Canticle of Brother Sun) is the foundational Catholic hymn of praise for creation. It expresses the fraternal relationship of all creatures under the one Creator and has shaped the Church’s ecological spirituality from the Middle Ages to Laudato Si’.",
       "pdf_page_start": 441,
@@ -14894,19 +15270,27 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": true,
-      "text_sha256": "bab79aaaf289dfeeaab2f16a5d16e8ecca3dcd10609ac988c63909bddfd9ab08",
-      "also_placed_as": []
+      "text_sha256": "1a7f4f47c6a0626be7f54e224d781d85934a1f70ae35d45a7304e446ef7bea7c",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "The Canticle of the Creatures (St. Francis of Assisi)",
+        "printed_sha256": "bab79aaaf289dfeeaab2f16a5d16e8ecca3dcd10609ac988c63909bddfd9ab08",
+        "kind": "OURS",
+        "source": "Our translation from the Umbrian (St Francis of Assisi)",
+        "basis": "St Francis of Assisi, Cantico delle creature (c. 1224–1226), Umbrian original “Altissimu, onnipotente, bon Signore”",
+        "replaced": "Likely the Vatican (Laudato si’) or a Franciscan English translation"
+      }
     },
     {
       "id": "cpl-0677",
-      "title": "Prayer for Creation (Catholic Bishops’ Conference)",
+      "title": "Prayer for Creation (Psalm 104)",
       "book_number": "2",
       "chapter": "SOCIETY AND THE WORLD PRAYERS",
       "section": "Prayer for the Environment",
       "category": "Prayer for the Environment",
-      "text": "Father, Lord of all creation, we praise You with all Your creatures and the whole universe that comes forth from the work of Your hands. We acknowledge the privilege and responsibility that You give us as stewards of Your creation. In our ignorance we have done damage to our common home and our brothers and sisters are suffering. Through faithfully following Your Son, guide and direct us to prepare for a better future. Teach us to contemplate You in the beauty of the universe, for all things speak of You. Give us the grace to recognise, respect and protect all You have created, using wisely all that You have entrusted to us. Holy Spirit, who first hovered over the dawn of creation… help us to build Your kingdom of justice, love, peace and beauty where the poor of the earth are crying out. Amen.",
+      "text": "How great are thy works, O Lord! thou hast made all things in wisdom: the earth is filled with thy riches. Thou shalt send forth thy spirit, and they shall be created: and thou shalt renew the face of the earth. (Psalm 103(104):24, 30)",
       "rubric": null,
-      "about": "A contemporary prayer approved for use on the World\nDay of Prayer for the Care of Creation and during the\nSeason of Creation. It unites praise, repentance, and petition for the grace of responsible stewardship.",
+      "about": "Psalm 104 praises God for the wisdom and abundance of creation and for the Spirit who renews the face of the earth; the Church sings verse 30 at Pentecost. The book prints a contemporary prayer from a bishops’ conference here; its wording is not ours to use, so the app gives these public-domain verses instead.",
       "pdf_page_start": 442,
       "pdf_page_end": 442,
       "printed_page_start": 432,
@@ -14915,20 +15299,28 @@
       "about_printed_page": 432,
       "content_language": "en",
       "content_language_label": "English",
-      "excerpt_in_book": true,
-      "text_sha256": "3ffe8551b89dd9c1afee794ae877414e51146042a6d08618835d005448899390",
-      "also_placed_as": []
+      "excerpt_in_book": false,
+      "text_sha256": "53a712c0410546d8065f2c570992b3c1a24dbc24e5e96e0ce38cf6d8c3c1293b",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer for Creation (Catholic Bishops’ Conference)",
+        "printed_sha256": "3ffe8551b89dd9c1afee794ae877414e51146042a6d08618835d005448899390",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "Psalm 103:24, 30 (Hebrew numbering 104), Douay-Rheims (Challoner), public domain",
+        "replaced": "A bishops’ conference prayer for creation (copyright holder not confirmed)"
+      }
     },
     {
       "id": "cpl-0678",
-      "title": "Prayer of Pope Leo XIV for Our Relationship with Creation",
+      "title": "Canticle of Creation (Daniel 3)",
       "book_number": "3",
       "chapter": "SOCIETY AND THE WORLD PRAYERS",
       "section": "Prayer for the Environment",
       "category": "Prayer for the Environment",
-      "text": "Lord, You love everything You have created, and nothing exists outside the mystery of Your tenderness. Every creature, no matter how small, is the fruit of Your love and has a place in this world. Even the simplest or shortest life is surrounded by Your care. Like St. Francis of Assisi, today we too want to say: “Praised be You, my Lord!” Help us to discover Your presence in all creation, so that, in fully recognizing it, we may feel and know ourselves to be responsible for this common home where You invite us to care for, respect and protect life in all its forms and possibilities.",
+      "text": "All ye works of the Lord, bless the Lord: praise and exalt him above all for ever. O ye heavens, bless the Lord: praise and exalt him above all for ever. O let the earth bless the Lord: let it praise and exalt him above all for ever. O all ye things that spring up in the earth, bless the Lord: praise and exalt him above all for ever. (Daniel 3:57, 59, 74, 76)",
       "rubric": null,
-      "about": "The September 2025 prayer intention of Pope Leo XIV for the Season of Creation. It echoes the Canticle of St. Francis and the vision of Laudato Si’, asking for the grace to recognize God’s presence in every creature and to act as responsible guardians of our common home.",
+      "about": "Verses from the Canticle of the Three Young Men (Daniel 3), which the Church prays at Morning Prayer on Sundays and feasts. Every creature is called to bless its Creator. The book prints a 2025 prayer of Pope Leo XIV here; its text belongs to the Vatican publisher, so the app gives these public-domain verses instead.",
       "pdf_page_start": 442,
       "pdf_page_end": 443,
       "printed_page_start": 432,
@@ -14938,8 +15330,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "2f6c0790ab781c19ef464c287ff4044fc7981822b13406f34ffbe301cdd9ad9a",
-      "also_placed_as": []
+      "text_sha256": "8e4c37f896f96c96dd41c8f278c44f388a1d203b9240d3de81cb9b1aa85be584",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer of Pope Leo XIV for Our Relationship with Creation",
+        "printed_sha256": "2f6c0790ab781c19ef464c287ff4044fc7981822b13406f34ffbe301cdd9ad9a",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "Daniel 3:57, 59, 74, 76 (Canticle of the Three Young Men), Douay-Rheims (Challoner), public domain",
+        "replaced": "Pope Leo XIV, prayer intention for September 2025 (© Libreria Editrice Vaticana)"
+      }
     },
     {
       "id": "cpl-0679",
@@ -15146,7 +15546,7 @@
       "chapter": "Seasonal and Liturgical Prayers",
       "section": "Prayer for Advent",
       "category": "Prayer for Advent",
-      "text": "Grant Your faithful, we pray, almighty God, the resolve to run forth to meet Your Christ with righteous deeds at His coming, so that, gathered at His right hand, they may be worthy to possess the heavenly Kingdom. Through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, for ever and ever. Amen.",
+      "text": "Grant, we beseech You, almighty God, to Your faithful this resolve: that, hastening with righteous deeds to meet Your Christ at His coming, they may be gathered at His right hand and be counted worthy to possess the heavenly kingdom. Through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end. Amen.",
       "rubric": null,
       "about": "This Collect from the Roman Missal opens the liturgical year and sets the tone for Advent: watchful preparation and holy living in expectation of Christ’s coming. It joins the two comings of Christ—His first in humility and His final in glory—and asks that the faithful may be found ready, echoing the Gospel call to “stay awake” (Matthew 24:42).",
       "pdf_page_start": 450,
@@ -15158,8 +15558,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "814bafe323459f38ac23f430835f8d2f430a3d2368fa9cf2a0699e1985190746",
-      "also_placed_as": []
+      "text_sha256": "bf35b67aaf0b47f8cf6eacc3868b723ea7932fdd2e8210620471338fa97d05fd",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Collect for the First Sunday of Advent (Roman Missal)",
+        "printed_sha256": "814bafe323459f38ac23f430835f8d2f430a3d2368fa9cf2a0699e1985190746",
+        "kind": "OURS",
+        "source": "Our translation from the Latin (Roman Missal)",
+        "basis": "Roman Missal (2002), First Sunday of Advent, collect “Da, quaesumus, omnipotens Deus, hanc tuis fidelibus voluntatem”",
+        "replaced": "ICEL, The Roman Missal © 2010"
+      }
     },
     {
       "id": "cpl-0689",
@@ -15212,7 +15620,7 @@
       "chapter": "Seasonal and Liturgical Prayers",
       "section": "Prayer for Christmas",
       "category": "Prayer for Christmas",
-      "text": "O God, who have made this most sacred night radiant with the splendour of the true light, grant, we pray, that we who have known the mysteries of His light on earth may also delight in His gladness in heaven. Who lives and reigns with You in the unity of the Holy Spirit, God, for ever and ever. Amen.",
+      "text": "O God, who made this most holy night shine with the brightness of the true Light, grant, we beseech You, that we who have known the mysteries of His light on earth may also delight in His joys in heaven. Who lives and reigns with You in the unity of the Holy Spirit, God, world without end. Amen.",
       "rubric": null,
       "about": "This Collect from the Roman Missal for the Mass During the Night of Christmas focuses on the paradox of the Incarnation: the eternal Light entering the darkness of human history. It asks that the joy of Christmas on earth may lead to the greater joy of heaven, reflecting the teaching of the Fathers on the “admirabile commercium”—the wonderful exchange of the divine and human natures.",
       "pdf_page_start": 452,
@@ -15224,8 +15632,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "6a4af26a4f6c3c54705a28807e7d10cdd6928a95238e523e9e3bffd342a2f8ea",
-      "also_placed_as": []
+      "text_sha256": "486ecfcc264b08aedf3b341ea2256f07aab5239c6f4f8bbef64a50e18490f8b8",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Collect for the Nativity of the Lord (Mass at Night)",
+        "printed_sha256": "6a4af26a4f6c3c54705a28807e7d10cdd6928a95238e523e9e3bffd342a2f8ea",
+        "kind": "OURS",
+        "source": "Our translation from the Latin (Roman Missal)",
+        "basis": "Roman Missal (2002), Nativity of the Lord, Mass during the Night, collect “Deus, qui hanc sacratissimam noctem”",
+        "replaced": "ICEL, The Roman Missal © 2010"
+      }
     },
     {
       "id": "cpl-0692",
@@ -15234,7 +15650,7 @@
       "chapter": "Seasonal and Liturgical Prayers",
       "section": "Prayer for Christmas",
       "category": "Prayer for Christmas",
-      "text": "Christian, remember your dignity, and now that you share in God’s own nature, do not return by sin to your former base condition. Bear in mind who is your head and of whose body you are a member. Do not forget that you have been rescued from the power of darkness and brought into the light of God’s kingdom. Amen.",
+      "text": "Recognise, O Christian, your dignity, and, having been made a sharer in the divine nature, do not return by unworthy conduct to your former baseness. Remember of what Head and of what Body you are a member. Recall that you have been rescued from the power of darkness and brought over into the light and kingdom of God. Amen.",
       "rubric": null,
       "about": "Taken from Sermon 1 on the Nativity by Pope St. Leo the\nGreat (c. 400–461), this text was proclaimed for centuries in the Divine Office of Christmas. It reminds the baptized that the birth of Christ confers a new dignity and calls them to live accordingly.",
       "pdf_page_start": 452,
@@ -15246,8 +15662,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "447a93aeac11f0d3ece9d6ed0a104aa15a9487bfd23c0c5a857a2ae73d8f6eb4",
-      "also_placed_as": []
+      "text_sha256": "7ee3db22f28c6bc90863d6145c8e6782657d31cfdf8948ab8096c140e312ed3d",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer of St. Leo the Great on the Nativity",
+        "printed_sha256": "447a93aeac11f0d3ece9d6ed0a104aa15a9487bfd23c0c5a857a2ae73d8f6eb4",
+        "kind": "OURS",
+        "source": "Our translation from the Latin (St Leo the Great)",
+        "basis": "St Leo the Great, Sermon 21 (1 on the Nativity), 3: “Agnosce, o christiane, dignitatem tuam”",
+        "replaced": "ICEL, The Liturgy of the Hours © 1973–75 (Office of Readings, Christmas)"
+      }
     },
     {
       "id": "cpl-0693",
@@ -15256,7 +15680,7 @@
       "chapter": "Seasonal and Liturgical Prayers",
       "section": "Prayer for Christmas",
       "category": "Prayer for Christmas",
-      "text": "Glory to God in the highest, and on earth peace to people of good will. Amen.",
+      "text": "Glory to God in the highest; and on earth peace to men of good will. Amen.",
       "rubric": null,
       "about": "The song of the angels in Luke 2:14, prayed and sung by the Church at every Christmas Mass. It is the simplest and most direct expression of the joy and peace that the Incarnation brings to the world.",
       "pdf_page_start": 453,
@@ -15268,8 +15692,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "3f269cfacc57e323dc99d22adc5d75b86296b59954337eab6b395708055a1012",
-      "also_placed_as": []
+      "text_sha256": "2a79eaeb66a0fb7bf28255f8048190631ee5853e6d2a058db55485bace99c560",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Short Christmas Prayer",
+        "printed_sha256": "3f269cfacc57e323dc99d22adc5d75b86296b59954337eab6b395708055a1012",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "Luke 2:14, Douay-Rheims (Challoner), public domain",
+        "replaced": "ICEL, The Roman Missal © 2010 (Gloria, first line)"
+      }
     },
     {
       "id": "cpl-0694",
@@ -15344,7 +15776,7 @@
       "chapter": "Seasonal and Liturgical Prayers",
       "section": "Prayer for Lent",
       "category": "Prayer for Lent",
-      "text": "Grant, O Lord, that we may begin with holy fasting this campaign of Christian service, so that, as we take up battle against spiritual evils, we may be armed with weapons of self-restraint. Through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, for ever and ever. Amen.",
+      "text": "Grant us, O Lord, to begin with holy fasting the service of our Christian warfare, so that, as we go out to fight against the spirits of wickedness, we may be armed with the help of self-restraint. Through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end. Amen.",
       "rubric": null,
       "about": "This Collect opens the Lenten season in the Roman\nMissal. It presents Lent as a spiritual campaign and fasting as a weapon of self-restraint, echoing the ancient understanding of the season as a time of combat against sin and growth in virtue.",
       "pdf_page_start": 454,
@@ -15356,8 +15788,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "dae9ef908707cd35348b1c65365f0d5fed79a1b7b16524ff2eb1d487a0734433",
-      "also_placed_as": []
+      "text_sha256": "6678c3f6b34540065f3e826464759a3b5c41ebd0e7fac56ef304b4265f2144cf",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Collect for Ash Wednesday (Roman Missal)",
+        "printed_sha256": "dae9ef908707cd35348b1c65365f0d5fed79a1b7b16524ff2eb1d487a0734433",
+        "kind": "OURS",
+        "source": "Our translation from the Latin (Roman Missal)",
+        "basis": "Roman Missal (2002), Ash Wednesday, collect “Concede nobis, Domine, praesidia militiae christianae sanctis inchoare ieiuniis”",
+        "replaced": "ICEL, The Roman Missal © 2010"
+      }
     },
     {
       "id": "cpl-0698",
@@ -15476,7 +15916,7 @@
       "chapter": "Seasonal and Liturgical Prayers",
       "section": "Prayer for Palm Sunday",
       "category": "Prayer for Palm Sunday",
-      "text": "Almighty and ever-living God, who as an example of humility for the human race to follow caused our Saviour to take flesh and submit to the Cross, graciously grant that we may heed His lesson of patient suffering and so merit a share in His Resurrection. Who lives and reigns with You in the unity of the Holy Spirit, God, for ever and ever. Amen.",
+      "text": "Almighty and eternal God, who, to give the human race an example of humility to follow, caused our Saviour to take flesh and to undergo the Cross, mercifully grant that we may learn the lesson of His patience and be found worthy to share in His Resurrection. Through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end. Amen.",
       "rubric": null,
       "about": "This Collect from the Roman Missal for Palm Sunday of the Passion of the Lord holds together the two poles of the day: the joyful entry and the approaching Cross. It asks that the humility of Christ become the pattern of Christian life and the path to resurrection.",
       "pdf_page_start": 457,
@@ -15488,8 +15928,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "ef077a560bb5f150948b2234f176c18b3318663044de4fc5daafa75a90e81bad",
-      "also_placed_as": []
+      "text_sha256": "d425d62e3f6c19496ac23e62fb3b34117e6c97bfddee6f48d0909e5512682897",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Collect for Palm Sunday (Roman Missal)",
+        "printed_sha256": "ef077a560bb5f150948b2234f176c18b3318663044de4fc5daafa75a90e81bad",
+        "kind": "OURS",
+        "source": "Our translation from the Latin (Roman Missal)",
+        "basis": "Roman Missal (2002), Palm Sunday of the Passion of the Lord, collect “Omnipotens sempiterne Deus, qui humano generi, ad imitandum humilitatis exemplum”",
+        "replaced": "ICEL, The Roman Missal © 2010"
+      }
     },
     {
       "id": "cpl-0704",
@@ -15542,7 +15990,7 @@
       "chapter": "Seasonal and Liturgical Prayers",
       "section": "Prayer for Holy Thursday",
       "category": "Prayer for Holy Thursday",
-      "text": "O God, who have called us to participate in this most sacred Supper, in which Your Only Begotten Son, when about to hand Himself over to death, entrusted to the Church a sacrifice new for all eternity, the banquet of His love, grant, we pray, that we may draw from so great a mystery the fullness of charity and of life. Through Christ our Lord. Amen.",
+      "text": "O God, as we keep the most sacred Supper in which Your only-begotten Son, when He was about to give Himself up to death, entrusted to the Church a sacrifice new for all ages and the banquet of His love, grant us, we beseech You, to draw from so great a mystery the fullness of charity and of life. Through Christ our Lord. Amen.",
       "rubric": null,
       "about": "This Collect from the Roman Missal for the Evening Mass of the Lord’s Supper focuses on the institution of the Eucharist and the priesthood. It asks that participation in the sacred banquet may produce the fullness of charity and of divine life in the communicant.",
       "pdf_page_start": 458,
@@ -15554,8 +16002,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "07630616967cee6b33bc9fa368c8f43f8d70140a49817ab3965d9139aa15f27f",
-      "also_placed_as": []
+      "text_sha256": "bc0bd88228a1bf21a71df2cca4e59883f2497f313bdbbe52ad17672e95f52e91",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Collect for Holy Thursday (Evening Mass of the Lord’s Supper)",
+        "printed_sha256": "07630616967cee6b33bc9fa368c8f43f8d70140a49817ab3965d9139aa15f27f",
+        "kind": "OURS",
+        "source": "Our translation from the Latin (Roman Missal)",
+        "basis": "Roman Missal (2002), Evening Mass of the Lord’s Supper, collect “Sacratissimam, Deus, frequentantibus Cenam”",
+        "replaced": "ICEL, The Roman Missal © 2010"
+      }
     },
     {
       "id": "cpl-0707",
@@ -15603,14 +16059,14 @@
     },
     {
       "id": "cpl-0709",
-      "title": "1. Prayer for Good Friday",
+      "title": "Prayer before Communion, for Good Friday",
       "book_number": null,
       "chapter": "Seasonal and Liturgical Prayers",
       "section": "1. Prayer for Good Friday",
       "category": "1. Prayer for Good Friday",
-      "text": "Lord Jesus Christ, Son of the living God, who by the will of the Father and the work of the Holy Spirit, through Your death gave life to the world, free me by this Your most holy Body and Blood from all my sins and from every evil; keep me always faithful to Your commandments, and never let me be parted from You. Amen.",
+      "text": "Lord Jesus Christ, Son of the living God, who by the will of the Father, with the cooperation of the Holy Spirit, gave life to the world by Your death: deliver me by this Your most holy Body and Blood from all my sins and from every evil; make me always cling to Your commandments, and never let me be separated from You. Amen.",
       "rubric": null,
-      "about": "This prayer, drawn from the traditional preparation for\nCommunion and especially suited to Good Friday, places the entire redemptive work of the Cross before the eyes of the soul. It asks for liberation from sin and for perseverance in fidelity to Christ.",
+      "about": "This prayer comes from the Order of Mass, where it is said quietly before Communion; it is especially suited to Good Friday, when the Church receives Communion without celebrating Mass. It places the whole redemptive work of the Cross before the soul and asks for liberation from sin and for faithfulness to Christ. The book titles it “Prayer for Good Friday”; the app names its true source.",
       "pdf_page_start": 460,
       "pdf_page_end": 460,
       "printed_page_start": 450,
@@ -15620,8 +16076,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "ec8c25d8ac879fe8198c57913de90104dbfec1a7e23f6f5787d51818d9e6b7ef",
-      "also_placed_as": []
+      "text_sha256": "7d3fdd95ce241587f2e3702a8ce07ea6680cd968191f4320cf6f89cd7d118611",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "1. Prayer for Good Friday",
+        "printed_sha256": "ec8c25d8ac879fe8198c57913de90104dbfec1a7e23f6f5787d51818d9e6b7ef",
+        "kind": "OURS",
+        "source": "Our translation from the Latin (Order of Mass)",
+        "basis": "Roman Missal (2002), Order of Mass, prayer before Communion “Domine Iesu Christe, Fili Dei vivi, qui ex voluntate Patris”",
+        "replaced": "ICEL, The Roman Missal © 2010 (Order of Mass)"
+      }
     },
     {
       "id": "cpl-0710",
@@ -15669,12 +16133,12 @@
     },
     {
       "id": "cpl-0712",
-      "title": "1. Prayer for Holy Saturday",
+      "title": "Prayer for Holy Saturday",
       "book_number": null,
       "chapter": "Seasonal and Liturgical Prayers",
       "section": "1. Prayer for Holy Saturday",
       "category": "1. Prayer for Holy Saturday",
-      "text": "All-powerful and ever-living God, whose Only Begotten\nSon descended to the realm of the dead and rose from there to glory, grant that Your faithful people, who were buried with Him in baptism, may by His Resurrection obtain eternal life. Through Christ our Lord. Amen.",
+      "text": "Almighty and eternal God, whose only-begotten Son went down to the lower parts of the earth and rose from there in glory, mercifully grant that Your faithful, buried with Him through baptism, may by His Resurrection go forward to eternal life. Who lives and reigns with You in the unity of the Holy Spirit, God, world without end. Amen.",
       "rubric": null,
       "about": "This Collect, used in the liturgy of Holy Saturday, contemplates the descent of Christ among the dead (the “Harrowing of Hell”) and links it to the baptismal sharing in His death and Resurrection. It is a prayer of quiet hope in the silence of the tomb.",
       "pdf_page_start": 461,
@@ -15686,8 +16150,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "71c41359a19c1bbeb52f2a0d05cf94e88a50b8aabc70934cd9f6cc2662e98eea",
-      "also_placed_as": []
+      "text_sha256": "e18223a6fc64acbd9f44c77b0ed8dec2eaffea3891b6b62dbdd93225d079c275",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "1. Prayer for Holy Saturday",
+        "printed_sha256": "71c41359a19c1bbeb52f2a0d05cf94e88a50b8aabc70934cd9f6cc2662e98eea",
+        "kind": "OURS",
+        "source": "Our translation from the Latin (Liturgy of the Hours)",
+        "basis": "Liturgia Horarum, Holy Saturday, collect “Omnipotens sempiterne Deus, cuius Unigenitus ad inferiora terrae descendit”",
+        "replaced": "ICEL, The Liturgy of the Hours © 1973–75 (likely)"
+      }
     },
     {
       "id": "cpl-0713",
@@ -15740,7 +16212,7 @@
       "chapter": "Seasonal and Liturgical Prayers",
       "section": "Prayer for Easter",
       "category": "Prayer for Easter",
-      "text": "O God, who on this day, through Your Only Begotten Son, have conquered death and unlocked for us the path to eternity, grant, we pray, that we who keep the solemnity of the Lord’s Resurrection may, through the renewal brought by Your Spirit, rise up in the light of life. Through Christ our Lord. Amen.",
+      "text": "O God, who on this day, through Your only-begotten Son, conquered death and opened to us the way into eternity, grant us, we beseech You, that we who celebrate the solemnity of the Lord’s Resurrection may, renewed by Your Spirit, rise up in the light of life. Through Christ our Lord. Amen.",
       "rubric": null,
       "about": "This Collect from the Roman Missal for Easter Sunday proclaims the victory of Christ over death and asks that the same Spirit who raised Jesus may renew the faithful so that they share already in the light of the Resurrection.",
       "pdf_page_start": 462,
@@ -15752,8 +16224,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "a2b7b2d15e5f318410a9c7f664d907f46deae071a0bf9a0fd193c491f3397158",
-      "also_placed_as": []
+      "text_sha256": "d3f6e80f1cab388308f2e2fff22c89e9067a9a42bdc0e308f93e216364d6172e",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Collect for Easter Sunday (Roman Missal)",
+        "printed_sha256": "a2b7b2d15e5f318410a9c7f664d907f46deae071a0bf9a0fd193c491f3397158",
+        "kind": "OURS",
+        "source": "Our translation from the Latin (Roman Missal)",
+        "basis": "Roman Missal (2002), Easter Sunday, Mass during the Day, collect “Deus, qui hodierna die, per Unigenitum tuum, aeternitatis nobis aditum”",
+        "replaced": "ICEL, The Roman Missal © 2010"
+      }
     },
     {
       "id": "cpl-0716",
@@ -15806,7 +16286,7 @@
       "chapter": "Seasonal and Liturgical Prayers",
       "section": "Prayer for Pentecost",
       "category": "Prayer for Pentecost",
-      "text": "O God, who by the mystery of today’s great feast sanctify\nYour whole Church in every people and nation, pour out, we pray, the gifts of the Holy Spirit across the face of the earth and, with the divine grace that was at work when the Gospel was first proclaimed, fill now once more the hearts of believers. Through Christ our Lord. Amen.",
+      "text": "O God, who by the mystery of today’s feast sanctify Your whole Church in every people and nation, pour out the gifts of the Holy Spirit over all the breadth of the world, and what Your divine goodness accomplished when the preaching of the Gospel first began, pour forth now also through the hearts of believers. Through Christ our Lord. Amen.",
       "rubric": null,
       "about": "This Collect from the Roman Missal for Pentecost asks that the same outpouring of the Spirit that began the Church’s mission may be renewed in every age and every place. It links the original event of Pentecost with the ongoing life of the Church.",
       "pdf_page_start": 463,
@@ -15818,8 +16298,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "a9e99732edefccd05ea1cc30269f8d5546b08bc924f987b19418511b251fbd2f",
-      "also_placed_as": []
+      "text_sha256": "4b011e414fbdf23edcb09d31d72aa6123224b51dd2344cc75011636c4b0aa8d3",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Collect for Pentecost Sunday (Roman Missal)",
+        "printed_sha256": "a9e99732edefccd05ea1cc30269f8d5546b08bc924f987b19418511b251fbd2f",
+        "kind": "OURS",
+        "source": "Our translation from the Latin (Roman Missal)",
+        "basis": "Roman Missal (2002), Pentecost Sunday, Mass during the Day, collect “Deus, qui sacramento festivitatis hodiernae”",
+        "replaced": "ICEL, The Roman Missal © 2010"
+      }
     },
     {
       "id": "cpl-0719",
@@ -15872,9 +16360,9 @@
       "chapter": "Seasonal and Liturgical Prayers",
       "section": "Prayer for Ordinary Time",
       "category": "Prayer for Ordinary Time",
-      "text": "O God, who teach us that You abide in hearts that are just and true, grant that we may be so fashioned by Your grace as to become a dwelling place worthy of Your majesty. Through Christ our Lord. Amen.",
+      "text": "O God, who declare that You dwell in upright and sincere hearts, grant that by Your grace we may become such that You will deign to make Your dwelling in us. Through Christ our Lord. Amen.",
       "rubric": null,
-      "about": "A representative Collect from the Sundays of Ordinary\nTime in the Roman Missal. It asks that the ordinary days of Christian life may be transformed by grace into a continual dwelling of God with His people.",
+      "about": "The Collect of the Sixth Sunday in Ordinary Time in the Roman Missal, given here as a sample of the Sunday prayers of Ordinary Time. It asks that by grace the faithful may become a dwelling worthy of God, who makes His home in upright and sincere hearts.",
       "pdf_page_start": 465,
       "pdf_page_end": 465,
       "printed_page_start": 455,
@@ -15884,8 +16372,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "30608c923e9fba8d1f49b0d9915e05faedd7ccf9fa4f4069bc1cbd246a51da4e",
-      "also_placed_as": []
+      "text_sha256": "477f1a6d961664fd01bda594c2f104dc8ea9f8c612ce11039be0898583bcd12a",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Collect for Ordinary Time (sample from the Roman Missal)",
+        "printed_sha256": "30608c923e9fba8d1f49b0d9915e05faedd7ccf9fa4f4069bc1cbd246a51da4e",
+        "kind": "OURS",
+        "source": "Our translation from the Latin (Roman Missal)",
+        "basis": "Roman Missal (2002), Sixth Sunday in Ordinary Time, collect “Deus, qui te in rectis et sinceris manere pectoribus asseris”",
+        "replaced": "ICEL, The Roman Missal © 2010 (adapted)"
+      }
     },
     {
       "id": "cpl-0722",
@@ -15938,7 +16434,7 @@
       "chapter": "Seasonal and Liturgical Prayers",
       "section": "Prayer for All Saints’ Day",
       "category": "Prayer for All Saints’ Day",
-      "text": "Almighty ever-living God, who have given us the gift of celebrating in one feast the merits of all the Saints, bestow upon us, we pray, through the prayers of so many intercessors, an abundance of the reconciliation with You for which we earnestly long. Through Christ our Lord. Amen.",
+      "text": "Almighty and eternal God, who have granted us to honour in one solemn feast the merits of all Your Saints, grant us, we beseech You, through so many intercessors, the abundance of Your mercy for which we long. Through Christ our Lord. Amen.",
       "rubric": null,
       "about": "This Collect from the Roman Missal for the Solemnity of\nAll Saints emphasizes the communion of saints and the power of their intercession. It asks that the merits and prayers of the entire heavenly court may obtain for the living the grace of reconciliation with God.",
       "pdf_page_start": 466,
@@ -15950,8 +16446,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "a8803a235ddfa0c813e8c05683b8985509d59c8888b67ec46fccc68850df8262",
-      "also_placed_as": []
+      "text_sha256": "c5f235faa2c39d44df7d60028b5d8f1f3769b24541c98243816e10ea8920d790",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Collect for All Saints (Roman Missal)",
+        "printed_sha256": "a8803a235ddfa0c813e8c05683b8985509d59c8888b67ec46fccc68850df8262",
+        "kind": "OURS",
+        "source": "Our translation from the Latin (Roman Missal)",
+        "basis": "Roman Missal (2002), All Saints, collect “Omnipotens sempiterne Deus, qui nos omnium Sanctorum tuorum merita sub una tribuisti celebritate venerari”",
+        "replaced": "ICEL, The Roman Missal © 2010"
+      }
     },
     {
       "id": "cpl-0725",
@@ -16026,7 +16530,7 @@
       "chapter": "Seasonal and Liturgical Prayers",
       "section": "Prayer for All Souls’ Day",
       "category": "Prayer for All Souls’ Day",
-      "text": "Listen kindly to our prayers, O Lord, and, as our faith in\nYour Son, raised from the dead, is deepened, so may our hope of resurrection for Your departed servants also find new strength. Through Christ our Lord. Amen.",
+      "text": "Graciously hear our prayers, O Lord, we beseech You, that as our faith in Your Son, raised from the dead, grows stronger, so our hope may wait more firmly for the resurrection of Your servants. Through Christ our Lord. Amen.",
       "rubric": null,
       "about": "This Collect from the Roman Missal for All Souls’ Day links the Resurrection of Christ with the hope of resurrection for the dead. It asks that faith in the Risen Lord may strengthen Christian hope for those who have gone before us.",
       "pdf_page_start": 467,
@@ -16038,8 +16542,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "d8c053c38a9b96c857121e3bdf623e98a48917a22b021d5337314d88becfd5d2",
-      "also_placed_as": []
+      "text_sha256": "c62df8ecfa2397fe3fde4759b6c8db4b0b4b4070f5fcb9aa883086c9bc23a45c",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Collect for All Souls (Roman Missal)",
+        "printed_sha256": "d8c053c38a9b96c857121e3bdf623e98a48917a22b021d5337314d88becfd5d2",
+        "kind": "OURS",
+        "source": "Our translation from the Latin (Roman Missal)",
+        "basis": "Roman Missal (2002), Commemoration of All the Faithful Departed, first Mass, collect “Preces nostras, quaesumus, Domine, benignus exaudi”",
+        "replaced": "ICEL, The Roman Missal © 2010"
+      }
     },
     {
       "id": "cpl-0729",

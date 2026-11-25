@@ -62,7 +62,7 @@ class BookCorpus {
         Section(
           numeral: '${i + 1}',
           name: chapter,
-          subtitle: 'From the book. Not a translation.',
+          subtitle: 'From the book.',
           needs: <Need>[
             for (final String name in needOrder)
               Need(
@@ -96,9 +96,14 @@ class BookCorpus {
       if (rubric != null && rubric.isNotEmpty) rubric,
       if (about.isNotEmpty) about,
     ].join('\n\n');
+    final Map<String, dynamic>? replacement = row['replacement'] as Map<String, dynamic>?;
+    final String? kind = replacement?['kind'] as String?;
+    final String? replacedSource =
+        (kind == 'OURS' || kind == 'PD') ? replacement!['source'] as String? : null;
     return Prayer(
       title: title,
-      attribution: 'Catholic Prayers: A Prayer for Every Need',
+      attribution: replacedSource ?? 'Catholic Prayers: A Prayer for Every Need',
+      replacedSource: replacedSource,
       paragraphs: paragraphs.isEmpty ? <String>[text] : paragraphs,
       aboutText: aboutText,
       category: category,

@@ -169,6 +169,10 @@ const Map<String, Map<String, String>> v12Strings = <String, Map<String, String>
     'learnTitle': 'Prepare and learn',
     'learnCard': 'An examination of conscience, and short guides to the Rosary, holy days and candles',
     'learnNotFromBook': 'Written for Prayer Life, not from the book. References are to the Catechism of the Catholic Church.',
+    'replacedLine': 'Not as printed in the book. See Settings › Acknowledgements.',
+    'ackTitle': 'Acknowledgements',
+    'ackIntro': 'Most prayers are shown as printed in Catholic Prayers: A Prayer for Every Need. Where the printed wording belongs to another publisher, the app shows instead a traditional public-domain text or our own translation from the original, and the line under the prayer’s title names it.',
+    'ackCreditsHead': 'Credits (in English, as the rights holders give them):',
   },
   'es': <String, String>{
     'churchToday': 'Hoy en la Iglesia',
@@ -337,6 +341,10 @@ const Map<String, Map<String, String>> v12Strings = <String, Map<String, String>
     'learnTitle': 'Prepararse y aprender',
     'learnCard': 'Un examen de conciencia y guías breves sobre el Rosario, las fiestas de precepto y las velas',
     'learnNotFromBook': 'Escrito para Prayer Life, no procede del libro. Las referencias remiten al Catecismo de la Iglesia Católica.',
+    'replacedLine': 'No figura así en el libro impreso. Ver Ajustes › Agradecimientos.',
+    'ackTitle': 'Agradecimientos',
+    'ackIntro': 'La mayoría de las oraciones se muestran como están impresas en Catholic Prayers: A Prayer for Every Need. Cuando el texto impreso pertenece a otra editorial, la app muestra en su lugar un texto tradicional de dominio público o nuestra propia traducción del original, y la línea bajo el título lo indica.',
+    'ackCreditsHead': 'Créditos (en inglés, como los dan los titulares):',
   },
   'fr': <String, String>{
     'churchToday': 'Aujourd’hui dans l’Église',
@@ -505,6 +513,10 @@ const Map<String, Map<String, String>> v12Strings = <String, Map<String, String>
     'learnTitle': 'Se préparer et apprendre',
     'learnCard': 'Un examen de conscience et de courts guides sur le chapelet, les fêtes d’obligation et les cierges',
     'learnNotFromBook': 'Écrit pour Prayer Life, ne vient pas du livre. Les références renvoient au Catéchisme de l’Église catholique.',
+    'replacedLine': 'Diffère du livre imprimé. Voir Réglages › Remerciements.',
+    'ackTitle': 'Remerciements',
+    'ackIntro': 'La plupart des prières sont présentées telles qu’imprimées dans Catholic Prayers: A Prayer for Every Need. Lorsque le texte imprimé appartient à un autre éditeur, l’app présente à la place un texte traditionnel du domaine public ou notre propre traduction de l’original, et la ligne sous le titre l’indique.',
+    'ackCreditsHead': 'Crédits (en anglais, tels que donnés par les titulaires) :',
   },
   'pt': <String, String>{
     'churchToday': 'Hoje na Igreja',
@@ -673,6 +685,10 @@ const Map<String, Map<String, String>> v12Strings = <String, Map<String, String>
     'learnTitle': 'Preparar e aprender',
     'learnCard': 'Um exame de consciência e guias breves sobre o terço, os dias santos e as velas',
     'learnNotFromBook': 'Escrito para o Prayer Life, não vem do livro. As referências remetem para o Catecismo da Igreja Católica.',
+    'replacedLine': 'Não está assim no livro impresso. Ver Definições › Agradecimentos.',
+    'ackTitle': 'Agradecimentos',
+    'ackIntro': 'A maioria das orações aparece tal como impressa em Catholic Prayers: A Prayer for Every Need. Quando o texto impresso pertence a outra editora, a app mostra em vez dele um texto tradicional de domínio público ou a nossa própria tradução do original, e a linha sob o título indica-o.',
+    'ackCreditsHead': 'Créditos (em inglês, como os indicam os titulares):',
   },
   'it': <String, String>{
     'churchToday': 'Oggi nella Chiesa',
@@ -841,5 +857,9 @@ const Map<String, Map<String, String>> v12Strings = <String, Map<String, String>
     'learnTitle': 'Prepararsi e imparare',
     'learnCard': 'Un esame di coscienza e brevi guide sul Rosario, le feste di precetto e le candele',
     'learnNotFromBook': 'Scritto per Prayer Life, non è del libro. I riferimenti rimandano al Catechismo della Chiesa Cattolica.',
+    'replacedLine': 'Diverso dal libro stampato. Vedi Impostazioni › Ringraziamenti.',
+    'ackTitle': 'Ringraziamenti',
+    'ackIntro': 'La maggior parte delle preghiere è mostrata come stampata in Catholic Prayers: A Prayer for Every Need. Quando il testo stampato appartiene a un altro editore, l’app mostra invece un testo tradizionale di pubblico dominio o una nostra traduzione dall’originale, e la riga sotto il titolo lo indica.',
+    'ackCreditsHead': 'Crediti (in inglese, come indicati dai titolari):',
   },
 };

@@ -1,3 +1,4 @@
+import 's12.dart';
 import 'ui_copy.dart';
 
 class AppStrings {
@@ -401,9 +402,41 @@ class AppStrings {
   static List<String> get sourcesBody => UiCopy.trList('sourcesBody', const <String>[
     'Each prayer names its author or tradition beneath its title. Texts are '
         'traditional prayers of the Catholic Church and writings of the '
-        'saints, many from the Liturgy of the Hours.',
+        'saints. Where the printed wording belongs to another publisher, the '
+        'app shows a public-domain text or our own translation from the '
+        'original instead; see Acknowledgements.',
     'Typeface: EB Garamond, used under the SIL Open Font License.',
     ]);
+
+  /// Settings › Acknowledgements. The intro is translated; the credit lines
+  /// stay in English as the rights holders word them.
+  static List<String> get acknowledgements => <String>[
+        S12.t('ackIntro'),
+        S12.t('ackCreditsHead'),
+        ...ackCredits,
+      ];
+
+  static const List<String> ackCredits = <String>[
+    'English translation of the Benedictus, Magnificat and Nunc dimittis '
+        '© 1988 English Language Liturgical Consultation (ELLC). Used freely '
+        'with acknowledgement.',
+    'Scripture quotations marked Douay-Rheims: the Douay-Rheims Bible, '
+        'Challoner revision, public domain.',
+    'Prayers marked “our translation”: translated for this app from the '
+        'Latin, Polish, Spanish and Umbrian originals. © Modern Life Press.',
+    'Prayers marked “traditional” or “public domain”: traditional English '
+        'texts of the Catholic Church, such as the pre-1970 Nicene Creed and '
+        'the traditional Act of Contrition.',
+    'Splendor Paternae Gloriae, translated by Robert Bridges (1899); Veni '
+        'Sancte Spiritus, translated by Edward Caswall (1849); Adoro Te '
+        'Devote, translated by Gerard Manley Hopkins; “All creatures of our '
+        'God and King”, William H. Draper (1919). Public domain.',
+    'Litanies, Stations of the Cross and novenas: public-domain texts from '
+        'the older prayer books named on each devotion.',
+    'Church calendar: prepared with the open-source romcal project, MIT '
+        'licence.',
+    'Typeface: EB Garamond, used under the SIL Open Font License.',
+  ];
 
   static const String contactTitle = 'Contact';
   static const String contactEmail = 'hello@modernlife.studio';

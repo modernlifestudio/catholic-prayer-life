@@ -1,0 +1,808 @@
+# Catholic Prayer Life: replacement texts for the book and app
+
+Written Wed 25 Nov 2026, Europe/London (GMT), on branch release/1.2. Tom’s decision (11:00 GMT): replace the ICEL texts, the other publishers’ texts, the Book of Blessings and funeral-rite texts and modern copyrighted Bible translations with a faithful fresh translation from the official original or a traditional public-domain version.
+
+**How to use this file:** each entry gives the prayer id, the printed page in the current book (PDF page in brackets), the printed title, what the printed text was, and the replacement text to print. The app (release/1.2, not yet built or released) already uses these texts. Source of truth: `tool/replacements/replacements_a.py` and `replacements_b.py`.
+
+**Caveats (please read):**
+- Fresh translations were made by us from the Latin (or Polish, Spanish, Umbrian) original as I know it; I did not check each Latin text against a printed edition today. A Latin-literate reviewer should compare them with the Missale Romanum (2002/1962), Liturgia Horarum and Rituale Romanum before the book goes to print.
+- Short liturgical formulas translate almost the same way whoever translates them; resemblance to the ICEL wording in a few phrases is unavoidable and is not copying.
+- Where the printed prayer was written in English by a publisher and has no Latin original (several Book of Blessings prayers, Catholic Charities, Pope Francis, Pope Leo XIV, the bishops’ conference prayer, the Faustina Diary 950 prayer), I could not translate an original, so the replacement is a different traditional prayer or Scripture passage for the same need. Each note says so, and the titles were changed where the old title no longer fits.
+- Traditional public-domain wording (Douay-Rheims, the pre-1970 Creed, the traditional Act of Contrition, old missal prayers) is quoted from memory of the standard texts and should be proofread against a printed copy.
+- Not legal advice.
+
+**Not replaced (outside Tom’s categories; still need a decision):** cpl-0123 (Gregory the Great attribution uncertain), cpl-0335 (modernised Book of Common Prayer General Thanksgiving; Crown rights in the UK), cpl-0393 (Thérèse of Lisieux quotation, source unconfirmed), cpl-0515 (St Ambrose prayer, translation source uncertain), cpl-0580 (St Christopher verse, author unknown), cpl-0585 (attribution to St Francis de Sales unconfirmed). The ELLC canticles (cpl-0566, 0569, 0575) are free to use with an acknowledgement and are kept; the book needs the ELLC credit line (see the end).
+
+
+## ICEL texts (Roman Missal, Liturgy of the Hours, Rite of Penance, Pastoral Care of the Sick, Order of Christian Funerals, Book of Blessings) (39)
+
+### cpl-0015 · printed p. 16 (PDF p. 26) · Essential prayers › 1. The Nicene Creed
+
+- **Printed title:** 1. The Nicene Creed
+- **Printed text was:** ICEL, The Roman Missal © 2010 (Creed)
+- **Replacement:** Traditional public-domain wording. Traditional English Nicene Creed of the pre-1970 Roman Missal (Credo in unum Deum), public domain.
+- **Credit line in the app:** Traditional English translation (public domain)
+
+```text
+I believe in one God, the Father Almighty, Maker of heaven and earth, and of all things visible and invisible. And in one Lord Jesus Christ, the only-begotten Son of God, born of the Father before all ages; God of God, Light of Light, true God of true God; begotten, not made; of one substance with the Father; by whom all things were made. Who for us men and for our salvation came down from heaven, and became incarnate by the Holy Ghost of the Virgin Mary, and was made man. He was crucified also for us, suffered under Pontius Pilate, and was buried. And on the third day He rose again according to the Scriptures; and ascended into heaven, and sitteth at the right hand of the Father; and He shall come again with glory to judge the living and the dead; of whose kingdom there shall be no end. And I believe in the Holy Ghost, the Lord and Giver of life, who proceedeth from the Father and the Son; who together with the Father and the Son is adored and glorified; who spoke by the Prophets. And one holy, catholic and apostolic Church. I confess one baptism for the remission of sins. And I look for the resurrection of the dead, and the life of the world to come. Amen.
+```
+
+**New note (“About this prayer”):** Formulated at the Council of Nicaea (325 AD) and completed at the Council of Constantinople (381 AD) to defend the divinity of Christ against the Arian heresy, this is the Creed proclaimed at Sunday Mass throughout the world. The words “of one substance with the Father” (Greek homoousios) were the decisive term the Council chose to affirm that the Son is truly God, not a created being. The app gives it in the traditional English translation used before 1970, which is in the public domain; the wording said at Mass today differs in places.
+
+### cpl-0017 · printed p. 18 (PDF p. 28) · Essential prayers › The Act of Contrition
+
+- **Printed title:** Act of Contrition (Short Form)
+- **New title:** Act of Contrition
+- **Printed text was:** ICEL, Rite of Penance © 1974 (Act of Contrition “My God, I am sorry for my sins with all my heart…”)
+- **Replacement:** Traditional public-domain wording. Traditional English Act of Contrition, as cpl-0016, public domain.
+- **Credit line in the app:** Traditional Act of Contrition (public domain)
+
+```text
+O my God, I am heartily sorry for having offended Thee, and I detest all my sins because of Thy just punishments, but most of all because they offend Thee, my God, who art all good and deserving of all my love. I firmly resolve, with the help of Thy grace, to sin no more and to avoid the near occasions of sin. Amen.
+```
+
+**New note (“About this prayer”):** The book also prints a shorter modern Act of Contrition from the Rite of Penance. That wording is copyrighted, so the app gives the traditional Act of Contrition here instead (the same text as the traditional form above). Any sincere act of contrition that expresses sorrow, the resolve to sin no more and trust in God’s mercy may be used in Confession.
+
+### cpl-0135 · printed p. 140 (PDF p. 150) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer for Better Sleep
+
+- **Printed title:** Short Compline Invocation for Sleep
+- **Printed text was:** ICEL, The Liturgy of the Hours © 1973–75 (Night Prayer responsory and antiphon)
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Compline: responsory “In manus tuas, Domine”, versicle “Custodi nos, Domine, ut pupillam oculi”, antiphon “Salva nos, Domine, vigilantes”.
+- **Credit line in the app:** Our translation from the Latin (Compline)
+
+```text
+Into Your hands, O Lord, I commend my spirit.
+You have redeemed us, O Lord, God of truth.
+Keep us, O Lord, as the apple of Your eye; protect us under the shadow of Your wings. Save us, O Lord, while we are awake, and guard us while we sleep, that we may keep watch with Christ and rest in peace. Amen.
+```
+
+### cpl-0139 · printed p. 144 (PDF p. 154) · HEALING PRAYERS › Prayer for Physical Healing
+
+- **Printed title:** Prayer for Physical Healing
+- **Printed text was:** ICEL, Book of Blessings © 1987 (Order for the Blessing of the Sick)
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Rituale Romanum (1614, editio typica 1952), visitation of the sick, prayer “Respice, Domine, famulum tuum in infirmitate sui corporis laborantem”.
+- **Credit line in the app:** Our translation from the Latin (Roman Ritual)
+
+```text
+Look down, O Lord, upon Your servant N., who is suffering in bodily sickness, and refresh the soul that You created, so that, made better by his/her chastening, he/she may soon know himself/herself saved by Your healing. Through Christ our Lord. Amen.
+```
+
+**New note (“About this prayer”):** An ancient prayer for the sick from the Roman Ritual, said when visiting someone who is ill. It asks God to look on the sick person, to refresh the soul He created, and to let the trial of sickness lead to healing. The book prints a prayer from the Book of Blessings here; its English wording is copyrighted, so the app gives this traditional prayer in its own translation from the Latin.
+
+### cpl-0173 · printed p. 160 (PDF p. 170) · HEALING PRAYERS › Prayer for Spiritual Healing
+
+- **Printed title:** Act of Spiritual Healing
+- **Printed text was:** ICEL, The Roman Missal © 2010 (first sentence only)
+- **Replacement:** Traditional public-domain wording. First sentence: traditional “Domine, non sum dignus” (public domain); the rest is the book’s own wording, unchanged.
+- **Credit line in the app:** Traditional translation (public domain) and the book’s own words
+
+```text
+Lord, I am not worthy that Thou shouldst enter under my roof; say but the word, and my soul shall be healed. Heal me of every spiritual wound—pride, unforgiveness, despair, and attachment to sin. Restore me to the freedom of the children of God. Amen.
+```
+
+### cpl-0175 · printed p. 161 (PDF p. 171) · HEALING PRAYERS › Prayer for Healing from Addiction
+
+- **Printed title:** Blessing for a Person Suffering from Addiction
+- **New title:** Prayer for a Person Suffering from Addiction
+- **Printed text was:** ICEL/USCCB, Book of Blessings © 1987 (Blessing of a Person Suffering from Addiction)
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Rituale Romanum (1614, editio typica 1952), prayers for the sick, “Deus, infirmitatis humanae singulare praesidium” (also the collect of the votive Mass for the sick).
+- **Credit line in the app:** Our translation from the Latin (Roman Ritual)
+
+```text
+O God, the singular protection of human weakness, show the power of Your help upon Your servant N., that, aided by Your mercy, he/she may be restored safe and sound to Your holy Church. Through Christ our Lord. Amen.
+```
+
+**New note (“About this prayer”):** The book prints the Book of Blessings prayer for a person suffering from addiction; its English wording is copyrighted and it has no Latin original. The app gives instead the Church’s ancient prayer for those who are sick or weak, from the Roman Ritual, in its own translation from the Latin. Pray it naming the person who is struggling, together with those who care for them.
+
+### cpl-0181 · printed p. 164 (PDF p. 174) · HEALING PRAYERS › Prayer for the Dying
+
+- **Printed title:** Traditional Prayer for the Dying
+- **Printed text was:** ICEL, Pastoral Care of the Sick © 1982 (Commendation of the Dying)
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Ordo unctionis infirmorum (1972) and Rituale Romanum, commendation of the dying: “Proficiscere, anima christiana, de hoc mundo”.
+- **Credit line in the app:** Our translation from the Latin (Commendation of the Dying)
+
+```text
+Go forth, Christian soul, from this world, in the name of God the Father almighty, who created you; in the name of Jesus Christ, the Son of the living God, who suffered for you; in the name of the Holy Spirit, who was poured out upon you. May your place be in peace this day, and your dwelling in holy Zion, with the holy Mother of God, the Virgin Mary, with blessed Joseph, and with all the Angels and Saints of God. Through Christ our Lord. Amen.
+```
+
+### cpl-0214 · printed p. 181 (PDF p. 191) · GUIDANCE AND WISDOM PRAYERS › Prayer Before Moving Home
+
+- **Printed title:** Prayer from the Blessing of a New Home (Book of Blessings)
+- **New title:** Blessing of a Home (Roman Ritual)
+- **Printed text was:** ICEL, Book of Blessings © 1987 (Blessing of a New Home)
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Rituale Romanum (1614, editio typica 1952), blessing of homes, “Benedic, Domine Deus omnipotens, domum istam”.
+- **Credit line in the app:** Our translation from the Latin (Roman Ritual)
+
+```text
+Bless, O Lord God almighty, this home, that in it there may be health, purity, the strength of victory, humility, goodness and gentleness, the fulfilment of the law, and thanksgiving to God the Father, and to the Son, and to the Holy Spirit; and may this blessing remain upon this home and upon all who live in it. Through Christ our Lord. Amen.
+```
+
+**New note (“About this prayer”):** The traditional blessing of a home from the Roman Ritual, fitting before moving into a new home. It asks that the house may be filled with health, purity, humility, goodness and thanksgiving, and that God’s blessing may remain on all who live there. The book prints a Book of Blessings prayer here; its English wording is copyrighted, so the app gives this traditional blessing in its own translation from the Latin.
+
+### cpl-0250 · printed p. 199 (PDF p. 209) · FORGIVENESS AND MERCY PRAYERS › Prayer for Forgiveness
+
+- **Printed title:** Modern Act of Contrition (from the Order of Penance)
+- **New title:** Act of Contrition (Traditional Form)
+- **Printed text was:** ICEL, Rite of Penance © 1974 (Act of Contrition)
+- **Replacement:** Traditional public-domain wording. Traditional English Act of Contrition, as cpl-0016, public domain.
+- **Credit line in the app:** Traditional Act of Contrition (public domain)
+
+```text
+O my God, I am heartily sorry for having offended Thee, and I detest all my sins because of Thy just punishments, but most of all because they offend Thee, my God, who art all good and deserving of all my love. I firmly resolve, with the help of Thy grace, to sin no more and to avoid the near occasions of sin. Amen.
+```
+
+**New note (“About this prayer”):** The book prints here the modern Act of Contrition from the Order of Penance. That wording is copyrighted, so the app gives the traditional Act of Contrition instead. It expresses sorrow rooted in love of God, the firm resolve to sin no more and the help of grace, and may be used in the Sacrament and in private prayer.
+
+### cpl-0297 · printed p. 220 (PDF p. 230) · PROTECTION PRAYERS › Evening Prayer for Protection
+
+- **Printed title:** Traditional Evening Aspiration (from Compline)
+- **Printed text was:** ICEL, The Liturgy of the Hours © 1973–75 (Night Prayer)
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Compline: “In manus tuas, Domine… Redemisti nos, Domine, Deus veritatis”; antiphon “Salva nos, Domine, vigilantes, custodi nos dormientes, ut vigilemus cum Christo et requiescamus in pace”.
+- **Credit line in the app:** Our translation from the Latin (Compline)
+
+```text
+Into Your hands, O Lord, I commend my spirit. You have redeemed us, O Lord, God of truth. Save us, O Lord, while we are awake, and guard us while we sleep, that we may keep watch with Christ and rest in peace. Amen.
+```
+
+### cpl-0325 · printed p. 232 (PDF p. 242) · PROTECTION PRAYERS › Prayer for the Home
+
+- **Printed title:** Blessing Prayer for the Home
+- **Printed text was:** ICEL, Book of Blessings © 1987 (Blessing of a Home)
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Rituale Romanum (1614, editio typica 1952), blessing of a house and the Asperges, prayer “Exaudi nos, Domine sancte, Pater omnipotens, aeterne Deus”.
+- **Credit line in the app:** Our translation from the Latin (Roman Ritual)
+
+```text
+Hear us, holy Lord, almighty Father, eternal God, and be pleased to send Your holy Angel from heaven to guard, cherish, protect, visit and defend all who dwell in this house. Through Christ our Lord. Amen.
+```
+
+**New note (“About this prayer”):** A traditional prayer of the Roman Ritual, said at the blessing of a house and after the sprinkling with holy water at Sunday Mass in the older rite. It asks God to send His holy Angel to guard and defend all who live in the home. The book prints a Book of Blessings prayer here; its English wording is copyrighted, so the app gives this traditional prayer in its own translation from the Latin.
+
+### cpl-0424 · printed p. 281 (PDF p. 291) · Family and Relationships › Prayer for Adoption
+
+- **Printed title:** Prayer of Blessing for Parents and an Adopted
+- **New title:** Prayer to the Holy Family for an Adoptive Family
+- **Printed text was:** ICEL, Book of Blessings © 1987 (Blessing of Parents and an Adopted Child)
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Roman Missal (1962), Feast of the Holy Family, collect “Domine Iesu Christe, qui Mariae et Ioseph subditus”.
+- **Credit line in the app:** Our translation from the Latin (Roman Missal)
+
+```text
+O Lord Jesus Christ, who, being subject to Mary and Joseph, consecrated family life by Your ineffable virtues, grant that we, with the help of them both, may be taught by the example of Your Holy Family and may come to share its everlasting fellowship. Who live and reign with God the Father in the unity of the Holy Spirit, God, world without end. Amen.
+```
+
+**New note (“About this prayer”):** The book prints the Book of Blessings prayer for parents and an adopted child; its English wording is copyrighted. The app gives instead the traditional Collect of the Feast of the Holy Family, in its own translation from the Latin: Jesus Himself grew up in the care of Joseph, His foster father, which makes this prayer especially fitting for a family formed by adoption.
+
+### cpl-0516 · printed p. 333 (PDF p. 343) · FAITH AND SPIRITUAL GROWTH PRAYERS › Prayer Before Mass
+
+- **Printed title:** Prayer before Mass (traditional)
+- **Printed text was:** ICEL, The Roman Missal © 2010
+- **Replacement:** Traditional public-domain wording. Corpus Christi collect “Deus, qui nobis sub sacramento mirabili” (St Thomas Aquinas) in the traditional English of pre-1960 missals, public domain.
+- **Credit line in the app:** Traditional translation (public domain)
+
+```text
+O God, who under a wonderful Sacrament hast left us a memorial of Thy Passion: grant us, we beseech Thee, so to venerate the sacred mysteries of Thy Body and Blood, that we may ever feel within us the fruit of Thy redemption. Who livest and reignest with God the Father in the unity of the Holy Ghost, God, world without end. Amen.
+```
+
+### cpl-0527 · printed p. 340 (PDF p. 350) · FAITH AND SPIRITUAL GROWTH PRAYERS › Prayer Before Receiving Holy Communion
+
+- **Printed title:** Act of Humility
+- **Printed text was:** ICEL, The Roman Missal © 2010 (Communion Rite)
+- **Replacement:** Traditional public-domain wording. “Domine, non sum dignus” in the traditional English of pre-1970 missals (after Matthew 8:8), public domain.
+- **Credit line in the app:** Traditional translation (public domain)
+
+```text
+Lord, I am not worthy that Thou shouldst enter under my roof; say but the word, and my soul shall be healed.
+```
+
+### cpl-0543 · printed p. 349 (PDF p. 359) · FAITH AND SPIRITUAL GROWTH PRAYERS › Prayer for Bishops
+
+- **Printed title:** Collect for a Deceased Bishop (Roman Missal)
+- **Printed text was:** ICEL, The Roman Missal © 2010
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Roman Missal (2002), Masses for the Dead, for a deceased Bishop, collect “Deus, qui inter apostolicos sacerdotes famulum tuum N. episcopum”.
+- **Credit line in the app:** Our translation from the Latin (Roman Missal)
+
+```text
+O God, who among the apostolic priests raised Your servant N. to the dignity of bishop, grant, we beseech You, that he may also be joined to their company for ever. Through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end. Amen.
+```
+
+### cpl-0553 · printed p. 356 (PDF p. 366) · FAITH AND SPIRITUAL GROWTH PRAYERS › Prayer for Missionaries
+
+- **Printed title:** Prayer of Blessing for Missionaries (Book of Blessings)
+- **New title:** Prayer for Missionaries (Roman Missal)
+- **Printed text was:** ICEL, Book of Blessings © 1987 (Blessing of Missionaries)
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Roman Missal (1962), votive Mass for the Propagation of the Faith, collect “Deus, qui omnes homines vis salvos fieri”.
+- **Credit line in the app:** Our translation from the Latin (Roman Missal)
+
+```text
+O God, who will all men to be saved and to come to the knowledge of the truth, send, we beseech You, labourers into Your harvest, and grant them to speak Your word with all confidence, that Your word may run and be glorified, and all nations may know You, the only true God, and Him whom You have sent, Jesus Christ, Your Son, our Lord. Who lives and reigns with You in the unity of the Holy Spirit, God, world without end. Amen.
+```
+
+**New note (“About this prayer”):** The traditional Collect of the Mass for the Propagation of the Faith, drawn from 1 Timothy 2:4, Matthew 9:38 and 2 Thessalonians 3:1. It asks God to send labourers into His harvest and to give them confidence in proclaiming His word. The book prints a Book of Blessings prayer here; its English wording is copyrighted, so the app gives this traditional prayer in its own translation from the Latin.
+
+### cpl-0565 · printed p. 363 (PDF p. 373) · THE CHRISTIAN LIFE PRAYERS › Morning Prayer
+
+- **Printed title:** Opening of Morning Prayer (Liturgy of the Hours)
+- **Printed text was:** ICEL, The Liturgy of the Hours © 1973–75 (opening verse) with the ICET/ELLC doxology
+- **Replacement:** Traditional public-domain wording. Traditional “O God, come to my assistance; O Lord, make haste to help me” (Deus, in adiutorium meum intende, Ps 69/70:2) and the traditional Glory Be, as cpl-0333.
+- **Credit line in the app:** Traditional English (public domain)
+
+```text
+O God, come to my assistance.
+O Lord, make haste to help me.
+Glory be to the Father, and to the Son, and to the Holy Spirit: as it was in the beginning, is now, and ever shall be, world without end. Amen. Alleluia.
+```
+
+### cpl-0568 · printed p. 365 (PDF p. 375) · THE CHRISTIAN LIFE PRAYERS › Evening Prayer
+
+- **Printed title:** Opening of Evening Prayer (Liturgy of the Hours)
+- **Printed text was:** ICEL, The Liturgy of the Hours © 1973–75 (opening verse)
+- **Replacement:** Traditional public-domain wording. As cpl-0565.
+- **Credit line in the app:** Traditional English (public domain)
+
+```text
+O God, come to my assistance.
+O Lord, make haste to help me.
+Glory be to the Father, and to the Son, and to the Holy
+Spirit…
+```
+
+### cpl-0572 · printed p. 367 (PDF p. 377) · THE CHRISTIAN LIFE PRAYERS › Prayer at Noon
+
+- **Printed title:** Daytime Prayer Opening (Liturgy of the Hours)
+- **Printed text was:** ICEL, The Liturgy of the Hours © 1973–75 (opening verse)
+- **Replacement:** Traditional public-domain wording. As cpl-0565.
+- **Credit line in the app:** Traditional English (public domain)
+
+```text
+O God, come to my assistance.
+O Lord, make haste to help me…
+```
+
+### cpl-0574 · printed p. 368 (PDF p. 378) · THE CHRISTIAN LIFE PRAYERS › Prayer Before Sleep
+
+- **Printed title:** Night Prayer Antiphon (Compline)
+- **Printed text was:** ICEL, The Liturgy of the Hours © 1973–75 (Night Prayer antiphon)
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Compline antiphon to the Nunc dimittis: “Salva nos, Domine, vigilantes, custodi nos dormientes, ut vigilemus cum Christo et requiescamus in pace”.
+- **Credit line in the app:** Our translation from the Latin (Compline)
+
+```text
+Save us, O Lord, while we are awake, and guard us while we sleep, that we may keep watch with Christ and rest in peace.
+```
+
+### cpl-0604 · printed p. 384 (PDF p. 394) · THE CHRISTIAN LIFE PRAYERS › Prayer for the New Year
+
+- **Printed title:** Prayer for the New Year (USCCB)
+- **New title:** Prayer of Thanksgiving at the New Year (Roman Missal)
+- **Printed text was:** USCCB/ICEL, Book of Blessings © 1987 (New Year prayer)
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Roman Missal (1962), prayer of thanksgiving “Deus, cuius misericordiae non est numerus” (traditionally said with the Te Deum on 31 December).
+- **Credit line in the app:** Our translation from the Latin (Roman Missal)
+
+```text
+O God, whose mercies are without number and whose goodness is an infinite treasure, we give thanks to Your most gracious majesty for the gifts You have bestowed, always beseeching Your clemency, that as You grant the petitions of those who ask You, You will not forsake them but will prepare them for the rewards to come. Through Christ our Lord. Amen.
+```
+
+**New note (“About this prayer”):** The traditional prayer of thanksgiving from the Roman Missal, said with the Te Deum at the end of the civil year and fitting for the New Year. It thanks God for gifts received and asks Him to prepare us for the rewards to come. The book prints a New Year prayer published by the US bishops; its wording is copyrighted, so the app gives this traditional prayer in its own translation from the Latin.
+
+### cpl-0605 · printed p. 384 (PDF p. 394) · THE CHRISTIAN LIFE PRAYERS › Prayer for the New Year
+
+- **Printed title:** Collect of Mary, Mother of God
+- **Printed text was:** ICEL, The Roman Missal © 2010
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Roman Missal (2002), Solemnity of Mary, Mother of God, collect “Deus, qui salutis aeternae, beatae Mariae virginitate fecunda”.
+- **Credit line in the app:** Our translation from the Latin (Roman Missal)
+
+```text
+O God, who through the fruitful virginity of blessed Mary bestowed on the human race the rewards of eternal salvation, grant, we beseech You, that we may know the help of her intercession, through whom we were found worthy to receive the Author of life, our Lord Jesus Christ, Your Son. Who lives and reigns with You in the unity of the Holy Spirit, God, world without end. Amen.
+```
+
+### cpl-0627 · printed p. 399 (PDF p. 409) · TIMES OF LOSS PRAYERS › Prayer at a Funeral
+
+- **Printed title:** Saints of God, Come to His/Her Aid (Order of Christian Funerals)
+- **New title:** Subvenite: Come to His/Her Aid, Saints of God (funeral responsory)
+- **Printed text was:** ICEL, Order of Christian Funerals © 1985
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Funeral rite, responsory “Subvenite, Sancti Dei, occurrite, Angeli Domini”.
+- **Credit line in the app:** Our translation from the Latin (funeral responsory)
+
+```text
+Come to his/her aid, you Saints of God;
+hasten to meet him/her, you Angels of the Lord,
+receiving his/her soul and offering it in the sight of the Most
+High.
+May Christ, who called you, receive you, and may the Angels lead you into Abraham’s bosom.
+```
+
+**New note (“About this prayer”):** The ancient responsory “Subvenite”, sung or recited in the Church’s funeral rites as the body is received or at the final commendation. It invokes the communion of saints and the angels, echoing the parable of Lazarus (Luke 16:22) and the Church’s belief that the faithful are welcomed into the company of the blessed. The app gives its own translation from the Latin.
+
+### cpl-0642 · printed p. 409 (PDF p. 419) · SOCIETY AND THE WORLD PRAYERS › Prayer for Justice
+
+- **Printed title:** Prayer against Oppression (Book of Blessings)
+- **New title:** Prayer in Affliction and Oppression (Roman Missal)
+- **Printed text was:** ICEL, Book of Blessings © 1987 (prayer for victims of crime or oppression)
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Roman Missal (1962), Mass in any tribulation, collect “Ne despicias, omnipotens Deus, populum tuum in afflictione clamantem”.
+- **Credit line in the app:** Our translation from the Latin (Roman Missal)
+
+```text
+Despise not, O almighty God, Your people who cry out in their affliction, but for the glory of Your name be appeased and come to the help of those in distress. Through Christ our Lord. Amen.
+```
+
+**New note (“About this prayer”):** A traditional Collect from the Roman Missal for any time of tribulation. It asks God not to turn away from His people when they cry out under affliction, and to come to the help of all who suffer. The book prints a Book of Blessings prayer here; its English wording is copyrighted, so the app gives this traditional prayer in its own translation from the Latin.
+
+### cpl-0650 · printed p. 414 (PDF p. 424) · SOCIETY AND THE WORLD PRAYERS › Prayer for the Homeless
+
+- **Printed title:** Prayer for Those without a Home
+- **New title:** Psalm for Those without a Home (Psalm 146)
+- **Printed text was:** Catholic Charities USA (adapted from the Roman Missal, ICEL © 2010)
+- **Replacement:** Traditional public-domain wording. Psalm 145:7–9 (Hebrew numbering 146), Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+The Lord looseth them that are fettered: the Lord enlighteneth the blind. The Lord lifteth up them that are cast down: the Lord loveth the just. The Lord keepeth the strangers, he will support the fatherless and the widow. (Psalm 145(146):7–9)
+```
+
+**New note (“About this prayer”):** These verses of Psalm 146 praise the God who lifts up those who are cast down and keeps the stranger, the fatherless and the widow. They make a fitting prayer for all who have no home of their own, and a reminder of our duty to help them. The book prints a prayer from Catholic Charities USA here; its wording is not ours to use, so the app gives these verses from the public-domain Douay-Rheims Bible.
+
+### cpl-0688 · printed p. 440 (PDF p. 450) · Seasonal and Liturgical Prayers › Prayer for Advent
+
+- **Printed title:** Collect for the First Sunday of Advent (Roman Missal)
+- **Printed text was:** ICEL, The Roman Missal © 2010
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Roman Missal (2002), First Sunday of Advent, collect “Da, quaesumus, omnipotens Deus, hanc tuis fidelibus voluntatem”.
+- **Credit line in the app:** Our translation from the Latin (Roman Missal)
+
+```text
+Grant, we beseech You, almighty God, to Your faithful this resolve: that, hastening with righteous deeds to meet Your Christ at His coming, they may be gathered at His right hand and be counted worthy to possess the heavenly kingdom. Through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end. Amen.
+```
+
+### cpl-0691 · printed p. 442 (PDF p. 452) · Seasonal and Liturgical Prayers › Prayer for Christmas
+
+- **Printed title:** Collect for the Nativity of the Lord (Mass at Night)
+- **Printed text was:** ICEL, The Roman Missal © 2010
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Roman Missal (2002), Nativity of the Lord, Mass during the Night, collect “Deus, qui hanc sacratissimam noctem”.
+- **Credit line in the app:** Our translation from the Latin (Roman Missal)
+
+```text
+O God, who made this most holy night shine with the brightness of the true Light, grant, we beseech You, that we who have known the mysteries of His light on earth may also delight in His joys in heaven. Who lives and reigns with You in the unity of the Holy Spirit, God, world without end. Amen.
+```
+
+### cpl-0692 · printed p. 442 (PDF p. 452) · Seasonal and Liturgical Prayers › Prayer for Christmas
+
+- **Printed title:** Prayer of St. Leo the Great on the Nativity
+- **Printed text was:** ICEL, The Liturgy of the Hours © 1973–75 (Office of Readings, Christmas)
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). St Leo the Great, Sermon 21 (1 on the Nativity), 3: “Agnosce, o christiane, dignitatem tuam”.
+- **Credit line in the app:** Our translation from the Latin (St Leo the Great)
+
+```text
+Recognise, O Christian, your dignity, and, having been made a sharer in the divine nature, do not return by unworthy conduct to your former baseness. Remember of what Head and of what Body you are a member. Recall that you have been rescued from the power of darkness and brought over into the light and kingdom of God. Amen.
+```
+
+### cpl-0693 · printed p. 443 (PDF p. 453) · Seasonal and Liturgical Prayers › Prayer for Christmas
+
+- **Printed title:** Short Christmas Prayer
+- **Printed text was:** ICEL, The Roman Missal © 2010 (Gloria, first line)
+- **Replacement:** Traditional public-domain wording. Luke 2:14, Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+Glory to God in the highest; and on earth peace to men of good will. Amen.
+```
+
+### cpl-0697 · printed p. 444 (PDF p. 454) · Seasonal and Liturgical Prayers › Prayer for Lent
+
+- **Printed title:** Collect for Ash Wednesday (Roman Missal)
+- **Printed text was:** ICEL, The Roman Missal © 2010
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Roman Missal (2002), Ash Wednesday, collect “Concede nobis, Domine, praesidia militiae christianae sanctis inchoare ieiuniis”.
+- **Credit line in the app:** Our translation from the Latin (Roman Missal)
+
+```text
+Grant us, O Lord, to begin with holy fasting the service of our Christian warfare, so that, as we go out to fight against the spirits of wickedness, we may be armed with the help of self-restraint. Through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end. Amen.
+```
+
+### cpl-0703 · printed p. 447 (PDF p. 457) · Seasonal and Liturgical Prayers › Prayer for Palm Sunday
+
+- **Printed title:** Collect for Palm Sunday (Roman Missal)
+- **Printed text was:** ICEL, The Roman Missal © 2010
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Roman Missal (2002), Palm Sunday of the Passion of the Lord, collect “Omnipotens sempiterne Deus, qui humano generi, ad imitandum humilitatis exemplum”.
+- **Credit line in the app:** Our translation from the Latin (Roman Missal)
+
+```text
+Almighty and eternal God, who, to give the human race an example of humility to follow, caused our Saviour to take flesh and to undergo the Cross, mercifully grant that we may learn the lesson of His patience and be found worthy to share in His Resurrection. Through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end. Amen.
+```
+
+### cpl-0706 · printed p. 448 (PDF p. 458) · Seasonal and Liturgical Prayers › Prayer for Holy Thursday
+
+- **Printed title:** Collect for Holy Thursday (Evening Mass of the Lord’s Supper)
+- **Printed text was:** ICEL, The Roman Missal © 2010
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Roman Missal (2002), Evening Mass of the Lord’s Supper, collect “Sacratissimam, Deus, frequentantibus Cenam”.
+- **Credit line in the app:** Our translation from the Latin (Roman Missal)
+
+```text
+O God, as we keep the most sacred Supper in which Your only-begotten Son, when He was about to give Himself up to death, entrusted to the Church a sacrifice new for all ages and the banquet of His love, grant us, we beseech You, to draw from so great a mystery the fullness of charity and of life. Through Christ our Lord. Amen.
+```
+
+### cpl-0709 · printed p. 450 (PDF p. 460) · Seasonal and Liturgical Prayers › 1. Prayer for Good Friday
+
+- **Printed title:** 1. Prayer for Good Friday
+- **New title:** Prayer before Communion, for Good Friday
+- **Printed text was:** ICEL, The Roman Missal © 2010 (Order of Mass)
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Roman Missal (2002), Order of Mass, prayer before Communion “Domine Iesu Christe, Fili Dei vivi, qui ex voluntate Patris”.
+- **Credit line in the app:** Our translation from the Latin (Order of Mass)
+
+```text
+Lord Jesus Christ, Son of the living God, who by the will of the Father, with the cooperation of the Holy Spirit, gave life to the world by Your death: deliver me by this Your most holy Body and Blood from all my sins and from every evil; make me always cling to Your commandments, and never let me be separated from You. Amen.
+```
+
+**New note (“About this prayer”):** This prayer comes from the Order of Mass, where it is said quietly before Communion; it is especially suited to Good Friday, when the Church receives Communion without celebrating Mass. It places the whole redemptive work of the Cross before the soul and asks for liberation from sin and for faithfulness to Christ. The book titles it “Prayer for Good Friday”; the app names its true source.
+
+### cpl-0712 · printed p. 451 (PDF p. 461) · Seasonal and Liturgical Prayers › 1. Prayer for Holy Saturday
+
+- **Printed title:** 1. Prayer for Holy Saturday
+- **New title:** Prayer for Holy Saturday
+- **Printed text was:** ICEL, The Liturgy of the Hours © 1973–75 (likely)
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Liturgia Horarum, Holy Saturday, collect “Omnipotens sempiterne Deus, cuius Unigenitus ad inferiora terrae descendit”.
+- **Credit line in the app:** Our translation from the Latin (Liturgy of the Hours)
+
+```text
+Almighty and eternal God, whose only-begotten Son went down to the lower parts of the earth and rose from there in glory, mercifully grant that Your faithful, buried with Him through baptism, may by His Resurrection go forward to eternal life. Who lives and reigns with You in the unity of the Holy Spirit, God, world without end. Amen.
+```
+
+### cpl-0715 · printed p. 452 (PDF p. 462) · Seasonal and Liturgical Prayers › Prayer for Easter
+
+- **Printed title:** Collect for Easter Sunday (Roman Missal)
+- **Printed text was:** ICEL, The Roman Missal © 2010
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Roman Missal (2002), Easter Sunday, Mass during the Day, collect “Deus, qui hodierna die, per Unigenitum tuum, aeternitatis nobis aditum”.
+- **Credit line in the app:** Our translation from the Latin (Roman Missal)
+
+```text
+O God, who on this day, through Your only-begotten Son, conquered death and opened to us the way into eternity, grant us, we beseech You, that we who celebrate the solemnity of the Lord’s Resurrection may, renewed by Your Spirit, rise up in the light of life. Through Christ our Lord. Amen.
+```
+
+### cpl-0718 · printed p. 453 (PDF p. 463) · Seasonal and Liturgical Prayers › Prayer for Pentecost
+
+- **Printed title:** Collect for Pentecost Sunday (Roman Missal)
+- **Printed text was:** ICEL, The Roman Missal © 2010
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Roman Missal (2002), Pentecost Sunday, Mass during the Day, collect “Deus, qui sacramento festivitatis hodiernae”.
+- **Credit line in the app:** Our translation from the Latin (Roman Missal)
+
+```text
+O God, who by the mystery of today’s feast sanctify Your whole Church in every people and nation, pour out the gifts of the Holy Spirit over all the breadth of the world, and what Your divine goodness accomplished when the preaching of the Gospel first began, pour forth now also through the hearts of believers. Through Christ our Lord. Amen.
+```
+
+### cpl-0721 · printed p. 455 (PDF p. 465) · Seasonal and Liturgical Prayers › Prayer for Ordinary Time
+
+- **Printed title:** Collect for Ordinary Time (sample from the Roman Missal)
+- **Printed text was:** ICEL, The Roman Missal © 2010 (adapted)
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Roman Missal (2002), Sixth Sunday in Ordinary Time, collect “Deus, qui te in rectis et sinceris manere pectoribus asseris”.
+- **Credit line in the app:** Our translation from the Latin (Roman Missal)
+
+```text
+O God, who declare that You dwell in upright and sincere hearts, grant that by Your grace we may become such that You will deign to make Your dwelling in us. Through Christ our Lord. Amen.
+```
+
+**New note (“About this prayer”):** The Collect of the Sixth Sunday in Ordinary Time in the Roman Missal, given here as a sample of the Sunday prayers of Ordinary Time. It asks that by grace the faithful may become a dwelling worthy of God, who makes His home in upright and sincere hearts.
+
+### cpl-0724 · printed p. 456 (PDF p. 466) · Seasonal and Liturgical Prayers › Prayer for All Saints’ Day
+
+- **Printed title:** Collect for All Saints (Roman Missal)
+- **Printed text was:** ICEL, The Roman Missal © 2010
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Roman Missal (2002), All Saints, collect “Omnipotens sempiterne Deus, qui nos omnium Sanctorum tuorum merita sub una tribuisti celebritate venerari”.
+- **Credit line in the app:** Our translation from the Latin (Roman Missal)
+
+```text
+Almighty and eternal God, who have granted us to honour in one solemn feast the merits of all Your Saints, grant us, we beseech You, through so many intercessors, the abundance of Your mercy for which we long. Through Christ our Lord. Amen.
+```
+
+### cpl-0728 · printed p. 457 (PDF p. 467) · Seasonal and Liturgical Prayers › Prayer for All Souls’ Day
+
+- **Printed title:** Collect for All Souls (Roman Missal)
+- **Printed text was:** ICEL, The Roman Missal © 2010
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Roman Missal (2002), Commemoration of All the Faithful Departed, first Mass, collect “Preces nostras, quaesumus, Domine, benignus exaudi”.
+- **Credit line in the app:** Our translation from the Latin (Roman Missal)
+
+```text
+Graciously hear our prayers, O Lord, we beseech You, that as our faith in Your Son, raised from the dead, grows stronger, so our hope may wait more firmly for the resurrection of Your servants. Through Christ our Lord. Amen.
+```
+
+
+## Other publishers (Marian Fathers, ICS, Vatican/LEV, Catholic Charities USA, bishops’ conference) (11)
+
+### cpl-0258 · printed p. 202 (PDF p. 212) · FORGIVENESS AND MERCY PRAYERS › Prayer to Forgive Yourself
+
+- **Printed title:** Traditional Divine Mercy Aspiration
+- **Printed text was:** Marians of the Immaculate Conception, Diary of St Faustina (English) © 1987, no. 476
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). St Faustina Kowalska, “Jezu, ufam Tobie” and Diary 476 (Polish original).
+- **Credit line in the app:** Our translation from the Polish (St Faustina)
+
+```text
+Jesus, I trust in You. Through His sorrowful
+Passion, have mercy on us and on the whole world.
+Amen.
+```
+
+### cpl-0259 · printed p. 203 (PDF p. 213) · FORGIVENESS AND MERCY PRAYERS › Prayer for Mercy
+
+- **Printed title:** Prayer for Divine Mercy
+- **Printed text was:** Marians of the Immaculate Conception, Diary of St Faustina (English) © 1987, no. 476
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). St Faustina Kowalska (d. 1938), Diary 476, Polish original: “Ojcze Przedwieczny, ofiaruję Ci Ciało i Krew, Duszę i Bóstwo…” and “Dla Jego bolesnej męki miej miłosierdzie dla nas i całego świata”.
+- **Credit line in the app:** Our translation from the Polish (St Faustina)
+
+```text
+Eternal Father, I offer You the Body and Blood, the Soul and Divinity of Your most beloved Son, our Lord Jesus Christ, in propitiation for our sins and those of the whole world. Through His sorrowful Passion, have mercy on us and on the whole world. Amen.
+```
+
+### cpl-0362 · printed p. 249 (PDF p. 259) · GRATITUDE AND THANKSGIVING PRAYERS › Prayer for God’s Mercy
+
+- **Printed title:** Prayer for the Mercy of God
+- **Printed text was:** Marians of the Immaculate Conception, Diary of St Faustina (English) © 1987, no. 950
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Roman Missal (1962), orationes diversae, “Deus, cui proprium est misereri semper et parcere”.
+- **Credit line in the app:** Our translation from the Latin (Roman Missal)
+
+```text
+O God, whose property it is always to have mercy and to spare, receive our petition, that we and all Your servants who are bound by the chain of sins may, by the compassion of Your goodness, be mercifully set free. Through Christ our Lord. Amen.
+```
+
+**New note (“About this prayer”):** One of the best-known traditional prayers of the Roman Missal, also used in the Litany of the Saints: God’s nature is always to have mercy and to forgive. The book prints a prayer from the English edition of St Faustina’s Diary here; that translation is copyrighted, so the app gives this traditional prayer in its own translation from the Latin.
+
+### cpl-0363 · printed p. 250 (PDF p. 260) · GRATITUDE AND THANKSGIVING PRAYERS › Prayer for God’s Mercy
+
+- **Printed title:** Traditional Aspiration for Mercy
+- **Printed text was:** Marians of the Immaculate Conception, Diary of St Faustina (English) © 1987, no. 476 (second sentence; found during this pass)
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). First sentence: the book’s own wording; second: St Faustina, Diary 476, Polish original “Dla Jego bolesnej męki miej miłosierdzie dla nas i całego świata”.
+- **Credit line in the app:** The book’s own words and our translation from the Polish (St Faustina)
+
+```text
+Jesus, Son of the living God, have mercy on me. Through His sorrowful Passion, have mercy on us and on the whole world. Amen.
+```
+
+### cpl-0365 · printed p. 251 (PDF p. 261) · GRATITUDE AND THANKSGIVING PRAYERS › Prayer for Creation
+
+- **Printed title:** Canticle-Inspired Prayer for Creation
+- **Printed text was:** Short quotation of the Vatican (Laudato si’) English translation
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). First line: William H. Draper, “All creatures of our God and King” (published 1919; Draper d. 1933), public domain; second sentence: our translation of the Cantico delle creature.
+- **Credit line in the app:** William H. Draper’s hymn (public domain) and our translation from the Umbrian
+
+```text
+All creatures of our God and King, lift up your voice and with us sing: Alleluia! Praised be You, my Lord, for our sister Mother Earth, who sustains and governs us. Amen.
+```
+
+### cpl-0366 · printed p. 251 (PDF p. 261) · GRATITUDE AND THANKSGIVING PRAYERS › Prayer for Creation
+
+- **Printed title:** Traditional Praise of Creation (from the Canticle of the Creatures)
+- **Printed text was:** Likely the Vatican (Laudato si’) English translation
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Cantico delle creature (Umbrian original).
+- **Credit line in the app:** Our translation from the Umbrian (St Francis of Assisi)
+
+```text
+Praised be You, my Lord, with all Your creatures. Praised be You, my Lord, for our sister Mother Earth. Amen.
+```
+
+### cpl-0376 · printed p. 256 (PDF p. 266) · HOPE AND JOY PRAYERS › Prayer During Darkness
+
+- **Printed title:** Counsel of St. John of the Cross in Darkness
+- **Printed text was:** Kavanaugh and Rodriguez, The Collected Works of St John of the Cross (ICS Publications ©), Letter 19
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). St John of the Cross, Letter 19 to Doña Juana de Pedraza (Segovia, 12 October 1589), Spanish original: “Viva en fe y esperanza, aunque sea a oscuras, que en esas tinieblas ampara Dios al alma…”.
+- **Credit line in the app:** Our translation from the Spanish (St John of the Cross)
+
+```text
+Live in faith and hope, even though it be in darkness, for in that darkness God shelters the soul. Cast your care upon God, for He holds you and will not forget you. Do not think that He is leaving you alone, for that would be to wrong Him.
+```
+
+### cpl-0646 · printed p. 412 (PDF p. 422) · SOCIETY AND THE WORLD PRAYERS › Prayer for Refugees
+
+- **Printed title:** Prayer to Saint Joseph for Migrants and Refugees
+- **New title:** Memorare to Saint Joseph, for Migrants and Refugees
+- **Printed text was:** Pope Francis, Message for the World Day of Migrants and Refugees (© Libreria Editrice Vaticana)
+- **Replacement:** Traditional public-domain wording. Memorare to St Joseph, traditional (19th century), public domain.
+- **Credit line in the app:** Traditional prayer (public domain)
+
+```text
+Remember, O most pure spouse of Mary, and my dearly beloved guardian, Saint Joseph, that never was it known that anyone who invoked thy care and requested thy help was left without consolation. Inspired with this confidence, I come to thee and fervently commend myself to thee. Despise not my petition, O foster father of the Redeemer, but graciously receive it. Amen.
+```
+
+**New note (“About this prayer”):** St Joseph led the Holy Family into exile in Egypt to save the Child from Herod (Matthew 2:13–15), so the Church entrusts migrants and refugees to his care. This traditional Memorare to St Joseph can be prayed for all who are forced to leave their homes. The book prints a prayer by Pope Francis here; its text belongs to the Vatican publisher, so the app gives this public-domain prayer instead.
+
+### cpl-0676 · printed p. 431 (PDF p. 441) · SOCIETY AND THE WORLD PRAYERS › Prayer for the Environment
+
+- **Printed title:** The Canticle of the Creatures (St. Francis of Assisi)
+- **Printed text was:** Likely the Vatican (Laudato si’) or a Franciscan English translation
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). St Francis of Assisi, Cantico delle creature (c. 1224–1226), Umbrian original “Altissimu, onnipotente, bon Signore”.
+- **Credit line in the app:** Our translation from the Umbrian (St Francis of Assisi)
+
+```text
+Most High, all-powerful, good Lord, Yours are the praises, the glory and the honour and every blessing. To You alone, Most High, do they belong… Praised be You, my Lord, with all Your creatures, especially my lord Brother Sun… Praised be You, my Lord, for Sister Moon and the stars… Praised be You, my Lord, for Brother Wind and for the air… Praised be You, my Lord, for Sister Water… Praised be You, my Lord, for Brother Fire… Praised be You, my Lord, for our sister Mother Earth, who sustains and governs us… Praised be You, my Lord, for those who forgive for love of You… Praised be You, my Lord, for our Sister Bodily Death… Praise and bless my Lord, and give Him thanks, and serve Him with great humility.
+```
+
+### cpl-0677 · printed p. 432 (PDF p. 442) · SOCIETY AND THE WORLD PRAYERS › Prayer for the Environment
+
+- **Printed title:** Prayer for Creation (Catholic Bishops’ Conference)
+- **New title:** Prayer for Creation (Psalm 104)
+- **Printed text was:** A bishops’ conference prayer for creation (copyright holder not confirmed)
+- **Replacement:** Traditional public-domain wording. Psalm 103:24, 30 (Hebrew numbering 104), Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+How great are thy works, O Lord! thou hast made all things in wisdom: the earth is filled with thy riches. Thou shalt send forth thy spirit, and they shall be created: and thou shalt renew the face of the earth. (Psalm 103(104):24, 30)
+```
+
+**New note (“About this prayer”):** Psalm 104 praises God for the wisdom and abundance of creation and for the Spirit who renews the face of the earth; the Church sings verse 30 at Pentecost. The book prints a contemporary prayer from a bishops’ conference here; its wording is not ours to use, so the app gives these public-domain verses instead.
+
+### cpl-0678 · printed p. 432 (PDF p. 442) · SOCIETY AND THE WORLD PRAYERS › Prayer for the Environment
+
+- **Printed title:** Prayer of Pope Leo XIV for Our Relationship with Creation
+- **New title:** Canticle of Creation (Daniel 3)
+- **Printed text was:** Pope Leo XIV, prayer intention for September 2025 (© Libreria Editrice Vaticana)
+- **Replacement:** Traditional public-domain wording. Daniel 3:57, 59, 74, 76 (Canticle of the Three Young Men), Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+All ye works of the Lord, bless the Lord: praise and exalt him above all for ever. O ye heavens, bless the Lord: praise and exalt him above all for ever. O let the earth bless the Lord: let it praise and exalt him above all for ever. O all ye things that spring up in the earth, bless the Lord: praise and exalt him above all for ever. (Daniel 3:57, 59, 74, 76)
+```
+
+**New note (“About this prayer”):** Verses from the Canticle of the Three Young Men (Daniel 3), which the Church prays at Morning Prayer on Sundays and feasts. Every creature is called to bless its Creator. The book prints a 2025 prayer of Pope Leo XIV here; its text belongs to the Vatican publisher, so the app gives these public-domain verses instead.
+
+
+## Modern copyrighted Bible translations (9)
+
+### cpl-0101 · printed p. 114 (PDF p. 124) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer for Emotional Healing
+
+- **Printed title:** Prayer from Philippians 4:6–7
+- **Printed text was:** RSV-2CE (© NCC/Ignatius), and the label did not match the wording quoted in the note
+- **Replacement:** Traditional public-domain wording. Philippians 4:6–7, Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+Be nothing solicitous; but in every thing, by prayer and supplication, with thanksgiving, let your petitions be made known to God. And the peace of God, which surpasseth all understanding, keep your hearts and minds in Christ Jesus. (Philippians 4:6–7, Douay-Rheims)
+```
+
+### cpl-0223 · printed p. 185 (PDF p. 195) · GUIDANCE AND WISDOM PRAYERS › Prayer Before Travelling
+
+- **Printed title:** Prayer Based on the Canticle of Zechariah
+- **Printed text was:** Modern translation (uncertain; close to ICET/ELLC)
+- **Replacement:** Traditional public-domain wording. Luke 1:78–79, Douay-Rheims (Challoner), public domain; last sentence is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+(Luke 1:78–79)
+Through the bowels of the mercy of our God, in which the Orient from on high hath visited us, to enlighten them that sit in darkness and in the shadow of death, to direct our feet into the way of peace. Lord, guide our steps on this journey and bring us home in peace.
+```
+
+### cpl-0241 · printed p. 194 (PDF p. 204) · FORGIVENESS AND MERCY PRAYERS › FORGIVENESS AND MERCY PRAYERS
+
+- **Printed title:** Prayer for Repentance
+- **New title:** The Miserere (Psalm 51)
+- **Printed text was:** RSV © NCC (found during this pass); the text also began with a stray heading line
+- **Replacement:** Traditional public-domain wording. Psalm 50:3–6, 12–14 (Hebrew numbering 51), Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+Have mercy on me, O God, according to thy great mercy. And according to the multitude of thy tender mercies blot out my iniquity. Wash me yet more from my iniquity, and cleanse me from my sin. For I know my iniquity, and my sin is always before me. To thee only have I sinned, and have done evil before thee… Create a clean heart in me, O God: and renew a right spirit within my bowels. Cast me not away from thy face; and take not thy holy spirit from me. Restore unto me the joy of thy salvation, and strengthen me with a perfect spirit.
+```
+
+**New note (“About this prayer”):** Psalm 51 (the Miserere), traditionally attributed to King David after his sin with Bathsheba, is the Church’s principal penitential psalm. It has been prayed for centuries in the Liturgy of the Hours, in preparation for Confession, and in times of personal repentance. Its plea for a clean heart and the restoration of joy remains the model of true contrition.
+
+### cpl-0278 · printed p. 211 (PDF p. 221) · FORGIVENESS AND MERCY PRAYERS › Prayer Against Greed
+
+- **Printed title:** Prayer for Detachment
+- **Printed text was:** ESV © Crossway (found during this pass)
+- **Replacement:** Traditional public-domain wording. Luke 12:15, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Lord Jesus, You said, “Take heed and beware of all covetousness; for a man’s life doth not consist in the abundance of things which he possesseth.” Free me from the love of money and the desire to possess. Teach me to seek first the Kingdom of God. Amen.
+```
+
+### cpl-0399 · printed p. 267 (PDF p. 277) · HOPE AND JOY PRAYERS › Prayer for Inner Peace
+
+- **Printed title:** Prayer for Peace Based on Psalm 4
+- **Printed text was:** RSV/NRSV (adapted)
+- **Replacement:** Traditional public-domain wording. Psalm 4:7, 9, Douay-Rheims (Challoner), public domain; last sentence is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+The light of thy countenance, O Lord, is signed upon us: thou hast given gladness in my heart. In peace in the selfsame I will sleep, and I will rest: for thou, O Lord, singularly hast settled me in hope. Grant me the peace that the world cannot give.
+```
+
+### cpl-0573 · printed p. 368 (PDF p. 378) · THE CHRISTIAN LIFE PRAYERS › Prayer at Noon
+
+- **Printed title:** Prayer Based on Psalm 121:5–6
+- **New title:** Prayer Based on Psalm 121(120):5–6
+- **Printed text was:** NRSV © 1989 NCC
+- **Replacement:** Traditional public-domain wording. Psalm 120:5–6 (Hebrew numbering 121), Douay-Rheims (Challoner), public domain; last line is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+The Lord is thy keeper, the Lord is thy protection upon thy right hand.
+The sun shall not burn thee by day: nor the moon by night.
+Lord, be my shelter in the heat of this day.
+```
+
+### cpl-0596 · printed p. 380 (PDF p. 390) · THE CHRISTIAN LIFE PRAYERS › Prayer Before Exercise
+
+- **Printed title:** Words of St. Paul
+- **Printed text was:** NKJV © Thomas Nelson (found during this pass)
+- **Replacement:** Traditional public-domain wording. 1 Corinthians 9:27 and Philippians 4:13, Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+I chastise my body, and bring it into subjection…
+I can do all these things in him who strengtheneth me.
+```
+
+### cpl-0599 · printed p. 381 (PDF p. 391) · THE CHRISTIAN LIFE PRAYERS › Prayer Before Important Events
+
+- **Printed title:** Prayer Based on Joshua 1:9
+- **Printed text was:** ESV © Crossway (found during this pass)
+- **Replacement:** Traditional public-domain wording. Josue (Joshua) 1:9, Douay-Rheims (Challoner), public domain; last sentence is the book’s own wording.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Take courage, and be strong. Fear not and be not dismayed: because the Lord thy God is with thee in all things whatsoever thou shalt go to. Lord, steady my heart before this important moment.
+```
+
+### cpl-0602 · printed p. 383 (PDF p. 393) · THE CHRISTIAN LIFE PRAYERS › Prayer Before Important Events
+
+- **Printed title:** Jubilate Deo (Psalm 100)
+- **Printed text was:** New American Bible © CCD (likely)
+- **Replacement:** Traditional public-domain wording. Psalm 99:2–5 (Hebrew numbering 100), Douay-Rheims (Challoner), public domain (the app’s library already uses it).
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+Sing joyfully to God, all the earth: serve ye the Lord with gladness. Come in before his presence with exceeding great joy. Know ye that the Lord he is God: he made us, and not we ourselves. We are his people and the sheep of his pasture. Go ye into his gates with praise, into his courts with hymns: and give glory to him. Praise ye his name: for the Lord is sweet, his mercy endureth for ever, and his truth to generation and generation. Amen.
+```
+
+
+## Extraction and label fixes (no copyright issue) (3)
+
+### cpl-0242 · printed p. 195 (PDF p. 205) · FORGIVENESS AND MERCY PRAYERS › FORGIVENESS AND MERCY PRAYERS
+
+- **Printed title:** Psalm 51 (the Miserere), traditionally attributed to King
+- **New title:** Prayer for Sincere Repentance
+- **Printed text was:** (no change of wording; title and text were garbled by extraction)
+- **Replacement:** Extraction/label fix only (wording unchanged). The book’s own text, unchanged; the commentary on Psalm 51 that had been merged into it now sits with the psalm (cpl-0241).
+- **Credit line in the app:** Catholic Prayers: A Prayer for Every Need
+
+```text
+O Lord, show Your mercy to me and gladden my heart. I am like the man on the way to Jericho who was overtaken by robbers, wounded and left for dead. O Good Samaritan, come to my aid. I am like the sheep that went astray. O Good Shepherd, seek me out and bring me home according to Your will. Let me dwell in Your house all the days of my life and praise You for ever and ever. Amen.
+```
+
+**New note (“About this prayer”):** A prayer of repentance built on Christ’s own images of mercy: the Good Samaritan who stops for the wounded traveller (Luke 10:30–35) and the Good Shepherd who seeks the lost sheep (Luke 15:4–7).
+
+### cpl-0566 · printed p. 363 (PDF p. 373) · THE CHRISTIAN LIFE PRAYERS › Morning Prayer
+
+- **Printed title:** Benedict (c. 480–547), it places the entire day under
+- **New title:** Benedictus (Canticle of Zechariah)
+- **Printed text was:** (no change of wording; title and text were garbled by extraction)
+- **Replacement:** Extraction/label fix only (wording unchanged). ELLC 1988 Benedictus (unchanged wording); a stray commentary line and heading were removed from the text.
+- **Credit line in the app:** English translation of the Benedictus © ELLC 1988 (used freely with acknowledgement)
+
+```text
+Blessed be the Lord, the God of Israel; he has come to his people and set them free… In the tender compassion of our God the dawn from on high shall break upon us, to shine on those who dwell in darkness and the shadow of death, and to guide our feet into the way of peace.
+```
+
+### cpl-0576 · printed p. 369 (PDF p. 379) · THE CHRISTIAN LIFE PRAYERS › Prayer Before Sleep
+
+- **Printed title:** Prayer Before Sleep
+- **New title:** Intention Before Sleep (taught to St. Gertrude)
+- **Printed text was:** (no change of wording; title and text were garbled by extraction)
+- **Replacement:** Extraction/label fix only (wording unchanged). The book’s own text, unchanged; a stray commentary sentence and heading were removed from the text.
+- **Credit line in the app:** Catholic Prayers: A Prayer for Every Need
+
+```text
+O Lord Jesus, I accept this sleep in the love with which Thou didst sanctify it when Thou didst deign to sleep in Thy most sacred Humanity, to the glory of God the Father, and for the salvation of all the whole human race; beseeching Thee that, in union with Thy Divine Love, it may tend to the increase in grace and glory of all Thine elect… Amen.
+```
+
+
+## Notes corrected without changing the prayer
+
+- cpl-0316 (Prayer in Time of Natural Disaster): the note said it draws on the Roman Ritual; it is the book’s own prayer. New note: “Written for this book in the spirit of the Church’s prayers in time of calamity. It acknowledges God’s sovereignty over creation while pleading for protection and trust, echoing the confidence of Psalm 46 that God remains our refuge even when the mountains shake and the waters rage.”
+- cpl-0559 (Prayer for Catechumens and Candidates): the note implied it is from the Rite of Christian Initiation; it is the book’s own prayer. New note: “Written for this book, rooted in 1 Timothy 2:4 and the Church’s ancient prayers for catechumens. It asks God to guide those preparing for Baptism or full communion (through the Order of Christian Initiation of Adults) toward the fullness of Catholic faith and the sacraments.”
+
+
+## App-only changes (not in the book)
+
+The app’s own small library (lib/data/prayer_library.dart) also used copyrighted wording, now replaced: the Nicene Creed (traditional public-domain text, as cpl-0015), Compline (our translation of “In manus tuas” and “Salva nos”), the Confiteor (our translation of the Latin of the Order of Mass, replacing ICEL 2010), Psalm 4 (Douay-Rheims, replacing NRSV) and the Divine Mercy Chaplet (our translation from St Faustina’s Polish, replacing the Marian Fathers’ wording).
+
+
+## Credit lines for the book’s copyright page
+
+- English translation of the Benedictus, Magnificat and Nunc dimittis © 1988 English Language Liturgical Consultation (ELLC), used freely with acknowledgement (englishtexts.org).
+- Scripture quotations marked Douay-Rheims are from the Douay-Rheims Bible, Challoner revision, which is in the public domain.
+- Translations from the Latin, Polish, Spanish and Umbrian originals marked as ours © Modern Life Press.
+- Splendor Paternae Gloriae tr. Robert Bridges (1899); Veni Sancte Spiritus tr. Edward Caswall (1849); “All creatures of our God and King”, William H. Draper (1919): public domain.
+- Check still needed: King James Version quotations (Crown rights in the UK, administered by Cambridge University Press) and the other short NRSV/RSV quotations not listed above.

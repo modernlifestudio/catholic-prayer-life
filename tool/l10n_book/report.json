@@ -3297,10 +3297,8 @@
 "ok": false,
 "recall": 0.0,
 "problems": [
-"lines 3≠1",
 "sentences 4≠0",
 "back-translation recall 0.00",
-"excluded (copyright/Creed/Act of Contrition)",
 "meaning: ICEL wording (Pastoral Care of the Sick, 1982), found during translation; excluded, see audit addendum"
 ],
 "title": "",
@@ -3312,10 +3310,8 @@
 "ok": false,
 "recall": 0.0,
 "problems": [
-"lines 3≠1",
 "sentences 4≠0",
 "back-translation recall 0.00",
-"excluded (copyright/Creed/Act of Contrition)",
 "meaning: ICEL wording (Pastoral Care of the Sick, 1982), found during translation; excluded, see audit addendum"
 ],
 "title": "",
@@ -3327,10 +3323,8 @@
 "ok": false,
 "recall": 0.0,
 "problems": [
-"lines 3≠1",
 "sentences 4≠0",
 "back-translation recall 0.00",
-"excluded (copyright/Creed/Act of Contrition)",
 "meaning: ICEL wording (Pastoral Care of the Sick, 1982), found during translation; excluded, see audit addendum"
 ],
 "title": "",
@@ -3342,10 +3336,8 @@
 "ok": false,
 "recall": 0.0,
 "problems": [
-"lines 3≠1",
 "sentences 4≠0",
 "back-translation recall 0.00",
-"excluded (copyright/Creed/Act of Contrition)",
 "meaning: ICEL wording (Pastoral Care of the Sick, 1982), found during translation; excluded, see audit addendum"
 ],
 "title": "",
@@ -3701,9 +3693,8 @@
 "ok": false,
 "recall": 0.0,
 "problems": [
-"sentences 2≠0",
+"sentences 3≠0",
 "back-translation recall 0.00",
-"excluded (copyright/Creed/Act of Contrition)",
 "meaning: copyright: closing prayer of the Divine Mercy Chaplet in the Marian Fathers’ translation of St Faustina’s Diary (© 1987); kept in English"
 ],
 "title": "",
@@ -3715,9 +3706,8 @@
 "ok": false,
 "recall": 0.0,
 "problems": [
-"sentences 2≠0",
+"sentences 3≠0",
 "back-translation recall 0.00",
-"excluded (copyright/Creed/Act of Contrition)",
 "meaning: copyright: closing prayer of the Divine Mercy Chaplet in the Marian Fathers’ translation of St Faustina’s Diary (© 1987); kept in English"
 ],
 "title": "",
@@ -3729,9 +3719,8 @@
 "ok": false,
 "recall": 0.0,
 "problems": [
-"sentences 2≠0",
+"sentences 3≠0",
 "back-translation recall 0.00",
-"excluded (copyright/Creed/Act of Contrition)",
 "meaning: copyright: closing prayer of the Divine Mercy Chaplet in the Marian Fathers’ translation of St Faustina’s Diary (© 1987); kept in English"
 ],
 "title": "",
@@ -3743,9 +3732,8 @@
 "ok": false,
 "recall": 0.0,
 "problems": [
-"sentences 2≠0",
+"sentences 3≠0",
 "back-translation recall 0.00",
-"excluded (copyright/Creed/Act of Contrition)",
 "meaning: copyright: closing prayer of the Divine Mercy Chaplet in the Marian Fathers’ translation of St Faustina’s Diary (© 1987); kept in English"
 ],
 "title": "",
@@ -4727,7 +4715,7 @@
 "id": "cpl-0363",
 "lang": "es",
 "ok": true,
-"recall": 1.0,
+"recall": 0.91,
 "problems": [],
 "title": "Aspiración tradicional a la misericordia",
 "back": "Jesus, Son of the living God, have mercy on me. For the sake of his sorrowful Passion, have mercy on us and on the whole world. Amen."
@@ -4947,7 +4935,6 @@
 "problems": [
 "sentences 3≠0",
 "back-translation recall 0.00",
-"excluded (copyright/Creed/Act of Contrition)",
 "meaning: copyright: English of St John of the Cross, Letter 19, follows the ICS Publications translation (Kavanaugh/Rodriguez, ©); kept in English"
 ],
 "title": "",
@@ -4961,7 +4948,6 @@
 "problems": [
 "sentences 3≠0",
 "back-translation recall 0.00",
-"excluded (copyright/Creed/Act of Contrition)",
 "meaning: copyright: English of St John of the Cross, Letter 19, follows the ICS Publications translation (Kavanaugh/Rodriguez, ©); kept in English"
 ],
 "title": "",
@@ -4975,7 +4961,6 @@
 "problems": [
 "sentences 3≠0",
 "back-translation recall 0.00",
-"excluded (copyright/Creed/Act of Contrition)",
 "meaning: copyright: English of St John of the Cross, Letter 19, follows the ICS Publications translation (Kavanaugh/Rodriguez, ©); kept in English"
 ],
 "title": "",
@@ -4989,7 +4974,6 @@
 "problems": [
 "sentences 3≠0",
 "back-translation recall 0.00",
-"excluded (copyright/Creed/Act of Contrition)",
 "meaning: copyright: English of St John of the Cross, Letter 19, follows the ICS Publications translation (Kavanaugh/Rodriguez, ©); kept in English"
 ],
 "title": "",
@@ -7585,11 +7569,8 @@
 "ok": false,
 "recall": 0.0,
 "problems": [
-"lines 3≠1",
-"sentences 3≠0",
+"sentences 1≠0",
 "ellipses differ",
-"numbers differ",
-"brackets differ",
 "back-translation recall 0.00",
 "meaning: garbled extraction: title and text mix commentary, a numbered heading and the prayer; kept in English"
 ],
@@ -7602,11 +7583,8 @@
 "ok": false,
 "recall": 0.0,
 "problems": [
-"lines 3≠1",
-"sentences 3≠0",
+"sentences 1≠0",
 "ellipses differ",
-"numbers differ",
-"brackets differ",
 "back-translation recall 0.00",
 "meaning: garbled extraction: title and text mix commentary, a numbered heading and the prayer; kept in English"
 ],
@@ -7619,11 +7597,8 @@
 "ok": false,
 "recall": 0.0,
 "problems": [
-"lines 3≠1",
-"sentences 3≠0",
+"sentences 1≠0",
 "ellipses differ",
-"numbers differ",
-"brackets differ",
 "back-translation recall 0.00",
 "meaning: garbled extraction: title and text mix commentary, a numbered heading and the prayer; kept in English"
 ],
@@ -7636,11 +7611,8 @@
 "ok": false,
 "recall": 0.0,
 "problems": [
-"lines 3≠1",
-"sentences 3≠0",
+"sentences 1≠0",
 "ellipses differ",
-"numbers differ",
-"brackets differ",
 "back-translation recall 0.00",
 "meaning: garbled extraction: title and text mix commentary, a numbered heading and the prayer; kept in English"
 ],
@@ -7653,10 +7625,8 @@
 "ok": false,
 "recall": 0.0,
 "problems": [
-"sentences 3≠0",
+"sentences 1≠0",
 "ellipses differ",
-"numbers differ",
-"brackets differ",
 "back-translation recall 0.00",
 "meaning: garbled extraction: title and text mix commentary, a numbered heading and the prayer; kept in English"
 ],
@@ -7669,10 +7639,8 @@
 "ok": false,
 "recall": 0.0,
 "problems": [
-"sentences 3≠0",
+"sentences 1≠0",
 "ellipses differ",
-"numbers differ",
-"brackets differ",
 "back-translation recall 0.00",
 "meaning: garbled extraction: title and text mix commentary, a numbered heading and the prayer; kept in English"
 ],
@@ -7685,10 +7653,8 @@
 "ok": false,
 "recall": 0.0,
 "problems": [
-"sentences 3≠0",
+"sentences 1≠0",
 "ellipses differ",
-"numbers differ",
-"brackets differ",
 "back-translation recall 0.00",
 "meaning: garbled extraction: title and text mix commentary, a numbered heading and the prayer; kept in English"
 ],
@@ -7701,10 +7667,8 @@
 "ok": false,
 "recall": 0.0,
 "problems": [
-"sentences 3≠0",
+"sentences 1≠0",
 "ellipses differ",
-"numbers differ",
-"brackets differ",
 "back-translation recall 0.00",
 "meaning: garbled extraction: title and text mix commentary, a numbered heading and the prayer; kept in English"
 ],
@@ -8265,11 +8229,8 @@
 "ok": false,
 "recall": 0.0,
 "problems": [
-"lines 4≠1",
-"sentences 2≠0",
-"ellipses differ",
+"sentences 3≠0",
 "back-translation recall 0.00",
-"excluded (copyright/Creed/Act of Contrition)",
 "meaning: copyrighted: USCCB New Year blessing from the Book of Blessings (ICEL/USCCB); kept in English"
 ],
 "title": "",
@@ -8281,11 +8242,8 @@
 "ok": false,
 "recall": 0.0,
 "problems": [
-"lines 4≠1",
-"sentences 2≠0",
-"ellipses differ",
+"sentences 3≠0",
 "back-translation recall 0.00",
-"excluded (copyright/Creed/Act of Contrition)",
 "meaning: copyrighted: USCCB New Year blessing from the Book of Blessings (ICEL/USCCB); kept in English"
 ],
 "title": "",
@@ -8297,11 +8255,8 @@
 "ok": false,
 "recall": 0.0,
 "problems": [
-"lines 4≠1",
-"sentences 2≠0",
-"ellipses differ",
+"sentences 3≠0",
 "back-translation recall 0.00",
-"excluded (copyright/Creed/Act of Contrition)",
 "meaning: copyrighted: USCCB New Year blessing from the Book of Blessings (ICEL/USCCB); kept in English"
 ],
 "title": "",
@@ -8313,11 +8268,8 @@
 "ok": false,
 "recall": 0.0,
 "problems": [
-"lines 4≠1",
-"sentences 2≠0",
-"ellipses differ",
+"sentences 3≠0",
 "back-translation recall 0.00",
-"excluded (copyright/Creed/Act of Contrition)",
 "meaning: copyrighted: USCCB New Year blessing from the Book of Blessings (ICEL/USCCB); kept in English"
 ],
 "title": "",
@@ -8687,7 +8639,7 @@
 "id": "cpl-0596",
 "lang": "es",
 "ok": true,
-"recall": 0.9,
+"recall": 0.88,
 "problems": [],
 "title": "Palabras de san Pablo",
 "back": "I discipline my body and bring it into subjection… I can do all things in Christ who strengthens me."
@@ -8696,7 +8648,7 @@
 "id": "cpl-0596",
 "lang": "fr",
 "ok": true,
-"recall": 0.9,
+"recall": 0.88,
 "problems": [],
 "title": "Paroles de saint Paul",
 "back": "I discipline my body and bring it into subjection… I can do all things in him who strengthens me, Christ."
@@ -8705,7 +8657,7 @@
 "id": "cpl-0596",
 "lang": "pt",
 "ok": true,
-"recall": 0.9,
+"recall": 0.88,
 "problems": [],
 "title": "Palavras de São Paulo",
 "back": "I discipline my body and bring it into subjection… I can do all things in Christ who strengthens me."
@@ -8714,7 +8666,7 @@
 "id": "cpl-0596",
 "lang": "it",
 "ok": true,
-"recall": 0.9,
+"recall": 0.88,
 "problems": [],
 "title": "Parole di san Paolo",
 "back": "I discipline my body and bring it into subjection… I can do all things in Christ who gives me strength."
@@ -8794,36 +8746,44 @@
 {
 "id": "cpl-0599",
 "lang": "es",
-"ok": true,
-"recall": 0.92,
-"problems": [],
+"ok": false,
+"recall": 0.62,
+"problems": [
+"sentences 3≠2"
+],
 "title": "Oración basada en Josué 1:9",
 "back": "Be strong and courageous; do not be afraid nor be dismayed, for the Lord your God is with you wherever you go. Lord, steady my heart before this important moment."
 },
 {
 "id": "cpl-0599",
 "lang": "fr",
-"ok": true,
-"recall": 1.0,
-"problems": [],
+"ok": false,
+"recall": 0.62,
+"problems": [
+"sentences 3≠2"
+],
 "title": "Prière inspirée de Josué 1, 9",
 "back": "Be strong and courageous; do not be frightened and do not be dismayed, for the Lord your God is with you wherever you go. Lord, steady my heart before this important moment."
 },
 {
 "id": "cpl-0599",
 "lang": "pt",
-"ok": true,
-"recall": 1.0,
-"problems": [],
+"ok": false,
+"recall": 0.62,
+"problems": [
+"sentences 3≠2"
+],
 "title": "Oração baseada em Josué 1,9",
 "back": "Be strong and courageous; do not be frightened nor dismayed, for the Lord your God is with you wherever you go. Lord, steady my heart before this important moment."
 },
 {
 "id": "cpl-0599",
 "lang": "it",
-"ok": true,
-"recall": 1.0,
-"problems": [],
+"ok": false,
+"recall": 0.62,
+"problems": [
+"sentences 3≠2"
+],
 "title": "Preghiera da Giosuè 1,9",
 "back": "Be strong and courageous; do not be frightened and do not be dismayed, for the Lord your God is with you wherever you go. Lord, steady my heart before this important moment."
 },

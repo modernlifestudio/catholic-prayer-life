@@ -448,6 +448,15 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       ),
                     ),
                     SettingsRow(
+                      S12.t('ackTitle'),
+                      key: const Key('settings-acknowledgements'),
+                      trailing: const SettingsChevron(),
+                      onTap: () => _openInfo(
+                        S12.t('ackTitle'),
+                        AppStrings.acknowledgements,
+                      ),
+                    ),
+                    SettingsRow(
                       AppStrings.rowContact,
                       trailing: const SettingsChevron(),
                       onTap: () => _openContact()

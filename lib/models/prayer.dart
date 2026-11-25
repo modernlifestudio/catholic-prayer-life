@@ -8,6 +8,7 @@ class Prayer {
     this.contentLanguage = 'en',
     this.excerpt = false,
     this.bookId,
+    this.replacedSource,
   });
 
   final String title;
@@ -28,6 +29,10 @@ class Prayer {
 
   /// Set for a unit taken from the manuscript audit. Null for the original library.
   final String? bookId;
+
+  /// Set when the app shows a public-domain or fresh translation instead of
+  /// the printed wording (see docs/book-replacement-texts.md). Names the source.
+  final String? replacedSource;
 
   static const String _paragraphBreak = '\n\n';
 

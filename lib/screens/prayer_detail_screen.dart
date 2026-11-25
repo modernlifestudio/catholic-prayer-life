@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:share_plus/share_plus.dart';
 
+import '../core/s12.dart';
 import '../core/app_assets.dart';
 import '../core/app_colors.dart';
 import '../core/entitlement.dart';
@@ -637,6 +638,14 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
             prayer.attribution,
             style: scale.scaled(AppTextStyles.attribution),
           ),
+          if (original.replacedSource != null) ...<Widget>[
+            const SizedBox(height: AppSpacing.gap6),
+            Text(
+              S12.t('replacedLine'),
+              key: const Key('prayer-replaced-line'),
+              style: AppTextStyles.secondary,
+            ),
+          ],
           const SizedBox(height: AppSpacing.gap24),
           ..._body(prayer),
           const SizedBox(height: AppSpacing.gap16),
