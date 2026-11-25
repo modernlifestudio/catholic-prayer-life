@@ -169,6 +169,46 @@
 "src": "M",
 "title": "De profundis (Salmo 130) por las almas santas",
 "text": "Desde lo hondo a ti clamo, Señor; ¡Señor, escucha mi voz!\nEstén atentos tus oídos a la voz de mi súplica.\nSi llevas cuenta de los delitos, Señor, ¿quién podrá resistir?\nPero de ti procede el perdón, para que seas temido.\nConfío en el Señor; mi alma espera en su palabra, más que el centinela la aurora. Amén."
+},
+"cpl-0634": {
+"src": "M",
+"title": "Oración en el aniversario de un difunto",
+"text": "Oh Dios de todo consuelo, en este aniversario de la muerte de N., recordamos con amor y gratitud el don de su vida entre nosotros. Nos lo/la diste como familia y amigo/amiga; ahora lo/la sostienes en tu abrazo eterno. Mira con misericordia su alma. Si aún espera la visión plena de tu rostro, purifícalo/purifícala de toda huella de pecado por la Sangre salvadora de tu Hijo. Acógelo/acógela pronto en la alegría del cielo… Consuela a todos los que todavía lloran su ausencia, y llena nuestros corazones de esperanza en la resurrección prometida a todos los que creen. Amén."
+},
+"cpl-0635": {
+"src": "M",
+"title": "Oración en el aniversario de una sepultura",
+"text": "(colecta litúrgica tradicional)\nOh Dios, Señor de la misericordia y del perdón, concede al alma de tu siervo N., cuyo aniversario de sepultura conmemoramos, el lugar del refrigerio, la dicha del descanso y el resplandor de la luz. Por nuestro Señor Jesucristo… Amén."
+},
+"cpl-0689": {
+"src": "M",
+"title": "Oración tradicional de Adviento (en el espíritu del Rorate Caeli)",
+"text": "Destilad, cielos, el rocío de lo alto, y que las nubes lluevan al Justo; ábrase la tierra y brote el Salvador. Ven, Señor Jesús, y no tardes. Amén."
+},
+"cpl-0690": {
+"src": "M",
+"title": "Breve jaculatoria de Adviento",
+"text": "Ven, Señor Jesús. Maranatha. Amén."
+},
+"cpl-0694": {
+"src": "M",
+"title": "Oración tradicional para el Año Nuevo",
+"text": "Oh Dios, que por el nacimiento de tu Hijo has comenzado la obra de nuestra redención, concédenos que, al comenzar este nuevo año, crezcamos en la vida de la gracia y lleguemos finalmente a la plenitud de tu gloria. Por Cristo nuestro Señor. Amén."
+},
+"cpl-0695": {
+"src": "M",
+"title": "Oración de consagración para el Año Nuevo",
+"text": "Señor, al comenzar este nuevo año, pongo en tus manos cada día, cada hora y cada momento. Guía mis pasos, purifica mis intenciones y haz que todo lo que haga sea para tu gloria. Amén."
+},
+"cpl-0696": {
+"src": "M",
+"title": "Breve jaculatoria de Año Nuevo",
+"text": "Jesús, sé el Señor de este nuevo año. Amén."
+},
+"cpl-0636": {
+"src": "M",
+"title": "Oración tradicional en un aniversario de muerte",
+"text": "Dale, Señor, a N. el descanso eterno, y brille para él/ella la luz perpetua. Descanse en paz. Amén. Que su alma y las almas de todos los fieles difuntos, por la misericordia de Dios, descansen en paz. Amén."
 }
 },
 "fr": {
@@ -341,6 +381,46 @@
 "src": "M",
 "title": "De profundis (Psaume 130) pour les âmes du Purgatoire",
 "text": "Des profondeurs je crie vers toi, Seigneur ; Seigneur, écoute ma voix !\nQue ton oreille se fasse attentive à la voix de ma supplication.\nSi tu retiens les fautes, Seigneur, qui donc subsistera ?\nMais près de toi se trouve le pardon, pour que l’on te craigne.\nJ’espère dans le Seigneur ; mon âme attend sa parole, plus que les veilleurs n’attendent l’aurore. Amen."
+},
+"cpl-0635": {
+"src": "M",
+"title": "Prière pour l’anniversaire d’une inhumation",
+"text": "(oraison liturgique traditionnelle)\nÔ Dieu, Seigneur de la miséricorde et du pardon, accorde à l’âme de ton serviteur N., dont nous commémorons l’anniversaire de l’inhumation, le lieu du rafraîchissement, la béatitude du repos et la clarté de la lumière. Par notre Seigneur Jésus-Christ… Amen."
+},
+"cpl-0636": {
+"src": "M",
+"title": "Prière traditionnelle pour un anniversaire de décès",
+"text": "Donne à N., Seigneur, le repos éternel, et que la lumière sans déclin brille sur lui/elle. Qu’il/elle repose en paix. Amen. Que son âme et les âmes de tous les fidèles défunts, par la miséricorde de Dieu, reposent en paix. Amen."
+},
+"cpl-0689": {
+"src": "M",
+"title": "Prière traditionnelle de l’Avent (dans l’esprit du Rorate Caeli)",
+"text": "Cieux, répandez d’en haut votre rosée, et que les nuées fassent pleuvoir le Juste ; que la terre s’ouvre et fasse germer le Sauveur. Viens, Seigneur Jésus, ne tarde pas. Amen."
+},
+"cpl-0690": {
+"src": "M",
+"title": "Courte invocation de l’Avent",
+"text": "Viens, Seigneur Jésus. Maranatha. Amen."
+},
+"cpl-0694": {
+"src": "M",
+"title": "Prière traditionnelle pour la nouvelle année",
+"text": "Ô Dieu, qui par la naissance de ton Fils as commencé l’œuvre de notre rédemption, accorde-nous, en commençant cette nouvelle année, de grandir dans la vie de la grâce et de parvenir enfin à la plénitude de ta gloire. Par le Christ notre Seigneur. Amen."
+},
+"cpl-0695": {
+"src": "M",
+"title": "Prière de consécration pour la nouvelle année",
+"text": "Seigneur, en ce début d’année, je remets entre tes mains chaque jour, chaque heure et chaque instant. Guide mes pas, purifie mes intentions, et que tout ce que je fais soit fait pour ta gloire. Amen."
+},
+"cpl-0696": {
+"src": "M",
+"title": "Courte invocation pour la nouvelle année",
+"text": "Jésus, sois le Seigneur de cette nouvelle année. Amen."
+},
+"cpl-0634": {
+"src": "M",
+"title": "Prière pour l’anniversaire d’un défunt",
+"text": "Ô Dieu de toute consolation, en cet anniversaire de la mort de N., nous nous souvenons avec amour et gratitude du don de sa vie parmi nous. Tu nous l’as donné/donnée comme parent et ami/amie ; tu le/la tiens maintenant dans ton étreinte éternelle. Regarde son âme avec miséricorde. S’il/si elle attend encore la pleine vision de ta face, purifie-le/purifie-la de toute trace de péché par le Sang sauveur de ton Fils. Accueille-le/accueille-la bientôt dans la joie du ciel… Console tous ceux qui pleurent encore son absence, et remplis nos cœurs d’espérance en la résurrection promise à tous ceux qui croient. Amen."
 }
 },
 "pt": {
@@ -513,6 +593,46 @@
 "src": "M",
 "title": "De profundis (Salmo 130) pelas almas do Purgatório",
 "text": "Das profundezas clamo a Ti, Senhor; Senhor, escuta a minha voz!\nEstejam atentos os Teus ouvidos à voz da minha súplica.\nSe Tu, Senhor, tomares conta das iniquidades, Senhor, quem poderá subsistir?\nMas em Ti está o perdão, para que sejas reverenciado.\nConfio no Senhor; a minha alma espera pela Sua palavra, mais do que as sentinelas esperam pela aurora. Amém."
+},
+"cpl-0634": {
+"src": "M",
+"title": "Oração no aniversário de um falecido",
+"text": "Ó Deus de toda a consolação, neste aniversário da morte de N., recordamos com amor e gratidão o dom da sua vida entre nós. Tu no-lo/no-la deste como família e amigo/amiga; agora o/a seguras no Teu abraço eterno. Olha com misericórdia para a sua alma. Se ainda espera a visão plena da Tua face, purifica-o/purifica-a de todo o vestígio de pecado pelo Sangue salvador do Teu Filho. Acolhe-o/acolhe-a em breve na alegria do céu… Consola todos os que ainda choram a sua ausência, e enche os nossos corações de esperança na ressurreição prometida a todos os que creem. Amém."
+},
+"cpl-0635": {
+"src": "M",
+"title": "Oração no aniversário de um sepultamento",
+"text": "(coleta litúrgica tradicional)\nÓ Deus, Senhor da misericórdia e do perdão, concede à alma do Teu servo N., cujo aniversário de sepultamento comemoramos, o lugar do refrigério, a felicidade do descanso e o esplendor da luz. Por Nosso Senhor Jesus Cristo… Amém."
+},
+"cpl-0636": {
+"src": "M",
+"title": "Oração tradicional num aniversário de falecimento",
+"text": "Dai a N., Senhor, o eterno descanso, e a luz perpétua o/a ilumine. Descanse em paz. Amém. Que a sua alma e as almas de todos os fiéis defuntos, pela misericórdia de Deus, descansem em paz. Amém."
+},
+"cpl-0689": {
+"src": "M",
+"title": "Oração tradicional do Advento (no espírito do Rorate Caeli)",
+"text": "Céus, derramai do alto o orvalho, e as nuvens chovam o Justo; abra-se a terra e germine o Salvador. Vem, Senhor Jesus, e não tardes. Amém."
+},
+"cpl-0690": {
+"src": "M",
+"title": "Breve jaculatória do Advento",
+"text": "Vem, Senhor Jesus. Maranatha. Amém."
+},
+"cpl-0694": {
+"src": "M",
+"title": "Oração tradicional para o Ano Novo",
+"text": "Ó Deus, que pelo nascimento do Teu Filho começaste a obra da nossa redenção, concede-nos que, ao começarmos este novo ano, cresçamos na vida da graça e cheguemos finalmente à plenitude da Tua glória. Por Cristo nosso Senhor. Amém."
+},
+"cpl-0695": {
+"src": "M",
+"title": "Oração de consagração para o Ano Novo",
+"text": "Senhor, ao começar este novo ano, coloco nas Tuas mãos cada dia, cada hora e cada momento. Guia os meus passos, purifica as minhas intenções e faz que tudo o que eu fizer seja feito para a Tua glória. Amém."
+},
+"cpl-0696": {
+"src": "M",
+"title": "Breve jaculatória de Ano Novo",
+"text": "Jesus, sê o Senhor deste novo ano. Amém."
 }
 },
 "it": {
@@ -685,6 +805,46 @@
 "src": "M",
 "title": "De profundis (Salmo 130) per le anime del Purgatorio",
 "text": "Dal profondo a te grido, o Signore; Signore, ascolta la mia voce!\nSiano i tuoi orecchi attenti alla voce della mia supplica.\nSe consideri le colpe, Signore, chi potrà resistere?\nMa presso di te è il perdono, perché tu sia temuto.\nIo confido nel Signore; l’anima mia attende la sua parola, più che le sentinelle l’aurora. Amen."
+},
+"cpl-0634": {
+"src": "M",
+"title": "Preghiera nell’anniversario di un defunto",
+"text": "O Dio di ogni consolazione, in questo anniversario della morte di N., ricordiamo con amore e gratitudine il dono della sua vita tra noi. Ce l’hai donato/donata come familiare e amico/amica; ora lo/la tieni nel tuo abbraccio eterno. Guarda con misericordia la sua anima. Se ancora attende la piena visione del tuo volto, purificalo/purificala da ogni traccia di peccato mediante il Sangue salvifico di tuo Figlio. Accoglilo/accoglila presto nella gioia del cielo… Consola tutti coloro che ancora piangono la sua assenza, e riempi i nostri cuori di speranza nella risurrezione promessa a tutti i credenti. Amen."
+},
+"cpl-0635": {
+"src": "M",
+"title": "Preghiera nell’anniversario di una sepoltura",
+"text": "(colletta liturgica tradizionale)\nO Dio, Signore della misericordia e del perdono, concedi all’anima del tuo servo N., di cui commemoriamo l’anniversario della sepoltura, il luogo del refrigerio, la beatitudine del riposo e lo splendore della luce. Per il nostro Signore Gesù Cristo… Amen."
+},
+"cpl-0636": {
+"src": "M",
+"title": "Preghiera tradizionale in un anniversario di morte",
+"text": "L’eterno riposo dona a N., o Signore, e splenda a lui/lei la luce perpetua. Riposi in pace. Amen. La sua anima e le anime di tutti i fedeli defunti, per la misericordia di Dio, riposino in pace. Amen."
+},
+"cpl-0689": {
+"src": "M",
+"title": "Preghiera tradizionale d’Avvento (nello spirito del Rorate Caeli)",
+"text": "Stillate, cieli, dall’alto la rugiada, e le nubi piovano il Giusto; si apra la terra e germogli il Salvatore. Vieni, Signore Gesù, e non tardare. Amen."
+},
+"cpl-0690": {
+"src": "M",
+"title": "Breve giaculatoria d’Avvento",
+"text": "Vieni, Signore Gesù. Maranatha. Amen."
+},
+"cpl-0694": {
+"src": "M",
+"title": "Preghiera tradizionale per il nuovo anno",
+"text": "O Dio, che con la nascita del tuo Figlio hai dato inizio all’opera della nostra redenzione, concedi che, cominciando questo nuovo anno, cresciamo nella vita della grazia e giungiamo infine alla pienezza della tua gloria. Per Cristo nostro Signore. Amen."
+},
+"cpl-0695": {
+"src": "M",
+"title": "Preghiera di affidamento per il nuovo anno",
+"text": "Signore, all’inizio di questo nuovo anno, metto nelle tue mani ogni giorno, ogni ora e ogni istante. Guida i miei passi, purifica le mie intenzioni e fa’ che tutto ciò che compio sia per la tua gloria. Amen."
+},
+"cpl-0696": {
+"src": "M",
+"title": "Breve giaculatoria per il nuovo anno",
+"text": "Gesù, sii il Signore di questo nuovo anno. Amen."
 }
 }
 }
