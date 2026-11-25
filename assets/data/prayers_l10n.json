@@ -514,6 +514,46 @@
 "src": "M",
 "title": "Oración a san Maximiliano Kolbe por quienes sufren una adicción",
 "text": "San Maximiliano Kolbe, tú que ofreciste tu vida en lugar de otro y soportaste los horrores de un campo de concentración, intercede por quienes están atados por una adicción. Obtén para ellos la gracia de la liberación y la fuerza para vivir en la libertad de los hijos de Dios. Amén."
+},
+"cpl-0178": {
+"src": "M",
+"title": "Oración por la curación de heridas traumáticas",
+"text": "Señor Jesús, viniste a sanar los corazones destrozados y a vendar sus heridas. Te pido que camines conmigo a través de los recuerdos del trauma que todavía causan dolor. Toca esos lugares con tu amor sanador, lleva tu luz a la oscuridad y devuélveme la paz. Amén."
+},
+"cpl-0179": {
+"src": "M",
+"title": "Oración para liberarse de los efectos de un trauma",
+"text": "Sagrado Corazón de Jesús, pongo en ti cada recuerdo, cada miedo y cada reacción de un trauma pasado que todavía me ata. Purifícame, libérame y lléname de tu paz. Enséñame a vivir el momento presente bajo la protección de tu amor. Amén."
+},
+"cpl-0180": {
+"src": "M",
+"title": "Oración de entrega después de un trauma",
+"text": "Jesús, te confío todo lo que el trauma rompió. Solo tú puedes hacer nuevas todas las cosas. Sana lo que está herido, restaura lo que se perdió y dame la gracia de perdonar y de ser libre. Amén."
+},
+"cpl-0182": {
+"src": "M",
+"title": "Oración por una muerte en paz",
+"text": "Señor Jesucristo, por los sufrimientos que soportaste por nosotros en la Cruz, concede a este siervo tuyo una muerte santa y en paz. Que los ángeles lo/la lleven al Paraíso, y que los mártires lo/la reciban a su llegada. Amén."
+},
+"cpl-0183": {
+"src": "M",
+"title": "Triple invocación tradicional a la Sagrada Familia",
+"text": "(por los moribundos)\nJesús, José y María, os doy el corazón y el alma mía.\nJesús, José y María, asistidme en mi última agonía.\nJesús, José y María, expire en paz con vosotros el alma mía. Amén."
+},
+"cpl-0184": {
+"src": "M",
+"title": "Oración por quienes cuidan a los enfermos",
+"text": "Dios de compasión, bendice a quienes sirven a los enfermos, especialmente las manos y los corazones de los médicos, las enfermeras y los familiares que cuidan a los que sufren. Dales fuerza cuando estén cansados, paciencia cuando sean probados y la alegría de saber que, al servir a los enfermos, sirven a Cristo mismo. Amén."
+},
+"cpl-0185": {
+"src": "M",
+"title": "Oración a san Camilo por los cuidadores",
+"text": "San Camilo, que dedicaste tu vida al cuidado de los enfermos y enseñaste que hay que tratarlos como a Cristo mismo, intercede por todos los cuidadores. Obtén para ellos la fuerza, la compasión y la perseverancia que necesitan. Amén."
+},
+"cpl-0186": {
+"src": "M",
+"title": "Oración para dar fuerza a los cuidadores",
+"text": "Señor, tú conoces las cargas ocultas de quienes cuidan a los enfermos día tras día. Renueva sus fuerzas, calma sus inquietudes y haz que sientan tu presencia en cada gesto de servicio. Que encuentren descanso en ti. Amén."
 }
 },
 "fr": {
@@ -1031,6 +1071,46 @@
 "src": "M",
 "title": "Prière à saint Maximilien Kolbe pour les personnes dépendantes",
 "text": "Saint Maximilien Kolbe, toi qui as offert ta vie à la place d’un autre et enduré les horreurs d’un camp de concentration, intercède pour ceux qui sont enchaînés par une dépendance. Obtiens-leur la grâce de la libération et la force de vivre dans la liberté des enfants de Dieu. Amen."
+},
+"cpl-0178": {
+"src": "M",
+"title": "Prière pour la guérison des blessures d’un traumatisme",
+"text": "Seigneur Jésus, tu es venu guérir les cœurs brisés et panser leurs blessures. Je te demande de marcher avec moi à travers les souvenirs du traumatisme qui font encore souffrir. Touche ces lieux de ton amour qui guérit, apporte ta lumière dans les ténèbres et rends-moi la paix. Amen."
+},
+"cpl-0179": {
+"src": "M",
+"title": "Prière pour être libéré des effets d’un traumatisme",
+"text": "Sacré-Cœur de Jésus, je dépose en toi chaque souvenir, chaque peur et chaque réaction d’un traumatisme passé qui me lie encore. Purifie-moi, libère-moi et remplis-moi de ta paix. Apprends-moi à vivre le moment présent sous la protection de ton amour. Amen."
+},
+"cpl-0180": {
+"src": "M",
+"title": "Prière de confiance après un traumatisme",
+"text": "Jésus, je te confie tout ce que le traumatisme a brisé. Toi seul peux faire toutes choses nouvelles. Guéris ce qui est blessé, relève ce qui a été perdu et donne-moi la grâce de pardonner et d’être libre. Amen."
+},
+"cpl-0182": {
+"src": "M",
+"title": "Prière pour une mort paisible",
+"text": "Seigneur Jésus-Christ, par les souffrances que tu as endurées pour nous sur la Croix, accorde à ton serviteur une mort paisible et sainte. Que les anges le/la conduisent au Paradis, et que les martyrs l’accueillent à son arrivée. Amen."
+},
+"cpl-0183": {
+"src": "M",
+"title": "Triple invocation traditionnelle à la Sainte Famille",
+"text": "(pour les mourants)\nJésus, Marie, Joseph, je vous donne mon cœur et mon âme.\nJésus, Marie, Joseph, assistez-moi dans ma dernière agonie.\nJésus, Marie, Joseph, que je rende en paix mon âme avec vous. Amen."
+},
+"cpl-0184": {
+"src": "M",
+"title": "Prière pour ceux qui soignent les malades",
+"text": "Dieu de compassion, bénis ceux qui servent les malades, en particulier les mains et les cœurs des médecins, des infirmiers et des membres de la famille qui prennent soin des souffrants. Donne-leur la force quand ils sont las, la patience quand ils sont éprouvés, et la joie de savoir qu’en servant les malades ils servent le Christ lui-même. Amen."
+},
+"cpl-0185": {
+"src": "M",
+"title": "Prière à saint Camille pour les aidants",
+"text": "Saint Camille, toi qui as consacré ta vie au soin des malades et enseigné qu’il faut les traiter comme le Christ lui-même, intercède pour tous les aidants. Obtiens-leur la force, la compassion et la persévérance dont ils ont besoin. Amen."
+},
+"cpl-0186": {
+"src": "M",
+"title": "Prière pour fortifier les aidants",
+"text": "Seigneur, tu connais les fardeaux cachés de ceux qui soignent les malades jour après jour. Renouvelle leurs forces, apaise leurs inquiétudes et fais-leur sentir ta présence dans chaque geste de service. Qu’ils trouvent le repos en toi. Amen."
 }
 },
 "pt": {
@@ -1548,6 +1628,46 @@
 "src": "M",
 "title": "Oração a São Maximiliano Kolbe pelos que sofrem de dependência",
 "text": "São Maximiliano Kolbe, vós que oferecestes a vida no lugar de outro e suportastes os horrores de um campo de concentração, intercedei por aqueles que estão presos a uma dependência. Alcançai-lhes a graça da libertação e a força para viver na liberdade dos filhos de Deus. Amém."
+},
+"cpl-0178": {
+"src": "M",
+"title": "Oração pela cura de feridas traumáticas",
+"text": "Senhor Jesus, vieste curar os corações despedaçados e tratar as suas feridas. Peço-Te que caminhes comigo através das memórias do trauma que ainda causam dor. Toca esses lugares com o Teu amor que cura, leva a Tua luz às trevas e restitui-me a paz. Amém."
+},
+"cpl-0179": {
+"src": "M",
+"title": "Oração para a libertação dos efeitos de um trauma",
+"text": "Sagrado Coração de Jesus, coloco em Ti cada memória, cada medo e cada reação de um trauma passado que ainda me prende. Purifica-me, liberta-me e enche-me da Tua paz. Ensina-me a viver o momento presente sob a proteção do Teu amor. Amém."
+},
+"cpl-0180": {
+"src": "M",
+"title": "Oração de entrega depois de um trauma",
+"text": "Jesus, confio-Te tudo o que foi quebrado pelo trauma. Só Tu podes fazer novas todas as coisas. Cura o que está ferido, restaura o que se perdeu e dá-me a graça de perdoar e de ser livre. Amém."
+},
+"cpl-0182": {
+"src": "M",
+"title": "Oração por uma morte em paz",
+"text": "Senhor Jesus Cristo, pelos sofrimentos que suportaste por nós na Cruz, concede a este Teu servo uma morte serena e santa. Que os anjos o/a conduzam ao Paraíso, e que os mártires o/a recebam à sua chegada. Amém."
+},
+"cpl-0183": {
+"src": "M",
+"title": "Tripla invocação tradicional à Sagrada Família",
+"text": "(pelos moribundos)\nJesus, Maria e José, eu vos dou o meu coração e a minha alma.\nJesus, Maria e José, assisti-me na minha última agonia.\nJesus, Maria e José, expire em paz entre vós a minha alma. Amém."
+},
+"cpl-0184": {
+"src": "M",
+"title": "Oração por quem cuida dos doentes",
+"text": "Deus de compaixão, abençoa aqueles que servem os doentes, especialmente as mãos e os corações dos médicos, enfermeiros e familiares que cuidam dos que sofrem. Dá-lhes força quando estão cansados, paciência quando são provados e a alegria de saber que, ao servir os doentes, servem o próprio Cristo. Amém."
+},
+"cpl-0185": {
+"src": "M",
+"title": "Oração a São Camilo pelos cuidadores",
+"text": "São Camilo, que dedicastes a vida ao cuidado dos doentes e ensinastes que eles devem ser tratados como o próprio Cristo, intercedei por todos os cuidadores. Alcançai-lhes a força, a compaixão e a perseverança de que precisam. Amém."
+},
+"cpl-0186": {
+"src": "M",
+"title": "Oração por força para os cuidadores",
+"text": "Senhor, Tu conheces os fardos ocultos daqueles que cuidam dos doentes dia após dia. Renova as suas forças, acalma as suas ansiedades e faz que sintam a Tua presença em cada gesto de serviço. Que encontrem descanso em Ti. Amém."
 }
 },
 "it": {
@@ -2065,6 +2185,46 @@
 "src": "M",
 "title": "Preghiera a san Massimiliano Kolbe per chi vive una dipendenza",
 "text": "San Massimiliano Kolbe, tu che hai offerto la tua vita al posto di un altro e hai sopportato gli orrori di un campo di concentramento, intercedi per coloro che sono legati da una dipendenza. Ottieni loro la grazia della liberazione e la forza di vivere nella libertà dei figli di Dio. Amen."
+},
+"cpl-0178": {
+"src": "M",
+"title": "Preghiera per la guarigione delle ferite di un trauma",
+"text": "Signore Gesù, sei venuto a guarire i cuori spezzati e a fasciare le loro ferite. Ti chiedo di camminare con me attraverso i ricordi del trauma che ancora fanno soffrire. Tocca quei luoghi con il tuo amore che guarisce, porta la tua luce nelle tenebre e ridonami la pace. Amen."
+},
+"cpl-0179": {
+"src": "M",
+"title": "Preghiera per essere liberati dagli effetti di un trauma",
+"text": "Sacro Cuore di Gesù, depongo in te ogni ricordo, ogni paura e ogni reazione di un trauma passato che ancora mi lega. Purificami, liberami e riempimi della tua pace. Insegnami a vivere il momento presente sotto la protezione del tuo amore. Amen."
+},
+"cpl-0180": {
+"src": "M",
+"title": "Preghiera di affidamento dopo un trauma",
+"text": "Gesù, ti affido tutto ciò che il trauma ha spezzato. Tu solo puoi fare nuove tutte le cose. Guarisci ciò che è ferito, ristabilisci ciò che è andato perduto e dammi la grazia di perdonare e di essere libero. Amen."
+},
+"cpl-0182": {
+"src": "M",
+"title": "Preghiera per una morte serena",
+"text": "Signore Gesù Cristo, per le sofferenze che hai sopportato per noi sulla Croce, concedi a questo tuo servo una morte serena e santa. Gli angeli lo/la conducano in Paradiso, e i martiri lo/la accolgano al suo arrivo. Amen."
+},
+"cpl-0183": {
+"src": "M",
+"title": "Triplice invocazione tradizionale alla Santa Famiglia",
+"text": "(per i morenti)\nGesù, Giuseppe e Maria, vi dono il cuore e l’anima mia.\nGesù, Giuseppe e Maria, assistetemi nell’ultima agonia.\nGesù, Giuseppe e Maria, spiri in pace con voi l’anima mia. Amen."
+},
+"cpl-0184": {
+"src": "M",
+"title": "Preghiera per chi assiste i malati",
+"text": "Dio di compassione, benedici coloro che servono i malati, specialmente le mani e i cuori dei medici, degli infermieri e dei familiari che si prendono cura di chi soffre. Dona loro forza quando sono stanchi, pazienza quando sono messi alla prova e la gioia di sapere che, servendo i malati, servono Cristo stesso. Amen."
+},
+"cpl-0185": {
+"src": "M",
+"title": "Preghiera a san Camillo per chi assiste",
+"text": "San Camillo, che hai dedicato la tua vita alla cura dei malati e hai insegnato che vanno trattati come Cristo stesso, intercedi per tutti coloro che assistono. Ottieni loro la forza, la compassione e la perseveranza di cui hanno bisogno. Amen."
+},
+"cpl-0186": {
+"src": "M",
+"title": "Preghiera per dare forza a chi assiste",
+"text": "Signore, tu conosci i pesi nascosti di chi si prende cura dei malati giorno dopo giorno. Rinnova le loro forze, calma le loro ansie e fa’ che sentano la tua presenza in ogni gesto di servizio. Trovino riposo in te. Amen."
 }
 }
 }
