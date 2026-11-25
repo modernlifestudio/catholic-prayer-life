@@ -33,6 +33,7 @@ Future<void> font(String fam, List<String> files) async {
 
 void main() {
   setUpAll(() async {
+    // ignore: invalid_use_of_visible_for_testing_member
     SharedPreferences.setMockInitialValues(<String, Object>{});
     await AppStorage.init();
     AppStorage.setOnboardSeen();
