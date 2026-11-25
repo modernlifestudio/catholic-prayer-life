@@ -269,6 +269,61 @@
 "src": "M",
 "title": "Oración de espera en el Sábado Santo",
 "text": "Señor Jesús, como tú reposaste en el sepulcro, enséñame a esperar en silencio y confianza. Que este día de quietud prepare mi corazón para la alegría de tu Resurrección. Amén."
+},
+"cpl-0714": {
+"src": "M",
+"title": "Breve jaculatoria del Sábado Santo",
+"text": "Cristo yace en el sepulcro; esperamos con esperanza. Amén."
+},
+"cpl-0716": {
+"src": "M",
+"title": "Oración pascual de san Juan Crisóstomo (fragmento)",
+"text": "¡Cristo ha resucitado, y tú, oh muerte, has sido aniquilada! ¡Cristo ha resucitado, y los malignos han sido derribados! ¡Cristo ha resucitado, y los ángeles se alegran! ¡Cristo ha resucitado, y la vida ha sido liberada! ¡Cristo ha resucitado, y el sepulcro ha quedado vacío de muertos! Amén."
+},
+"cpl-0717": {
+"src": "M",
+"title": "Breve jaculatoria de Pascua",
+"text": "¡Cristo ha resucitado! ¡Verdaderamente ha resucitado! ¡Aleluya!"
+},
+"cpl-0719": {
+"src": "M",
+"title": "Oración de la Secuencia (Veni Sancte Spiritus, fragmento)",
+"text": "¡Ven, Espíritu Santo, ven! ¡Y desde tu morada celestial derrama un rayo de luz divina! ¡Ven, Padre de los pobres! ¡Ven, fuente de todos nuestros bienes! ¡Ven, brilla en nuestro interior! Amén."
+},
+"cpl-0720": {
+"src": "M",
+"title": "Breve jaculatoria de Pentecostés",
+"text": "Ven, Espíritu Santo, llena los corazones de tus fieles. Amén."
+},
+"cpl-0722": {
+"src": "M",
+"title": "Oración por la fidelidad en el Tiempo Ordinario",
+"text": "Señor, en el ritmo tranquilo de estos días ordinarios, ayúdame a permanecer fiel en la oración, en el trabajo y en el amor al prójimo. Que la vida oculta de Nazaret sea mi modelo, y que cada momento ordinario te sea ofrecido. Amén."
+},
+"cpl-0723": {
+"src": "M",
+"title": "Breve jaculatoria del Tiempo Ordinario",
+"text": "Jesús, santifica este día ordinario. Amén."
+},
+"cpl-0725": {
+"src": "M",
+"title": "Oración a todos los santos",
+"text": "Santos y santas de Dios, interceded por nosotros. Ayudadnos a seguir vuestro ejemplo de fidelidad y amor, para que también nosotros un día nos unamos a vuestra compañía en el cielo. Amén."
+},
+"cpl-0726": {
+"src": "M",
+"title": "Breve jaculatoria de Todos los Santos",
+"text": "Santos todos de Dios, rogad por nosotros. Amén."
+},
+"cpl-0727": {
+"src": "M",
+"title": "Oración tradicional por los fieles difuntos",
+"text": "Dales, Señor, el descanso eterno, y brille para ellos la luz perpetua. Descansen en paz. Amén."
+},
+"cpl-0729": {
+"src": "M",
+"title": "Oración basada en Sabiduría 3:1–3",
+"text": "Las almas de los justos están en la mano de Dios, y ningún tormento los alcanzará. A los ojos de los necios parecían haber muerto, pero ellos están en paz. Señor, concede esta paz a todos los fieles difuntos."
 }
 },
 "fr": {
@@ -541,6 +596,61 @@
 "src": "M",
 "title": "Prière d’attente le Samedi saint",
 "text": "Seigneur Jésus, toi qui as reposé dans le tombeau, apprends-moi à attendre dans le silence et la confiance. Que ce jour de calme prépare mon cœur à la joie de ta Résurrection. Amen."
+},
+"cpl-0714": {
+"src": "M",
+"title": "Courte invocation du Samedi saint",
+"text": "Le Christ repose au tombeau ; nous attendons dans l’espérance. Amen."
+},
+"cpl-0716": {
+"src": "M",
+"title": "Prière pascale de saint Jean Chrysostome (extrait)",
+"text": "Le Christ est ressuscité, et toi, ô mort, tu es anéantie ! Le Christ est ressuscité, et les démons sont terrassés ! Le Christ est ressuscité, et les anges se réjouissent ! Le Christ est ressuscité, et la vie est libérée ! Le Christ est ressuscité, et le tombeau est vidé de ses morts ! Amen."
+},
+"cpl-0717": {
+"src": "M",
+"title": "Courte invocation de Pâques",
+"text": "Le Christ est ressuscité ! Il est vraiment ressuscité ! Alléluia !"
+},
+"cpl-0719": {
+"src": "M",
+"title": "Prière de la Séquence (Veni Sancte Spiritus, extrait)",
+"text": "Viens, Esprit Saint, viens ! Et de ta demeure céleste répands un rayon de lumière divine ! Viens, Père des pauvres ! Viens, source de tous nos biens ! Viens briller en nos cœurs ! Amen."
+},
+"cpl-0720": {
+"src": "M",
+"title": "Courte invocation de la Pentecôte",
+"text": "Viens, Esprit Saint, remplis le cœur de tes fidèles. Amen."
+},
+"cpl-0722": {
+"src": "M",
+"title": "Prière pour la fidélité au Temps ordinaire",
+"text": "Seigneur, dans le rythme paisible de ces jours ordinaires, aide-moi à rester fidèle dans la prière, dans le travail et dans l’amour du prochain. Que la vie cachée de Nazareth soit mon modèle, et que chaque instant ordinaire te soit offert. Amen."
+},
+"cpl-0723": {
+"src": "M",
+"title": "Courte invocation du Temps ordinaire",
+"text": "Jésus, sanctifie ce jour ordinaire. Amen."
+},
+"cpl-0725": {
+"src": "M",
+"title": "Prière à tous les saints",
+"text": "Vous tous, saints et saintes de Dieu, intercédez pour nous. Aidez-nous à suivre votre exemple de fidélité et d’amour, afin qu’un jour nous aussi rejoignions votre compagnie au ciel. Amen."
+},
+"cpl-0726": {
+"src": "M",
+"title": "Courte invocation de la Toussaint",
+"text": "Vous tous, saints de Dieu, priez pour nous. Amen."
+},
+"cpl-0727": {
+"src": "M",
+"title": "Prière traditionnelle pour les fidèles défunts",
+"text": "Donne-leur, Seigneur, le repos éternel, et que la lumière sans déclin brille sur eux. Qu’ils reposent en paix. Amen."
+},
+"cpl-0729": {
+"src": "M",
+"title": "Prière d’après Sagesse 3, 1–3",
+"text": "Les âmes des justes sont dans la main de Dieu, et aucun tourment ne les atteindra. Aux yeux des insensés ils ont paru mourir, mais ils sont dans la paix. Seigneur, accorde cette paix à tous les fidèles défunts."
 }
 },
 "pt": {
@@ -813,6 +923,61 @@
 "src": "M",
 "title": "Oração de espera no Sábado Santo",
 "text": "Senhor Jesus, assim como repousaste no sepulcro, ensina-me a esperar em silêncio e confiança. Que este dia de quietude prepare o meu coração para a alegria da Tua Ressurreição. Amém."
+},
+"cpl-0714": {
+"src": "M",
+"title": "Breve jaculatória do Sábado Santo",
+"text": "Cristo jaz no sepulcro; esperamos com esperança. Amém."
+},
+"cpl-0716": {
+"src": "M",
+"title": "Oração pascal de São João Crisóstomo (excerto)",
+"text": "Cristo ressuscitou, e tu, ó morte, foste aniquilada! Cristo ressuscitou, e os malignos foram derrubados! Cristo ressuscitou, e os anjos se alegram! Cristo ressuscitou, e a vida foi libertada! Cristo ressuscitou, e o sepulcro ficou vazio dos seus mortos! Amém."
+},
+"cpl-0717": {
+"src": "M",
+"title": "Breve jaculatória da Páscoa",
+"text": "Cristo ressuscitou! Verdadeiramente ressuscitou! Aleluia!"
+},
+"cpl-0719": {
+"src": "M",
+"title": "Oração da Sequência (Veni Sancte Spiritus, excerto)",
+"text": "Vem, Espírito Santo, vem! E da Tua morada celeste derrama um raio de luz divina! Vem, Pai dos pobres! Vem, fonte de todos os nossos bens! Vem brilhar dentro de nós! Amém."
+},
+"cpl-0720": {
+"src": "M",
+"title": "Breve jaculatória de Pentecostes",
+"text": "Vinde, Espírito Santo, enchei os corações dos Vossos fiéis. Amém."
+},
+"cpl-0722": {
+"src": "M",
+"title": "Oração pela fidelidade no Tempo Comum",
+"text": "Senhor, no ritmo tranquilo destes dias comuns, ajuda-me a permanecer fiel na oração, no trabalho e no amor ao próximo. Que a vida oculta de Nazaré seja o meu modelo, e que cada momento comum Te seja oferecido. Amém."
+},
+"cpl-0723": {
+"src": "M",
+"title": "Breve jaculatória do Tempo Comum",
+"text": "Jesus, santifica este dia comum. Amém."
+},
+"cpl-0725": {
+"src": "M",
+"title": "Oração a todos os santos",
+"text": "Todos vós, santos e santas de Deus, intercedei por nós. Ajudai-nos a seguir o vosso exemplo de fidelidade e amor, para que também nós um dia nos juntemos à vossa companhia no céu. Amém."
+},
+"cpl-0726": {
+"src": "M",
+"title": "Breve jaculatória de Todos os Santos",
+"text": "Todos os santos de Deus, rogai por nós. Amém."
+},
+"cpl-0727": {
+"src": "M",
+"title": "Oração tradicional pelos fiéis defuntos",
+"text": "Dai-lhes, Senhor, o eterno descanso, e a luz perpétua os ilumine. Descansem em paz. Amém."
+},
+"cpl-0729": {
+"src": "M",
+"title": "Oração baseada em Sabedoria 3,1–3",
+"text": "As almas dos justos estão na mão de Deus, e nenhum tormento as atingirá. Aos olhos dos insensatos pareciam ter morrido, mas eles estão em paz. Senhor, concede esta paz a todos os fiéis defuntos."
 }
 },
 "it": {
@@ -1085,6 +1250,61 @@
 "src": "M",
 "title": "Preghiera ai piedi della Croce",
 "text": "Eccomi, o buono e dolcissimo Gesù, prostrato in ginocchio alla tua presenza; e con il più fervido desiderio dell’anima mia ti prego e ti supplico di imprimere nel mio cuore vivi sentimenti di fede, speranza e carità, vero pentimento dei miei peccati e fermo proposito di emendarmi. Amen."
+},
+"cpl-0714": {
+"src": "M",
+"title": "Breve giaculatoria del Sabato Santo",
+"text": "Cristo giace nel sepolcro; attendiamo nella speranza. Amen."
+},
+"cpl-0716": {
+"src": "M",
+"title": "Preghiera pasquale di san Giovanni Crisostomo (estratto)",
+"text": "Cristo è risorto, e tu, o morte, sei annientata! Cristo è risorto, e i maligni sono abbattuti! Cristo è risorto, e gli angeli esultano! Cristo è risorto, e la vita è liberata! Cristo è risorto, e il sepolcro è svuotato dei suoi morti! Amen."
+},
+"cpl-0717": {
+"src": "M",
+"title": "Breve giaculatoria di Pasqua",
+"text": "Cristo è risorto! È veramente risorto! Alleluia!"
+},
+"cpl-0719": {
+"src": "M",
+"title": "Preghiera della Sequenza (Veni Sancte Spiritus, estratto)",
+"text": "Vieni, Spirito Santo, vieni! E dalla tua dimora celeste effondi un raggio di luce divina! Vieni, Padre dei poveri! Vieni, fonte di ogni nostro bene! Vieni a risplendere nei nostri cuori! Amen."
+},
+"cpl-0720": {
+"src": "M",
+"title": "Breve giaculatoria di Pentecoste",
+"text": "Vieni, Santo Spirito, riempi i cuori dei tuoi fedeli. Amen."
+},
+"cpl-0722": {
+"src": "M",
+"title": "Preghiera per la fedeltà nel Tempo Ordinario",
+"text": "Signore, nel ritmo quieto di questi giorni ordinari, aiutami a restare fedele nella preghiera, nel lavoro e nell’amore del prossimo. La vita nascosta di Nazaret sia il mio modello, e ogni momento ordinario ti sia offerto. Amen."
+},
+"cpl-0723": {
+"src": "M",
+"title": "Breve giaculatoria del Tempo Ordinario",
+"text": "Gesù, santifica questo giorno ordinario. Amen."
+},
+"cpl-0725": {
+"src": "M",
+"title": "Preghiera a tutti i santi",
+"text": "Santi e sante di Dio, intercedete per noi. Aiutateci a seguire il vostro esempio di fedeltà e di amore, perché anche noi un giorno possiamo unirci alla vostra compagnia in cielo. Amen."
+},
+"cpl-0726": {
+"src": "M",
+"title": "Breve giaculatoria di Tutti i Santi",
+"text": "Santi tutti di Dio, pregate per noi. Amen."
+},
+"cpl-0727": {
+"src": "M",
+"title": "Preghiera tradizionale per i fedeli defunti",
+"text": "L’eterno riposo dona loro, o Signore, e splenda ad essi la luce perpetua. Riposino in pace. Amen."
+},
+"cpl-0729": {
+"src": "M",
+"title": "Preghiera basata su Sapienza 3,1–3",
+"text": "Le anime dei giusti sono nelle mani di Dio, e nessun tormento le toccherà. Agli occhi degli stolti parvero morire, ma essi sono nella pace. Signore, concedi questa pace a tutti i fedeli defunti."
 }
 }
 }
