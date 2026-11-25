@@ -3638,5 +3638,1305 @@
 "problems": [],
 "title": "Preghiera per dare forza a chi assiste",
 "back": "Lord, you know the hidden burdens of those who care for the sick day after day. Renew their strength, calm their anxieties and let them feel your presence in every act of service. May they find rest in you. Amen."
+},
+{
+"id": "cpl-0335",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 3≠0",
+"back-translation recall 0.00",
+"excluded (copyright/Creed/Act of Contrition)",
+"meaning: uncertain copyright: Book of Common Prayer (1662) General Thanksgiving, Crown rights in the UK; kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0335",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 3≠0",
+"back-translation recall 0.00",
+"excluded (copyright/Creed/Act of Contrition)",
+"meaning: uncertain copyright: Book of Common Prayer (1662) General Thanksgiving, Crown rights in the UK; kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0335",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 3≠0",
+"back-translation recall 0.00",
+"excluded (copyright/Creed/Act of Contrition)",
+"meaning: uncertain copyright: Book of Common Prayer (1662) General Thanksgiving, Crown rights in the UK; kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0335",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 3≠0",
+"back-translation recall 0.00",
+"excluded (copyright/Creed/Act of Contrition)",
+"meaning: uncertain copyright: Book of Common Prayer (1662) General Thanksgiving, Crown rights in the UK; kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0362",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 2≠0",
+"back-translation recall 0.00",
+"excluded (copyright/Creed/Act of Contrition)",
+"meaning: copyright: closing prayer of the Divine Mercy Chaplet in the Marian Fathers’ translation of St Faustina’s Diary (© 1987); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0362",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 2≠0",
+"back-translation recall 0.00",
+"excluded (copyright/Creed/Act of Contrition)",
+"meaning: copyright: closing prayer of the Divine Mercy Chaplet in the Marian Fathers’ translation of St Faustina’s Diary (© 1987); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0362",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 2≠0",
+"back-translation recall 0.00",
+"excluded (copyright/Creed/Act of Contrition)",
+"meaning: copyright: closing prayer of the Divine Mercy Chaplet in the Marian Fathers’ translation of St Faustina’s Diary (© 1987); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0362",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 2≠0",
+"back-translation recall 0.00",
+"excluded (copyright/Creed/Act of Contrition)",
+"meaning: copyright: closing prayer of the Divine Mercy Chaplet in the Marian Fathers’ translation of St Faustina’s Diary (© 1987); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0334",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración tradicional de acción de gracias",
+"back": "We give you thanks, almighty God, for all your benefits, you who live and reign for ever and ever. Amen."
+},
+{
+"id": "cpl-0334",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière traditionnelle d’action de grâce",
+"back": "We give you thanks, almighty God, for all your benefits, you who live and reign for ever and ever. Amen."
+},
+{
+"id": "cpl-0334",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração tradicional de ação de graças",
+"back": "We give you thanks, almighty God, for all your benefits, you who live and reign for ever and ever. Amen."
+},
+{
+"id": "cpl-0334",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera tradizionale di ringraziamento",
+"back": "We give you thanks, almighty God, for all your benefits, you who live and reign for ever and ever. Amen."
+},
+{
+"id": "cpl-0336",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve acto de acción de gracias",
+"back": "Thank you, Lord, for all you have given me, for all you have forgiven me and for all you have promised me. Amen."
+},
+{
+"id": "cpl-0336",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Bref acte d’action de grâce",
+"back": "Thank you, Lord, for all you have given me, for all you have forgiven me and for all you have promised me. Amen."
+},
+{
+"id": "cpl-0336",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve ato de ação de graças",
+"back": "Thank you, Lord, for all you have given me, for all you have forgiven me and for all you have promised me. Amen."
+},
+{
+"id": "cpl-0336",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve atto di ringraziamento",
+"back": "Thank you, Lord, for all you have given me, for all you have forgiven me and for all you have promised me. Amen."
+},
+{
+"id": "cpl-0337",
+"lang": "es",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Oración de alabanza agradecida",
+"back": "Bless the Lord, my soul, and let all my being bless his holy name. Bless the Lord, my soul, and do not forget any of his benefits. Amen."
+},
+{
+"id": "cpl-0337",
+"lang": "fr",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Prière de louange reconnaissante",
+"back": "Bless the Lord, O my soul, and let all my being bless his holy name. Bless the Lord, O my soul, and forget none of his benefits. Amen."
+},
+{
+"id": "cpl-0337",
+"lang": "pt",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Oração de louvor agradecido",
+"back": "Bless, O my soul, the Lord, and all that is in me bless his holy name. Bless, O my soul, the Lord, and do not forget any of his benefits. Amen."
+},
+{
+"id": "cpl-0337",
+"lang": "it",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Preghiera di lode riconoscente",
+"back": "Bless the Lord, my soul, and all that is in me bless his holy name. Bless the Lord, my soul, and do not forget all his benefits. Amen."
+},
+{
+"id": "cpl-0338",
+"lang": "es",
+"ok": true,
+"recall": 0.85,
+"problems": [],
+"title": "Oración de gratitud personal",
+"back": "Lord, I thank you for the gift of this day, for the people you have put in my life, for the graces you have granted me and for the trials with which you are purifying me. Teach me to see your hand in everything and to respond with a grateful heart. Amen."
+},
+{
+"id": "cpl-0338",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière de gratitude personnelle",
+"back": "Lord, I give you thanks for the gift of this day, for the people you have placed in my life, for the graces you have given me and for the trials through which you purify me. Teach me to see your hand in everything and to respond with a grateful heart. Amen."
+},
+{
+"id": "cpl-0338",
+"lang": "pt",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Oração de gratidão pessoal",
+"back": "Lord, I thank you for the gift of this day, the people you have put in my life, the graces you have granted me and the trials through which you are purifying me. Teach me to see your hand in everything and to respond with a grateful heart. Amen."
+},
+{
+"id": "cpl-0338",
+"lang": "it",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Preghiera di gratitudine personale",
+"back": "Lord, I thank you for the gift of this day, for the people you have put in my life, for the graces you have given me and for the trials through which you are purifying me. Teach me to see your hand in everything and to respond with a grateful heart. Amen."
+},
+{
+"id": "cpl-0339",
+"lang": "es",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Oración basada en 1 Tesalonicenses 5:16–18",
+"back": "Be always joyful, pray without ceasing, give thanks in every circumstance; because this is the will of God in Christ Jesus for you."
+},
+{
+"id": "cpl-0339",
+"lang": "fr",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Prière inspirée de 1 Thessaloniciens 5, 16–18",
+"back": "Be always in joy, pray without ceasing, give thanks in every circumstance; for this is the will of God for you in Christ Jesus."
+},
+{
+"id": "cpl-0339",
+"lang": "pt",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Oração baseada em 1 Tessalonicenses 5,16–18",
+"back": "Be always joyful, pray without ceasing, give thanks in all circumstances; because this is the will of God in Christ Jesus for you."
+},
+{
+"id": "cpl-0339",
+"lang": "it",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Preghiera da 1 Tessalonicesi 5,16–18",
+"back": "Be always joyful, pray without ceasing, in every circumstance give thanks; for this is the will of God in Christ Jesus for you."
+},
+{
+"id": "cpl-0340",
+"lang": "es",
+"ok": true,
+"recall": 0.75,
+"problems": [],
+"title": "Oración de acción de gracias por una buena noticia",
+"back": "Praise the Lord, because he is good; his mercy is eternal. Thank you, Father, for this good news and for the joy it brings. May it lead me to love you more and to serve others better. Amen."
+},
+{
+"id": "cpl-0340",
+"lang": "fr",
+"ok": true,
+"recall": 0.62,
+"problems": [],
+"title": "Prière d’action de grâce pour une bonne nouvelle",
+"back": "Give thanks to the Lord, for he is good; eternal is his love. Thank you, Father, for this good news and for the joy it brings. May it lead me to love you more and to serve others better. Amen."
+},
+{
+"id": "cpl-0340",
+"lang": "pt",
+"ok": true,
+"recall": 0.75,
+"problems": [],
+"title": "Oração de ação de graças por uma boa notícia",
+"back": "Praise the Lord, because he is good; his mercy is eternal. Thank you, Father, for this good news and for the joy it brings. May it lead me to love you more and to serve others better. Amen."
+},
+{
+"id": "cpl-0340",
+"lang": "it",
+"ok": true,
+"recall": 0.75,
+"problems": [],
+"title": "Preghiera di ringraziamento per una buona notizia",
+"back": "Praise the Lord, because he is good; eternal is his mercy. Thank you, Father, for this good news and for the joy it brings. May it lead me to love you more and to serve others better. Amen."
+},
+{
+"id": "cpl-0341",
+"lang": "es",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oración de humilde acción de gracias",
+"back": "Lord, I receive this good news with gratitude and humility. Free me from pride and self-satisfaction, and help me to use whatever blessing it brings for your glory and the good of my neighbour. Amen."
+},
+{
+"id": "cpl-0341",
+"lang": "fr",
+"ok": true,
+"recall": 0.82,
+"problems": [],
+"title": "Prière d’humble action de grâce",
+"back": "Lord, I welcome this good news with gratitude and humility. Keep me from pride and self-satisfaction, and help me to make every blessing it brings serve your glory and the good of my neighbour. Amen."
+},
+{
+"id": "cpl-0341",
+"lang": "pt",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oração de humilde ação de graças",
+"back": "Lord, I receive this good news with gratitude and humility. Keep me from pride and self-satisfaction, and help me to use any blessing it brings for your glory and the good of my neighbour. Amen."
+},
+{
+"id": "cpl-0341",
+"lang": "it",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Preghiera di umile ringraziamento",
+"back": "Lord, I welcome this good news with gratitude and humility. Keep me from pride and self-satisfaction, and help me to use every blessing it brings for your glory and the good of my neighbour. Amen."
+},
+{
+"id": "cpl-0342",
+"lang": "es",
+"ok": true,
+"recall": 0.78,
+"problems": [],
+"title": "Oración tradicional de acción de gracias",
+"back": "Let us give thanks to God. Praise the Lord, because he is good; his mercy is eternal. (Psalm 136) Amen."
+},
+{
+"id": "cpl-0342",
+"lang": "fr",
+"ok": true,
+"recall": 0.56,
+"problems": [],
+"title": "Prière traditionnelle d’action de grâce",
+"back": "Let us give thanks to God. Give thanks to the Lord, for he is good; eternal is his love. (Psalm 136) Amen."
+},
+{
+"id": "cpl-0342",
+"lang": "pt",
+"ok": true,
+"recall": 0.78,
+"problems": [],
+"title": "Oração tradicional de ação de graças",
+"back": "Thanks be to God. Praise the Lord, because he is good; his mercy is eternal. (Psalm 136) Amen."
+},
+{
+"id": "cpl-0342",
+"lang": "it",
+"ok": true,
+"recall": 0.78,
+"problems": [],
+"title": "Preghiera tradizionale di ringraziamento",
+"back": "Let us give thanks to God. Praise the Lord, because he is good; eternal is his mercy. (Psalm 136) Amen."
+},
+{
+"id": "cpl-0343",
+"lang": "es",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Oración de acción de gracias tras una enfermedad",
+"back": "Almighty and eternal God, you are the eternal health of those who believe in you. Hear us as we thank you for having restored health to your servant. Keep watching over him/her and grant that the life you have prolonged may be lived in faithful service to you. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0343",
+"lang": "fr",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Prière d’action de grâce après une maladie",
+"back": "Eternal and almighty God, you are the eternal health of those who believe in you. Hear us while we thank you for having restored health to your servant. Continue to watch over him/her and grant that the life you have prolonged may be lived in your faithful service. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0343",
+"lang": "pt",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oração de ação de graças depois de uma doença",
+"back": "Eternal and almighty God, you are the eternal health of those who believe in you. Hear us while we give you thanks for having restored health to your servant. Continue to watch over him/her and grant that the life you have prolonged may be lived in faithful service to you. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0343",
+"lang": "it",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Preghiera di ringraziamento dopo una malattia",
+"back": "Almighty and eternal God, you are the eternal health of those who believe in you. Hear us while we thank you for having given back health to your servant. Continue to watch over him/her and grant that the life you have prolonged may be lived in faithful service to you. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0344",
+"lang": "es",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Oración tras recuperar las fuerzas",
+"back": "Lord Jesus Christ, divine Physician, I thank you for the healing you have granted me. As you raised up the sick who came to you, so you have raised me from weakness. Help me to use my recovered strength to love you and serve you more generously. Amen."
+},
+{
+"id": "cpl-0344",
+"lang": "fr",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Prière après le retour des forces",
+"back": "Lord Jesus Christ, divine Physician, I give you thanks for the healing you have granted me. As you raised up the sick who came to you, so you have raised me from my weakness. Help me to use my recovered strength to love you and serve you more generously. Amen."
+},
+{
+"id": "cpl-0344",
+"lang": "pt",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Oração depois de recuperar as forças",
+"back": "Lord Jesus Christ, divine Physician, I thank you for the healing you have granted me. Just as you raised the sick who came to you, you have also raised me from weakness. Help me to use my recovered strength to love and serve you more generously. Amen."
+},
+{
+"id": "cpl-0344",
+"lang": "it",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Preghiera dopo aver recuperato le forze",
+"back": "Lord Jesus Christ, divine Physician, I thank you for the healing you have granted me. As you raised up the sick who came to you, so you have lifted me from weakness. Help me to use my recovered strength to love you and serve you more generously. Amen."
+},
+{
+"id": "cpl-0345",
+"lang": "es",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Acción de gracias tradicional tras una enfermedad",
+"back": "I thank you, Lord, for having given me back health. May I use this renewed strength in your service and for the good of others. Amen."
+},
+{
+"id": "cpl-0345",
+"lang": "fr",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Action de grâce traditionnelle après une maladie",
+"back": "I give you thanks, Lord, for having given me back health. May I use this renewed strength in your service and for the good of others. Amen."
+},
+{
+"id": "cpl-0345",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Ação de graças tradicional depois de uma doença",
+"back": "I thank you, Lord, for having restored my health. May I use this renewed strength in your service and for the good of others. Amen."
+},
+{
+"id": "cpl-0345",
+"lang": "it",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Ringraziamento tradizionale dopo una malattia",
+"back": "I thank you, Lord, for having given me back health. May I use this renewed strength in your service and for the good of others. Amen."
+},
+{
+"id": "cpl-0346",
+"lang": "es",
+"ok": true,
+"recall": 0.75,
+"problems": [],
+"title": "Bendición tradicional de la mesa",
+"back": "Bless us, Lord, and bless these gifts which we are going to receive from your generosity, through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0346",
+"lang": "fr",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Bénédicité traditionnel",
+"back": "Bless us, Lord, as well as these gifts which we are going to receive from your bounty, through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0346",
+"lang": "pt",
+"ok": true,
+"recall": 0.75,
+"problems": [],
+"title": "Bênção tradicional da mesa",
+"back": "Bless us, Lord, and these gifts which we are going to receive from your generosity, through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0346",
+"lang": "it",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Benedizione tradizionale della mensa",
+"back": "Bless, Lord, us and these your gifts which we are about to receive from your generosity, through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0347",
+"lang": "es",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oración más larga antes de comer",
+"back": "Heavenly Father, we thank you for this food and for the hands that prepared it. Bless it for our use and bless us for your service, and make us always mindful of the needs of others. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0347",
+"lang": "fr",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Prière plus longue avant le repas",
+"back": "Heavenly Father, we give you thanks for this food and for the hands that prepared it. Bless it for our use and bless us for your service, and make us always attentive to the needs of others. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0347",
+"lang": "pt",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Oração mais longa antes das refeições",
+"back": "Heavenly Father, we give you thanks for this food and for the hands that prepared it. Bless it for our use and bless us for your service, and make us always attentive to the needs of others. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0347",
+"lang": "it",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Preghiera più lunga prima dei pasti",
+"back": "Heavenly Father, we thank you for this food and for the hands that prepared it. Bless it for our use and bless us for your service, and make us always attentive to the needs of others. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0348",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve bendición de la mesa",
+"back": "Bless this food, Lord, and make us thankful. Amen."
+},
+{
+"id": "cpl-0348",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Bref bénédicité",
+"back": "Bless this food, Lord, and make us thankful. Amen."
+},
+{
+"id": "cpl-0348",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve bênção da mesa",
+"back": "Bless this food, Lord, and make us thankful. Amen."
+},
+{
+"id": "cpl-0348",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve benedizione della mensa",
+"back": "Bless this food, Lord, and make us thankful. Amen."
+},
+{
+"id": "cpl-0349",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Acción de gracias tradicional después de comer",
+"back": "We give you thanks, almighty God, for all your benefits, you who live and reign world without end. Amen."
+},
+{
+"id": "cpl-0349",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Action de grâce traditionnelle après le repas",
+"back": "We give you thanks, almighty God, for all your benefits, you who live and reign world without end. Amen."
+},
+{
+"id": "cpl-0349",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Ação de graças tradicional depois das refeições",
+"back": "We give you thanks, almighty God, for all your benefits, you who live and reign world without end. Amen."
+},
+{
+"id": "cpl-0349",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Ringraziamento tradizionale dopo i pasti",
+"back": "We give you thanks, almighty God, for all your benefits, you who live and reign world without end. Amen."
+},
+{
+"id": "cpl-0350",
+"lang": "es",
+"ok": true,
+"recall": 0.79,
+"problems": [],
+"title": "Oración después de comer, con una súplica",
+"back": "We thank you, Lord, for this meal and for all the ways in which you care for us. Help us to use the strength it gives us in your service, and remember those who today have nothing to eat. Amen."
+},
+{
+"id": "cpl-0350",
+"lang": "fr",
+"ok": true,
+"recall": 0.79,
+"problems": [],
+"title": "Prière après le repas, avec une demande",
+"back": "We give you thanks, Lord, for this meal and for all the ways in which you take care of us. Help us to use in your service the strength it gives us, and remember those who today have nothing to eat. Amen."
+},
+{
+"id": "cpl-0350",
+"lang": "pt",
+"ok": true,
+"recall": 0.79,
+"problems": [],
+"title": "Oração depois das refeições, com um pedido",
+"back": "We give you thanks, Lord, for this meal and for all the ways you care for us. Help us to use the strength it gives us in your service, and remember those who today have nothing to eat. Amen."
+},
+{
+"id": "cpl-0350",
+"lang": "it",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Preghiera dopo i pasti, con una supplica",
+"back": "We thank you, Lord, for this meal and for all the ways in which you take care of us. Help us to use the strength it gives us in your service, and remember those who today are without food. Amen."
+},
+{
+"id": "cpl-0351",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve acción de gracias después de comer",
+"back": "Thank you, Lord, for this food and for your constant care. Amen."
+},
+{
+"id": "cpl-0351",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Brève action de grâce après le repas",
+"back": "Thank you, Lord, for this food and for your constant care. Amen."
+},
+{
+"id": "cpl-0351",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve ação de graças depois das refeições",
+"back": "Thank you, Lord, for this food and for your constant care. Amen."
+},
+{
+"id": "cpl-0351",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve ringraziamento dopo i pasti",
+"back": "Thank you, Lord, for this food and for your constant care. Amen."
+},
+{
+"id": "cpl-0352",
+"lang": "es",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oración por las bendiciones del día",
+"back": "Lord, I thank you for the gift of this new day and for every blessing it will bring, those I recognise and those I do not. Help me to receive each one with gratitude and to use them according to your will. Amen."
+},
+{
+"id": "cpl-0352",
+"lang": "fr",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Prière pour les bénédictions de la journée",
+"back": "Lord, I give you thanks for the gift of this new day and for every blessing it will contain, those I recognise and those I do not see. Help me to welcome each one with gratitude and to use them according to your will. Amen."
+},
+{
+"id": "cpl-0352",
+"lang": "pt",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oração pelas bênçãos do dia",
+"back": "Lord, I thank you for the gift of this new day and every blessing it will bring, those I recognise and those I do not recognise. Help me to receive each one with gratitude and to use them according to your will. Amen."
+},
+{
+"id": "cpl-0352",
+"lang": "it",
+"ok": true,
+"recall": 0.82,
+"problems": [],
+"title": "Preghiera per le benedizioni del giorno",
+"back": "Lord, I thank you for the gift of this new day and for every blessing it will contain, those I recognise and those I do not recognise. Help me to welcome them all with gratitude and to use them according to your will. Amen."
+},
+{
+"id": "cpl-0353",
+"lang": "es",
+"ok": true,
+"recall": 0.87,
+"problems": [],
+"title": "Oración para reconocer los dones de cada día",
+"back": "Father of lights, from whom every good and perfect gift descends, open my eyes to the blessings you give me today: in creation, in the people around me, in the sacraments and in the silent working of your providence. May my heart never stop giving you thanks. Amen."
+},
+{
+"id": "cpl-0353",
+"lang": "fr",
+"ok": true,
+"recall": 0.83,
+"problems": [],
+"title": "Prière pour reconnaître les dons de chaque jour",
+"back": "Father of lights, from whom every excellent and perfect gift descends, open my eyes to the blessings you give me today: in creation, in the people around me, in the sacraments and in the silent work of your providence. May my heart never cease to give you thanks. Amen."
+},
+{
+"id": "cpl-0353",
+"lang": "pt",
+"ok": true,
+"recall": 0.78,
+"problems": [],
+"title": "Oração para reconhecer os dons de cada dia",
+"back": "Father of lights, from whom every good and perfect gift comes down, open my eyes to the blessings you give me today: in creation, in the people around me, in the sacraments and in the silent action of your providence. May my heart never stop giving you thanks. Amen."
+},
+{
+"id": "cpl-0353",
+"lang": "it",
+"ok": true,
+"recall": 0.83,
+"problems": [],
+"title": "Preghiera per riconoscere i doni di ogni giorno",
+"back": "Father of light, from whom every good gift and every perfect gift descends, open my eyes to the blessings you give me today: in creation, in the people around me, in the sacraments and in the silent work of your providence. May my heart never stop thanking you. Amen."
+},
+{
+"id": "cpl-0354",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Aspiración tradicional de la mañana",
+"back": "O Jesus, through the Immaculate Heart of Mary, I offer you my prayers, works, joys and sufferings of this day. Amen."
+},
+{
+"id": "cpl-0354",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oraison jaculatoire traditionnelle du matin",
+"back": "O Jesus, through the Immaculate Heart of Mary, I offer you my prayers, my works, my joys and my sufferings of this day. Amen."
+},
+{
+"id": "cpl-0354",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Jaculatória tradicional da manhã",
+"back": "O Jesus, through the Immaculate Heart of Mary, I offer you my prayers, works, joys and sufferings of this day. Amen."
+},
+{
+"id": "cpl-0354",
+"lang": "it",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Giaculatoria tradizionale del mattino",
+"back": "O Jesus, through the Immaculate Heart of Mary, I offer you the prayers, the actions, the joys and the sufferings of this day. Amen."
+},
+{
+"id": "cpl-0355",
+"lang": "es",
+"ok": true,
+"recall": 0.81,
+"problems": [],
+"title": "Oración por la familia",
+"back": "Lord Jesus Christ, who shared the life of the Holy Family in Nazareth, look with kindness on our family. Grant us unity, peace and mutual love. Protect us from all evil, help us to forgive one another and bring us all safe and sound to our home in heaven. Amen."
+},
+{
+"id": "cpl-0355",
+"lang": "fr",
+"ok": true,
+"recall": 0.85,
+"problems": [],
+"title": "Prière pour la famille",
+"back": "Lord Jesus Christ, who shared the life of the Holy Family in Nazareth, look with kindness on our family. Grant us unity, peace and mutual love. Protect us from all evil, help us to forgive one another and lead us all safe and sound to our home in heaven. Amen."
+},
+{
+"id": "cpl-0355",
+"lang": "pt",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Oração pela família",
+"back": "Lord Jesus Christ, who shared the life of the Holy Family in Nazareth, look with kindness on our family. Grant us unity, peace and mutual love. Protect us from all evil, help us to forgive one another and lead us all safely to our home in heaven. Amen."
+},
+{
+"id": "cpl-0355",
+"lang": "it",
+"ok": true,
+"recall": 0.85,
+"problems": [],
+"title": "Preghiera per la famiglia",
+"back": "Lord Jesus Christ, who shared the life of the Holy Family in Nazareth, look with kindness on our family. Give us unity, peace and mutual love. Protect us from every evil, help us to forgive one another and lead us all safe and sound to our home in heaven. Amen."
+},
+{
+"id": "cpl-0356",
+"lang": "es",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Oración por los miembros de la familia",
+"back": "Heavenly Father, I entrust each member of my family to your loving care. Bless them in body and soul, guide them in their decisions, console them in their trials and bring us all one day to the joy of your Kingdom. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0356",
+"lang": "fr",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Prière pour les membres de la famille",
+"back": "Heavenly Father, I entrust each member of my family to your tender care. Bless them in their body and in their soul, guide them in their decisions, console them in their trials and lead us all one day into the joy of your Kingdom. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0356",
+"lang": "pt",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Oração pelos membros da família",
+"back": "Heavenly Father, I entrust each member of my family to your loving care. Bless them in body and soul, guide them in their decisions, console them in their trials and bring us all one day to the joy of your Kingdom. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0356",
+"lang": "it",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Preghiera per i membri della famiglia",
+"back": "Heavenly Father, I entrust each member of my family to your loving care. Bless them in body and soul, guide them in their decisions, console them in their trials and lead us all one day into the joy of your Kingdom. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0357",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Consagración de la familia a la Sagrada Familia",
+"back": "Jesus, Mary and Joseph, we consecrate to you ourselves and our family. May our hearts be united as yours were, and may our home be governed by faith, hope and charity as yours was. Grant us to imitate your virtues and one day to share your glory. Amen."
+},
+{
+"id": "cpl-0357",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Consécration de la famille à la Sainte Famille",
+"back": "Jesus, Mary and Joseph, we consecrate ourselves to you, we and our family. May our hearts be united as yours were, and may our home be governed by faith, hope and charity as yours was. Grant us to imitate your virtues and to share one day your glory. Amen."
+},
+{
+"id": "cpl-0357",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Consagração da família à Sagrada Família",
+"back": "Jesus, Mary and Joseph, we consecrate to you ourselves and our family. May our hearts be united as yours were, and may our home be governed by faith, hope and charity like yours. Grant us to imitate your virtues and one day to share your glory. Amen."
+},
+{
+"id": "cpl-0357",
+"lang": "it",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Consacrazione della famiglia alla Santa Famiglia",
+"back": "Jesus, Mary and Joseph, we consecrate to you ourselves and our family. May our hearts be united as yours were, and may our home be guided by faith, hope and charity as yours was. Grant us to imitate your virtues and one day to share your glory. Amen."
+},
+{
+"id": "cpl-0358",
+"lang": "es",
+"ok": true,
+"recall": 0.85,
+"problems": [],
+"title": "Oración por los amigos",
+"back": "Lord Jesus, you called your disciples friends and gave your life for them. Bless my friends with your love and your protection. Strengthen among us the bonds of true friendship and help us to bring one another closer to you. Amen."
+},
+{
+"id": "cpl-0358",
+"lang": "fr",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Prière pour les amis",
+"back": "Lord Jesus, you called your disciples your friends and you gave your life for them. Bless my friends with your love and your protection. Strengthen among us the bonds of true friendship, and help us to lead one another closer to you. Amen."
+},
+{
+"id": "cpl-0358",
+"lang": "pt",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Oração pelos amigos",
+"back": "Lord Jesus, you called your disciples friends and gave your life for them. Bless my friends with your love and your protection. Strengthen among us the bonds of true friendship and help us to lead one another closer to you. Amen."
+},
+{
+"id": "cpl-0358",
+"lang": "it",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Preghiera per gli amici",
+"back": "Lord Jesus, you called your disciples friends and gave your life for them. Bless my friends with your love and your protection. Strengthen among us the bonds of true friendship and help us to lead one another closer to you. Amen."
+},
+{
+"id": "cpl-0359",
+"lang": "es",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Oración de gratitud por los amigos",
+"back": "Father, I thank you for the gift of friendship and for the particular friends you have put in my life. Reward them for their kindness, protect them from all harm and grant that our friendship may be for all of us a path of holiness. Amen."
+},
+{
+"id": "cpl-0359",
+"lang": "fr",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Prière de gratitude pour les amis",
+"back": "Father, I give you thanks for the gift of friendship and for the friends you have placed in my life. Reward them for their kindness, protect them from all harm and grant that our friendship may be for us all a path of holiness. Amen."
+},
+{
+"id": "cpl-0359",
+"lang": "pt",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Oração de gratidão pelos amigos",
+"back": "Father, I thank you for the gift of friendship and the particular friends you have put in my life. Reward them for their kindness, protect them from all harm and grant that our friendship may be for all of us a path of holiness. Amen."
+},
+{
+"id": "cpl-0359",
+"lang": "it",
+"ok": true,
+"recall": 0.8,
+"problems": [],
+"title": "Preghiera di gratitudine per gli amici",
+"back": "Father, I thank you for the gift of friendship and for the friends you have put in my life. Reward them for their kindness, protect them from all harm and grant that our friendship may be for all of us a way of holiness. Amen."
+},
+{
+"id": "cpl-0360",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración tradicional por los amigos",
+"back": "Lord, bless my friends and all those I love. Keep them in your care and grant them your peace. Amen."
+},
+{
+"id": "cpl-0360",
+"lang": "fr",
+"ok": true,
+"recall": 0.75,
+"problems": [],
+"title": "Prière traditionnelle pour les amis",
+"back": "Lord, bless my friends and all those I love. Keep them under your protection and give them your peace. Amen."
+},
+{
+"id": "cpl-0360",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração tradicional pelos amigos",
+"back": "Lord, bless my friends and all those I love. Keep them under your care and grant them your peace. Amen."
+},
+{
+"id": "cpl-0360",
+"lang": "it",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Preghiera tradizionale per gli amici",
+"back": "Lord, bless my friends and all those I love. Keep them in your care and give them your peace. Amen."
+},
+{
+"id": "cpl-0361",
+"lang": "es",
+"ok": true,
+"recall": 0.86,
+"problems": [],
+"title": "El Trisagio",
+"back": "Holy God, Holy Strong One, Holy Immortal One, have mercy on us. Amen."
+},
+{
+"id": "cpl-0361",
+"lang": "fr",
+"ok": true,
+"recall": 0.86,
+"problems": [],
+"title": "Le Trisagion",
+"back": "Holy God, Holy Strong One, Holy Immortal One, have mercy on us. Amen."
+},
+{
+"id": "cpl-0361",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "O Triságio",
+"back": "Holy God, Holy Mighty One, Holy Immortal One, have mercy on us. Amen."
+},
+{
+"id": "cpl-0361",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Il Trisagio",
+"back": "Holy God, Holy Mighty One, Holy Immortal One, have mercy on us. Amen."
+},
+{
+"id": "cpl-0363",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Aspiración tradicional a la misericordia",
+"back": "Jesus, Son of the living God, have mercy on me. For the sake of his sorrowful Passion, have mercy on us and on the whole world. Amen."
+},
+{
+"id": "cpl-0363",
+"lang": "fr",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Oraison jaculatoire traditionnelle pour la miséricorde",
+"back": "Jesus, Son of the living God, have mercy on me. By his sorrowful Passion, be merciful to us and to the whole world. Amen."
+},
+{
+"id": "cpl-0363",
+"lang": "pt",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Jaculatória tradicional à misericórdia",
+"back": "Jesus, Son of the living God, have mercy on me. By his sorrowful Passion, have mercy on us and on the whole world. Amen."
+},
+{
+"id": "cpl-0363",
+"lang": "it",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Giaculatoria tradizionale alla misericordia",
+"back": "Jesus, Son of the living God, have mercy on me. For his sorrowful Passion, have mercy on us and on the whole world. Amen."
+},
+{
+"id": "cpl-0364",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de alabanza por la creación",
+"back": "O God, who created the heavens and the earth and saw that all you had made was very good, we praise you for the beauty and the wonder of your creation. Help us to be wise and careful stewards of the world you have entrusted to us. Amen."
+},
+{
+"id": "cpl-0364",
+"lang": "fr",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Prière de louange pour la création",
+"back": "O God, who created heaven and earth and saw that all you had made was very good, we praise you for the beauty and the wonder of your creation. Help us to be wise and attentive stewards of the world you have entrusted to us. Amen."
+},
+{
+"id": "cpl-0364",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de louvor pela criação",
+"back": "O God, who created the heavens and the earth and saw that all you had made was very good, we praise you for the beauty and the wonder of your creation. Help us to be wise and careful stewards of the world you have entrusted to us. Amen."
+},
+{
+"id": "cpl-0364",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di lode per il creato",
+"back": "O God, who created the heavens and the earth and saw that all you had made was very good, we praise you for the beauty and the wonder of your creation. Help us to be wise and careful stewards of the world you have entrusted to us. Amen."
+},
+{
+"id": "cpl-0365",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por la creación inspirada en el Cántico",
+"back": "All creatures of our God and King, lift up your voice and sing with us: Alleluia! Praised be you, my Lord, for our sister mother earth, who sustains us and governs us. Amen."
+},
+{
+"id": "cpl-0365",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour la création inspirée du Cantique",
+"back": "All creatures of our God and King, lift up the voice and sing with us: Alleluia! Praised be you, my Lord, for sister our mother the earth, who sustains us and governs us. Amen."
+},
+{
+"id": "cpl-0365",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pela criação inspirada no Cântico",
+"back": "All creatures of our God and King, lift up your voice and sing with us: Alleluia! Praised be you, my Lord, for sister our mother earth, who sustains and governs us. Amen."
+},
+{
+"id": "cpl-0365",
+"lang": "it",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Preghiera per il creato ispirata al Cantico",
+"back": "All creatures of our God and King, raise your voice and sing with us: Alleluia! Praised be you, my Lord, for sister our mother earth, who sustains us and governs. Amen."
+},
+{
+"id": "cpl-0367",
+"lang": "es",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Oración de acción de gracias por una oración escuchada",
+"back": "Father of mercy, I thank you because you have heard my prayer and granted me what I asked of you. Teach me to use this gift according to your will and to remember that every good answer comes from your loving hand. Amen."
+},
+{
+"id": "cpl-0367",
+"lang": "fr",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Prière d’action de grâce pour une prière exaucée",
+"back": "Father of mercies, I give you thanks for having heard my prayer and granted my request. Teach me to use this gift according to your will and to remember that every favourable answer comes from your loving hand. Amen."
+},
+{
+"id": "cpl-0367",
+"lang": "pt",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Oração de ação de graças por uma prece atendida",
+"back": "Father of mercy, I thank you for having heard my prayer and granted my request. Teach me to use this gift according to your will and to remember that every good answer comes from your loving hand. Amen."
+},
+{
+"id": "cpl-0367",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di ringraziamento per una preghiera esaudita",
+"back": "Father of mercies, I thank you because you have heard my prayer and granted my request. Teach me to use this gift according to your will and to remember that every good answer comes from your loving hand. Amen."
+},
+{
+"id": "cpl-0368",
+"lang": "es",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Oración después de que Dios ha respondido",
+"back": "Lord, you have been gracious and have answered me. I will give you thanks forever and tell of your wonders. Keep me faithful in thanksgiving as I was persistent in asking. Amen."
+},
+{
+"id": "cpl-0368",
+"lang": "fr",
+"ok": true,
+"recall": 0.87,
+"problems": [],
+"title": "Prière après que Dieu a répondu",
+"back": "Lord, you have been kind and you have answered me. I will give you thanks forever and I will tell of your wonders. Keep me faithful in thanksgiving as I was persistent in asking. Amen."
+},
+{
+"id": "cpl-0368",
+"lang": "pt",
+"ok": true,
+"recall": 0.8,
+"problems": [],
+"title": "Oração depois de Deus ter respondido",
+"back": "Lord, you were gracious and answered me. I will give you thanks forever and tell of your wonders. Keep me faithful in thanksgiving as I was persistent in asking. Amen."
+},
+{
+"id": "cpl-0368",
+"lang": "it",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Preghiera dopo che Dio ha risposto",
+"back": "Lord, you have been gracious and have answered me. I will give you thanks forever and tell of your wonders. Keep me faithful in thanksgiving as I was persistent in asking. Amen."
+},
+{
+"id": "cpl-0369",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Acción de gracias tradicional por los favores recibidos",
+"back": "We give you thanks, O God, for all your benefits. May your holy name be praised now and forever. Amen."
+},
+{
+"id": "cpl-0369",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Action de grâce traditionnelle pour les faveurs reçues",
+"back": "We give you thanks, O God, for all your benefits. May your holy name be praised now and forever. Amen."
+},
+{
+"id": "cpl-0369",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Ação de graças tradicional pelos favores recebidos",
+"back": "We give you thanks, O God, for all your benefits. May your holy name be praised now and forever. Amen."
+},
+{
+"id": "cpl-0369",
+"lang": "it",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Ringraziamento tradizionale per le grazie ricevute",
+"back": "We give you thanks, O God, for all your benefits. May your holy name be praised now and always. Amen."
 }
 ]

@@ -115,3 +115,13 @@ Written Wed 25 Nov 2026, Europe/London (GMT). Branch release/1.2. Nothing has be
 | Ids | Basis |
 |---|---|
 | cpl-0167 cpl-0239 cpl-0316 cpl-0559 cpl-0660 cpl-0663 cpl-0694 cpl-0707 cpl-0231 | The book's own wording, or short Scripture lines (Ps 51:15; Ps 141:3; Ps 119) in common wording. Note: cpl-0316 says 'Roman Ritual' and cpl-0559 'Rite of Christian Initiation' but the texts are not from those books: fix the labels so they don't claim a liturgical source. |
+
+## Addendum (25 Nov 2026, found while translating)
+
+| id | title | finding | evidence | recommended action |
+|---|---|---|---|---|
+| cpl-0181 | Traditional Prayer for the Dying ("Go forth, Christian soul…") | **ICEL wording (copyrighted).** The text, including "May you live in peace this day, may your home be with God in Zion, with Mary, the virgin Mother of God, with Joseph, and all the angels and saints", is the ICEL English of *Pastoral Care of the Sick: Rites of Anointing and Viaticum* (© 1982 ICEL), Commendation of the Dying. The Latin *Proficiscere, anima christiana* is public domain; this English rendering is not. The book's own note says it is "taken from the Commendation of the Dying in the Church's ritual". | Text match with the ICEL rite; the book's about-note. | Licence from ICEL, or replace with an in-house translation of the Latin *Proficiscere* (public domain). Not machine-translated. |
+| cpl-0335 | Prayer of General Thanksgiving | **Uncertain.** A modernised form of the General Thanksgiving from the Anglican *Book of Common Prayer* (1662). The BCP is subject to Crown rights (Letters Patent) in the UK. | Text match with the BCP General Thanksgiving. | Keep in English as printed; not machine-translated. Ask whether the book should credit the BCP. |
+| cpl-0362 | Prayer for the Mercy of God | **Copyrighted translation.** The closing prayer of the Divine Mercy Chaplet in the Marian Fathers' English translation of St Faustina's *Diary* (no. 950; © 1987 Marians of the Immaculate Conception). | Text match with the Diary, no. 950. | Licence from the Marians, or replace. Not machine-translated. |
+
+The first pass flagged prayers by source markers (titles, notes, labels). This one had no LotH, Book of Blessings or ICEL marker, so it was missed. I then searched the full text of all 729 prayers for distinctive ICEL phrases ("ever-living", "Grant, we pray", "who lives and reigns with you", "home be with God in Zion", "consubstantial", "And with your spirit", "It is right and just", and the rite names). That search found no other unflagged ICEL text. A phrase search can't prove there are none, so a human check of the Healing and Times of Loss chapters against *Pastoral Care of the Sick* and the *Order of Christian Funerals* is still worth doing.
