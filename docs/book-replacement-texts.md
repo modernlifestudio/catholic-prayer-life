@@ -12,7 +12,7 @@ Written Wed 25 Nov 2026, Europe/London (GMT), on branch release/1.2. Tom’s dec
 - Other traditional public-domain wording (the pre-1970 Creed, the traditional Act of Contrition, old missal prayers) is quoted from memory of the standard texts and should be proofread against a printed copy.
 - Not legal advice.
 
-**Not replaced (outside Tom’s categories; still need a decision):** cpl-0123 (Gregory the Great attribution uncertain), cpl-0335 (modernised Book of Common Prayer General Thanksgiving; Crown rights in the UK), cpl-0393 (Thérèse of Lisieux quotation, source unconfirmed), cpl-0515 (St Ambrose prayer, translation source uncertain), cpl-0580 (St Christopher verse, author unknown), cpl-0585 (attribution to St Francis de Sales unconfirmed). The ELLC canticles (cpl-0566, 0569, 0575) are free to use with an acknowledgement and are kept; the book needs the ELLC credit line (see the end).
+**Not replaced:** none. The six items that earlier awaited a decision (cpl-0123, 0335, 0393, 0515, 0580, 0585) and every text whose owner could not be traced are now replaced, treated as copyrighted.
 
 
 ## ICEL texts (Roman Missal, Liturgy of the Hours, Rite of Penance, Pastoral Care of the Sick, Order of Christian Funerals, Book of Blessings) (39)
@@ -501,7 +501,7 @@ Graciously hear our prayers, O Lord, we beseech You, that as our faith in Your S
 ```
 
 
-## Other publishers (Marian Fathers, ICS, Vatican/LEV, Catholic Charities USA, bishops’ conference, Thomas Merton, Prisons Week) (20)
+## Other publishers (Marian Fathers, ICS, Vatican/LEV, Catholic Charities USA, bishops’ conference, Thomas Merton, Prisons Week) (22)
 
 ### cpl-0191 · printed p. 169 (PDF p. 179) · GUIDANCE AND WISDOM PRAYERS › Prayer for Discernment
 
@@ -640,6 +640,20 @@ We fly to your protection, O holy Mother of God; despise not our petitions in ou
 
 **New note (“About this prayer”):** The Sub tuum praesidium is the oldest prayer to Our Lady that survives, found on an early Egyptian papyrus. Benedict XV added “Queen of Peace, pray for us” to the Litany of Loreto during the First World War. The book prints Pope Francis’ prayer of 2023 here; its English text is copyrighted by the Vatican publisher, so the app gives this ancient prayer in its own translation.
 
+### cpl-0644 · printed p. 411 (PDF p. 421) · SOCIETY AND THE WORLD PRAYERS › Prayer for the Poor
+
+- **Printed title:** Prayer for the Option for the Poor
+- **New title:** Prayer for the Option for the Poor (Psalms 9 and 33)
+- **Printed text was:** Excerpt of material linked to the US bishops’ conference; the printed text also merged two prayers (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Psalm 9:19 and Psalm 33:7, Douay-Rheims (Challoner), public domain; the petition is in the book’s own words.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+For the poor man shall not be forgotten to the end: the patience of the poor shall not perish for ever. This poor man cried, and the Lord heard him: and saved him out of all his troubles. Lord, You hear the cry of the poor; teach us to put their needs first and to defend their dignity. Amen.
+```
+
+**New note (“About this prayer”):** The Psalms promise that the poor will not be forgotten and that the Lord hears their cry. The book prints a prayer here whose author or publisher could not be traced, so it is treated as copyrighted and the app gives this Scripture prayer instead.
+
 ### cpl-0646 · printed p. 412 (PDF p. 422) · SOCIETY AND THE WORLD PRAYERS › Prayer for Refugees
 
 - **Printed title:** Prayer to Saint Joseph for Migrants and Refugees
@@ -653,6 +667,20 @@ Remember, O most pure spouse of Mary, and my dearly beloved guardian, Saint Jose
 ```
 
 **New note (“About this prayer”):** St Joseph led the Holy Family into exile in Egypt to save the Child from Herod (Matthew 2:13–15), so the Church entrusts migrants and refugees to his care. This traditional Memorare to St Joseph can be prayed for all who are forced to leave their homes. The book prints a prayer by Pope Francis here; its text belongs to the Vatican publisher, so the app gives this public-domain prayer instead.
+
+### cpl-0647 · printed p. 412 (PDF p. 422) · SOCIETY AND THE WORLD PRAYERS › Prayer for Refugees
+
+- **Printed title:** Opening Prayer for Refugees and Immigrants
+- **New title:** Prayer for Refugees and Immigrants (Leviticus 19)
+- **Printed text was:** Prayer for refugees and immigrants close to bishops’-conference and Missal wording (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Leviticus 19:34 and Psalm 145:9, Douay-Rheims (Challoner), public domain; the petition is in the book’s own words.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+But let him be among you as one of the same country: and you shall love him as yourselves: for you were strangers in the land of Egypt. The Lord keepeth the strangers. Lord, look with compassion on refugees, exiles and immigrants; grant them a home, and give us kind hearts to welcome them. Amen.
+```
+
+**New note (“About this prayer”):** God commanded Israel to love the stranger as themselves, remembering that they too were strangers in Egypt. The book prints a prayer here whose author or publisher could not be traced, so it is treated as copyrighted and the app gives this Scripture prayer instead.
 
 ### cpl-0655 · printed p. 417 (PDF p. 427) · SOCIETY AND THE WORLD PRAYERS › Prayer for Prisoners
 
@@ -1734,6 +1762,301 @@ But the souls of the just are in the hand of God, and the torment of death shall
 ```
 
 
+## Texts whose owner could not be traced, and the Book of Common Prayer General Thanksgiving (treated as copyrighted; replaced 25 Nov) (21)
+
+### cpl-0123 · printed p. 132 (PDF p. 142) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer for Joy
+
+- **Printed title:** Prayer of St. Gregory the Great for Easter Joy
+- **New title:** Easter Collect (Roman Missal)
+- **Printed text was:** Modern English text attributed to St Gregory the Great; translation and attribution untraced (owner untraced, so treated as copyrighted)
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Roman Missal (1962), Easter Sunday, collect “Deus, qui hodierna die per Unigenitum tuum aeternitatis nobis aditum, devicta morte, reserasti”.
+- **Credit line in the app:** Our translation from the Latin (Roman Missal)
+
+```text
+O God, who on this day, through Your only-begotten Son, conquered death and opened to us the gate of eternity: accompany with Your help the prayers which You inspire by going before us. Through the same Christ our Lord. Amen.
+```
+
+**New note (“About this prayer”):** The Collect of Easter Sunday, found already in the Gregorian Sacramentary: on this day Christ conquered death and opened the gate of eternal life. The book prints a modern English prayer attributed to St Gregory the Great whose source could not be traced, so the app gives this ancient Easter prayer in its own translation from the Latin.
+
+### cpl-0335 · printed p. 238 (PDF p. 248) · GRATITUDE AND THANKSGIVING PRAYERS › Prayer of Thanksgiving
+
+- **Printed title:** Prayer of General Thanksgiving
+- **New title:** Prayer of General Thanksgiving (Psalm 102)
+- **Printed text was:** Book of Common Prayer (1662), General Thanksgiving, modernised (Crown rights in the UK)
+- **Replacement:** Traditional public-domain wording. Psalm 102:1–4 (Psalm 103 in other numbering), Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+Bless the Lord, O my soul: and let all that is within me bless his holy name. Bless the Lord, O my soul, and never forget all he hath done for thee. Who forgiveth all thy iniquities: who healeth all thy diseases. Who redeemeth thy life from destruction: who crowneth thee with mercy and compassion. Amen.
+```
+
+**New note (“About this prayer”):** The Psalms’ own general thanksgiving: bless the Lord and forget none of His benefits, for He forgives, heals, redeems and crowns us with mercy. The book prints a modernised form of the General Thanksgiving of the Book of Common Prayer, whose text is under Crown rights in the United Kingdom, so the app gives this psalm instead.
+
+### cpl-0393 · printed p. 264 (PDF p. 274) · HOPE AND JOY PRAYERS › Prayer for Optimism
+
+- **Printed title:** Words of St. Thérèse of Lisieux on Providence
+- **New title:** On Providence (Romans 8, 2 Corinthians 12)
+- **Printed text was:** English quotation attributed to St Thérèse of Lisieux in a modern translation (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Romans 8:28 and 2 Corinthians 12:9, Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+And we know that to them that love God, all things work together unto good, to such as, according to his purpose, are called to be saints. And he said to me: My grace is sufficient for thee; for power is made perfect in infirmity.
+```
+
+**New note (“About this prayer”):** St Thérèse’s “everything is a grace” rests on these two sayings of St Paul: all things work together for good for those who love God, and God’s power is made perfect in our weakness. The book quotes her in a modern English translation that could not be traced, so the app gives the Scripture instead.
+
+### cpl-0515 · printed p. 332 (PDF p. 342) · FAITH AND SPIRITUAL GROWTH PRAYERS › Prayer Before Mass
+
+- **Printed title:** Prayer of St. Ambrose before Mass
+- **Printed text was:** Modern English excerpt of the prayer of St Ambrose before Mass, translator untraced (owner untraced, so treated as copyrighted)
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Prayer before Mass attributed to St Ambrose, “Ad mensam dulcissimi convivii tui, pie Domine Iesu Christe” (opening; in the Roman Missal’s preparation for Mass).
+- **Credit line in the app:** Our translation from the Latin
+
+```text
+To the table of Your most sweet banquet, O loving Lord Jesus Christ, I, a sinner, presuming nothing on my own merits but trusting in Your mercy and goodness, approach with fear and trembling. Amen.
+```
+
+**New note (“About this prayer”):** The opening of the prayer before Mass long attributed to St Ambrose and printed among the priest’s prayers of preparation in the Roman Missal. The book prints an excerpt in a modern English translation that could not be traced, so the app gives the opening in its own translation from the Latin.
+
+### cpl-0580 · printed p. 371 (PDF p. 381) · THE CHRISTIAN LIFE PRAYERS › Prayer Before a Journey
+
+- **Printed title:** Prayer to St. Christopher
+- **Printed text was:** Modern rhyming verse to St Christopher, no traceable author or date (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Psalm 90:11–12, Douay-Rheims (Challoner), public domain, with the traditional invocation of St Christopher.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+For he hath given his angels charge over thee; to keep thee in all thy ways. In their hands they shall bear thee up: lest thou dash thy foot against a stone. Saint Christopher, pray for us.
+```
+
+**New note (“About this prayer”):** St Christopher, the “Christ-bearer”, is the patron of travellers. Psalm 90 promises that God’s angels will guard us on all our ways and bear us up. The book prints a modern rhyming prayer whose author could not be traced, so the app gives this psalm with the traditional invocation instead.
+
+### cpl-0585 · printed p. 374 (PDF p. 384) · THE CHRISTIAN LIFE PRAYERS › Prayer After Returning Home
+
+- **Printed title:** Counsel of St. Francis de Sales
+- **New title:** On Coming Home (Psalm 120, Hebrews 13)
+- **Printed text was:** Counsel attributed to St Francis de Sales, not traced to his writings (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Psalm 120:8 and Hebrews 13:14, Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+May the Lord keep thy going in and thy going out; from henceforth now and for ever. For we have not here a lasting city, but we seek one that is to come.
+```
+
+**New note (“About this prayer”):** A blessing for the end of a journey: the Lord keeps our going out and our coming in, and every return reminds us that our lasting home is still to come. The book attributes its text to St Francis de Sales, but it could not be found in his writings, so the app gives these words of Scripture instead.
+
+### cpl-0640 · printed p. 408 (PDF p. 418) · SOCIETY AND THE WORLD PRAYERS › Prayer for Justice
+
+- **Printed title:** Prayer for Social Justice
+- **New title:** Prayer for Social Justice (Psalm 71)
+- **Printed text was:** 20th-century prayer for social justice (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Psalm 71:12–13, Douay-Rheims (Challoner), public domain; the petition is in the book’s own words.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+For he shall deliver the poor from the mighty: and the needy that had no helper. He shall spare the poor and needy: and he shall save the souls of the poor. Lord Jesus, raise up leaders who will defend the poor, and make us hunger and thirst after justice always. Amen.
+```
+
+**New note (“About this prayer”):** Psalm 71 describes the just king who defends the poor and the needy who have no helper. The book prints a prayer here whose author or publisher could not be traced, so it is treated as copyrighted and the app gives this Scripture prayer instead.
+
+### cpl-0641 · printed p. 409 (PDF p. 419) · SOCIETY AND THE WORLD PRAYERS › Prayer for Justice
+
+- **Printed title:** Prayer for Justice (from Catholic Social Teaching resources)
+- **New title:** Prayer for Justice (Matthew 25)
+- **Printed text was:** Prayer from Catholic Social Teaching resources (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Matthew 25:35, 40, Douay-Rheims (Challoner), public domain; the petition is in the book’s own words.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+I was hungry, and you gave me to eat; I was thirsty, and you gave me to drink; I was a stranger, and you took me in. Amen I say to you, as long as you did it to one of these my least brethren, you did it to me. God of justice, open our eyes to see You in the poor. Amen.
+```
+
+**New note (“About this prayer”):** In Matthew 25 Christ says that what we do for the least of His brethren we do for Him. The book prints a prayer here whose author or publisher could not be traced, so it is treated as copyrighted and the app gives this Scripture prayer instead.
+
+### cpl-0643 · printed p. 410 (PDF p. 420) · SOCIETY AND THE WORLD PRAYERS › Prayer for the Poor
+
+- **Printed title:** A Prayer for the Poor
+- **New title:** A Prayer for the Poor (Tobit 4)
+- **Printed text was:** Modern prayer for the poor (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Tobit 4:7 and Proverbs 19:17, Douay-Rheims (Challoner), public domain; the petition is in the book’s own words.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Give alms out of thy substance, and turn not away thy face from any poor person: for so it shall come to pass that the face of the Lord shall not be turned from thee. He that hath mercy on the poor, lendeth to the Lord: and he will repay him. Heavenly Father, help us to feed the hungry, shelter the homeless and care for the sick, for the sake of Your Son, who for our sakes became poor. Amen.
+```
+
+**New note (“About this prayer”):** Tobit teaches his son never to turn his face from the poor, and Proverbs says that mercy to the poor is a loan to the Lord. The book prints a prayer here whose author or publisher could not be traced, so it is treated as copyrighted and the app gives this Scripture prayer instead.
+
+### cpl-0645 · printed p. 411 (PDF p. 421) · SOCIETY AND THE WORLD PRAYERS › Prayer for the Poor
+
+- **Printed title:** Prayer from the World Day of the Poor
+- **New title:** Prayer for the World Day of the Poor (Luke 4)
+- **Printed text was:** Prayer for the World Day of the Poor (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Luke 4:18, Douay-Rheims (Challoner), public domain; the petition is in the book’s own words.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+The Spirit of the Lord is upon me. Wherefore he hath anointed me to preach the gospel to the poor, he hath sent me to heal the contrite of heart. Loving Father, fill us with that same Spirit, that we may bring good news to the poor and work for the relief of all who are oppressed. Amen.
+```
+
+**New note (“About this prayer”):** In the synagogue at Nazareth Jesus read that He was anointed to bring the gospel to the poor. The book prints a prayer here whose author or publisher could not be traced, so it is treated as copyrighted and the app gives this Scripture prayer instead.
+
+### cpl-0648 · printed p. 413 (PDF p. 423) · SOCIETY AND THE WORLD PRAYERS › Prayer for Refugees
+
+- **Printed title:** Prayer in Solidarity with Migrants
+- **New title:** Prayer in Solidarity with Migrants (Hebrews 13)
+- **Printed text was:** Prayer in solidarity with migrants (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Matthew 25:35 and Hebrews 13:2, Douay-Rheims (Challoner), public domain; the petition is in the book’s own words.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+I was a stranger, and you took me in. And hospitality do not forget; for by this some, being not aware of it, have entertained angels. Lord, may we welcome the immigrant and the refugee as You have taught us, and greet each stranger as a neighbour. Amen.
+```
+
+**New note (“About this prayer”):** Christ counts welcome given to a stranger as given to Him, and Hebrews reminds us that some have entertained angels unawares. The book prints a prayer here whose author or publisher could not be traced, so it is treated as copyrighted and the app gives this Scripture prayer instead.
+
+### cpl-0649 · printed p. 413 (PDF p. 423) · SOCIETY AND THE WORLD PRAYERS › Prayer for the Homeless
+
+- **Printed title:** Prayer to End Homelessness
+- **New title:** Prayer to End Homelessness (Matthew 8)
+- **Printed text was:** Modern prayer to end homelessness (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Matthew 8:20, Douay-Rheims (Challoner), public domain; the petition is in the book’s own words.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+The foxes have holes, and the birds of the air nests: but the son of man hath not where to lay his head. Lord Jesus, You knew what it was to have no home; stir in us a compassion that leads to action, bless all who give shelter, and help us build a world where every person has a place to belong. Amen.
+```
+
+**New note (“About this prayer”):** Jesus said that the Son of Man had nowhere to lay His head. The book prints a prayer here whose author or publisher could not be traced, so it is treated as copyrighted and the app gives this Scripture prayer instead.
+
+### cpl-0651 · printed p. 414 (PDF p. 424) · SOCIETY AND THE WORLD PRAYERS › 3. Prayer for the Homeless
+
+- **Printed title:** 3. Prayer for the Homeless
+- **New title:** Prayer for the Homeless (Luke 2)
+- **Printed text was:** Modern prayer for the homeless (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Luke 2:7, Douay-Rheims (Challoner), public domain; the petition is in the book’s own words.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+And she brought forth her firstborn son, and wrapped him up in swaddling clothes, and laid him in a manger; because there was no room for them in the inn. God of compassion, we hold before You those who are homeless, hungry and cold; comfort them, and bless those who give them shelter, food and friendship. Amen.
+```
+
+**New note (“About this prayer”):** Christ was born in a stable because there was no room at the inn. The book prints a prayer here whose author or publisher could not be traced, so it is treated as copyrighted and the app gives this Scripture prayer instead.
+
+### cpl-0656 · printed p. 417 (PDF p. 427) · SOCIETY AND THE WORLD PRAYERS › Prayer for Prisoners
+
+- **Printed title:** Prayer of Pope Pius XII for Prisoners
+- **New title:** Prayer for Prisoners (Psalm 68)
+- **Printed text was:** Pope Pius XII, prayer for prisoners (English translation untraced) (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Psalm 68:34 and Matthew 25:36, Douay-Rheims (Challoner), public domain; the petition is in the book’s own words.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+For the Lord hath heard the poor: and hath not despised his prisoners. I was in prison, and you came to me. Lord Jesus, who were Yourself condemned though innocent, comfort all who are in prison and the families who mourn their absence, and make the time of trial a time of grace. Amen.
+```
+
+**New note (“About this prayer”):** The Psalms say that the Lord does not despise His prisoners, and Christ counts a visit to a prisoner as a visit to Him. The book prints an English excerpt of a prayer of Pope Pius XII whose translation could not be traced, so the app gives this Scripture prayer instead.
+
+### cpl-0657 · printed p. 418 (PDF p. 428) · SOCIETY AND THE WORLD PRAYERS › Prayer for Prisoners
+
+- **Printed title:** Prayer to St. Anthony, Liberator of Prisoners
+- **New title:** Prayer to St Anthony for Freedom (Luke 4)
+- **Printed text was:** Modern prayer to St Anthony, Liberator of Prisoners (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Luke 4:18 and Galatians 5:1, Douay-Rheims (Challoner), public domain; the petition is in the book’s own words.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+The Spirit of the Lord is upon me… he hath sent me to heal the contrite of heart. Stand fast, and be not held again under the yoke of bondage. Lord, free me from the walls of selfishness and prejudice that hold me captive. Saint Anthony, pray for us. Amen.
+```
+
+**New note (“About this prayer”):** Christ came to set captives free, and St Paul tells us to stand fast in the freedom Christ has won. St Anthony of Padua is invoked for those in every kind of captivity. The book prints a prayer here whose author or publisher could not be traced, so it is treated as copyrighted and the app gives this Scripture prayer instead.
+
+### cpl-0669 · printed p. 426 (PDF p. 436) · SOCIETY AND THE WORLD PRAYERS › Prayer for Nurses
+
+- **Printed title:** Prayer to St. Gianna Beretta Molla for Health Care Professionals
+- **New title:** Prayer for Health Care Workers, with St Gianna
+- **Printed text was:** Modern prayer to St Gianna Beretta Molla (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Matthew 25:36, Douay-Rheims (Challoner), public domain; the petition is in the book’s own words.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+I was sick, and you visited me. Lord, bless all doctors, nurses and health care workers, and those who are themselves sick in body or in spirit; keep their eyes fixed on You, and watch over their families. Saint Gianna Beretta Molla, pray for them and pray for us.
+```
+
+**New note (“About this prayer”):** St Gianna Beretta Molla was a doctor, wife and mother; Christ says that whoever visits the sick visits Him. The book prints a prayer here whose author or publisher could not be traced, so it is treated as copyrighted and the app gives this Scripture prayer instead.
+
+### cpl-0672 · printed p. 428 (PDF p. 438) · SOCIETY AND THE WORLD PRAYERS › Prayer for Scientists
+
+- **Printed title:** Johannes Kepler’s Prayer
+- **New title:** Prayer of a Scientist (Psalms 18 and 8)
+- **Printed text was:** Modern English translation of Johannes Kepler’s Latin (Harmonices Mundi, 1619) (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Psalm 18:2 and Psalm 8:4, Douay-Rheims (Challoner), public domain; the petition is in the book’s own words.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+The heavens shew forth the glory of God, and the firmament declareth the work of his hands. For I will behold thy heavens, the works of thy fingers: the moon and the stars which thou hast founded. Lord, if the beauty of Your works has made me proud, forgive me, and let all my study lead to Your glory. Amen.
+```
+
+**New note (“About this prayer”):** The astronomer Johannes Kepler ended one of his great works with a prayer that his study of the heavens might give glory to God, in the spirit of these psalms. The book prints a modern English translation whose translator could not be traced, so the app gives the psalms with a short prayer in the same spirit.
+
+### cpl-0675 · printed p. 430 (PDF p. 440) · SOCIETY AND THE WORLD PRAYERS › Prayer for Teachers
+
+- **Printed title:** Prayer for Educators
+- **New title:** Prayer for Educators (Daniel 12)
+- **Printed text was:** Modern prayer for Catholic schools (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Daniel 12:3, Douay-Rheims (Challoner), public domain; the petition is in the book’s own words.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+But they that are learned shall shine as the brightness of the firmament: and they that instruct many to justice, as stars for all eternity. Almighty God, bless all who teach in our Catholic schools, and make our schools homes of faith, learning and love. Amen.
+```
+
+**New note (“About this prayer”):** Daniel promises that those who instruct many in justice will shine like the stars. The book prints a prayer here whose author or publisher could not be traced, so it is treated as copyrighted and the app gives this Scripture prayer instead.
+
+### cpl-0680 · printed p. 434 (PDF p. 444) · SOCIETY AND THE WORLD PRAYERS › Prayer During War
+
+- **Printed title:** On the Eve of Battle
+- **New title:** On the Eve of Battle (Psalm 26)
+- **Printed text was:** Prayer on the eve of battle close to modern Missal wording (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Psalm 26:1, 3, Douay-Rheims (Challoner), public domain; the petition is in the book’s own words.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+The Lord is my light and my salvation, whom shall I fear? The Lord is the protector of my life: of whom shall I be afraid? If armies in camp should stand together against me, my heart shall not fear. Saint Michael the Archangel, defend us in battle. Amen.
+```
+
+**New note (“About this prayer”):** Psalm 26 is the prayer of one who trusts God even when armies stand against him; St Michael is invoked as the protector of all who fight against evil. The book prints a prayer here whose author or publisher could not be traced, so it is treated as copyrighted and the app gives this Scripture prayer instead.
+
+### cpl-0682 · printed p. 435 (PDF p. 445) · SOCIETY AND THE WORLD PRAYERS › Prayer During Economic Hardship
+
+- **Printed title:** Prayer to St. Joseph for the Unemployed
+- **New title:** Prayer to St Joseph for the Unemployed (Matthew 6)
+- **Printed text was:** Modern prayer to St Joseph for the unemployed (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Matthew 6:31–33, Douay-Rheims (Challoner), public domain; the petition is in the book’s own words.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Be not solicitous therefore, saying, What shall we eat: or what shall we drink, or wherewith shall we be clothed? For your Father knoweth that you have need of all these things. Seek ye therefore first the kingdom of God, and his justice, and all these things shall be added unto you. Saint Joseph, patron of workers, pray for all who are out of work, and obtain for them a just and honourable livelihood. Amen.
+```
+
+**New note (“About this prayer”):** Christ promises that the Father knows what we need. St Joseph, who worked to provide for the Holy Family, is the patron of workers. The book prints a prayer here whose author or publisher could not be traced, so it is treated as copyrighted and the app gives this Scripture prayer instead.
+
+### cpl-0683 · printed p. 435 (PDF p. 445) · SOCIETY AND THE WORLD PRAYERS › Prayer During Economic Hardship
+
+- **Printed title:** Prayer to St. Joseph for Job Security
+- **New title:** Prayer to St Joseph for Job Security (Psalm 36)
+- **Printed text was:** Modern prayer to St Joseph for job security (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Psalm 36:3, 5, Douay-Rheims (Challoner), public domain; the petition is in the book’s own words.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Trust in the Lord, and do good, and dwell in the land, and thou shalt be fed with its riches. Commit thy way to the Lord, and trust in him, and he will do it. Saint Joseph, guardian of the Redeemer, protect my work, and may daily bread never be lacking in my home. Amen.
+```
+
+**New note (“About this prayer”):** Psalm 36 asks us to commit our way to the Lord and trust in Him. St Joseph is the patron of workers. The book prints a prayer here whose author or publisher could not be traced, so it is treated as copyrighted and the app gives this Scripture prayer instead.
+
+
 ## Extraction and label fixes (no copyright issue) (3)
 
 ### cpl-0242 · printed p. 195 (PDF p. 205) · FORGIVENESS AND MERCY PRAYERS › FORGIVENESS AND MERCY PRAYERS
@@ -1783,7 +2106,7 @@ O Lord Jesus, I accept this sleep in the love with which Thou didst sanctify it 
 
 ## App-only changes (not in the book)
 
-The app’s own small library (lib/data/prayer_library.dart) also used copyrighted wording, now replaced: the Nicene Creed (traditional public-domain text, as cpl-0015), Compline (our translation of “In manus tuas” and “Salva nos”), the Confiteor (our translation of the Latin of the Order of Mass, replacing ICEL 2010), Psalm 4 (Douay-Rheims, replacing NRSV) and the Divine Mercy Chaplet (our translation from St Faustina’s Polish, replacing the Marian Fathers’ wording).
+The app’s own small library (lib/data/prayer_library.dart) also used copyrighted wording, now replaced: Psalm 23 (King James Version) and the Magnificat, Benedictus and Nunc Dimittis (Book of Common Prayer 1662 wording; Crown rights in the UK) now follow the Douay-Rheims Bible, the Te Deum is our own translation from the Latin and the Canticle of the Sun our own translation from the Umbrian; the Nicene Creed (traditional public-domain text, as cpl-0015), Compline (our translation of “In manus tuas” and “Salva nos”), the Confiteor (our translation of the Latin of the Order of Mass, replacing ICEL 2010), Psalm 4 (Douay-Rheims, replacing NRSV) and the Divine Mercy Chaplet (our translation from St Faustina’s Polish, replacing the Marian Fathers’ wording).
 
 
 ## Credit lines for the book’s copyright page

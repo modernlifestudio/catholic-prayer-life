@@ -3618,58 +3618,38 @@
 {
 "id": "cpl-0335",
 "lang": "es",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 3≠0",
-"back-translation recall 0.00",
-"excluded (copyright/Creed/Act of Contrition)",
-"meaning: uncertain copyright: Book of Common Prayer (1662) General Thanksgiving, Crown rights in the UK; kept in English"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oración de acción de gracias general (Salmo 102)",
+"back": "Bless the Lord, O my soul: and let all that is within me bless his holy name. Bless the Lord, O my soul, and never forget all he has done for you. Who forgives all your iniquities: who heals all your diseases. Who redeems your life from destruction: who crowns you with mercy and compassion. Amen."
 },
 {
 "id": "cpl-0335",
 "lang": "fr",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 3≠0",
-"back-translation recall 0.00",
-"excluded (copyright/Creed/Act of Contrition)",
-"meaning: uncertain copyright: Book of Common Prayer (1662) General Thanksgiving, Crown rights in the UK; kept in English"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Prière d’action de grâce générale (Psaume 102)",
+"back": "Bless the Lord, O my soul: and let all that is within me bless his holy name. Bless the Lord, O my soul, and never forget all he has done for you. Who forgives all your iniquities: who heals all your diseases. Who redeems your life from destruction: who crowns you with mercy and compassion. Amen."
 },
 {
 "id": "cpl-0335",
 "lang": "pt",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 3≠0",
-"back-translation recall 0.00",
-"excluded (copyright/Creed/Act of Contrition)",
-"meaning: uncertain copyright: Book of Common Prayer (1662) General Thanksgiving, Crown rights in the UK; kept in English"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oração de ação de graças geral (Salmo 102)",
+"back": "Bless the Lord, O my soul: and let all that is within me bless his holy name. Bless the Lord, O my soul, and never forget all he has done for you. Who forgives all your iniquities: who heals all your diseases. Who redeems your life from destruction: who crowns you with mercy and compassion. Amen."
 },
 {
 "id": "cpl-0335",
 "lang": "it",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 3≠0",
-"back-translation recall 0.00",
-"excluded (copyright/Creed/Act of Contrition)",
-"meaning: uncertain copyright: Book of Common Prayer (1662) General Thanksgiving, Crown rights in the UK; kept in English"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Preghiera di ringraziamento generale (Salmo 102)",
+"back": "Bless the Lord, O my soul: and let all that is within me bless his holy name. Bless the Lord, O my soul, and never forget all he has done for you. Who forgives all your iniquities: who heals all your diseases. Who redeems your life from destruction: who crowns you with mercy and compassion. Amen."
 },
 {
 "id": "cpl-0362",
@@ -4934,58 +4914,38 @@
 {
 "id": "cpl-0393",
 "lang": "es",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 1≠0",
-"back-translation recall 0.00",
-"excluded (copyright/Creed/Act of Contrition)",
-"meaning: uncertain source: quotation attributed to St Thérèse of Lisieux whose English follows a modern copyrighted translation and whose original could not be confirmed; kept in English"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Sobre la Providencia (Romanos 8, 2 Corintios 12)",
+"back": "And we know that to them that love God, all things work together unto good, to such as, according to his purpose, are called to be saints. And he said to me: My grace is sufficient for you; for power is made perfect in weakness."
 },
 {
 "id": "cpl-0393",
 "lang": "fr",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 1≠0",
-"back-translation recall 0.00",
-"excluded (copyright/Creed/Act of Contrition)",
-"meaning: uncertain source: quotation attributed to St Thérèse of Lisieux whose English follows a modern copyrighted translation and whose original could not be confirmed; kept in English"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Sur la Providence (Romains 8, 2 Corinthiens 12)",
+"back": "And we know that to them that love God, all things work together unto good, to such as, according to his purpose, are called to be saints. And he said to me: My grace is sufficient for you; for power is made perfect in weakness."
 },
 {
 "id": "cpl-0393",
 "lang": "pt",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 1≠0",
-"back-translation recall 0.00",
-"excluded (copyright/Creed/Act of Contrition)",
-"meaning: uncertain source: quotation attributed to St Thérèse of Lisieux whose English follows a modern copyrighted translation and whose original could not be confirmed; kept in English"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Sobre a Providência (Romanos 8, 2 Coríntios 12)",
+"back": "And we know that to them that love God, all things work together unto good, to such as, according to his purpose, are called to be saints. And he said to me: My grace is sufficient for you; for power is made perfect in weakness."
 },
 {
 "id": "cpl-0393",
 "lang": "it",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 1≠0",
-"back-translation recall 0.00",
-"excluded (copyright/Creed/Act of Contrition)",
-"meaning: uncertain source: quotation attributed to St Thérèse of Lisieux whose English follows a modern copyrighted translation and whose original could not be confirmed; kept in English"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Sulla Provvidenza (Romani 8, 2 Corinzi 12)",
+"back": "And we know that to them that love God, all things work together unto good, to such as, according to his purpose, are called to be saints. And he said to me: My grace is sufficient for you; for power is made perfect in weakness."
 },
 {
 "id": "cpl-0370",
@@ -8022,118 +7982,74 @@
 {
 "id": "cpl-0580",
 "lang": "es",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 5≠0",
-"back-translation recall 0.00",
-"excluded (copyright/Creed/Act of Contrition)",
-"meaning: uncertain source: modern rhyming verse with no traceable author or date, copyright status unconfirmed; kept in English"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración a san Cristóbal",
+"back": "For he has given his angels charge over you; to keep you in all your ways. In their hands they shall bear you up: lest you dash your foot against a stone. Saint Christopher, pray for us."
 },
 {
 "id": "cpl-0580",
 "lang": "fr",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 5≠0",
-"back-translation recall 0.00",
-"excluded (copyright/Creed/Act of Contrition)",
-"meaning: uncertain source: modern rhyming verse with no traceable author or date, copyright status unconfirmed; kept in English"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière à saint Christophe",
+"back": "For he has given his angels charge over you; to keep you in all your ways. In their hands they shall bear you up: lest you dash your foot against a stone. Saint Christopher, pray for us."
 },
 {
 "id": "cpl-0580",
 "lang": "pt",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 5≠0",
-"back-translation recall 0.00",
-"excluded (copyright/Creed/Act of Contrition)",
-"meaning: uncertain source: modern rhyming verse with no traceable author or date, copyright status unconfirmed; kept in English"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração a São Cristóvão",
+"back": "For he has given his angels charge over you; to keep you in all your ways. In their hands they shall bear you up: lest you dash your foot against a stone. Saint Christopher, pray for us."
 },
 {
 "id": "cpl-0580",
 "lang": "it",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 5≠0",
-"back-translation recall 0.00",
-"excluded (copyright/Creed/Act of Contrition)",
-"meaning: uncertain source: modern rhyming verse with no traceable author or date, copyright status unconfirmed; kept in English"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera a san Cristoforo",
+"back": "For he has given his angels charge over you; to keep you in all your ways. In their hands they shall bear you up: lest you dash your foot against a stone. Saint Christopher, pray for us."
 },
 {
 "id": "cpl-0585",
 "lang": "es",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"lines 2≠1",
-"sentences 2≠0",
-"back-translation recall 0.00",
-"excluded (copyright/Creed/Act of Contrition)",
-"meaning: uncertain attribution: text not traced to St Francis de Sales; kept in English so the attribution is not repeated"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Al volver a casa (Salmo 120, Hebreos 13)",
+"back": "May the Lord keep your going in and your going out; from now and for ever. For we have not here a lasting city, but we seek one that is to come."
 },
 {
 "id": "cpl-0585",
 "lang": "fr",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"lines 2≠1",
-"sentences 2≠0",
-"back-translation recall 0.00",
-"excluded (copyright/Creed/Act of Contrition)",
-"meaning: uncertain attribution: text not traced to St Francis de Sales; kept in English so the attribution is not repeated"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Au retour à la maison (Psaume 120, Hébreux 13)",
+"back": "May the Lord keep your going in and your going out; from now and for ever. For we have not here a lasting city, but we seek one that is to come."
 },
 {
 "id": "cpl-0585",
 "lang": "pt",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"lines 2≠1",
-"sentences 2≠0",
-"back-translation recall 0.00",
-"excluded (copyright/Creed/Act of Contrition)",
-"meaning: uncertain attribution: text not traced to St Francis de Sales; kept in English so the attribution is not repeated"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Ao regressar a casa (Salmo 120, Hebreus 13)",
+"back": "May the Lord keep your going in and your going out; from now and for ever. For we have not here a lasting city, but we seek one that is to come."
 },
 {
 "id": "cpl-0585",
 "lang": "it",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"lines 2≠1",
-"sentences 2≠0",
-"back-translation recall 0.00",
-"excluded (copyright/Creed/Act of Contrition)",
-"meaning: uncertain attribution: text not traced to St Francis de Sales; kept in English so the attribution is not repeated"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Al ritorno a casa (Salmo 120, Ebrei 13)",
+"back": "May the Lord keep your going in and your going out; from now and for ever. For we have not here a lasting city, but we seek one that is to come."
 },
 {
 "id": "cpl-0604",
@@ -15834,550 +15750,362 @@
 {
 "id": "cpl-0640",
 "lang": "es",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 5≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: 20th-century prayer for social justice, author and owner not traced; kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por la justicia social (Salmo 71)",
+"back": "For he shall deliver the poor from the mighty: and the needy that had no helper. He shall spare the poor and needy: and he shall save the souls of the poor. Lord Jesus, raise up leaders who will defend the poor, and make us hunger and thirst after justice always. Amen."
 },
 {
 "id": "cpl-0640",
 "lang": "fr",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 5≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: 20th-century prayer for social justice, author and owner not traced; kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour la justice sociale (Psaume 71)",
+"back": "For he shall deliver the poor from the mighty: and the needy that had no helper. He shall spare the poor and needy: and he shall save the souls of the poor. Lord Jesus, raise up leaders who will defend the poor, and make us hunger and thirst after justice always. Amen."
 },
 {
 "id": "cpl-0640",
 "lang": "pt",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 5≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: 20th-century prayer for social justice, author and owner not traced; kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pela justiça social (Salmo 71)",
+"back": "For he shall deliver the poor from the mighty: and the needy that had no helper. He shall spare the poor and needy: and he shall save the souls of the poor. Lord Jesus, raise up leaders who will defend the poor, and make us hunger and thirst after justice always. Amen."
 },
 {
 "id": "cpl-0640",
 "lang": "it",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 5≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: 20th-century prayer for social justice, author and owner not traced; kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per la giustizia sociale (Salmo 71)",
+"back": "For he shall deliver the poor from the mighty: and the needy that had no helper. He shall spare the poor and needy: and he shall save the souls of the poor. Lord Jesus, raise up leaders who will defend the poor, and make us hunger and thirst after justice always. Amen."
 },
 {
 "id": "cpl-0641",
 "lang": "es",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 5≠0",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: prayer from Catholic Social Teaching resources (publisher not traced); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por la justicia (Mateo 25)",
+"back": "I was hungry, and you gave me to eat; I was thirsty, and you gave me to drink; I was a stranger, and you took me in. Amen I say to you, as long as you did it to one of these my least brethren, you did it to me. God of justice, open our eyes to see You in the poor. Amen."
 },
 {
 "id": "cpl-0641",
 "lang": "fr",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 5≠0",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: prayer from Catholic Social Teaching resources (publisher not traced); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour la justice (Matthieu 25)",
+"back": "I was hungry, and you gave me to eat; I was thirsty, and you gave me to drink; I was a stranger, and you took me in. Amen I say to you, as long as you did it to one of these my least brethren, you did it to me. God of justice, open our eyes to see You in the poor. Amen."
 },
 {
 "id": "cpl-0641",
 "lang": "pt",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 5≠0",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: prayer from Catholic Social Teaching resources (publisher not traced); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pela justiça (Mateus 25)",
+"back": "I was hungry, and you gave me to eat; I was thirsty, and you gave me to drink; I was a stranger, and you took me in. Amen I say to you, as long as you did it to one of these my least brethren, you did it to me. God of justice, open our eyes to see You in the poor. Amen."
 },
 {
 "id": "cpl-0641",
 "lang": "it",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 5≠0",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: prayer from Catholic Social Teaching resources (publisher not traced); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per la giustizia (Matteo 25)",
+"back": "I was hungry, and you gave me to eat; I was thirsty, and you gave me to drink; I was a stranger, and you took me in. Amen I say to you, as long as you did it to one of these my least brethren, you did it to me. God of justice, open our eyes to see You in the poor. Amen."
 },
 {
 "id": "cpl-0643",
 "lang": "es",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 5≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern prayer for the poor, publisher not traced (excerpt); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "Una oración por los pobres (Tobías 4)",
+"back": "Give alms out of your substance, and turn not away your face from any poor person: for so it shall come to pass that the face of the Lord shall not be turned from you. He that has mercy on the poor, lends to the Lord: and he will repay him. Heavenly Father, help us to feed the hungry, shelter the homeless and care for the sick, for the sake of Your Son, who for our sakes became poor. Amen."
 },
 {
 "id": "cpl-0643",
 "lang": "fr",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 5≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern prayer for the poor, publisher not traced (excerpt); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "Une prière pour les pauvres (Tobie 4)",
+"back": "Give alms out of your substance, and turn not away your face from any poor person: for so it shall come to pass that the face of the Lord shall not be turned from you. He that has mercy on the poor, lends to the Lord: and he will repay him. Heavenly Father, help us to feed the hungry, shelter the homeless and care for the sick, for the sake of Your Son, who for our sakes became poor. Amen."
 },
 {
 "id": "cpl-0643",
 "lang": "pt",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 5≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern prayer for the poor, publisher not traced (excerpt); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "Uma oração pelos pobres (Tobias 4)",
+"back": "Give alms out of your substance, and turn not away your face from any poor person: for so it shall come to pass that the face of the Lord shall not be turned from you. He that has mercy on the poor, lends to the Lord: and he will repay him. Heavenly Father, help us to feed the hungry, shelter the homeless and care for the sick, for the sake of Your Son, who for our sakes became poor. Amen."
 },
 {
 "id": "cpl-0643",
 "lang": "it",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 5≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern prayer for the poor, publisher not traced (excerpt); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "Una preghiera per i poveri (Tobia 4)",
+"back": "Give alms out of your substance, and turn not away your face from any poor person: for so it shall come to pass that the face of the Lord shall not be turned from you. He that has mercy on the poor, lends to the Lord: and he will repay him. Heavenly Father, help us to feed the hungry, shelter the homeless and care for the sick, for the sake of Your Son, who for our sakes became poor. Amen."
 },
 {
 "id": "cpl-0644",
 "lang": "es",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 4≠0",
-"ellipses differ",
-"brackets differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: excerpt of USCCB-related material, and the text is garbled (two prayers merged); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por la opción por los pobres (Salmos 9 y 33)",
+"back": "For the poor man shall not be forgotten to the end: the patience of the poor shall not perish for ever. This poor man cried, and the Lord heard him: and saved him out of all his troubles. Lord, You hear the cry of the poor; teach us to put their needs first and to defend their dignity. Amen."
 },
 {
 "id": "cpl-0644",
 "lang": "fr",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 4≠0",
-"ellipses differ",
-"brackets differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: excerpt of USCCB-related material, and the text is garbled (two prayers merged); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour l’option préférentielle pour les pauvres (Psaumes 9 et 33)",
+"back": "For the poor man shall not be forgotten to the end: the patience of the poor shall not perish for ever. This poor man cried, and the Lord heard him: and saved him out of all his troubles. Lord, You hear the cry of the poor; teach us to put their needs first and to defend their dignity. Amen."
 },
 {
 "id": "cpl-0644",
 "lang": "pt",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 4≠0",
-"ellipses differ",
-"brackets differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: excerpt of USCCB-related material, and the text is garbled (two prayers merged); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pela opção pelos pobres (Salmos 9 e 33)",
+"back": "For the poor man shall not be forgotten to the end: the patience of the poor shall not perish for ever. This poor man cried, and the Lord heard him: and saved him out of all his troubles. Lord, You hear the cry of the poor; teach us to put their needs first and to defend their dignity. Amen."
 },
 {
 "id": "cpl-0644",
 "lang": "it",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 4≠0",
-"ellipses differ",
-"brackets differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: excerpt of USCCB-related material, and the text is garbled (two prayers merged); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per l’opzione per i poveri (Salmi 9 e 33)",
+"back": "For the poor man shall not be forgotten to the end: the patience of the poor shall not perish for ever. This poor man cried, and the Lord heard him: and saved him out of all his troubles. Lord, You hear the cry of the poor; teach us to put their needs first and to defend their dignity. Amen."
 },
 {
 "id": "cpl-0645",
 "lang": "es",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 3≠0",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: World Day of the Poor prayer, publisher not traced; kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración para la Jornada Mundial de los Pobres (Lucas 4)",
+"back": "The Spirit of the Lord is upon me. Wherefore he has anointed me to preach the gospel to the poor, he has sent me to heal the contrite of heart. Loving Father, fill us with that same Spirit, that we may bring good news to the poor and work for the relief of all who are oppressed. Amen."
 },
 {
 "id": "cpl-0645",
 "lang": "fr",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 3≠0",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: World Day of the Poor prayer, publisher not traced; kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour la Journée mondiale des pauvres (Luc 4)",
+"back": "The Spirit of the Lord is upon me. Wherefore he has anointed me to preach the gospel to the poor, he has sent me to heal the contrite of heart. Loving Father, fill us with that same Spirit, that we may bring good news to the poor and work for the relief of all who are oppressed. Amen."
 },
 {
 "id": "cpl-0645",
 "lang": "pt",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 3≠0",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: World Day of the Poor prayer, publisher not traced; kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração para o Dia Mundial dos Pobres (Lucas 4)",
+"back": "The Spirit of the Lord is upon me. Wherefore he has anointed me to preach the gospel to the poor, he has sent me to heal the contrite of heart. Loving Father, fill us with that same Spirit, that we may bring good news to the poor and work for the relief of all who are oppressed. Amen."
 },
 {
 "id": "cpl-0645",
 "lang": "it",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 3≠0",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: World Day of the Poor prayer, publisher not traced; kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per la Giornata mondiale dei poveri (Luca 4)",
+"back": "The Spirit of the Lord is upon me. Wherefore he has anointed me to preach the gospel to the poor, he has sent me to heal the contrite of heart. Loving Father, fill us with that same Spirit, that we may bring good news to the poor and work for the relief of all who are oppressed. Amen."
 },
 {
 "id": "cpl-0647",
 "lang": "es",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 5≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: prayer for refugees close to USCCB / Roman Missal (ICEL) wording, owner not traced; kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oración por los refugiados e inmigrantes (Levítico 19)",
+"back": "But let him be among you as one of the same country: and you shall love him as yourselves: for you were strangers in the land of Egypt. The Lord keeps the strangers. Lord, look with compassion on refugees, exiles and immigrants; grant them a home, and give us kind hearts to welcome them. Amen."
 },
 {
 "id": "cpl-0647",
 "lang": "fr",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 5≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: prayer for refugees close to USCCB / Roman Missal (ICEL) wording, owner not traced; kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Prière pour les réfugiés et les immigrés (Lévitique 19)",
+"back": "But let him be among you as one of the same country: and you shall love him as yourselves: for you were strangers in the land of Egypt. The Lord keeps the strangers. Lord, look with compassion on refugees, exiles and immigrants; grant them a home, and give us kind hearts to welcome them. Amen."
 },
 {
 "id": "cpl-0647",
 "lang": "pt",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 5≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: prayer for refugees close to USCCB / Roman Missal (ICEL) wording, owner not traced; kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oração pelos refugiados e imigrantes (Levítico 19)",
+"back": "But let him be among you as one of the same country: and you shall love him as yourselves: for you were strangers in the land of Egypt. The Lord keeps the strangers. Lord, look with compassion on refugees, exiles and immigrants; grant them a home, and give us kind hearts to welcome them. Amen."
 },
 {
 "id": "cpl-0647",
 "lang": "it",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 5≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: prayer for refugees close to USCCB / Roman Missal (ICEL) wording, owner not traced; kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Preghiera per i rifugiati e gli immigrati (Levitico 19)",
+"back": "But let him be among you as one of the same country: and you shall love him as yourselves: for you were strangers in the land of Egypt. The Lord keeps the strangers. Lord, look with compassion on refugees, exiles and immigrants; grant them a home, and give us kind hearts to welcome them. Amen."
 },
 {
 "id": "cpl-0648",
 "lang": "es",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 2≠0",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: prayer in solidarity with migrants, likely USCCB, owner not traced; kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración en solidaridad con los migrantes (Hebreos 13)",
+"back": "I was a stranger, and you took me in. And do not forget hospitality; for by this some, not being aware of it, have entertained angels. Lord, may we welcome the immigrant and the refugee as You have taught us, and greet each stranger as a neighbour. Amen."
 },
 {
 "id": "cpl-0648",
 "lang": "fr",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 2≠0",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: prayer in solidarity with migrants, likely USCCB, owner not traced; kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière de solidarité avec les migrants (Hébreux 13)",
+"back": "I was a stranger, and you took me in. And do not forget hospitality; for by this some, not being aware of it, have entertained angels. Lord, may we welcome the immigrant and the refugee as You have taught us, and greet each stranger as a neighbour. Amen."
 },
 {
 "id": "cpl-0648",
 "lang": "pt",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 2≠0",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: prayer in solidarity with migrants, likely USCCB, owner not traced; kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração em solidariedade com os migrantes (Hebreus 13)",
+"back": "I was a stranger, and you took me in. And do not forget hospitality; for by this some, not being aware of it, have entertained angels. Lord, may we welcome the immigrant and the refugee as You have taught us, and greet each stranger as a neighbour. Amen."
 },
 {
 "id": "cpl-0648",
 "lang": "it",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 2≠0",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: prayer in solidarity with migrants, likely USCCB, owner not traced; kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di solidarietà con i migranti (Ebrei 13)",
+"back": "I was a stranger, and you took me in. And do not forget hospitality; for by this some, not being aware of it, have entertained angels. Lord, may we welcome the immigrant and the refugee as You have taught us, and greet each stranger as a neighbour. Amen."
 },
 {
 "id": "cpl-0649",
 "lang": "es",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 4≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern prayer to end homelessness, author not traced (excerpt); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración para acabar con la falta de hogar (Mateo 8)",
+"back": "The foxes have holes, and the birds of the air nests: but the son of man has nowhere to lay his head. Lord Jesus, You knew what it was to have no home; stir in us a compassion that leads to action, bless all who give shelter, and help us build a world where every person has a place to belong. Amen."
 },
 {
 "id": "cpl-0649",
 "lang": "fr",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 4≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern prayer to end homelessness, author not traced (excerpt); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour que cesse le sans-abrisme (Matthieu 8)",
+"back": "The foxes have holes, and the birds of the air nests: but the son of man has nowhere to lay his head. Lord Jesus, You knew what it was to have no home; stir in us a compassion that leads to action, bless all who give shelter, and help us build a world where every person has a place to belong. Amen."
 },
 {
 "id": "cpl-0649",
 "lang": "pt",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 4≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern prayer to end homelessness, author not traced (excerpt); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração para acabar com a falta de abrigo (Mateus 8)",
+"back": "The foxes have holes, and the birds of the air nests: but the son of man has nowhere to lay his head. Lord Jesus, You knew what it was to have no home; stir in us a compassion that leads to action, bless all who give shelter, and help us build a world where every person has a place to belong. Amen."
 },
 {
 "id": "cpl-0649",
 "lang": "it",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 4≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern prayer to end homelessness, author not traced (excerpt); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per porre fine alla mancanza di casa (Matteo 8)",
+"back": "The foxes have holes, and the birds of the air nests: but the son of man has nowhere to lay his head. Lord Jesus, You knew what it was to have no home; stir in us a compassion that leads to action, bless all who give shelter, and help us build a world where every person has a place to belong. Amen."
 },
 {
 "id": "cpl-0651",
 "lang": "es",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 5≠0",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern prayer for the homeless, publisher not traced; kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por las personas sin hogar (Lucas 2)",
+"back": "And she brought forth her firstborn son, and wrapped him in swaddling clothes, and laid him in a manger; because there was no room for them in the inn. God of compassion, we hold before You those who are homeless, hungry and cold; comfort them, and bless those who give them shelter, food and friendship. Amen."
 },
 {
 "id": "cpl-0651",
 "lang": "fr",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 5≠0",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern prayer for the homeless, publisher not traced; kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour les sans-abri (Luc 2)",
+"back": "And she brought forth her firstborn son, and wrapped him in swaddling clothes, and laid him in a manger; because there was no room for them in the inn. God of compassion, we hold before You those who are homeless, hungry and cold; comfort them, and bless those who give them shelter, food and friendship. Amen."
 },
 {
 "id": "cpl-0651",
 "lang": "pt",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 5≠0",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern prayer for the homeless, publisher not traced; kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pelos sem-abrigo (Lucas 2)",
+"back": "And she brought forth her firstborn son, and wrapped him in swaddling clothes, and laid him in a manger; because there was no room for them in the inn. God of compassion, we hold before You those who are homeless, hungry and cold; comfort them, and bless those who give them shelter, food and friendship. Amen."
 },
 {
 "id": "cpl-0651",
 "lang": "it",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 5≠0",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern prayer for the homeless, publisher not traced; kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per i senzatetto (Luca 2)",
+"back": "And she brought forth her firstborn son, and wrapped him in swaddling clothes, and laid him in a manger; because there was no room for them in the inn. God of compassion, we hold before You those who are homeless, hungry and cold; comfort them, and bless those who give them shelter, food and friendship. Amen."
 },
 {
 "id": "cpl-0656",
 "lang": "es",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 3≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: Pope Pius XII prayer for prisoners (Vatican text, English translation source not traced; excerpt); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por los presos (Salmo 68)",
+"back": "For the Lord has heard the poor: and has not despised his prisoners. I was in prison, and you came to me. Lord Jesus, who were Yourself condemned though innocent, comfort all who are in prison and the families who mourn their absence, and make the time of trial a time of grace. Amen."
 },
 {
 "id": "cpl-0656",
 "lang": "fr",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 3≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: Pope Pius XII prayer for prisoners (Vatican text, English translation source not traced; excerpt); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour les détenus (Psaume 68)",
+"back": "For the Lord has heard the poor: and has not despised his prisoners. I was in prison, and you came to me. Lord Jesus, who were Yourself condemned though innocent, comfort all who are in prison and the families who mourn their absence, and make the time of trial a time of grace. Amen."
 },
 {
 "id": "cpl-0656",
 "lang": "pt",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 3≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: Pope Pius XII prayer for prisoners (Vatican text, English translation source not traced; excerpt); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pelos presos (Salmo 68)",
+"back": "For the Lord has heard the poor: and has not despised his prisoners. I was in prison, and you came to me. Lord Jesus, who were Yourself condemned though innocent, comfort all who are in prison and the families who mourn their absence, and make the time of trial a time of grace. Amen."
 },
 {
 "id": "cpl-0656",
 "lang": "it",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 3≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: Pope Pius XII prayer for prisoners (Vatican text, English translation source not traced; excerpt); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per i carcerati (Salmo 68)",
+"back": "For the Lord has heard the poor: and has not despised his prisoners. I was in prison, and you came to me. Lord Jesus, who were Yourself condemned though innocent, comfort all who are in prison and the families who mourn their absence, and make the time of trial a time of grace. Amen."
 },
 {
 "id": "cpl-0637",
@@ -16850,382 +16578,254 @@
 {
 "id": "cpl-0657",
 "lang": "es",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 4≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern prayer to St Anthony, Liberator of Prisoners (likely Franciscan Media; owner not traced); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración a san Antonio por la libertad (Lucas 4)",
+"back": "The Spirit of the Lord is upon me… he has sent me to heal the contrite of heart. Stand fast, and be not held again under the yoke of bondage. Lord, free me from the walls of selfishness and prejudice that hold me captive. Saint Anthony, pray for us. Amen."
 },
 {
 "id": "cpl-0657",
 "lang": "fr",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 4≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern prayer to St Anthony, Liberator of Prisoners (likely Franciscan Media; owner not traced); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière à saint Antoine pour la liberté (Luc 4)",
+"back": "The Spirit of the Lord is upon me… he has sent me to heal the contrite of heart. Stand fast, and be not held again under the yoke of bondage. Lord, free me from the walls of selfishness and prejudice that hold me captive. Saint Anthony, pray for us. Amen."
 },
 {
 "id": "cpl-0657",
 "lang": "pt",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 4≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern prayer to St Anthony, Liberator of Prisoners (likely Franciscan Media; owner not traced); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração a Santo António pela liberdade (Lucas 4)",
+"back": "The Spirit of the Lord is upon me… he has sent me to heal the contrite of heart. Stand fast, and be not held again under the yoke of bondage. Lord, free me from the walls of selfishness and prejudice that hold me captive. Saint Anthony, pray for us. Amen."
 },
 {
 "id": "cpl-0657",
 "lang": "it",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 4≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern prayer to St Anthony, Liberator of Prisoners (likely Franciscan Media; owner not traced); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera a sant’Antonio per la libertà (Luca 4)",
+"back": "The Spirit of the Lord is upon me… he has sent me to heal the contrite of heart. Stand fast, and be not held again under the yoke of bondage. Lord, free me from the walls of selfishness and prejudice that hold me captive. Saint Anthony, pray for us. Amen."
 },
 {
 "id": "cpl-0669",
 "lang": "es",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 2≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern prayer to St Gianna Beretta Molla (author not traced; excerpt); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por los profesionales sanitarios, con santa Gianna",
+"back": "I was sick, and you visited me. Lord, bless all doctors, nurses and health care workers, and those who are themselves sick in body or in spirit; keep their eyes fixed on You, and watch over their families. Saint Gianna Beretta Molla, pray for them and pray for us."
 },
 {
 "id": "cpl-0669",
 "lang": "fr",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 2≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern prayer to St Gianna Beretta Molla (author not traced; excerpt); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour les soignants, avec sainte Gianna",
+"back": "I was sick, and you visited me. Lord, bless all doctors, nurses and health care workers, and those who are themselves sick in body or in spirit; keep their eyes fixed on You, and watch over their families. Saint Gianna Beretta Molla, pray for them and pray for us."
 },
 {
 "id": "cpl-0669",
 "lang": "pt",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 2≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern prayer to St Gianna Beretta Molla (author not traced; excerpt); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pelos profissionais de saúde, com Santa Gianna",
+"back": "I was sick, and you visited me. Lord, bless all doctors, nurses and health care workers, and those who are themselves sick in body or in spirit; keep their eyes fixed on You, and watch over their families. Saint Gianna Beretta Molla, pray for them and pray for us."
 },
 {
 "id": "cpl-0669",
 "lang": "it",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 2≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern prayer to St Gianna Beretta Molla (author not traced; excerpt); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per gli operatori sanitari, con santa Gianna",
+"back": "I was sick, and you visited me. Lord, bless all doctors, nurses and health care workers, and those who are themselves sick in body or in spirit; keep their eyes fixed on You, and watch over their families. Saint Gianna Beretta Molla, pray for them and pray for us."
 },
 {
 "id": "cpl-0672",
 "lang": "es",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 1≠0",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern English translation of Kepler’s Latin (Harmonices Mundi, 1619), translator not traced; kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Oración de un científico (Salmos 18 y 8)",
+"back": "The heavens show forth the glory of God, and the firmament declares the work of his hands. For I will behold your heavens, the works of your fingers: the moon and the stars which you have founded. Lord, if the beauty of Your works has made me proud, forgive me, and let all my study lead to Your glory. Amen."
 },
 {
 "id": "cpl-0672",
 "lang": "fr",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 1≠0",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern English translation of Kepler’s Latin (Harmonices Mundi, 1619), translator not traced; kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Prière d’un scientifique (Psaumes 18 et 8)",
+"back": "The heavens show forth the glory of God, and the firmament declares the work of his hands. For I will behold your heavens, the works of your fingers: the moon and the stars which you have founded. Lord, if the beauty of Your works has made me proud, forgive me, and let all my study lead to Your glory. Amen."
 },
 {
 "id": "cpl-0672",
 "lang": "pt",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 1≠0",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern English translation of Kepler’s Latin (Harmonices Mundi, 1619), translator not traced; kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Oração de um cientista (Salmos 18 e 8)",
+"back": "The heavens show forth the glory of God, and the firmament declares the work of his hands. For I will behold your heavens, the works of your fingers: the moon and the stars which you have founded. Lord, if the beauty of Your works has made me proud, forgive me, and let all my study lead to Your glory. Amen."
 },
 {
 "id": "cpl-0672",
 "lang": "it",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 1≠0",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern English translation of Kepler’s Latin (Harmonices Mundi, 1619), translator not traced; kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Preghiera di uno scienziato (Salmi 18 e 8)",
+"back": "The heavens show forth the glory of God, and the firmament declares the work of his hands. For I will behold your heavens, the works of your fingers: the moon and the stars which you have founded. Lord, if the beauty of Your works has made me proud, forgive me, and let all my study lead to Your glory. Amen."
 },
 {
 "id": "cpl-0675",
 "lang": "es",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 7≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern prayer for Catholic schools (publisher not traced; excerpt); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por los educadores (Daniel 12)",
+"back": "But they that are learned shall shine as the brightness of the firmament: and they that instruct many to justice, as stars for all eternity. Almighty God, bless all who teach in our Catholic schools, and make our schools homes of faith, learning and love. Amen."
 },
 {
 "id": "cpl-0675",
 "lang": "fr",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 7≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern prayer for Catholic schools (publisher not traced; excerpt); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour les éducateurs (Daniel 12)",
+"back": "But they that are learned shall shine as the brightness of the firmament: and they that instruct many to justice, as stars for all eternity. Almighty God, bless all who teach in our Catholic schools, and make our schools homes of faith, learning and love. Amen."
 },
 {
 "id": "cpl-0675",
 "lang": "pt",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 7≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern prayer for Catholic schools (publisher not traced; excerpt); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pelos educadores (Daniel 12)",
+"back": "But they that are learned shall shine as the brightness of the firmament: and they that instruct many to justice, as stars for all eternity. Almighty God, bless all who teach in our Catholic schools, and make our schools homes of faith, learning and love. Amen."
 },
 {
 "id": "cpl-0675",
 "lang": "it",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 7≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern prayer for Catholic schools (publisher not traced; excerpt); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per gli educatori (Daniele 12)",
+"back": "But they that are learned shall shine as the brightness of the firmament: and they that instruct many to justice, as stars for all eternity. Almighty God, bless all who teach in our Catholic schools, and make our schools homes of faith, learning and love. Amen."
 },
 {
 "id": "cpl-0680",
 "lang": "es",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 5≠0",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: “God of power and mercy, maker and lover of peace” is close to Roman Missal (ICEL) style; source not traced; kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "En la víspera de la batalla (Salmo 26)",
+"back": "The Lord is my light and my salvation, whom shall I fear? The Lord is the protector of my life: of whom shall I be afraid? If armies in camp should stand together against me, my heart shall not fear. Saint Michael the Archangel, defend us in battle. Amen."
 },
 {
 "id": "cpl-0680",
 "lang": "fr",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 5≠0",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: “God of power and mercy, maker and lover of peace” is close to Roman Missal (ICEL) style; source not traced; kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "À la veille de la bataille (Psaume 26)",
+"back": "The Lord is my light and my salvation, whom shall I fear? The Lord is the protector of my life: of whom shall I be afraid? If armies in camp should stand together against me, my heart shall not fear. Saint Michael the Archangel, defend us in battle. Amen."
 },
 {
 "id": "cpl-0680",
 "lang": "pt",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 5≠0",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: “God of power and mercy, maker and lover of peace” is close to Roman Missal (ICEL) style; source not traced; kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Na véspera da batalha (Salmo 26)",
+"back": "The Lord is my light and my salvation, whom shall I fear? The Lord is the protector of my life: of whom shall I be afraid? If armies in camp should stand together against me, my heart shall not fear. Saint Michael the Archangel, defend us in battle. Amen."
 },
 {
 "id": "cpl-0680",
 "lang": "it",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 5≠0",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: “God of power and mercy, maker and lover of peace” is close to Roman Missal (ICEL) style; source not traced; kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Alla vigilia della battaglia (Salmo 26)",
+"back": "The Lord is my light and my salvation, whom shall I fear? The Lord is the protector of my life: of whom shall I be afraid? If armies in camp should stand together against me, my heart shall not fear. Saint Michael the Archangel, defend us in battle. Amen."
 },
 {
 "id": "cpl-0682",
 "lang": "es",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 5≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern prayer to St Joseph for the unemployed (author not traced; excerpt); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Oración a san José por los desempleados (Mateo 6)",
+"back": "Be not anxious therefore, saying, What shall we eat: or what shall we drink, or with what shall we be clothed? For your Father knows that you have need of all these things. Seek therefore first the kingdom of God, and his justice, and all these things shall be added unto you. Saint Joseph, patron of workers, pray for all who are out of work, and obtain for them a just and honourable livelihood. Amen."
 },
 {
 "id": "cpl-0682",
 "lang": "fr",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 5≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern prayer to St Joseph for the unemployed (author not traced; excerpt); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Prière à saint Joseph pour les chômeurs (Matthieu 6)",
+"back": "Be not anxious therefore, saying, What shall we eat: or what shall we drink, or with what shall we be clothed? For your Father knows that you have need of all these things. Seek therefore first the kingdom of God, and his justice, and all these things shall be added unto you. Saint Joseph, patron of workers, pray for all who are out of work, and obtain for them a just and honourable livelihood. Amen."
 },
 {
 "id": "cpl-0682",
 "lang": "pt",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 5≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern prayer to St Joseph for the unemployed (author not traced; excerpt); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Oração a São José pelos desempregados (Mateus 6)",
+"back": "Be not anxious therefore, saying, What shall we eat: or what shall we drink, or with what shall we be clothed? For your Father knows that you have need of all these things. Seek therefore first the kingdom of God, and his justice, and all these things shall be added unto you. Saint Joseph, patron of workers, pray for all who are out of work, and obtain for them a just and honourable livelihood. Amen."
 },
 {
 "id": "cpl-0682",
 "lang": "it",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 5≠0",
-"ellipses differ",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern prayer to St Joseph for the unemployed (author not traced; excerpt); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Preghiera a san Giuseppe per i disoccupati (Matteo 6)",
+"back": "Be not anxious therefore, saying, What shall we eat: or what shall we drink, or with what shall we be clothed? For your Father knows that you have need of all these things. Seek therefore first the kingdom of God, and his justice, and all these things shall be added unto you. Saint Joseph, patron of workers, pray for all who are out of work, and obtain for them a just and honourable livelihood. Amen."
 },
 {
 "id": "cpl-0683",
 "lang": "es",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 4≠0",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern prayer to St Joseph for job security (author not traced); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oración a san José por la estabilidad en el trabajo (Salmo 36)",
+"back": "Trust in the Lord, and do good, and dwell in the land, and you shall be fed with its riches. Commit your way to the Lord, and trust in him, and he will do it. Saint Joseph, guardian of the Redeemer, protect my work, and may daily bread never be lacking in my home. Amen."
 },
 {
 "id": "cpl-0683",
 "lang": "fr",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 4≠0",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern prayer to St Joseph for job security (author not traced); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Prière à saint Joseph pour la sécurité de l’emploi (Psaume 36)",
+"back": "Trust in the Lord, and do good, and dwell in the land, and you shall be fed with its riches. Commit your way to the Lord, and trust in him, and he will do it. Saint Joseph, guardian of the Redeemer, protect my work, and may daily bread never be lacking in my home. Amen."
 },
 {
 "id": "cpl-0683",
 "lang": "pt",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 4≠0",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern prayer to St Joseph for job security (author not traced); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oração a São José pela estabilidade no trabalho (Salmo 36)",
+"back": "Trust in the Lord, and do good, and dwell in the land, and you shall be fed with its riches. Commit your way to the Lord, and trust in him, and he will do it. Saint Joseph, guardian of the Redeemer, protect my work, and may daily bread never be lacking in my home. Amen."
 },
 {
 "id": "cpl-0683",
 "lang": "it",
-"ok": false,
-"recall": 0.0,
-"problems": [
-"sentences 4≠0",
-"back-translation recall 0.00",
-"meaning: copyright not cleared: modern prayer to St Joseph for job security (author not traced); kept in English until Tom decides"
-],
-"title": "",
-"back": ""
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Preghiera a san Giuseppe per la sicurezza del lavoro (Salmo 36)",
+"back": "Trust in the Lord, and do good, and dwell in the land, and you shall be fed with its riches. Commit your way to the Lord, and trust in him, and he will do it. Saint Joseph, guardian of the Redeemer, protect my work, and may daily bread never be lacking in my home. Amen."
 },
 {
 "id": "cpl-0664",
@@ -19530,5 +19130,77 @@
 "problems": [],
 "title": "Preghiera per un sincero pentimento",
 "back": "O Lord, show your mercy to me and gladden my heart. I am like the man on the way to Jericho who was overtaken by robbers, wounded and left for dead. O Good Samaritan, come to my aid. I am like the sheep that went astray. O Good Shepherd, seek me out and bring me home according to your will. Let me dwell in your house all the days of my life and praise you for ever and ever. Amen."
+},
+{
+"id": "cpl-0123",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Colecta de Pascua (Misal Romano)",
+"back": "O God, who on this day, through Your only-begotten Son, conquered death and opened to us the gate of eternity: accompany with Your help the prayers which You inspire by going before us. Through the same Christ our Lord. Amen."
+},
+{
+"id": "cpl-0123",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Collecte de Pâques (Missel romain)",
+"back": "O God, who on this day, through Your only-begotten Son, conquered death and opened to us the gate of eternity: accompany with Your help the prayers which You inspire by going before us. Through the same Christ our Lord. Amen."
+},
+{
+"id": "cpl-0123",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Coleta da Páscoa (Missal Romano)",
+"back": "O God, who on this day, through Your only-begotten Son, conquered death and opened to us the gate of eternity: accompany with Your help the prayers which You inspire by going before us. Through the same Christ our Lord. Amen."
+},
+{
+"id": "cpl-0123",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Colletta di Pasqua (Messale Romano)",
+"back": "O God, who on this day, through Your only-begotten Son, conquered death and opened to us the gate of eternity: accompany with Your help the prayers which You inspire by going before us. Through the same Christ our Lord. Amen."
+},
+{
+"id": "cpl-0515",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de san Ambrosio antes de la Misa",
+"back": "To the table of Your most sweet banquet, O loving Lord Jesus Christ, I, a sinner, presuming nothing on my own merits but trusting in Your mercy and goodness, approach with fear and trembling. Amen."
+},
+{
+"id": "cpl-0515",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière de saint Ambroise avant la messe",
+"back": "To the table of Your most sweet banquet, O loving Lord Jesus Christ, I, a sinner, presuming nothing on my own merits but trusting in Your mercy and goodness, approach with fear and trembling. Amen."
+},
+{
+"id": "cpl-0515",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de Santo Ambrósio antes da Missa",
+"back": "To the table of Your most sweet banquet, O loving Lord Jesus Christ, I, a sinner, presuming nothing on my own merits but trusting in Your mercy and goodness, approach with fear and trembling. Amen."
+},
+{
+"id": "cpl-0515",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di sant’Ambrogio prima della Messa",
+"back": "To the table of Your most sweet banquet, O loving Lord Jesus Christ, I, a sinner, presuming nothing on my own merits but trusting in Your mercy and goodness, approach with fear and trembling. Amen."
 }
 ]
