@@ -48,7 +48,7 @@ class DailyRoutine {
   static const String _memorare = 'cpl-0005';
   static const String _contrition = 'cpl-0016';
   static const String _morning = 'cpl-0077';
-  static const String _evening = 'cpl-0297';
+  static const String _evening = 'cpl-0132'; // cpl-0297 is ICEL wording (see liturgical-copyright-audit.md)
 
   static Prayer? _book(String id) {
     for (final Prayer p in PrayerRepository.allPrayers) {

@@ -206,7 +206,7 @@ void main() {
       expect(am.firstWhere((RoutineStep s) => s.kind == RoutineKind.intentions).text, contains('• Mum'));
       final List<RoutineStep> pm =
           DailyRoutine.build(5, now: DateTime(2026, 11, 25, 21), complete: true).steps;
-      expect(pm.map((RoutineStep s) => s.bookId), contains('cpl-0297'));
+      expect(pm.map((RoutineStep s) => s.bookId), contains('cpl-0132'));
     });
 
     test('free users: prayers outside the free tier are left out and it says so', () {
