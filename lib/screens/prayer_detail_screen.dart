@@ -20,6 +20,7 @@ import '../data/notification_service.dart';
 import '../data/speech_service.dart';
 import '../models/prayer.dart';
 import '../widgets/about_card.dart';
+import '../widgets/prayer_tools.dart';
 import '../widgets/app_action_bar.dart';
 import '../widgets/app_snack_bar.dart';
 import '../widgets/back_button_row.dart';
@@ -647,10 +648,28 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
                 : '${AppStrings.aboutHead} · ${UiCopy.t('aboutInEnglish')}',
             body: prayer.aboutText,
           ),
+          const SizedBox(height: AppSpacing.gap16),
+          PrayerTools(
+            original: original,
+            shown: prayer,
+            onOpenRelated: _openRelated,
+          ),
           const SizedBox(height: AppSpacing.gap24),
         ],
       ),
     ),
+    );
+  }
+
+  void _openRelated(Need need, int index) {
+    Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => PrayerDetailScreen(
+          need: need,
+          initialIndex: index,
+          originLabel: widget.need.name,
+        ),
+      ),
     );
   }
 
