@@ -6022,5 +6022,1561 @@
 "problems": [],
 "title": "Preghiera per la pace di Cristo",
 "back": "Lord Jesus Christ, who said to your apostles: I leave you peace, I give you my peace. Do not look at my sins, but at the faith of your Church, and give me the peace and unity of your Kingdom. Amen."
+},
+{
+"id": "cpl-0289",
+"lang": "es",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oración para pedir la protección divina",
+"back": "O God, protector of those who trust in you, without whom nothing is strong, nothing is holy: increase and multiply upon us your mercy, so that, you being our ruler and guide, we may pass through temporal goods in such a way that we do not finally lose the eternal ones. Amen."
+},
+{
+"id": "cpl-0289",
+"lang": "fr",
+"ok": true,
+"recall": 0.76,
+"problems": [],
+"title": "Prière pour la protection divine",
+"back": "O God, protector of those who hope in you, without whom nothing is strong, nothing is holy: increase and multiply upon us your mercy, so that, under your leadership and direction, we may pass through temporal goods in such a way as not to lose finally the eternal goods. Amen."
+},
+{
+"id": "cpl-0289",
+"lang": "pt",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Oração pela proteção divina",
+"back": "O God, protector of those who trust in you, without whom nothing is strong, nothing is holy: increase and multiply upon us your mercy, so that, you being our guide and leader, we may pass through temporal goods in such a way that we do not finally lose the eternal ones. Amen."
+},
+{
+"id": "cpl-0289",
+"lang": "it",
+"ok": true,
+"recall": 0.76,
+"problems": [],
+"title": "Preghiera per la protezione divina",
+"back": "O God, protector of those who trust in you, without whom nothing is strong, nothing is holy: increase and multiply upon us your mercy, so that, under your guidance and rule, we may pass through temporal goods in such a way as not to lose in the end the eternal ones. Amen."
+},
+{
+"id": "cpl-0290",
+"lang": "es",
+"ok": true,
+"recall": 0.85,
+"problems": [],
+"title": "Oración de entrega para pedir protección",
+"back": "Lord Jesus Christ, into your hands I commend my body, my soul and my spirit. Surround me with your holy angels, defend me from all evil and keep me under the mantle of your Mother. Amen."
+},
+{
+"id": "cpl-0290",
+"lang": "fr",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Prière de remise de soi pour la protection",
+"back": "Lord Jesus Christ, into your hands I commit my body, my soul and my spirit. Surround me with your holy angels, defend me from all evil and keep me under the mantle of your Mother. Amen."
+},
+{
+"id": "cpl-0290",
+"lang": "pt",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Oração de entrega para pedir proteção",
+"back": "Lord Jesus Christ, into your hands I commit my body, my soul and my spirit. Surround me with your holy angels, defend me from all evil and keep me under the mantle of your Mother. Amen."
+},
+{
+"id": "cpl-0290",
+"lang": "it",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Preghiera di affidamento per la protezione",
+"back": "Lord Jesus Christ, into your hands I entrust my body, my soul and my spirit. Surround me with your holy angels, defend me from every evil and keep me under the mantle of your Mother. Amen."
+},
+{
+"id": "cpl-0291",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración tradicional de protección",
+"back": "Jesus, Mary and Joseph, protect us. Saint Michael the Archangel, defend us in battle. Amen."
+},
+{
+"id": "cpl-0291",
+"lang": "fr",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Prière traditionnelle de protection",
+"back": "Jesus, Mary and Joseph, protect us. Saint Michael the Archangel, defend us in the combat. Amen."
+},
+{
+"id": "cpl-0291",
+"lang": "pt",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Oração tradicional de proteção",
+"back": "Jesus, Mary and Joseph, protect us. Saint Michael the Archangel, defend us in combat. Amen."
+},
+{
+"id": "cpl-0291",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera tradizionale di protezione",
+"back": "Jesus, Joseph and Mary, protect us. Saint Michael the Archangel, defend us in battle. Amen."
+},
+{
+"id": "cpl-0292",
+"lang": "es",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Ofrecimiento de la mañana para pedir protección",
+"back": "O Jesus, through the Immaculate Heart of Mary, I offer you my prayers, works, joys and sufferings of this day for all the intentions of your Sacred Heart, in union with the holy sacrifice of the Mass throughout the world. Protect me from all evil and guide my steps in your ways. Amen."
+},
+{
+"id": "cpl-0292",
+"lang": "fr",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Offrande du matin pour la protection",
+"back": "O Jesus, through the Immaculate Heart of Mary, I offer you my prayers, my works, my joys and my sufferings of this day, for all the intentions of your Sacred Heart, in union with the holy sacrifice of the Mass celebrated in the whole world. Protect me from all evil and guide my steps on your paths. Amen."
+},
+{
+"id": "cpl-0292",
+"lang": "pt",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Oferecimento da manhã para pedir proteção",
+"back": "O Jesus, through the Immaculate Heart of Mary, I offer you my prayers, works, joys and sufferings of this day for all the intentions of your Sacred Heart, in union with the holy sacrifice of the Mass throughout the world. Protect me from all evil and guide my steps in your ways. Amen."
+},
+{
+"id": "cpl-0292",
+"lang": "it",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Offerta del mattino per la protezione",
+"back": "O Jesus, through the Immaculate Heart of Mary, I offer you the prayers, the actions, the joys and the sufferings of this day for all the intentions of your Sacred Heart, in union with the holy sacrifice of the Mass in all the world. Protect me from every evil and guide my steps in your ways. Amen."
+},
+{
+"id": "cpl-0293",
+"lang": "es",
+"ok": true,
+"recall": 0.85,
+"problems": [],
+"title": "Oración de la mañana para pedir la protección del ángel",
+"back": "Holy guardian angel, whom God has charged to watch over me, protect me today from every danger of body and soul. Keep me from the traps of the enemy and guide me on the way of salvation. Amen."
+},
+{
+"id": "cpl-0293",
+"lang": "fr",
+"ok": true,
+"recall": 0.85,
+"problems": [],
+"title": "Prière du matin pour la protection de l’ange",
+"back": "Holy guardian angel, whom God has charged to watch over me, protect me today from every danger of body and soul. Keep me from the traps of the enemy and guide me on the way of salvation. Amen."
+},
+{
+"id": "cpl-0293",
+"lang": "pt",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Oração da manhã pela proteção do anjo",
+"back": "Holy Guardian Angel, whom God has charged to watch over me, protect me today from every danger of body and soul. Keep me from the snares of the enemy and guide me on the way of salvation. Amen."
+},
+{
+"id": "cpl-0293",
+"lang": "it",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Preghiera del mattino per la protezione dell’angelo",
+"back": "Holy guardian angel, whom God has placed to watch over me, protect me today from every danger of body and soul. Keep me from the snares of the enemy and guide me on the way of salvation. Amen."
+},
+{
+"id": "cpl-0294",
+"lang": "es",
+"ok": true,
+"recall": 0.7,
+"problems": [],
+"title": "Oración de protección (de la Oración universal del papa Clemente XI)",
+"back": "My God, I believe in you; increase my faith. I adore you as my first beginning and I desire you as my last end. Lead me with your wisdom, restrain me with your justice, console me with your mercy and defend me today with your power. Amen."
+},
+{
+"id": "cpl-0294",
+"lang": "fr",
+"ok": true,
+"recall": 0.75,
+"problems": [],
+"title": "Prière de protection (de la Prière universelle du pape Clément XI)",
+"back": "My God, I believe in you; strengthen my faith. I adore you as my first principle and I aspire to you as my last end. Lead me by your wisdom, restrain me by your justice, console me by your mercy and defend me today by your power. Amen."
+},
+{
+"id": "cpl-0294",
+"lang": "pt",
+"ok": true,
+"recall": 0.75,
+"problems": [],
+"title": "Oração de proteção (da Oração universal do Papa Clemente XI)",
+"back": "My God, I believe in you; strengthen my faith. I adore you as my first principle and aspire to you as my last end. Lead me with your wisdom, restrain me with your justice, console me with your mercy and defend me today with your power. Amen."
+},
+{
+"id": "cpl-0294",
+"lang": "it",
+"ok": true,
+"recall": 0.75,
+"problems": [],
+"title": "Preghiera di protezione (dalla Preghiera universale di papa Clemente XI)",
+"back": "My God, I believe in you; strengthen my faith. I adore you as my first principle and aspire to you as my last end. Lead me with your wisdom, restrain me with your justice, console me with your mercy and defend me today with your power. Amen."
+},
+{
+"id": "cpl-0295",
+"lang": "es",
+"ok": true,
+"recall": 0.84,
+"problems": [],
+"title": "Oración de la noche para un descanso seguro",
+"back": "Visit, Lord, we ask you, this house, and drive away from it all the snares of the enemy. May your holy angels dwell in it to keep us in peace, and may your blessing be always upon us. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0295",
+"lang": "fr",
+"ok": true,
+"recall": 0.84,
+"problems": [],
+"title": "Prière du soir pour un repos paisible",
+"back": "Visit, Lord, we pray you, this house, and drive away from it all the snares of the enemy. May your holy angels dwell there to keep us in peace, and may your blessing be always upon us. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0295",
+"lang": "pt",
+"ok": true,
+"recall": 0.84,
+"problems": [],
+"title": "Oração da noite por um descanso seguro",
+"back": "Visit, Lord, we ask you, this house, and drive away from it all the snares of the enemy. May your holy angels dwell in it to keep us in peace, and may your blessing be always upon us. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0295",
+"lang": "it",
+"ok": true,
+"recall": 0.84,
+"problems": [],
+"title": "Preghiera della sera per un riposo sicuro",
+"back": "Visit, Lord, we pray you, this house, and drive away from it all the snares of the enemy. May your holy angels dwell there to keep us in peace, and may your blessing be always upon us. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0296",
+"lang": "es",
+"ok": true,
+"recall": 0.86,
+"problems": [],
+"title": "Entrega de la noche para pedir protección",
+"back": "Into your hands, Lord, I commend my spirit. You have redeemed me, Lord, God of truth. Keep me as the apple of your eye; hide me in the shadow of your wings. Protect me during the night from all evil. Amen."
+},
+{
+"id": "cpl-0296",
+"lang": "fr",
+"ok": true,
+"recall": 0.81,
+"problems": [],
+"title": "Remise de soi du soir pour la protection",
+"back": "Into your hands, Lord, I commit my spirit. You have redeemed me, Lord, God of truth. Keep me as the apple of your eye; hide me in the shadow of your wings. Protect me from all evil during the night. Amen."
+},
+{
+"id": "cpl-0296",
+"lang": "pt",
+"ok": true,
+"recall": 0.71,
+"problems": [],
+"title": "Entrega da noite para pedir proteção",
+"back": "Into your hands, Lord, I commit my spirit. You redeemed me, Lord, God of truth. Keep me as the apple of your eyes; hide me in the shadow of your wings. Protect me during the night from all evil. Amen."
+},
+{
+"id": "cpl-0296",
+"lang": "it",
+"ok": true,
+"recall": 0.76,
+"problems": [],
+"title": "Affidamento della sera per la protezione",
+"back": "Into your hands, Lord, I entrust my spirit. You have redeemed me, Lord, God of truth. Keep me as the pupil of your eyes; hide me in the shadow of your wings. Protect me during the night from every evil. Amen."
+},
+{
+"id": "cpl-0298",
+"lang": "es",
+"ok": true,
+"recall": 0.87,
+"problems": [],
+"title": "Oración a san Miguel Arcángel (papa León XIII)",
+"back": "Saint Michael the Archangel, defend us in battle. Be our protection against the wickedness and snares of the devil. May God restrain him, we humbly ask you; and you, Prince of the heavenly host, with the power of God, cast into hell Satan and the other evil spirits who wander through the world seeking the ruin of souls. Amen."
+},
+{
+"id": "cpl-0298",
+"lang": "fr",
+"ok": true,
+"recall": 0.8,
+"problems": [],
+"title": "Prière à saint Michel Archange (pape Léon XIII)",
+"back": "Saint Michael the Archangel, defend us in the combat. Be our protection against the wickedness and snares of the devil. May God command him, we humbly beg him; and you, Prince of the heavenly host, by the divine power, drive back into hell Satan and the other evil spirits who prowl in the world for the ruin of souls. Amen."
+},
+{
+"id": "cpl-0298",
+"lang": "pt",
+"ok": true,
+"recall": 0.83,
+"problems": [],
+"title": "Oração a São Miguel Arcanjo (Papa Leão XIII)",
+"back": "Saint Michael the Archangel, defend us in combat. Be our protection against the wickedness and snares of the devil. May God rebuke him, we earnestly ask you; and you, Prince of the heavenly host, by the divine power, cast into hell Satan and the other evil spirits who go about the world to ruin souls. Amen."
+},
+{
+"id": "cpl-0298",
+"lang": "it",
+"ok": true,
+"recall": 0.87,
+"problems": [],
+"title": "Preghiera a san Michele Arcangelo (papa Leone XIII)",
+"back": "Saint Michael the Archangel, defend us in battle. Be our help against the wickedness and snares of the devil. May God exercise his dominion over him, we pray you humbly; and you, Prince of the heavenly host, with the divine power, drive back into hell Satan and the other evil spirits who prowl about the world for the ruin of souls. Amen."
+},
+{
+"id": "cpl-0299",
+"lang": "es",
+"ok": true,
+"recall": 0.79,
+"problems": [],
+"title": "Oración más larga a san Miguel",
+"back": "O glorious Archangel Saint Michael, Prince of the heavenly host, be our defence in the terrible struggle we carry on against principalities and powers, against the rulers of this world of darkness and against the spirits of evil who are in the heights. Come to the help of man, whom God created immortal, made in his image and likeness and ransomed at a great price from the tyranny of the devil. Amen."
+},
+{
+"id": "cpl-0299",
+"lang": "fr",
+"ok": true,
+"recall": 0.74,
+"problems": [],
+"title": "Prière plus longue à saint Michel",
+"back": "O glorious Archangel Saint Michael, Prince of the heavenly host, be our defence in the terrible combat we wage against principalities and powers, against the rulers of this world of darkness and against the evil spirits spread in the air. Come to the help of men whom God created immortal, made in his image and likeness, and ransomed at great price from the tyranny of the devil. Amen."
+},
+{
+"id": "cpl-0299",
+"lang": "pt",
+"ok": true,
+"recall": 0.76,
+"problems": [],
+"title": "Oração mais longa a São Miguel",
+"back": "O glorious Archangel Saint Michael, Prince of the heavenly host, be our defence in the terrible combat we wage against principalities and powers, against the rulers of this world of darkness and against the evil spirits spread through the air. Come to the help of man, whom God created immortal, made in his image and likeness and ransomed at a high price from the tyranny of the devil. Amen."
+},
+{
+"id": "cpl-0299",
+"lang": "it",
+"ok": true,
+"recall": 0.76,
+"problems": [],
+"title": "Preghiera più lunga a san Michele",
+"back": "O glorious Archangel Saint Michael, Prince of the heavenly host, be our defence in the terrible struggle we sustain against principalities and powers, against the rulers of this world of darkness and against the spirits of evil who are in the heavenly regions. Come to the help of man, whom God has created immortal, has made in his image and likeness and has ransomed at great price from the tyranny of the devil. Amen."
+},
+{
+"id": "cpl-0300",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve invocación a san Miguel",
+"back": "Saint Michael the Archangel, defend us in battle. Amen."
+},
+{
+"id": "cpl-0300",
+"lang": "fr",
+"ok": true,
+"recall": 0.8,
+"problems": [],
+"title": "Brève invocation à saint Michel",
+"back": "Saint Michael the Archangel, defend us in the combat. Amen."
+},
+{
+"id": "cpl-0300",
+"lang": "pt",
+"ok": true,
+"recall": 0.8,
+"problems": [],
+"title": "Breve invocação a São Miguel",
+"back": "Saint Michael the Archangel, defend us in combat. Amen."
+},
+{
+"id": "cpl-0300",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve invocazione a san Michele",
+"back": "Saint Michael the Archangel, defend us in battle. Amen."
+},
+{
+"id": "cpl-0301",
+"lang": "es",
+"ok": false,
+"recall": 0.31,
+"problems": [
+"back-translation recall 0.31"
+],
+"title": "Oración tradicional al ángel de la guarda",
+"back": "Angel of God, who are my guardian, since the divine goodness has entrusted me to you, enlighten me, guard me, rule me and govern me today and always. Amen."
+},
+{
+"id": "cpl-0301",
+"lang": "fr",
+"ok": false,
+"recall": 0.23,
+"problems": [
+"back-translation recall 0.23"
+],
+"title": "Prière traditionnelle à l’ange gardien",
+"back": "Angel of God, who are my guardian, since the divine goodness has entrusted me to you, today and always enlighten me, guard me, direct me and govern me. Amen."
+},
+{
+"id": "cpl-0301",
+"lang": "pt",
+"ok": false,
+"recall": 0.23,
+"problems": [
+"back-translation recall 0.23"
+],
+"title": "Oração tradicional ao Anjo da Guarda",
+"back": "Holy Angel of the Lord, my zealous guardian, since the divine mercy has entrusted me to you, always rule me, guard me, govern me and enlighten me. Amen."
+},
+{
+"id": "cpl-0301",
+"lang": "it",
+"ok": false,
+"recall": 0.31,
+"problems": [
+"back-translation recall 0.31"
+],
+"title": "Preghiera tradizionale all’angelo custode",
+"back": "Angel of God, who are my guardian, enlighten, guard, rule and govern me, who was entrusted to you by heavenly mercy, today and always. Amen."
+},
+{
+"id": "cpl-0302",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración para pedir la protección del ángel de la guarda",
+"back": "Holy angel of God, who by the goodness of heaven are my guardian, keep me, protect me and defend me from every danger of body and soul. Enlighten my mind, govern my senses and guide me so that I may never offend God. Amen."
+},
+{
+"id": "cpl-0302",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour la protection de l’ange gardien",
+"back": "Holy angel of God, who are my guardian by heavenly goodness, keep me, protect me and defend me from every danger of body and soul. Enlighten my mind, govern my senses and guide me so that I never offend God. Amen."
+},
+{
+"id": "cpl-0302",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pela proteção do Anjo da Guarda",
+"back": "Holy Angel of God, who by heavenly goodness are my guardian, keep me, protect me and defend me from every danger of body and soul. Enlighten my mind, govern my senses and guide me so that I never offend God. Amen."
+},
+{
+"id": "cpl-0302",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per la protezione dell’angelo custode",
+"back": "Holy angel of God, who by heavenly goodness are my guardian, keep me, protect me and defend me from every danger of body and soul. Enlighten my mind, govern my senses and guide me so that I never offend God. Amen."
+},
+{
+"id": "cpl-0303",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve aspiración al ángel de la guarda",
+"back": "Angel of my guard, protect me. Amen."
+},
+{
+"id": "cpl-0303",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Brève invocation à l’ange gardien",
+"back": "My guardian angel, protect me. Amen."
+},
+{
+"id": "cpl-0303",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve jaculatória ao Anjo da Guarda",
+"back": "My Guardian Angel, protect me. Amen."
+},
+{
+"id": "cpl-0303",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve giaculatoria all’angelo custode",
+"back": "My guardian angel, protect me. Amen."
+},
+{
+"id": "cpl-0304",
+"lang": "es",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Oración para pedir la liberación del mal",
+"back": "Lord Jesus Christ, by the power of your Cross and your Blood, deliver us from all evil. Drive out the spirits of darkness and protect us from their snares. May your holy Name be our defence and your Precious Blood our shield. Amen."
+},
+{
+"id": "cpl-0304",
+"lang": "fr",
+"ok": true,
+"recall": 0.85,
+"problems": [],
+"title": "Prière pour la délivrance du mal",
+"back": "Lord Jesus Christ, by the power of your Cross and your Blood, deliver us from all evil. Drive out the spirits of darkness and protect us from their traps. May your holy Name be our defence and your Precious Blood our shield. Amen."
+},
+{
+"id": "cpl-0304",
+"lang": "pt",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Oração pela libertação do mal",
+"back": "Lord Jesus Christ, by the power of your Cross and your Blood, deliver us from all evil. Drive out the spirits of darkness and protect us from their snares. May your holy Name be our defence and your Most Precious Blood our shield. Amen."
+},
+{
+"id": "cpl-0304",
+"lang": "it",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Preghiera per la liberazione dal male",
+"back": "Lord Jesus Christ, by the power of your Cross and your Blood, deliver us from every evil. Drive out the spirits of darkness and protect us from their snares. May your holy Name be our defence and your Most Precious Blood our shield. Amen."
+},
+{
+"id": "cpl-0305",
+"lang": "es",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Oración del Ritual Romano contra el mal",
+"back": "God of heaven, God of earth, God of angels, God of archangels… we humbly implore your glorious majesty that, through the intercession of the Most Holy Virgin Mary and of all the saints, you may deign to help us against Satan and all the unclean spirits who wander through the world for the harm of the human race and the ruin of souls. Amen."
+},
+{
+"id": "cpl-0305",
+"lang": "fr",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Prière du Rituel romain contre le mal",
+"back": "God of heaven, God of earth, God of angels, God of archangels… we humbly implore your glorious majesty to deign, through the intercession of the blessed Virgin Mary and of all the saints, to help us against Satan and all the unclean spirits who prowl in the world to harm the human race and ruin souls. Amen."
+},
+{
+"id": "cpl-0305",
+"lang": "pt",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Oração do Ritual Romano contra o mal",
+"back": "God of heaven, God of earth, God of angels, God of archangels… we humbly implore your glorious majesty that, through the intercession of the Blessed Virgin Mary and of all the saints, you may deign to help us against Satan and all the unclean spirits who wander through the world for the harm of the human race and the ruin of souls. Amen."
+},
+{
+"id": "cpl-0305",
+"lang": "it",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Preghiera del Rituale Romano contro il male",
+"back": "God of heaven, God of earth, God of angels, God of archangels… we humbly implore your glorious majesty that, through the intercession of the blessed Virgin Mary and of all the saints, you may deign to help us against Satan and all the unclean spirits who prowl about the world to the harm of the human race and the ruin of souls. Amen."
+},
+{
+"id": "cpl-0306",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración tradicional contra el mal",
+"back": "Saint Michael the Archangel, defend us in battle. Be our protection against the wickedness and snares of the devil. Amen."
+},
+{
+"id": "cpl-0306",
+"lang": "fr",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Prière traditionnelle contre le mal",
+"back": "Saint Michael the Archangel, defend us in the combat. Be our protection against the wickedness and snares of the devil. Amen."
+},
+{
+"id": "cpl-0306",
+"lang": "pt",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Oração tradicional contra o mal",
+"back": "Saint Michael the Archangel, defend us in combat. Be our protection against the wickedness and snares of the devil. Amen."
+},
+{
+"id": "cpl-0306",
+"lang": "it",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Preghiera tradizionale contro il male",
+"back": "Saint Michael the Archangel, defend us in battle. Be our help against the wickedness and snares of the devil. Amen."
+},
+{
+"id": "cpl-0307",
+"lang": "es",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oración en el momento de la tentación",
+"back": "Lord Jesus, you were tempted in the desert and remained without sin. Strengthen me in this hour of trial. Do not let me consent to the suggestion of the enemy, but grant me the grace to resist and to remain faithful to you. Amen."
+},
+{
+"id": "cpl-0307",
+"lang": "fr",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Prière au moment de la tentation",
+"back": "Lord Jesus, you were tempted in the desert and you remained without sin. Strengthen me in this hour of trial. Do not allow me to consent to the suggestion of the enemy, but grant me the grace to resist and to remain faithful to you. Amen."
+},
+{
+"id": "cpl-0307",
+"lang": "pt",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oração no momento da tentação",
+"back": "Lord Jesus, you were tempted in the desert and remained without sin. Strengthen me in this hour of trial. Do not allow me to consent to the suggestion of the enemy, but grant me the grace to resist and to remain faithful to you. Amen."
+},
+{
+"id": "cpl-0307",
+"lang": "it",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Preghiera nel momento della tentazione",
+"back": "Lord Jesus, you were tempted in the desert and remained without sin. Strengthen me in this hour of trial. Do not allow me to consent to the suggestion of the enemy, but grant me the grace to resist and to remain faithful to you. Amen."
+},
+{
+"id": "cpl-0308",
+"lang": "es",
+"ok": true,
+"recall": 0.8,
+"problems": [],
+"title": "Oración para pedir fuerza contra la tentación",
+"back": "Do not let us fall into temptation, and deliver us from evil. Lord, you know our weakness; give us the strength we need to overcome every temptation that comes our way today. Amen."
+},
+{
+"id": "cpl-0308",
+"lang": "fr",
+"ok": true,
+"recall": 0.8,
+"problems": [],
+"title": "Prière pour la force contre la tentation",
+"back": "Do not let us enter into temptation, but deliver us from evil. Lord, you know our weakness; give us the strength we need to overcome every temptation that will present itself to us today. Amen."
+},
+{
+"id": "cpl-0308",
+"lang": "pt",
+"ok": true,
+"recall": 0.8,
+"problems": [],
+"title": "Oração pela força contra a tentação",
+"back": "Do not let us fall into temptation, but deliver us from evil. Lord, you know our weakness; give us the strength we need to overcome every temptation that arises for us today. Amen."
+},
+{
+"id": "cpl-0308",
+"lang": "it",
+"ok": true,
+"recall": 0.73,
+"problems": [],
+"title": "Preghiera per la forza contro la tentazione",
+"back": "Do not abandon us to temptation, but deliver us from evil. Lord, you know our weakness; give us the strength we need to overcome every temptation that presents itself to us today. Amen."
+},
+{
+"id": "cpl-0309",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve aspiración contra la tentación",
+"back": "Jesus, I trust in you. Deliver me from this temptation. Amen."
+},
+{
+"id": "cpl-0309",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Brève invocation contre la tentation",
+"back": "Jesus, I trust in you. Deliver me from this temptation. Amen."
+},
+{
+"id": "cpl-0309",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve jaculatória contra a tentação",
+"back": "Jesus, I trust in you. Deliver me from this temptation. Amen."
+},
+{
+"id": "cpl-0309",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve giaculatoria contro la tentazione",
+"back": "Jesus, I trust in you. Deliver me from this temptation. Amen."
+},
+{
+"id": "cpl-0310",
+"lang": "es",
+"ok": true,
+"recall": 0.85,
+"problems": [],
+"title": "Oración tradicional por los viajeros",
+"back": "O God, who led the children of Israel through the sea and the desert with a pillar of cloud and fire, protect us on this journey. Be our companion on the way, our guide at the crossroads, our strength in weariness, our defence in dangers and our refuge on the path. Bring us safe and sound to our destination. Amen."
+},
+{
+"id": "cpl-0310",
+"lang": "fr",
+"ok": true,
+"recall": 0.77,
+"problems": [],
+"title": "Prière traditionnelle pour les voyageurs",
+"back": "O God, who led the sons of Israel through the sea and the desert by a pillar of cloud and fire, protect us during this journey. Be our companion on the road, our guide at the crossroads, our strength in fatigue, our defence in dangers and our shelter on the path. Lead us safe and sound to our destination. Amen."
+},
+{
+"id": "cpl-0310",
+"lang": "pt",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Oração tradicional pelos viajantes",
+"back": "O God, who led the children of Israel through the sea and the desert by a pillar of cloud and fire, protect us on this journey. Be our companion on the way, our guide at the crossroads, our strength in weariness, our defence in dangers and our shelter on the road. Bring us safely to our destination. Amen."
+},
+{
+"id": "cpl-0310",
+"lang": "it",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Preghiera tradizionale per i viaggiatori",
+"back": "O God, who led the children of Israel through the sea and the desert with a pillar of cloud and fire, protect us on this journey. Be our companion on the way, our guide at the crossroads, our strength in weariness, our defence in dangers and our shelter along the path. Lead us safe and sound to our destination. Amen."
+},
+{
+"id": "cpl-0311",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en Éxodo 23:20",
+"back": "Behold, I send an angel before you to guard you on the way and to bring you to the place I have prepared for you. Lord, send your angel before us on this journey."
+},
+{
+"id": "cpl-0311",
+"lang": "fr",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Prière inspirée de l’Exode 23, 20",
+"back": "Behold, I send an angel before you to guard you on the way and to lead you to the place I have prepared. Lord, send your angel before us during this journey."
+},
+{
+"id": "cpl-0311",
+"lang": "pt",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Oração baseada em Êxodo 23,20",
+"back": "Behold, I send an angel before you to guard you on the way and to lead you to the place I have prepared. Lord, send your angel before us on this journey."
+},
+{
+"id": "cpl-0311",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera da Esodo 23,20",
+"back": "Behold, I send an angel before you to guard you on the way and to bring you into the place I have prepared. Lord, send your angel before us on this journey."
+},
+{
+"id": "cpl-0312",
+"lang": "es",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Oración tradicional antes de viajar",
+"back": "May the almighty and merciful Lord lead us on the way of peace and bring us safe and sound to our destination. Amen."
+},
+{
+"id": "cpl-0312",
+"lang": "fr",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Prière traditionnelle avant un voyage",
+"back": "May the almighty and merciful Lord lead us on the way of peace and bring us safe and sound to our destination. Amen."
+},
+{
+"id": "cpl-0312",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração tradicional antes de viajar",
+"back": "May the almighty and merciful Lord lead us on the way of peace and bring us safely to our destination. Amen."
+},
+{
+"id": "cpl-0312",
+"lang": "it",
+"ok": true,
+"recall": 0.78,
+"problems": [],
+"title": "Preghiera tradizionale prima di un viaggio",
+"back": "May the almighty and merciful Lord guide us on the way of peace and lead us safe and sound to our destination. Amen."
+},
+{
+"id": "cpl-0313",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración para pedir protección en una tormenta",
+"back": "O God, whose voice is heard in the thunder and whose power is seen in the lightning, calm the storm and protect us from all harm. You who rebuked the winds and the sea, speak now over us your word of peace. Amen."
+},
+{
+"id": "cpl-0313",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour la protection pendant un orage",
+"back": "O God, whose voice is heard in the thunder and whose power is seen in the lightning, calm the storm and protect us from all harm. You who rebuked the winds and the sea, speak now over us your word of peace. Amen."
+},
+{
+"id": "cpl-0313",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pela proteção numa tempestade",
+"back": "O God, whose voice is heard in the thunder and whose power is seen in the lightning, calm the storm and protect us from all harm. You who rebuked the winds and the sea, speak now over us your word of peace. Amen."
+},
+{
+"id": "cpl-0313",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per la protezione durante una tempesta",
+"back": "O God, whose voice is heard in the thunder and whose power is seen in the lightning, calm the storm and protect us from all harm. You who rebuked the winds and the sea, speak now over us your word of peace. Amen."
+},
+{
+"id": "cpl-0314",
+"lang": "es",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oración en tiempo de tempestad",
+"back": "Lord Jesus Christ, who commanded the winds and the waves and they obeyed you, have mercy on us in this storm. Protect our lives, our homes and all who are in danger. Grant us peace and safety through your power. Amen."
+},
+{
+"id": "cpl-0314",
+"lang": "fr",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Prière en temps de tempête",
+"back": "Lord Jesus Christ, who commanded the winds and the waves and they obeyed you, have mercy on us in this storm. Protect our lives, our homes and all those who are in danger. Grant us peace and safety by your power. Amen."
+},
+{
+"id": "cpl-0314",
+"lang": "pt",
+"ok": true,
+"recall": 0.85,
+"problems": [],
+"title": "Oração em tempo de tempestade",
+"back": "Lord Jesus Christ, who gave orders to the winds and the waves and they obeyed you, have mercy on us in this storm. Protect our lives, our homes and all who are in danger. Grant us peace and safety by your power. Amen."
+},
+{
+"id": "cpl-0314",
+"lang": "it",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Preghiera in tempo di tempesta",
+"back": "Lord Jesus Christ, who commanded the winds and the waves and they obeyed you, have mercy on us in this storm. Protect our lives, our homes and all those who are in danger. Give us peace and safety through your power. Amen."
+},
+{
+"id": "cpl-0315",
+"lang": "es",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Oración tradicional en tiempo de tempestad",
+"back": "Jesus, Master, save us, for we are perishing! (cf. Matthew 8:25). Lord, command the winds and the sea, and a great calm will come."
+},
+{
+"id": "cpl-0315",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière traditionnelle en temps de tempête",
+"back": "Jesus, Master, save us, we are perishing! (cf. Matthew 8:25). Lord, command the winds and the sea, and there will be a great calm."
+},
+{
+"id": "cpl-0315",
+"lang": "pt",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Oração tradicional em tempo de tempestade",
+"back": "Jesus, Master, save us, for we are perishing! (cf. Matthew 8:25). Lord, give orders to the winds and the sea, and there will be a great calm."
+},
+{
+"id": "cpl-0315",
+"lang": "it",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Preghiera tradizionale in tempo di tempesta",
+"back": "Jesus, Master, save us, we are lost! (cf. Matthew 8:25). Lord, command the winds and the sea, and there will be a great calm."
+},
+{
+"id": "cpl-0316",
+"lang": "es",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oración en tiempo de desastre natural",
+"back": "Almighty and eternal God, you are the Creator of heaven and earth. In your wisdom you allow the forces of nature to remind us that we depend on you. In this time of disaster, protect those in danger, console the afflicted, strengthen those who give help and grant us the grace to trust in your providence even when the earth trembles and the waters rise. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0316",
+"lang": "fr",
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "Prière en temps de catastrophe naturelle",
+"back": "Eternal and almighty God, you are the Creator of heaven and earth. In your wisdom, you allow the forces of nature to remind us of our dependence on you. In this time of disaster, protect those who are in danger, console the afflicted, strengthen the rescuers and grant us the grace to trust in your providence even when the earth trembles and the waters rise. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0316",
+"lang": "pt",
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "Oração em tempo de catástrofe natural",
+"back": "Eternal and almighty God, you are the Creator of heaven and earth. In your wisdom you allow the forces of nature to remind us of our dependence on you. In this time of disaster, protect those who are in danger, console the afflicted, strengthen the rescuers and grant us the grace to trust in your providence even when the earth trembles and the waters rise. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0316",
+"lang": "it",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Preghiera in tempo di calamità naturale",
+"back": "Almighty and eternal God, you are the Creator of heaven and earth. In your wisdom you allow the forces of nature to remind us of our dependence on you. In this time of calamity, protect those in danger, console the afflicted, strengthen the rescuers and grant us the grace to trust in your providence even when the earth trembles and the waters rise. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0317",
+"lang": "es",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Oración por los afectados por un desastre",
+"back": "Lord Jesus Christ, who calmed the storm with a word, stretch out your hand over all who suffer because of this disaster. Give safety to those in danger, consolation to those who mourn and strength to those who work to save and rebuild. May your peace reign where fear has entered. Amen."
+},
+{
+"id": "cpl-0317",
+"lang": "fr",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Prière pour les victimes d’une catastrophe",
+"back": "Lord Jesus Christ, who calmed the storm with a word, stretch out your hand over all those who suffer from this disaster. Give safety to those who are in danger, consolation to those who weep and strength to those who work to save and to rebuild. May your peace reign where fear has entered. Amen."
+},
+{
+"id": "cpl-0317",
+"lang": "pt",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Oração pelas vítimas de uma catástrofe",
+"back": "Lord Jesus Christ, who calmed the storm with a word, stretch out your hand over all who suffer from this disaster. Give safety to those in danger, consolation to those who weep and strength to those who work to save and rebuild. May your peace reign where fear has entered. Amen."
+},
+{
+"id": "cpl-0317",
+"lang": "it",
+"ok": true,
+"recall": 0.85,
+"problems": [],
+"title": "Preghiera per chi è colpito da una calamità",
+"back": "Lord Jesus Christ, who calmed the storm with a word, stretch out your hand over all those who suffer from this calamity. Give safety to those in danger, consolation to those who weep and strength to those who work to save and rebuild. May your peace reign where fear has entered. Amen."
+},
+{
+"id": "cpl-0318",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración tradicional en tiempo de calamidad",
+"back": "Jesus, Master, save us, for we are perishing! (Matthew 8:25) Lord, have mercy on us and deliver us from this danger. Amen."
+},
+{
+"id": "cpl-0318",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière traditionnelle en temps de calamité",
+"back": "Jesus, Master, save us, we are perishing! (Matthew 8:25) Lord, have mercy on us and deliver us from this danger. Amen."
+},
+{
+"id": "cpl-0318",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração tradicional em tempo de calamidade",
+"back": "Jesus, Master, save us, for we are perishing! (Matthew 8:25) Lord, have mercy on us and deliver us from this danger. Amen."
+},
+{
+"id": "cpl-0318",
+"lang": "it",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Preghiera tradizionale in tempo di calamità",
+"back": "Jesus, Master, save us, we are lost! (Matthew 8:25) Lord, have mercy on us and deliver us from this danger. Amen."
+},
+{
+"id": "cpl-0319",
+"lang": "es",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Oración por la protección en el mundo digital",
+"back": "Lord Jesus Christ, you are the Way, the Truth and the Life. Guard my mind and my heart when I use the internet. Protect me from every form of evil, impurity, deception and harm that comes through digital means. Help me to use these tools only for what is true, good and useful, and to close every door that takes me away from you. Amen."
+},
+{
+"id": "cpl-0319",
+"lang": "fr",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Prière pour la protection dans le monde numérique",
+"back": "Lord Jesus Christ, you are the Way, the Truth and the Life. Guard my mind and my heart when I use the internet. Protect me from every form of evil, impurity, deception and harm that passes through digital means. Help me to use these tools only for what is true, good and useful, and to close every door that takes me away from you. Amen."
+},
+{
+"id": "cpl-0319",
+"lang": "pt",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Oração pela proteção no mundo digital",
+"back": "Lord Jesus Christ, you are the Way, the Truth and the Life. Guard my mind and my heart when I use the internet. Protect me from every form of evil, impurity, deception and harm that comes through digital means. Help me to use these tools only for what is true, good and useful, and to close every door that takes me away from you. Amen."
+},
+{
+"id": "cpl-0319",
+"lang": "it",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Preghiera per la protezione nel mondo digitale",
+"back": "Lord Jesus Christ, you are the Way, the Truth and the Life. Guard my mind and my heart when I use the internet. Protect me from every form of evil, impurity, deception and harm that passes through digital means. Help me to use these tools only for what is true, good and useful, and to close every door that takes me away from you. Amen."
+},
+{
+"id": "cpl-0320",
+"lang": "es",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Oración al Ángel de la Guarda para la protección en internet",
+"back": "Holy Guardian Angel, whom God has given me as companion and protector, watch over me especially when I am on the internet. Keep away from me every image, word or influence that could harm my soul or lead me into sin. Guide my hands and my eyes so that I use this tool for good and never for evil. Amen."
+},
+{
+"id": "cpl-0320",
+"lang": "fr",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Prière à l’ange gardien pour la protection en ligne",
+"back": "Holy guardian angel, whom God gave me as companion and protector, watch over me especially when I am online. Keep far from me every image, every word or every influence that would harm my soul or lead me to sin. Guide my hands and my eyes so that I use this tool for good and never for evil. Amen."
+},
+{
+"id": "cpl-0320",
+"lang": "pt",
+"ok": true,
+"recall": 0.84,
+"problems": [],
+"title": "Oração ao Anjo da Guarda pela proteção online",
+"back": "Holy Guardian Angel, whom God gave me as companion and protector, watch over me especially when I am online. Keep away from me every image, word or influence that could harm my soul or lead me to sin. Guide my hands and my eyes so that I use this tool for good and never for evil. Amen."
+},
+{
+"id": "cpl-0320",
+"lang": "it",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Preghiera all’Angelo custode per la protezione online",
+"back": "Holy guardian Angel, whom God gave me as companion and protector, watch over me especially when I am online. Keep far from me every image, word or influence that could harm my soul or lead me to sin. Guide my hands and my eyes so that I use this tool for good and never for evil. Amen."
+},
+{
+"id": "cpl-0321",
+"lang": "es",
+"ok": true,
+"recall": 0.62,
+"problems": [],
+"title": "Aspiración tradicional por la pureza y la protección",
+"back": "Jesus, Joseph and Mary, I give you my heart and my soul. Jesus, Joseph and Mary, assist me in my last agony. Jesus, Joseph and Mary, may my soul breathe forth in peace with you. Amen. (Or the classic: Angel of my Guard, sweet companion, do not forsake me by night or by day. Amen.)"
+},
+{
+"id": "cpl-0321",
+"lang": "fr",
+"ok": true,
+"recall": 0.54,
+"problems": [],
+"title": "Invocation traditionnelle pour la pureté et la protection",
+"back": "Jesus, Mary, Joseph, I give you my heart and my soul. Jesus, Mary, Joseph, assist me in my last agony. Jesus, Mary, Joseph, may I give up my soul in peace with you. Amen. (Or the classic prayer: My good angel, to whom God in his goodness has entrusted me, enlighten me, guard me, direct me and govern me. Amen.)"
+},
+{
+"id": "cpl-0321",
+"lang": "pt",
+"ok": true,
+"recall": 0.62,
+"problems": [],
+"title": "Jaculatória tradicional pela pureza e proteção",
+"back": "Jesus, Mary and Joseph, I give you my heart and my soul. Jesus, Mary and Joseph, assist me in my last agony. Jesus, Mary and Joseph, may my soul breathe forth in peace with you. Amen. (Or the classic: Holy Angel of the Lord, my zealous guardian, since divine piety entrusted me to you, always rule, guard, govern and enlighten me. Amen.)"
+},
+{
+"id": "cpl-0321",
+"lang": "it",
+"ok": true,
+"recall": 0.65,
+"problems": [],
+"title": "Giaculatoria tradizionale per la purezza e la protezione",
+"back": "Jesus, Joseph and Mary, I give you my heart and my soul. Jesus, Joseph and Mary, assist me in my last agony. Jesus, Joseph and Mary, may my soul breathe forth in peace with you. Amen. (Or the classic: Angel of God, who are my guardian, enlighten, guard, rule and govern me, who was entrusted to you by heavenly piety. Amen.)"
+},
+{
+"id": "cpl-0322",
+"lang": "es",
+"ok": true,
+"recall": 0.83,
+"problems": [],
+"title": "Oración por la protección y la santidad de los niños",
+"back": "Lord Jesus Christ, who said, “Let the children come to me”, look after all children with your tender love. Protect them from every danger of body and soul, keep them in the innocence of baptismal grace and lead them safely to the fullness of life in you. Amen."
+},
+{
+"id": "cpl-0322",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour la protection et la sainteté des enfants",
+"back": "Lord Jesus Christ, you who said: “Let the little children come to me”, watch over all children with your tender care. Protect them from every danger of body and soul, keep them in the innocence of baptismal grace and lead them safely to the fullness of life in you. Amen."
+},
+{
+"id": "cpl-0322",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pela proteção e santidade das crianças",
+"back": "Lord Jesus Christ, who said: “Let the little children come to me”, watch over all children with your tender care. Protect them from every danger of body and soul, keep them in the innocence of baptismal grace and lead them safely to the fullness of life in you. Amen."
+},
+{
+"id": "cpl-0322",
+"lang": "it",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Preghiera per la protezione e la santità dei bambini",
+"back": "Lord Jesus Christ, who said: “Let the children come to me”, watch over all children with your tender care. Protect them from every danger of body and soul, keep them in the innocence of baptismal grace and lead them safely to the fullness of life in you. Amen."
+},
+{
+"id": "cpl-0323",
+"lang": "es",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oración a la Sagrada Familia por los niños",
+"back": "Jesus, Mary and Joseph, Holy Family of Nazareth, we entrust all children to your loving care. Guard them from all harm, guide them in the ways of faith and virtue, and help their parents and teachers to bring them up according to the will of God. Amen."
+},
+{
+"id": "cpl-0323",
+"lang": "fr",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Prière à la Sainte Famille pour les enfants",
+"back": "Jesus, Mary and Joseph, Holy Family of Nazareth, we entrust all children to your tender care. Guard them from all harm, guide them on the paths of faith and virtue, and help their parents and their teachers to raise them according to the will of God. Amen."
+},
+{
+"id": "cpl-0323",
+"lang": "pt",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oração à Sagrada Família pelas crianças",
+"back": "Jesus, Mary and Joseph, Holy Family of Nazareth, we entrust all children to your loving care. Guard them from all harm, guide them in the ways of faith and virtue, and help their parents and teachers to bring them up according to the will of God. Amen."
+},
+{
+"id": "cpl-0323",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera alla Santa Famiglia per i bambini",
+"back": "Jesus, Mary and Joseph, Holy Family of Nazareth, we entrust all children to your loving care. Guard them from all harm, guide them on the ways of faith and virtue, and help their parents and teachers to raise them according to the will of God. Amen."
+},
+{
+"id": "cpl-0324",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración tradicional por los niños",
+"back": "Jesus, Mary and Joseph, Holy Family of Nazareth, protect all children and keep them close to your hearts. Amen."
+},
+{
+"id": "cpl-0324",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière traditionnelle pour les enfants",
+"back": "Jesus, Mary and Joseph, Holy Family of Nazareth, protect all children and keep them close to your hearts. Amen."
+},
+{
+"id": "cpl-0324",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração tradicional pelas crianças",
+"back": "Jesus, Mary and Joseph, Holy Family of Nazareth, protect all children and keep them close to your hearts. Amen."
+},
+{
+"id": "cpl-0324",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera tradizionale per i bambini",
+"back": "Jesus, Mary and Joseph, Holy Family of Nazareth, protect all children and keep them close to your hearts. Amen."
+},
+{
+"id": "cpl-0326",
+"lang": "es",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oración por la paz y la protección del hogar",
+"back": "Visit, Lord, this house and drive far from it all the snares of the enemy. May your holy angels dwell in it, to keep us in peace, and may your blessing remain always upon us. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0326",
+"lang": "fr",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Prière pour la paix et la protection du foyer",
+"back": "Visit, Lord, this house and drive away from it all the snares of the enemy. May your holy angels dwell there to keep us in peace, and may your blessing be always upon us. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0326",
+"lang": "pt",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Oração pela paz e proteção do lar",
+"back": "Visit, Lord, this house and drive away from it all the snares of the enemy. May your holy angels dwell in it, to keep us in peace, and may your blessing be always upon us. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0326",
+"lang": "it",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Preghiera per la pace e la protezione della casa",
+"back": "Visit, O Lord, this house and drive away from it all the snares of the enemy. May your holy angels dwell there, to keep us in peace, and may your blessing be always upon us. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0327",
+"lang": "es",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Bendición tradicional del hogar (breve)",
+"back": "May the peace of Christ reign in this house. May the Holy Family of Nazareth watch over all who live here. Amen."
+},
+{
+"id": "cpl-0327",
+"lang": "fr",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Bénédiction traditionnelle de la maison (brève)",
+"back": "May the peace of Christ reign in this house. May the Holy Family of Nazareth watch over all who dwell there. Amen."
+},
+{
+"id": "cpl-0327",
+"lang": "pt",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Bênção tradicional da casa (breve)",
+"back": "May the peace of Christ reign in this house. May the Holy Family of Nazareth watch over all who dwell in it. Amen."
+},
+{
+"id": "cpl-0327",
+"lang": "it",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Benedizione tradizionale della casa (breve)",
+"back": "May the peace of Christ reign in this house. May the Holy Family of Nazareth watch over all who dwell there. Amen."
+},
+{
+"id": "cpl-0328",
+"lang": "es",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Oración por la seguridad al conducir",
+"back": "Lord Jesus Christ, be with me while I drive. Guide my hands and my judgement, protect all who travel with me and all whom I meet on the road, and bring us safe and sound to our destination. Keep us from every accident and from every occasion of sin. Amen."
+},
+{
+"id": "cpl-0328",
+"lang": "fr",
+"ok": true,
+"recall": 0.84,
+"problems": [],
+"title": "Prière pour la sécurité au volant",
+"back": "Lord Jesus Christ, be with me while I drive. Guide my hands and my judgement, protect all those who travel with me and all those I meet on the road, and lead us safe and sound to our destination. Keep us from every accident and from every occasion of sin. Amen."
+},
+{
+"id": "cpl-0328",
+"lang": "pt",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oração pela segurança ao conduzir",
+"back": "Lord Jesus Christ, be with me while I drive. Guide my hands and my judgement, protect all who travel with me and all whom I meet on the road, and bring us safely to our destination. Keep us from every accident and from every occasion of sin. Amen."
+},
+{
+"id": "cpl-0328",
+"lang": "it",
+"ok": true,
+"recall": 0.79,
+"problems": [],
+"title": "Preghiera per la sicurezza alla guida",
+"back": "Lord Jesus Christ, be with me while I drive. Guide my hands and my judgement, protect all those who travel with me and all those I meet on the road, and lead us safe and sound to our destination. Preserve us from every accident and from every occasion of sin. Amen."
+},
+{
+"id": "cpl-0329",
+"lang": "es",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Oración al Ángel de la Guarda antes de conducir",
+"back": "Holy Guardian Angel, protect me on this journey. Keep my mind attentive, my hands steady and my heart at peace. Defend me from every danger of the road and bring me safe and sound to my destination. Amen."
+},
+{
+"id": "cpl-0329",
+"lang": "fr",
+"ok": true,
+"recall": 0.84,
+"problems": [],
+"title": "Prière à l’ange gardien avant de prendre la route",
+"back": "Holy guardian angel, protect me during this journey. Keep my mind attentive, my hands steady and my heart at peace. Defend me from every danger of the road and lead me safe and sound to my destination. Amen."
+},
+{
+"id": "cpl-0329",
+"lang": "pt",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oração ao Anjo da Guarda antes de conduzir",
+"back": "Holy Guardian Angel, protect me on this journey. Keep my mind attentive, my hands steady and my heart at peace. Defend me from every danger of the road and bring me safely to my destination. Amen."
+},
+{
+"id": "cpl-0329",
+"lang": "it",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Preghiera all’Angelo custode prima di mettersi alla guida",
+"back": "Holy guardian Angel, protect me on this journey. Keep my mind alert, my hands steady and my heart at peace. Defend me from every danger of the road and lead me safe and sound to my destination. Amen."
+},
+{
+"id": "cpl-0330",
+"lang": "es",
+"ok": true,
+"recall": 0.78,
+"problems": [],
+"title": "Breve aspiración para el camino",
+"back": "Jesus, Mary and Joseph, accompany me on this road, guard my steps and bring me safe and sound home. Amen."
+},
+{
+"id": "cpl-0330",
+"lang": "fr",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Brève invocation pour la route",
+"back": "Jesus, Mary and Joseph, be with me on this road, guard my way and bring me back safe and sound home. Amen."
+},
+{
+"id": "cpl-0330",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve jaculatória para a estrada",
+"back": "Jesus, Mary and Joseph, be with me on this road, guard my way and bring me safely home. Amen."
+},
+{
+"id": "cpl-0330",
+"lang": "it",
+"ok": true,
+"recall": 0.78,
+"problems": [],
+"title": "Breve giaculatoria per la strada",
+"back": "Jesus, Mary and Joseph, be with me on this road, guard my path and bring me back home safe and sound. Amen."
+},
+{
+"id": "cpl-0331",
+"lang": "es",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Oración en una emergencia",
+"back": "O God, our refuge and our strength, look with mercy upon us in this hour of need. Protect those who are in danger, guide those who give help and grant us the grace to trust in your unfailing care even when fear surrounds us. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0331",
+"lang": "fr",
+"ok": true,
+"recall": 0.83,
+"problems": [],
+"title": "Prière en cas d’urgence",
+"back": "O God, our refuge and our strength, look at us with mercy in this hour of distress. Protect those who are in danger, guide those who bring help and grant us the grace to trust in your unfailing care even when fear surrounds us. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0331",
+"lang": "pt",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Oração numa emergência",
+"back": "O God, our refuge and our strength, look with mercy upon us in this hour of need. Protect those who are in danger, guide those who give help and grant us the grace to trust in your unfailing care even when fear surrounds us. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0331",
+"lang": "it",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Preghiera in un’emergenza",
+"back": "O God, our refuge and our strength, look with mercy upon us in this hour of need. Protect those in danger, guide those who give help and grant us the grace to trust in your care that does not fail even when fear surrounds us. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0332",
+"lang": "es",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Oración para pedir calma y ayuda en una emergencia",
+"back": "Lord Jesus, you are the Prince of Peace and the Lord of every storm. In this emergency, calm our fears, clear our mind and send us the help we need. May your presence be our strength and your will our guide. Amen."
+},
+{
+"id": "cpl-0332",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour le calme et le secours en cas d’urgence",
+"back": "Lord Jesus, you are the Prince of peace and the Master of every storm. In this emergency, calm our fears, clear our minds and send us the help we need. May your presence be our strength and your will our guide. Amen."
+},
+{
+"id": "cpl-0332",
+"lang": "pt",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oração pela calma e ajuda numa emergência",
+"back": "Lord Jesus, you are the Prince of Peace and the Lord of every storm. In this emergency, calm our fears, clear our minds and send us the help we need. May your presence be our strength and your will our guide. Amen."
+},
+{
+"id": "cpl-0332",
+"lang": "it",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Preghiera per la calma e l’aiuto in un’emergenza",
+"back": "Lord Jesus, you are the Prince of peace and the Lord of every storm. In this emergency, calm our fears, clear our minds and send us the help we need. May your presence be our strength and your will our guide. Amen."
+},
+{
+"id": "cpl-0333",
+"lang": "es",
+"ok": true,
+"recall": 0.74,
+"problems": [],
+"title": "Oración tradicional en tiempo de necesidad (de la Liturgia)",
+"back": "My God, come to my aid. Lord, make haste to help me. Glory to the Father, and to the Son, and to the Holy Spirit. As it was in the beginning, now and always, for ever and ever. Amen."
+},
+{
+"id": "cpl-0333",
+"lang": "fr",
+"ok": true,
+"recall": 0.74,
+"problems": [],
+"title": "Prière traditionnelle dans le besoin (tirée de la liturgie)",
+"back": "God, come to my aid. Lord, make haste to help me. Glory to the Father, and to the Son, and to the Holy Spirit. As it was in the beginning, now and always, and for ever and ever. Amen."
+},
+{
+"id": "cpl-0333",
+"lang": "pt",
+"ok": true,
+"recall": 0.68,
+"problems": [],
+"title": "Oração tradicional em tempo de necessidade (da Liturgia)",
+"back": "God, come to my aid. Lord, make haste to help me. Glory to the Father, to the Son and to the Holy Spirit. As it was in the beginning, now and always. Amen."
+},
+{
+"id": "cpl-0333",
+"lang": "it",
+"ok": true,
+"recall": 0.63,
+"problems": [],
+"title": "Preghiera tradizionale nel bisogno (dalla Liturgia)",
+"back": "O God, come to save me. Lord, come quickly to my help. Glory to the Father and to the Son and to the Holy Spirit. As it was in the beginning, and now and always, for ever and ever. Amen."
 }
 ]

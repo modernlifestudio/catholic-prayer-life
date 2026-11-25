@@ -125,7 +125,7 @@ Any prayer that failed stays in English and keeps the existing "shown in English
 Standard prayers use the traditional public-domain vernacular wording where one exists (Eternal Rest, We adore you O Christ, the Jesus, Mary and Joseph invocations).
 Never translated: the Nicene Creed (cpl-0015), every Act of Contrition, Latin items, and every text the copyright audit marks as ICEL, third-party or a modern Bible version (/workspace/aso/copyright-audit/do_not_translate.json, which includes cpl-0181).
 
-Passed: 612 (prayer × language). Failed and kept in English: 36.
+Passed: 780 (prayer × language). Failed and kept in English: 40.
 
 | Language | Prayer | Title shown | Source | Machine | Reviewed |
 |---|---|---|---|---|---|
@@ -174,6 +174,48 @@ Passed: 612 (prayer × language). Failed and kept in English: 36.
 | Spanish (es) | cpl-0184 Prayer for Those Who Care for the Sick | Oración por quienes cuidan a los enfermos | machine translation of the book's English (back-translation recall 0.83) | machine | no |
 | Spanish (es) | cpl-0185 Prayer to St. Camillus for Caregivers | Oración a san Camilo por los cuidadores | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0186 Prayer for Strength for Caregivers | Oración para dar fuerza a los cuidadores | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Spanish (es) | cpl-0289 Prayer for Divine Protection | Oración para pedir la protección divina | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Spanish (es) | cpl-0290 Prayer of Entrustment for Protection | Oración de entrega para pedir protección | machine translation of the book's English (back-translation recall 0.85) | machine | no |
+| Spanish (es) | cpl-0291 Traditional Prayer for Protection | Oración tradicional de protección | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0292 Morning Offering for Protection | Ofrecimiento de la mañana para pedir protección | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| Spanish (es) | cpl-0293 Prayer for Angelic Protection in the Morning | Oración de la mañana para pedir la protección del ángel | machine translation of the book's English (back-translation recall 0.85) | machine | no |
+| Spanish (es) | cpl-0294 Prayer for Protection (from the Universal Prayer, Pope Clement XI) | Oración de protección (de la Oración universal del papa Clemente XI) | machine translation of the book's English (back-translation recall 0.7) | machine | no |
+| Spanish (es) | cpl-0295 Evening Prayer for Safe Rest | Oración de la noche para un descanso seguro | machine translation of the book's English (back-translation recall 0.84) | machine | no |
+| Spanish (es) | cpl-0296 Evening Entrustment for Protection | Entrega de la noche para pedir protección | machine translation of the book's English (back-translation recall 0.86) | machine | no |
+| Spanish (es) | cpl-0298 The Prayer to St. Michael the Archangel (Pope Leo XIII) | Oración a san Miguel Arcángel (papa León XIII) | machine translation of the book's English (back-translation recall 0.87) | machine | no |
+| Spanish (es) | cpl-0299 Longer Prayer to St. Michael | Oración más larga a san Miguel | machine translation of the book's English (back-translation recall 0.79) | machine | no |
+| Spanish (es) | cpl-0300 Short Invocation to St. Michael | Breve invocación a san Miguel | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0302 Prayer for the Guardian Angel’s Protection | Oración para pedir la protección del ángel de la guarda | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0303 Short Aspiration to the Guardian Angel | Breve aspiración al ángel de la guarda | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0304 Prayer for Deliverance from Evil | Oración para pedir la liberación del mal | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Spanish (es) | cpl-0305 Prayer from the Roman Ritual Against Evil | Oración del Ritual Romano contra el mal | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Spanish (es) | cpl-0306 Traditional Prayer Against Evil | Oración tradicional contra el mal | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0307 Prayer in Time of Temptation | Oración en el momento de la tentación | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Spanish (es) | cpl-0308 Prayer for Strength Against Temptation | Oración para pedir fuerza contra la tentación | machine translation of the book's English (back-translation recall 0.8) | machine | no |
+| Spanish (es) | cpl-0309 Short Aspiration Against Temptation | Breve aspiración contra la tentación | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0310 Traditional Prayer for Travelers | Oración tradicional por los viajeros | machine translation of the book's English (back-translation recall 0.85) | machine | no |
+| Spanish (es) | cpl-0311 Prayer Based on Exodus 23:20 | Oración basada en Éxodo 23:20 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0312 Traditional Prayer Before Travel | Oración tradicional antes de viajar | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| Spanish (es) | cpl-0313 Prayer for Protection in a Storm | Oración para pedir protección en una tormenta | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0314 Prayer in Time of Tempest | Oración en tiempo de tempestad | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Spanish (es) | cpl-0315 Traditional Prayer in Time of Tempest | Oración tradicional en tiempo de tempestad | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| Spanish (es) | cpl-0316 Prayer in Time of Natural Disaster | Oración en tiempo de desastre natural | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Spanish (es) | cpl-0317 Prayer for Those Affected by Disaster | Oración por los afectados por un desastre | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| Spanish (es) | cpl-0318 Traditional Prayer in Time of Calamity | Oración tradicional en tiempo de calamidad | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0319 Prayer for Protection in the Digital World | Oración por la protección en el mundo digital | machine translation of the book's English (back-translation recall 0.91) | machine | no |
+| Spanish (es) | cpl-0320 Prayer to the Guardian Angel for Online Protection | Oración al Ángel de la Guarda para la protección en internet | machine translation of the book's English (back-translation recall 0.91) | machine | no |
+| Spanish (es) | cpl-0321 Traditional Aspiration for Purity and Protection | Aspiración tradicional por la pureza y la protección | machine translation of the book's English (back-translation recall 0.62) | machine | no |
+| Spanish (es) | cpl-0322 Prayer for the Protection and Holiness of Children | Oración por la protección y la santidad de los niños | machine translation of the book's English (back-translation recall 0.83) | machine | no |
+| Spanish (es) | cpl-0323 Prayer to the Holy Family for Children | Oración a la Sagrada Familia por los niños | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Spanish (es) | cpl-0324 Traditional Prayer for Children | Oración tradicional por los niños | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0326 Prayer for Peace and Protection in the Home | Oración por la paz y la protección del hogar | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Spanish (es) | cpl-0327 Traditional Blessing of the Home (short) | Bendición tradicional del hogar (breve) | machine translation of the book's English (back-translation recall 0.91) | machine | no |
+| Spanish (es) | cpl-0328 Prayer for Safety While Driving | Oración por la seguridad al conducir | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| Spanish (es) | cpl-0329 Prayer to the Guardian Angel Before Driving | Oración al Ángel de la Guarda antes de conducir | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| Spanish (es) | cpl-0330 Short Aspiration for the Road | Breve aspiración para el camino | machine translation of the book's English (back-translation recall 0.78) | machine | no |
+| Spanish (es) | cpl-0331 Prayer in Time of Emergency | Oración en una emergencia | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| Spanish (es) | cpl-0332 Prayer for Calm and Help in Emergency | Oración para pedir calma y ayuda en una emergencia | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| Spanish (es) | cpl-0333 Traditional Prayer in Time of Need (from the Liturgy) | Oración tradicional en tiempo de necesidad (de la Liturgia) | machine translation of the book's English (back-translation recall 0.74) | machine | no |
 | Spanish (es) | cpl-0334 Traditional Prayer of Thanksgiving | Oración tradicional de acción de gracias | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0336 Short Act of Thanksgiving | Breve acto de acción de gracias | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0337 Prayer of Grateful Praise | Oración de alabanza agradecida | machine translation of the book's English (back-translation recall 0.88) | machine | no |
@@ -327,6 +369,48 @@ Passed: 612 (prayer × language). Failed and kept in English: 36.
 | French (fr) | cpl-0184 Prayer for Those Who Care for the Sick | Prière pour ceux qui soignent les malades | machine translation of the book's English (back-translation recall 0.92) | machine | no |
 | French (fr) | cpl-0185 Prayer to St. Camillus for Caregivers | Prière à saint Camille pour les aidants | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0186 Prayer for Strength for Caregivers | Prière pour fortifier les aidants | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| French (fr) | cpl-0289 Prayer for Divine Protection | Prière pour la protection divine | machine translation of the book's English (back-translation recall 0.76) | machine | no |
+| French (fr) | cpl-0290 Prayer of Entrustment for Protection | Prière de remise de soi pour la protection | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| French (fr) | cpl-0291 Traditional Prayer for Protection | Prière traditionnelle de protection | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| French (fr) | cpl-0292 Morning Offering for Protection | Offrande du matin pour la protection | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| French (fr) | cpl-0293 Prayer for Angelic Protection in the Morning | Prière du matin pour la protection de l’ange | machine translation of the book's English (back-translation recall 0.85) | machine | no |
+| French (fr) | cpl-0294 Prayer for Protection (from the Universal Prayer, Pope Clement XI) | Prière de protection (de la Prière universelle du pape Clément XI) | machine translation of the book's English (back-translation recall 0.75) | machine | no |
+| French (fr) | cpl-0295 Evening Prayer for Safe Rest | Prière du soir pour un repos paisible | machine translation of the book's English (back-translation recall 0.84) | machine | no |
+| French (fr) | cpl-0296 Evening Entrustment for Protection | Remise de soi du soir pour la protection | machine translation of the book's English (back-translation recall 0.81) | machine | no |
+| French (fr) | cpl-0298 The Prayer to St. Michael the Archangel (Pope Leo XIII) | Prière à saint Michel Archange (pape Léon XIII) | machine translation of the book's English (back-translation recall 0.8) | machine | no |
+| French (fr) | cpl-0299 Longer Prayer to St. Michael | Prière plus longue à saint Michel | machine translation of the book's English (back-translation recall 0.74) | machine | no |
+| French (fr) | cpl-0300 Short Invocation to St. Michael | Brève invocation à saint Michel | machine translation of the book's English (back-translation recall 0.8) | machine | no |
+| French (fr) | cpl-0302 Prayer for the Guardian Angel’s Protection | Prière pour la protection de l’ange gardien | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0303 Short Aspiration to the Guardian Angel | Brève invocation à l’ange gardien | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0304 Prayer for Deliverance from Evil | Prière pour la délivrance du mal | machine translation of the book's English (back-translation recall 0.85) | machine | no |
+| French (fr) | cpl-0305 Prayer from the Roman Ritual Against Evil | Prière du Rituel romain contre le mal | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| French (fr) | cpl-0306 Traditional Prayer Against Evil | Prière traditionnelle contre le mal | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| French (fr) | cpl-0307 Prayer in Time of Temptation | Prière au moment de la tentation | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| French (fr) | cpl-0308 Prayer for Strength Against Temptation | Prière pour la force contre la tentation | machine translation of the book's English (back-translation recall 0.8) | machine | no |
+| French (fr) | cpl-0309 Short Aspiration Against Temptation | Brève invocation contre la tentation | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0310 Traditional Prayer for Travelers | Prière traditionnelle pour les voyageurs | machine translation of the book's English (back-translation recall 0.77) | machine | no |
+| French (fr) | cpl-0311 Prayer Based on Exodus 23:20 | Prière inspirée de l’Exode 23, 20 | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| French (fr) | cpl-0312 Traditional Prayer Before Travel | Prière traditionnelle avant un voyage | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| French (fr) | cpl-0313 Prayer for Protection in a Storm | Prière pour la protection pendant un orage | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0314 Prayer in Time of Tempest | Prière en temps de tempête | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| French (fr) | cpl-0315 Traditional Prayer in Time of Tempest | Prière traditionnelle en temps de tempête | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0316 Prayer in Time of Natural Disaster | Prière en temps de catastrophe naturelle | machine translation of the book's English (back-translation recall 0.97) | machine | no |
+| French (fr) | cpl-0317 Prayer for Those Affected by Disaster | Prière pour les victimes d’une catastrophe | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| French (fr) | cpl-0318 Traditional Prayer in Time of Calamity | Prière traditionnelle en temps de calamité | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0319 Prayer for Protection in the Digital World | Prière pour la protection dans le monde numérique | machine translation of the book's English (back-translation recall 0.91) | machine | no |
+| French (fr) | cpl-0320 Prayer to the Guardian Angel for Online Protection | Prière à l’ange gardien pour la protection en ligne | machine translation of the book's English (back-translation recall 0.91) | machine | no |
+| French (fr) | cpl-0321 Traditional Aspiration for Purity and Protection | Invocation traditionnelle pour la pureté et la protection | machine translation of the book's English (back-translation recall 0.54) | machine | no |
+| French (fr) | cpl-0322 Prayer for the Protection and Holiness of Children | Prière pour la protection et la sainteté des enfants | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0323 Prayer to the Holy Family for Children | Prière à la Sainte Famille pour les enfants | machine translation of the book's English (back-translation recall 0.91) | machine | no |
+| French (fr) | cpl-0324 Traditional Prayer for Children | Prière traditionnelle pour les enfants | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0326 Prayer for Peace and Protection in the Home | Prière pour la paix et la protection du foyer | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| French (fr) | cpl-0327 Traditional Blessing of the Home (short) | Bénédiction traditionnelle de la maison (brève) | machine translation of the book's English (back-translation recall 0.91) | machine | no |
+| French (fr) | cpl-0328 Prayer for Safety While Driving | Prière pour la sécurité au volant | machine translation of the book's English (back-translation recall 0.84) | machine | no |
+| French (fr) | cpl-0329 Prayer to the Guardian Angel Before Driving | Prière à l’ange gardien avant de prendre la route | machine translation of the book's English (back-translation recall 0.84) | machine | no |
+| French (fr) | cpl-0330 Short Aspiration for the Road | Brève invocation pour la route | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| French (fr) | cpl-0331 Prayer in Time of Emergency | Prière en cas d’urgence | machine translation of the book's English (back-translation recall 0.83) | machine | no |
+| French (fr) | cpl-0332 Prayer for Calm and Help in Emergency | Prière pour le calme et le secours en cas d’urgence | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0333 Traditional Prayer in Time of Need (from the Liturgy) | Prière traditionnelle dans le besoin (tirée de la liturgie) | machine translation of the book's English (back-translation recall 0.74) | machine | no |
 | French (fr) | cpl-0334 Traditional Prayer of Thanksgiving | Prière traditionnelle d’action de grâce | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0336 Short Act of Thanksgiving | Bref acte d’action de grâce | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0337 Prayer of Grateful Praise | Prière de louange reconnaissante | machine translation of the book's English (back-translation recall 0.88) | machine | no |
@@ -480,6 +564,48 @@ Passed: 612 (prayer × language). Failed and kept in English: 36.
 | Portuguese (pt) | cpl-0184 Prayer for Those Who Care for the Sick | Oração por quem cuida dos doentes | machine translation of the book's English (back-translation recall 0.83) | machine | no |
 | Portuguese (pt) | cpl-0185 Prayer to St. Camillus for Caregivers | Oração a São Camilo pelos cuidadores | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0186 Prayer for Strength for Caregivers | Oração por força para os cuidadores | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0289 Prayer for Divine Protection | Oração pela proteção divina | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Portuguese (pt) | cpl-0290 Prayer of Entrustment for Protection | Oração de entrega para pedir proteção | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Portuguese (pt) | cpl-0291 Traditional Prayer for Protection | Oração tradicional de proteção | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| Portuguese (pt) | cpl-0292 Morning Offering for Protection | Oferecimento da manhã para pedir proteção | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| Portuguese (pt) | cpl-0293 Prayer for Angelic Protection in the Morning | Oração da manhã pela proteção do anjo | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Portuguese (pt) | cpl-0294 Prayer for Protection (from the Universal Prayer, Pope Clement XI) | Oração de proteção (da Oração universal do Papa Clemente XI) | machine translation of the book's English (back-translation recall 0.75) | machine | no |
+| Portuguese (pt) | cpl-0295 Evening Prayer for Safe Rest | Oração da noite por um descanso seguro | machine translation of the book's English (back-translation recall 0.84) | machine | no |
+| Portuguese (pt) | cpl-0296 Evening Entrustment for Protection | Entrega da noite para pedir proteção | machine translation of the book's English (back-translation recall 0.71) | machine | no |
+| Portuguese (pt) | cpl-0298 The Prayer to St. Michael the Archangel (Pope Leo XIII) | Oração a São Miguel Arcanjo (Papa Leão XIII) | machine translation of the book's English (back-translation recall 0.83) | machine | no |
+| Portuguese (pt) | cpl-0299 Longer Prayer to St. Michael | Oração mais longa a São Miguel | machine translation of the book's English (back-translation recall 0.76) | machine | no |
+| Portuguese (pt) | cpl-0300 Short Invocation to St. Michael | Breve invocação a São Miguel | machine translation of the book's English (back-translation recall 0.8) | machine | no |
+| Portuguese (pt) | cpl-0302 Prayer for the Guardian Angel’s Protection | Oração pela proteção do Anjo da Guarda | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0303 Short Aspiration to the Guardian Angel | Breve jaculatória ao Anjo da Guarda | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0304 Prayer for Deliverance from Evil | Oração pela libertação do mal | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Portuguese (pt) | cpl-0305 Prayer from the Roman Ritual Against Evil | Oração do Ritual Romano contra o mal | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| Portuguese (pt) | cpl-0306 Traditional Prayer Against Evil | Oração tradicional contra o mal | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| Portuguese (pt) | cpl-0307 Prayer in Time of Temptation | Oração no momento da tentação | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Portuguese (pt) | cpl-0308 Prayer for Strength Against Temptation | Oração pela força contra a tentação | machine translation of the book's English (back-translation recall 0.8) | machine | no |
+| Portuguese (pt) | cpl-0309 Short Aspiration Against Temptation | Breve jaculatória contra a tentação | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0310 Traditional Prayer for Travelers | Oração tradicional pelos viajantes | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| Portuguese (pt) | cpl-0311 Prayer Based on Exodus 23:20 | Oração baseada em Êxodo 23,20 | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| Portuguese (pt) | cpl-0312 Traditional Prayer Before Travel | Oração tradicional antes de viajar | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0313 Prayer for Protection in a Storm | Oração pela proteção numa tempestade | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0314 Prayer in Time of Tempest | Oração em tempo de tempestade | machine translation of the book's English (back-translation recall 0.85) | machine | no |
+| Portuguese (pt) | cpl-0315 Traditional Prayer in Time of Tempest | Oração tradicional em tempo de tempestade | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| Portuguese (pt) | cpl-0316 Prayer in Time of Natural Disaster | Oração em tempo de catástrofe natural | machine translation of the book's English (back-translation recall 0.97) | machine | no |
+| Portuguese (pt) | cpl-0317 Prayer for Those Affected by Disaster | Oração pelas vítimas de uma catástrofe | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| Portuguese (pt) | cpl-0318 Traditional Prayer in Time of Calamity | Oração tradicional em tempo de calamidade | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0319 Prayer for Protection in the Digital World | Oração pela proteção no mundo digital | machine translation of the book's English (back-translation recall 0.91) | machine | no |
+| Portuguese (pt) | cpl-0320 Prayer to the Guardian Angel for Online Protection | Oração ao Anjo da Guarda pela proteção online | machine translation of the book's English (back-translation recall 0.84) | machine | no |
+| Portuguese (pt) | cpl-0321 Traditional Aspiration for Purity and Protection | Jaculatória tradicional pela pureza e proteção | machine translation of the book's English (back-translation recall 0.62) | machine | no |
+| Portuguese (pt) | cpl-0322 Prayer for the Protection and Holiness of Children | Oração pela proteção e santidade das crianças | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0323 Prayer to the Holy Family for Children | Oração à Sagrada Família pelas crianças | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Portuguese (pt) | cpl-0324 Traditional Prayer for Children | Oração tradicional pelas crianças | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0326 Prayer for Peace and Protection in the Home | Oração pela paz e proteção do lar | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| Portuguese (pt) | cpl-0327 Traditional Blessing of the Home (short) | Bênção tradicional da casa (breve) | machine translation of the book's English (back-translation recall 0.91) | machine | no |
+| Portuguese (pt) | cpl-0328 Prayer for Safety While Driving | Oração pela segurança ao conduzir | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Portuguese (pt) | cpl-0329 Prayer to the Guardian Angel Before Driving | Oração ao Anjo da Guarda antes de conduzir | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Portuguese (pt) | cpl-0330 Short Aspiration for the Road | Breve jaculatória para a estrada | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0331 Prayer in Time of Emergency | Oração numa emergência | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| Portuguese (pt) | cpl-0332 Prayer for Calm and Help in Emergency | Oração pela calma e ajuda numa emergência | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Portuguese (pt) | cpl-0333 Traditional Prayer in Time of Need (from the Liturgy) | Oração tradicional em tempo de necessidade (da Liturgia) | machine translation of the book's English (back-translation recall 0.68) | machine | no |
 | Portuguese (pt) | cpl-0334 Traditional Prayer of Thanksgiving | Oração tradicional de ação de graças | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0336 Short Act of Thanksgiving | Breve ato de ação de graças | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0337 Prayer of Grateful Praise | Oração de louvor agradecido | machine translation of the book's English (back-translation recall 0.88) | machine | no |
@@ -633,6 +759,48 @@ Passed: 612 (prayer × language). Failed and kept in English: 36.
 | Italian (it) | cpl-0184 Prayer for Those Who Care for the Sick | Preghiera per chi assiste i malati | machine translation of the book's English (back-translation recall 0.83) | machine | no |
 | Italian (it) | cpl-0185 Prayer to St. Camillus for Caregivers | Preghiera a san Camillo per chi assiste | machine translation of the book's English (back-translation recall 0.94) | machine | no |
 | Italian (it) | cpl-0186 Prayer for Strength for Caregivers | Preghiera per dare forza a chi assiste | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0289 Prayer for Divine Protection | Preghiera per la protezione divina | machine translation of the book's English (back-translation recall 0.76) | machine | no |
+| Italian (it) | cpl-0290 Prayer of Entrustment for Protection | Preghiera di affidamento per la protezione | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Italian (it) | cpl-0291 Traditional Prayer for Protection | Preghiera tradizionale di protezione | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0292 Morning Offering for Protection | Offerta del mattino per la protezione | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| Italian (it) | cpl-0293 Prayer for Angelic Protection in the Morning | Preghiera del mattino per la protezione dell’angelo | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Italian (it) | cpl-0294 Prayer for Protection (from the Universal Prayer, Pope Clement XI) | Preghiera di protezione (dalla Preghiera universale di papa Clemente XI) | machine translation of the book's English (back-translation recall 0.75) | machine | no |
+| Italian (it) | cpl-0295 Evening Prayer for Safe Rest | Preghiera della sera per un riposo sicuro | machine translation of the book's English (back-translation recall 0.84) | machine | no |
+| Italian (it) | cpl-0296 Evening Entrustment for Protection | Affidamento della sera per la protezione | machine translation of the book's English (back-translation recall 0.76) | machine | no |
+| Italian (it) | cpl-0298 The Prayer to St. Michael the Archangel (Pope Leo XIII) | Preghiera a san Michele Arcangelo (papa Leone XIII) | machine translation of the book's English (back-translation recall 0.87) | machine | no |
+| Italian (it) | cpl-0299 Longer Prayer to St. Michael | Preghiera più lunga a san Michele | machine translation of the book's English (back-translation recall 0.76) | machine | no |
+| Italian (it) | cpl-0300 Short Invocation to St. Michael | Breve invocazione a san Michele | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0302 Prayer for the Guardian Angel’s Protection | Preghiera per la protezione dell’angelo custode | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0303 Short Aspiration to the Guardian Angel | Breve giaculatoria all’angelo custode | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0304 Prayer for Deliverance from Evil | Preghiera per la liberazione dal male | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Italian (it) | cpl-0305 Prayer from the Roman Ritual Against Evil | Preghiera del Rituale Romano contro il male | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Italian (it) | cpl-0306 Traditional Prayer Against Evil | Preghiera tradizionale contro il male | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| Italian (it) | cpl-0307 Prayer in Time of Temptation | Preghiera nel momento della tentazione | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Italian (it) | cpl-0308 Prayer for Strength Against Temptation | Preghiera per la forza contro la tentazione | machine translation of the book's English (back-translation recall 0.73) | machine | no |
+| Italian (it) | cpl-0309 Short Aspiration Against Temptation | Breve giaculatoria contro la tentazione | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0310 Traditional Prayer for Travelers | Preghiera tradizionale per i viaggiatori | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| Italian (it) | cpl-0311 Prayer Based on Exodus 23:20 | Preghiera da Esodo 23,20 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0312 Traditional Prayer Before Travel | Preghiera tradizionale prima di un viaggio | machine translation of the book's English (back-translation recall 0.78) | machine | no |
+| Italian (it) | cpl-0313 Prayer for Protection in a Storm | Preghiera per la protezione durante una tempesta | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0314 Prayer in Time of Tempest | Preghiera in tempo di tempesta | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Italian (it) | cpl-0315 Traditional Prayer in Time of Tempest | Preghiera tradizionale in tempo di tempesta | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| Italian (it) | cpl-0316 Prayer in Time of Natural Disaster | Preghiera in tempo di calamità naturale | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Italian (it) | cpl-0317 Prayer for Those Affected by Disaster | Preghiera per chi è colpito da una calamità | machine translation of the book's English (back-translation recall 0.85) | machine | no |
+| Italian (it) | cpl-0318 Traditional Prayer in Time of Calamity | Preghiera tradizionale in tempo di calamità | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Italian (it) | cpl-0319 Prayer for Protection in the Digital World | Preghiera per la protezione nel mondo digitale | machine translation of the book's English (back-translation recall 0.91) | machine | no |
+| Italian (it) | cpl-0320 Prayer to the Guardian Angel for Online Protection | Preghiera all’Angelo custode per la protezione online | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| Italian (it) | cpl-0321 Traditional Aspiration for Purity and Protection | Giaculatoria tradizionale per la purezza e la protezione | machine translation of the book's English (back-translation recall 0.65) | machine | no |
+| Italian (it) | cpl-0322 Prayer for the Protection and Holiness of Children | Preghiera per la protezione e la santità dei bambini | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Italian (it) | cpl-0323 Prayer to the Holy Family for Children | Preghiera alla Santa Famiglia per i bambini | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0324 Traditional Prayer for Children | Preghiera tradizionale per i bambini | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0326 Prayer for Peace and Protection in the Home | Preghiera per la pace e la protezione della casa | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| Italian (it) | cpl-0327 Traditional Blessing of the Home (short) | Benedizione tradizionale della casa (breve) | machine translation of the book's English (back-translation recall 0.91) | machine | no |
+| Italian (it) | cpl-0328 Prayer for Safety While Driving | Preghiera per la sicurezza alla guida | machine translation of the book's English (back-translation recall 0.79) | machine | no |
+| Italian (it) | cpl-0329 Prayer to the Guardian Angel Before Driving | Preghiera all’Angelo custode prima di mettersi alla guida | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| Italian (it) | cpl-0330 Short Aspiration for the Road | Breve giaculatoria per la strada | machine translation of the book's English (back-translation recall 0.78) | machine | no |
+| Italian (it) | cpl-0331 Prayer in Time of Emergency | Preghiera in un’emergenza | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| Italian (it) | cpl-0332 Prayer for Calm and Help in Emergency | Preghiera per la calma e l’aiuto in un’emergenza | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Italian (it) | cpl-0333 Traditional Prayer in Time of Need (from the Liturgy) | Preghiera tradizionale nel bisogno (dalla Liturgia) | machine translation of the book's English (back-translation recall 0.63) | machine | no |
 | Italian (it) | cpl-0334 Traditional Prayer of Thanksgiving | Preghiera tradizionale di ringraziamento | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0336 Short Act of Thanksgiving | Breve atto di ringraziamento | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0337 Prayer of Grateful Praise | Preghiera di lode riconoscente | machine translation of the book's English (back-translation recall 0.88) | machine | no |
@@ -748,6 +916,7 @@ Failures (kept in English):
 |---|---|---|
 | Spanish (es) | cpl-0157 St. John of God (1495–1550) founded the Brothers | sentences 5≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (biographical note and a second prayer merged into one); kept in English |
 | Spanish (es) | cpl-0181 Traditional Prayer for the Dying | lines 3≠1; sentences 4≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: ICEL wording (Pastoral Care of the Sick, 1982), found during translation; excluded, see audit addendum |
+| Spanish (es) | cpl-0301 Traditional Prayer to the Guardian Angel | back-translation recall 0.31 |
 | Spanish (es) | cpl-0335 Prayer of General Thanksgiving | sentences 3≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain copyright: Book of Common Prayer (1662) General Thanksgiving, Crown rights in the UK; kept in English |
 | Spanish (es) | cpl-0362 Prayer for the Mercy of God | sentences 2≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: copyright: closing prayer of the Divine Mercy Chaplet in the Marian Fathers’ translation of St Faustina’s Diary (© 1987); kept in English |
 | Spanish (es) | cpl-0376 Counsel of St. John of the Cross in Darkness | sentences 3≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: copyright: English of St John of the Cross, Letter 19, follows the ICS Publications translation (Kavanaugh/Rodriguez, ©); kept in English |
@@ -757,6 +926,7 @@ Failures (kept in English):
 | Spanish (es) | cpl-0633 Psalm 130 (De Profundis), one of the seven Penitential | sentences 5≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
 | French (fr) | cpl-0157 St. John of God (1495–1550) founded the Brothers | sentences 5≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (biographical note and a second prayer merged into one); kept in English |
 | French (fr) | cpl-0181 Traditional Prayer for the Dying | lines 3≠1; sentences 4≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: ICEL wording (Pastoral Care of the Sick, 1982), found during translation; excluded, see audit addendum |
+| French (fr) | cpl-0301 Traditional Prayer to the Guardian Angel | back-translation recall 0.23 |
 | French (fr) | cpl-0335 Prayer of General Thanksgiving | sentences 3≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain copyright: Book of Common Prayer (1662) General Thanksgiving, Crown rights in the UK; kept in English |
 | French (fr) | cpl-0362 Prayer for the Mercy of God | sentences 2≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: copyright: closing prayer of the Divine Mercy Chaplet in the Marian Fathers’ translation of St Faustina’s Diary (© 1987); kept in English |
 | French (fr) | cpl-0376 Counsel of St. John of the Cross in Darkness | sentences 3≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: copyright: English of St John of the Cross, Letter 19, follows the ICS Publications translation (Kavanaugh/Rodriguez, ©); kept in English |
@@ -766,6 +936,7 @@ Failures (kept in English):
 | French (fr) | cpl-0633 Psalm 130 (De Profundis), one of the seven Penitential | sentences 5≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
 | Portuguese (pt) | cpl-0157 St. John of God (1495–1550) founded the Brothers | sentences 5≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (biographical note and a second prayer merged into one); kept in English |
 | Portuguese (pt) | cpl-0181 Traditional Prayer for the Dying | lines 3≠1; sentences 4≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: ICEL wording (Pastoral Care of the Sick, 1982), found during translation; excluded, see audit addendum |
+| Portuguese (pt) | cpl-0301 Traditional Prayer to the Guardian Angel | back-translation recall 0.23 |
 | Portuguese (pt) | cpl-0335 Prayer of General Thanksgiving | sentences 3≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain copyright: Book of Common Prayer (1662) General Thanksgiving, Crown rights in the UK; kept in English |
 | Portuguese (pt) | cpl-0362 Prayer for the Mercy of God | sentences 2≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: copyright: closing prayer of the Divine Mercy Chaplet in the Marian Fathers’ translation of St Faustina’s Diary (© 1987); kept in English |
 | Portuguese (pt) | cpl-0376 Counsel of St. John of the Cross in Darkness | sentences 3≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: copyright: English of St John of the Cross, Letter 19, follows the ICS Publications translation (Kavanaugh/Rodriguez, ©); kept in English |
@@ -775,6 +946,7 @@ Failures (kept in English):
 | Portuguese (pt) | cpl-0633 Psalm 130 (De Profundis), one of the seven Penitential | sentences 5≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
 | Italian (it) | cpl-0157 St. John of God (1495–1550) founded the Brothers | sentences 5≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (biographical note and a second prayer merged into one); kept in English |
 | Italian (it) | cpl-0181 Traditional Prayer for the Dying | lines 3≠1; sentences 4≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: ICEL wording (Pastoral Care of the Sick, 1982), found during translation; excluded, see audit addendum |
+| Italian (it) | cpl-0301 Traditional Prayer to the Guardian Angel | back-translation recall 0.31 |
 | Italian (it) | cpl-0335 Prayer of General Thanksgiving | sentences 3≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: uncertain copyright: Book of Common Prayer (1662) General Thanksgiving, Crown rights in the UK; kept in English |
 | Italian (it) | cpl-0362 Prayer for the Mercy of God | sentences 2≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: copyright: closing prayer of the Divine Mercy Chaplet in the Marian Fathers’ translation of St Faustina’s Diary (© 1987); kept in English |
 | Italian (it) | cpl-0376 Counsel of St. John of the Cross in Darkness | sentences 3≠0; back-translation recall 0.00; excluded (copyright/Creed/Act of Contrition); meaning: copyright: English of St John of the Cross, Letter 19, follows the ICS Publications translation (Kavanaugh/Rodriguez, ©); kept in English |
