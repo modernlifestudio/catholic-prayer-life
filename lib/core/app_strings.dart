@@ -86,7 +86,7 @@ class AppStrings {
   ).replaceAll('{0}', displayPrice);
   static String get paywallBuyLoading => UiCopy.tr('paywallBuyLoading', 'Unlock everything');
   static String get paywallUnavailable => UiCopy.tr('paywallUnavailable', 'The App Store is not available right now. Please try again later.');
-  static String get restorePurchases => UiCopy.tr('restorePurchases', 'Restore Purchases');
+  static String get restorePurchases => UiCopy.tr('restorePurchases', 'Restore purchases');
   static String get paywallDismiss => UiCopy.tr('paywallDismiss', 'Not now');
   static String get paywallFooter => UiCopy.tr('paywallFooter', 'One-time purchase, charged to your Apple Account. No subscription and no renewal.');
   static String get lockedSheetTitle => UiCopy.tr('lockedSheetTitle', 'This prayer is part of Prayer Life Complete');

@@ -88,6 +88,14 @@ T = {
 'watchRemind': ['Daily reminder','Recordatorio diario','Rappel quotidien','Lembrete diário','Promemoria quotidiano'],
 'watchRemindBody': ['A quiet moment to pray.','Un momento tranquilo para rezar.','Un moment de calme pour prier.','Um momento tranquilo para rezar.','Un momento tranquillo per pregare.'],
 'watchRemindTime': ['Time','Hora','Heure','Hora','Ora'],
+'churchTodaySub': ['Its prayer, Scripture for today and the Pope’s intention','Su oración, la Escritura de hoy y la intención del Papa','Sa prière, l’Écriture du jour et l’intention du Pape','A sua oração, a Escritura de hoje e a intenção do Papa','La sua preghiera, la Scrittura di oggi e l’intenzione del Papa'],
+'yourIntentions': ['Your intentions','Tus intenciones','Vos intentions','As suas intenções','Le tue intenzioni'],
+'intentionsEmpty': ['Who are you praying for? Add a name and light a candle for them.','¿Por quién rezas? Añade un nombre y enciende una vela.','Pour qui priez-vous ? Ajoutez un prénom et allumez une bougie.','Por quem reza? Adicione um nome e acenda uma vela.','Per chi preghi? Aggiungi un nome e accendi una candela.'],
+'intentionsAdd': ['Add an intention','Añadir una intención','Ajouter une intention','Adicionar uma intenção','Aggiungi un’intenzione'],
+'intentionsAll': ['All intentions','Todas las intenciones','Toutes les intentions','Todas as intenções','Tutte le intenzioni'],
+'keptOnDevice': ['Kept on this device. This title is no longer in the library, so it was not removed.','Guardada en este dispositivo. Este título ya no está en la biblioteca, por eso no se ha eliminado.','Conservée sur cet appareil. Ce titre n’est plus dans la bibliothèque, il n’a donc pas été supprimé.','Guardada neste dispositivo. Este título já não está na biblioteca, por isso não foi removido.','Conservata su questo dispositivo. Questo titolo non è più nella raccolta, quindi non è stato rimosso.'],
+'sources': ['Sources','Fuentes','Sources','Fontes','Fonti'],
+'intentionsHint': ['Tap a name to light a candle.','Toca un nombre para encender una vela.','Touchez un prénom pour allumer une bougie.','Toque num nome para acender uma vela.','Tocca un nome per accendere una candela.'],
 }
 P = [
  ['Thank God for one good thing today','Dad gracias a Dios por algo bueno de hoy','Remerciez Dieu pour une bonne chose aujourd’hui','Agradeçam a Deus uma coisa boa de hoje','Ringraziate Dio per una cosa bella di oggi'],

@@ -81,7 +81,9 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
   void _onSpokenOffsetChanged() {
     if (!mounted) return;
     final int offset = _speech.spokenOffset.value;
-    final int paragraph = offset < 0 ? -1 : PrayerL10n.shown(_current).paragraphAt(offset);
+    final int paragraph = offset < 0
+        ? -1
+        : PrayerL10n.shown(_current).paragraphAt(offset);
     if (paragraph == _spokenParagraph) return;
     setState(() => _spokenParagraph = paragraph);
   }
@@ -172,7 +174,10 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
           current: _savedStore.saved.length,
           complete: Entitlement.instance.isComplete,
         )) {
-      await PaywallSheet.show(context, leadBody: AppStrings.moreFavouritesPrompt);
+      await PaywallSheet.show(
+        context,
+        leadBody: AppStrings.moreFavouritesPrompt,
+      );
       if (!mounted || !Entitlement.instance.isComplete) return;
     }
     _savedStore.toggle(_current);
@@ -389,44 +394,51 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
   }
 
   Widget _navRow() {
-    return SizedBox(
-      height: AppSpacing.backRowHeight,
-      child: Row(
-        mainAxisAlignment: MainAxisAlignment.spaceBetween,
-        children: <Widget>[
-          BackButtonRow(
-            widget.originLabel ?? AppStrings.actionBack,
-            onTap: () => Navigator.of(context).pop(),
-          ),
-          if (!_isEmpty)
-            Padding(
-              padding: const EdgeInsets.symmetric(
-                horizontal: AppSpacing.pagePadding,
+    // A navigation bar: grows only a little with Dynamic Type, like iOS
+    // (1.2.0 UX audit).
+    return MediaQuery.withClampedTextScaling(
+      maxScaleFactor: 1.4,
+      child: SizedBox(
+        height: AppSpacing.backRowHeight,
+        child: Row(
+          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          children: <Widget>[
+            Flexible(
+              child: BackButtonRow(
+                widget.originLabel ?? AppStrings.actionBack,
+                onTap: () => Navigator.of(context).pop(),
               ),
-              child: Row(
-                mainAxisSize: MainAxisSize.min,
-                children: <Widget>[
-                  InkResponse(
-                    onTap: _cycleTextSize,
-                    radius: AppSpacing.hitTarget / 2,
-                    child: SizedBox(
-                      width: AppSpacing.hitTarget,
-                      height: AppSpacing.hitTarget,
-                      child: Center(
-                        child: Text(
-                          AppStrings.textSize,
-                          style: AppTextStyles.textSizeControl,
+            ),
+            if (!_isEmpty)
+              Padding(
+                padding: const EdgeInsets.symmetric(
+                  horizontal: AppSpacing.pagePadding,
+                ),
+                child: Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: <Widget>[
+                    InkResponse(
+                      onTap: _cycleTextSize,
+                      radius: AppSpacing.hitTarget / 2,
+                      child: SizedBox(
+                        width: AppSpacing.hitTarget,
+                        height: AppSpacing.hitTarget,
+                        child: Center(
+                          child: Text(
+                            AppStrings.textSize,
+                            style: AppTextStyles.textSizeControl,
+                          ),
                         ),
                       ),
                     ),
-                  ),
-                  const SizedBox(width: AppSpacing.gap8),
-                  if (!_currentLocked)
-                    SaveHeartButton(isSaved: _isSaved, onTap: _toggleSaved),
-                ],
+                    const SizedBox(width: AppSpacing.gap8),
+                    if (!_currentLocked)
+                      SaveHeartButton(isSaved: _isSaved, onTap: _toggleSaved),
+                  ],
+                ),
               ),
-            ),
-        ],
+          ],
+        ),
       ),
     );
   }
@@ -521,7 +533,10 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
         children: <Widget>[
           _counterRow(index),
           const SizedBox(height: AppSpacing.gap8),
-          Text(PrayerL10n.title(prayer), style: scale.scaled(AppTextStyles.title)),
+          Text(
+            PrayerL10n.title(prayer),
+            style: scale.scaled(AppTextStyles.title),
+          ),
           const SizedBox(height: AppSpacing.gap6),
           Text(
             prayer.attribution,
@@ -607,66 +622,66 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
     return NotificationListener<ScrollNotification>(
       onNotification: (ScrollNotification n) => _onScroll(n, original),
       child: SingleChildScrollView(
-      padding: const EdgeInsets.fromLTRB(
-        AppSpacing.pagePadding,
-        AppSpacing.pagePadding,
-        AppSpacing.pagePadding,
-        0,
-      ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: <Widget>[
-          _counterRow(index),
-          const SizedBox(height: AppSpacing.gap8),
-          Text(prayer.title, style: scale.scaled(AppTextStyles.title)),
-          const SizedBox(height: AppSpacing.gap8),
-          Text(
-            sourceLine ?? UiCopy.originalLanguageLine(prayer.contentLanguage),
-            key: const Key('prayer-language-line'),
-            style: AppTextStyles.secondary,
-          ),
-          if (sourceLine == null && UiCopy.code != 'en') ...<Widget>[
+        padding: const EdgeInsets.fromLTRB(
+          AppSpacing.pagePadding,
+          AppSpacing.pagePadding,
+          AppSpacing.pagePadding,
+          0,
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: <Widget>[
+            _counterRow(index),
             const SizedBox(height: AppSpacing.gap8),
-            Text(UiCopy.t('shownInEnglish'), style: AppTextStyles.secondary),
-          ],
-          if (prayer.excerpt) ...<Widget>[
+            Text(prayer.title, style: scale.scaled(AppTextStyles.title)),
             const SizedBox(height: AppSpacing.gap8),
-            Text(UiCopy.t('excerpt'), style: AppTextStyles.secondary),
-          ],
-          const SizedBox(height: AppSpacing.gap6),
-          Text(
-            prayer.attribution,
-            style: scale.scaled(AppTextStyles.attribution),
-          ),
-          if (original.replacedSource != null) ...<Widget>[
-            const SizedBox(height: AppSpacing.gap6),
             Text(
-              S12.t('replacedLine'),
-              key: const Key('prayer-replaced-line'),
+              sourceLine ?? UiCopy.originalLanguageLine(prayer.contentLanguage),
+              key: const Key('prayer-language-line'),
               style: AppTextStyles.secondary,
             ),
+            if (sourceLine == null && UiCopy.code != 'en') ...<Widget>[
+              const SizedBox(height: AppSpacing.gap8),
+              Text(UiCopy.t('shownInEnglish'), style: AppTextStyles.secondary),
+            ],
+            if (prayer.excerpt) ...<Widget>[
+              const SizedBox(height: AppSpacing.gap8),
+              Text(UiCopy.t('excerpt'), style: AppTextStyles.secondary),
+            ],
+            const SizedBox(height: AppSpacing.gap6),
+            Text(
+              prayer.attribution,
+              style: scale.scaled(AppTextStyles.attribution),
+            ),
+            if (original.replacedSource != null) ...<Widget>[
+              const SizedBox(height: AppSpacing.gap6),
+              Text(
+                S12.t('replacedLine'),
+                key: const Key('prayer-replaced-line'),
+                style: AppTextStyles.secondary,
+              ),
+            ],
+            const SizedBox(height: AppSpacing.gap24),
+            ..._body(prayer),
+            const SizedBox(height: AppSpacing.gap16),
+            PrayingForLine(slot: _ribbonSlot + index),
+            const SizedBox(height: AppSpacing.gap16),
+            AboutCard(
+              eyebrow: UiCopy.code == 'en' || prayer.aboutText.isEmpty
+                  ? AppStrings.aboutHead
+                  : '${AppStrings.aboutHead} · ${UiCopy.t('aboutInEnglish')}',
+              body: prayer.aboutText,
+            ),
+            const SizedBox(height: AppSpacing.gap16),
+            PrayerTools(
+              original: original,
+              shown: prayer,
+              onOpenRelated: _openRelated,
+            ),
+            const SizedBox(height: AppSpacing.gap24),
           ],
-          const SizedBox(height: AppSpacing.gap24),
-          ..._body(prayer),
-          const SizedBox(height: AppSpacing.gap16),
-          PrayingForLine(slot: _ribbonSlot + index),
-          const SizedBox(height: AppSpacing.gap16),
-          AboutCard(
-            eyebrow: UiCopy.code == 'en' || prayer.aboutText.isEmpty
-                ? AppStrings.aboutHead
-                : '${AppStrings.aboutHead} · ${UiCopy.t('aboutInEnglish')}',
-            body: prayer.aboutText,
-          ),
-          const SizedBox(height: AppSpacing.gap16),
-          PrayerTools(
-            original: original,
-            shown: prayer,
-            onOpenRelated: _openRelated,
-          ),
-          const SizedBox(height: AppSpacing.gap24),
-        ],
+        ),
       ),
-    ),
     );
   }
 

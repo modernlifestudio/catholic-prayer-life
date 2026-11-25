@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
 
+import '../v12/strings.dart';
 import '../core/app_colors.dart';
 import '../core/app_text_styles.dart';
 import '../core/s12.dart';
@@ -35,7 +36,8 @@ class LearnScreen extends StatelessWidget {
                 key: Key('learn-${p.id}'),
                 contentPadding: EdgeInsets.zero,
                 title: Text(p.title, style: AppTextStyles.body),
-                onTap: () => Navigator.of(context).push(LearnPageScreen.route(p)),
+                onTap: () =>
+                    Navigator.of(context).push(LearnPageScreen.route(p)),
               ),
           ],
         ),
@@ -54,7 +56,9 @@ class LearnPageScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final TextStyle meta = AppTextStyles.label.copyWith(color: AppColors.greyWarm);
+    final TextStyle meta = AppTextStyles.label.copyWith(
+      color: AppColors.greyWarm,
+    );
     return Scaffold(
       backgroundColor: AppColors.paper,
       appBar: AppBar(
@@ -70,7 +74,8 @@ class LearnPageScreen extends StatelessWidget {
             Text(page.title, style: AppTextStyles.title),
             const SizedBox(height: AppSpacing.gap6),
             Text(S12.t('learnNotFromBook'), style: meta),
-            if (UiCopy.code != 'en') Text(S12.t('shownInEnglishShort'), style: meta),
+            if (UiCopy.code != 'en')
+              Text(S12.t('shownInEnglishShort'), style: meta),
             const SizedBox(height: AppSpacing.gap16),
             for (final String x in page.intro) ...<Widget>[
               Text(x, style: AppTextStyles.body),
@@ -82,7 +87,10 @@ class LearnPageScreen extends StatelessWidget {
               if (s.refs.isNotEmpty) Text(s.refs, style: meta),
               const SizedBox(height: AppSpacing.gap8),
               for (final String x in s.paragraphs) ...<Widget>[
-                Text(page.isExamination ? '•  $x' : x, style: AppTextStyles.body),
+                Text(
+                  page.isExamination ? '•  $x' : x,
+                  style: AppTextStyles.body,
+                ),
                 const SizedBox(height: AppSpacing.gap6),
               ],
             ],
@@ -92,25 +100,33 @@ class LearnPageScreen extends StatelessWidget {
             ],
             if (page.sources.isNotEmpty) ...<Widget>[
               const SizedBox(height: AppSpacing.gap24),
-              Text('Sources', style: AppTextStyles.heading),
+              Text(V12.t('sources'), style: AppTextStyles.heading),
               const SizedBox(height: AppSpacing.gap6),
               for (final List<String> src in page.sources)
                 InkWell(
                   key: Key('source-${src[1]}'),
-                  onTap: () => launchUrl(Uri.parse(src[1]),
-                      mode: LaunchMode.externalApplication),
+                  onTap: () => launchUrl(
+                    Uri.parse(src[1]),
+                    mode: LaunchMode.externalApplication,
+                  ),
                   child: Padding(
-                    padding: const EdgeInsets.symmetric(vertical: AppSpacing.gap6),
-                    child: Text(src[0],
-                        style: AppTextStyles.label.copyWith(
-                            color: AppColors.gilt,
-                            decoration: TextDecoration.underline)),
+                    padding: const EdgeInsets.symmetric(
+                      vertical: AppSpacing.gap6,
+                    ),
+                    child: Text(
+                      src[0],
+                      style: AppTextStyles.label.copyWith(
+                        color: AppColors.gilt,
+                        decoration: TextDecoration.underline,
+                      ),
+                    ),
                   ),
                 ),
               const SizedBox(height: AppSpacing.gap8),
               Text(
-                  'Our own words, from these sources. Short quotations are attributed.',
-                  style: meta),
+                'Our own words, from these sources. Short quotations are attributed.',
+                style: meta,
+              ),
             ],
           ],
         ),

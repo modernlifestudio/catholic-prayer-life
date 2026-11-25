@@ -11,6 +11,7 @@ import '../core/app_colors.dart';
 import '../core/app_strings.dart';
 import '../core/ui_copy.dart';
 import '../core/app_text_styles.dart';
+import '../v12/strings.dart';
 import '../core/intentions_controller.dart';
 import '../core/saved_prayers_controller.dart';
 import '../data/library_migration.dart';
@@ -107,7 +108,9 @@ class _SavedScreenState extends State<SavedScreen> {
   String? _metaWithReflection(String name, String? meta) {
     final String r = (IntentionExtras.reflection(name) ?? '').trim();
     if (r.isEmpty) return meta;
-    final String snip = r.length > 70 ? '${r.substring(0, 70).trimRight()}…' : r;
+    final String snip = r.length > 70
+        ? '${r.substring(0, 70).trimRight()}…'
+        : r;
     return meta == null ? snip : '$meta\n$snip';
   }
 
@@ -278,7 +281,6 @@ class _SavedScreenState extends State<SavedScreen> {
     }
   }
 
-
   void _openFind() {
     final ShellScope? shell = ShellScope.maybeOf(context);
     if (shell != null) {
@@ -311,10 +313,7 @@ class _SavedScreenState extends State<SavedScreen> {
         context: context,
         builder: (BuildContext context) => AlertDialog(
           title: Text(saved.title),
-          content: Text(
-            'Kept on this device (${saved.category}). '
-            'This title is not in the current library, so it was not removed.',
-          ),
+          content: Text(V12.t('keptOnDevice')),
           actions: <Widget>[
             TextButton(
               onPressed: () => Navigator.of(context).pop(),

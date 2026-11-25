@@ -16,8 +16,10 @@ class BackButtonRow extends StatelessWidget {
       child: InkWell(
         onTap: onTap,
         child: Container(
-          height: AppSpacing.backRowHeight,
-          constraints: const BoxConstraints(minWidth: AppSpacing.hitTarget),
+          constraints: const BoxConstraints(
+            minWidth: AppSpacing.hitTarget,
+            minHeight: AppSpacing.backRowHeight,
+          ),
           padding: const EdgeInsets.symmetric(
             vertical: AppSpacing.gap8,
             horizontal: AppSpacing.pagePadding,
@@ -29,7 +31,14 @@ class BackButtonRow extends StatelessWidget {
             children: <Widget>[
               Text(AppStrings.backGlyph, style: AppTextStyles.backGlyph),
               const SizedBox(width: AppSpacing.gap4),
-              Text(label, style: AppTextStyles.backLabel),
+              Flexible(
+                child: Text(
+                  label,
+                  style: AppTextStyles.backLabel,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                ),
+              ),
             ],
           ),
         ),

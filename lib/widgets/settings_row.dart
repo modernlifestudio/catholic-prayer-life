@@ -38,18 +38,35 @@ class SettingsRow extends StatelessWidget {
                   ? AppSpacing.settingsRowPadBottom
                   : AppSpacing.settingsRowPadTop,
             ),
-            child: Row(
-              crossAxisAlignment: CrossAxisAlignment.center,
-              children: <Widget>[
-                Expanded(
-                  child: Text(label, style: AppTextStyles.settingsLabel),
-                ),
-                if (trailing != null) ...<Widget>[
-                  const SizedBox(width: AppSpacing.gap12),
-                  trailing!,
-                ],
-              ],
-            ),
+            // At large accessibility text sizes the control goes under the
+            // label instead of squeezing it (1.2.0 UX audit).
+            child:
+                MediaQuery.textScalerOf(context).scale(10) > 14 &&
+                    trailing != null
+                ? Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: <Widget>[
+                      Text(label, style: AppTextStyles.settingsLabel),
+                      const SizedBox(height: AppSpacing.gap8),
+                      FittedBox(
+                        fit: BoxFit.scaleDown,
+                        alignment: Alignment.centerLeft,
+                        child: trailing!,
+                      ),
+                    ],
+                  )
+                : Row(
+                    crossAxisAlignment: CrossAxisAlignment.center,
+                    children: <Widget>[
+                      Expanded(
+                        child: Text(label, style: AppTextStyles.settingsLabel),
+                      ),
+                      if (trailing != null) ...<Widget>[
+                        const SizedBox(width: AppSpacing.gap12),
+                        trailing!,
+                      ],
+                    ],
+                  ),
           ),
         ),
         Divider(

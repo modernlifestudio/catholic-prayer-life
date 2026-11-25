@@ -250,8 +250,18 @@ void main() {
       await tester.pumpWidget(MaterialApp(home: TodayScreen(now: DateTime(2026, 12, 8, 9))));
       await tester.pumpAndSettle();
       expect(find.byKey(const Key('church-today')), findsOneWidget);
-      // 1.2.0 consolidation: the routine and the Rosary live in the Pray hub.
+      // 1.2.0 UX audit: intentions and the candle are the heart of Today.
+      expect(find.byKey(const Key('today-intentions')), findsOneWidget);
+      // The feast's invocation, Scripture and the Pope's intention are one tap away.
+      expect(find.text('Holy Mary, Mother of God, pray for us.'), findsNothing);
+      await tester.ensureVisible(find.byKey(const Key('church-today')));
+      await tester.tap(find.byKey(const Key('church-today')));
+      await tester.pumpAndSettle();
       expect(find.text('Holy Mary, Mother of God, pray for us.'), findsOneWidget);
+      expect(find.byKey(const Key('pope-intention')), findsOneWidget);
+      await tester.pageBack();
+      await tester.pumpAndSettle();
+      // 1.2.0 consolidation: the routine and the Rosary live in the Pray hub.
       for (final String h in <String>['pray', 'prepare', 'family', 'remember']) {
         expect(find.byKey(Key('today-hub-$h')), findsOneWidget);
       }

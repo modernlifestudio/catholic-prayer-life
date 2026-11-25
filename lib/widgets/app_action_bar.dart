@@ -63,11 +63,18 @@ class AppActionBar extends StatelessWidget {
                           color: tint,
                         ),
                         const SizedBox(height: AppSpacing.gap4),
-                        Text(
-                          a.label,
-                          style: a.emphasised
-                              ? AppTextStyles.actionLabelPray
-                              : AppTextStyles.actionLabel,
+                        // Like the iOS tab bar, these labels grow only a
+                        // little with Dynamic Type (1.2.0 UX audit).
+                        MediaQuery.withClampedTextScaling(
+                          maxScaleFactor: 1.3,
+                          child: Text(
+                            a.label,
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: a.emphasised
+                                ? AppTextStyles.actionLabelPray
+                                : AppTextStyles.actionLabel,
+                          ),
                         ),
                       ],
                     ),
