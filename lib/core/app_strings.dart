@@ -532,6 +532,14 @@ class AppStrings {
   static String get dailyReminderBody =>
       UiCopy.tr('dailyReminderBody', "Today's prayer is ready, whenever you are.");
   static String get intentionOptions => UiCopy.tr('intentionOptions', 'Options');
+  /// "Tuesday 8 December" (localised), for calendar rows.
+  static String dayLabel(DateTime day) {
+    final String weekday = UiCopy.weekday(day.weekday, weekdayNames[day.weekday - 1]);
+    final String month = UiCopy.month(day.month, monthNames[day.month - 1]);
+    if (UiCopy.code == 'en') return '$weekday ${day.day} $month';
+    return '$weekday ${day.day} ${UiCopy.tr('dateOf', '')}$month';
+  }
+
   static String shortDate(DateTime d) =>
       '${d.day} ${UiCopy.month(d.month, monthNames[d.month - 1])} ${d.year}';
 }

@@ -26,6 +26,12 @@ import 'settings_screen.dart';
 import '../data/app_storage.dart';
 import '../data/review_prompt.dart';
 import '../widgets/paywall_sheet.dart';
+import '../core/s12.dart';
+import '../data/church_calendar.dart';
+import '../data/rosary.dart';
+import '../widgets/complete_gate.dart';
+import 'church_calendar_screen.dart';
+import 'rosary_screen.dart';
 
 class TodayScreen extends StatefulWidget {
   const TodayScreen({super.key, this.now});
@@ -227,6 +233,14 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
                           _prayerOfTheDay(prayer),
                           const SizedBox(height: AppSpacing.gap16),
                         ],
+                        if (ChurchCalendar.principal(_now) case final Celebration c) ...<Widget>[
+                          EyebrowLabel(S12.t('churchToday')),
+                          const SizedBox(height: AppSpacing.gap8),
+                          _churchTodayCard(c),
+                          const SizedBox(height: AppSpacing.gap16),
+                        ],
+                        _rosaryCard(),
+                        const SizedBox(height: AppSpacing.gap16),
                         if (AdventChristmas.isInSeason(_now)) ...<Widget>[
                           EyebrowLabel(AppStrings.eyebrowSeason),
                           const SizedBox(height: AppSpacing.gap8),
@@ -402,6 +416,77 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
     );
   }
 
+
+  Widget _churchTodayCard(Celebration c) {
+    final List<Celebration> optional = ChurchCalendar.optionalOn(_now);
+    final bool holy = c.isUniversalHolyDay && _now.weekday != DateTime.sunday;
+    return AppCard(
+      key: const Key('church-today'),
+      onTap: () => openIfComplete(
+        context,
+        lockedBody: S12.t('calendarLocked'),
+        open: () => Navigator.of(context, rootNavigator: true)
+            .push(ChurchCalendarScreen.route(now: widget.now)),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: <Widget>[
+          Row(
+            children: <Widget>[
+              Container(
+                width: AppSpacing.seasonDotSize,
+                height: AppSpacing.seasonDotSize,
+                decoration: BoxDecoration(
+                  color: liturgicalColour(c.colour),
+                  shape: BoxShape.circle,
+                ),
+              ),
+              const SizedBox(width: AppSpacing.gap6),
+              Text(
+                holy ? '${c.rankLabel} · ${S12.t('holyDayShort')}' : c.rankLabel,
+                style: AppTextStyles.label.copyWith(color: AppColors.greyWarm),
+              ),
+            ],
+          ),
+          const SizedBox(height: AppSpacing.gap6),
+          Text(c.name, style: AppTextStyles.heading),
+          if (optional.isNotEmpty && c.rank == CelebrationRank.weekday) ...<Widget>[
+            const SizedBox(height: AppSpacing.gap6),
+            Text(
+              S12.t('alsoToday', <Object>[
+                optional.map((Celebration o) => o.name).join('; '),
+              ]),
+              style: AppTextStyles.excerpt,
+            ),
+          ],
+          const SizedBox(height: AppSpacing.gap12),
+          Text(
+            S12.t('calendarOpen'),
+            style: AppTextStyles.labelStrong.copyWith(color: AppColors.gilt),
+          ),
+        ],
+      ),
+    );
+  }
+
+  Widget _rosaryCard() {
+    return AppCard(
+      key: const Key('rosary-card'),
+      onTap: () => Navigator.of(context, rootNavigator: true)
+          .push(RosaryScreen.route(now: widget.now)),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: <Widget>[
+          Text(S12.t('rosaryTitle'), style: AppTextStyles.heading),
+          const SizedBox(height: AppSpacing.gap6),
+          Text(
+            S12.t('rosaryToday', <Object>[Rosary.setName(Rosary.forDay(_now))]),
+            style: AppTextStyles.excerpt,
+          ),
+        ],
+      ),
+    );
+  }
 
   void _openAdventChristmas() {
     final Section? section = AdventChristmas.section();

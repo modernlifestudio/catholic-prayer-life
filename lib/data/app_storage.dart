@@ -34,6 +34,33 @@ class AppStorage {
   /// False until [init] has run (widget tests).
   static bool get isReady => _prefs != null;
 
+  // 1.2.0: small key/value helpers. Values are mirrored in memory so the
+  // features also work (and can be tested) before [init] has run.
+  static final Map<String, Object?> _mem = <String, Object?>{};
+
+  @visibleForTesting
+  static void debugClearMemory() => _mem.clear();
+
+  static String? getStr(String key) =>
+      _prefs?.getString(key) ?? _mem[key] as String?;
+
+  static void setStr(String key, String? value) {
+    _mem[key] = value;
+    if (value == null) {
+      _prefs?.remove(key);
+    } else {
+      _prefs?.setString(key, value);
+    }
+  }
+
+  static bool getFlag(String key, {bool fallback = false}) =>
+      _prefs?.getBool(key) ?? _mem[key] as bool? ?? fallback;
+
+  static void setFlag(String key, bool value) {
+    _mem[key] = value;
+    _prefs?.setBool(key, value);
+  }
+
   static DateTime? _ms(Object? v) =>
       v is int ? DateTime.fromMillisecondsSinceEpoch(v) : null;
 
