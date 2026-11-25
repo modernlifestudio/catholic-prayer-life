@@ -15832,6 +15832,1942 @@
 "back": "Come, Holy Spirit, and grant me a penetrating understanding of the truths I study and the situations I face. Dispel confusion, light up what is obscure, and lead me into all truth. Amen."
 },
 {
+"id": "cpl-0640",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: 20th-century prayer for social justice, author and owner not traced; kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0640",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: 20th-century prayer for social justice, author and owner not traced; kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0640",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: 20th-century prayer for social justice, author and owner not traced; kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0640",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: 20th-century prayer for social justice, author and owner not traced; kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0641",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: prayer from Catholic Social Teaching resources (publisher not traced); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0641",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: prayer from Catholic Social Teaching resources (publisher not traced); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0641",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: prayer from Catholic Social Teaching resources (publisher not traced); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0641",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: prayer from Catholic Social Teaching resources (publisher not traced); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0643",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern prayer for the poor, publisher not traced (excerpt); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0643",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern prayer for the poor, publisher not traced (excerpt); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0643",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern prayer for the poor, publisher not traced (excerpt); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0643",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern prayer for the poor, publisher not traced (excerpt); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0644",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 4≠0",
+"ellipses differ",
+"brackets differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: excerpt of USCCB-related material, and the text is garbled (two prayers merged); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0644",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 4≠0",
+"ellipses differ",
+"brackets differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: excerpt of USCCB-related material, and the text is garbled (two prayers merged); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0644",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 4≠0",
+"ellipses differ",
+"brackets differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: excerpt of USCCB-related material, and the text is garbled (two prayers merged); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0644",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 4≠0",
+"ellipses differ",
+"brackets differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: excerpt of USCCB-related material, and the text is garbled (two prayers merged); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0645",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 3≠0",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: World Day of the Poor prayer, publisher not traced; kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0645",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 3≠0",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: World Day of the Poor prayer, publisher not traced; kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0645",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 3≠0",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: World Day of the Poor prayer, publisher not traced; kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0645",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 3≠0",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: World Day of the Poor prayer, publisher not traced; kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0647",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: prayer for refugees close to USCCB / Roman Missal (ICEL) wording, owner not traced; kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0647",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: prayer for refugees close to USCCB / Roman Missal (ICEL) wording, owner not traced; kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0647",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: prayer for refugees close to USCCB / Roman Missal (ICEL) wording, owner not traced; kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0647",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: prayer for refugees close to USCCB / Roman Missal (ICEL) wording, owner not traced; kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0648",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 2≠0",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: prayer in solidarity with migrants, likely USCCB, owner not traced; kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0648",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 2≠0",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: prayer in solidarity with migrants, likely USCCB, owner not traced; kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0648",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 2≠0",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: prayer in solidarity with migrants, likely USCCB, owner not traced; kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0648",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 2≠0",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: prayer in solidarity with migrants, likely USCCB, owner not traced; kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0649",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 4≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern prayer to end homelessness, author not traced (excerpt); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0649",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 4≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern prayer to end homelessness, author not traced (excerpt); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0649",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 4≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern prayer to end homelessness, author not traced (excerpt); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0649",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 4≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern prayer to end homelessness, author not traced (excerpt); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0651",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern prayer for the homeless, publisher not traced; kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0651",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern prayer for the homeless, publisher not traced; kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0651",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern prayer for the homeless, publisher not traced; kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0651",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern prayer for the homeless, publisher not traced; kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0656",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 3≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: Pope Pius XII prayer for prisoners (Vatican text, English translation source not traced; excerpt); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0656",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 3≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: Pope Pius XII prayer for prisoners (Vatican text, English translation source not traced; excerpt); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0656",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 3≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: Pope Pius XII prayer for prisoners (Vatican text, English translation source not traced; excerpt); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0656",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 3≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: Pope Pius XII prayer for prisoners (Vatican text, English translation source not traced; excerpt); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0637",
+"lang": "es",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Antigua oración por la paz",
+"back": "O God, author and lover of peace, whom to know is to live, whom to serve is to reign: protect Your suppliants from every attack, that we who trust in Your defence may fear the arms of no enemy. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0637",
+"lang": "fr",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Ancienne prière pour la paix",
+"back": "O God, author and lover of peace, whom to know is to live, whom to serve is to reign: protect Your suppliants from every attack, that we who trust in Your defence may fear the arms of no enemy. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0637",
+"lang": "pt",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Antiga oração pela paz",
+"back": "O God, author and lover of peace, whom to know is to live, whom to serve is to reign: protect Your suppliants from every attack, that we who trust in Your defence may fear the arms of no enemy. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0637",
+"lang": "it",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Antica preghiera per la pace",
+"back": "O God, author and lover of peace, whom to know is to live, whom to serve is to reign: protect Your suppliants from every attack, that we who trust in Your defence may fear the arms of no enemy. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0638",
+"lang": "es",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oración por los pobres y por la paz",
+"back": "Blessed is he that understands concerning the needy and the poor: the Lord will deliver him in the evil day. Deal your bread to the hungry, and bring the needy and the homeless into your house: when you see one naked, cover him, and despise not your own flesh. Lord, give us a hunger and thirst for justice and charity, and grant peace in our days, to our families, our country and all nations. Amen."
+},
+{
+"id": "cpl-0638",
+"lang": "fr",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Prière pour les pauvres et pour la paix",
+"back": "Blessed is he that understands concerning the needy and the poor: the Lord will deliver him in the evil day. Deal your bread to the hungry, and bring the needy and the homeless into your house: when you see one naked, cover him, and despise not your own flesh. Lord, give us a hunger and thirst for justice and charity, and grant peace in our days, to our families, our country and all nations. Amen."
+},
+{
+"id": "cpl-0638",
+"lang": "pt",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oração pelos pobres e pela paz",
+"back": "Blessed is he that understands concerning the needy and the poor: the Lord will deliver him in the evil day. Deal your bread to the hungry, and bring the needy and the homeless into your house: when you see one naked, cover him, and despise not your own flesh. Lord, give us a hunger and thirst for justice and charity, and grant peace in our days, to our families, our country and all nations. Amen."
+},
+{
+"id": "cpl-0638",
+"lang": "it",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Preghiera per i poveri e per la pace",
+"back": "Blessed is he that understands concerning the needy and the poor: the Lord will deliver him in the evil day. Deal your bread to the hungry, and bring the needy and the homeless into your house: when you see one naked, cover him, and despise not your own flesh. Lord, give us a hunger and thirst for justice and charity, and grant peace in our days, to our families, our country and all nations. Amen."
+},
+{
+"id": "cpl-0639",
+"lang": "es",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oración a Nuestra Señora, Reina de la Paz",
+"back": "We fly to your protection, O holy Mother of God; despise not our petitions in our needs, but deliver us always from all dangers, O glorious and blessed Virgin. Queen of Peace, pray for us."
+},
+{
+"id": "cpl-0639",
+"lang": "fr",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Prière à Notre-Dame, Reine de la paix",
+"back": "We fly to your protection, O holy Mother of God; despise not our petitions in our needs, but deliver us always from all dangers, O glorious and blessed Virgin. Queen of Peace, pray for us."
+},
+{
+"id": "cpl-0639",
+"lang": "pt",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oração a Nossa Senhora, Rainha da Paz",
+"back": "We fly to your protection, O holy Mother of God; despise not our petitions in our needs, but deliver us always from all dangers, O glorious and blessed Virgin. Queen of Peace, pray for us."
+},
+{
+"id": "cpl-0639",
+"lang": "it",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Preghiera alla Madonna, Regina della pace",
+"back": "We fly to your protection, O holy Mother of God; despise not our petitions in our needs, but deliver us always from all dangers, O glorious and blessed Virgin. Queen of Peace, pray for us."
+},
+{
+"id": "cpl-0652",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración a Nuestra Señora, Salud de los enfermos",
+"back": "Mary, Health of the Sick, look with a mother’s love upon your children who suffer. Obtain for them relief in body, patience in trial, and the sure knowledge that they are never alone."
+},
+{
+"id": "cpl-0652",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière à Notre-Dame, Salut des malades",
+"back": "Mary, Health of the Sick, look with a mother’s love upon your children who suffer. Obtain for them relief in body, patience in trial, and the sure knowledge that they are never alone."
+},
+{
+"id": "cpl-0652",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração a Nossa Senhora, Saúde dos enfermos",
+"back": "Mary, Health of the Sick, look with a mother’s love upon your children who suffer. Obtain for them relief in body, patience in trial, and the sure knowledge that they are never alone."
+},
+{
+"id": "cpl-0652",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera alla Madonna, Salute degli infermi",
+"back": "Mary, Health of the Sick, look with a mother’s love upon your children who suffer. Obtain for them relief in body, patience in trial, and the sure knowledge that they are never alone."
+},
+{
+"id": "cpl-0653",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración a san Alfonso por los enfermos",
+"back": "O glorious St. Alphonsus, loving Father of the poor and sick… Full of confidence in your tender pity for the sick, since you yourself patiently bore the cross of illness, I come to you for help in my present need… Ask God to give me good health. If it is not God’s will, then obtain for me the strength to bear my cross patiently and to offer my sufferings with my crucified Saviour and His Mother of Sorrows… Amen."
+},
+{
+"id": "cpl-0653",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière à saint Alphonse pour les malades",
+"back": "O glorious St. Alphonsus, loving Father of the poor and sick… Full of confidence in your tender pity for the sick, since you yourself patiently bore the cross of illness, I come to you for help in my present need… Ask God to give me good health. If it is not God’s will, then obtain for me the strength to bear my cross patiently and to offer my sufferings with my crucified Saviour and His Mother of Sorrows… Amen."
+},
+{
+"id": "cpl-0653",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração a Santo Afonso pelos doentes",
+"back": "O glorious St. Alphonsus, loving Father of the poor and sick… Full of confidence in your tender pity for the sick, since you yourself patiently bore the cross of illness, I come to you for help in my present need… Ask God to give me good health. If it is not God’s will, then obtain for me the strength to bear my cross patiently and to offer my sufferings with my crucified Saviour and His Mother of Sorrows… Amen."
+},
+{
+"id": "cpl-0653",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera a sant’Alfonso per i malati",
+"back": "O glorious St. Alphonsus, loving Father of the poor and sick… Full of confidence in your tender pity for the sick, since you yourself patiently bore the cross of illness, I come to you for help in my present need… Ask God to give me good health. If it is not God’s will, then obtain for me the strength to bear my cross patiently and to offer my sufferings with my crucified Saviour and His Mother of Sorrows… Amen."
+},
+{
+"id": "cpl-0654",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en Santiago 5:14-15",
+"back": "Is any man sick among you?\nLet him bring in the priests of the church, and let them pray over him, anointing him with oil in the name of the Lord. And the prayer of faith shall save the sick man: and the Lord shall raise him up. Lord, raise up this sick one according to Your will. Amen."
+},
+{
+"id": "cpl-0654",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière d’après Jacques 5:14-15",
+"back": "Is any man sick among you?\nLet him bring in the priests of the church, and let them pray over him, anointing him with oil in the name of the Lord. And the prayer of faith shall save the sick man: and the Lord shall raise him up. Lord, raise up this sick one according to Your will. Amen."
+},
+{
+"id": "cpl-0654",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada em Tiago 5:14-15",
+"back": "Is any man sick among you?\nLet him bring in the priests of the church, and let them pray over him, anointing him with oil in the name of the Lord. And the prayer of faith shall save the sick man: and the Lord shall raise him up. Lord, raise up this sick one according to Your will. Amen."
+},
+{
+"id": "cpl-0654",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera da Giacomo 5:14-15",
+"back": "Is any man sick among you?\nLet him bring in the priests of the church, and let them pray over him, anointing him with oil in the name of the Lord. And the prayer of faith shall save the sick man: and the Lord shall raise him up. Lord, raise up this sick one according to Your will. Amen."
+},
+{
+"id": "cpl-0655",
+"lang": "es",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oración por los presos y sus familias",
+"back": "Remember them that are in bonds, as if you were bound with them. The Lord looses them that are fettered. Lord, hear the groans of them that are in fetters; comfort prisoners and their families, heal the victims of crime, and teach us all to do judgment and to love mercy. Amen."
+},
+{
+"id": "cpl-0655",
+"lang": "fr",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Prière pour les détenus et leurs familles",
+"back": "Remember them that are in bonds, as if you were bound with them. The Lord looses them that are fettered. Lord, hear the groans of them that are in fetters; comfort prisoners and their families, heal the victims of crime, and teach us all to do judgment and to love mercy. Amen."
+},
+{
+"id": "cpl-0655",
+"lang": "pt",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oração pelos presos e as suas famílias",
+"back": "Remember them that are in bonds, as if you were bound with them. The Lord looses them that are fettered. Lord, hear the groans of them that are in fetters; comfort prisoners and their families, heal the victims of crime, and teach us all to do judgment and to love mercy. Amen."
+},
+{
+"id": "cpl-0655",
+"lang": "it",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Preghiera per i carcerati e le loro famiglie",
+"back": "Remember them that are in bonds, as if you were bound with them. The Lord looses them that are fettered. Lord, hear the groans of them that are in fetters; comfort prisoners and their families, heal the victims of crime, and teach us all to do judgment and to love mercy. Amen."
+},
+{
+"id": "cpl-0658",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por los que tienen autoridad (inspirada en 1 Timoteo 2)",
+"back": "We pray, as the Apostle asks, for kings, and for all that are in high station: that we may lead a quiet and a peaceable life in all piety and chastity. Lord, grant our world leaders the wisdom to govern for the common good, the courage to pursue peace, and the humility to serve rather than dominate. May they protect the dignity of every human person, especially the weakest. Amen."
+},
+{
+"id": "cpl-0658",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour ceux qui exercent l’autorité (d’après 1 Timothée 2)",
+"back": "We pray, as the Apostle asks, for kings, and for all that are in high station: that we may lead a quiet and a peaceable life in all piety and chastity. Lord, grant our world leaders the wisdom to govern for the common good, the courage to pursue peace, and the humility to serve rather than dominate. May they protect the dignity of every human person, especially the weakest. Amen."
+},
+{
+"id": "cpl-0658",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pelos que têm autoridade (inspirada em 1 Timóteo 2)",
+"back": "We pray, as the Apostle asks, for kings, and for all that are in high station: that we may lead a quiet and a peaceable life in all piety and chastity. Lord, grant our world leaders the wisdom to govern for the common good, the courage to pursue peace, and the humility to serve rather than dominate. May they protect the dignity of every human person, especially the weakest. Amen."
+},
+{
+"id": "cpl-0658",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per chi ha autorità (ispirata a 1 Timoteo 2)",
+"back": "We pray, as the Apostle asks, for kings, and for all that are in high station: that we may lead a quiet and a peaceable life in all piety and chastity. Lord, grant our world leaders the wisdom to govern for the common good, the courage to pursue peace, and the humility to serve rather than dominate. May they protect the dignity of every human person, especially the weakest. Amen."
+},
+{
+"id": "cpl-0659",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por los gobernantes",
+"back": "We pray, O God of might, wisdom and justice, through whom authority is rightly administered, laws are enacted, and judgment decreed, assist with Your Holy Spirit of counsel and fortitude the leaders of the nations, that their administration may be conducted in righteousness… by encouraging due respect for virtue and religion; by a faithful execution of the laws in justice and mercy; and by restraining vice and immorality. Let the light of Your divine wisdom direct their deliberations… so that they may tend to the preservation of peace, the promotion of national happiness… and may perpetuate… the blessing of equal liberty."
+},
+{
+"id": "cpl-0659",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour les gouvernants",
+"back": "We pray, O God of might, wisdom and justice, through whom authority is rightly administered, laws are enacted, and judgment decreed, assist with Your Holy Spirit of counsel and fortitude the leaders of the nations, that their administration may be conducted in righteousness… by encouraging due respect for virtue and religion; by a faithful execution of the laws in justice and mercy; and by restraining vice and immorality. Let the light of Your divine wisdom direct their deliberations… so that they may tend to the preservation of peace, the promotion of national happiness… and may perpetuate… the blessing of equal liberty."
+},
+{
+"id": "cpl-0659",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pelos governantes",
+"back": "We pray, O God of might, wisdom and justice, through whom authority is rightly administered, laws are enacted, and judgment decreed, assist with Your Holy Spirit of counsel and fortitude the leaders of the nations, that their administration may be conducted in righteousness… by encouraging due respect for virtue and religion; by a faithful execution of the laws in justice and mercy; and by restraining vice and immorality. Let the light of Your divine wisdom direct their deliberations… so that they may tend to the preservation of peace, the promotion of national happiness… and may perpetuate… the blessing of equal liberty."
+},
+{
+"id": "cpl-0659",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per i governanti",
+"back": "We pray, O God of might, wisdom and justice, through whom authority is rightly administered, laws are enacted, and judgment decreed, assist with Your Holy Spirit of counsel and fortitude the leaders of the nations, that their administration may be conducted in righteousness… by encouraging due respect for virtue and religion; by a faithful execution of the laws in justice and mercy; and by restraining vice and immorality. Let the light of Your divine wisdom direct their deliberations… so that they may tend to the preservation of peace, the promotion of national happiness… and may perpetuate… the blessing of equal liberty."
+},
+{
+"id": "cpl-0660",
+"lang": "es",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Intercesión por los dirigentes políticos",
+"back": "For world leaders, that they may put diplomacy and peaceful solutions to conflicts first, and that they may use their influence to promote human rights and dignity for all people, especially the most vulnerable, we pray to the Lord."
+},
+{
+"id": "cpl-0660",
+"lang": "fr",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Intercession pour les dirigeants politiques",
+"back": "For world leaders, that they may put diplomacy and peaceful solutions to conflicts first, and that they may use their influence to promote human rights and dignity for all people, especially the most vulnerable, we pray to the Lord."
+},
+{
+"id": "cpl-0660",
+"lang": "pt",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Intercessão pelos dirigentes políticos",
+"back": "For world leaders, that they may put diplomacy and peaceful solutions to conflicts first, and that they may use their influence to promote human rights and dignity for all people, especially the most vulnerable, we pray to the Lord."
+},
+{
+"id": "cpl-0660",
+"lang": "it",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Intercessione per i responsabili politici",
+"back": "For world leaders, that they may put diplomacy and peaceful solutions to conflicts first, and that they may use their influence to promote human rights and dignity for all people, especially the most vulnerable, we pray to the Lord."
+},
+{
+"id": "cpl-0661",
+"lang": "es",
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "Oración por las autoridades locales",
+"back": "God of wisdom and justice, guide the men and women who serve in local government. Grant them integrity, courage, and a sincere concern for the common good of all who live in our communities. May they work to protect the vulnerable, promote honest labour, and build neighbourhoods where every person can flourish. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0661",
+"lang": "fr",
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "Prière pour les élus locaux",
+"back": "God of wisdom and justice, guide the men and women who serve in local government. Grant them integrity, courage, and a sincere concern for the common good of all who live in our communities. May they work to protect the vulnerable, promote honest labour, and build neighbourhoods where every person can flourish. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0661",
+"lang": "pt",
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "Oração pelas autoridades locais",
+"back": "God of wisdom and justice, guide the men and women who serve in local government. Grant them integrity, courage, and a sincere concern for the common good of all who live in our communities. May they work to protect the vulnerable, promote honest labour, and build neighbourhoods where every person can flourish. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0661",
+"lang": "it",
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "Preghiera per gli amministratori locali",
+"back": "God of wisdom and justice, guide the men and women who serve in local government. Grant them integrity, courage, and a sincere concern for the common good of all who live in our communities. May they work to protect the vulnerable, promote honest labour, and build neighbourhoods where every person can flourish. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0662",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por quienes nos gobiernan en lo local",
+"back": "Lord, assist with Your Holy Spirit of counsel and fortitude those who hold office in our cities, counties, and towns. May their deliberations be marked by justice and mercy, and may their decisions foster peace, industry, sobriety, and useful knowledge among the people they serve. Amen."
+},
+{
+"id": "cpl-0662",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour ceux qui nous gouvernent localement",
+"back": "Lord, assist with Your Holy Spirit of counsel and fortitude those who hold office in our cities, counties, and towns. May their deliberations be marked by justice and mercy, and may their decisions foster peace, industry, sobriety, and useful knowledge among the people they serve. Amen."
+},
+{
+"id": "cpl-0662",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pelos que nos governam localmente",
+"back": "Lord, assist with Your Holy Spirit of counsel and fortitude those who hold office in our cities, counties, and towns. May their deliberations be marked by justice and mercy, and may their decisions foster peace, industry, sobriety, and useful knowledge among the people they serve. Amen."
+},
+{
+"id": "cpl-0662",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per chi ci governa a livello locale",
+"back": "Lord, assist with Your Holy Spirit of counsel and fortitude those who hold office in our cities, counties, and towns. May their deliberations be marked by justice and mercy, and may their decisions foster peace, industry, sobriety, and useful knowledge among the people they serve. Amen."
+},
+{
+"id": "cpl-0663",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Intercesión por las autoridades locales",
+"back": "For those who serve in local government—mayors, council members, judges, and administrators—that they may lead with integrity, compassion, and a commitment to the dignity of every person in our community, we pray to the Lord."
+},
+{
+"id": "cpl-0663",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Intercession pour les responsables locaux",
+"back": "For those who serve in local government—mayors, council members, judges, and administrators—that they may lead with integrity, compassion, and a commitment to the dignity of every person in our community, we pray to the Lord."
+},
+{
+"id": "cpl-0663",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Intercessão pelas autoridades locais",
+"back": "For those who serve in local government—mayors, council members, judges, and administrators—that they may lead with integrity, compassion, and a commitment to the dignity of every person in our community, we pray to the Lord."
+},
+{
+"id": "cpl-0663",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Intercessione per i responsabili locali",
+"back": "For those who serve in local government—mayors, council members, judges, and administrators—that they may lead with integrity, compassion, and a commitment to the dignity of every person in our community, we pray to the Lord."
+},
+{
+"id": "cpl-0657",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 4≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern prayer to St Anthony, Liberator of Prisoners (likely Franciscan Media; owner not traced); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0657",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 4≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern prayer to St Anthony, Liberator of Prisoners (likely Franciscan Media; owner not traced); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0657",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 4≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern prayer to St Anthony, Liberator of Prisoners (likely Franciscan Media; owner not traced); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0657",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 4≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern prayer to St Anthony, Liberator of Prisoners (likely Franciscan Media; owner not traced); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0669",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 2≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern prayer to St Gianna Beretta Molla (author not traced; excerpt); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0669",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 2≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern prayer to St Gianna Beretta Molla (author not traced; excerpt); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0669",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 2≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern prayer to St Gianna Beretta Molla (author not traced; excerpt); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0669",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 2≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern prayer to St Gianna Beretta Molla (author not traced; excerpt); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0672",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 1≠0",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern English translation of Kepler’s Latin (Harmonices Mundi, 1619), translator not traced; kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0672",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 1≠0",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern English translation of Kepler’s Latin (Harmonices Mundi, 1619), translator not traced; kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0672",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 1≠0",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern English translation of Kepler’s Latin (Harmonices Mundi, 1619), translator not traced; kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0672",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 1≠0",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern English translation of Kepler’s Latin (Harmonices Mundi, 1619), translator not traced; kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0675",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 7≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern prayer for Catholic schools (publisher not traced; excerpt); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0675",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 7≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern prayer for Catholic schools (publisher not traced; excerpt); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0675",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 7≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern prayer for Catholic schools (publisher not traced; excerpt); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0675",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 7≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern prayer for Catholic schools (publisher not traced; excerpt); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0680",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: “God of power and mercy, maker and lover of peace” is close to Roman Missal (ICEL) style; source not traced; kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0680",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: “God of power and mercy, maker and lover of peace” is close to Roman Missal (ICEL) style; source not traced; kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0680",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: “God of power and mercy, maker and lover of peace” is close to Roman Missal (ICEL) style; source not traced; kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0680",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: “God of power and mercy, maker and lover of peace” is close to Roman Missal (ICEL) style; source not traced; kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0682",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern prayer to St Joseph for the unemployed (author not traced; excerpt); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0682",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern prayer to St Joseph for the unemployed (author not traced; excerpt); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0682",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern prayer to St Joseph for the unemployed (author not traced; excerpt); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0682",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern prayer to St Joseph for the unemployed (author not traced; excerpt); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0683",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 4≠0",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern prayer to St Joseph for job security (author not traced); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0683",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 4≠0",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern prayer to St Joseph for job security (author not traced); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0683",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 4≠0",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern prayer to St Joseph for job security (author not traced); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0683",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 4≠0",
+"back-translation recall 0.00",
+"meaning: copyright not cleared: modern prayer to St Joseph for job security (author not traced); kept in English until Tom decides"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0664",
+"lang": "es",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oración por los médicos (Eclesiástico 38)",
+"back": "Honour the physician for the need you have of him: for the most High has created him. The most High has created medicines out of the earth, and a wise man will not abhor them. Lord, bless all who care for the sick: hear them when they beseech You to prosper what they give for ease and remedy, and give them wisdom, skill and compassion. Amen."
+},
+{
+"id": "cpl-0664",
+"lang": "fr",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Prière pour les médecins (Siracide 38)",
+"back": "Honour the physician for the need you have of him: for the most High has created him. The most High has created medicines out of the earth, and a wise man will not abhor them. Lord, bless all who care for the sick: hear them when they beseech You to prosper what they give for ease and remedy, and give them wisdom, skill and compassion. Amen."
+},
+{
+"id": "cpl-0664",
+"lang": "pt",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oração pelos médicos (Eclesiástico 38)",
+"back": "Honour the physician for the need you have of him: for the most High has created him. The most High has created medicines out of the earth, and a wise man will not abhor them. Lord, bless all who care for the sick: hear them when they beseech You to prosper what they give for ease and remedy, and give them wisdom, skill and compassion. Amen."
+},
+{
+"id": "cpl-0664",
+"lang": "it",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Preghiera per i medici (Siracide 38)",
+"back": "Honour the physician for the need you have of him: for the most High has created him. The most High has created medicines out of the earth, and a wise man will not abhor them. Lord, bless all who care for the sick: hear them when they beseech You to prosper what they give for ease and remedy, and give them wisdom, skill and compassion. Amen."
+},
+{
+"id": "cpl-0665",
+"lang": "es",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oración a los santos Cosme y Damián",
+"back": "O glorious martyrs of Christ,\nSaints Cosmas and Damian, you gave your lives for the love of God, benefiting your fellow man, and crowning your martyrdom with an open and loyal profession of your faith. You taught us to love God above all things, and to love our fellow man as ourselves, professing always, and without fear, the religion of Jesus. Increasing among the faithful people many miracles, you are glorious indeed. Through your intercession, which brings about these miracles, we pray to you for your aid in all things. May your patronage never be far from us in the illness of our body and soul. O great protectors, Saints Cosmas and Damian, assist us with your love and free us from all evils. Amen."
+},
+{
+"id": "cpl-0665",
+"lang": "fr",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Prière aux saints Côme et Damien",
+"back": "O glorious martyrs of Christ,\nSaints Cosmas and Damian, you gave your lives for the love of God, benefiting your fellow man, and crowning your martyrdom with an open and loyal profession of your faith. You taught us to love God above all things, and to love our fellow man as ourselves, professing always, and without fear, the religion of Jesus. Increasing among the faithful people many miracles, you are glorious indeed. Through your intercession, which brings about these miracles, we pray to you for your aid in all things. May your patronage never be far from us in the illness of our body and soul. O great protectors, Saints Cosmas and Damian, assist us with your love and free us from all evils. Amen."
+},
+{
+"id": "cpl-0665",
+"lang": "pt",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oração aos santos Cosme e Damião",
+"back": "O glorious martyrs of Christ,\nSaints Cosmas and Damian, you gave your lives for the love of God, benefiting your fellow man, and crowning your martyrdom with an open and loyal profession of your faith. You taught us to love God above all things, and to love our fellow man as ourselves, professing always, and without fear, the religion of Jesus. Increasing among the faithful people many miracles, you are glorious indeed. Through your intercession, which brings about these miracles, we pray to you for your aid in all things. May your patronage never be far from us in the illness of our body and soul. O great protectors, Saints Cosmas and Damian, assist us with your love and free us from all evils. Amen."
+},
+{
+"id": "cpl-0665",
+"lang": "it",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Preghiera ai santi Cosma e Damiano",
+"back": "O glorious martyrs of Christ,\nSaints Cosmas and Damian, you gave your lives for the love of God, benefiting your fellow man, and crowning your martyrdom with an open and loyal profession of your faith. You taught us to love God above all things, and to love our fellow man as ourselves, professing always, and without fear, the religion of Jesus. Increasing among the faithful people many miracles, you are glorious indeed. Through your intercession, which brings about these miracles, we pray to you for your aid in all things. May your patronage never be far from us in the illness of our body and soul. O great protectors, Saints Cosmas and Damian, assist us with your love and free us from all evils. Amen."
+},
+{
+"id": "cpl-0666",
+"lang": "es",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oración por los médicos (a Cristo, Médico divino)",
+"back": "Lord Jesus Christ,\nDivine Physician and Healer of souls and bodies, look with compassion on all who practise the art of medicine. Guide their minds with Your wisdom, steady their hands with Your skill, and fill their hearts with Your compassion. Grant that in every patient they may recognise Your face, and that through their care the sick may experience Your healing love and the comfort of Your presence. Protect them from discouragement and error, sustain them in long hours of work, and keep them faithful to the dignity of every human life from conception to natural death. Through the intercession of Saints Cosmas and Damian, Saint Luke the Evangelist, and Saint Gianna Beretta Molla, bless their studies, their work, and their families. May they always serve as instruments of Your mercy. You who live and reign with the Father and the Holy Spirit, God, for ever and ever. Amen."
+},
+{
+"id": "cpl-0666",
+"lang": "fr",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Prière pour les médecins (au Christ, Médecin divin)",
+"back": "Lord Jesus Christ,\nDivine Physician and Healer of souls and bodies, look with compassion on all who practise the art of medicine. Guide their minds with Your wisdom, steady their hands with Your skill, and fill their hearts with Your compassion. Grant that in every patient they may recognise Your face, and that through their care the sick may experience Your healing love and the comfort of Your presence. Protect them from discouragement and error, sustain them in long hours of work, and keep them faithful to the dignity of every human life from conception to natural death. Through the intercession of Saints Cosmas and Damian, Saint Luke the Evangelist, and Saint Gianna Beretta Molla, bless their studies, their work, and their families. May they always serve as instruments of Your mercy. You who live and reign with the Father and the Holy Spirit, God, for ever and ever. Amen."
+},
+{
+"id": "cpl-0666",
+"lang": "pt",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Oração pelos médicos (a Cristo, Médico divino)",
+"back": "Lord Jesus Christ,\nDivine Physician and Healer of souls and bodies, look with compassion on all who practise the art of medicine. Guide their minds with Your wisdom, steady their hands with Your skill, and fill their hearts with Your compassion. Grant that in every patient they may recognise Your face, and that through their care the sick may experience Your healing love and the comfort of Your presence. Protect them from discouragement and error, sustain them in long hours of work, and keep them faithful to the dignity of every human life from conception to natural death. Through the intercession of Saints Cosmas and Damian, Saint Luke the Evangelist, and Saint Gianna Beretta Molla, bless their studies, their work, and their families. May they always serve as instruments of Your mercy. You who live and reign with the Father and the Holy Spirit, God, for ever and ever. Amen."
+},
+{
+"id": "cpl-0666",
+"lang": "it",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "Preghiera per i medici (a Cristo, Medico divino)",
+"back": "Lord Jesus Christ,\nDivine Physician and Healer of souls and bodies, look with compassion on all who practise the art of medicine. Guide their minds with Your wisdom, steady their hands with Your skill, and fill their hearts with Your compassion. Grant that in every patient they may recognise Your face, and that through their care the sick may experience Your healing love and the comfort of Your presence. Protect them from discouragement and error, sustain them in long hours of work, and keep them faithful to the dignity of every human life from conception to natural death. Through the intercession of Saints Cosmas and Damian, Saint Luke the Evangelist, and Saint Gianna Beretta Molla, bless their studies, their work, and their families. May they always serve as instruments of Your mercy. You who live and reign with the Father and the Holy Spirit, God, for ever and ever. Amen."
+},
+{
+"id": "cpl-0667",
+"lang": "es",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Oración a san Camilo de Lelis",
+"back": "Glorious St. Camillus, turn your merciful eyes on those who suffer and those who care for them. Grant to the sick Christian resignation and trust in the goodness and power of God. Make those who care for the sick generous and lovingly dedicated. Help me to understand the mystery of suffering as a means of redemption and the way to God. May your protection comfort the sick and their families and encourage them to live together in love. Bless those who devote themselves to the sick. And may the good God grant peace and hope to all. Amen."
+},
+{
+"id": "cpl-0667",
+"lang": "fr",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Prière à saint Camille de Lellis",
+"back": "Glorious St. Camillus, turn your merciful eyes on those who suffer and those who care for them. Grant to the sick Christian resignation and trust in the goodness and power of God. Make those who care for the sick generous and lovingly dedicated. Help me to understand the mystery of suffering as a means of redemption and the way to God. May your protection comfort the sick and their families and encourage them to live together in love. Bless those who devote themselves to the sick. And may the good God grant peace and hope to all. Amen."
+},
+{
+"id": "cpl-0667",
+"lang": "pt",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Oração a São Camilo de Lélis",
+"back": "Glorious St. Camillus, turn your merciful eyes on those who suffer and those who care for them. Grant to the sick Christian resignation and trust in the goodness and power of God. Make those who care for the sick generous and lovingly dedicated. Help me to understand the mystery of suffering as a means of redemption and the way to God. May your protection comfort the sick and their families and encourage them to live together in love. Bless those who devote themselves to the sick. And may the good God grant peace and hope to all. Amen."
+},
+{
+"id": "cpl-0667",
+"lang": "it",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Preghiera a san Camillo de Lellis",
+"back": "Glorious St. Camillus, turn your merciful eyes on those who suffer and those who care for them. Grant to the sick Christian resignation and trust in the goodness and power of God. Make those who care for the sick generous and lovingly dedicated. Help me to understand the mystery of suffering as a means of redemption and the way to God. May your protection comfort the sick and their families and encourage them to live together in love. Bless those who devote themselves to the sick. And may the good God grant peace and hope to all. Amen."
+},
+{
+"id": "cpl-0668",
+"lang": "es",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Oración a san Lucas, patrono de los médicos (Misal Romano)",
+"back": "May Your holy Evangelist Luke intercede for us, we beseech You, O Lord, who for the honour of Your name constantly bore in his body the mortification of the Cross. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0668",
+"lang": "fr",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Prière à saint Luc, patron des médecins (Missel romain)",
+"back": "May Your holy Evangelist Luke intercede for us, we beseech You, O Lord, who for the honour of Your name constantly bore in his body the mortification of the Cross. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0668",
+"lang": "pt",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Oração a São Lucas, padroeiro dos médicos (Missal Romano)",
+"back": "May Your holy Evangelist Luke intercede for us, we beseech You, O Lord, who for the honour of Your name constantly bore in his body the mortification of the Cross. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0668",
+"lang": "it",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Preghiera a san Luca, patrono dei medici (Messale Romano)",
+"back": "May Your holy Evangelist Luke intercede for us, we beseech You, O Lord, who for the honour of Your name constantly bore in his body the mortification of the Cross. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0670",
+"lang": "es",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Oración a san Alberto Magno",
+"back": "God, You made St. Albert great by enabling him to unite human wisdom and divine faith. Help us so to hold to his teaching that we may progress in the sciences and at the same time come to a deeper understanding and love of You. Amen."
+},
+{
+"id": "cpl-0670",
+"lang": "fr",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Prière à saint Albert le Grand",
+"back": "God, You made St. Albert great by enabling him to unite human wisdom and divine faith. Help us so to hold to his teaching that we may progress in the sciences and at the same time come to a deeper understanding and love of You. Amen."
+},
+{
+"id": "cpl-0670",
+"lang": "pt",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Oração a Santo Alberto Magno",
+"back": "God, You made St. Albert great by enabling him to unite human wisdom and divine faith. Help us so to hold to his teaching that we may progress in the sciences and at the same time come to a deeper understanding and love of You. Amen."
+},
+{
+"id": "cpl-0670",
+"lang": "it",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Preghiera a sant’Alberto Magno",
+"back": "God, You made St. Albert great by enabling him to unite human wisdom and divine faith. Help us so to hold to his teaching that we may progress in the sciences and at the same time come to a deeper understanding and love of You. Amen."
+},
+{
+"id": "cpl-0671",
+"lang": "es",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Oración por los científicos y estudiosos",
+"back": "How great are your works, O Lord? you have made all things in wisdom: the earth is filled with your riches. For by the greatness of the beauty, and of the creature, the creator of them may be seen, so as to be known by it. Lord, through the intercession of St Albert the Great, let all who study Your creation be led by it to know and love You, the Creator of all. Amen."
+},
+{
+"id": "cpl-0671",
+"lang": "fr",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Prière pour les scientifiques et les chercheurs",
+"back": "How great are your works, O Lord? you have made all things in wisdom: the earth is filled with your riches. For by the greatness of the beauty, and of the creature, the creator of them may be seen, so as to be known by it. Lord, through the intercession of St Albert the Great, let all who study Your creation be led by it to know and love You, the Creator of all. Amen."
+},
+{
+"id": "cpl-0671",
+"lang": "pt",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Oração pelos cientistas e estudiosos",
+"back": "How great are your works, O Lord? you have made all things in wisdom: the earth is filled with your riches. For by the greatness of the beauty, and of the creature, the creator of them may be seen, so as to be known by it. Lord, through the intercession of St Albert the Great, let all who study Your creation be led by it to know and love You, the Creator of all. Amen."
+},
+{
+"id": "cpl-0671",
+"lang": "it",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Preghiera per gli scienziati e gli studiosi",
+"back": "How great are your works, O Lord? you have made all things in wisdom: the earth is filled with your riches. For by the greatness of the beauty, and of the creature, the creator of them may be seen, so as to be known by it. Lord, through the intercession of St Albert the Great, let all who study Your creation be led by it to know and love You, the Creator of all. Amen."
+},
+{
+"id": "cpl-0673",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración del maestro (tradición lasaliana)",
+"back": "You, O Lord, are my strength, my patience, my light, and my counsel. It is You who touch the hearts of the children entrusted to my care. Do not abandon me to myself for one moment. For my own guidance and that of my students, grant me the spirit of wisdom and understanding, the spirit of counsel and fortitude, the spirit of knowledge and piety, the spirit of a holy fear of You and an ardent zeal to procure Your glory. I unite my efforts to those of Jesus Christ, and I beg the Most Blessed Virgin, Saint Joseph, the Guardian Angels, and Saint John Baptist de La Salle to protect me this day in the performance of my duties. Amen."
+},
+{
+"id": "cpl-0673",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière du maître (tradition lasallienne)",
+"back": "You, O Lord, are my strength, my patience, my light, and my counsel. It is You who touch the hearts of the children entrusted to my care. Do not abandon me to myself for one moment. For my own guidance and that of my students, grant me the spirit of wisdom and understanding, the spirit of counsel and fortitude, the spirit of knowledge and piety, the spirit of a holy fear of You and an ardent zeal to procure Your glory. I unite my efforts to those of Jesus Christ, and I beg the Most Blessed Virgin, Saint Joseph, the Guardian Angels, and Saint John Baptist de La Salle to protect me this day in the performance of my duties. Amen."
+},
+{
+"id": "cpl-0673",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração do professor (tradição lassalista)",
+"back": "You, O Lord, are my strength, my patience, my light, and my counsel. It is You who touch the hearts of the children entrusted to my care. Do not abandon me to myself for one moment. For my own guidance and that of my students, grant me the spirit of wisdom and understanding, the spirit of counsel and fortitude, the spirit of knowledge and piety, the spirit of a holy fear of You and an ardent zeal to procure Your glory. I unite my efforts to those of Jesus Christ, and I beg the Most Blessed Virgin, Saint Joseph, the Guardian Angels, and Saint John Baptist de La Salle to protect me this day in the performance of my duties. Amen."
+},
+{
+"id": "cpl-0673",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera dell’insegnante (tradizione lasalliana)",
+"back": "You, O Lord, are my strength, my patience, my light, and my counsel. It is You who touch the hearts of the children entrusted to my care. Do not abandon me to myself for one moment. For my own guidance and that of my students, grant me the spirit of wisdom and understanding, the spirit of counsel and fortitude, the spirit of knowledge and piety, the spirit of a holy fear of You and an ardent zeal to procure Your glory. I unite my efforts to those of Jesus Christ, and I beg the Most Blessed Virgin, Saint Joseph, the Guardian Angels, and Saint John Baptist de La Salle to protect me this day in the performance of my duties. Amen."
+},
+{
+"id": "cpl-0674",
+"lang": "es",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oración a san Juan Bautista de La Salle",
+"back": "O God who granted countless graces to Your son, St.\nJohn de La Salle, inspiring him in the development of teaching and learning, grant to me also, through his intercession, to be always happy in my studies and learning. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0674",
+"lang": "fr",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Prière à saint Jean-Baptiste de La Salle",
+"back": "O God who granted countless graces to Your son, St.\nJohn de La Salle, inspiring him in the development of teaching and learning, grant to me also, through his intercession, to be always happy in my studies and learning. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0674",
+"lang": "pt",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oração a São João Batista de La Salle",
+"back": "O God who granted countless graces to Your son, St.\nJohn de La Salle, inspiring him in the development of teaching and learning, grant to me also, through his intercession, to be always happy in my studies and learning. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0674",
+"lang": "it",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Preghiera a san Giovanni Battista de La Salle",
+"back": "O God who granted countless graces to Your son, St.\nJohn de La Salle, inspiring him in the development of teaching and learning, grant to me also, through his intercession, to be always happy in my studies and learning. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0679",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por la paz (Misal Romano)",
+"back": "O God, from whom are holy desires, right counsels and just works: give to Your servants that peace which the world cannot give; that our hearts may be set on keeping Your commandments, and that, the fear of enemies being taken away, our times may by Your protection be peaceful. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0679",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour la paix (Missel romain)",
+"back": "O God, from whom are holy desires, right counsels and just works: give to Your servants that peace which the world cannot give; that our hearts may be set on keeping Your commandments, and that, the fear of enemies being taken away, our times may by Your protection be peaceful. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0679",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pela paz (Missal Romano)",
+"back": "O God, from whom are holy desires, right counsels and just works: give to Your servants that peace which the world cannot give; that our hearts may be set on keeping Your commandments, and that, the fear of enemies being taken away, our times may by Your protection be peaceful. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0679",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per la pace (Messale Romano)",
+"back": "O God, from whom are holy desires, right counsels and just works: give to Your servants that peace which the world cannot give; that our hearts may be set on keeping Your commandments, and that, the fear of enemies being taken away, our times may by Your protection be peaceful. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0681",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por las víctimas inocentes de la guerra",
+"back": "Lord God, Your own Son was delivered into the hands of the wicked, yet He prayed for His persecutors and overcame hatred with the blood of the Cross. Relieve the sufferings of the innocent victims of war; grant them consolation and hope, and bring them to the peace that the world cannot give. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0681",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour les victimes innocentes de la guerre",
+"back": "Lord God, Your own Son was delivered into the hands of the wicked, yet He prayed for His persecutors and overcame hatred with the blood of the Cross. Relieve the sufferings of the innocent victims of war; grant them consolation and hope, and bring them to the peace that the world cannot give. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0681",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pelas vítimas inocentes da guerra",
+"back": "Lord God, Your own Son was delivered into the hands of the wicked, yet He prayed for His persecutors and overcame hatred with the blood of the Cross. Relieve the sufferings of the innocent victims of war; grant them consolation and hope, and bring them to the peace that the world cannot give. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0681",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per le vittime innocenti della guerra",
+"back": "Lord God, Your own Son was delivered into the hands of the wicked, yet He prayed for His persecutors and overcame hatred with the blood of the Cross. Relieve the sufferings of the innocent victims of war; grant them consolation and hope, and bring them to the peace that the world cannot give. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0684",
+"lang": "es",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "A ti, bienaventurado san José (adaptada para los trabajadores)",
+"back": "To you, O blessed Joseph, do we come in our tribulation, and having implored the help of your most holy Spouse, we confidently invoke your patronage also. Through that charity which bound you to the Immaculate Virgin Mother of God and through the fatherly love with which you embraced the Child Jesus, we humbly beg you to look kindly on the inheritance which Jesus Christ has purchased by His Blood, and to help us in our needs by your power and strength… Protect, O most watchful guardian of the Holy Family, the chosen children of Jesus Christ; keep far from us every contagion of error and corrupting influence; be with us from heaven, O most powerful protector, in this our fight against the powers of darkness."
+},
+{
+"id": "cpl-0684",
+"lang": "fr",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "À toi, bienheureux Joseph (adaptée pour les travailleurs)",
+"back": "To you, O blessed Joseph, do we come in our tribulation, and having implored the help of your most holy Spouse, we confidently invoke your patronage also. Through that charity which bound you to the Immaculate Virgin Mother of God and through the fatherly love with which you embraced the Child Jesus, we humbly beg you to look kindly on the inheritance which Jesus Christ has purchased by His Blood, and to help us in our needs by your power and strength… Protect, O most watchful guardian of the Holy Family, the chosen children of Jesus Christ; keep far from us every contagion of error and corrupting influence; be with us from heaven, O most powerful protector, in this our fight against the powers of darkness."
+},
+{
+"id": "cpl-0684",
+"lang": "pt",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "A vós, São José (adaptada para os trabalhadores)",
+"back": "To you, O blessed Joseph, do we come in our tribulation, and having implored the help of your most holy Spouse, we confidently invoke your patronage also. Through that charity which bound you to the Immaculate Virgin Mother of God and through the fatherly love with which you embraced the Child Jesus, we humbly beg you to look kindly on the inheritance which Jesus Christ has purchased by His Blood, and to help us in our needs by your power and strength… Protect, O most watchful guardian of the Holy Family, the chosen children of Jesus Christ; keep far from us every contagion of error and corrupting influence; be with us from heaven, O most powerful protector, in this our fight against the powers of darkness."
+},
+{
+"id": "cpl-0684",
+"lang": "it",
+"ok": true,
+"recall": 0.96,
+"problems": [],
+"title": "A te, o beato Giuseppe (adattata per i lavoratori)",
+"back": "To you, O blessed Joseph, do we come in our tribulation, and having implored the help of your most holy Spouse, we confidently invoke your patronage also. Through that charity which bound you to the Immaculate Virgin Mother of God and through the fatherly love with which you embraced the Child Jesus, we humbly beg you to look kindly on the inheritance which Jesus Christ has purchased by His Blood, and to help us in our needs by your power and strength… Protect, O most watchful guardian of the Holy Family, the chosen children of Jesus Christ; keep far from us every contagion of error and corrupting influence; be with us from heaven, O most powerful protector, in this our fight against the powers of darkness."
+},
+{
+"id": "cpl-0685",
+"lang": "es",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Stella Coeli Extirpavit (Estrella del cielo)",
+"back": "The Star of Heaven that nourished the Lord drove away the plague of death which the first parents of man brought into the world. May this bright Star now deign to extinguish that foul constellation whose battles have slain the people with the wound of death. O most loving Star of the Sea, preserve us from pestilence, hear us, O Lady, for Your Son denies You nothing. Save us, O Jesus, for whom Your Virgin Mother prays to You."
+},
+{
+"id": "cpl-0685",
+"lang": "fr",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Stella Coeli Extirpavit (Étoile du ciel)",
+"back": "The Star of Heaven that nourished the Lord drove away the plague of death which the first parents of man brought into the world. May this bright Star now deign to extinguish that foul constellation whose battles have slain the people with the wound of death. O most loving Star of the Sea, preserve us from pestilence, hear us, O Lady, for Your Son denies You nothing. Save us, O Jesus, for whom Your Virgin Mother prays to You."
+},
+{
+"id": "cpl-0685",
+"lang": "pt",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Stella Coeli Extirpavit (Estrela do céu)",
+"back": "The Star of Heaven that nourished the Lord drove away the plague of death which the first parents of man brought into the world. May this bright Star now deign to extinguish that foul constellation whose battles have slain the people with the wound of death. O most loving Star of the Sea, preserve us from pestilence, hear us, O Lady, for Your Son denies You nothing. Save us, O Jesus, for whom Your Virgin Mother prays to You."
+},
+{
+"id": "cpl-0685",
+"lang": "it",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Stella Coeli Extirpavit (Stella del cielo)",
+"back": "The Star of Heaven that nourished the Lord drove away the plague of death which the first parents of man brought into the world. May this bright Star now deign to extinguish that foul constellation whose battles have slain the people with the wound of death. O most loving Star of the Sea, preserve us from pestilence, hear us, O Lady, for Your Son denies You nothing. Save us, O Jesus, for whom Your Virgin Mother prays to You."
+},
+{
+"id": "cpl-0686",
+"lang": "es",
+"ok": true,
+"recall": 0.98,
+"problems": [],
+"title": "Oración a san Sebastián en tiempo de peste",
+"back": "O Lord, hear my prayer… St. Sebastian, pray for us. That we may be made worthy of the promises of Christ. Let us pray: Deign to hear us, O God, our only salvation! And through the intercession of the glorious and blessed Mary, Mother of God and ever Virgin, of Thy blessed martyr Sebastian and of all the saints, deliver Thy people from the terrors of Thy wrath, and restore their confidence by the outpouring of Thy compassion. Be moved to pity, O Lord, at our earnest entreaties, and heal the illnesses of body and soul… We beseech Thee, O Lord, grant us a hearing… and graciously turn away the epidemic of plague which afflicts us… Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0686",
+"lang": "fr",
+"ok": true,
+"recall": 0.98,
+"problems": [],
+"title": "Prière à saint Sébastien en temps de peste",
+"back": "O Lord, hear my prayer… St. Sebastian, pray for us. That we may be made worthy of the promises of Christ. Let us pray: Deign to hear us, O God, our only salvation! And through the intercession of the glorious and blessed Mary, Mother of God and ever Virgin, of Thy blessed martyr Sebastian and of all the saints, deliver Thy people from the terrors of Thy wrath, and restore their confidence by the outpouring of Thy compassion. Be moved to pity, O Lord, at our earnest entreaties, and heal the illnesses of body and soul… We beseech Thee, O Lord, grant us a hearing… and graciously turn away the epidemic of plague which afflicts us… Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0686",
+"lang": "pt",
+"ok": true,
+"recall": 0.98,
+"problems": [],
+"title": "Oração a São Sebastião em tempo de peste",
+"back": "O Lord, hear my prayer… St. Sebastian, pray for us. That we may be made worthy of the promises of Christ. Let us pray: Deign to hear us, O God, our only salvation! And through the intercession of the glorious and blessed Mary, Mother of God and ever Virgin, of Thy blessed martyr Sebastian and of all the saints, deliver Thy people from the terrors of Thy wrath, and restore their confidence by the outpouring of Thy compassion. Be moved to pity, O Lord, at our earnest entreaties, and heal the illnesses of body and soul… We beseech Thee, O Lord, grant us a hearing… and graciously turn away the epidemic of plague which afflicts us… Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0686",
+"lang": "it",
+"ok": true,
+"recall": 0.98,
+"problems": [],
+"title": "Preghiera a san Sebastiano in tempo di peste",
+"back": "O Lord, hear my prayer… St. Sebastian, pray for us. That we may be made worthy of the promises of Christ. Let us pray: Deign to hear us, O God, our only salvation! And through the intercession of the glorious and blessed Mary, Mother of God and ever Virgin, of Thy blessed martyr Sebastian and of all the saints, deliver Thy people from the terrors of Thy wrath, and restore their confidence by the outpouring of Thy compassion. Be moved to pity, O Lord, at our earnest entreaties, and heal the illnesses of body and soul… We beseech Thee, O Lord, grant us a hearing… and graciously turn away the epidemic of plague which afflicts us… Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0687",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de san Edmundo",
+"back": "O Lord, into Your hands and into the hands of Your holy angels, this day I entrust my soul, my relatives, my benefactors, my friends and enemies, and all Your Catholic people. Keep us this day by the merits and intercession of the Blessed Virgin Mary and of all Your saints, from all vicious and unruly desires, from all sins and temptations of the devil, and from sudden and unprovided death and the pains of hell. Enlighten my heart with the grace of Your Holy Spirit; grant that I may ever be obedient to Your commandments; and suffer me not to be separated from You, O God, who live and reign… Amen."
+},
+{
+"id": "cpl-0687",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière de saint Edmond",
+"back": "O Lord, into Your hands and into the hands of Your holy angels, this day I entrust my soul, my relatives, my benefactors, my friends and enemies, and all Your Catholic people. Keep us this day by the merits and intercession of the Blessed Virgin Mary and of all Your saints, from all vicious and unruly desires, from all sins and temptations of the devil, and from sudden and unprovided death and the pains of hell. Enlighten my heart with the grace of Your Holy Spirit; grant that I may ever be obedient to Your commandments; and suffer me not to be separated from You, O God, who live and reign… Amen."
+},
+{
+"id": "cpl-0687",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de Santo Edmundo",
+"back": "O Lord, into Your hands and into the hands of Your holy angels, this day I entrust my soul, my relatives, my benefactors, my friends and enemies, and all Your Catholic people. Keep us this day by the merits and intercession of the Blessed Virgin Mary and of all Your saints, from all vicious and unruly desires, from all sins and temptations of the devil, and from sudden and unprovided death and the pains of hell. Enlighten my heart with the grace of Your Holy Spirit; grant that I may ever be obedient to Your commandments; and suffer me not to be separated from You, O God, who live and reign… Amen."
+},
+{
+"id": "cpl-0687",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di sant’Edmondo",
+"back": "O Lord, into Your hands and into the hands of Your holy angels, this day I entrust my soul, my relatives, my benefactors, my friends and enemies, and all Your Catholic people. Keep us this day by the merits and intercession of the Blessed Virgin Mary and of all Your saints, from all vicious and unruly desires, from all sins and temptations of the devil, and from sudden and unprovided death and the pains of hell. Enlighten my heart with the grace of Your Holy Spirit; grant that I may ever be obedient to Your commandments; and suffer me not to be separated from You, O God, who live and reign… Amen."
+},
+{
 "id": "cpl-0135",
 "lang": "es",
 "ok": true,

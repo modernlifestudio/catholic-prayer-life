@@ -14939,14 +14939,14 @@
     },
     {
       "id": "cpl-0637",
-      "title": "Pope Francis’ Prayer for Peace",
+      "title": "Ancient Prayer for Peace",
       "book_number": "1",
       "chapter": "SOCIETY AND THE WORLD PRAYERS",
       "section": "Prayer for Peace",
       "category": "Prayer for Peace",
-      "text": "Lord God of peace, hear our prayer! We have tried so many times and over so many years to resolve our conflicts by our own powers and by the force of our arms… Now, Lord, come to our aid! Grant us peace, teach us peace; guide our steps in the way of peace. Open our eyes and our hearts, and give us the courage to say: “Never again war!”… Instill in our hearts the courage to take concrete steps to achieve peace… Keep alive within us the flame of hope, so that with patience and perseverance we may opt for dialogue and reconciliation… Lord, defuse the violence of our tongues and our hands. Renew our hearts and minds… Amen.",
+      "text": "O God, author and lover of peace, whom to know is to live, whom to serve is to reign: protect Your suppliants from every assault, that we who trust in Your defence may fear the arms of no enemy. Through Christ our Lord. Amen.",
       "rubric": null,
-      "about": "Composed by Pope Francis and widely used by the\nUSCCB, this prayer acknowledges the repeated failure of human efforts at peace and places the petition for lasting reconciliation in the hands of the God of Abraham, the Prophets, and Love. It echoes the Church’s constant cry “Never again war!” while asking for conversion of heart and concrete steps toward dialogue.",
+      "about": "One of the oldest prayers for peace in the Roman tradition, from the Gregorian Sacramentary: to know God is to live, and to serve Him is to reign. The book prints Pope Francis’ Invocation for Peace of 2014 here; its English text is copyrighted by the Vatican publisher, so the app gives this ancient prayer in its own translation from the Latin.",
       "pdf_page_start": 416,
       "pdf_page_end": 417,
       "printed_page_start": 406,
@@ -14955,20 +14955,28 @@
       "about_printed_page": 407,
       "content_language": "en",
       "content_language_label": "English",
-      "excerpt_in_book": true,
-      "text_sha256": "3d8c82a329a3fccdebd743d7634158dc40d0bafd3f35dd6e8bc7d235fc427c59",
-      "also_placed_as": []
+      "excerpt_in_book": false,
+      "text_sha256": "9422046bb93f6a7cbda89a0e560ce9d73bad428951d6533d156736c3b2f81570",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Pope Francis’ Prayer for Peace",
+        "printed_sha256": "3d8c82a329a3fccdebd743d7634158dc40d0bafd3f35dd6e8bc7d235fc427c59",
+        "kind": "OURS",
+        "source": "Our translation from the Latin",
+        "basis": "Gregorian Sacramentary, prayer for peace “Deus, auctor pacis et amator, quem nosse vivere, cui servire regnare est” (the source of the Collect for Peace in the Book of Common Prayer)",
+        "replaced": "Pope Francis, Invocation for Peace, Vatican Gardens, 8 June 2014 (© Libreria Editrice Vaticana; found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0638",
-      "title": "Prayer for Peace by Pope Pius XII",
+      "title": "Prayer for the Poor and for Peace",
       "book_number": "2",
       "chapter": "SOCIETY AND THE WORLD PRAYERS",
       "section": "Prayer for Peace",
       "category": "Prayer for Peace",
-      "text": "Almighty and eternal God, may Your grace enkindle in all of us a love for the many unfortunate people whom poverty and misery reduce to a condition of life unworthy of human beings. Arouse in the hearts of those who call You Father a hunger and thirst for social justice and for fraternal charity in deeds and in truth. Grant, O Lord, peace in our days, peace to souls, peace to families, peace to our country, and peace among nations. Amen.",
+      "text": "Blessed is he that understandeth concerning the needy and the poor: the Lord will deliver him in the evil day. Deal thy bread to the hungry, and bring the needy and the harbourless into thy house: when thou shalt see one naked, cover him, and despise not thy own flesh. Lord, give us a hunger and thirst for justice and charity, and grant peace in our days, to our families, our country and all nations. Amen.",
       "rubric": null,
-      "about": "Written by Pope Pius XII in the aftermath of global conflict, this prayer links peace among nations with interior conversion, social justice, and charity. It remains a classic text for intercession in times of international tension.",
+      "about": "Words of Scripture on care for the poor: the blessing on those who understand the needy (Psalm 40) and the true fast of sharing bread with the hungry and shelter with the homeless (Isaiah 58), followed by a short prayer for justice, charity and peace. The book prints a prayer of Pope Pius XII here; its English text is not cleared for use, so the app gives this Scripture prayer instead.",
       "pdf_page_start": 417,
       "pdf_page_end": 417,
       "printed_page_start": 407,
@@ -14978,19 +14986,27 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "a4f945d6e0f6895c0dc5f2fc8fc5361c51d33cca46f2ccd966b8835701a1a2bb",
-      "also_placed_as": []
+      "text_sha256": "f2909cc700d68081d7a380ec0c329425bdcb700c972627de41f65510b8c3cee0",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer for Peace by Pope Pius XII",
+        "printed_sha256": "a4f945d6e0f6895c0dc5f2fc8fc5361c51d33cca46f2ccd966b8835701a1a2bb",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Psalm 40:2 and Isaiah 58:7, Douay-Rheims (Challoner), public domain; the closing petition is in the book’s own words",
+        "replaced": "Pope Pius XII, prayer for social justice and peace (© Libreria Editrice Vaticana; English translation source not recorded; found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0639",
-      "title": "Prayer to Our Lady Queen of Peace (Pope Francis, 2023)",
+      "title": "Prayer to Our Lady, Queen of Peace",
       "book_number": "3",
       "chapter": "SOCIETY AND THE WORLD PRAYERS",
       "section": "Prayer for Peace",
       "category": "Prayer for Peace",
-      "text": "Mary, look at us! We stand here before you. You are our\nMother… Queen of Peace, you suffer with us and for us…\nNow, Mother, once more take the initiative for us… Touch the hearts of those imprisoned by hatred; convert those who fuel and foment conflict. Dry the tears of children… protect those forced to leave their lands… console the crestfallen; awaken new hope… To you we consecrate our world, to you we consecrate especially those countries and regions at war… Dwelling-place of the Holy Spirit, inspire the leaders of nations to seek paths of peace.",
+      "text": "We fly to your protection, O holy Mother of God; despise not our petitions in our necessities, but deliver us always from all dangers, O glorious and blessed Virgin. Queen of Peace, pray for us.",
       "rubric": null,
-      "about": "Offered by Pope Francis during a prayer service for peace, this Marian intercession places the wounds of war under the mantle of the Queen of Peace and asks for conversion of hearts and guidance for world leaders.",
+      "about": "The Sub tuum praesidium is the oldest prayer to Our Lady that survives, found on an early Egyptian papyrus. Benedict XV added “Queen of Peace, pray for us” to the Litany of Loreto during the First World War. The book prints Pope Francis’ prayer of 2023 here; its English text is copyrighted by the Vatican publisher, so the app gives this ancient prayer in its own translation.",
       "pdf_page_start": 417,
       "pdf_page_end": 418,
       "printed_page_start": 407,
@@ -14999,9 +15015,17 @@
       "about_printed_page": 408,
       "content_language": "en",
       "content_language_label": "English",
-      "excerpt_in_book": true,
-      "text_sha256": "829b71c3e0caafcccfaf63472d52d8331c1a5ab3b2f91da90e7b9c6602487fcf",
-      "also_placed_as": []
+      "excerpt_in_book": false,
+      "text_sha256": "b00ec1399f3628bc97a5bd9c0994c41423d2c57c6c6507e22272e8b145fa1c5a",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer to Our Lady Queen of Peace (Pope Francis, 2023)",
+        "printed_sha256": "829b71c3e0caafcccfaf63472d52d8331c1a5ab3b2f91da90e7b9c6602487fcf",
+        "kind": "OURS",
+        "source": "Our translation from the Latin",
+        "basis": "“Sub tuum praesidium” (the oldest known prayer to Our Lady, 3rd–4th century), with the invocation “Regina pacis, ora pro nobis”, added to the Litany of Loreto by Pope Benedict XV in 1917",
+        "replaced": "Pope Francis, prayer to Mary, Queen of Peace (2023) (© Libreria Editrice Vaticana; found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0640",
@@ -15367,14 +15391,14 @@
     },
     {
       "id": "cpl-0655",
-      "title": "Prisons Week Prayer",
+      "title": "Prayer for Prisoners and Their Families",
       "book_number": "1",
       "chapter": "SOCIETY AND THE WORLD PRAYERS",
       "section": "Prayer for Prisoners",
       "category": "Prayer for Prisoners",
-      "text": "Lord, You offer freedom to all people. We pray for those in prison. Break the bonds of fear and isolation that exist. Support with Your love prisoners and their families and friends, prison staff and all who care. Heal those who have been wounded by the actions of others, especially the victims of crime. Help us to forgive one another, to act justly, love mercy and walk humbly together with Christ… Amen.",
+      "text": "Remember them that are in bands, as if you were bound with them. The Lord looseth them that are fettered. Lord, hear the groans of them that are in fetters; comfort prisoners and their families, heal the victims of crime, and teach us all to do judgment and to love mercy. Amen.",
       "rubric": null,
-      "about": "The official prayer of Prisons Week (Catholic Bishops’ Conference of England and Wales), this text intercedes for inmates, staff, families, and victims, asking for both liberation from interior bondage and the grace of mutual forgiveness.",
+      "about": "Scripture asks us to remember prisoners as if we were bound with them (Hebrews 13), and the Psalms praise the Lord who sets captives free. The book prints the Prisons Week prayer here; that charity’s wording is under copyright and no permission is recorded, so the app gives this Scripture prayer instead.",
       "pdf_page_start": 427,
       "pdf_page_end": 427,
       "printed_page_start": 417,
@@ -15383,9 +15407,17 @@
       "about_printed_page": 417,
       "content_language": "en",
       "content_language_label": "English",
-      "excerpt_in_book": true,
-      "text_sha256": "9f4efbe9ba3a963e85e60703ca5f8353c949ccbdec26f7eff8c505272c2ee4ca",
-      "also_placed_as": []
+      "excerpt_in_book": false,
+      "text_sha256": "dff9fa2e6753fd5e4c935b81806f1f247f81d570762809c1666f22cb3bf16340",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prisons Week Prayer",
+        "printed_sha256": "9f4efbe9ba3a963e85e60703ca5f8353c949ccbdec26f7eff8c505272c2ee4ca",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Hebrews 13:3, Psalm 145:7, Psalm 101:21 and Micah 6:8, Douay-Rheims (Challoner), public domain; the petition is in the book’s own words",
+        "replaced": "Prisons Week (UK) prayer (© Prisons Week; permission not recorded; found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0656",
@@ -15573,14 +15605,14 @@
     },
     {
       "id": "cpl-0664",
-      "title": "Prayer of St. John Paul II for Healthcare",
+      "title": "Prayer for Physicians (Sirach 38)",
       "book_number": "1",
       "chapter": "SOCIETY AND THE WORLD PRAYERS",
       "section": "Prayer for Doctors",
       "category": "Prayer for Doctors",
-      "text": "Professionals (adapted for physicians)\nLord Jesus, Divine Physician… make us ever ready to alleviate the trials of our brethren… Enlighten our minds, guide our hands, make our hearts diligent and compassionate. Ensure that in every patient we know how to discern the features of Your divine Face… You who are the Truth, provide us with the gift of wisdom and science… You who are the Life, provide us with the gift of preaching and bearing witness to the ‘Gospel of life’… Bless our studies and our profession… Amen.",
+      "text": "Honour the physician for the need thou hast of him: for the most High hath created him. The most High hath created medicines out of the earth, and a wise man will not abhor them. Lord, bless all who care for the sick: hear them when they beseech You to prosper what they give for ease and remedy, and give them wisdom, skill and compassion. Amen.",
       "rubric": null,
-      "about": "Although previously used in a broader healthcare context, this text of St. John Paul II is especially apt for physicians, asking that medical science remain at the service of the whole person and the defense of life.",
+      "about": "Sirach 38 is Scripture’s great passage on doctors and medicine: God created the physician and the remedies of the earth, and doctors too pray that their care may bring healing. The book prints a prayer of St John Paul II here; its English text is copyrighted by the Vatican publisher, so the app gives this Scripture prayer instead.",
       "pdf_page_start": 431,
       "pdf_page_end": 432,
       "printed_page_start": 421,
@@ -15589,9 +15621,17 @@
       "about_printed_page": 422,
       "content_language": "en",
       "content_language_label": "English",
-      "excerpt_in_book": true,
-      "text_sha256": "9a64e4a0541c05c681ad45997b7301578a01444315e92c6b6eef3de0ef38627d",
-      "also_placed_as": []
+      "excerpt_in_book": false,
+      "text_sha256": "b23a31d2eb8ddae367b46717c0b9fda1cc50010b5cba9119d72b662f1889dc4c",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer of St. John Paul II for Healthcare",
+        "printed_sha256": "9a64e4a0541c05c681ad45997b7301578a01444315e92c6b6eef3de0ef38627d",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Sirach 38:1, 4 and 14, Douay-Rheims (Challoner), public domain; the petition is in the book’s own words",
+        "replaced": "St John Paul II, prayer for healthcare professionals (© Libreria Editrice Vaticana); the text also began with a stray heading line (found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0665",
@@ -15661,14 +15701,14 @@
     },
     {
       "id": "cpl-0668",
-      "title": "Prayer of St. John Paul II for Healthcare Professionals",
+      "title": "Prayer to St Luke, Patron of Physicians (Roman Missal)",
       "book_number": "2",
       "chapter": "SOCIETY AND THE WORLD PRAYERS",
       "section": "Prayer for Nurses",
       "category": "Prayer for Nurses",
-      "text": "Lord Jesus, Divine Physician, who in your earthly life showed special concern for those who suffer and entrusted to your disciples the ministry of healing, make us ever ready to alleviate the trials of our brethren. Make each one of us, aware of the great mission that is entrusted to him, strive always to be, in the performance of daily service, an instrument of your merciful love. Enlighten our minds, guide our hands, make our hearts diligent and compassionate. Ensure that in every patient we know how to discern the features of your divine Face. You who are the Way, provide us with the gift of knowing how to imitate you every day as medical doctors not only of the body but of the whole person… You who are the Life, provide us with the gift of preaching and bearing witness to the ‘Gospel of life’ in our profession… Bless our studies and our profession… Amen.",
+      "text": "May Your holy Evangelist Luke intercede for us, we beseech You, O Lord, who for the honour of Your name continually bore in his body the mortification of the Cross. Through Christ our Lord. Amen.",
       "rubric": null,
-      "about": "Composed by St. John Paul II, this prayer places the work of nurses and all healthcare professionals under the patronage of Christ the Divine Physician. It emphasizes the sacramental dimension of care—seeing the Face of Christ in every patient—and the defense of the dignity of life from conception to natural death.",
+      "about": "St Luke, “the most dear physician” (Colossians 4:14), is the patron of doctors and all who care for the sick. This is the traditional Collect of his feast. The book prints a prayer of St John Paul II here; its English text is copyrighted by the Vatican publisher, so the app gives this collect in its own translation from the Latin.",
       "pdf_page_start": 436,
       "pdf_page_end": 436,
       "printed_page_start": 426,
@@ -15677,9 +15717,17 @@
       "about_printed_page": 426,
       "content_language": "en",
       "content_language_label": "English",
-      "excerpt_in_book": true,
-      "text_sha256": "502ee1aab0543314781d930c6bec69ab0bce1a617a856e2647fe2a282aec48b2",
-      "also_placed_as": []
+      "excerpt_in_book": false,
+      "text_sha256": "39fb56bc5423b4f60a1ac51369cde4579637306d0d95a05757f063b74500f461",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer of St. John Paul II for Healthcare Professionals",
+        "printed_sha256": "502ee1aab0543314781d930c6bec69ab0bce1a617a856e2647fe2a282aec48b2",
+        "kind": "OURS",
+        "source": "Our translation from the Latin (Roman Missal)",
+        "basis": "Roman Missal (1962), St Luke, 18 October, collect “Interveniat pro nobis, quaesumus, Domine, sanctus tuus Lucas Evangelista”",
+        "replaced": "St John Paul II, prayer for healthcare professionals (© Libreria Editrice Vaticana; found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0669",
@@ -15727,14 +15775,14 @@
     },
     {
       "id": "cpl-0671",
-      "title": "Prayer of St. John Paul II at the Tomb of St. Albert the Great",
+      "title": "Prayer for Scientists and Scholars",
       "book_number": "2",
       "chapter": "SOCIETY AND THE WORLD PRAYERS",
       "section": "Prayer for Scientists",
       "category": "Prayer for Scientists",
-      "text": "O God, You are wonderful in Your saints! … Accompany and enlighten the service of researchers and scholars with Your Holy Spirit and preserve them from pride and self-sufficiency, and grant to scientists the ability to treat with respect and responsibility the resources of nature… God, our refuge and our strength, You gave to the holy bishop and doctor of the Church Albert the strength to orient human knowledge toward eternal wisdom. Strengthen and protect through his intercession our faith in the spiritual confusion of our days. Grant us the breadth of his mind, so that the progress of the sciences may also help us to know You more deeply and to draw nearer to You.",
+      "text": "How great are thy works, O Lord? thou hast made all things in wisdom: the earth is filled with thy riches. For by the greatness of the beauty, and of the creature, the creator of them may be seen, so as to be known thereby. Lord, through the intercession of St Albert the Great, let all who study Your creation be led by it to know and love You, the Creator of all. Amen.",
       "rubric": null,
-      "about": "Spoken by St. John Paul II in 1980 at the tomb of St.\nAlbert, this prayer places scientific research under the light of the Holy Spirit and asks that discovery lead to greater reverence for the Author of creation.",
+      "about": "St Albert the Great, patron of scientists, taught that the study of nature leads to God. The Psalms and the Book of Wisdom say the same: the beauty of creation shows its Creator. The book prints a prayer of St John Paul II here; its English text is copyrighted by the Vatican publisher, so the app gives this Scripture prayer instead.",
       "pdf_page_start": 438,
       "pdf_page_end": 438,
       "printed_page_start": 428,
@@ -15743,9 +15791,17 @@
       "about_printed_page": 428,
       "content_language": "en",
       "content_language_label": "English",
-      "excerpt_in_book": true,
-      "text_sha256": "2cbbc78c5e7c38520aeffde41e64a222a180cebda5534fde9b8d55e7243de103",
-      "also_placed_as": []
+      "excerpt_in_book": false,
+      "text_sha256": "be7099e1f5980c72f9006f0aee63bd8d76f883215c60fb22ace601a38c129120",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer of St. John Paul II at the Tomb of St. Albert the Great",
+        "printed_sha256": "2cbbc78c5e7c38520aeffde41e64a222a180cebda5534fde9b8d55e7243de103",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain) and the book’s own words",
+        "basis": "Psalm 103:24 and Wisdom 13:5, Douay-Rheims (Challoner), public domain; the petition is in the book’s own words",
+        "replaced": "St John Paul II, prayer at the tomb of St Albert the Great (© Libreria Editrice Vaticana; found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0672",
@@ -15927,14 +15983,14 @@
     },
     {
       "id": "cpl-0679",
-      "title": "Prayer for Peace (Pope Pius XII)",
+      "title": "Prayer for Peace (Roman Missal)",
       "book_number": "1",
       "chapter": "SOCIETY AND THE WORLD PRAYERS",
       "section": "Prayer During War",
       "category": "Prayer During War",
-      "text": "O Immaculate Virgin, Mother of God and Mother of\nHumanity… We are inspired by the certainty that your eyes, which wept over the earth crimsoned by the blood of Jesus, are yet turned toward this world racked by wars and persecutions, the oppression of the just and the weak. From the shadows of this vale of tears, we seek in your heavenly assistance, tender mercy, comfort for our aching hearts, and help in the trials of Church and country… Obtain for us peace—peace in truth, justice, and charity—peace that will last.",
+      "text": "O God, from whom are holy desires, right counsels and just works: give to Your servants that peace which the world cannot give; that our hearts may be set on keeping Your commandments, and that, the fear of enemies being taken away, our times may by Your protection be peaceful. Through Christ our Lord. Amen.",
       "rubric": null,
-      "about": "Composed by Pope Pius XII in 1950 in the aftermath of two world wars, this prayer to Our Lady of the Assumption begs the Queen of Peace for an end to violence and for lasting reconciliation among nations.",
+      "about": "The Church’s ancient Collect for Peace, prayed at the Votive Mass for Peace and at Vespers: it asks for the peace that the world cannot give. The book prints a prayer of Pope Pius XII here; its English text is not cleared for use, so the app gives this collect in its own translation from the Latin.",
       "pdf_page_start": 443,
       "pdf_page_end": 444,
       "printed_page_start": 433,
@@ -15943,9 +15999,17 @@
       "about_printed_page": 433,
       "content_language": "en",
       "content_language_label": "English",
-      "excerpt_in_book": true,
-      "text_sha256": "9120b27e0aa166c7dfae19e3c53dbf8ceb6443835d3cb67f48958c53c11a5f10",
-      "also_placed_as": []
+      "excerpt_in_book": false,
+      "text_sha256": "ade1621131865b7eba02180d857425fcafde597885877118f268aec702348167",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer for Peace (Pope Pius XII)",
+        "printed_sha256": "9120b27e0aa166c7dfae19e3c53dbf8ceb6443835d3cb67f48958c53c11a5f10",
+        "kind": "OURS",
+        "source": "Our translation from the Latin (Roman Missal)",
+        "basis": "Roman Missal (1962), Votive Mass for Peace, collect “Deus, a quo sancta desideria, recta consilia et iusta sunt opera”",
+        "replaced": "Pope Pius XII, prayer to the Immaculate Virgin for peace (© Libreria Editrice Vaticana; English translation source not recorded; found while translating the remaining chapters)"
+      }
     },
     {
       "id": "cpl-0680",

@@ -501,7 +501,7 @@ Graciously hear our prayers, O Lord, we beseech You, that as our faith in Your S
 ```
 
 
-## Other publishers (Marian Fathers, ICS, Vatican/LEV, Catholic Charities USA, bishops’ conference, Thomas Merton) (12)
+## Other publishers (Marian Fathers, ICS, Vatican/LEV, Catholic Charities USA, bishops’ conference, Thomas Merton, Prisons Week) (20)
 
 ### cpl-0191 · printed p. 169 (PDF p. 179) · GUIDANCE AND WISDOM PRAYERS › Prayer for Discernment
 
@@ -598,6 +598,48 @@ Praised be You, my Lord, with all Your creatures. Praised be You, my Lord, for o
 Live in faith and hope, even though it be in darkness, for in that darkness God shelters the soul. Cast your care upon God, for He holds you and will not forget you. Do not think that He is leaving you alone, for that would be to wrong Him.
 ```
 
+### cpl-0637 · printed p. 406 (PDF p. 416) · SOCIETY AND THE WORLD PRAYERS › Prayer for Peace
+
+- **Printed title:** Pope Francis’ Prayer for Peace
+- **New title:** Ancient Prayer for Peace
+- **Printed text was:** Pope Francis, Invocation for Peace, Vatican Gardens, 8 June 2014 (© Libreria Editrice Vaticana; found while translating the remaining chapters)
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Gregorian Sacramentary, prayer for peace “Deus, auctor pacis et amator, quem nosse vivere, cui servire regnare est” (the source of the Collect for Peace in the Book of Common Prayer).
+- **Credit line in the app:** Our translation from the Latin
+
+```text
+O God, author and lover of peace, whom to know is to live, whom to serve is to reign: protect Your suppliants from every assault, that we who trust in Your defence may fear the arms of no enemy. Through Christ our Lord. Amen.
+```
+
+**New note (“About this prayer”):** One of the oldest prayers for peace in the Roman tradition, from the Gregorian Sacramentary: to know God is to live, and to serve Him is to reign. The book prints Pope Francis’ Invocation for Peace of 2014 here; its English text is copyrighted by the Vatican publisher, so the app gives this ancient prayer in its own translation from the Latin.
+
+### cpl-0638 · printed p. 407 (PDF p. 417) · SOCIETY AND THE WORLD PRAYERS › Prayer for Peace
+
+- **Printed title:** Prayer for Peace by Pope Pius XII
+- **New title:** Prayer for the Poor and for Peace
+- **Printed text was:** Pope Pius XII, prayer for social justice and peace (© Libreria Editrice Vaticana; English translation source not recorded; found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Psalm 40:2 and Isaiah 58:7, Douay-Rheims (Challoner), public domain; the closing petition is in the book’s own words.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Blessed is he that understandeth concerning the needy and the poor: the Lord will deliver him in the evil day. Deal thy bread to the hungry, and bring the needy and the harbourless into thy house: when thou shalt see one naked, cover him, and despise not thy own flesh. Lord, give us a hunger and thirst for justice and charity, and grant peace in our days, to our families, our country and all nations. Amen.
+```
+
+**New note (“About this prayer”):** Words of Scripture on care for the poor: the blessing on those who understand the needy (Psalm 40) and the true fast of sharing bread with the hungry and shelter with the homeless (Isaiah 58), followed by a short prayer for justice, charity and peace. The book prints a prayer of Pope Pius XII here; its English text is not cleared for use, so the app gives this Scripture prayer instead.
+
+### cpl-0639 · printed p. 407 (PDF p. 417) · SOCIETY AND THE WORLD PRAYERS › Prayer for Peace
+
+- **Printed title:** Prayer to Our Lady Queen of Peace (Pope Francis, 2023)
+- **New title:** Prayer to Our Lady, Queen of Peace
+- **Printed text was:** Pope Francis, prayer to Mary, Queen of Peace (2023) (© Libreria Editrice Vaticana; found while translating the remaining chapters)
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). “Sub tuum praesidium” (the oldest known prayer to Our Lady, 3rd–4th century), with the invocation “Regina pacis, ora pro nobis”, added to the Litany of Loreto by Pope Benedict XV in 1917.
+- **Credit line in the app:** Our translation from the Latin
+
+```text
+We fly to your protection, O holy Mother of God; despise not our petitions in our necessities, but deliver us always from all dangers, O glorious and blessed Virgin. Queen of Peace, pray for us.
+```
+
+**New note (“About this prayer”):** The Sub tuum praesidium is the oldest prayer to Our Lady that survives, found on an early Egyptian papyrus. Benedict XV added “Queen of Peace, pray for us” to the Litany of Loreto during the First World War. The book prints Pope Francis’ prayer of 2023 here; its English text is copyrighted by the Vatican publisher, so the app gives this ancient prayer in its own translation.
+
 ### cpl-0646 · printed p. 412 (PDF p. 422) · SOCIETY AND THE WORLD PRAYERS › Prayer for Refugees
 
 - **Printed title:** Prayer to Saint Joseph for Migrants and Refugees
@@ -611,6 +653,62 @@ Remember, O most pure spouse of Mary, and my dearly beloved guardian, Saint Jose
 ```
 
 **New note (“About this prayer”):** St Joseph led the Holy Family into exile in Egypt to save the Child from Herod (Matthew 2:13–15), so the Church entrusts migrants and refugees to his care. This traditional Memorare to St Joseph can be prayed for all who are forced to leave their homes. The book prints a prayer by Pope Francis here; its text belongs to the Vatican publisher, so the app gives this public-domain prayer instead.
+
+### cpl-0655 · printed p. 417 (PDF p. 427) · SOCIETY AND THE WORLD PRAYERS › Prayer for Prisoners
+
+- **Printed title:** Prisons Week Prayer
+- **New title:** Prayer for Prisoners and Their Families
+- **Printed text was:** Prisons Week (UK) prayer (© Prisons Week; permission not recorded; found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Hebrews 13:3, Psalm 145:7, Psalm 101:21 and Micah 6:8, Douay-Rheims (Challoner), public domain; the petition is in the book’s own words.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Remember them that are in bands, as if you were bound with them. The Lord looseth them that are fettered. Lord, hear the groans of them that are in fetters; comfort prisoners and their families, heal the victims of crime, and teach us all to do judgment and to love mercy. Amen.
+```
+
+**New note (“About this prayer”):** Scripture asks us to remember prisoners as if we were bound with them (Hebrews 13), and the Psalms praise the Lord who sets captives free. The book prints the Prisons Week prayer here; that charity’s wording is under copyright and no permission is recorded, so the app gives this Scripture prayer instead.
+
+### cpl-0664 · printed p. 421 (PDF p. 431) · SOCIETY AND THE WORLD PRAYERS › Prayer for Doctors
+
+- **Printed title:** Prayer of St. John Paul II for Healthcare
+- **New title:** Prayer for Physicians (Sirach 38)
+- **Printed text was:** St John Paul II, prayer for healthcare professionals (© Libreria Editrice Vaticana); the text also began with a stray heading line (found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Sirach 38:1, 4 and 14, Douay-Rheims (Challoner), public domain; the petition is in the book’s own words.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+Honour the physician for the need thou hast of him: for the most High hath created him. The most High hath created medicines out of the earth, and a wise man will not abhor them. Lord, bless all who care for the sick: hear them when they beseech You to prosper what they give for ease and remedy, and give them wisdom, skill and compassion. Amen.
+```
+
+**New note (“About this prayer”):** Sirach 38 is Scripture’s great passage on doctors and medicine: God created the physician and the remedies of the earth, and doctors too pray that their care may bring healing. The book prints a prayer of St John Paul II here; its English text is copyrighted by the Vatican publisher, so the app gives this Scripture prayer instead.
+
+### cpl-0668 · printed p. 426 (PDF p. 436) · SOCIETY AND THE WORLD PRAYERS › Prayer for Nurses
+
+- **Printed title:** Prayer of St. John Paul II for Healthcare Professionals
+- **New title:** Prayer to St Luke, Patron of Physicians (Roman Missal)
+- **Printed text was:** St John Paul II, prayer for healthcare professionals (© Libreria Editrice Vaticana; found while translating the remaining chapters)
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Roman Missal (1962), St Luke, 18 October, collect “Interveniat pro nobis, quaesumus, Domine, sanctus tuus Lucas Evangelista”.
+- **Credit line in the app:** Our translation from the Latin (Roman Missal)
+
+```text
+May Your holy Evangelist Luke intercede for us, we beseech You, O Lord, who for the honour of Your name continually bore in his body the mortification of the Cross. Through Christ our Lord. Amen.
+```
+
+**New note (“About this prayer”):** St Luke, “the most dear physician” (Colossians 4:14), is the patron of doctors and all who care for the sick. This is the traditional Collect of his feast. The book prints a prayer of St John Paul II here; its English text is copyrighted by the Vatican publisher, so the app gives this collect in its own translation from the Latin.
+
+### cpl-0671 · printed p. 428 (PDF p. 438) · SOCIETY AND THE WORLD PRAYERS › Prayer for Scientists
+
+- **Printed title:** Prayer of St. John Paul II at the Tomb of St. Albert the Great
+- **New title:** Prayer for Scientists and Scholars
+- **Printed text was:** St John Paul II, prayer at the tomb of St Albert the Great (© Libreria Editrice Vaticana; found while translating the remaining chapters)
+- **Replacement:** Traditional public-domain wording. Psalm 103:24 and Wisdom 13:5, Douay-Rheims (Challoner), public domain; the petition is in the book’s own words.
+- **Credit line in the app:** Douay-Rheims Bible (public domain) and the book’s own words
+
+```text
+How great are thy works, O Lord? thou hast made all things in wisdom: the earth is filled with thy riches. For by the greatness of the beauty, and of the creature, the creator of them may be seen, so as to be known thereby. Lord, through the intercession of St Albert the Great, let all who study Your creation be led by it to know and love You, the Creator of all. Amen.
+```
+
+**New note (“About this prayer”):** St Albert the Great, patron of scientists, taught that the study of nature leads to God. The Psalms and the Book of Wisdom say the same: the beauty of creation shows its Creator. The book prints a prayer of St John Paul II here; its English text is copyrighted by the Vatican publisher, so the app gives this Scripture prayer instead.
 
 ### cpl-0676 · printed p. 431 (PDF p. 441) · SOCIETY AND THE WORLD PRAYERS › Prayer for the Environment
 
@@ -650,6 +748,20 @@ All ye works of the Lord, bless the Lord: praise and exalt him above all for eve
 ```
 
 **New note (“About this prayer”):** Verses from the Canticle of the Three Young Men (Daniel 3), which the Church prays at Morning Prayer on Sundays and feasts. Every creature is called to bless its Creator. The book prints a 2025 prayer of Pope Leo XIV here; its text belongs to the Vatican publisher, so the app gives these public-domain verses instead.
+
+### cpl-0679 · printed p. 433 (PDF p. 443) · SOCIETY AND THE WORLD PRAYERS › Prayer During War
+
+- **Printed title:** Prayer for Peace (Pope Pius XII)
+- **New title:** Prayer for Peace (Roman Missal)
+- **Printed text was:** Pope Pius XII, prayer to the Immaculate Virgin for peace (© Libreria Editrice Vaticana; English translation source not recorded; found while translating the remaining chapters)
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Roman Missal (1962), Votive Mass for Peace, collect “Deus, a quo sancta desideria, recta consilia et iusta sunt opera”.
+- **Credit line in the app:** Our translation from the Latin (Roman Missal)
+
+```text
+O God, from whom are holy desires, right counsels and just works: give to Your servants that peace which the world cannot give; that our hearts may be set on keeping Your commandments, and that, the fear of enemies being taken away, our times may by Your protection be peaceful. Through Christ our Lord. Amen.
+```
+
+**New note (“About this prayer”):** The Church’s ancient Collect for Peace, prayed at the Votive Mass for Peace and at Vespers: it asks for the peace that the world cannot give. The book prints a prayer of Pope Pius XII here; its English text is not cleared for use, so the app gives this collect in its own translation from the Latin.
 
 
 ## Modern copyrighted Bible translations (84)

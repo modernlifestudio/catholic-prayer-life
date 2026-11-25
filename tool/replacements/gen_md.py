@@ -7,7 +7,7 @@ R=ns['R']
 by={x['id']:x for x in json.load(open(os.path.join(root,'assets/data/book_prayers.json')))['prayers']}
 KIND={'OURS':'Fresh translation from the original (ours, may be used in the book)','PD':'Traditional public-domain wording','LABEL':'Extraction/label fix only (wording unchanged)'}
 groups=[('ICEL texts (Roman Missal, Liturgy of the Hours, Rite of Penance, Pastoral Care of the Sick, Order of Christian Funerals, Book of Blessings)',lambda r:'ICEL' in r['replaced'] or 'Book of Blessings' in r['replaced']),
- ('Other publishers (Marian Fathers, ICS, Vatican/LEV, Catholic Charities USA, bishops’ conference, Thomas Merton)',lambda r:any(k in r['replaced'] for k in ('Marians','ICS','Vatican','Libreria','Catholic Charities','bishops','Merton'))),
+ ('Other publishers (Marian Fathers, ICS, Vatican/LEV, Catholic Charities USA, bishops’ conference, Thomas Merton, Prisons Week)',lambda r:any(k in r['replaced'] for k in ('Marians','ICS','Vatican','Libreria','Catholic Charities','bishops','Merton','Prisons Week'))),
  ('Modern copyrighted Bible translations',lambda r:any(k in r['replaced'] for k in ('RSV','NRSV','ESV','NKJV','New American','Modern translation','NABRE','NAB','KJV','psalter'))),
  ('Extraction and label fixes (no copyright issue)',lambda r:r['kind']=='LABEL')]
 seen=set(); out=[]
