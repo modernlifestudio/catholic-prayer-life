@@ -4938,5 +4938,1089 @@
 "problems": [],
 "title": "Ringraziamento tradizionale per le grazie ricevute",
 "back": "We give you thanks, O God, for all your benefits. May your holy name be praised now and always. Amen."
+},
+{
+"id": "cpl-0376",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 3≠0",
+"back-translation recall 0.00",
+"excluded (copyright/Creed/Act of Contrition)",
+"meaning: copyright: English of St John of the Cross, Letter 19, follows the ICS Publications translation (Kavanaugh/Rodriguez, ©); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0376",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 3≠0",
+"back-translation recall 0.00",
+"excluded (copyright/Creed/Act of Contrition)",
+"meaning: copyright: English of St John of the Cross, Letter 19, follows the ICS Publications translation (Kavanaugh/Rodriguez, ©); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0376",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 3≠0",
+"back-translation recall 0.00",
+"excluded (copyright/Creed/Act of Contrition)",
+"meaning: copyright: English of St John of the Cross, Letter 19, follows the ICS Publications translation (Kavanaugh/Rodriguez, ©); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0376",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 3≠0",
+"back-translation recall 0.00",
+"excluded (copyright/Creed/Act of Contrition)",
+"meaning: copyright: English of St John of the Cross, Letter 19, follows the ICS Publications translation (Kavanaugh/Rodriguez, ©); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0393",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 1≠0",
+"back-translation recall 0.00",
+"excluded (copyright/Creed/Act of Contrition)",
+"meaning: uncertain source: quotation attributed to St Thérèse of Lisieux whose English follows a modern copyrighted translation and whose original could not be confirmed; kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0393",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 1≠0",
+"back-translation recall 0.00",
+"excluded (copyright/Creed/Act of Contrition)",
+"meaning: uncertain source: quotation attributed to St Thérèse of Lisieux whose English follows a modern copyrighted translation and whose original could not be confirmed; kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0393",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 1≠0",
+"back-translation recall 0.00",
+"excluded (copyright/Creed/Act of Contrition)",
+"meaning: uncertain source: quotation attributed to St Thérèse of Lisieux whose English follows a modern copyrighted translation and whose original could not be confirmed; kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0393",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 1≠0",
+"back-translation recall 0.00",
+"excluded (copyright/Creed/Act of Contrition)",
+"meaning: uncertain source: quotation attributed to St Thérèse of Lisieux whose English follows a modern copyrighted translation and whose original could not be confirmed; kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0370",
+"lang": "es",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Oración de san Pío de Pietrelcina: reza, espera y no te preocupes",
+"back": "Pray, hope and do not worry. Worry is useless. God is merciful and will hear your prayer."
+},
+{
+"id": "cpl-0370",
+"lang": "fr",
+"ok": true,
+"recall": 0.8,
+"problems": [],
+"title": "Prière de saint Padre Pio : prie, espère et ne t’inquiète pas",
+"back": "Pray, hope and do not worry. Worry serves no purpose. God is merciful and he will hear your prayer."
+},
+{
+"id": "cpl-0370",
+"lang": "pt",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Oração de São Padre Pio: reza, espera e não te preocupes",
+"back": "Pray, hope and do not worry. Worry is useless. God is merciful and will hear your prayer."
+},
+{
+"id": "cpl-0370",
+"lang": "it",
+"ok": true,
+"recall": 0.7,
+"problems": [],
+"title": "Preghiera di san Pio da Pietrelcina: prega, spera e non agitarti",
+"back": "Pray, hope and do not be anxious. Anxiety is of no use. God is merciful and will hear your prayer."
+},
+{
+"id": "cpl-0371",
+"lang": "es",
+"ok": true,
+"recall": 0.77,
+"problems": [],
+"title": "Oración basada en Isaías 40:31",
+"back": "Those who wait for the Lord will renew their strength; they will rise up in flight like eagles; they will run and not grow weary; they will walk and not grow faint."
+},
+{
+"id": "cpl-0371",
+"lang": "fr",
+"ok": true,
+"recall": 0.77,
+"problems": [],
+"title": "Prière inspirée d’Isaïe 40, 31",
+"back": "Those who hope in the Lord renew their strength; they spread their wings like eagles; they run without growing weary; they walk without fainting."
+},
+{
+"id": "cpl-0371",
+"lang": "pt",
+"ok": true,
+"recall": 0.77,
+"problems": [],
+"title": "Oração baseada em Isaías 40,31",
+"back": "Those who wait for the Lord renew their strength; they rise up like eagles; they run and do not grow weary; they walk and do not faint."
+},
+{
+"id": "cpl-0371",
+"lang": "it",
+"ok": true,
+"recall": 0.62,
+"problems": [],
+"title": "Preghiera da Isaia 40,31",
+"back": "Those who hope in the Lord regain strength; they put on wings like eagles; they run without growing weary; they walk without tiring."
+},
+{
+"id": "cpl-0372",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve acto de esperanza de la tradición",
+"back": "My God, I hope in you for grace and glory, because of your mercy, your promises and your power. Amen."
+},
+{
+"id": "cpl-0372",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Bref acte d’espérance de la tradition",
+"back": "My God, I hope in you, for grace and for glory, because of your mercy, your promises and your power. Amen."
+},
+{
+"id": "cpl-0372",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve ato de esperança da tradição",
+"back": "My God, I hope in you for grace and glory, because of your mercy, your promises and your power. Amen."
+},
+{
+"id": "cpl-0372",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve atto di speranza della tradizione",
+"back": "My God, I hope in you for grace and glory, because of your mercy, your promises and your power. Amen."
+},
+{
+"id": "cpl-0373",
+"lang": "es",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oración de san Francisco de Asís por la alegría",
+"back": "Lord, make me an instrument of your peace. Where there is hatred, let me sow love; where there is offence, pardon; where there is doubt, faith; where there is despair, hope; where there is darkness, light; and where there is sadness, joy. Amen."
+},
+{
+"id": "cpl-0373",
+"lang": "fr",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Prière de saint François d’Assise pour la joie",
+"back": "Lord, make me an instrument of your peace. Where there is hatred, let me put love; where there is offence, pardon; where there is doubt, faith; where there is despair, hope; where there is darkness, light; and where there is sadness, joy. Amen."
+},
+{
+"id": "cpl-0373",
+"lang": "pt",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oração de São Francisco de Assis pela alegria",
+"back": "Lord, make me an instrument of your peace. Where there is hatred, let me sow love; where there is offence, pardon; where there is doubt, faith; where there is despair, hope; where there is darkness, light; and where there is sadness, joy. Amen."
+},
+{
+"id": "cpl-0373",
+"lang": "it",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Preghiera di san Francesco d’Assisi per la gioia",
+"back": "Lord, make me an instrument of your peace. Where there is hatred, let me bring love; where there is offence, pardon; where there is doubt, faith; where there is despair, hope; where there is darkness, light; and where there is sadness, joy. Amen."
+},
+{
+"id": "cpl-0374",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por la alegría del Espíritu Santo (inspirada en san Pablo y los santos)",
+"back": "Come, Holy Spirit, fill the hearts of your faithful and kindle in them the fire of your love. Grant us the joy that is your fruit, a joy that the world cannot give or take away, so that even in trials we may rejoice in your presence. Amen."
+},
+{
+"id": "cpl-0374",
+"lang": "fr",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Prière pour la joie de l’Esprit Saint (inspirée de saint Paul et des saints)",
+"back": "Come, Holy Spirit, fill the heart of your faithful and light in them the fire of your love. Grant us the joy that is your fruit, a joy that the world can neither give nor take away, so that even in trials we may rejoice in your presence. Amen."
+},
+{
+"id": "cpl-0374",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pela alegria do Espírito Santo (inspirada em São Paulo e nos santos)",
+"back": "Come, Holy Spirit, fill the hearts of your faithful and kindle in them the fire of your love. Grant us the joy that is your fruit, a joy that the world cannot give nor take away, so that even in trials we may rejoice in your presence. Amen."
+},
+{
+"id": "cpl-0374",
+"lang": "it",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Preghiera per la gioia dello Spirito Santo (ispirata a san Paolo e ai santi)",
+"back": "Come, Holy Spirit, fill the hearts of your faithful and kindle in them the fire of your love. Give us the joy that is your fruit, a joy that the world cannot give or take away, so that even in trials we may rejoice in your presence. Amen."
+},
+{
+"id": "cpl-0375",
+"lang": "es",
+"ok": true,
+"recall": 0.75,
+"problems": [],
+"title": "Breve aspiración para pedir alegría",
+"back": "Give me back the joy of your salvation, Lord. Amen."
+},
+{
+"id": "cpl-0375",
+"lang": "fr",
+"ok": true,
+"recall": 0.75,
+"problems": [],
+"title": "Brève invocation pour la joie",
+"back": "Give me back the joy of your salvation, Lord. Amen."
+},
+{
+"id": "cpl-0375",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve jaculatória pela alegria",
+"back": "Restore to me the joy of your salvation, Lord. Amen."
+},
+{
+"id": "cpl-0375",
+"lang": "it",
+"ok": true,
+"recall": 0.75,
+"problems": [],
+"title": "Breve giaculatoria per la gioia",
+"back": "Give me back the joy of your salvation, Lord. Amen."
+},
+{
+"id": "cpl-0377",
+"lang": "es",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Oración de santa Isabel de la Trinidad en la oscuridad",
+"back": "O my God, Trinity whom I adore, help me to forget myself entirely to establish myself in you, motionless and at peace as if my soul were already in eternity. May nothing be able to trouble my peace or make me leave you, O my unchanging One, but may each minute carry me further into the depth of your mystery."
+},
+{
+"id": "cpl-0377",
+"lang": "fr",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Prière de sainte Élisabeth de la Trinité dans l’obscurité",
+"back": "O my God, Trinity whom I adore, help me to forget myself entirely to establish myself in you, motionless and peaceful as if my soul were already in eternity. May nothing be able to trouble my peace, nor make me leave you, O my unchanging One, but may each minute carry me further into the depth of your Mystery."
+},
+{
+"id": "cpl-0377",
+"lang": "pt",
+"ok": true,
+"recall": 0.85,
+"problems": [],
+"title": "Oração de Santa Isabel da Trindade na escuridão",
+"back": "O my God, Trinity whom I adore, help me to forget myself entirely to establish myself in you, motionless and peaceful as if my soul were already in eternity. May nothing be able to disturb my peace nor make me leave you, O my unchanging One, but may each minute carry me further into the depth of your mystery."
+},
+{
+"id": "cpl-0377",
+"lang": "it",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Preghiera di santa Elisabetta della Trinità nell’oscurità",
+"back": "O my God, Trinity whom I adore, help me to forget myself entirely to establish myself in you, motionless and quiet as if my soul were already in eternity. May nothing be able to trouble my peace or make me leave you, O my unchanging One, but may each minute carry me further into the depth of your mystery."
+},
+{
+"id": "cpl-0378",
+"lang": "es",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Oración tradicional en la oscuridad",
+"back": "The Lord is my light and my salvation; whom shall I fear? The Lord is the protector of my life; who will make me tremble? (Psalm 27:1) Amen."
+},
+{
+"id": "cpl-0378",
+"lang": "fr",
+"ok": true,
+"recall": 0.78,
+"problems": [],
+"title": "Prière traditionnelle dans l’obscurité",
+"back": "The Lord is my light and my salvation; of whom should I be afraid? The Lord is the protector of my life; before whom should I tremble? (Psalm 27:1) Amen."
+},
+{
+"id": "cpl-0378",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração tradicional na escuridão",
+"back": "The Lord is my light and my salvation; whom shall I fear? The Lord is the protector of my life; of whom shall I be afraid? (Psalm 27:1) Amen."
+},
+{
+"id": "cpl-0378",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera tradizionale nell’oscurità",
+"back": "The Lord is my light and my salvation; of whom shall I have fear? The Lord is the protector of my life; of whom shall I be afraid? (Psalm 27:1) Amen."
+},
+{
+"id": "cpl-0379",
+"lang": "es",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Oración de san Agustín para un nuevo comienzo",
+"back": "Late I loved you, Beauty so ancient and so new. You were within me, but I was outside, and there I searched for you. You called, you shouted and you broke my deafness. Begin now in me what you have long desired. Amen."
+},
+{
+"id": "cpl-0379",
+"lang": "fr",
+"ok": true,
+"recall": 0.85,
+"problems": [],
+"title": "Prière de saint Augustin pour un nouveau départ",
+"back": "I loved you very late, Beauty so ancient and so new. You were within me, and I was outside, and it is there that I searched for you. You called, you cried out, and you broke my deafness. Begin now in me what you have desired for a long time. Amen."
+},
+{
+"id": "cpl-0379",
+"lang": "pt",
+"ok": true,
+"recall": 0.75,
+"problems": [],
+"title": "Oração de Santo Agostinho para um novo começo",
+"back": "Late I loved you, Beauty so ancient and so new. You were inside me, but I was outside, and it was there that I looked for you. You called, you cried out and you broke my deafness. Begin now in me what you have long desired. Amen."
+},
+{
+"id": "cpl-0379",
+"lang": "it",
+"ok": true,
+"recall": 0.8,
+"problems": [],
+"title": "Preghiera di sant’Agostino per un nuovo inizio",
+"back": "Late I have loved you, Beauty so ancient and so new. You were within me and I was outside, and it is there that I looked for you. You called, you shouted and you tore open my deafness. Begin now in me what you have long desired. Amen."
+},
+{
+"id": "cpl-0380",
+"lang": "es",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oración para pedir gracia en un nuevo comienzo",
+"back": "Lord, you make all things new. As I begin again, give me the courage to leave behind what I must leave, the wisdom to embrace what you offer me and the fidelity to persevere on the path you open before me. Amen."
+},
+{
+"id": "cpl-0380",
+"lang": "fr",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Prière pour la grâce d’un nouveau commencement",
+"back": "Lord, you make all things new. At the moment I begin again, give me the courage to leave behind me what must be left, the wisdom to welcome what you offer me and the fidelity to persevere on the path you open before me. Amen."
+},
+{
+"id": "cpl-0380",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pela graça num novo começo",
+"back": "Lord, you make all things new. As I begin again, give me the courage to leave behind what must be left, the wisdom to embrace what you offer me and the fidelity to persevere on the path you open before me. Amen."
+},
+{
+"id": "cpl-0380",
+"lang": "it",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Preghiera per la grazia di un nuovo inizio",
+"back": "Lord, you make all things new. While I begin again, give me the courage to leave what must be left, the wisdom to welcome what you offer me and the fidelity to persevere on the path you open before me. Amen."
+},
+{
+"id": "cpl-0381",
+"lang": "es",
+"ok": true,
+"recall": 0.78,
+"problems": [],
+"title": "Oración tradicional para los nuevos comienzos",
+"back": "Create in me, O God, a pure heart, and renew within me a firm spirit. (Psalm 51:10) Amen."
+},
+{
+"id": "cpl-0381",
+"lang": "fr",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Prière traditionnelle pour les nouveaux commencements",
+"back": "Create in me a pure heart, O God, and renew deep within me a right spirit. (Psalm 51:10) Amen."
+},
+{
+"id": "cpl-0381",
+"lang": "pt",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Oração tradicional para os novos começos",
+"back": "Create in me, O God, a pure heart, and renew within me a right spirit. (Psalm 51:10) Amen."
+},
+{
+"id": "cpl-0381",
+"lang": "it",
+"ok": true,
+"recall": 0.67,
+"problems": [],
+"title": "Preghiera tradizionale per i nuovi inizi",
+"back": "Create in me, O God, a pure heart, renew in me a firm spirit. (Psalm 51:10) Amen."
+},
+{
+"id": "cpl-0382",
+"lang": "es",
+"ok": true,
+"recall": 0.83,
+"problems": [],
+"title": "Oración de san Agustín sobre la espera",
+"back": "You made us, Lord, for yourself, and our heart is restless until it rests in you. Teach me to wait for you with patience, knowing that you never arrive late and that my very waiting is a way of loving you. Amen."
+},
+{
+"id": "cpl-0382",
+"lang": "fr",
+"ok": true,
+"recall": 0.78,
+"problems": [],
+"title": "Prière de saint Augustin sur l’attente",
+"back": "You have made us for yourself, Lord, and our heart is without rest as long as it does not rest in you. Teach me to wait for you with patience, knowing that you are never late and that my waiting itself is a way of loving you. Amen."
+},
+{
+"id": "cpl-0382",
+"lang": "pt",
+"ok": true,
+"recall": 0.89,
+"problems": [],
+"title": "Oração de Santo Agostinho sobre a espera",
+"back": "You made us for yourself, Lord, and our heart is restless until it rests in you. Teach me to wait for you with patience, knowing that you never arrive late and that my waiting itself is a way of loving you. Amen."
+},
+{
+"id": "cpl-0382",
+"lang": "it",
+"ok": true,
+"recall": 0.83,
+"problems": [],
+"title": "Preghiera di sant’Agostino sull’attesa",
+"back": "You made us for yourself, Lord, and our heart is restless until it rests in you. Teach me to wait for you with patience, knowing that you never arrive late and that my very waiting is a way of loving you. Amen."
+},
+{
+"id": "cpl-0383",
+"lang": "es",
+"ok": true,
+"recall": 0.74,
+"problems": [],
+"title": "Oración mientras espero los tiempos de Dios",
+"back": "Lord, my times are in your hands. While I wait, purify my desires, strengthen my faith and prepare me for all that you want to give me or deny me. Help me to make good use of this time of waiting. Amen."
+},
+{
+"id": "cpl-0383",
+"lang": "fr",
+"ok": true,
+"recall": 0.84,
+"problems": [],
+"title": "Prière en attendant l’heure de Dieu",
+"back": "Lord, my times are in your hand. While I wait, purify my desires, strengthen my faith and prepare me for all that you will want to give or refuse. Help me to live this time of waiting well. Amen."
+},
+{
+"id": "cpl-0383",
+"lang": "pt",
+"ok": true,
+"recall": 0.68,
+"problems": [],
+"title": "Oração enquanto espero o tempo de Deus",
+"back": "Lord, my days are in your hands. While I wait, purify my desires, strengthen my faith and prepare me for all that you want to give or deny. Help me to make good use of this time of waiting. Amen."
+},
+{
+"id": "cpl-0383",
+"lang": "it",
+"ok": true,
+"recall": 0.74,
+"problems": [],
+"title": "Preghiera nell’attesa dei tempi di Dio",
+"back": "Lord, my days are in your hands. While I wait, purify my desires, strengthen my faith and prepare me for all that you will want to give me or deny me. Help me to live this time of waiting well. Amen."
+},
+{
+"id": "cpl-0384",
+"lang": "es",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Oración tradicional de espera paciente",
+"back": "My soul waits for the Lord more than the watchmen for the dawn. (Psalm 130:6) Jesus, I trust in you. Amen."
+},
+{
+"id": "cpl-0384",
+"lang": "fr",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Prière traditionnelle d’attente patiente",
+"back": "My soul waits for the Lord more than the watchmen wait for the dawn. (Psalm 130:6) Jesus, I trust in you. Amen."
+},
+{
+"id": "cpl-0384",
+"lang": "pt",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Oração tradicional de espera paciente",
+"back": "My soul waits for the Lord more than the watchmen the dawn. (Psalm 130:6) Jesus, I trust in you. Amen."
+},
+{
+"id": "cpl-0384",
+"lang": "it",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Preghiera tradizionale di paziente attesa",
+"back": "My soul waits for the Lord more than the watchmen the dawn. (Psalm 130:6) Jesus, I trust in you. Amen."
+},
+{
+"id": "cpl-0385",
+"lang": "es",
+"ok": true,
+"recall": 0.83,
+"problems": [],
+"title": "Oración basada en Jeremías 29:11",
+"back": "Because I know the plans I have for you, says the Lord, plans of well-being and not of misfortune, to give you a future and a hope. Lord, when I cannot see the way ahead of me, let me trust in the plan you already have for me."
+},
+{
+"id": "cpl-0385",
+"lang": "fr",
+"ok": true,
+"recall": 0.67,
+"problems": [],
+"title": "Prière inspirée de Jérémie 29, 11",
+"back": "For I know the plans I have formed for you, says the Lord, plans of happiness and not of misfortune, to give you a future and a hope. Lord, when I do not see the way before me, let me trust in the design you already have for me."
+},
+{
+"id": "cpl-0385",
+"lang": "pt",
+"ok": true,
+"recall": 0.83,
+"problems": [],
+"title": "Oração baseada em Jeremias 29,11",
+"back": "Because I know the plans I have for you, says the Lord, plans of well-being and not of misfortune, to give you a future and a hope. Lord, when I cannot see the way ahead of me, let me trust the plan you already have for me."
+},
+{
+"id": "cpl-0385",
+"lang": "it",
+"ok": true,
+"recall": 0.78,
+"problems": [],
+"title": "Preghiera da Geremia 29,11",
+"back": "I know the plans I have made for you, says the Lord, plans of peace and not of misfortune, to give you a future and a hope. Lord, when I cannot see the road ahead of me, let me trust in the plan you already have for me."
+},
+{
+"id": "cpl-0386",
+"lang": "es",
+"ok": true,
+"recall": 0.86,
+"problems": [],
+"title": "Oración de abandono cuando el camino está oculto",
+"back": "Lord, I do not see clearly the way ahead of me. I do not know which is your path. Yet I believe that you are guiding me even when I cannot perceive it. Give me the light I need for the next step and the trust to take it. Amen."
+},
+{
+"id": "cpl-0386",
+"lang": "fr",
+"ok": true,
+"recall": 0.86,
+"problems": [],
+"title": "Prière d’abandon quand le chemin est caché",
+"back": "Lord, I do not see clearly the road before me. I do not know which path is yours. Yet I believe that you lead me even when I do not perceive it. Give me the light I need for the next step and the trust to take it. Amen."
+},
+{
+"id": "cpl-0386",
+"lang": "pt",
+"ok": true,
+"recall": 0.81,
+"problems": [],
+"title": "Oração de entrega quando o caminho está escondido",
+"back": "Lord, I do not see clearly the way ahead of me. I do not know which is your way. Yet I believe that you lead me even when I cannot perceive it. Give me the light I need for the next step and the trust to take it. Amen."
+},
+{
+"id": "cpl-0386",
+"lang": "it",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Preghiera di abbandono quando la strada è nascosta",
+"back": "Lord, I do not see clearly the road ahead of me. I do not know which path is yours. Yet I believe that you are guiding me even when I cannot notice it. Give me the light I need for the next step and the trust to take it. Amen."
+},
+{
+"id": "cpl-0387",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración tradicional en la incertidumbre",
+"back": "Lord, into your hands I commend my spirit. Let not my will be done, but yours. Amen."
+},
+{
+"id": "cpl-0387",
+"lang": "fr",
+"ok": true,
+"recall": 0.75,
+"problems": [],
+"title": "Prière traditionnelle dans l’incertitude",
+"back": "Lord, into your hands I commit my spirit. Not my will, but yours. Amen."
+},
+{
+"id": "cpl-0387",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração tradicional na incerteza",
+"back": "Lord, into your hands I commend my spirit. Let not my will be done, but yours. Amen."
+},
+{
+"id": "cpl-0387",
+"lang": "it",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Preghiera tradizionale nell’incertezza",
+"back": "Lord, into your hands I entrust my spirit. Not my will, but yours be done. Amen."
+},
+{
+"id": "cpl-0388",
+"lang": "es",
+"ok": true,
+"recall": 0.85,
+"problems": [],
+"title": "Oración basada en 2 Corintios 4:8–9",
+"back": "We are afflicted in everything, but not crushed; perplexed, but not despairing; persecuted, but not abandoned; struck down, but not destroyed. Lord, when I am weary, remind me that your grace sustains what the world cannot break. Amen."
+},
+{
+"id": "cpl-0388",
+"lang": "fr",
+"ok": true,
+"recall": 0.7,
+"problems": [],
+"title": "Prière inspirée de 2 Corinthiens 4, 8–9",
+"back": "We are pressed on all sides, but not crushed; at a loss, but not despairing; persecuted, but not abandoned; struck down, but not destroyed. Lord, when I am weary, remind me that your grace sustains what the world cannot break. Amen."
+},
+{
+"id": "cpl-0388",
+"lang": "pt",
+"ok": true,
+"recall": 0.8,
+"problems": [],
+"title": "Oração baseada em 2 Coríntios 4,8–9",
+"back": "We are afflicted on all sides, but not crushed; perplexed, but not despairing; persecuted, but not abandoned; struck down, but not destroyed. Lord, when I am weary, remind me that your grace sustains what the world cannot break. Amen."
+},
+{
+"id": "cpl-0388",
+"lang": "it",
+"ok": true,
+"recall": 0.75,
+"problems": [],
+"title": "Preghiera da 2 Corinzi 4,8–9",
+"back": "We are afflicted on every side, but not crushed; shaken, but not despairing; persecuted, but not abandoned; struck, but not destroyed. Lord, when I am weary, remind me that your grace sustains what the world cannot break. Amen."
+},
+{
+"id": "cpl-0389",
+"lang": "es",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Oración para pedir fuerza en la debilidad",
+"back": "Lord Jesus, you are the consolation of the afflicted and the strength of the weary. When my heart is downcast and my courage fails me, speak to me your word of encouragement. Remind me that I am not alone and that your grace is enough for me. Amen."
+},
+{
+"id": "cpl-0389",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour la force dans la faiblesse",
+"back": "Lord Jesus, you are the consolation of the afflicted and the strength of those who are weary. When my heart is heavy and courage fails me, speak to me your word of encouragement. Remind me that I am not alone and that your grace is sufficient for me. Amen."
+},
+{
+"id": "cpl-0389",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pela força na fraqueza",
+"back": "Lord Jesus, you are the consolation of the afflicted and the strength of the weary. When my heart is heavy and courage fails me, speak to me your word of encouragement. Remind me that I am not alone and that your grace is sufficient for me. Amen."
+},
+{
+"id": "cpl-0389",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per la forza nella debolezza",
+"back": "Lord Jesus, you are the consolation of the afflicted and the strength of the weary. When my heart is heavy and courage fails me, speak to me your word of encouragement. Remind me that I am not alone and that your grace is sufficient for me. Amen."
+},
+{
+"id": "cpl-0390",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración tradicional para pedir fuerza",
+"back": "The Lord is my strength and my shield; in him my heart trusts. (Psalm 28:7) Jesus, strengthen me. Amen."
+},
+{
+"id": "cpl-0390",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière traditionnelle pour la force",
+"back": "The Lord is my strength and my shield; in him my heart trusts. (Psalm 28:7) Jesus, strengthen me. Amen."
+},
+{
+"id": "cpl-0390",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração tradicional pela força",
+"back": "The Lord is my strength and my shield; in him my heart trusts. (Psalm 28:7) Jesus, strengthen me. Amen."
+},
+{
+"id": "cpl-0390",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera tradizionale per la forza",
+"back": "The Lord is my strength and my shield; in him my heart has trusted. (Psalm 28:7) Jesus, strengthen me. Amen."
+},
+{
+"id": "cpl-0391",
+"lang": "es",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oración por la confianza cristiana (san Pablo y los santos)",
+"back": "May the God of hope fill me with all joy and peace in faith, so that by the power of the Holy Spirit I may abound in hope. Let me look at the world and my life with the eyes of faith, seeing your providence at work even when circumstances seem dark. Amen."
+},
+{
+"id": "cpl-0391",
+"lang": "fr",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Prière pour la confiance chrétienne (saint Paul et les saints)",
+"back": "May the God of hope fill me with all joy and peace in faith, so that by the power of the Holy Spirit I may overflow with hope. Let me look at the world and my life with the eyes of faith, seeing your providence at work even when circumstances seem dark. Amen."
+},
+{
+"id": "cpl-0391",
+"lang": "pt",
+"ok": true,
+"recall": 0.86,
+"problems": [],
+"title": "Oração pela confiança cristã (São Paulo e os santos)",
+"back": "May the God of hope fill me with all joy and peace in faith, so that by the power of the Holy Spirit I may overflow with hope. Let me look at the world and at my life with the eyes of faith, seeing your providence in action even when circumstances seem dark. Amen."
+},
+{
+"id": "cpl-0391",
+"lang": "it",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Preghiera per la fiducia cristiana (san Paolo e i santi)",
+"back": "May the God of hope fill me with all joy and peace in faith, so that by the power of the Holy Spirit I may abound in hope. Let me look at the world and my life with the eyes of faith, seeing your providence at work even when circumstances seem dark. Amen."
+},
+{
+"id": "cpl-0392",
+"lang": "es",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Oración por una mirada llena de esperanza",
+"back": "Father, when my natural temperament leans toward discouragement or fear of the future, raise my eyes to the horizon of your promises. Let me interpret events in the light of your faithful care and not through the lens of anxiety. Amen."
+},
+{
+"id": "cpl-0392",
+"lang": "fr",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Prière pour un regard plein d’espérance",
+"back": "Father, when my natural temperament leans toward discouragement or fear of the future, raise my eyes toward the horizon of your promises. Let me interpret events in the light of your faithful care rather than through the prism of anxiety. Amen."
+},
+{
+"id": "cpl-0392",
+"lang": "pt",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Oração por um olhar cheio de esperança",
+"back": "Father, when my natural temperament leans toward discouragement or fear of the future, raise my eyes to the horizon of your promises. Let me interpret events in the light of your faithful care and not through the lens of anxiety. Amen."
+},
+{
+"id": "cpl-0392",
+"lang": "it",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Preghiera per uno sguardo pieno di speranza",
+"back": "Father, when my natural temperament tends toward discouragement or fear of the future, raise my eyes to the horizon of your promises. Let me interpret events in the light of your faithful care rather than through the lens of anxiety. Amen."
+},
+{
+"id": "cpl-0394",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Respira en mí: oración de san Agustín",
+"back": "Breathe in me, O Holy Spirit, so that all my thoughts may be holy. Act in me, O Holy Spirit, so that my work too may be holy. Draw my heart, O Holy Spirit, so that I love only what is holy. Strengthen me, O Holy Spirit, to defend all that is holy. Guard me, then, O Holy Spirit, so that I may always be holy."
+},
+{
+"id": "cpl-0394",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Respire en moi : prière de saint Augustin",
+"back": "Breathe in me, O Holy Spirit, so that my thoughts may all be holy. Act in me, O Holy Spirit, so that my work too may be holy. Draw my heart, O Holy Spirit, so that I love only what is holy. Strengthen me, O Holy Spirit, so that I defend all that is holy. Guard me then, O Holy Spirit, so that I may always be holy."
+},
+{
+"id": "cpl-0394",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Respira em mim: oração de Santo Agostinho",
+"back": "Breathe in me, O Holy Spirit, so that my thoughts may all be holy. Act in me, O Holy Spirit, so that my work too may be holy. Draw my heart, O Holy Spirit, so that I love only what is holy. Strengthen me, O Holy Spirit, to defend all that is holy. Guard me, then, O Holy Spirit, so that I may always be holy."
+},
+{
+"id": "cpl-0394",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Respira in me: preghiera di sant’Agostino",
+"back": "Breathe in me, O Holy Spirit, so that my thoughts may all be holy. Act in me, O Holy Spirit, so that my work too may be holy. Draw my heart, O Holy Spirit, so that I love only what is holy. Strengthen me, O Holy Spirit, so that I defend all that is holy. Guard me then, O Holy Spirit, so that I may always be holy."
+},
+{
+"id": "cpl-0395",
+"lang": "es",
+"ok": true,
+"recall": 0.62,
+"problems": [],
+"title": "Oración por la renovación interior",
+"back": "Create in me, O God, a pure heart, and renew within me a firm spirit. Give me back the joy of your salvation and sustain me with a generous spirit. Amen."
+},
+{
+"id": "cpl-0395",
+"lang": "fr",
+"ok": true,
+"recall": 0.69,
+"problems": [],
+"title": "Prière pour le renouveau intérieur",
+"back": "Create in me a pure heart, O God, and renew deep within me a right spirit. Give me back the joy of your salvation and may a generous spirit sustain me. Amen."
+},
+{
+"id": "cpl-0395",
+"lang": "pt",
+"ok": true,
+"recall": 0.77,
+"problems": [],
+"title": "Oração pela renovação interior",
+"back": "Create in me, O God, a pure heart, and renew within me a right spirit. Restore to me the joy of your salvation and sustain me with a generous spirit. Amen."
+},
+{
+"id": "cpl-0395",
+"lang": "it",
+"ok": true,
+"recall": 0.54,
+"problems": [],
+"title": "Preghiera per il rinnovamento interiore",
+"back": "Create in me, O God, a pure heart, renew in me a firm spirit. Give me back the joy of your salvation and sustain me with a generous spirit. Amen."
+},
+{
+"id": "cpl-0396",
+"lang": "es",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Oración tradicional por la renovación espiritual",
+"back": "Come, Holy Spirit, renew the face of the earth. Create in me, O God, a pure heart. Amen."
+},
+{
+"id": "cpl-0396",
+"lang": "fr",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Prière traditionnelle pour le renouveau spirituel",
+"back": "Come, Holy Spirit, renew the face of the earth. Create in me a pure heart, O God. Amen."
+},
+{
+"id": "cpl-0396",
+"lang": "pt",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Oração tradicional pela renovação espiritual",
+"back": "Come, Holy Spirit, renew the face of the earth. Create in me, O God, a pure heart. Amen."
+},
+{
+"id": "cpl-0396",
+"lang": "it",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Preghiera tradizionale per il rinnovamento spirituale",
+"back": "Come, Holy Spirit, renew the face of the earth. Create in me, O God, a pure heart. Amen."
+},
+{
+"id": "cpl-0397",
+"lang": "es",
+"ok": true,
+"recall": 0.83,
+"problems": [],
+"title": "Oración basada en Isaías 26:3",
+"back": "You, Lord, keep in perfect peace the mind that leans on you, because it trusts in you. Steady my mind and my heart today, so that your peace may guard me."
+},
+{
+"id": "cpl-0397",
+"lang": "fr",
+"ok": true,
+"recall": 0.83,
+"problems": [],
+"title": "Prière inspirée d’Isaïe 26, 3",
+"back": "You, Lord, keep in perfect peace the mind that leans on you, because it trusts in you. Steady today my mind and my heart, so that your peace may guard me."
+},
+{
+"id": "cpl-0397",
+"lang": "pt",
+"ok": true,
+"recall": 0.83,
+"problems": [],
+"title": "Oração baseada em Isaías 26,3",
+"back": "You, Lord, keep in perfect peace the mind that leans on you, because it trusts in you. Steady today my mind and my heart, so that your peace may guard me."
+},
+{
+"id": "cpl-0397",
+"lang": "it",
+"ok": true,
+"recall": 0.83,
+"problems": [],
+"title": "Preghiera da Isaia 26,3",
+"back": "You, Lord, keep in perfect peace the mind that leans on you, because it trusts in you. Make steady today my mind and my heart, so that your peace may guard me."
+},
+{
+"id": "cpl-0398",
+"lang": "es",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oración por la paz de Cristo",
+"back": "Lord Jesus Christ, who said to your apostles: Peace I leave you, my peace I give you. Do not look at my sins, but at the faith of your Church, and grant me the peace and unity of your Kingdom. Amen."
+},
+{
+"id": "cpl-0398",
+"lang": "fr",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Prière pour la paix du Christ",
+"back": "Lord Jesus Christ, you said to your apostles: I leave you peace, I give you my peace. Do not look at my sins but at the faith of your Church, and grant me the peace and unity of your Kingdom. Amen."
+},
+{
+"id": "cpl-0398",
+"lang": "pt",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oração pela paz de Cristo",
+"back": "Lord Jesus Christ, who said to your apostles: I leave you peace, I give you my peace. Do not look at my sins, but at the faith of your Church, and grant me the peace and unity of your Kingdom. Amen."
+},
+{
+"id": "cpl-0398",
+"lang": "it",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Preghiera per la pace di Cristo",
+"back": "Lord Jesus Christ, who said to your apostles: I leave you peace, I give you my peace. Do not look at my sins, but at the faith of your Church, and give me the peace and unity of your Kingdom. Amen."
 }
 ]
