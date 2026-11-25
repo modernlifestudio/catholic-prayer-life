@@ -147,6 +147,9 @@ const Map<String, Map<String, String>> v12Strings = <String, Map<String, String>
     'silenceLeft': '{0} left',
     'routineDone': 'Amen. Go in peace.',
     'routineSkipped': 'Some steps are part of Prayer Life Complete and are left out.',
+    'machineTranslated': 'Machine translation of the book\'s English text, not yet reviewed',
+    'sectionPartly': '{0} of {1} prayers machine-translated; the rest in English',
+    'sectionAllMachine': 'Machine translation, not yet reviewed',
   },
   'es': <String, String>{
     'churchToday': 'Hoy en la Iglesia',
@@ -293,6 +296,9 @@ const Map<String, Map<String, String>> v12Strings = <String, Map<String, String>
     'silenceLeft': 'Quedan {0}',
     'routineDone': 'Amén. Ve en paz.',
     'routineSkipped': 'Algunos pasos forman parte de Prayer Life Complete y se omiten.',
+    'machineTranslated': 'Traducción automática del texto inglés del libro, aún no revisada',
+    'sectionPartly': '{0} de {1} oraciones traducidas automáticamente; el resto, en inglés',
+    'sectionAllMachine': 'Traducción automática, aún no revisada',
   },
   'fr': <String, String>{
     'churchToday': 'Aujourd’hui dans l’Église',
@@ -439,6 +445,9 @@ const Map<String, Map<String, String>> v12Strings = <String, Map<String, String>
     'silenceLeft': 'Encore {0}',
     'routineDone': 'Amen. Allez en paix.',
     'routineSkipped': 'Certaines étapes font partie de Prayer Life Complete et sont omises.',
+    'machineTranslated': 'Traduction automatique du texte anglais du livre, pas encore relue',
+    'sectionPartly': '{0} prières sur {1} traduites automatiquement ; les autres en anglais',
+    'sectionAllMachine': 'Traduction automatique, pas encore relue',
   },
   'pt': <String, String>{
     'churchToday': 'Hoje na Igreja',
@@ -585,6 +594,9 @@ const Map<String, Map<String, String>> v12Strings = <String, Map<String, String>
     'silenceLeft': 'Faltam {0}',
     'routineDone': 'Amém. Vá em paz.',
     'routineSkipped': 'Alguns passos fazem parte do Prayer Life Complete e ficam de fora.',
+    'machineTranslated': 'Tradução automática do texto em inglês do livro, ainda não revista',
+    'sectionPartly': '{0} de {1} orações traduzidas automaticamente; as restantes em inglês',
+    'sectionAllMachine': 'Tradução automática, ainda não revista',
   },
   'it': <String, String>{
     'churchToday': 'Oggi nella Chiesa',
@@ -731,5 +743,8 @@ const Map<String, Map<String, String>> v12Strings = <String, Map<String, String>
     'silenceLeft': 'Mancano {0}',
     'routineDone': 'Amen. Va’ in pace.',
     'routineSkipped': 'Alcuni passi fanno parte di Prayer Life Complete e sono omessi.',
+    'machineTranslated': 'Traduzione automatica del testo inglese del libro, non ancora rivista',
+    'sectionPartly': '{0} preghiere su {1} tradotte automaticamente; le altre in inglese',
+    'sectionAllMachine': 'Traduzione automatica, non ancora rivista',
   },
 };

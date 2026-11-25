@@ -284,7 +284,12 @@ void main() {
         expect(AppStrings.paywallBullets.length, 4);
         expect(AppStrings.needs.length, AppStrings.needsEn.length);
         expect(PrayerL10n.chapter('Essential prayers'), isNot('Essential prayers'));
-        expect(PrayerL10n.ids[lang]!.length, 18);
+        // 18 Essential prayers in traditional/hand-checked form; 1.2.0 adds
+        // machine translations of other book prayers on top (see release_120_test).
+        expect(
+          PrayerL10n.ids[lang]!.where((String id) => id.compareTo('cpl-0021') <= 0).length,
+          18,
+        );
       }
       UiCopy.debugSystemCode = 'de';
       expect(UiCopy.code, 'en', reason: 'unsupported device language falls back to English');

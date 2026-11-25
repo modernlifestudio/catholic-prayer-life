@@ -89,6 +89,31 @@
 "src": "T",
 "title": "Bajo tu amparo (Sub tuum praesidium)",
 "text": "Bajo tu amparo nos acogemos,\nsanta Madre de Dios.\nNo deseches las súplicas que te dirigimos en nuestras necesidades, antes bien, líbranos siempre de todos los peligros, oh Virgen gloriosa y bendita. Amén."
+},
+"cpl-0077": {
+"src": "M",
+"title": "El ofrecimiento de la mañana",
+"text": "Oh Jesús, por medio del Corazón Inmaculado de María,\nte ofrezco mis oraciones, obras, alegrías y sufrimientos de este día, en unión con el Santo Sacrificio de la Misa en todo el mundo. Te los ofrezco por todas las intenciones de tu Sagrado Corazón: la salvación de las almas, la reparación del pecado y la reunión de todos los cristianos; y en particular por las intenciones de nuestro Santo Padre este mes. Amén."
+},
+"cpl-0132": {
+"src": "M",
+"title": "Ofrecimiento tradicional de la noche (tradición de san Alfonso)",
+"text": "Jesucristo, Dios mío, te adoro y te doy gracias por todas las gracias que me has concedido en este día. Te ofrezco mi sueño y todos los momentos de esta noche. Me pongo a mí mismo y a todos mis seres queridos bajo la protección de tu Sagrado Corazón y el manto de nuestra Santísima Madre. Que tus santos ángeles velen y nos guarden en paz. Amén."
+},
+"cpl-0613": {
+"src": "M",
+"title": "Oración basada en Juan 11:25–26",
+"text": "«Yo soy la resurrección y la vida», dice el Señor.\n«El que cree en mí, aunque muera, vivirá, y todo el que vive y cree en mí no morirá jamás». Señor, en tus manos encomendamos el alma de nuestro ser querido, confiando en tu promesa de vida eterna."
+},
+"cpl-0614": {
+"src": "M",
+"title": "Recomendación del alma del moribundo",
+"text": "(Tradición del Ritual Romano)\nTe encomiendo, alma querida, a Dios todopoderoso, y te dejo a la misericordia de Aquel de quien eres criatura; para que, habiendo pagado la deuda común al entregar tu alma, vuelvas al Hacedor que te formó del polvo de la tierra. Que el espléndido cortejo de los ángeles salga al encuentro de tu alma a su partida; que el tribunal de los apóstoles te reciba; que el ejército triunfante de los gloriosos mártires te conduzca; que las multitudes de alegres confesores te rodeen; que el coro de las vírgenes santas vaya delante de ti; y que Cristo Jesús se te muestre con rostro apacible y alegre, y te dé un lugar entre los que han de estar en su presencia para siempre."
+},
+"cpl-0615": {
+"src": "M",
+"title": "Últimas palabras de santa Teresa de Ávila",
+"text": "Señor mío, ya es tiempo de caminar.\nPues bien, hágase tu voluntad.\nOh Señor mío y Esposo mío, ya es llegada la hora deseada.\nTiempo es ya de que nos veamos."
 }
 },
 "fr": {
@@ -181,6 +206,31 @@
 "src": "T",
 "title": "Sous l’abri de votre miséricorde (Sub tuum praesidium)",
 "text": "Sous l’abri de votre miséricorde, nous nous réfugions,\nsainte Mère de Dieu.\nNe méprisez pas nos prières quand nous sommes dans le besoin, mais de tous les dangers délivrez-nous toujours, Vierge glorieuse et bénie. Amen."
+},
+"cpl-0077": {
+"src": "M",
+"title": "L’offrande du matin",
+"text": "Ô Jésus, par le Cœur Immaculé de Marie,\nje vous offre mes prières, mes œuvres, mes joies et mes souffrances de ce jour, en union avec le saint Sacrifice de la Messe dans le monde entier. Je vous les offre à toutes les intentions de votre Sacré-Cœur : le salut des âmes, la réparation du péché et la réunion de tous les chrétiens ; et en particulier aux intentions de notre Saint-Père pour ce mois. Amen."
+},
+"cpl-0132": {
+"src": "M",
+"title": "Offrande traditionnelle du soir (tradition de saint Alphonse)",
+"text": "Jésus-Christ, mon Dieu, je t’adore et je te rends grâce pour toutes les grâces que tu m’as données en ce jour. Je t’offre mon sommeil et tous les instants de cette nuit. Je me place, avec tous ceux que j’aime, sous la protection de ton Sacré-Cœur et le manteau de notre Mère bénie. Que tes saints anges veillent et nous gardent dans la paix. Amen."
+},
+"cpl-0613": {
+"src": "M",
+"title": "Prière fondée sur Jean 11, 25–26",
+"text": "« Je suis la résurrection et la vie », dit le Seigneur.\n« Celui qui croit en moi, même s’il meurt, vivra ; et quiconque vit et croit en moi ne mourra jamais. » Seigneur, entre tes mains nous remettons l’âme de celui que nous aimons, confiants en ta promesse de la vie éternelle."
+},
+"cpl-0614": {
+"src": "M",
+"title": "Recommandation de l’âme du mourant",
+"text": "(Tradition du Rituel romain)\nJe te recommande, chère âme, au Dieu tout-puissant, et je te laisse à la miséricorde de Celui dont tu es la créature ; afin qu’ayant payé la dette commune en rendant ton âme, tu retournes au Créateur qui t’a formée de la terre. Que la splendide compagnie des anges vienne au-devant de ton âme à son départ ; que l’assemblée des apôtres te reçoive ; que l’armée triomphante des glorieux martyrs te conduise ; que la foule joyeuse des confesseurs t’entoure ; que le chœur des vierges bienheureuses te précède ; et que le Christ Jésus t’apparaisse avec un visage doux et joyeux, et te donne une place parmi ceux qui doivent se tenir en sa présence pour toujours."
+},
+"cpl-0615": {
+"src": "M",
+"title": "Dernières paroles de sainte Thérèse d’Avila",
+"text": "Mon Seigneur, il est temps de partir.\nEh bien, que ta volonté soit faite.\nÔ mon Seigneur et mon Époux, l’heure que j’ai tant désirée est venue.\nIl est temps de nous rencontrer."
 }
 },
 "pt": {
@@ -273,6 +323,31 @@
 "src": "T",
 "title": "À vossa proteção (Sub tuum praesidium)",
 "text": "À vossa proteção recorremos,\nsanta Mãe de Deus.\nNão desprezeis as nossas súplicas em nossas necessidades, mas livrai-nos sempre de todos os perigos, ó Virgem gloriosa e bendita. Amém."
+},
+"cpl-0077": {
+"src": "M",
+"title": "O oferecimento da manhã",
+"text": "Ó Jesus, pelo Imaculado Coração de Maria,\neu Vos ofereço as minhas orações, obras, alegrias e sofrimentos deste dia, em união com o Santo Sacrifício da Missa no mundo inteiro. Eu Vo-los ofereço por todas as intenções do Vosso Sagrado Coração: a salvação das almas, a reparação do pecado e a reunião de todos os cristãos; e em particular pelas intenções do nosso Santo Padre neste mês. Amém."
+},
+"cpl-0132": {
+"src": "M",
+"title": "Oferecimento tradicional da noite (tradição de Santo Afonso)",
+"text": "Jesus Cristo, meu Deus, eu Te adoro e Te agradeço por todas as graças que me deste neste dia. Eu Te ofereço o meu sono e todos os momentos desta noite. Coloco-me a mim e a todos os meus entes queridos sob a proteção do Teu Sagrado Coração e o manto da nossa Santíssima Mãe. Que os Teus santos anjos velem e nos guardem em paz. Amém."
+},
+"cpl-0613": {
+"src": "M",
+"title": "Oração baseada em João 11,25–26",
+"text": "“Eu sou a ressurreição e a vida”, diz o Senhor.\n“Quem crê em mim, ainda que morra, viverá, e todo aquele que vive e crê em mim jamais morrerá.” Senhor, em Tuas mãos entregamos a alma do nosso ente querido, confiando na Tua promessa de vida eterna."
+},
+"cpl-0614": {
+"src": "M",
+"title": "Recomendação da alma do moribundo",
+"text": "(Tradição do Ritual Romano)\nEu te recomendo, alma querida, a Deus todo-poderoso, e te deixo à misericórdia d’Aquele de quem és criatura; para que, tendo pago a dívida comum ao entregar a tua alma, voltes ao Criador que te formou da terra. Que a esplêndida companhia dos anjos venha ao encontro da tua alma na sua partida; que a corte dos apóstolos te receba; que o exército triunfante dos gloriosos mártires te conduza; que as multidões de alegres confessores te rodeiem; que o coro das virgens bem-aventuradas vá adiante de ti; e que Cristo Jesus te apareça com semblante manso e alegre, e te dê um lugar entre aqueles que hão de estar na Sua presença para sempre."
+},
+"cpl-0615": {
+"src": "M",
+"title": "Últimas palavras de Santa Teresa de Ávila",
+"text": "Meu Senhor, é tempo de partir.\nPois bem, faça-se a Tua vontade.\nÓ meu Senhor e meu Esposo, chegou a hora por que tanto ansiei.\nÉ tempo de nos encontrarmos."
 }
 },
 "it": {
@@ -365,6 +440,31 @@
 "src": "T",
 "title": "Sotto la tua protezione (Sub tuum praesidium)",
 "text": "Sotto la tua protezione cerchiamo rifugio,\nsanta Madre di Dio.\nNon disprezzare le suppliche di noi che siamo nella prova, e liberaci sempre da ogni pericolo, o Vergine gloriosa e benedetta. Amen."
+},
+"cpl-0077": {
+"src": "M",
+"title": "L’offerta del mattino",
+"text": "O Gesù, per mezzo del Cuore Immacolato di Maria,\nti offro le preghiere, le azioni, le gioie e le sofferenze di questo giorno, in unione con il Santo Sacrificio della Messa in tutto il mondo. Te le offro per tutte le intenzioni del tuo Sacro Cuore: la salvezza delle anime, la riparazione dei peccati e la riunione di tutti i cristiani; e in particolare per le intenzioni del Santo Padre per questo mese. Amen."
+},
+"cpl-0132": {
+"src": "M",
+"title": "Offerta tradizionale della sera (tradizione di sant’Alfonso)",
+"text": "Gesù Cristo, mio Dio, ti adoro e ti ringrazio per tutte le grazie che mi hai dato in questo giorno. Ti offro il mio sonno e tutti i momenti di questa notte. Pongo me stesso e tutti i miei cari sotto la protezione del tuo Sacro Cuore e il manto della nostra Madre benedetta. I tuoi santi angeli veglino e ci custodiscano nella pace. Amen."
+},
+"cpl-0613": {
+"src": "M",
+"title": "Preghiera basata su Giovanni 11,25–26",
+"text": "«Io sono la risurrezione e la vita», dice il Signore.\n«Chi crede in me, anche se muore, vivrà; e chiunque vive e crede in me non morirà in eterno.» Signore, nelle tue mani affidiamo l’anima della persona che amiamo, confidando nella tua promessa di vita eterna."
+},
+"cpl-0614": {
+"src": "M",
+"title": "Raccomandazione dell’anima del morente",
+"text": "(Tradizione del Rituale Romano)\nTi raccomando, anima cara, a Dio onnipotente, e ti affido alla misericordia di Colui di cui sei creatura; affinché, pagato il debito comune con la consegna della tua anima, tu possa tornare al Creatore che ti ha formato dalla terra. La splendida schiera degli angeli venga incontro alla tua anima alla sua partenza; ti accolga il senato degli apostoli; ti conduca l’esercito trionfante dei gloriosi martiri; ti circondino le schiere dei lieti confessori; ti preceda il coro delle vergini beate; e Cristo Gesù ti appaia con volto mite e lieto, e ti dia un posto tra coloro che staranno alla sua presenza per sempre."
+},
+"cpl-0615": {
+"src": "M",
+"title": "Ultime parole di santa Teresa d’Avila",
+"text": "Signore mio, è tempo di mettersi in cammino.\nEbbene, sia fatta la tua volontà.\nO mio Signore e mio Sposo, è giunta l’ora tanto desiderata.\nÈ tempo di incontrarci."
 }
 }
 }

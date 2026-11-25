@@ -2,7 +2,9 @@ import 'dart:convert';
 
 import 'package:flutter/services.dart';
 
+import '../core/s12.dart';
 import '../core/ui_copy.dart';
+import '../models/need.dart';
 import '../models/prayer.dart';
 import '../models/section.dart';
 
@@ -88,6 +90,8 @@ class PrayerL10n {
         return UiCopy.t('translatedFromBook');
       case 'C':
         return UiCopy.t('translatedCollect');
+      case 'M':
+        return S12.t('machineTranslated');
       default:
         return UiCopy.t('traditionalForm');
     }
@@ -98,10 +102,19 @@ class PrayerL10n {
 
   static String sectionSubtitle(Section section, {required bool essential}) {
     if (UiCopy.code == 'en') return section.subtitle;
-    return essential
-        ? UiCopy.t('traditionalForm')
-        : UiCopy.tr('sectionInEnglish', section.subtitle);
+    if (essential) return UiCopy.t('traditionalForm');
+    final List<Prayer> all = <Prayer>[
+      for (final Need n in section.needs) ...n.prayers,
+    ];
+    final int total = all.length;
+    final int done = all.where(isTranslated).length;
+    if (done == 0) return UiCopy.tr('sectionInEnglish', section.subtitle);
+    if (done == total) return S12.t('sectionAllMachine');
+    return S12.t('sectionPartly', <Object>[done, total]);
   }
+
+  /// True when the prayer is shown in a machine translation that no one has reviewed.
+  static bool isMachine(Prayer prayer) => _entry(prayer)?['src'] == 'M';
 
   /// Every id with a translation, per language (for tests and the log).
   static Map<String, Set<String>> get ids => <String, Set<String>>{
