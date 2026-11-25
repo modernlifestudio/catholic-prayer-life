@@ -4,6 +4,7 @@ import 'core/entitlement.dart';
 import 'data/app_storage.dart';
 import 'data/book_corpus.dart';
 import 'data/notification_service.dart';
+import 'data/prayer_l10n.dart';
 import 'data/prayer_repository.dart';
 
 /// The same startup sequence [main] uses. Tests call this so they exercise
@@ -33,6 +34,7 @@ class AppBootstrap {
 
   static Future<void> installManuscript() async {
     try {
+      await PrayerL10n.load();
       final book = await BookCorpus.load();
       if (book.isNotEmpty) PrayerRepository.install(book);
     } catch (_) {

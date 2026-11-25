@@ -7,6 +7,7 @@ import 'core/app_refresh.dart';
 import 'core/app_strings.dart';
 import 'core/app_text_styles.dart';
 import 'core/intentions_controller.dart';
+import 'screens/today_screen.dart';
 import 'core/saved_prayers_controller.dart';
 import 'core/text_scale_controller.dart';
 import 'data/advent_christmas.dart';
@@ -203,8 +204,9 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
         final String mode = AppStorage.appearance;
         final Brightness platform =
             WidgetsBinding.instance.platformDispatcher.platformBrightness;
-        AppColors.dark =
-            mode == 'dark' || (mode != 'light' && platform == Brightness.dark);
+        AppColors.dark = AppColors.sanctuary ||
+            mode == 'dark' ||
+            (mode != 'light' && platform == Brightness.dark);
         final String? language = AppStorage.uiLanguage;
         return SavedPrayersScope(
           controller: _saved,
@@ -216,6 +218,7 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
                 title: AppStrings.appName,
                 debugShowCheckedModeBanner: false,
                 navigatorKey: navigatorKey,
+                navigatorObservers: <NavigatorObserver>[homeRouteObserver],
                 theme: _theme,
                 locale: language == null ? null : Locale(language),
                 supportedLocales: const <Locale>[

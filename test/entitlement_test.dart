@@ -266,49 +266,56 @@ void main() {
       }
     });
 
-    test('first three prayers of every other chapter, 66 in total', () {
+    test('1.1.1: only the Essential prayers chapter is always free (21)', () {
       final Set<String> free = FreeTier.alwaysFreeIds(library);
-      expect(free.length, 21 + 15 * 3);
-      expect(free, containsAll(<String>['cpl-0139', 'cpl-0140', 'cpl-0141']));
-      expect(free, isNot(contains('cpl-0142')));
-      expect(free, containsAll(<String>['cpl-0613', 'cpl-0614', 'cpl-0615']));
+      expect(free.length, 21);
+      expect(free, isNot(contains('cpl-0022')));
+      expect(free, isNot(contains('cpl-0139')));
+      expect(free, isNot(contains('cpl-0613')));
     });
 
     test('locked outside the free set; prayer of the day always free', () {
-      final Prayer healing4 = byId('cpl-0142');
+      final Prayer healing1 = byId('cpl-0139');
       final Prayer potd = PrayerRepository.prayerForDay(ordinary)!;
       expect(FreeTier.isFree(potd, now: ordinary), isTrue);
-      if (potd.bookId != 'cpl-0142') {
-        expect(FreeTier.isFree(healing4, now: ordinary), isFalse);
+      if (potd.bookId != 'cpl-0139') {
+        expect(FreeTier.isFree(healing1, now: ordinary), isFalse);
       }
     });
 
-    test('Advent and Christmas prayers are free in season only', () {
-      // 0688-0690 open the Seasonal chapter, so they are free all year.
-      expect(FreeTier.isFree(byId('cpl-0689'), now: ordinary), isTrue);
-      final Prayer advent = byId('cpl-0692');
-      expect(FreeTier.isFree(advent, now: DateTime(2026, 12, 1)), isTrue);
-      expect(FreeTier.isFree(advent, now: DateTime(2027, 1, 6)), isTrue);
-      expect(FreeTier.isFree(advent, now: ordinary), isFalse);
-    });
-
-    test('Lent section is free from Ash Wednesday to the Easter octave', () {
-      final Prayer ephrem = byId('cpl-0698');
-      expect(LentEaster.isInSeason(DateTime(2027, 2, 9)), isFalse);
+    test('seasonal sections are no longer free in season (Complete)', () {
+      final Prayer christmas = byId('cpl-0692');
+      expect(FreeTier.isFree(christmas, now: DateTime(2026, 12, 1)), isFalse);
+      expect(FreeTier.isFree(byId('cpl-0698'), now: DateTime(2027, 2, 20)), isFalse);
       expect(LentEaster.isInSeason(DateTime(2027, 2, 10)), isTrue);
-      expect(LentEaster.isInSeason(DateTime(2027, 3, 28)), isTrue);
-      expect(LentEaster.isInSeason(DateTime(2027, 4, 4)), isTrue);
       expect(LentEaster.isInSeason(DateTime(2027, 4, 5)), isFalse);
-      expect(FreeTier.isFree(ephrem, now: DateTime(2027, 2, 20)), isTrue);
-      expect(FreeTier.isFree(ephrem, now: ordinary), isFalse);
     });
 
-    test('limits: one intention, five favourites, none when Complete', () {
+    test('Advent Sundays and Christmas Day: seasonal prayer of the day, free', () {
+      final Map<DateTime, String> expected = <DateTime, String>{
+        DateTime(2026, 11, 29): 'cpl-0688',
+        DateTime(2026, 12, 6): 'cpl-0689',
+        DateTime(2026, 12, 13): 'cpl-0690',
+        DateTime(2026, 12, 20): 'cpl-0688',
+        DateTime(2026, 12, 25): 'cpl-0691',
+      };
+      expected.forEach((DateTime day, String id) {
+        final Prayer potd = PrayerRepository.prayerForDay(day)!;
+        expect(potd.bookId, id, reason: '$day');
+        expect(FreeTier.isFree(potd, now: day), isTrue);
+      });
+      // Other days keep the normal rotation.
+      expect(AdventChristmas.prayerOfDayBookId(DateTime(2026, 11, 30)), isNull);
+      expect(AdventChristmas.prayerOfDayBookId(DateTime(2026, 11, 22)), isNull);
+      expect(AdventChristmas.prayerOfDayBookId(DateTime(2026, 12, 27)), isNull);
+      expect(AdventChristmas.prayerOfDayBookId(DateTime(2027, 11, 28)), 'cpl-0688');
+    });
+
+    test('limits: one intention, favourites need Complete', () {
       expect(FreeTier.canAddIntention(current: 0, complete: false), isTrue);
       expect(FreeTier.canAddIntention(current: 1, complete: false), isFalse);
       expect(FreeTier.canAddIntention(current: 9, complete: true), isTrue);
-      expect(FreeTier.canAddFavourite(current: 4, complete: false), isTrue);
-      expect(FreeTier.canAddFavourite(current: 5, complete: false), isFalse);
+      expect(FreeTier.canAddFavourite(current: 0, complete: false), isFalse);
       expect(FreeTier.canAddFavourite(current: 50, complete: true), isTrue);
     });
   });

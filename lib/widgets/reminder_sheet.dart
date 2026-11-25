@@ -23,7 +23,7 @@ class ReminderSheet extends StatelessWidget {
     );
   }
 
-  static const List<({ReminderChoice choice, String label})> _options =
+  static List<({ReminderChoice choice, String label})> get _options =>
       <({ReminderChoice choice, String label})>[
         (choice: ReminderChoice.inAnHour, label: AppStrings.remindInAnHour),
         (

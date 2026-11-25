@@ -12,7 +12,21 @@ class IntentionRow extends StatelessWidget {
     required this.lastLit,
     this.onTap,
     this.showDivider = true,
+    this.meta,
+    this.onOptions,
+    this.chipLabel,
+    this.onChip,
   });
+
+  /// Replaces the candle count line when set (answered prayers).
+  final String? meta;
+
+  /// Shows a "more" button that opens the intention's options.
+  final VoidCallback? onOptions;
+
+  /// A small action chip under the row ("Let them know you prayed").
+  final String? chipLabel;
+  final VoidCallback? onChip;
 
   final String name;
   final int litCount;
@@ -53,12 +67,27 @@ class IntentionRow extends StatelessWidget {
                       Text(name, style: AppTextStyles.rowTitle),
                       const SizedBox(height: AppSpacing.gap2),
                       Text(
-                        AppStrings.intentionMeta(litCount, lastLit),
+                        meta ?? AppStrings.intentionMeta(litCount, lastLit),
                         style: AppTextStyles.rowSubtitle,
                       ),
+                      if (chipLabel != null) ...<Widget>[
+                        const SizedBox(height: AppSpacing.gap6),
+                        ActionChip(
+                          key: const Key('intention-chip'),
+                          label: Text(chipLabel!, style: AppTextStyles.label),
+                          onPressed: onChip,
+                        ),
+                      ],
                     ],
                   ),
                 ),
+                if (onOptions != null)
+                  IconButton(
+                    key: Key('intention-options-$name'),
+                    tooltip: AppStrings.intentionOptions,
+                    icon: Icon(Icons.more_horiz, color: AppColors.greyWarm),
+                    onPressed: onOptions,
+                  ),
               ],
             ),
           ),

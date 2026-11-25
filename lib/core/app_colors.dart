@@ -6,6 +6,9 @@ class AppColors {
   /// Flipped by the root widget from the saved appearance and the system.
   static bool dark = false;
 
+  /// Sanctuary (Pray mode) forces the dark candlelit palette while it is on.
+  static bool sanctuary = false;
+
   static const Color paperLight = Color(0xFFFDFCF9);
   static const Color paperDark = Color(0xFF1C1A17);
   static const Color ivoryLight = Color(0xFFF7F4ED);

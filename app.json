@@ -3,10 +3,10 @@
     "name": "Catholic Prayer Life",
     "slug": "catholic-prayer-life",
     "owner": "modern-life-studio",
-    "version": "1.1.0",
+    "version": "1.1.1",
     "ios": {
       "bundleIdentifier": "com.modernlife.catholicPrayer",
-      "buildNumber": "10"
+      "buildNumber": "11"
     },
     "extra": {
       "eas": {

@@ -247,8 +247,8 @@ class EntitlementRules {
   static const int lastPaidBuild = 8;
 
   /// Anyone whose original App Store download was before this moment paid
-  /// for the app. Release this version and set the price to Free before it.
-  static final DateTime switchDate = DateTime.parse('2026-11-26T00:00:00Z');
+  /// for the app. The price went Free at 11:45 GMT on 23 Nov 2026.
+  static final DateTime switchDate = DateTime.parse('2026-11-23T11:45:00Z');
 
   /// Grant Complete to an earlier paid buyer.
   ///

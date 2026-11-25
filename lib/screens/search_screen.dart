@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import '../data/prayer_l10n.dart';
+
 import '../core/entitlement.dart';
 import '../data/free_tier.dart';
 
@@ -84,7 +86,7 @@ class _SearchScreenState extends State<SearchScreen> {
                           ..._resultList(),
                           const SizedBox(height: AppSpacing.gap24),
                         ],
-                        const EyebrowLabel(AppStrings.secPlainly),
+                        EyebrowLabel(AppStrings.secPlainly),
                         const SizedBox(height: AppSpacing.gap12),
                         _suggestions(),
                         const SizedBox(height: AppSpacing.gap24),
@@ -107,7 +109,7 @@ class _SearchScreenState extends State<SearchScreen> {
       ..._results.map(
         (SearchResult r) => SearchResultRow(
           category: r.category,
-          title: r.title,
+          title: PrayerL10n.title(r.prayer),
           description: r.description,
           query: _controller.text,
           locked: !Entitlement.instance.isComplete && !FreeTier.isFree(r.prayer),
@@ -143,7 +145,7 @@ class _SearchScreenState extends State<SearchScreen> {
   }
 
   Widget _emptyState() {
-    return const EmptyStateBlock(
+    return EmptyStateBlock(
       line: AppStrings.emptyLine,
       prompt: AppStrings.emptyPrompt,
     );

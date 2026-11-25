@@ -1,11 +1,15 @@
 import 'package:flutter/material.dart';
 
+import '../data/review_prompt.dart';
+import 'package:share_plus/share_plus.dart';
+
 import '../core/entitlement.dart';
 import '../data/free_tier.dart';
 import '../widgets/paywall_sheet.dart';
 
 import '../core/app_colors.dart';
 import '../core/app_strings.dart';
+import '../core/ui_copy.dart';
 import '../core/app_text_styles.dart';
 import '../core/intentions_controller.dart';
 import '../core/saved_prayers_controller.dart';
@@ -111,10 +115,66 @@ class _SavedScreenState extends State<SavedScreen> {
 
   void _lightFor(Intention intention) {
     _intentionStore.light(intention.name);
+    recordCandleLit(DateTime.now());
     Navigator.of(
       context,
       rootNavigator: true,
     ).push(CandleScreen.route(intention.name));
+  }
+
+  Future<void> _shareYouPrayed() async {
+    await SharePlus.instance.share(ShareParams(text: AppStrings.prayedShareText));
+  }
+
+  Future<void> _intentionOptions(Intention n) async {
+    final String? choice = await showModalBottomSheet<String>(
+      context: context,
+      builder: (BuildContext context) => SafeArea(
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: <Widget>[
+            if (!n.answered) ...<Widget>[
+              ListTile(
+                key: const Key('opt-date'),
+                leading: const Icon(Icons.event_outlined),
+                title: Text(AppStrings.intentionDateLabel),
+                subtitle: n.date == null ? null : Text(AppStrings.shortDate(n.date!)),
+                onTap: () => Navigator.pop(context, 'date'),
+              ),
+              if (n.date != null)
+                ListTile(
+                  title: Text(AppStrings.intentionDateClear),
+                  onTap: () => Navigator.pop(context, 'nodate'),
+                ),
+            ],
+            ListTile(
+              key: const Key('opt-answered'),
+              leading: Icon(n.answered ? Icons.undo : Icons.check),
+              title: Text(n.answered ? AppStrings.unmarkAnswered : AppStrings.markAnswered),
+              onTap: () => Navigator.pop(context, n.answered ? 'unanswer' : 'answer'),
+            ),
+          ],
+        ),
+      ),
+    );
+    if (choice == null || !mounted) return;
+    switch (choice) {
+      case 'date':
+        final DateTime now = DateTime.now();
+        final DateTime? picked = await showDatePicker(
+          context: context,
+          initialDate: n.date ?? now,
+          firstDate: DateTime(now.year - 1),
+          lastDate: DateTime(now.year + 3),
+        );
+        if (picked != null && mounted) _intentionStore.setDate(n.name, picked);
+      case 'nodate':
+        _intentionStore.setDate(n.name, null);
+      case 'answer':
+        _intentionStore.setAnswered(n.name, true);
+      case 'unanswer':
+        _intentionStore.setAnswered(n.name, false);
+    }
   }
 
   void _openFind() {
@@ -156,7 +216,7 @@ class _SavedScreenState extends State<SavedScreen> {
           actions: <Widget>[
             TextButton(
               onPressed: () => Navigator.of(context).pop(),
-              child: const Text('Close'),
+              child: Text(UiCopy.t('close')),
             ),
           ],
         ),
@@ -198,7 +258,7 @@ class _SavedScreenState extends State<SavedScreen> {
                         const SizedBox(height: AppSpacing.gap16),
                         ...<Widget>[
                           AppSegmentedControl(
-                            labels: const <String>[
+                            labels: <String>[
                               AppStrings.segPrayers,
                               AppStrings.segIntentions,
                             ],
@@ -263,7 +323,7 @@ class _SavedScreenState extends State<SavedScreen> {
           onLink: _addIntention,
         )
       else ...<Widget>[
-        for (final Intention n in _intentions)
+        for (final Intention n in _intentions.where((Intention i) => !i.answered))
           SwipeToRemove(
             itemKey: n.name,
             onRemoved: () => _intentionStore.remove(n.name),
@@ -272,6 +332,37 @@ class _SavedScreenState extends State<SavedScreen> {
               litCount: n.litCount,
               lastLit: AppStrings.lastLitLabel(n.lastLitAt, now),
               onTap: () => _lightFor(n),
+              onOptions: () => _intentionOptions(n),
+              chipLabel: n.showLetThemKnow(now) ? AppStrings.letThemKnow : null,
+              onChip: _shareYouPrayed,
+            ),
+          ),
+        if (_intentions.any((Intention i) => i.answered))
+          Theme(
+            data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
+            child: ExpansionTile(
+              key: const Key('answered-group'),
+              tilePadding: EdgeInsets.zero,
+              title: Text(
+                '${AppStrings.answeredGroup} (${_intentions.where((Intention i) => i.answered).length})',
+                style: AppTextStyles.labelStrong,
+              ),
+              children: <Widget>[
+                for (final Intention n
+                    in _intentions.where((Intention i) => i.answered))
+                  IntentionRow(
+                    name: n.name,
+                    litCount: n.litCount,
+                    lastLit: '',
+                    meta: n.addedAt == null
+                        ? '${AppStrings.answeredGroup} · ${AppStrings.shortDate(n.answeredAt!)}'
+                        : AppStrings.answeredMeta(
+                            AppStrings.shortDate(n.addedAt!),
+                            AppStrings.shortDate(n.answeredAt!),
+                          ),
+                    onOptions: () => _intentionOptions(n),
+                  ),
+              ],
             ),
           ),
         _swipeHint(),

@@ -40,6 +40,36 @@ class AdventChristmas {
   static const String recommendedUniversalLink =
       'https://modernlife.studio/advent';
 
+  /// First Sunday of Advent: the Sunday from 27 Nov to 3 Dec.
+  static DateTime firstSundayOfAdvent(int year) {
+    DateTime d = DateTime(year, 11, 27);
+    while (d.weekday != DateTime.sunday) {
+      d = d.add(const Duration(days: 1));
+    }
+    return d;
+  }
+
+  /// On the four Sundays of Advent and on Christmas Day the prayer of the
+  /// day comes from the book's Advent and Christmas prayers, in book order:
+  /// Advent Sundays 1-3 take the three Advent prayers, the fourth Sunday
+  /// the first again; Christmas Day takes the first Christmas prayer.
+  /// Returns null on every other day.
+  static String? prayerOfDayBookId(DateTime date) {
+    final DateTime day = DateTime(date.year, date.month, date.day);
+    if (day.month == 12 && day.day == 25) return christmasBookIds.first;
+    if (day.weekday != DateTime.sunday) return null;
+    final DateTime first = firstSundayOfAdvent(day.year);
+    if (day.isBefore(first) || !day.isBefore(DateTime(day.year, 12, 25))) {
+      return null;
+    }
+    final int week = DateTime.utc(day.year, day.month, day.day)
+            .difference(DateTime.utc(first.year, first.month, first.day))
+            .inDays ~/
+        7;
+    if (week > 3) return null;
+    return adventBookIds[week % adventBookIds.length];
+  }
+
   static bool isInSeason(DateTime date) {
     switch (LiturgicalCalendar.seasonFor(date)) {
       case LiturgicalSeason.advent:

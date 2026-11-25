@@ -10,6 +10,7 @@ import '../widgets/app_search_field.dart';
 import '../widgets/eyebrow_label.dart';
 import '../widgets/season_ribbon.dart';
 import '../widgets/section_row.dart';
+import '../data/prayer_l10n.dart';
 import 'search_screen.dart';
 
 class FindScreen extends StatefulWidget {
@@ -48,7 +49,7 @@ class _FindScreenState extends State<FindScreen> {
                           onTap: _openSearch,
                         ),
                         const SizedBox(height: AppSpacing.gap32),
-                        const EyebrowLabel(AppStrings.secByNeed),
+                        EyebrowLabel(AppStrings.secByNeed),
                         const SizedBox(height: AppSpacing.gap4),
                         ..._sectionRows(),
                         const SizedBox(height: AppSpacing.gap24),
@@ -95,8 +96,8 @@ class _FindScreenState extends State<FindScreen> {
       final Section section = sections[i];
       return SectionRow(
         numeral: section.numeral,
-        name: section.name,
-        subtitle: section.subtitle,
+        name: PrayerL10n.chapter(section.name),
+        subtitle: PrayerL10n.sectionSubtitle(section, essential: i == 0),
         count: section.count,
         onTap: () => Navigator.of(context).push(
           MaterialPageRoute<void>(

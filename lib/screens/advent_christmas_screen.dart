@@ -77,7 +77,7 @@ class AdventChristmasScreen extends StatelessWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: <Widget>[
-                        const EyebrowLabel(AppStrings.eyebrowSeason),
+                        EyebrowLabel(AppStrings.eyebrowSeason),
                         const SizedBox(height: AppSpacing.gap8),
                         Text(section.name, style: AppTextStyles.title),
                         const SizedBox(height: AppSpacing.gap2),

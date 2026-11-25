@@ -46,16 +46,22 @@ RankedVoice? chooseDeviceVoice({
   required String contentLanguage,
   String? preferredId,
 }) {
-  if (preferredId != null) {
-    for (final RankedVoice voice in voices) {
-      if (voice.id == preferredId && !voice.network) return voice;
-    }
-  }
   final List<String> wanted = contentLanguage == 'la'
       ? const <String>['la']
       : contentLanguage == 'la+en'
           ? const <String>['la', 'en']
-          : const <String>['en'];
+          : const <String>['es', 'fr', 'pt', 'it'].contains(contentLanguage)
+              ? <String>[contentLanguage]
+              : const <String>['en'];
+  if (preferredId != null) {
+    for (final RankedVoice voice in voices) {
+      if (voice.id == preferredId &&
+          !voice.network &&
+          (wanted.contains('en') || wanted.any(voice.language.startsWith))) {
+        return voice;
+      }
+    }
+  }
   RankedVoice? best(bool Function(RankedVoice voice) match) {
     final List<RankedVoice> pool =
         voices.where((RankedVoice v) => !v.network && match(v)).toList();

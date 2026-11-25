@@ -38,6 +38,27 @@ bool recordPrayerFinished(DateTime now, {required bool speaking}) {
   );
 }
 
+/// Set when a completed prayer (or a lit candle) qualifies for the native
+/// prompt. The prompt itself only fires on the return to the home screen,
+/// never mid-prayer ([maybeAskOnHome]).
+bool reviewPending = false;
+
+/// Pray mode "Amen" or the end of a prayer's detail view.
+void recordCompletion(DateTime now, {required bool speaking}) {
+  if (recordPrayerFinished(now, speaking: speaking)) reviewPending = true;
+}
+
+/// Lighting a candle for an intention also counts as using the app.
+void recordCandleLit(DateTime now) => recordCompletion(now, speaking: false);
+
+/// Called when the home screen becomes visible again.
+Future<void> maybeAskOnHome(DateTime now) async {
+  if (!reviewPending) return;
+  reviewPending = false;
+  if (Entitlement.instance.paywallSeenThisSession) return;
+  await requestNativeReview(now);
+}
+
 Future<void> requestNativeReview(DateTime now) async {
   AppStorage.setReviewAskedAt(now);
   try {

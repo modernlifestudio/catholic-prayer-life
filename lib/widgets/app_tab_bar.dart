@@ -12,7 +12,7 @@ class AppTabBar extends StatelessWidget {
   final int currentIndex;
   final ValueChanged<int> onTap;
 
-  static const List<({Widget Function(Color tint) icon, String label})> _tabs =
+  static List<({Widget Function(Color tint) icon, String label})> get _tabs =>
       <({Widget Function(Color tint) icon, String label})>[
         (icon: _cross, label: AppStrings.tabToday),
         (icon: _search, label: AppStrings.tabFind),

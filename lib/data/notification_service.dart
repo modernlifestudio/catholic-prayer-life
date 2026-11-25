@@ -106,7 +106,7 @@ class NotificationService {
           AndroidFlutterLocalNotificationsPlugin
         >();
     await android?.createNotificationChannel(
-      const AndroidNotificationChannel(
+      AndroidNotificationChannel(
         AppStrings.notifChannelId,
         AppStrings.notifChannelName,
         description: AppStrings.notifChannelDescription,
@@ -257,7 +257,8 @@ class NotificationService {
       await _plugin.zonedSchedule(
         id: _baseId + day,
         title: AppStrings.notifTitle,
-        body: AppStrings.notifBody(prayer.title, _fragment(prayer)),
+        // Grace, not guilt: the same gentle line every day, missed or not.
+        body: AppStrings.dailyReminderBody,
         scheduledDate: when,
         notificationDetails: _details(),
         payload: PrayerRepository.payloadFor(prayer),
@@ -331,7 +332,7 @@ class NotificationService {
     await _plugin.cancelAll();
   }
 
-  NotificationDetails _details() => const NotificationDetails(
+  NotificationDetails _details() => NotificationDetails(
     android: AndroidNotificationDetails(
       AppStrings.notifChannelId,
       AppStrings.notifChannelName,
@@ -341,6 +342,8 @@ class NotificationService {
     iOS: DarwinNotificationDetails(),
   );
 
+  // Kept for one-off reminders and tests; the daily line no longer names the prayer.
+  // ignore: unused_element
   String _fragment(Prayer prayer) {
     if (prayer.paragraphs.isEmpty) return '';
     final String opening = prayer.paragraphs.first.trim();

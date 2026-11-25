@@ -1,22 +1,21 @@
 import '../models/need.dart';
 import '../models/prayer.dart';
 import '../models/section.dart';
-import 'advent_christmas.dart';
-import 'lent_easter.dart';
 import 'prayer_repository.dart';
 
-/// What stays free without Prayer Life Complete.
+/// What stays free without Prayer Life Complete (1.1.1).
 ///
-/// Free, always: the prayer of the day; the whole Essential prayers chapter;
-/// the first three prayers of every other chapter; the seasonal section while
-/// its season lasts; search across everything (locked rows show a lock).
-/// Limits: one intention (so one candle) and five favourites.
+/// Free, always: the prayer of the day and the whole Essential prayers
+/// chapter. One intention (so one candle). Search, browsing and titles stay
+/// free; locked rows show a lock. Favourites need Complete; favourites saved
+/// under 1.1.0 stay visible and are never deleted.
+/// Accessibility (read-aloud, text size, dark mode, Sanctuary), reminders,
+/// share, Restore, privacy and contact are never locked.
 class FreeTier {
   const FreeTier._();
 
-  static const int freePerChapter = 3;
   static const int freeIntentions = 1;
-  static const int freeFavourites = 5;
+  static const int freeFavourites = 0;
 
   /// Prayers never locked: the hand-authored fallback library has no book
   /// ids and is only used if the manuscript cannot load.
@@ -27,13 +26,6 @@ class FreeTier {
     if (_alwaysFree(library).contains(id)) return true;
     final Prayer? potd = PrayerRepository.prayerForDay(today);
     if (potd != null && potd.bookId == id) return true;
-    if (AdventChristmas.isInSeason(today) &&
-        AdventChristmas.bookIds.contains(id)) {
-      return true;
-    }
-    if (LentEaster.isInSeason(today) && LentEaster.bookIds.contains(id)) {
-      return true;
-    }
     return false;
   }
 
@@ -48,20 +40,17 @@ class FreeTier {
     return _cached;
   }
 
-  /// The first chapter (Essential prayers) in full, plus the first
-  /// [freePerChapter] prayers of each other chapter, in book order.
+  /// The Essential prayers chapter (the first chapter), in full.
   static Set<String> alwaysFreeIds(List<Section> sections) {
     final Set<String> out = <String>{};
     for (int s = 0; s < sections.length; s++) {
-      final List<Prayer> prayers = <Prayer>[
-        for (final Need n in sections[s].needs) ...n.prayers,
-      ];
       final bool essential = s == 0 ||
           sections[s].name.toLowerCase().startsWith('essential');
-      final Iterable<Prayer> free =
-          essential ? prayers : prayers.take(freePerChapter);
-      for (final Prayer p in free) {
-        if (p.bookId != null) out.add(p.bookId!);
+      if (!essential) continue;
+      for (final Need n in sections[s].needs) {
+        for (final Prayer p in n.prayers) {
+          if (p.bookId != null) out.add(p.bookId!);
+        }
       }
     }
     return out;

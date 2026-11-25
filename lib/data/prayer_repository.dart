@@ -2,6 +2,7 @@ import 'package:flutter/foundation.dart';
 
 import '../models/need.dart';
 import '../models/prayer.dart';
+import 'advent_christmas.dart';
 import '../models/saved_prayer.dart';
 import '../models/search_result.dart';
 import '../models/section.dart';
@@ -56,6 +57,12 @@ class PrayerRepository {
   static Prayer? prayerForDay(DateTime day) {
     final List<Prayer> all = allPrayers;
     if (all.isEmpty) return null;
+    final String? seasonal = AdventChristmas.prayerOfDayBookId(day);
+    if (seasonal != null) {
+      for (final Prayer p in all) {
+        if (p.bookId == seasonal) return p;
+      }
+    }
     final int index =
         DateTime.utc(
           day.year,

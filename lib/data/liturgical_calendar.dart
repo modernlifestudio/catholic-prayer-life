@@ -1,21 +1,30 @@
 import '../core/app_strings.dart';
 
 enum LiturgicalSeason {
-  advent('advent', AppStrings.seasonAdvent),
+  advent('advent', 'seasonAdvent'),
 
-  gaudete('gaudete', AppStrings.seasonAdvent),
+  gaudete('gaudete', 'seasonAdvent'),
 
-  christmas('christmas', AppStrings.seasonChristmas),
-  lent('lent', AppStrings.seasonLent),
-  easter('easter', AppStrings.seasonEaster),
-  pentecost('pentecost', AppStrings.seasonPentecost),
-  ordinaryTime('ordinary_time', AppStrings.seasonOrdinary);
+  christmas('christmas', 'seasonChristmas'),
+  lent('lent', 'seasonLent'),
+  easter('easter', 'seasonEaster'),
+  pentecost('pentecost', 'seasonPentecost'),
+  ordinaryTime('ordinary_time', 'seasonOrdinary');
 
-  const LiturgicalSeason(this.key, this.label);
+  const LiturgicalSeason(this.key, this._labelKey);
 
   final String key;
 
-  final String label;
+  final String _labelKey;
+
+  String get label => switch (_labelKey) {
+    'seasonAdvent' => AppStrings.seasonAdvent,
+    'seasonChristmas' => AppStrings.seasonChristmas,
+    'seasonLent' => AppStrings.seasonLent,
+    'seasonEaster' => AppStrings.seasonEaster,
+    'seasonPentecost' => AppStrings.seasonPentecost,
+    _ => AppStrings.seasonOrdinary,
+  };
 }
 
 class LiturgicalCalendar {

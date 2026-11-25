@@ -28,7 +28,7 @@ class UnmatchedReminderScreen extends StatelessWidget {
               const SizedBox(height: AppSpacing.gap16),
               TextButton(
                 onPressed: () => Navigator.of(context).pop(),
-                child: const Text(AppStrings.unmatchedReminderClose),
+                child: Text(AppStrings.unmatchedReminderClose),
               ),
             ],
           ),

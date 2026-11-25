@@ -1,0 +1,370 @@
+{
+"es": {
+"cpl-0001": {
+"src": "T",
+"title": "La señal de la cruz",
+"text": "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén."
+},
+"cpl-0002": {
+"src": "T",
+"title": "El Trisagio (forma bizantina / católica oriental)",
+"text": "Santo Dios, Santo Fuerte, Santo Inmortal, ten piedad de nosotros."
+},
+"cpl-0003": {
+"src": "B",
+"title": "Bendición con agua bendita (al entrar en la iglesia)",
+"text": "Por esta agua bendita y por tu preciosa Sangre, lava, Señor, todos mis pecados."
+},
+"cpl-0004": {
+"src": "T",
+"title": "El Ave María",
+"text": "Dios te salve, María, llena eres de gracia, el Señor es contigo. Bendita tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús. Santa María, Madre de Dios, ruega por nosotros, pecadores, ahora y en la hora de nuestra muerte. Amén."
+},
+"cpl-0005": {
+"src": "T",
+"title": "Acordaos (Memorare)",
+"text": "Acordaos, oh piadosísima Virgen María, que jamás se ha oído decir que ninguno de los que han acudido a vuestra protección, implorado vuestra asistencia y reclamado vuestro socorro, haya sido abandonado de vos…"
+},
+"cpl-0006": {
+"src": "T",
+"title": "La Salve (Salve Regina)",
+"text": "Dios te salve, Reina y Madre de misericordia, vida, dulzura y esperanza nuestra; Dios te salve. A ti llamamos los desterrados hijos de Eva…"
+},
+"cpl-0007": {
+"src": "T",
+"title": "Padre nuestro",
+"text": "Padre nuestro, que estás en los cielos, santificado sea tu nombre;\nvenga a nosotros tu reino;\nhágase tu voluntad así en la tierra como en el cielo.\nDanos hoy nuestro pan de cada día; perdona nuestras ofensas, así como nosotros perdonamos a los que nos ofenden; no nos dejes caer en la tentación, y líbranos del mal. Amén."
+},
+"cpl-0009": {
+"src": "T",
+"title": "Alma de Cristo (Anima Christi)",
+"text": "Alma de Cristo, santifícame.\nCuerpo de Cristo, sálvame.\nSangre de Cristo, embriágame.\nAgua del costado de Cristo, lávame.\nPasión de Cristo, confórtame.\n¡Oh buen Jesús, óyeme!\nDentro de tus llagas, escóndeme.\nNo permitas que me aparte de ti.\nDel enemigo maligno, defiéndeme.\nEn la hora de mi muerte, llámame, y mándame ir a ti, para que con tus santos te alabe por los siglos de los siglos. Amén."
+},
+"cpl-0010": {
+"src": "T",
+"title": "Comunión espiritual (san Alfonso María de Ligorio)",
+"text": "Creo, Jesús mío, que estás realmente presente en el Santísimo Sacramento del Altar.\nTe amo sobre todas las cosas y deseo recibirte en mi alma. Pero, como ahora no puedo recibirte sacramentalmente, ven al menos espiritualmente a mi corazón. Como si ya te hubiese recibido, te abrazo y me uno del todo a ti. No permitas, Señor, que jamás me separe de ti. Amén."
+},
+"cpl-0011": {
+"src": "T",
+"title": "Gloria (Gloria Patri)",
+"text": "Gloria al Padre, y al Hijo, y al Espíritu Santo.\nComo era en el principio, ahora y siempre, por los siglos de los siglos. Amén."
+},
+"cpl-0012": {
+"src": "T",
+"title": "Las alabanzas divinas",
+"text": "Bendito sea Dios.\nBendito sea su santo Nombre.\nBendito sea Jesucristo, verdadero Dios y verdadero hombre.\nBendito sea el Nombre de Jesús.\nBendito sea su sacratísimo Corazón.\nBendita sea su preciosísima Sangre.\nBendito sea Jesús en el santísimo Sacramento del altar.\nBendito sea el Espíritu Santo Paráclito.\nBendita sea la excelsa Madre de Dios, María santísima.\nBendita sea su santa e inmaculada Concepción.\nBendita sea su gloriosa Asunción.\nBendito sea el nombre de María, Virgen y Madre.\nBendito sea san José, su castísimo esposo.\nBendito sea Dios en sus ángeles y en sus santos. Amén."
+},
+"cpl-0013": {
+"src": "T",
+"title": "Oración de Fátima (Oh Jesús mío)",
+"text": "Oh Jesús mío, perdona nuestros pecados, líbranos del fuego del infierno, lleva al cielo a todas las almas, especialmente a las más necesitadas de tu misericordia. Amén."
+},
+"cpl-0014": {
+"src": "T",
+"title": "El Credo de los Apóstoles",
+"text": "Creo en Dios, Padre todopoderoso,\nCreador del cielo y de la tierra. Creo en Jesucristo, su único Hijo, nuestro Señor, que fue concebido por obra y gracia del Espíritu Santo, nació de Santa María Virgen, padeció bajo el poder de Poncio Pilato, fue crucificado, muerto y sepultado, descendió a los infiernos, al tercer día resucitó de entre los muertos, subió a los cielos y está sentado a la derecha de Dios, Padre todopoderoso. Desde allí ha de venir a juzgar a vivos y muertos. Creo en el Espíritu Santo, la santa Iglesia católica, la comunión de los santos, el perdón de los pecados, la resurrección de la carne y la vida eterna. Amén."
+},
+"cpl-0016": {
+"src": "B",
+"title": "Acto de contrición (forma tradicional)",
+"text": "Dios mío, me arrepiento de todo corazón de haberte ofendido, y detesto todos mis pecados por tus justos castigos, pero sobre todo porque te ofenden a ti, Dios mío, que eres todo bondad y digno de todo mi amor. Propongo firmemente, con la ayuda de tu gracia, no pecar más y evitar las ocasiones próximas de pecado. Amén."
+},
+"cpl-0018": {
+"src": "T",
+"title": "La oración de Jesús / oración del publicano",
+"text": "Señor Jesucristo, Hijo de Dios, ten piedad de mí, pecador."
+},
+"cpl-0019": {
+"src": "B",
+"title": "El Rosario",
+"text": "El Rosario no es una sola oración, sino una meditación tejida sobre la vida de Cristo a través de los ojos de su Madre, formada por oraciones que ya aparecen en esta sección (el Credo de los Apóstoles, el Padre nuestro, el Ave María, el Gloria y la Oración de Fátima), repetidas a lo largo de las decenas. Hay muchos recursos gratuitos en internet que explican con más detalle el Rosario y cómo rezarlo bien. Las oraciones de abajo son las que pueden rezarse al final del Rosario. Véase abajo: La Salve (Salve Regina) Dios te salve, Reina y Madre de misericordia, vida, dulzura y esperanza nuestra; Dios te salve. A ti llamamos los desterrados hijos de Eva; a ti suspiramos, gimiendo y llorando en este valle de lágrimas. Ea, pues, Señora, abogada nuestra, vuelve a nosotros esos tus ojos misericordiosos; y después de este destierro, muéstranos a Jesús, fruto bendito de tu vientre. ¡Oh clementísima, oh piadosa, oh dulce Virgen María! Ruega por nosotros, santa Madre de Dios, para que seamos dignos de alcanzar las promesas de Cristo. Amén."
+},
+"cpl-0020": {
+"src": "C",
+"title": "Oración final del Rosario",
+"text": "Oh Dios, cuyo Hijo unigénito, con su vida, muerte y resurrección, nos alcanzó el premio de la vida eterna: concédenos, te rogamos, que meditando estos misterios del santísimo Rosario de la Bienaventurada Virgen María, imitemos lo que contienen y alcancemos lo que prometen. Por el mismo Cristo nuestro Señor. Amén."
+},
+"cpl-0021": {
+"src": "T",
+"title": "Bajo tu amparo (Sub tuum praesidium)",
+"text": "Bajo tu amparo nos acogemos,\nsanta Madre de Dios.\nNo deseches las súplicas que te dirigimos en nuestras necesidades, antes bien, líbranos siempre de todos los peligros, oh Virgen gloriosa y bendita. Amén."
+}
+},
+"fr": {
+"cpl-0001": {
+"src": "T",
+"title": "Le signe de la croix",
+"text": "Au nom du Père, et du Fils, et du Saint-Esprit. Amen."
+},
+"cpl-0002": {
+"src": "T",
+"title": "Le Trisagion (forme byzantine / catholique orientale)",
+"text": "Saint Dieu, Saint Fort, Saint Immortel, aie pitié de nous."
+},
+"cpl-0003": {
+"src": "B",
+"title": "Bénédiction avec l’eau bénite (en entrant dans l’église)",
+"text": "Par cette eau bénite et par votre précieux Sang, lavez tous mes péchés, Seigneur."
+},
+"cpl-0004": {
+"src": "T",
+"title": "Je vous salue, Marie",
+"text": "Je vous salue, Marie, pleine de grâce ; le Seigneur est avec vous. Vous êtes bénie entre toutes les femmes, et Jésus, le fruit de vos entrailles, est béni. Sainte Marie, Mère de Dieu, priez pour nous, pauvres pécheurs, maintenant et à l’heure de notre mort. Amen."
+},
+"cpl-0005": {
+"src": "T",
+"title": "Souvenez-vous (Memorare)",
+"text": "Souvenez-vous, ô très miséricordieuse Vierge Marie, qu’on n’a jamais entendu dire qu’aucun de ceux qui ont eu recours à votre protection, imploré votre assistance ou réclamé votre secours, ait été abandonné…"
+},
+"cpl-0006": {
+"src": "T",
+"title": "Salut, ô Reine (Salve Regina)",
+"text": "Salut, ô Reine, Mère de miséricorde, notre vie, notre douceur et notre espérance, salut ! Enfants d’Ève, exilés, nous crions vers vous…"
+},
+"cpl-0007": {
+"src": "T",
+"title": "Notre Père",
+"text": "Notre Père, qui êtes aux cieux, que votre nom soit sanctifié ;\nque votre règne arrive ;\nque votre volonté soit faite sur la terre comme au ciel.\nDonnez-nous aujourd’hui notre pain de chaque jour ; pardonnez-nous nos offenses, comme nous pardonnons à ceux qui nous ont offensés ; et ne nous laissez pas succomber à la tentation, mais délivrez-nous du mal. Amen."
+},
+"cpl-0009": {
+"src": "T",
+"title": "Âme du Christ (Anima Christi)",
+"text": "Âme du Christ, sanctifiez-moi.\nCorps du Christ, sauvez-moi.\nSang du Christ, enivrez-moi.\nEau du côté du Christ, lavez-moi.\nPassion du Christ, fortifiez-moi.\nÔ bon Jésus, exaucez-moi.\nDans vos blessures, cachez-moi.\nNe permettez pas que je sois séparé de vous.\nDe l’ennemi perfide, défendez-moi.\nÀ l’heure de ma mort, appelez-moi, et ordonnez-moi de venir à vous, afin qu’avec vos saints je vous loue dans les siècles des siècles. Amen."
+},
+"cpl-0010": {
+"src": "T",
+"title": "Communion spirituelle (saint Alphonse de Liguori)",
+"text": "Mon Jésus, je crois que vous êtes présent dans le Très Saint-Sacrement.\nJe vous aime plus que tout et je désire vous recevoir dans mon âme. Puisque je ne puis en ce moment vous recevoir sacramentellement, venez au moins spirituellement dans mon cœur. Je vous embrasse comme si vous y étiez déjà et je m’unis entièrement à vous. Ne permettez pas que je sois jamais séparé de vous. Amen."
+},
+"cpl-0011": {
+"src": "T",
+"title": "Gloire au Père (Gloria Patri)",
+"text": "Gloire au Père, et au Fils, et au Saint-Esprit.\nComme il était au commencement, maintenant et toujours, et dans les siècles des siècles. Amen."
+},
+"cpl-0012": {
+"src": "T",
+"title": "Les louanges divines",
+"text": "Dieu soit béni.\nBéni soit son saint Nom.\nBéni soit Jésus-Christ, vrai Dieu et vrai homme.\nBéni soit le Nom de Jésus.\nBéni soit son Sacré-Cœur.\nBéni soit son Précieux Sang.\nBéni soit Jésus au Très Saint-Sacrement de l’autel.\nBéni soit l’Esprit Saint Paraclet.\nBénie soit l’auguste Mère de Dieu, la très sainte Vierge Marie.\nBénie soit sa sainte et immaculée Conception.\nBénie soit sa glorieuse Assomption.\nBéni soit le nom de Marie, Vierge et Mère.\nBéni soit saint Joseph, son très chaste époux.\nBéni soit Dieu dans ses anges et dans ses saints. Amen."
+},
+"cpl-0013": {
+"src": "T",
+"title": "La prière de Fatima (Ô mon Jésus)",
+"text": "Ô mon Jésus, pardonnez-nous nos péchés, préservez-nous du feu de l’enfer et conduisez au ciel toutes les âmes, surtout celles qui ont le plus besoin de votre miséricorde. Amen."
+},
+"cpl-0014": {
+"src": "T",
+"title": "Le Symbole des Apôtres",
+"text": "Je crois en Dieu, le Père tout-puissant,\nCréateur du ciel et de la terre ; et en Jésus-Christ, son Fils unique, notre Seigneur, qui a été conçu du Saint-Esprit, est né de la Vierge Marie, a souffert sous Ponce Pilate, a été crucifié, est mort et a été enseveli, est descendu aux enfers ; le troisième jour est ressuscité des morts ; est monté aux cieux, est assis à la droite de Dieu le Père tout-puissant, d’où il viendra juger les vivants et les morts. Je crois au Saint-Esprit, à la sainte Église catholique, à la communion des saints, à la rémission des péchés, à la résurrection de la chair, à la vie éternelle. Amen."
+},
+"cpl-0016": {
+"src": "B",
+"title": "Acte de contrition (forme traditionnelle)",
+"text": "Mon Dieu, je regrette de tout mon cœur de vous avoir offensé, et je déteste tous mes péchés à cause de vos justes châtiments, mais surtout parce qu’ils vous offensent, mon Dieu, vous qui êtes tout bon et digne de tout mon amour. Je prends la ferme résolution, avec le secours de votre grâce, de ne plus pécher et d’éviter les occasions prochaines de péché. Amen."
+},
+"cpl-0018": {
+"src": "T",
+"title": "La prière de Jésus / prière du publicain",
+"text": "Seigneur Jésus-Christ, Fils de Dieu, aie pitié de moi, pécheur."
+},
+"cpl-0019": {
+"src": "B",
+"title": "Le Rosaire",
+"text": "Le Rosaire n’est pas une prière unique, mais une méditation tissée sur la vie du Christ à travers les yeux de sa Mère, faite de prières déjà données dans cette section (le Symbole des Apôtres, le Notre Père, le Je vous salue Marie, le Gloire au Père et la prière de Fatima), répétées au fil des dizaines. De nombreuses ressources gratuites en ligne expliquent plus en détail le Rosaire et la manière de bien le prier. Les prières ci-dessous sont celles que l’on peut dire à la fin du Rosaire. Voir ci-dessous : Salut, ô Reine (Salve Regina) Salut, ô Reine, Mère de miséricorde, notre vie, notre douceur et notre espérance, salut ! Enfants d’Ève, exilés, nous crions vers vous ; vers vous nous soupirons, gémissant et pleurant dans cette vallée de larmes. Ô vous, notre avocate, tournez vers nous vos regards miséricordieux. Et, après cet exil, montrez-nous Jésus, le fruit béni de vos entrailles. Ô clémente, ô miséricordieuse, ô douce Vierge Marie. Priez pour nous, sainte Mère de Dieu, afin que nous devenions dignes des promesses du Christ. Amen."
+},
+"cpl-0020": {
+"src": "C",
+"title": "Prière de conclusion du Rosaire",
+"text": "Ô Dieu, dont le Fils unique, par sa vie, sa mort et sa résurrection, nous a acquis les récompenses de la vie éternelle, accordez-nous, nous vous en prions, qu’en méditant ces mystères du très saint Rosaire de la bienheureuse Vierge Marie, nous imitions ce qu’ils contiennent et obtenions ce qu’ils promettent. Par le même Jésus-Christ notre Seigneur. Amen."
+},
+"cpl-0021": {
+"src": "T",
+"title": "Sous l’abri de votre miséricorde (Sub tuum praesidium)",
+"text": "Sous l’abri de votre miséricorde, nous nous réfugions,\nsainte Mère de Dieu.\nNe méprisez pas nos prières quand nous sommes dans le besoin, mais de tous les dangers délivrez-nous toujours, Vierge glorieuse et bénie. Amen."
+}
+},
+"pt": {
+"cpl-0001": {
+"src": "T",
+"title": "O sinal da cruz",
+"text": "Em nome do Pai, e do Filho, e do Espírito Santo. Amém."
+},
+"cpl-0002": {
+"src": "T",
+"title": "O Triságio (forma bizantina / católica oriental)",
+"text": "Santo Deus, Santo Forte, Santo Imortal, tende piedade de nós."
+},
+"cpl-0003": {
+"src": "B",
+"title": "Bênção com água benta (ao entrar na igreja)",
+"text": "Por esta água benta e pelo vosso precioso Sangue, lavai, Senhor, todos os meus pecados."
+},
+"cpl-0004": {
+"src": "T",
+"title": "A Ave-Maria",
+"text": "Ave Maria, cheia de graça, o Senhor é convosco; bendita sois vós entre as mulheres, e bendito é o fruto do vosso ventre, Jesus. Santa Maria, Mãe de Deus, rogai por nós, pecadores, agora e na hora da nossa morte. Amém."
+},
+"cpl-0005": {
+"src": "T",
+"title": "Lembrai-vos (Memorare)",
+"text": "Lembrai-vos, ó piíssima Virgem Maria, que nunca se ouviu dizer que algum daqueles que têm recorrido à vossa proteção, implorado a vossa assistência e reclamado o vosso socorro, fosse por vós desamparado…"
+},
+"cpl-0006": {
+"src": "T",
+"title": "Salve Rainha (Salve Regina)",
+"text": "Salve, Rainha, Mãe de misericórdia, vida, doçura e esperança nossa, salve! A vós bradamos, os degredados filhos de Eva…"
+},
+"cpl-0007": {
+"src": "T",
+"title": "Pai-Nosso",
+"text": "Pai nosso, que estais no céu, santificado seja o vosso nome;\nvenha a nós o vosso reino;\nseja feita a vossa vontade, assim na terra como no céu.\nO pão nosso de cada dia nos dai hoje; perdoai-nos as nossas ofensas, assim como nós perdoamos a quem nos tem ofendido; e não nos deixeis cair em tentação, mas livrai-nos do mal. Amém."
+},
+"cpl-0009": {
+"src": "T",
+"title": "Alma de Cristo (Anima Christi)",
+"text": "Alma de Cristo, santificai-me.\nCorpo de Cristo, salvai-me.\nSangue de Cristo, inebriai-me.\nÁgua do lado de Cristo, lavai-me.\nPaixão de Cristo, confortai-me.\nÓ bom Jesus, ouvi-me.\nDentro de vossas chagas, escondei-me.\nNão permitais que eu me separe de vós.\nDo inimigo maligno, defendei-me.\nNa hora da minha morte, chamai-me, e mandai-me ir para vós, para que com os vossos santos vos louve por todos os séculos dos séculos. Amém."
+},
+"cpl-0010": {
+"src": "T",
+"title": "Comunhão espiritual (Santo Afonso Maria de Ligório)",
+"text": "Meu Jesus, eu creio que estais presente no Santíssimo Sacramento.\nAmo-vos sobre todas as coisas e desejo receber-vos em minha alma. Já que agora não posso receber-vos sacramentalmente, vinde ao menos espiritualmente ao meu coração. Abraço-vos como se já estivésseis comigo e uno-me inteiramente a vós. Não permitais que eu jamais me separe de vós. Amém."
+},
+"cpl-0011": {
+"src": "T",
+"title": "Glória ao Pai (Gloria Patri)",
+"text": "Glória ao Pai, e ao Filho, e ao Espírito Santo.\nAssim como era no princípio, agora e sempre, e por todos os séculos dos séculos. Amém."
+},
+"cpl-0012": {
+"src": "T",
+"title": "Os louvores divinos",
+"text": "Bendito seja Deus.\nBendito seja o seu santo Nome.\nBendito seja Jesus Cristo, verdadeiro Deus e verdadeiro homem.\nBendito seja o Nome de Jesus.\nBendito seja o seu sacratíssimo Coração.\nBendito seja o seu preciosíssimo Sangue.\nBendito seja Jesus no Santíssimo Sacramento do altar.\nBendito seja o Espírito Santo Paráclito.\nBendita seja a excelsa Mãe de Deus, Maria Santíssima.\nBendita seja a sua santa e imaculada Conceição.\nBendita seja a sua gloriosa Assunção.\nBendito seja o nome de Maria, Virgem e Mãe.\nBendito seja São José, seu castíssimo esposo.\nBendito seja Deus nos seus anjos e nos seus santos. Amém."
+},
+"cpl-0013": {
+"src": "T",
+"title": "Oração de Fátima (Ó meu Jesus)",
+"text": "Ó meu Jesus, perdoai-nos, livrai-nos do fogo do inferno, levai as almas todas para o céu e socorrei principalmente as que mais precisarem da vossa misericórdia. Amém."
+},
+"cpl-0014": {
+"src": "T",
+"title": "O Credo dos Apóstolos",
+"text": "Creio em Deus Pai todo-poderoso,\nCriador do céu e da terra; e em Jesus Cristo, seu único Filho, nosso Senhor, que foi concebido pelo poder do Espírito Santo; nasceu da Virgem Maria; padeceu sob Pôncio Pilatos, foi crucificado, morto e sepultado; desceu aos infernos; ressuscitou ao terceiro dia; subiu aos céus, está sentado à direita de Deus Pai todo-poderoso, donde há de vir a julgar os vivos e os mortos. Creio no Espírito Santo, na santa Igreja Católica, na comunhão dos santos, na remissão dos pecados, na ressurreição da carne, na vida eterna. Amém."
+},
+"cpl-0016": {
+"src": "B",
+"title": "Ato de contrição (forma tradicional)",
+"text": "Meu Deus, arrependo-me de todo o coração de vos ter ofendido, e detesto todos os meus pecados por causa dos vossos justos castigos, mas sobretudo porque vos ofendem, meu Deus, que sois todo bom e digno de todo o meu amor. Proponho firmemente, com a ajuda da vossa graça, não mais pecar e evitar as ocasiões próximas de pecado. Amém."
+},
+"cpl-0018": {
+"src": "T",
+"title": "A oração de Jesus / oração do publicano",
+"text": "Senhor Jesus Cristo, Filho de Deus, tende piedade de mim, pecador."
+},
+"cpl-0019": {
+"src": "B",
+"title": "O Rosário",
+"text": "O Rosário não é uma única oração, mas uma meditação tecida sobre a vida de Cristo através dos olhos de sua Mãe, feita de orações que já aparecem nesta seção (o Credo dos Apóstolos, o Pai-Nosso, a Ave-Maria, o Glória ao Pai e a Oração de Fátima), repetidas ao longo das dezenas. Há muitos recursos gratuitos na internet que explicam com mais detalhes o Rosário e como rezá-lo bem. As orações abaixo são as que podem ser rezadas no final do Rosário. Veja abaixo: Salve Rainha (Salve Regina) Salve, Rainha, Mãe de misericórdia, vida, doçura e esperança nossa, salve! A vós bradamos, os degredados filhos de Eva; a vós suspiramos, gemendo e chorando neste vale de lágrimas. Eia, pois, advogada nossa, esses vossos olhos misericordiosos a nós volvei; e depois deste desterro, mostrai-nos Jesus, bendito fruto do vosso ventre, ó clemente, ó piedosa, ó doce sempre Virgem Maria. Rogai por nós, santa Mãe de Deus, para que sejamos dignos das promessas de Cristo. Amém."
+},
+"cpl-0020": {
+"src": "C",
+"title": "Oração final do Rosário",
+"text": "Ó Deus, cujo Filho unigênito, por sua vida, morte e ressurreição, nos alcançou o prêmio da vida eterna, concedei-nos, vos pedimos, que, meditando estes mistérios do santíssimo Rosário da Bem-aventurada Virgem Maria, imitemos o que contêm e alcancemos o que prometem. Pelo mesmo Cristo, nosso Senhor. Amém."
+},
+"cpl-0021": {
+"src": "T",
+"title": "À vossa proteção (Sub tuum praesidium)",
+"text": "À vossa proteção recorremos,\nsanta Mãe de Deus.\nNão desprezeis as nossas súplicas em nossas necessidades, mas livrai-nos sempre de todos os perigos, ó Virgem gloriosa e bendita. Amém."
+}
+},
+"it": {
+"cpl-0001": {
+"src": "T",
+"title": "Il segno della croce",
+"text": "Nel nome del Padre e del Figlio e dello Spirito Santo. Amen."
+},
+"cpl-0002": {
+"src": "T",
+"title": "Il Trisagio (forma bizantina / cattolica orientale)",
+"text": "Santo Dio, Santo Forte, Santo Immortale, abbi pietà di noi."
+},
+"cpl-0003": {
+"src": "B",
+"title": "Benedizione con l’acqua santa (entrando in chiesa)",
+"text": "Per quest’acqua benedetta e per il tuo preziosissimo Sangue, lava, o Signore, tutti i miei peccati."
+},
+"cpl-0004": {
+"src": "T",
+"title": "L’Ave Maria",
+"text": "Ave, o Maria, piena di grazia, il Signore è con te. Tu sei benedetta fra le donne e benedetto è il frutto del tuo seno, Gesù. Santa Maria, Madre di Dio, prega per noi peccatori, adesso e nell’ora della nostra morte. Amen."
+},
+"cpl-0005": {
+"src": "T",
+"title": "Ricordati (Memorare)",
+"text": "Ricordati, o piissima Vergine Maria, che non si è mai udito al mondo che alcuno abbia ricorso alla tua protezione, implorato il tuo aiuto, chiesto il tuo soccorso e sia stato abbandonato…"
+},
+"cpl-0006": {
+"src": "T",
+"title": "Salve Regina",
+"text": "Salve, Regina, Madre di misericordia, vita, dolcezza e speranza nostra, salve. A te ricorriamo, esuli figli di Eva…"
+},
+"cpl-0007": {
+"src": "T",
+"title": "Padre nostro",
+"text": "Padre nostro, che sei nei cieli, sia santificato il tuo nome;\nvenga il tuo regno;\nsia fatta la tua volontà, come in cielo così in terra.\nDacci oggi il nostro pane quotidiano, e rimetti a noi i nostri debiti come noi li rimettiamo ai nostri debitori, e non c’indurre in tentazione, ma liberaci dal male. Amen."
+},
+"cpl-0009": {
+"src": "T",
+"title": "Anima di Cristo (Anima Christi)",
+"text": "Anima di Cristo, santificami.\nCorpo di Cristo, salvami.\nSangue di Cristo, inebriami.\nAcqua del costato di Cristo, lavami.\nPassione di Cristo, confortami.\nO buon Gesù, esaudiscimi.\nDentro le tue piaghe nascondimi.\nNon permettere che io mi separi da te.\nDal nemico maligno difendimi.\nNell’ora della mia morte chiamami, e comandami di venire a te, perché con i tuoi santi ti lodi nei secoli dei secoli. Amen."
+},
+"cpl-0010": {
+"src": "T",
+"title": "Comunione spirituale (sant’Alfonso Maria de’ Liguori)",
+"text": "Gesù mio, io credo che sei presente nel Santissimo Sacramento.\nTi amo sopra ogni cosa e ti desidero nell’anima mia. Poiché ora non posso riceverti sacramentalmente, vieni almeno spiritualmente nel mio cuore. Come già venuto, io ti abbraccio e tutto mi unisco a te. Non permettere che io mi abbia mai a separare da te. Amen."
+},
+"cpl-0011": {
+"src": "T",
+"title": "Gloria al Padre (Gloria Patri)",
+"text": "Gloria al Padre e al Figlio e allo Spirito Santo.\nCome era nel principio, e ora e sempre, nei secoli dei secoli. Amen."
+},
+"cpl-0012": {
+"src": "T",
+"title": "Le lodi divine",
+"text": "Dio sia benedetto.\nBenedetto il suo santo Nome.\nBenedetto Gesù Cristo, vero Dio e vero Uomo.\nBenedetto il Nome di Gesù.\nBenedetto il suo sacratissimo Cuore.\nBenedetto il suo preziosissimo Sangue.\nBenedetto Gesù nel santissimo Sacramento dell’altare.\nBenedetto lo Spirito Santo Paraclito.\nBenedetta la gran Madre di Dio, Maria santissima.\nBenedetta la sua santa e immacolata Concezione.\nBenedetta la sua gloriosa Assunzione.\nBenedetto il nome di Maria, Vergine e Madre.\nBenedetto san Giuseppe, suo castissimo sposo.\nBenedetto Dio nei suoi angeli e nei suoi santi. Amen."
+},
+"cpl-0013": {
+"src": "T",
+"title": "La preghiera di Fatima (O Gesù mio)",
+"text": "O Gesù mio, perdona le nostre colpe, preservaci dal fuoco dell’inferno, porta in cielo tutte le anime, specialmente le più bisognose della tua misericordia. Amen."
+},
+"cpl-0014": {
+"src": "T",
+"title": "Il Simbolo degli Apostoli",
+"text": "Io credo in Dio, Padre onnipotente,\nCreatore del cielo e della terra; e in Gesù Cristo, suo unico Figlio, nostro Signore, il quale fu concepito di Spirito Santo, nacque da Maria Vergine, patì sotto Ponzio Pilato, fu crocifisso, morì e fu sepolto; discese agli inferi; il terzo giorno risuscitò da morte; salì al cielo, siede alla destra di Dio Padre onnipotente; di là verrà a giudicare i vivi e i morti. Credo nello Spirito Santo, la santa Chiesa cattolica, la comunione dei santi, la remissione dei peccati, la risurrezione della carne, la vita eterna. Amen."
+},
+"cpl-0016": {
+"src": "B",
+"title": "Atto di dolore (forma tradizionale)",
+"text": "Mio Dio, mi pento di cuore di averti offeso, e detesto tutti i miei peccati a causa dei tuoi giusti castighi, ma soprattutto perché offendono te, mio Dio, che sei tutto buono e degno di tutto il mio amore. Propongo fermamente, con l’aiuto della tua grazia, di non peccare più e di fuggire le occasioni prossime di peccato. Amen."
+},
+"cpl-0018": {
+"src": "T",
+"title": "La preghiera di Gesù / preghiera del pubblicano",
+"text": "Signore Gesù Cristo, Figlio di Dio, abbi pietà di me peccatore."
+},
+"cpl-0019": {
+"src": "B",
+"title": "Il Rosario",
+"text": "Il Rosario non è una singola preghiera, ma una meditazione intessuta sulla vita di Cristo vista con gli occhi di sua Madre, composta di preghiere già presenti in questa sezione (il Simbolo degli Apostoli, il Padre nostro, l’Ave Maria, il Gloria al Padre e la preghiera di Fatima), ripetute lungo le decine. Molte risorse gratuite online spiegano più in dettaglio il Rosario e come pregarlo bene. Le preghiere qui sotto sono quelle che si possono recitare alla fine del Rosario. Vedi qui sotto: Salve Regina. Salve, Regina, Madre di misericordia, vita, dolcezza e speranza nostra, salve. A te ricorriamo, esuli figli di Eva; a te sospiriamo, gementi e piangenti in questa valle di lacrime. Orsù dunque, avvocata nostra, rivolgi a noi gli occhi tuoi misericordiosi. E mostraci, dopo questo esilio, Gesù, il frutto benedetto del tuo seno. O clemente, o pia, o dolce Vergine Maria. Prega per noi, santa Madre di Dio, perché siamo resi degni delle promesse di Cristo. Amen."
+},
+"cpl-0020": {
+"src": "C",
+"title": "Preghiera conclusiva del Rosario",
+"text": "O Dio, il cui Figlio unigenito con la sua vita, morte e risurrezione ci ha acquistato il premio della salvezza eterna, concedi a noi, te ne preghiamo, che meditando questi misteri del santissimo Rosario della beata Vergine Maria, imitiamo ciò che contengono e otteniamo ciò che promettono. Per lo stesso Cristo nostro Signore. Amen."
+},
+"cpl-0021": {
+"src": "T",
+"title": "Sotto la tua protezione (Sub tuum praesidium)",
+"text": "Sotto la tua protezione cerchiamo rifugio,\nsanta Madre di Dio.\nNon disprezzare le suppliche di noi che siamo nella prova, e liberaci sempre da ogni pericolo, o Vergine gloriosa e benedetta. Amen."
+}
+}
+}

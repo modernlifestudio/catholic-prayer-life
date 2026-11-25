@@ -1,12 +1,59 @@
+
+import 'package:flutter/foundation.dart';
+
 import '../data/app_storage.dart';
+import 'app_strings_l10n.dart';
 
 /// Labels added for this update. Prayer wording is never taken from here.
 class UiCopy {
   const UiCopy._();
 
-  static String get code => AppStorage.uiLanguage ?? 'en';
+  static const List<String> supported = <String>['en', 'es', 'fr', 'pt', 'it'];
 
-  static String t(String key) => _text[code]?[key] ?? _text['en']![key] ?? key;
+  /// Test hook: the device language used when no language is chosen.
+  @visibleForTesting
+  static String? debugSystemCode;
+
+  /// The chosen language, or the device language when "System language" is
+  /// chosen and the app supports it, otherwise English.
+  static String get code {
+    final String? chosen = AppStorage.uiLanguage;
+    if (chosen != null && supported.contains(chosen)) return chosen;
+    final String system = debugSystemCode ??
+        PlatformDispatcher.instance.locale.languageCode.toLowerCase();
+    return supported.contains(system) ? system : 'en';
+  }
+
+  static String t(String key) =>
+      _text[code]?[key] ?? appStringsL10n[code]?[key] ?? _text['en']![key] ?? key;
+
+  /// App-wide strings: [english] is the source text, shown when there is
+  /// no translation for the current language.
+  static String tr(String key, String english) {
+    final String c = code;
+    if (c == 'en') return english;
+    return appStringsL10n[c]?[key] ?? _text[c]?[key] ?? english;
+  }
+
+  static List<String> trList(String key, List<String> english) {
+    final String c = code;
+    if (c == 'en') return english;
+    final String? joined = appStringsL10n[c]?[key];
+    if (joined == null) return english;
+    return joined.split('\n\n');
+  }
+
+  static String weekday(int weekday, String english) {
+    final String? names = appStringsL10n[code]?['weekdays'];
+    if (code == 'en' || names == null) return english;
+    return names.split(',')[weekday - 1];
+  }
+
+  static String month(int month, String english) {
+    final String? names = appStringsL10n[code]?['months'];
+    if (code == 'en' || names == null) return english;
+    return names.split(',')[month - 1];
+  }
 
   /// Name of the prayer's own language. This is a label, not a translation.
   static String languageName(String contentLanguage) {

@@ -21,7 +21,11 @@ import 'candle_screen.dart';
 import 'main_shell.dart';
 import 'prayer_detail_screen.dart';
 import 'search_screen.dart';
+import '../data/prayer_l10n.dart';
 import 'settings_screen.dart';
+import '../data/app_storage.dart';
+import '../data/review_prompt.dart';
+import '../widgets/paywall_sheet.dart';
 
 class TodayScreen extends StatefulWidget {
   const TodayScreen({super.key, this.now});
@@ -34,20 +38,105 @@ class TodayScreen extends StatefulWidget {
   State<TodayScreen> createState() => _TodayScreenState();
 }
 
-class _TodayScreenState extends State<TodayScreen> {
+/// Lets the home screen know when a pushed screen (a prayer, Pray mode)
+/// is popped, so the native review prompt can be shown there and only there.
+final RouteObserver<ModalRoute<void>> homeRouteObserver =
+    RouteObserver<ModalRoute<void>>();
+
+/// Welcome-back state is decided once per app launch.
+bool? _welcomeBackDecided;
+
+@visibleForTesting
+void debugResetWelcomeBack() => _welcomeBackDecided = null;
+
+class _TodayScreenState extends State<TodayScreen> with RouteAware {
   bool _checkingNote = false;
+  bool _welcomeBack = false;
+  bool _onboardChecked = false;
 
   @override
   void initState() {
     super.initState();
+    _decideWelcomeBack();
     Entitlement.instance.addListener(_maybeShowLegacyNote);
     WidgetsBinding.instance.addPostFrameCallback((_) => _maybeShowLegacyNote());
   }
 
+  /// "Welcome back" shows once after a gap of 2 or more days. No streaks,
+  /// no counters, nothing about missed days.
+  void _decideWelcomeBack() {
+    final DateTime now = _now;
+    if (_welcomeBackDecided == null) {
+      final DateTime? last = AppStorage.lastOpen;
+      _welcomeBackDecided = last != null &&
+          DateTime(now.year, now.month, now.day)
+                  .difference(DateTime(last.year, last.month, last.day))
+                  .inDays >=
+              2;
+      AppStorage.setLastOpen(now);
+    }
+    _welcomeBack = _welcomeBackDecided!;
+  }
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final ModalRoute<dynamic>? route = ModalRoute.of(context);
+    if (route is ModalRoute<void>) homeRouteObserver.subscribe(this, route);
+  }
+
+  @override
+  void didPopNext() {
+    maybeAskOnHome(DateTime.now());
+  }
+
   @override
   void dispose() {
+    homeRouteObserver.unsubscribe(this);
     Entitlement.instance.removeListener(_maybeShowLegacyNote);
     super.dispose();
+  }
+
+  /// One welcome screen on first launch: what is free and what Complete
+  /// unlocks. No price, no timer, skippable. Complete owners never see it.
+  Future<void> _maybeShowOnboarding() async {
+    if (_onboardChecked || !mounted) return;
+    // Only on a real device store (never in widget tests), only once.
+    if (!AppStorage.isReady || AppStorage.onboardSeen) return;
+    final Entitlement entitlement = Entitlement.instance;
+    // Wait for StoreKit's answer; the entitlement listener calls back here.
+    if (!entitlement.ready) return;
+    _onboardChecked = true;
+    if (entitlement.isComplete) {
+      AppStorage.setOnboardSeen();
+      return;
+    }
+    AppStorage.setOnboardSeen();
+    final bool? seeComplete = await showDialog<bool>(
+      context: context,
+      builder: (BuildContext context) => AlertDialog(
+        key: const Key('onboarding'),
+        title: Text(AppStrings.onboardTitle),
+        content: Text(AppStrings.onboardBody),
+        actions: <Widget>[
+          TextButton(
+            onPressed: () => Navigator.of(context).pop(true),
+            child: Text(AppStrings.onboardSee),
+          ),
+          FilledButton(
+            key: const Key('onboarding-start'),
+            onPressed: () => Navigator.of(context).pop(false),
+            child: Text(AppStrings.onboardStart),
+          ),
+        ],
+      ),
+    );
+    if (!mounted) return;
+    if (seeComplete == true) {
+      await PaywallSheet.show(context);
+    } else if (seeComplete == false) {
+      _openPrayerOfTheDay();
+    }
   }
 
   /// The one-time thank-you for people who bought the app while it was paid.
@@ -56,18 +145,22 @@ class _TodayScreenState extends State<TodayScreen> {
     _checkingNote = true;
     try {
       final Entitlement entitlement = Entitlement.instance;
-      if (!await entitlement.shouldShowLegacyNote() || !mounted) return;
+      if (!await entitlement.shouldShowLegacyNote() || !mounted) {
+        await _maybeShowOnboarding();
+        return;
+      }
+      AppStorage.setOnboardSeen();
       await entitlement.markLegacyNoteShown();
       if (!mounted) return;
       await showDialog<void>(
         context: context,
         builder: (BuildContext context) => AlertDialog(
-          title: const Text(AppStrings.completeTitle),
-          content: const Text(AppStrings.legacyNote),
+          title: Text(AppStrings.completeTitle),
+          content: Text(AppStrings.legacyNote),
           actions: <Widget>[
             TextButton(
               onPressed: () => Navigator.of(context).pop(),
-              child: const Text('Thank you'),
+              child: Text(UiCopy.tr('thankYou', 'Thank you')),
             ),
           ],
         ),
@@ -106,22 +199,43 @@ class _TodayScreenState extends State<TodayScreen> {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: <Widget>[
                         _header(),
+                        if (_welcomeBack && _prayerOfDay != null) ...<Widget>[
+                          const SizedBox(height: AppSpacing.gap16),
+                          InkWell(
+                            key: const Key('welcome-back'),
+                            onTap: () {
+                              setState(() => _welcomeBack = false);
+                              _openPrayerOfTheDay();
+                            },
+                            child: Padding(
+                              padding: const EdgeInsets.symmetric(
+                                vertical: AppSpacing.gap8,
+                              ),
+                              child: Text(
+                                AppStrings.welcomeBack,
+                                style: AppTextStyles.body.copyWith(
+                                  color: AppColors.gilt,
+                                ),
+                              ),
+                            ),
+                          ),
+                        ],
                         const SizedBox(height: AppSpacing.gap24),
                         if (_prayerOfDay case final Prayer prayer) ...<Widget>[
-                          const EyebrowLabel(AppStrings.secPotd),
+                          EyebrowLabel(AppStrings.secPotd),
                           const SizedBox(height: AppSpacing.gap8),
                           _prayerOfTheDay(prayer),
                           const SizedBox(height: AppSpacing.gap16),
                         ],
                         if (AdventChristmas.isInSeason(_now)) ...<Widget>[
-                          const EyebrowLabel(AppStrings.eyebrowSeason),
+                          EyebrowLabel(AppStrings.eyebrowSeason),
                           const SizedBox(height: AppSpacing.gap8),
                           _adventCard(),
                           const SizedBox(height: AppSpacing.gap16),
                         ],
                         if (LentEaster.isInSeason(_now) &&
                             LentEaster.section() != null) ...<Widget>[
-                          const EyebrowLabel(AppStrings.eyebrowSeason),
+                          EyebrowLabel(AppStrings.eyebrowSeason),
                           const SizedBox(height: AppSpacing.gap8),
                           _lentCard(),
                           const SizedBox(height: AppSpacing.gap16),
@@ -136,7 +250,7 @@ class _TodayScreenState extends State<TodayScreen> {
                           ),
                         ),
                         const SizedBox(height: AppSpacing.gap32),
-                        const EyebrowLabel(AppStrings.secNeeds),
+                        EyebrowLabel(AppStrings.secNeeds),
                         const SizedBox(height: AppSpacing.gap8),
                         _needs(),
                         const SizedBox(height: AppSpacing.gap24),
@@ -238,10 +352,10 @@ class _TodayScreenState extends State<TodayScreen> {
         children: <Widget>[
           EyebrowLabel(prayer.category, color: _seasonColor),
           const SizedBox(height: AppSpacing.gap6),
-          Text(prayer.title, style: AppTextStyles.heading),
+          Text(PrayerL10n.title(prayer), style: AppTextStyles.heading),
           const SizedBox(height: AppSpacing.gap6),
           Text(
-            prayer.openingFragment,
+            PrayerL10n.shown(prayer).openingFragment,
             style: AppTextStyles.excerpt,
             maxLines: 1,
             overflow: TextOverflow.ellipsis,
@@ -392,9 +506,13 @@ class _TodayScreenState extends State<TodayScreen> {
     return Wrap(
       spacing: AppSpacing.gap8,
       runSpacing: AppSpacing.gap8,
-      children: AppStrings.needs
-          .map((String need) => NeedChip(need, onTap: () => _openSearch(need)))
-          .toList(),
+      children: <Widget>[
+        for (int i = 0; i < AppStrings.needsEn.length; i++)
+          NeedChip(
+            AppStrings.needs[i],
+            onTap: () => _openSearch(AppStrings.needsEn[i]),
+          ),
+      ],
     );
   }
 }

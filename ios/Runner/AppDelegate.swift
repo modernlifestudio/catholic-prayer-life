@@ -104,9 +104,28 @@ final class EntitlementBridge: NSObject {
         }
         result(nil)
       }
+    case "getBrightness":
+      Task { @MainActor in
+        result(Double(EntitlementBridge.activeScreen()?.brightness ?? 1.0))
+      }
+    case "setBrightness":
+      let value = args?["value"] as? Double ?? 1.0
+      Task { @MainActor in
+        EntitlementBridge.activeScreen()?.brightness = CGFloat(max(0.0, min(1.0, value)))
+        result(nil)
+      }
     default:
       result(FlutterMethodNotImplemented)
     }
+  }
+
+  /// The screen of the foreground window scene (Sanctuary dims it and
+  /// restores the previous brightness on exit).
+  @MainActor
+  static func activeScreen() -> UIScreen? {
+    let scenes = UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }
+    let active = scenes.first { $0.activationState == .foregroundActive } ?? scenes.first
+    return active?.screen
   }
 
   /// Raw AppTransaction facts, or nil if StoreKit could not tell (offline,

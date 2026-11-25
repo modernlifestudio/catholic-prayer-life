@@ -71,7 +71,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
       await showDialog<void>(
         context: context,
         builder: (BuildContext context) => AlertDialog(
-          content: const Text(AppStrings.restoreNothing),
+          content: Text(AppStrings.restoreNothing),
           actions: <Widget>[
             TextButton(
               onPressed: () => Navigator.of(context).pop(),
@@ -87,7 +87,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
     final Entitlement entitlement = Entitlement.instance;
     final String? price = entitlement.displayPrice;
     return <Widget>[
-      const EyebrowLabel(AppStrings.groupComplete),
+      EyebrowLabel(AppStrings.groupComplete),
       const SizedBox(height: AppSpacing.gap8),
       if (entitlement.isComplete)
         SettingsRow(
@@ -206,7 +206,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                     Text(AppStrings.settingsTitle, style: AppTextStyles.title),
                     const SizedBox(height: AppSpacing.gap24),
                     ..._completeGroup(),
-                    const EyebrowLabel(AppStrings.groupReading),
+                    EyebrowLabel(AppStrings.groupReading),
                     const SizedBox(height: AppSpacing.gap4),
                     SettingsRow(
                       AppStrings.rowTextSize,
@@ -288,9 +288,10 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       ),
                     ),
                     SettingsRow(
-                      UiCopy.t('review'),
+                      AppStrings.rateRow,
+                      key: const Key('rate-row'),
                       onTap: () => launchUrl(
-                        Uri.parse('https://apps.apple.com/app/id6820480958'),
+                        Uri.parse(AppStrings.writeReviewUrl),
                         mode: LaunchMode.externalApplication,
                       ),
                     ),
@@ -310,7 +311,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       ),
                     ),
                     const SizedBox(height: AppSpacing.gap32),
-                    const EyebrowLabel(AppStrings.groupAbout),
+                    EyebrowLabel(AppStrings.groupAbout),
                     const SizedBox(height: AppSpacing.gap4),
                     SettingsRow(
                       AppStrings.privacyPageTitle,

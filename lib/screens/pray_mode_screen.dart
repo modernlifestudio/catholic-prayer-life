@@ -13,7 +13,13 @@ import '../widgets/candle_flame.dart';
 import 'candle_screen.dart';
 import '../data/review_prompt.dart';
 import '../data/speech_service.dart';
+import '../data/prayer_l10n.dart';
 import '../widgets/light_candle_sheet.dart';
+import '../core/app_refresh.dart';
+import '../data/app_storage.dart';
+import '../data/screen_brightness.dart';
+import '../widgets/app_snack_bar.dart';
+import '../widgets/praying_for_line.dart';
 
 class PrayModeScreen extends StatefulWidget {
   const PrayModeScreen({super.key, required this.prayer});
@@ -37,7 +43,7 @@ class PrayModeScreen extends StatefulWidget {
 }
 
 class _PrayModeScreenState extends State<PrayModeScreen>
-    with TickerProviderStateMixin {
+    with TickerProviderStateMixin, WidgetsBindingObserver {
   static const Duration _flicker = Duration(milliseconds: 2800);
   static const double _glowRest = 0.18;
   static const double _awakeOffOpacity = 0.4;
@@ -47,9 +53,19 @@ class _PrayModeScreenState extends State<PrayModeScreen>
   Duration _elapsed = Duration.zero;
   bool _awake = true;
 
+  /// Sanctuary: dark candlelit palette, one step larger text, ~40% brightness.
+  bool _sanctuary = false;
+  double? _savedBrightness;
+  static const double sanctuaryBrightness = 0.4;
+  late final int _ribbonSlot = PrayingForLine.nextSlot();
+
   @override
   void initState() {
     super.initState();
+    WidgetsBinding.instance.addObserver(this);
+    if (AppStorage.sanctuaryOn) {
+      WidgetsBinding.instance.addPostFrameCallback((_) => _setSanctuary(true, tip: false));
+    }
     SystemChrome.setEnabledSystemUIMode(SystemUiMode.immersive);
     WakelockPlus.enable();
     _tick = Timer.periodic(
@@ -66,7 +82,58 @@ class _PrayModeScreenState extends State<PrayModeScreen>
   }
 
   @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (!_sanctuary) return;
+    if (state == AppLifecycleState.resumed) {
+      _dim();
+    } else if (state == AppLifecycleState.inactive ||
+        state == AppLifecycleState.paused ||
+        state == AppLifecycleState.hidden) {
+      _restoreBrightness();
+    }
+  }
+
+  Future<void> _dim() async {
+    _savedBrightness ??= await ScreenBrightness.get();
+    await ScreenBrightness.set(sanctuaryBrightness);
+  }
+
+  Future<void> _restoreBrightness() async {
+    final double? previous = _savedBrightness;
+    _savedBrightness = null;
+    if (previous != null) await ScreenBrightness.set(previous);
+  }
+
+  Future<void> _setSanctuary(bool on, {bool tip = true}) async {
+    if (!mounted) return;
+    setState(() {
+      _sanctuary = on;
+      AppColors.sanctuary = on;
+      AppColors.dark = on || _baseDark;
+    });
+    AppStorage.setSanctuaryOn(on);
+    if (on) {
+      await _dim();
+      if (tip && !AppStorage.sanctuaryTipSeen && mounted) {
+        AppStorage.setSanctuaryTipSeen();
+        showAppSnackBar(context, AppStrings.sanctuaryTip);
+      }
+    } else {
+      await _restoreBrightness();
+    }
+  }
+
+  late final bool _baseDark = AppColors.dark;
+
+  @override
   void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
+    if (_sanctuary) {
+      AppColors.sanctuary = false;
+      final double? previous = _savedBrightness;
+      if (previous != null) ScreenBrightness.set(previous);
+      WidgetsBinding.instance.addPostFrameCallback((_) => AppRefresh.bump());
+    }
     _tick?.cancel();
     _flame?.dispose();
     WakelockPlus.disable();
@@ -98,16 +165,14 @@ class _PrayModeScreenState extends State<PrayModeScreen>
   Future<void> _amen() async {
     _tick?.cancel();
     _tick = null;
-    final bool ask = recordPrayerFinished(
+    // Counts towards the native review prompt, which is only ever shown on
+    // the return to the home screen, never here.
+    recordCompletion(
       DateTime.now(),
       speaking: SpeechService.instance.isSpeaking,
     );
     if (!mounted) return;
     Navigator.of(context).pop();
-    if (ask) {
-      await Future<void>.delayed(Duration.zero);
-      await requestNativeReview(DateTime.now());
-    }
   }
 
   String get _timer {
@@ -132,6 +197,7 @@ class _PrayModeScreenState extends State<PrayModeScreen>
             const WarmWash(),
             FlameMark(controller: _flame, glowRest: _glowRest),
             _content(),
+            _sanctuaryButton(),
             _actions(),
           ],
         ),
@@ -157,10 +223,12 @@ class _PrayModeScreenState extends State<PrayModeScreen>
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.center,
               children: <Widget>[
-                for (final String line in widget.prayer.paragraphs)
+                for (final String line in PrayerL10n.shown(widget.prayer).paragraphs)
                   Text(
                     line,
-                    style: scale.scaled(AppTextStyles.prayLine),
+                    style: _sanctuary
+                        ? scale.scaledUp(AppTextStyles.prayLine)
+                        : scale.scaled(AppTextStyles.prayLine),
                     textAlign: TextAlign.center,
                   ),
                 const SizedBox(height: AppSpacing.gap16),
@@ -169,11 +237,56 @@ class _PrayModeScreenState extends State<PrayModeScreen>
                   style: scale.scaled(AppTextStyles.attribution),
                   textAlign: TextAlign.center,
                 ),
-                const SizedBox(height: AppSpacing.gap40),
+                PrayingForLine(slot: _ribbonSlot, center: true),
+                const SizedBox(height: AppSpacing.gap24),
                 Text(
                   _timer,
                   style: AppTextStyles.prayTimer,
                   textAlign: TextAlign.center,
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+
+  Widget _sanctuaryButton() {
+    return Positioned(
+      top: MediaQuery.of(context).padding.top + AppSpacing.gap8,
+      right: AppSpacing.pagePadding,
+      child: Semantics(
+        button: true,
+        toggled: _sanctuary,
+        label: _sanctuary
+            ? AppStrings.sanctuaryOnLabel
+            : AppStrings.sanctuaryOffLabel,
+        child: GestureDetector(
+          key: const Key('sanctuary'),
+          behavior: HitTestBehavior.opaque,
+          onTap: () => _setSanctuary(!_sanctuary),
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(
+              minWidth: AppSpacing.hitTarget,
+              minHeight: AppSpacing.hitTarget,
+            ),
+            child: Row(
+              mainAxisSize: MainAxisSize.min,
+              children: <Widget>[
+                Icon(
+                  _sanctuary
+                      ? Icons.local_fire_department
+                      : Icons.local_fire_department_outlined,
+                  size: 20,
+                  color: AppColors.gilt,
+                ),
+                const SizedBox(width: AppSpacing.gap6),
+                Text(
+                  AppStrings.sanctuary,
+                  style: AppTextStyles.prayAction.copyWith(
+                    color: _sanctuary ? AppColors.gilt : null,
+                  ),
                 ),
               ],
             ),

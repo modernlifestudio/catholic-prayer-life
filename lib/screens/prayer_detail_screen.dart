@@ -8,8 +8,10 @@ import '../data/free_tier.dart';
 import '../widgets/paywall_sheet.dart';
 import '../widgets/primary_button.dart';
 import '../core/app_strings.dart';
+import '../data/prayer_l10n.dart';
+import '../data/review_prompt.dart';
+import '../widgets/praying_for_line.dart';
 import '../core/ui_copy.dart';
-import '../data/app_storage.dart';
 import '../core/app_text_styles.dart';
 import '../core/saved_prayers_controller.dart';
 import '../core/text_scale_controller.dart';
@@ -77,7 +79,7 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
   void _onSpokenOffsetChanged() {
     if (!mounted) return;
     final int offset = _speech.spokenOffset.value;
-    final int paragraph = offset < 0 ? -1 : _current.paragraphAt(offset);
+    final int paragraph = offset < 0 ? -1 : PrayerL10n.shown(_current).paragraphAt(offset);
     if (paragraph == _spokenParagraph) return;
     setState(() => _spokenParagraph = paragraph);
   }
@@ -114,9 +116,10 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
       await _speech.stop();
       return;
     }
+    final Prayer shown = PrayerL10n.shown(_current);
     if (await _speech.speak(
-      _current.spokenText,
-      contentLanguage: _current.contentLanguage,
+      shown.spokenText,
+      contentLanguage: shown.contentLanguage,
     )) {
       return;
     }
@@ -191,7 +194,7 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
   }
 
   Future<void> _share() async {
-    final Prayer prayer = _current;
+    final Prayer prayer = PrayerL10n.shown(_current);
     await SharePlus.instance.share(
       ShareParams(
         text: AppStrings.shareText(
@@ -516,12 +519,31 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
         children: <Widget>[
           _counterRow(index),
           const SizedBox(height: AppSpacing.gap8),
-          Text(prayer.title, style: scale.scaled(AppTextStyles.title)),
+          Text(PrayerL10n.title(prayer), style: scale.scaled(AppTextStyles.title)),
           const SizedBox(height: AppSpacing.gap6),
           Text(
             prayer.attribution,
             style: scale.scaled(AppTextStyles.attribution),
           ),
+          if (_preview(prayer).isNotEmpty) ...<Widget>[
+            const SizedBox(height: AppSpacing.gap16),
+            ShaderMask(
+              key: const Key('locked-preview'),
+              shaderCallback: (Rect r) => const LinearGradient(
+                begin: Alignment.topCenter,
+                end: Alignment.bottomCenter,
+                colors: <Color>[Colors.black, Colors.transparent],
+                stops: <double>[0.35, 1.0],
+              ).createShader(r),
+              blendMode: BlendMode.dstIn,
+              child: Text(
+                _preview(prayer),
+                maxLines: 2,
+                overflow: TextOverflow.clip,
+                style: scale.scaled(AppTextStyles.prayerBodyLarge),
+              ),
+            ),
+          ],
           const SizedBox(height: AppSpacing.gap24),
           Row(
             children: <Widget>[
@@ -552,10 +574,37 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
     );
   }
 
-  Widget _page(Prayer prayer, int index) {
-    if (_isLocked(prayer)) return _lockedPage(prayer, index);
+  /// The opening of the book text, for the locked preview (first 2 lines).
+  String _preview(Prayer prayer) {
+    final Prayer shown = PrayerL10n.shown(prayer);
+    if (shown.paragraphs.isEmpty) return '';
+    return shown.paragraphs.first.trim();
+  }
+
+  final Set<String> _completedHere = <String>{};
+
+  bool _onScroll(ScrollNotification n, Prayer prayer) {
+    if (n is ScrollEndNotification &&
+        n.metrics.maxScrollExtent > 0 &&
+        n.metrics.extentAfter < 48) {
+      final String key = prayer.bookId ?? prayer.title;
+      if (_completedHere.add(key)) {
+        recordCompletion(DateTime.now(), speaking: _speaking);
+      }
+    }
+    return false;
+  }
+
+  late final int _ribbonSlot = PrayingForLine.nextSlot();
+
+  Widget _page(Prayer original, int index) {
+    if (_isLocked(original)) return _lockedPage(original, index);
+    final Prayer prayer = PrayerL10n.shown(original);
+    final String? sourceLine = PrayerL10n.sourceLine(original);
     final TextScaleController scale = TextScaleScope.of(context);
-    return SingleChildScrollView(
+    return NotificationListener<ScrollNotification>(
+      onNotification: (ScrollNotification n) => _onScroll(n, original),
+      child: SingleChildScrollView(
       padding: const EdgeInsets.fromLTRB(
         AppSpacing.pagePadding,
         AppSpacing.pagePadding,
@@ -570,13 +619,13 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
           Text(prayer.title, style: scale.scaled(AppTextStyles.title)),
           const SizedBox(height: AppSpacing.gap8),
           Text(
-            UiCopy.originalLanguageLine(prayer.contentLanguage),
+            sourceLine ?? UiCopy.originalLanguageLine(prayer.contentLanguage),
+            key: const Key('prayer-language-line'),
             style: AppTextStyles.secondary,
           ),
-          if (AppStorage.uiLanguage != null &&
-              AppStorage.uiLanguage != 'en') ...<Widget>[
+          if (sourceLine == null && UiCopy.code != 'en') ...<Widget>[
             const SizedBox(height: AppSpacing.gap8),
-            Text(UiCopy.t('banner'), style: AppTextStyles.secondary),
+            Text(UiCopy.t('shownInEnglish'), style: AppTextStyles.secondary),
           ],
           if (prayer.excerpt) ...<Widget>[
             const SizedBox(height: AppSpacing.gap8),
@@ -589,16 +638,27 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
           ),
           const SizedBox(height: AppSpacing.gap24),
           ..._body(prayer),
-          const SizedBox(height: AppSpacing.gap32),
-          AboutCard(eyebrow: AppStrings.aboutHead, body: prayer.aboutText),
+          const SizedBox(height: AppSpacing.gap16),
+          PrayingForLine(slot: _ribbonSlot + index),
+          const SizedBox(height: AppSpacing.gap16),
+          AboutCard(
+            eyebrow: UiCopy.code == 'en' || prayer.aboutText.isEmpty
+                ? AppStrings.aboutHead
+                : '${AppStrings.aboutHead} · ${UiCopy.t('aboutInEnglish')}',
+            body: prayer.aboutText,
+          ),
           const SizedBox(height: AppSpacing.gap24),
         ],
       ),
+    ),
     );
   }
 
   bool _isBeingSpoken(Prayer prayer, int paragraph) =>
-      _speaking && identical(prayer, _current) && paragraph == _spokenParagraph;
+      _speaking &&
+      (identical(prayer, _current) ||
+          (prayer.bookId != null && prayer.bookId == _current.bookId)) &&
+      paragraph == _spokenParagraph;
 
   List<Widget> _body(Prayer prayer) {
     final TextScaleController scale = TextScaleScope.of(context);

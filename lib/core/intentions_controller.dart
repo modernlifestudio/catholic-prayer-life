@@ -27,12 +27,12 @@ class IntentionsController extends ChangeNotifier {
 
   /// Adds a new name. Returns the stored name, or null if it was blank.
   /// A name that is already on the list is reused, not duplicated.
-  String? add(String name) {
+  String? add(String name, {DateTime? date}) {
     final String clean = name.trim();
     if (clean.isEmpty) return null;
     final int existing = _indexOf(clean);
     if (existing >= 0) return _items[existing].name;
-    _items.add(Intention(name: clean));
+    _items.add(Intention(name: clean, addedAt: DateTime.now(), date: date));
     notifyListeners();
     return clean;
   }
@@ -42,6 +42,36 @@ class IntentionsController extends ChangeNotifier {
     if (i < 0) return;
     _items[i] = _items[i].lit(at ?? DateTime.now());
     notifyListeners();
+  }
+
+  void setDate(String name, DateTime? date) {
+    final int i = _indexOf(name);
+    if (i < 0) return;
+    _items[i] = date == null
+        ? _items[i].copyWith(clearDate: true)
+        : _items[i].copyWith(date: date);
+    notifyListeners();
+  }
+
+  void setAnswered(String name, bool answered, {DateTime? at}) {
+    final int i = _indexOf(name);
+    if (i < 0) return;
+    _items[i] = answered
+        ? _items[i].copyWith(answeredAt: at ?? DateTime.now())
+        : _items[i].copyWith(clearAnswered: true);
+    notifyListeners();
+  }
+
+  /// Open (not answered) intentions, in the order they were added.
+  List<Intention> get open =>
+      _items.where((Intention i) => !i.answered).toList(growable: false);
+
+  /// The intention for the "Praying for" line: rotates one per prayer.
+  /// Null when there is no open intention (nothing is shown).
+  Intention? nextForRibbon({required int index}) {
+    final List<Intention> o = open;
+    if (o.isEmpty) return null;
+    return o[index % o.length];
   }
 
   void remove(String name) {

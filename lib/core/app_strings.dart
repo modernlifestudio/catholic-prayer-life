@@ -1,3 +1,5 @@
+import 'ui_copy.dart';
+
 class AppStrings {
   const AppStrings._();
 
@@ -12,9 +14,13 @@ class AppStrings {
   static const int greetingEveningFrom = 17;
 
   static String greetingFor(int hour) {
-    if (hour < greetingAfternoonFrom) return greetingMorning;
-    if (hour < greetingEveningFrom) return greetingAfternoon;
-    return greetingEvening;
+    if (hour < greetingAfternoonFrom) {
+      return UiCopy.tr('greetingMorning', greetingMorning);
+    }
+    if (hour < greetingEveningFrom) {
+      return UiCopy.tr('greetingAfternoon', greetingAfternoon);
+    }
+    return UiCopy.tr('greetingEvening', greetingEvening);
   }
 
   static const List<String> weekdayNames = <String>[
@@ -43,174 +49,162 @@ class AppStrings {
   ];
 
   static String dateEyebrow(DateTime day, String season) {
-    final String weekday = weekdayNames[day.weekday - 1];
-    final String month = monthNames[day.month - 1];
-    return '$weekday ${day.day} $month · $season';
+    final String weekday = UiCopy.weekday(day.weekday, weekdayNames[day.weekday - 1]);
+    final String month = UiCopy.month(day.month, monthNames[day.month - 1]);
+    if (UiCopy.code == 'en') return '$weekday ${day.day} $month · $season';
+    return '$weekday ${day.day} ${UiCopy.tr('dateOf', '')}$month · $season';
   }
 
-  static const String seasonAdvent = 'Advent';
-  static const String seasonChristmas = 'Christmas';
-  static const String seasonLent = 'Lent';
-  static const String seasonEaster = 'Easter';
-  static const String seasonPentecost = 'Pentecost';
-  static const String seasonOrdinary = 'Ordinary Time';
+  static String get seasonAdvent => UiCopy.tr('seasonAdvent', 'Advent');
+  static String get seasonChristmas => UiCopy.tr('seasonChristmas', 'Christmas');
+  static String get seasonLent => UiCopy.tr('seasonLent', 'Lent');
+  static String get seasonEaster => UiCopy.tr('seasonEaster', 'Easter');
+  static String get seasonPentecost => UiCopy.tr('seasonPentecost', 'Pentecost');
+  static String get seasonOrdinary => UiCopy.tr('seasonOrdinary', 'Ordinary Time');
 
-  static const String adventChristmasTitle = 'Advent & Christmas';
-  static const String adventChristmasAction = 'Open';
-  static const String fromTheBook = 'From the book';
-  static const String adventChristmasCardMeta =
-      'Prayer for Advent · Prayer for Christmas';
+  static String get adventChristmasTitle => UiCopy.tr('adventChristmasTitle', 'Advent & Christmas');
+  static String get adventChristmasAction => UiCopy.tr('adventChristmasAction', 'Open');
+  static String get fromTheBook => UiCopy.tr('fromTheBook', 'From the book');
+  static String get adventChristmasCardMeta => UiCopy.tr('adventChristmasCardMeta', 'Prayer for Advent · Prayer for Christmas');
 
-  static const String lentEasterTitle = 'Lent & Easter';
-  static const String lentEasterCardMeta =
-      'Lent · Holy Week · Easter, from the book';
+  static String get lentEasterTitle => UiCopy.tr('lentEasterTitle', 'Lent & Easter');
+  static String get lentEasterCardMeta => UiCopy.tr('lentEasterCardMeta', 'Lent · Holy Week · Easter, from the book');
 
   // Prayer Life Complete (paywall copy as approved, exact).
-  static const String completeTitle = 'Prayer Life Complete';
-  static const String paywallHeadline =
-      'Free to start. One purchase unlocks everything. No subscription, ever.';
-  static const List<String> paywallBullets = <String>[
+  static String get completeTitle => UiCopy.tr('completeTitle', 'Prayer Life Complete');
+  static String get paywallHeadline => UiCopy.tr('paywallHeadline', 'Free to start. One purchase unlocks everything. No subscription, ever.');
+  static List<String> get paywallBullets => UiCopy.trList('paywallBullets', const <String>[
     'Every prayer from the book, in every need',
     'Unlimited intentions, candles and favourites',
     'Everything we add later, at no extra cost',
     'Shared with your family through Family Sharing',
-  ];
-  static String paywallBuy(String displayPrice) =>
-      'Unlock everything for $displayPrice';
-  static const String paywallBuyLoading = 'Unlock everything';
-  static const String paywallUnavailable =
-      'The App Store is not available right now. Please try again later.';
-  static const String restorePurchases = 'Restore Purchases';
-  static const String paywallDismiss = 'Not now';
-  static const String paywallFooter =
-      'One-time purchase, charged to your Apple Account. No subscription and no renewal.';
-  static const String lockedSheetTitle =
-      'This prayer is part of Prayer Life Complete';
-  static const String lockedSheetBody =
-      "You can still read today's prayer and the free prayers in every need.";
-  static const String secondIntentionPrompt =
-      'Keep more than one intention with Prayer Life Complete.';
-  static const String moreFavouritesPrompt =
-      'Keep more than five favourites with Prayer Life Complete.';
-  static const String settingsCardTitle = 'Unlock everything, once';
-  static String settingsCardBody(String displayPrice) =>
-      'Every prayer, unlimited intentions and candles. $displayPrice, one time.';
-  static const String settingsCardBodyNoPrice =
-      'Every prayer, unlimited intentions and candles. One time.';
-  static const String completeUnlocked = 'Unlocked';
-  static const String legacyNote =
-      'Thank you for supporting Catholic Prayer Life from the start. You have Prayer Life Complete, for good.';
-  static const String restoreSuccess =
-      'Prayer Life Complete is unlocked on this iPhone.';
-  static const String restoreNothing =
-      'No purchase found for this Apple Account. If you bought the app before it was free, email hello@modernlife.studio and we will sort it.';
-  static const String purchasePending =
-      'Your purchase is waiting for approval. It will unlock as soon as it is approved.';
-  static const String purchaseFailed =
-      'The purchase did not go through. You have not been charged.';
-  static const String lockedLabel = 'Part of Prayer Life Complete';
-  static const String groupComplete = 'PRAYER LIFE COMPLETE';
+    ]);
+  static String paywallBuy(String displayPrice) => UiCopy.tr(
+    'paywallBuy',
+    'Unlock everything for {0}',
+  ).replaceAll('{0}', displayPrice);
+  static String get paywallBuyLoading => UiCopy.tr('paywallBuyLoading', 'Unlock everything');
+  static String get paywallUnavailable => UiCopy.tr('paywallUnavailable', 'The App Store is not available right now. Please try again later.');
+  static String get restorePurchases => UiCopy.tr('restorePurchases', 'Restore Purchases');
+  static String get paywallDismiss => UiCopy.tr('paywallDismiss', 'Not now');
+  static String get paywallFooter => UiCopy.tr('paywallFooter', 'One-time purchase, charged to your Apple Account. No subscription and no renewal.');
+  static String get lockedSheetTitle => UiCopy.tr('lockedSheetTitle', 'This prayer is part of Prayer Life Complete');
+  static String get lockedSheetBody => UiCopy.tr('lockedSheetBody', "You can still pray today's prayer and the essential Catholic prayers for free.");
+  static String get secondIntentionPrompt => UiCopy.tr('secondIntentionPrompt', 'Keep more than one intention with Prayer Life Complete.');
+  static String get moreFavouritesPrompt => UiCopy.tr('moreFavouritesPrompt', 'Save favourites with Prayer Life Complete.');
+  static String get settingsCardTitle => UiCopy.tr('settingsCardTitle', 'Unlock everything, once');
+  static String settingsCardBody(String displayPrice) => UiCopy.tr(
+    'settingsCardBody',
+    'Every prayer, unlimited intentions and candles. {0}, one time.',
+  ).replaceAll('{0}', displayPrice);
+  static String get settingsCardBodyNoPrice => UiCopy.tr('settingsCardBodyNoPrice', 'Every prayer, unlimited intentions and candles. One time.');
+  static String get completeUnlocked => UiCopy.tr('completeUnlocked', 'Unlocked');
+  static String get legacyNote => UiCopy.tr('legacyNote', 'Thank you for supporting Catholic Prayer Life from the start. You have Prayer Life Complete, for good.');
+  static String get restoreSuccess => UiCopy.tr('restoreSuccess', 'Prayer Life Complete is unlocked on this iPhone.');
+  static String get restoreNothing => UiCopy.tr('restoreNothing', 'No purchase found for this Apple Account. If you bought the app before it was free, email hello@modernlife.studio and we will sort it.');
+  static String get purchasePending => UiCopy.tr('purchasePending', 'Your purchase is waiting for approval. It will unlock as soon as it is approved.');
+  static String get purchaseFailed => UiCopy.tr('purchaseFailed', 'The purchase did not go through. You have not been charged.');
+  static String get lockedLabel => UiCopy.tr('lockedLabel', 'Part of Prayer Life Complete');
+  static String get groupComplete => UiCopy.tr('groupComplete', 'PRAYER LIFE COMPLETE');
 
-  static const String secPotd = 'PRAYER OF THE DAY';
-  static const String potdAction = 'Pray now';
+  static String get secPotd => UiCopy.tr('secPotd', 'PRAYER OF THE DAY');
+  static String get potdAction => UiCopy.tr('potdAction', 'Pray now');
 
   static String potdDuration(int minutes) => '· $minutes min';
 
-  static const String secNeeds = 'WHAT DO YOU NEED TODAY?';
-  static const List<String> needs = <String>[
+  static String get secNeeds => UiCopy.tr('secNeeds', 'WHAT DO YOU NEED TODAY?');
+  static List<String> get needs => UiCopy.trList('needs', needsEn);
+  static const List<String> needsEn = <String>[
     'Anxiety',
     'Grief',
     'Healing',
     'Guidance',
     'Gratitude',
     'Protection',
-  ];
+    ];
 
-  static const String findTitle = 'Find a prayer';
+  static String get findTitle => UiCopy.tr('findTitle', 'Find a prayer');
   static String findMeta(int prayers, int sections) =>
-      '$prayers ${prayers == 1 ? 'prayer' : 'prayers'} · '
-      '$sections ${sections == 1 ? 'section' : 'sections'}';
-  static const String secByNeed = 'BY NEED';
+      '$prayers ${prayers == 1 ? UiCopy.tr('prayerOne', 'prayer') : UiCopy.tr('prayerMany', 'prayers')} · '
+      '$sections ${sections == 1 ? UiCopy.tr('sectionOne', 'section') : UiCopy.tr('sectionMany', 'sections')}';
+  static String get secByNeed => UiCopy.tr('secByNeed', 'BY NEED');
 
   static const String searchQuery = "i can't sleep";
   static const String _resultsMetaSuffix = 'PRAYERS · CLOSEST FIRST';
   static const String searchResultsMeta = '18 $_resultsMetaSuffix';
 
-  static String searchResultsMetaFor(int count) => '$count $_resultsMetaSuffix';
+  static String searchResultsMetaFor(int count) =>
+      '$count ${UiCopy.tr('resultsMetaSuffix', _resultsMetaSuffix)}';
 
-  static const String secPlainly = 'OR TELL IT PLAINLY';
-  static const String chipMoney = "I'm worried about money";
-  static const String chipIll = 'Someone is ill';
+  static String get secPlainly => UiCopy.tr('secPlainly', 'OR TELL IT PLAINLY');
+  static String get chipMoney => UiCopy.tr('chipMoney', "I'm worried about money");
+  static String get chipIll => UiCopy.tr('chipIll', 'Someone is ill');
   static const String clearGlyph = '✕';
-  static const String clearTooltip = 'Clear search';
+  static String get clearTooltip => UiCopy.tr('clearTooltip', 'Clear search');
 
-  static const String emptyLine = 'No prayers found for that.';
-  static const String emptyPrompt =
-      'Try a feeling, a saint, or a psalm number.';
+  static String get emptyLine => UiCopy.tr('emptyLine', 'No prayers found for that.');
+  static String get emptyPrompt => UiCopy.tr('emptyPrompt', 'Try a feeling, a saint, or a psalm number.');
 
-  static const String backFind = 'Find';
+  static String get backFind => UiCopy.tr('backFind', 'Find');
   static const String backGlyph = '‹';
   static const String sectionEyebrow = 'SECTION ';
   static const String needsMetaFormat = '{needs} needs · {prayers} prayers';
 
   static String sectionEyebrowFor(String numeral) => '$sectionEyebrow$numeral';
 
-  static String needsMeta(int needs, int prayers) => needsMetaFormat
+  static String needsMeta(int needs, int prayers) => UiCopy.tr('needsMetaFormat', needsMetaFormat)
       .replaceFirst('{needs}', '$needs')
       .replaceFirst('{prayers}', '$prayers');
 
-  static const String actAwake = 'Screen stays awake';
-  static const String actMaySleep = 'Screen may sleep';
-  static const String actAmen = 'Amen';
-  static const String actLight = 'Light for someone';
-  static const String timerPrefix = 'CANDLE LIT · ';
+  static String get actAwake => UiCopy.tr('actAwake', 'Screen stays awake');
+  static String get actMaySleep => UiCopy.tr('actMaySleep', 'Screen may sleep');
+  static String get actAmen => UiCopy.tr('actAmen', 'Amen');
+  static String get actLight => UiCopy.tr('actLight', 'Light for someone');
+  static String get timerPrefix => UiCopy.tr('timerPrefix', 'CANDLE LIT · ');
 
-  static const String backSearch = 'Search';
-  static const String backSaved = 'Saved';
+  static String get backSearch => UiCopy.tr('backSearch', 'Search');
+  static String get backSaved => UiCopy.tr('backSaved', 'Saved');
   static const String textSize = 'Aa';
-  static const String prevPrayer = 'Previous prayer';
-  static const String nextPrayer = 'Next prayer';
-  static const String aboutHead = 'ABOUT THE PRAYER';
-  static const String actListen = 'Listen';
+  static String get prevPrayer => UiCopy.tr('prevPrayer', 'Previous prayer');
+  static String get nextPrayer => UiCopy.tr('nextPrayer', 'Next prayer');
+  static String get aboutHead => UiCopy.tr('aboutHead', 'ABOUT THE PRAYER');
+  static String get actListen => UiCopy.tr('actListen', 'Listen');
 
-  static const String actStop = 'Stop';
+  static String get actStop => UiCopy.tr('actStop', 'Stop');
 
-  static const String actShare = 'Share';
-  static const String actRemind = 'Remind';
-  static const String actPray = 'Pray';
-  static const String saveTooltip = 'Save this prayer';
+  static String get actShare => UiCopy.tr('actShare', 'Share');
+  static String get actRemind => UiCopy.tr('actRemind', 'Remind');
+  static String get actPray => UiCopy.tr('actPray', 'Pray');
+  static String get saveTooltip => UiCopy.tr('saveTooltip', 'Save this prayer');
 
-  static const String speechUnavailable =
-      "Audio isn't available on this device.";
+  static String get speechUnavailable => UiCopy.tr('speechUnavailable', "Audio isn't available on this device.");
 
   static const String shareFooter = 'From Catholic Prayer Life';
 
   static String shareText(String title, String attribution, String body) =>
       '$title\n$attribution\n\n$body\n\n$shareFooter';
 
-  static const String remindInAnHour = 'In 1 hour';
-  static const String remindThisEvening = 'This evening (7pm)';
-  static const String remindTomorrowMorning = 'Tomorrow morning (8am)';
-  static const String remindPickTime = 'Pick a time';
+  static String get remindInAnHour => UiCopy.tr('remindInAnHour', 'In 1 hour');
+  static String get remindThisEvening => UiCopy.tr('remindThisEvening', 'This evening (7pm)');
+  static String get remindTomorrowMorning => UiCopy.tr('remindTomorrowMorning', 'Tomorrow morning (8am)');
+  static String get remindPickTime => UiCopy.tr('remindPickTime', 'Pick a time');
 
-  static String reminderSetFor(String time) => 'Reminder set for $time';
+  static String reminderSetFor(String time) =>
+      UiCopy.tr('reminderSetFor', 'Reminder set for {0}').replaceAll('{0}', time);
 
-  static const String reminderNeedsPermission =
-      'Reminders need notification permission.';
+  static String get reminderNeedsPermission => UiCopy.tr('reminderNeedsPermission', 'Reminders need notification permission.');
 
-  static const String reminderBlocked =
-      'Notifications are off for this app. Turn them on in Settings.';
+  static String get reminderBlocked => UiCopy.tr('reminderBlocked', 'Notifications are off for this app. Turn them on in Settings.');
 
-  static const String reminderOpenSettings = 'Settings';
+  static String get reminderOpenSettings => UiCopy.tr('reminderOpenSettings', 'Settings');
 
-  static const String reminderTimePassed = 'That time has already passed.';
-  static const String unmatchedReminderTitle = 'Reminder';
-  static const String unmatchedReminderBody =
-      'This reminder could not be matched to a prayer. '
-      'A different prayer was not opened.';
-  static const String unmatchedReminderClose = 'Close';
+  static String get reminderTimePassed => UiCopy.tr('reminderTimePassed', 'That time has already passed.');
+  static String get unmatchedReminderTitle => UiCopy.tr('unmatchedReminderTitle', 'Reminder');
+  static String get unmatchedReminderBody => UiCopy.tr('unmatchedReminderBody', 'This reminder could not be matched to a prayer. '
+      'A different prayer was not opened.');
+  static String get unmatchedReminderClose => UiCopy.tr('unmatchedReminderClose', 'Close');
 
-  static const String reminderFailed = 'That reminder could not be set.';
+  static String get reminderFailed => UiCopy.tr('reminderFailed', 'That reminder could not be set.');
 
   static String prayerCounter(String need, int index, int total) {
     String label = need.trim();
@@ -218,52 +212,56 @@ class AppStrings {
     if (prefix.hasMatch(label)) {
       label = label.replaceFirst(prefix, '');
     }
+    if (UiCopy.code != 'en') {
+      return '${need.trim().toUpperCase()} · $index / $total';
+    }
     return 'PRAYER FOR ${label.toUpperCase()} · $index OF $total';
   }
 
-  static const String backToday = 'Today';
-  static const String settingsTitle = 'Settings';
-  static const String groupReading = 'READING';
-  static const String groupAbout = 'ABOUT';
-  static const String rowTextSize = 'Text size';
-  static const String rowDailyPrayer = 'Daily prayer';
-  static const String rowReminder = 'Reminder time';
-  static const String rowAbout = 'About this app';
-  static const String rowSources = 'Sources & credits';
-  static const String rowContact = 'Contact';
+  static String get backToday => UiCopy.tr('backToday', 'Today');
+  static String get settingsTitle => UiCopy.tr('settingsTitle', 'Settings');
+  static String get groupReading => UiCopy.tr('groupReading', 'READING');
+  static String get groupAbout => UiCopy.tr('groupAbout', 'ABOUT');
+  static String get rowTextSize => UiCopy.tr('rowTextSize', 'Text size');
+  static String get rowDailyPrayer => UiCopy.tr('rowDailyPrayer', 'Daily prayer');
+  static String get rowReminder => UiCopy.tr('rowReminder', 'Reminder time');
+  static String get rowAbout => UiCopy.tr('rowAbout', 'About this app');
+  static String get rowSources => UiCopy.tr('rowSources', 'Sources & credits');
+  static String get rowContact => UiCopy.tr('rowContact', 'Contact');
   static const String chevronGlyph = '\u203A';
   static const String stepperGlyph = 'A';
-  static const String stepperSmaller = 'Smaller text';
-  static const String stepperLarger = 'Larger text';
+  static String get stepperSmaller => UiCopy.tr('stepperSmaller', 'Smaller text');
+  static String get stepperLarger => UiCopy.tr('stepperLarger', 'Larger text');
   static const String timeAm = 'AM';
   static const String timePm = 'PM';
 
   static String timeLabel(int hour, int minute) {
+    if (UiCopy.code != 'en') {
+      return '${hour.toString().padLeft(2, '0')}:${minute.toString().padLeft(2, '0')}';
+    }
     final int h = hour % 12 == 0 ? 12 : hour % 12;
     final String m = minute.toString().padLeft(2, '0');
     return '$h:$m ${hour < 12 ? timeAm : timePm}';
   }
 
-  static const String savedTitle = 'Saved';
-  static const String segPrayers = 'Prayers';
-  static const String segIntentions = 'Intentions';
-  static const String swipeRemove = 'Remove';
+  static String get savedTitle => UiCopy.tr('savedTitle', 'Saved');
+  static String get segPrayers => UiCopy.tr('segPrayers', 'Prayers');
+  static String get segIntentions => UiCopy.tr('segIntentions', 'Intentions');
+  static String get swipeRemove => UiCopy.tr('swipeRemove', 'Remove');
 
-  static const String savedSwipeHint = 'Tap a row to swipe it open';
+  static String get savedSwipeHint => UiCopy.tr('savedSwipeHint', 'Tap a row to swipe it open');
 
-  static const String emptyPrayersLead = 'Nothing saved yet.';
-  static const String emptyPrayersBody =
-      'Prayers you save will be here, ready when you need them.';
-  static const String emptyPrayersLink = 'Find a prayer';
+  static String get emptyPrayersLead => UiCopy.tr('emptyPrayersLead', 'Nothing saved yet.');
+  static String get emptyPrayersBody => UiCopy.tr('emptyPrayersBody', 'Prayers you save will be here, ready when you need them.');
+  static String get emptyPrayersLink => UiCopy.tr('emptyPrayersLink', 'Find a prayer');
 
-  static const String emptyIntentionsLead = 'No one on your list yet.';
-  static const String emptyIntentionsBody =
-      'Light a candle for someone and their name stays here.';
-  static const String emptyIntentionsLink = 'Add an intention';
+  static String get emptyIntentionsLead => UiCopy.tr('emptyIntentionsLead', 'No one on your list yet.');
+  static String get emptyIntentionsBody => UiCopy.tr('emptyIntentionsBody', 'Light a candle for someone and their name stays here.');
+  static String get emptyIntentionsLink => UiCopy.tr('emptyIntentionsLink', 'Add an intention');
 
   static String intentionMeta(int lit, String when) => lit == 0
-      ? 'not lit yet'
-      : 'lit $lit ${lit == 1 ? 'time' : 'times'} · $when';
+      ? UiCopy.tr('notLitYet', 'not lit yet')
+      : '${UiCopy.tr(lit == 1 ? 'litOnce' : 'litTimes', lit == 1 ? 'lit {0} time' : 'lit {0} times').replaceAll('{0}', '$lit')} · $when';
 
   static const List<String> _months = <String>[
     'January', 'February', 'March', 'April', 'May', 'June', 'July',
@@ -275,23 +273,24 @@ class AppStrings {
     final DateTime day = DateTime(at.year, at.month, at.day);
     final DateTime today = DateTime(now.year, now.month, now.day);
     final int days = today.difference(day).inDays;
-    if (days <= 0) return 'today';
-    if (days == 1) return 'yesterday';
+    if (days <= 0) return UiCopy.tr('today', 'today');
+    if (days == 1) return UiCopy.tr('yesterday', 'yesterday');
     return '${at.day} ${_months[at.month - 1]}';
   }
 
-  static const String addIntention = 'Add an intention';
-  static const String addIntentionTitle = 'Who are you praying for?';
-  static const String addIntentionHint = 'A name or a cause';
-  static const String addIntentionConfirm = 'Add';
-  static const String addIntentionCancel = 'Cancel';
+  static String get addIntention => UiCopy.tr('addIntention', 'Add an intention');
+  static String get addIntentionTitle => UiCopy.tr('addIntentionTitle', 'Who are you praying for?');
+  static String get addIntentionHint => UiCopy.tr('addIntentionHint', 'A name or a cause');
+  static String get addIntentionConfirm => UiCopy.tr('addIntentionConfirm', 'Add');
+  static String get addIntentionCancel => UiCopy.tr('addIntentionCancel', 'Cancel');
 
-  static const String lightSheetTitle = 'Light a candle for…';
-  static const String lightSheetNew = 'Someone new';
+  static String get lightSheetTitle => UiCopy.tr('lightSheetTitle', 'Light a candle for…');
+  static String get lightSheetNew => UiCopy.tr('lightSheetNew', 'Someone new');
   static const String lightSheetLight = 'Light';
-  static String candleLitFor(String name) => 'A candle is lit for $name.';
+  static String candleLitFor(String name) =>
+      UiCopy.tr('candleLitFor', 'A candle is lit for {0}.').replaceAll('{0}', name);
 
-  static String privacyPageTitle = "Pricacy Policy";
+  static String privacyPageTitle = "Privacy Policy";
   static String privacyPolicyText = "Privacy Policy – Catholic Prayer Life";
   static String effective = "Effective date:";
   static String date = " October 15, 2026";
@@ -390,47 +389,43 @@ class AppStrings {
   static String preferWriteText =
       "Email is the best way to reach us. We read every message and reply as promptly as we can.";
 
-  static const String aboutPageTitle = 'About this app';
-  static const List<String> aboutPageBody = <String>[
+  static String get aboutPageTitle => UiCopy.tr('aboutPageTitle', 'About this app');
+  static List<String> get aboutPageBody => UiCopy.trList('aboutPageBody', const <String>[
     'A quiet place to pray, whatever the day has brought you.',
     'Browse prayers by what you need, save the ones you return to, and '
         'light a candle for the people on your heart.',
     'Everything works offline, and nothing you do here leaves your phone.',
-  ];
+    ]);
 
-  static const String sourcesTitle = 'Sources & credits';
-  static const List<String> sourcesBody = <String>[
+  static String get sourcesTitle => UiCopy.tr('sourcesTitle', 'Sources & credits');
+  static List<String> get sourcesBody => UiCopy.trList('sourcesBody', const <String>[
     'Each prayer names its author or tradition beneath its title. Texts are '
         'traditional prayers of the Catholic Church and writings of the '
         'saints, many from the Liturgy of the Hours.',
     'Typeface: EB Garamond, used under the SIL Open Font License.',
-  ];
+    ]);
 
   static const String contactTitle = 'Contact';
   static const String contactEmail = 'hello@modernlife.studio';
-  static const List<String> contactBody = <String>[
+  static List<String> get contactBody => UiCopy.trList('contactBody', const <String>[
     'Questions, corrections or a prayer you would like to see here? '
         'We would love to hear from you.',
-  ];
+    ]);
 
-  static const String emptySectionLine =
-      'Prayers for this section are on their way.';
-  static const String emptySectionPrompt =
-      'Until then, browse every need in Find.';
-  static const String emptySectionLink = 'Find';
+  static String get emptySectionLine => UiCopy.tr('emptySectionLine', 'Prayers for this section are on their way.');
+  static String get emptySectionPrompt => UiCopy.tr('emptySectionPrompt', 'Until then, browse every need in Find.');
+  static String get emptySectionLink => UiCopy.tr('emptySectionLink', 'Find');
 
-  static const String emptyNeedLine = 'Prayers for this need are on their way.';
-  static const String emptyNeedPrompt =
-      'Until then, browse every need in Find.';
-  static const String emptyNeedLink = 'Find';
+  static String get emptyNeedLine => UiCopy.tr('emptyNeedLine', 'Prayers for this need are on their way.');
+  static String get emptyNeedPrompt => UiCopy.tr('emptyNeedPrompt', 'Until then, browse every need in Find.');
+  static String get emptyNeedLink => UiCopy.tr('emptyNeedLink', 'Find');
 
   static const String notifChannelId = 'prayers';
-  static const String notifChannelName = 'Prayers';
-  static const String notifChannelDescription =
-      'One prayer each morning, at the time you choose.';
-  static const String notifTitle = 'Prayer of the day';
+  static String get notifChannelName => UiCopy.tr('notifChannelName', 'Prayers');
+  static String get notifChannelDescription => UiCopy.tr('notifChannelDescription', 'One prayer each morning, at the time you choose.');
+  static String get notifTitle => UiCopy.tr('notifTitle', 'Prayer of the day');
 
-  static const String notifOneOffTitle = 'A prayer for you';
+  static String get notifOneOffTitle => UiCopy.tr('notifOneOffTitle', 'A prayer for you');
 
   static String notifBody(String title, String fragment) {
     const int limit = 100;
@@ -439,24 +434,23 @@ class AppStrings {
     return '${joined.substring(0, limit - 1).trimRight()}…';
   }
 
-  static const String prePromptTitle = 'A prayer each morning?';
-  static const String prePromptBody =
-      'We can send one prayer a day, at a time you choose. '
-      'No other notifications, ever.';
-  static const String prePromptYes = 'Yes';
-  static const String prePromptNo = 'Not now';
+  static String get prePromptTitle => UiCopy.tr('prePromptTitle', 'A prayer each morning?');
+  static String get prePromptBody => UiCopy.tr('prePromptBody', 'We can send one prayer a day, at a time you choose. '
+      'No other notifications, ever.');
+  static String get prePromptYes => UiCopy.tr('prePromptYes', 'Yes');
+  static String get prePromptNo => UiCopy.tr('prePromptNo', 'Not now');
 
-  static const String tabToday = 'Today';
-  static const String tabFind = 'Find';
-  static const String tabSaved = 'Saved';
+  static String get tabToday => UiCopy.tr('tabToday', 'Today');
+  static String get tabFind => UiCopy.tr('tabFind', 'Find');
+  static String get tabSaved => UiCopy.tr('tabSaved', 'Saved');
 
   static const String eyebrowSections = 'Sections';
   static const String eyebrowNeeds = 'Pray for';
-  static const String eyebrowSeason = 'Season';
+  static String get eyebrowSeason => UiCopy.tr('eyebrowSeason', 'Season');
   static const String eyebrowPrayers = 'Prayers';
   static const String eyebrowSource = 'Source';
 
-  static const String actionBack = 'Back';
+  static String get actionBack => UiCopy.tr('actionBack', 'Back');
   static const String actionSave = 'Save';
   static const String actionSaved = 'Saved';
   static const String actionShare = 'Share';
@@ -465,7 +459,7 @@ class AppStrings {
   static const String actionRetry = 'Try again';
   static const String actionDone = 'Done';
 
-  static const String searchHint = 'Search a need, saint or psalm';
+  static String get searchHint => UiCopy.tr('searchHint', 'Search a need, saint or psalm');
   static const String searchNoResultsTitle = 'No prayers found';
   static const String searchNoResultsBody =
       'Try a different word, or browse by need.';
@@ -482,10 +476,62 @@ class AppStrings {
       'Something went wrong reading the prayer library.';
   static const String errorPdfMissing = 'This prayer has no PDF.';
 
-  static const String settingsTooltip = 'Settings';
+  static String get settingsTooltip => UiCopy.tr('settingsTooltip', 'Settings');
 
   static const String aboutTitle = 'About';
   static const String aboutBody =
       'A reference collection of traditional Catholic prayers, '
       'gathered for daily use.';
+
+  // 1.1.1
+  static String get onboardTitle =>
+      UiCopy.tr('onboardTitle', 'Welcome to Catholic Prayer Life');
+  static String get onboardBody => UiCopy.tr(
+    'onboardBody',
+    "Today's prayer, the essential Catholic prayers and one intention are free. "
+        'Prayer Life Complete unlocks every prayer in the book with one purchase. '
+        'No subscription, ever.',
+  );
+  static String get onboardStart => UiCopy.tr('onboardStart', 'Start praying');
+  static String get onboardSee =>
+      UiCopy.tr('onboardSee', 'See Prayer Life Complete');
+  static String get rateRow => UiCopy.tr('rateRow', 'Rate Catholic Prayer Life');
+  static const String writeReviewUrl =
+      'https://apps.apple.com/app/id6820480958?action=write-review';
+  static String get sanctuary => UiCopy.tr('sanctuary', 'Sanctuary');
+  static String get sanctuaryTip => UiCopy.tr(
+    'sanctuaryTip',
+    'To silence your iPhone, turn on Do Not Disturb or a Focus in Control Centre.',
+  );
+  static String get sanctuaryOnLabel =>
+      UiCopy.tr('sanctuaryOnLabel', 'Sanctuary is on. Tap to turn it off.');
+  static String get sanctuaryOffLabel => UiCopy.tr(
+    'sanctuaryOffLabel',
+    'Sanctuary: a dim, candlelit screen with larger text.',
+  );
+  static String prayingFor(String name) =>
+      UiCopy.tr('prayingFor', 'Praying for {0}').replaceAll('{0}', name);
+  static String get intentionDateLabel =>
+      UiCopy.tr('intentionDateLabel', 'Date (optional)');
+  static String get intentionDateClear => UiCopy.tr('intentionDateClear', 'No date');
+  static String get letThemKnow =>
+      UiCopy.tr('letThemKnow', 'Let them know you prayed');
+  static String get prayedForYou =>
+      UiCopy.tr('prayedForYou', "I've been praying for you.");
+  static String get prayedShareText =>
+      '$prayedForYou\nCatholic Prayer Life: https://apps.apple.com/app/id6820480958';
+  static String get markAnswered => UiCopy.tr('markAnswered', 'Mark as answered');
+  static String get unmarkAnswered => UiCopy.tr('unmarkAnswered', 'Unmark answered');
+  static String get answeredGroup => UiCopy.tr('answeredGroup', 'Answered prayers');
+  static String answeredMeta(String added, String answered) => UiCopy.tr(
+    'answeredMeta',
+    'Added {0} · Answered {1}',
+  ).replaceAll('{0}', added).replaceAll('{1}', answered);
+  static String get welcomeBack =>
+      UiCopy.tr('welcomeBack', "Welcome back. Today's prayer is ready.");
+  static String get dailyReminderBody =>
+      UiCopy.tr('dailyReminderBody', "Today's prayer is ready, whenever you are.");
+  static String get intentionOptions => UiCopy.tr('intentionOptions', 'Options');
+  static String shortDate(DateTime d) =>
+      '${d.day} ${UiCopy.month(d.month, monthNames[d.month - 1])} ${d.year}';
 }

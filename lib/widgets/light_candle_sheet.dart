@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import '../data/review_prompt.dart';
+
 import '../core/app_colors.dart';
 import '../core/app_strings.dart';
 import '../core/app_text_styles.dart';
@@ -45,11 +47,13 @@ class LightCandleSheet extends StatelessWidget {
     final String? name = store.add(typed);
     if (name == null) return;
     store.light(name);
+    recordCandleLit(DateTime.now());
     if (context.mounted) Navigator.of(context).pop(name);
   }
 
   void _light(BuildContext context, Intention intention) {
     store.light(intention.name);
+    recordCandleLit(DateTime.now());
     Navigator.of(context).pop(intention.name);
   }
 

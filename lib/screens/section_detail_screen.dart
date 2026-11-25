@@ -10,6 +10,7 @@ import '../widgets/empty_state_block.dart';
 import '../widgets/eyebrow_label.dart';
 import '../widgets/need_row.dart';
 import '../widgets/season_ribbon.dart';
+import '../data/prayer_l10n.dart';
 import 'prayer_detail_screen.dart';
 
 class SectionDetailScreen extends StatefulWidget {
@@ -59,7 +60,7 @@ class _SectionDetailScreenState extends State<SectionDetailScreen> {
                           AppStrings.sectionEyebrowFor(section.numeral),
                         ),
                         const SizedBox(height: AppSpacing.gap8),
-                        Text(section.name, style: AppTextStyles.title),
+                        Text(PrayerL10n.chapter(section.name), style: AppTextStyles.title),
                         const SizedBox(height: AppSpacing.gap2),
                         Text(
                           AppStrings.needsMeta(
@@ -106,7 +107,7 @@ class _SectionDetailScreenState extends State<SectionDetailScreen> {
         onTap: () => Navigator.of(context, rootNavigator: true).push(
           MaterialPageRoute<void>(
             builder: (_) =>
-                PrayerDetailScreen(need: need, originLabel: section.name),
+                PrayerDetailScreen(need: need, originLabel: PrayerL10n.chapter(section.name)),
           ),
         ),
         showDivider: i != section.needs.length - 1,

@@ -25,6 +25,33 @@ class AppStorage {
   static const String _reviewCompletedKey = 'review_completed';
   static const String _reviewDaysKey = 'review_days';
   static const String _reviewAskedKey = 'review_asked_ms';
+  static const String _onboardSeenKey = 'onboard_seen';
+  static const String _sanctuaryKey = 'sanctuary_on';
+  static const String _sanctuaryTipKey = 'sanctuary_tip_seen';
+  static const String _lastOpenKey = 'last_open_ms';
+  static const String _ribbonIndexKey = 'ribbon_index';
+
+  /// False until [init] has run (widget tests).
+  static bool get isReady => _prefs != null;
+
+  static DateTime? _ms(Object? v) =>
+      v is int ? DateTime.fromMillisecondsSinceEpoch(v) : null;
+
+  static bool get onboardSeen => _prefs?.getBool(_onboardSeenKey) ?? false;
+  static void setOnboardSeen() => _prefs?.setBool(_onboardSeenKey, true);
+
+  static bool get sanctuaryOn => _prefs?.getBool(_sanctuaryKey) ?? false;
+  static void setSanctuaryOn(bool on) => _prefs?.setBool(_sanctuaryKey, on);
+
+  static bool get sanctuaryTipSeen => _prefs?.getBool(_sanctuaryTipKey) ?? false;
+  static void setSanctuaryTipSeen() => _prefs?.setBool(_sanctuaryTipKey, true);
+
+  static DateTime? get lastOpen => _ms(_prefs?.getInt(_lastOpenKey));
+  static void setLastOpen(DateTime when) =>
+      _prefs?.setInt(_lastOpenKey, when.millisecondsSinceEpoch);
+
+  static int get ribbonIndex => _prefs?.getInt(_ribbonIndexKey) ?? 0;
+  static void setRibbonIndex(int i) => _prefs?.setInt(_ribbonIndexKey, i);
 
   static Future<void> init() async {
     try {
@@ -76,6 +103,9 @@ class AppStorage {
             lastLitAt: item['at'] == null
                 ? null
                 : DateTime.fromMillisecondsSinceEpoch(item['at'] as int),
+            date: _ms(item['date']),
+            answeredAt: _ms(item['answered']),
+            addedAt: _ms(item['added']),
           ),
       ];
     } catch (_) {
@@ -92,6 +122,9 @@ class AppStorage {
             'name': i.name,
             'lit': i.litCount,
             'at': i.lastLitAt?.millisecondsSinceEpoch,
+            'date': i.date?.millisecondsSinceEpoch,
+            'answered': i.answeredAt?.millisecondsSinceEpoch,
+            'added': i.addedAt?.millisecondsSinceEpoch,
           },
       ]),
     );

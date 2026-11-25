@@ -18,6 +18,15 @@ class TextScaleController extends ChangeNotifier {
     notifyListeners();
   }
 
+  /// One step larger than the user's setting (Sanctuary); beyond the
+  /// largest step it goes to 1.3.
+  TextStyle scaledUp(TextStyle style) {
+    final double? size = style.fontSize;
+    if (size == null) return style;
+    final double up = _step + 1 < scales.length ? scales[_step + 1] : 1.3;
+    return style.copyWith(fontSize: size * up);
+  }
+
   TextStyle scaled(TextStyle style) {
     final double? size = style.fontSize;
     if (size == null) return style;
