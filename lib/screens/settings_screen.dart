@@ -16,6 +16,9 @@ import '../core/text_scale_controller.dart';
 import '../core/ui_copy.dart';
 import '../data/app_storage.dart';
 import '../data/notification_service.dart';
+import '../core/s12.dart';
+import '../data/church_calendar.dart';
+import 'church_calendar_screen.dart' show pickCalendarRegion;
 import 'info_screen.dart';
 import 'plans_screen.dart';
 import '../widgets/app_switch.dart';
@@ -37,6 +40,9 @@ class _SettingsScreenState extends State<SettingsScreen> {
   final NotificationService _notifications = NotificationService.instance;
 
   bool _dailyPrayerOn = false;
+  bool _eveningOn = NotificationService.eveningOn;
+  TimeOfDay _eveningTime = NotificationService.eveningTime;
+  bool _feastsOn = NotificationService.feastsOn;
   TimeOfDay _reminderTime =
       AppStorage.reminderTime ?? NotificationService.defaultReminderTime;
 
@@ -159,6 +165,52 @@ class _SettingsScreenState extends State<SettingsScreen> {
     if (_dailyPrayerOn) await _notifications.scheduleDaily(picked);
   }
 
+  Future<void> _setEvening(bool on) async {
+    if (!on) {
+      setState(() => _eveningOn = false);
+      NotificationService.saveEvening(on: false);
+      await _notifications.cancelEvening();
+      return;
+    }
+    final bool granted = await SoftPromptDialog.ensurePermission(context);
+    if (!mounted) return;
+    setState(() => _eveningOn = granted);
+    NotificationService.saveEvening(on: granted);
+    if (granted) await _notifications.scheduleEvening(_eveningTime);
+  }
+
+  Future<void> _pickEveningTime() async {
+    final TimeOfDay? picked = await showTimePicker(
+      context: context,
+      initialTime: _eveningTime,
+    );
+    if (picked == null || !mounted) return;
+    setState(() => _eveningTime = picked);
+    NotificationService.saveEvening(on: _eveningOn, time: picked);
+    if (_eveningOn) await _notifications.scheduleEvening(picked);
+  }
+
+  Future<void> _setFeasts(bool on) async {
+    if (!on) {
+      setState(() => _feastsOn = false);
+      NotificationService.saveFeasts(false);
+      await _notifications.cancelFeasts();
+      return;
+    }
+    final bool granted = await SoftPromptDialog.ensurePermission(context);
+    if (!mounted) return;
+    setState(() => _feastsOn = granted);
+    NotificationService.saveFeasts(granted);
+    if (granted) await _notifications.scheduleFeasts();
+  }
+
+  Future<void> _pickCalendar() async {
+    final String? r = await pickCalendarRegion(context);
+    if (r == null || !mounted) return;
+    setState(() => ChurchCalendar.setRegion(r));
+    if (_feastsOn) await _notifications.scheduleFeasts();
+  }
+
   void _openInfo(String title, List<String> paragraphs) {
     Navigator.of(context).push(
       MaterialPageRoute<void>(
@@ -244,6 +296,62 @@ class _SettingsScreenState extends State<SettingsScreen> {
                         ],
                       ),
                     ),
+                    SettingsRow(
+                      S12.t('rowEvening'),
+                      key: const Key('evening-row'),
+                      onTap: () => _setEvening(!_eveningOn),
+                      trailing: AppSwitch(
+                        value: _eveningOn,
+                        onChanged: _setEvening,
+                      ),
+                    ),
+                    SettingsRow(
+                      AppStrings.rowReminder,
+                      key: const Key('evening-time-row'),
+                      enabled: _eveningOn,
+                      onTap: _pickEveningTime,
+                      trailing: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: <Widget>[
+                          Text(
+                            AppStrings.timeLabel(
+                              _eveningTime.hour,
+                              _eveningTime.minute,
+                            ),
+                            style: AppTextStyles.settingsValue,
+                          ),
+                          const SizedBox(width: AppSpacing.gap8),
+                          const SettingsChevron(),
+                        ],
+                      ),
+                    ),
+                    SettingsRow(
+                      S12.t('rowFeast'),
+                      key: const Key('feast-row'),
+                      onTap: () => _setFeasts(!_feastsOn),
+                      trailing: AppSwitch(
+                        value: _feastsOn,
+                        onChanged: _setFeasts,
+                      ),
+                    ),
+                    Text(S12.t('rowFeastMeta'), style: AppTextStyles.secondary),
+                    if (ChurchCalendar.isLoaded)
+                      SettingsRow(
+                        S12.t('calendarRegion'),
+                        key: const Key('calendar-row'),
+                        onTap: _pickCalendar,
+                        trailing: Row(
+                          mainAxisSize: MainAxisSize.min,
+                          children: <Widget>[
+                            Text(
+                              ChurchCalendar.regionLabel(ChurchCalendar.region),
+                              style: AppTextStyles.settingsValue,
+                            ),
+                            const SizedBox(width: AppSpacing.gap8),
+                            const SettingsChevron(),
+                          ],
+                        ),
+                      ),
                     const SizedBox(height: AppSpacing.gap32),
                     EyebrowLabel(UiCopy.t('groupPlans')),
                     const SizedBox(height: AppSpacing.gap4),
@@ -296,9 +404,14 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       ),
                     ),
                     SettingsRow(
-                      UiCopy.t('share'),
+                      S12.t('rowShareApp'),
+                      key: const Key('share-app-row'),
                       onTap: () => SharePlus.instance.share(
-                        ShareParams(text: UiCopy.t('shareBody')),
+                        ShareParams(
+                          text: S12.t('shareAppText', <Object>[
+                            'https://apps.apple.com/app/id6820480958',
+                          ]),
+                        ),
                       ),
                     ),
                     SettingsRow(

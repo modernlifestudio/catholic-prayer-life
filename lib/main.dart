@@ -167,17 +167,26 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
 
   Future<void> _topUpSchedule() async {
     final NotificationService notifications = NotificationService.instance;
-    if (!(AppStorage.dailyOn ?? true)) return;
-    if (await notifications.isPermissionGranted()) {
+    if (!await notifications.isPermissionGranted()) return;
+    if (AppStorage.dailyOn ?? true) {
       await notifications.scheduleDaily(
         AppStorage.reminderTime ?? NotificationService.defaultReminderTime,
       );
     }
+    if (NotificationService.eveningOn) {
+      await notifications.scheduleEvening(NotificationService.eveningTime);
+    }
+    if (NotificationService.feastsOn) await notifications.scheduleFeasts();
   }
 
   void _openPrayer(String payload) {
     final NavigatorState? navigator = navigatorKey.currentState;
     if (navigator == null) return;
+    if (payload == NotificationService.todayPayload) {
+      navigator.popUntil((Route<dynamic> r) => r.isFirst);
+      MainShell.tabRequest.value = MainShell.todayTab;
+      return;
+    }
     final ({Need need, int index})? target = PrayerRepository.locate(payload);
     if (target == null) {
       navigator.push(

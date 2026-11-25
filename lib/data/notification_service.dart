@@ -11,6 +11,9 @@ import 'package:timezone/data/latest_all.dart' as tzdata;
 import 'package:timezone/timezone.dart' as tz;
 
 import '../core/app_strings.dart';
+import '../core/s12.dart';
+import 'app_storage.dart';
+import 'church_calendar.dart';
 import '../models/prayer.dart';
 import 'prayer_repository.dart';
 
@@ -137,6 +140,8 @@ class NotificationService {
     _fakeBlocked = blocked;
     debugScheduled.clear();
     debugOneOffs.clear();
+    debugEvening.clear();
+    debugFeasts.clear();
     debugCancelCount = 0;
     debugOpenedSettings = 0;
     _declinedThisSession = false;
@@ -148,6 +153,8 @@ class NotificationService {
     _fakeBlocked = null;
     debugScheduled.clear();
     debugOneOffs.clear();
+    debugEvening.clear();
+    debugFeasts.clear();
     debugCancelCount = 0;
     debugOpenedSettings = 0;
     _declinedThisSession = false;
@@ -292,6 +299,143 @@ class NotificationService {
       androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
     );
     return true;
+  }
+
+  // ---- 1.2.0: evening prayer and great-feast reminders -------------------
+
+  /// Payload that opens the Today tab.
+  static const String todayPayload = 'open:today';
+
+  static const int _eveningBaseId = 3000;
+  static const int _feastBaseId = 4000;
+  static const int feastCapacity = 20;
+  static const TimeOfDay defaultEveningTime = TimeOfDay(hour: 21, minute: 0);
+
+  static const String _eveningOnKey = 'evening_on';
+  static const String _eveningTimeKey = 'evening_time';
+  static const String _feastOnKey = 'feast_reminders_on';
+
+  static bool get eveningOn => AppStorage.getFlag(_eveningOnKey);
+  static bool get feastsOn => AppStorage.getFlag(_feastOnKey);
+
+  static TimeOfDay get eveningTime {
+    final String? raw = AppStorage.getStr(_eveningTimeKey);
+    final List<String> parts = (raw ?? '').split(':');
+    if (parts.length == 2) {
+      final int? h = int.tryParse(parts[0]);
+      final int? m = int.tryParse(parts[1]);
+      if (h != null && m != null && h >= 0 && h < 24 && m >= 0 && m < 60) {
+        return TimeOfDay(hour: h, minute: m);
+      }
+    }
+    return defaultEveningTime;
+  }
+
+  static void saveEvening({required bool on, TimeOfDay? time}) {
+    AppStorage.setFlag(_eveningOnKey, on);
+    if (time != null) {
+      AppStorage.setStr(_eveningTimeKey, '${time.hour}:${time.minute}');
+    }
+  }
+
+  static void saveFeasts(bool on) => AppStorage.setFlag(_feastOnKey, on);
+
+  @visibleForTesting
+  final List<TimeOfDay> debugEvening = <TimeOfDay>[];
+
+  @visibleForTesting
+  final List<({DateTime when, String body})> debugFeasts =
+      <({DateTime when, String body})>[];
+
+  Future<void> scheduleEvening(TimeOfDay time) async {
+    await cancelEvening();
+    if (_fakeGranted != null) {
+      if (_fakeGranted!) debugEvening.add(time);
+      return;
+    }
+    if (!_ready) return;
+    if (!await isPermissionGranted()) return;
+    final tz.TZDateTime now = tz.TZDateTime.now(tz.local);
+    tz.TZDateTime first = tz.TZDateTime(
+      tz.local, now.year, now.month, now.day, time.hour, time.minute,
+    );
+    if (!first.isAfter(now)) first = first.add(const Duration(days: 1));
+    for (int day = 0; day < scheduledDays; day++) {
+      await _plugin.zonedSchedule(
+        id: _eveningBaseId + day,
+        title: S12.t('eveningTitle'),
+        body: S12.t('eveningBody'),
+        scheduledDate: first.add(Duration(days: day)),
+        notificationDetails: _details(),
+        payload: todayPayload,
+        androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
+      );
+    }
+  }
+
+  Future<void> cancelEvening() async {
+    if (_fakeGranted != null) {
+      debugEvening.clear();
+      return;
+    }
+    if (!_ready) return;
+    for (int day = 0; day < scheduledDays; day++) {
+      await _plugin.cancel(id: _eveningBaseId + day);
+    }
+  }
+
+  /// Reminders for the universal holy days (canon 1246) that fall on a
+  /// weekday in the next 120 days of the chosen calendar: two days before,
+  /// at 6pm, and only when that moment is still ahead.
+  static List<({DateTime when, String body})> feastPlan(DateTime now) {
+    return <({DateTime when, String body})>[
+      for (final ({DateTime date, Celebration celebration}) e
+          in ChurchCalendar.weekdayHolyDays(now, days: 120))
+        if (DateTime(e.date.year, e.date.month, e.date.day - 2, 18)
+            case final DateTime at
+            when at.isAfter(now))
+          (
+            when: at,
+            body: S12.t('feastNotifBody', <Object>[
+              AppStrings.dayLabel(e.date),
+              e.celebration.name,
+            ]),
+          ),
+    ].take(feastCapacity).toList();
+  }
+
+  Future<void> scheduleFeasts({DateTime? now}) async {
+    await cancelFeasts();
+    final List<({DateTime when, String body})> plan =
+        feastPlan(now ?? DateTime.now());
+    if (_fakeGranted != null) {
+      if (_fakeGranted!) debugFeasts.addAll(plan);
+      return;
+    }
+    if (!_ready) return;
+    if (!await isPermissionGranted()) return;
+    for (int i = 0; i < plan.length; i++) {
+      await _plugin.zonedSchedule(
+        id: _feastBaseId + i,
+        title: S12.t('feastNotifTitle'),
+        body: plan[i].body,
+        scheduledDate: tz.TZDateTime.from(plan[i].when, tz.local),
+        notificationDetails: _details(),
+        payload: todayPayload,
+        androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
+      );
+    }
+  }
+
+  Future<void> cancelFeasts() async {
+    if (_fakeGranted != null) {
+      debugFeasts.clear();
+      return;
+    }
+    if (!_ready) return;
+    for (int i = 0; i < feastCapacity; i++) {
+      await _plugin.cancel(id: _feastBaseId + i);
+    }
   }
 
   Future<void> cancelDaily() async {
