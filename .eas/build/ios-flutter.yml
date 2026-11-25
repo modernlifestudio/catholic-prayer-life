@@ -149,6 +149,27 @@ build:
           xcrun simctl list devices | grep "$W"
           xcrun simctl boot "$W"; xcrun simctl bootstatus "$W" -b > /dev/null
           xcrun simctl install "$W" "$APP/Watch/PrayerLifeWatch.app"; echo "watch install exit $?"
+          # The watch simulator has no paired phone, so seed the app's saved
+          # copy of the phone's payload (tool/watch/demo_payload.json, made by
+          # WatchSync.payload) straight into its preferences before launch.
+          WC=$(xcrun simctl get_app_container "$W" com.modernlife.catholicPrayer.watchkitapp data 2>/dev/null)
+          echo "watch data container: ${WC:-none}"
+          if [ -n "$WC" ]; then
+            mkdir -p "$WC/Library/Preferences"
+            python3 - "$WC/Library/Preferences/com.modernlife.catholicPrayer.watchkitapp.plist" <<'PY'
+          import json, plistlib, sys
+          def clean(v):
+              if isinstance(v, dict): return {k: clean(x) for k, x in v.items() if x is not None}
+              if isinstance(v, list): return [clean(x) for x in v if x is not None]
+              return v
+          payload = clean(json.load(open('tool/watch/demo_payload.json')))
+          blob = plistlib.dumps(payload, fmt=plistlib.FMT_BINARY)
+          with open(sys.argv[1], 'wb') as f:
+              plistlib.dump({'prayerlife.watch.payload.v1': blob}, f, fmt=plistlib.FMT_BINARY)
+          print('watch demo payload written', len(blob))
+          PY
+            xcrun simctl spawn "$W" defaults read com.modernlife.catholicPrayer.watchkitapp > /dev/null 2>&1 && echo "watch defaults readable"
+          fi
           for PAGE in 3 2 1 0; do
             xcrun simctl terminate "$W" com.modernlife.catholicPrayer.watchkitapp > /dev/null 2>&1
             xcrun simctl launch "$W" com.modernlife.catholicPrayer.watchkitapp -PLWatchPage "$PAGE"; echo "watch launch exit $?"

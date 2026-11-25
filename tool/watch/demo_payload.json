@@ -1,0 +1,2036 @@
+{
+ "schema": 1,
+ "sentAt": "2026-11-25T09:00:00.000Z",
+ "lang": "en",
+ "complete": true,
+ "prayers": [
+  {
+   "date": "2026-11-25",
+   "title": "Traditional Grace After Meals",
+   "text": "We give You thanks, almighty God, for all Your benefits, who live and reign world without end. Amen.",
+   "attribution": "Catholic Prayers: A Prayer for Every Need",
+   "note": ""
+  },
+  {
+   "date": "2026-11-26",
+   "title": "Prayer After Meals with Petition",
+   "text": "We thank You, Lord, for this meal and for all the ways You care for us. Help us to use the strength it gives in Your service, and remember those who are without food this day. Amen.",
+   "attribution": "Catholic Prayers: A Prayer for Every Need",
+   "note": ""
+  },
+  {
+   "date": "2026-11-27",
+   "title": "Short Thanksgiving After Meals",
+   "text": "Thank You, Lord, for this food and for Your constant care.\nAmen.",
+   "attribution": "Catholic Prayers: A Prayer for Every Need",
+   "note": ""
+  },
+  {
+   "date": "2026-11-28",
+   "title": "Prayer for the Blessings of the Day",
+   "text": "Lord, I thank You for the gift of this new day and for every blessing it will contain—those I recognize and those I do not. Help me to receive each one with gratitude and to use them according to Your will. Amen.",
+   "attribution": "Catholic Prayers: A Prayer for Every Need",
+   "note": ""
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Collect for the First Sunday of Advent (Roman Missal)",
+   "text": "Grant, we beseech You, almighty God, to Your faithful this resolve: that, hastening with righteous deeds to meet Your Christ at His coming, they may be gathered at His right hand and be counted worthy to possess the heavenly kingdom. Through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end. Amen.",
+   "attribution": "Our translation from the Latin (Roman Missal)",
+   "note": ""
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Traditional Morning Aspiration",
+   "text": "O Jesus, through the Immaculate Heart of Mary, I offer\nYou my prayers, works, joys, and sufferings of this day.\nAmen.",
+   "attribution": "Catholic Prayers: A Prayer for Every Need",
+   "note": ""
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Prayer for the Family",
+   "text": "Lord Jesus Christ, Who shared the life of the Holy Family at Nazareth, look with favor upon our family. Grant us unity, peace, and mutual love. Protect us from every evil, help us to forgive one another, and lead us all safely to our home in heaven. Amen.",
+   "attribution": "Catholic Prayers: A Prayer for Every Need",
+   "note": ""
+  }
+ ],
+ "intentions": [
+  {
+   "name": "Mum"
+  },
+  {
+   "name": "Peace in the world"
+  },
+  {
+   "name": "James, recovering"
+  }
+ ],
+ "rosaryByWeekday": {
+  "1": "joyful",
+  "2": "sorrowful",
+  "3": "glorious",
+  "4": "luminous",
+  "5": "sorrowful",
+  "6": "joyful",
+  "7": "glorious"
+ },
+ "rosary": {
+  "joyful": {
+   "name": "The Joyful Mysteries",
+   "steps": [
+    {
+     "label": "The Sign of the Cross",
+     "text": "In the name of the Father, and of the Son, and of the Holy Spirit. Amen."
+    },
+    {
+     "label": "The Apostles’ Creed",
+     "text": "I believe in God, the Father Almighty,\nCreator of heaven and earth; and in Jesus Christ, His only Son, our Lord; who was conceived by the Holy Ghost, born of the Virgin Mary, suffered under Pontius Pilate, was crucified; died, and was buried. He descended into hell; the third day He arose again from the dead; He ascended into heaven, sitteth at the right hand of God, the Father Almighty; from thence He shall come to judge the living and the dead. I believe in the Holy Ghost, the Holy Catholic Church, the communion of Saints, the forgiveness of sins, the resurrection of the body, and the life everlasting. Amen."
+    },
+    {
+     "label": "Our Father",
+     "text": "Our Father, who art in heaven, hallowed be Thy name;\nThy kingdom come;\nThy will be done on earth as it is in heaven.\nGive us this day our daily bread; and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen."
+    },
+    {
+     "label": "Hail Mary, for an increase of faith",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen."
+    },
+    {
+     "label": "Hail Mary, for an increase of hope",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen."
+    },
+    {
+     "label": "Hail Mary, for an increase of charity",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen."
+    },
+    {
+     "label": "Glory Be",
+     "text": "Glory be to the Father, and to the Son, and to the Holy Spirit.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
+    },
+    {
+     "label": "First mystery: The Annunciation · Our Father",
+     "text": "Our Father, who art in heaven, hallowed be Thy name;\nThy kingdom come;\nThy will be done on earth as it is in heaven.\nGive us this day our daily bread; and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen.",
+     "decade": 1,
+     "mystery": "The Annunciation"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 1,
+     "mystery": "The Annunciation"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 2,
+     "mystery": "The Annunciation"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 3,
+     "mystery": "The Annunciation"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 4,
+     "mystery": "The Annunciation"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 5,
+     "mystery": "The Annunciation"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 6,
+     "mystery": "The Annunciation"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 7,
+     "mystery": "The Annunciation"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 8,
+     "mystery": "The Annunciation"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 9,
+     "mystery": "The Annunciation"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 10,
+     "mystery": "The Annunciation"
+    },
+    {
+     "label": "Glory Be",
+     "text": "Glory be to the Father, and to the Son, and to the Holy Spirit.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen.",
+     "decade": 1,
+     "mystery": "The Annunciation"
+    },
+    {
+     "label": "The Fatima Prayer",
+     "text": "O my Jesus, forgive us our sins, save us from the fires of hell, lead all souls to Heaven, especially those most in need of Thy mercy. Amen.",
+     "decade": 1,
+     "mystery": "The Annunciation"
+    },
+    {
+     "label": "Second mystery: The Visitation · Our Father",
+     "text": "Our Father, who art in heaven, hallowed be Thy name;\nThy kingdom come;\nThy will be done on earth as it is in heaven.\nGive us this day our daily bread; and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen.",
+     "decade": 2,
+     "mystery": "The Visitation"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 1,
+     "mystery": "The Visitation"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 2,
+     "mystery": "The Visitation"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 3,
+     "mystery": "The Visitation"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 4,
+     "mystery": "The Visitation"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 5,
+     "mystery": "The Visitation"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 6,
+     "mystery": "The Visitation"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 7,
+     "mystery": "The Visitation"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 8,
+     "mystery": "The Visitation"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 9,
+     "mystery": "The Visitation"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 10,
+     "mystery": "The Visitation"
+    },
+    {
+     "label": "Glory Be",
+     "text": "Glory be to the Father, and to the Son, and to the Holy Spirit.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen.",
+     "decade": 2,
+     "mystery": "The Visitation"
+    },
+    {
+     "label": "The Fatima Prayer",
+     "text": "O my Jesus, forgive us our sins, save us from the fires of hell, lead all souls to Heaven, especially those most in need of Thy mercy. Amen.",
+     "decade": 2,
+     "mystery": "The Visitation"
+    },
+    {
+     "label": "Third mystery: The Nativity · Our Father",
+     "text": "Our Father, who art in heaven, hallowed be Thy name;\nThy kingdom come;\nThy will be done on earth as it is in heaven.\nGive us this day our daily bread; and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen.",
+     "decade": 3,
+     "mystery": "The Nativity"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 1,
+     "mystery": "The Nativity"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 2,
+     "mystery": "The Nativity"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 3,
+     "mystery": "The Nativity"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 4,
+     "mystery": "The Nativity"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 5,
+     "mystery": "The Nativity"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 6,
+     "mystery": "The Nativity"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 7,
+     "mystery": "The Nativity"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 8,
+     "mystery": "The Nativity"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 9,
+     "mystery": "The Nativity"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 10,
+     "mystery": "The Nativity"
+    },
+    {
+     "label": "Glory Be",
+     "text": "Glory be to the Father, and to the Son, and to the Holy Spirit.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen.",
+     "decade": 3,
+     "mystery": "The Nativity"
+    },
+    {
+     "label": "The Fatima Prayer",
+     "text": "O my Jesus, forgive us our sins, save us from the fires of hell, lead all souls to Heaven, especially those most in need of Thy mercy. Amen.",
+     "decade": 3,
+     "mystery": "The Nativity"
+    },
+    {
+     "label": "Fourth mystery: The Presentation in the Temple · Our Father",
+     "text": "Our Father, who art in heaven, hallowed be Thy name;\nThy kingdom come;\nThy will be done on earth as it is in heaven.\nGive us this day our daily bread; and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen.",
+     "decade": 4,
+     "mystery": "The Presentation in the Temple"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 1,
+     "mystery": "The Presentation in the Temple"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 2,
+     "mystery": "The Presentation in the Temple"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 3,
+     "mystery": "The Presentation in the Temple"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 4,
+     "mystery": "The Presentation in the Temple"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 5,
+     "mystery": "The Presentation in the Temple"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 6,
+     "mystery": "The Presentation in the Temple"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 7,
+     "mystery": "The Presentation in the Temple"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 8,
+     "mystery": "The Presentation in the Temple"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 9,
+     "mystery": "The Presentation in the Temple"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 10,
+     "mystery": "The Presentation in the Temple"
+    },
+    {
+     "label": "Glory Be",
+     "text": "Glory be to the Father, and to the Son, and to the Holy Spirit.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen.",
+     "decade": 4,
+     "mystery": "The Presentation in the Temple"
+    },
+    {
+     "label": "The Fatima Prayer",
+     "text": "O my Jesus, forgive us our sins, save us from the fires of hell, lead all souls to Heaven, especially those most in need of Thy mercy. Amen.",
+     "decade": 4,
+     "mystery": "The Presentation in the Temple"
+    },
+    {
+     "label": "Fifth mystery: The Finding in the Temple · Our Father",
+     "text": "Our Father, who art in heaven, hallowed be Thy name;\nThy kingdom come;\nThy will be done on earth as it is in heaven.\nGive us this day our daily bread; and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen.",
+     "decade": 5,
+     "mystery": "The Finding in the Temple"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 1,
+     "mystery": "The Finding in the Temple"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 2,
+     "mystery": "The Finding in the Temple"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 3,
+     "mystery": "The Finding in the Temple"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 4,
+     "mystery": "The Finding in the Temple"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 5,
+     "mystery": "The Finding in the Temple"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 6,
+     "mystery": "The Finding in the Temple"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 7,
+     "mystery": "The Finding in the Temple"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 8,
+     "mystery": "The Finding in the Temple"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 9,
+     "mystery": "The Finding in the Temple"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 10,
+     "mystery": "The Finding in the Temple"
+    },
+    {
+     "label": "Glory Be",
+     "text": "Glory be to the Father, and to the Son, and to the Holy Spirit.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen.",
+     "decade": 5,
+     "mystery": "The Finding in the Temple"
+    },
+    {
+     "label": "The Fatima Prayer",
+     "text": "O my Jesus, forgive us our sins, save us from the fires of hell, lead all souls to Heaven, especially those most in need of Thy mercy. Amen.",
+     "decade": 5,
+     "mystery": "The Finding in the Temple"
+    },
+    {
+     "label": "Hail, Holy Queen",
+     "text": "Hail, holy Queen, Mother of Mercy, our life, our sweetness, and our hope. To thee do we cry, poor banished children of Eve; to thee do we send up our sighs, mourning and weeping in this valley of tears. Turn then, most gracious Advocate, thine eyes of mercy toward us; and after this our exile, show unto us the blessed fruit of thy womb, Jesus. O clement, O loving, O sweet Virgin Mary. Pray for us, O holy Mother of God, that we may be made worthy of the promises of Christ. Amen."
+    },
+    {
+     "label": "The Concluding Prayer",
+     "text": "O God, whose only-begotten Son, by His life, death, and resurrection, has purchased for us the rewards of eternal life; grant, we beseech Thee, that meditating upon these mysteries of the most holy Rosary of the Blessed Virgin Mary, we may imitate what they contain and obtain what they promise, through the same Christ our Lord. Amen."
+    },
+    {
+     "label": "The Sign of the Cross",
+     "text": "In the name of the Father, and of the Son, and of the Holy Spirit. Amen."
+    }
+   ]
+  },
+  "luminous": {
+   "name": "The Luminous Mysteries",
+   "steps": [
+    {
+     "label": "The Sign of the Cross",
+     "text": "In the name of the Father, and of the Son, and of the Holy Spirit. Amen."
+    },
+    {
+     "label": "The Apostles’ Creed",
+     "text": "I believe in God, the Father Almighty,\nCreator of heaven and earth; and in Jesus Christ, His only Son, our Lord; who was conceived by the Holy Ghost, born of the Virgin Mary, suffered under Pontius Pilate, was crucified; died, and was buried. He descended into hell; the third day He arose again from the dead; He ascended into heaven, sitteth at the right hand of God, the Father Almighty; from thence He shall come to judge the living and the dead. I believe in the Holy Ghost, the Holy Catholic Church, the communion of Saints, the forgiveness of sins, the resurrection of the body, and the life everlasting. Amen."
+    },
+    {
+     "label": "Our Father",
+     "text": "Our Father, who art in heaven, hallowed be Thy name;\nThy kingdom come;\nThy will be done on earth as it is in heaven.\nGive us this day our daily bread; and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen."
+    },
+    {
+     "label": "Hail Mary, for an increase of faith",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen."
+    },
+    {
+     "label": "Hail Mary, for an increase of hope",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen."
+    },
+    {
+     "label": "Hail Mary, for an increase of charity",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen."
+    },
+    {
+     "label": "Glory Be",
+     "text": "Glory be to the Father, and to the Son, and to the Holy Spirit.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
+    },
+    {
+     "label": "First mystery: The Baptism of the Lord · Our Father",
+     "text": "Our Father, who art in heaven, hallowed be Thy name;\nThy kingdom come;\nThy will be done on earth as it is in heaven.\nGive us this day our daily bread; and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen.",
+     "decade": 1,
+     "mystery": "The Baptism of the Lord"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 1,
+     "mystery": "The Baptism of the Lord"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 2,
+     "mystery": "The Baptism of the Lord"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 3,
+     "mystery": "The Baptism of the Lord"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 4,
+     "mystery": "The Baptism of the Lord"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 5,
+     "mystery": "The Baptism of the Lord"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 6,
+     "mystery": "The Baptism of the Lord"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 7,
+     "mystery": "The Baptism of the Lord"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 8,
+     "mystery": "The Baptism of the Lord"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 9,
+     "mystery": "The Baptism of the Lord"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 10,
+     "mystery": "The Baptism of the Lord"
+    },
+    {
+     "label": "Glory Be",
+     "text": "Glory be to the Father, and to the Son, and to the Holy Spirit.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen.",
+     "decade": 1,
+     "mystery": "The Baptism of the Lord"
+    },
+    {
+     "label": "The Fatima Prayer",
+     "text": "O my Jesus, forgive us our sins, save us from the fires of hell, lead all souls to Heaven, especially those most in need of Thy mercy. Amen.",
+     "decade": 1,
+     "mystery": "The Baptism of the Lord"
+    },
+    {
+     "label": "Second mystery: The Wedding at Cana · Our Father",
+     "text": "Our Father, who art in heaven, hallowed be Thy name;\nThy kingdom come;\nThy will be done on earth as it is in heaven.\nGive us this day our daily bread; and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen.",
+     "decade": 2,
+     "mystery": "The Wedding at Cana"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 1,
+     "mystery": "The Wedding at Cana"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 2,
+     "mystery": "The Wedding at Cana"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 3,
+     "mystery": "The Wedding at Cana"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 4,
+     "mystery": "The Wedding at Cana"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 5,
+     "mystery": "The Wedding at Cana"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 6,
+     "mystery": "The Wedding at Cana"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 7,
+     "mystery": "The Wedding at Cana"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 8,
+     "mystery": "The Wedding at Cana"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 9,
+     "mystery": "The Wedding at Cana"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 10,
+     "mystery": "The Wedding at Cana"
+    },
+    {
+     "label": "Glory Be",
+     "text": "Glory be to the Father, and to the Son, and to the Holy Spirit.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen.",
+     "decade": 2,
+     "mystery": "The Wedding at Cana"
+    },
+    {
+     "label": "The Fatima Prayer",
+     "text": "O my Jesus, forgive us our sins, save us from the fires of hell, lead all souls to Heaven, especially those most in need of Thy mercy. Amen.",
+     "decade": 2,
+     "mystery": "The Wedding at Cana"
+    },
+    {
+     "label": "Third mystery: The Proclamation of the Kingdom · Our Father",
+     "text": "Our Father, who art in heaven, hallowed be Thy name;\nThy kingdom come;\nThy will be done on earth as it is in heaven.\nGive us this day our daily bread; and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen.",
+     "decade": 3,
+     "mystery": "The Proclamation of the Kingdom"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 1,
+     "mystery": "The Proclamation of the Kingdom"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 2,
+     "mystery": "The Proclamation of the Kingdom"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 3,
+     "mystery": "The Proclamation of the Kingdom"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 4,
+     "mystery": "The Proclamation of the Kingdom"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 5,
+     "mystery": "The Proclamation of the Kingdom"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 6,
+     "mystery": "The Proclamation of the Kingdom"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 7,
+     "mystery": "The Proclamation of the Kingdom"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 8,
+     "mystery": "The Proclamation of the Kingdom"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 9,
+     "mystery": "The Proclamation of the Kingdom"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 10,
+     "mystery": "The Proclamation of the Kingdom"
+    },
+    {
+     "label": "Glory Be",
+     "text": "Glory be to the Father, and to the Son, and to the Holy Spirit.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen.",
+     "decade": 3,
+     "mystery": "The Proclamation of the Kingdom"
+    },
+    {
+     "label": "The Fatima Prayer",
+     "text": "O my Jesus, forgive us our sins, save us from the fires of hell, lead all souls to Heaven, especially those most in need of Thy mercy. Amen.",
+     "decade": 3,
+     "mystery": "The Proclamation of the Kingdom"
+    },
+    {
+     "label": "Fourth mystery: The Transfiguration · Our Father",
+     "text": "Our Father, who art in heaven, hallowed be Thy name;\nThy kingdom come;\nThy will be done on earth as it is in heaven.\nGive us this day our daily bread; and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen.",
+     "decade": 4,
+     "mystery": "The Transfiguration"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 1,
+     "mystery": "The Transfiguration"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 2,
+     "mystery": "The Transfiguration"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 3,
+     "mystery": "The Transfiguration"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 4,
+     "mystery": "The Transfiguration"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 5,
+     "mystery": "The Transfiguration"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 6,
+     "mystery": "The Transfiguration"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 7,
+     "mystery": "The Transfiguration"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 8,
+     "mystery": "The Transfiguration"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 9,
+     "mystery": "The Transfiguration"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 10,
+     "mystery": "The Transfiguration"
+    },
+    {
+     "label": "Glory Be",
+     "text": "Glory be to the Father, and to the Son, and to the Holy Spirit.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen.",
+     "decade": 4,
+     "mystery": "The Transfiguration"
+    },
+    {
+     "label": "The Fatima Prayer",
+     "text": "O my Jesus, forgive us our sins, save us from the fires of hell, lead all souls to Heaven, especially those most in need of Thy mercy. Amen.",
+     "decade": 4,
+     "mystery": "The Transfiguration"
+    },
+    {
+     "label": "Fifth mystery: The Institution of the Eucharist · Our Father",
+     "text": "Our Father, who art in heaven, hallowed be Thy name;\nThy kingdom come;\nThy will be done on earth as it is in heaven.\nGive us this day our daily bread; and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen.",
+     "decade": 5,
+     "mystery": "The Institution of the Eucharist"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 1,
+     "mystery": "The Institution of the Eucharist"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 2,
+     "mystery": "The Institution of the Eucharist"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 3,
+     "mystery": "The Institution of the Eucharist"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 4,
+     "mystery": "The Institution of the Eucharist"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 5,
+     "mystery": "The Institution of the Eucharist"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 6,
+     "mystery": "The Institution of the Eucharist"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 7,
+     "mystery": "The Institution of the Eucharist"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 8,
+     "mystery": "The Institution of the Eucharist"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 9,
+     "mystery": "The Institution of the Eucharist"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 10,
+     "mystery": "The Institution of the Eucharist"
+    },
+    {
+     "label": "Glory Be",
+     "text": "Glory be to the Father, and to the Son, and to the Holy Spirit.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen.",
+     "decade": 5,
+     "mystery": "The Institution of the Eucharist"
+    },
+    {
+     "label": "The Fatima Prayer",
+     "text": "O my Jesus, forgive us our sins, save us from the fires of hell, lead all souls to Heaven, especially those most in need of Thy mercy. Amen.",
+     "decade": 5,
+     "mystery": "The Institution of the Eucharist"
+    },
+    {
+     "label": "Hail, Holy Queen",
+     "text": "Hail, holy Queen, Mother of Mercy, our life, our sweetness, and our hope. To thee do we cry, poor banished children of Eve; to thee do we send up our sighs, mourning and weeping in this valley of tears. Turn then, most gracious Advocate, thine eyes of mercy toward us; and after this our exile, show unto us the blessed fruit of thy womb, Jesus. O clement, O loving, O sweet Virgin Mary. Pray for us, O holy Mother of God, that we may be made worthy of the promises of Christ. Amen."
+    },
+    {
+     "label": "The Concluding Prayer",
+     "text": "O God, whose only-begotten Son, by His life, death, and resurrection, has purchased for us the rewards of eternal life; grant, we beseech Thee, that meditating upon these mysteries of the most holy Rosary of the Blessed Virgin Mary, we may imitate what they contain and obtain what they promise, through the same Christ our Lord. Amen."
+    },
+    {
+     "label": "The Sign of the Cross",
+     "text": "In the name of the Father, and of the Son, and of the Holy Spirit. Amen."
+    }
+   ]
+  },
+  "sorrowful": {
+   "name": "The Sorrowful Mysteries",
+   "steps": [
+    {
+     "label": "The Sign of the Cross",
+     "text": "In the name of the Father, and of the Son, and of the Holy Spirit. Amen."
+    },
+    {
+     "label": "The Apostles’ Creed",
+     "text": "I believe in God, the Father Almighty,\nCreator of heaven and earth; and in Jesus Christ, His only Son, our Lord; who was conceived by the Holy Ghost, born of the Virgin Mary, suffered under Pontius Pilate, was crucified; died, and was buried. He descended into hell; the third day He arose again from the dead; He ascended into heaven, sitteth at the right hand of God, the Father Almighty; from thence He shall come to judge the living and the dead. I believe in the Holy Ghost, the Holy Catholic Church, the communion of Saints, the forgiveness of sins, the resurrection of the body, and the life everlasting. Amen."
+    },
+    {
+     "label": "Our Father",
+     "text": "Our Father, who art in heaven, hallowed be Thy name;\nThy kingdom come;\nThy will be done on earth as it is in heaven.\nGive us this day our daily bread; and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen."
+    },
+    {
+     "label": "Hail Mary, for an increase of faith",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen."
+    },
+    {
+     "label": "Hail Mary, for an increase of hope",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen."
+    },
+    {
+     "label": "Hail Mary, for an increase of charity",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen."
+    },
+    {
+     "label": "Glory Be",
+     "text": "Glory be to the Father, and to the Son, and to the Holy Spirit.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
+    },
+    {
+     "label": "First mystery: The Agony in the Garden · Our Father",
+     "text": "Our Father, who art in heaven, hallowed be Thy name;\nThy kingdom come;\nThy will be done on earth as it is in heaven.\nGive us this day our daily bread; and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen.",
+     "decade": 1,
+     "mystery": "The Agony in the Garden"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 1,
+     "mystery": "The Agony in the Garden"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 2,
+     "mystery": "The Agony in the Garden"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 3,
+     "mystery": "The Agony in the Garden"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 4,
+     "mystery": "The Agony in the Garden"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 5,
+     "mystery": "The Agony in the Garden"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 6,
+     "mystery": "The Agony in the Garden"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 7,
+     "mystery": "The Agony in the Garden"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 8,
+     "mystery": "The Agony in the Garden"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 9,
+     "mystery": "The Agony in the Garden"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 10,
+     "mystery": "The Agony in the Garden"
+    },
+    {
+     "label": "Glory Be",
+     "text": "Glory be to the Father, and to the Son, and to the Holy Spirit.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen.",
+     "decade": 1,
+     "mystery": "The Agony in the Garden"
+    },
+    {
+     "label": "The Fatima Prayer",
+     "text": "O my Jesus, forgive us our sins, save us from the fires of hell, lead all souls to Heaven, especially those most in need of Thy mercy. Amen.",
+     "decade": 1,
+     "mystery": "The Agony in the Garden"
+    },
+    {
+     "label": "Second mystery: The Scourging at the Pillar · Our Father",
+     "text": "Our Father, who art in heaven, hallowed be Thy name;\nThy kingdom come;\nThy will be done on earth as it is in heaven.\nGive us this day our daily bread; and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen.",
+     "decade": 2,
+     "mystery": "The Scourging at the Pillar"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 1,
+     "mystery": "The Scourging at the Pillar"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 2,
+     "mystery": "The Scourging at the Pillar"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 3,
+     "mystery": "The Scourging at the Pillar"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 4,
+     "mystery": "The Scourging at the Pillar"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 5,
+     "mystery": "The Scourging at the Pillar"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 6,
+     "mystery": "The Scourging at the Pillar"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 7,
+     "mystery": "The Scourging at the Pillar"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 8,
+     "mystery": "The Scourging at the Pillar"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 9,
+     "mystery": "The Scourging at the Pillar"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 10,
+     "mystery": "The Scourging at the Pillar"
+    },
+    {
+     "label": "Glory Be",
+     "text": "Glory be to the Father, and to the Son, and to the Holy Spirit.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen.",
+     "decade": 2,
+     "mystery": "The Scourging at the Pillar"
+    },
+    {
+     "label": "The Fatima Prayer",
+     "text": "O my Jesus, forgive us our sins, save us from the fires of hell, lead all souls to Heaven, especially those most in need of Thy mercy. Amen.",
+     "decade": 2,
+     "mystery": "The Scourging at the Pillar"
+    },
+    {
+     "label": "Third mystery: The Crowning with Thorns · Our Father",
+     "text": "Our Father, who art in heaven, hallowed be Thy name;\nThy kingdom come;\nThy will be done on earth as it is in heaven.\nGive us this day our daily bread; and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen.",
+     "decade": 3,
+     "mystery": "The Crowning with Thorns"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 1,
+     "mystery": "The Crowning with Thorns"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 2,
+     "mystery": "The Crowning with Thorns"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 3,
+     "mystery": "The Crowning with Thorns"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 4,
+     "mystery": "The Crowning with Thorns"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 5,
+     "mystery": "The Crowning with Thorns"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 6,
+     "mystery": "The Crowning with Thorns"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 7,
+     "mystery": "The Crowning with Thorns"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 8,
+     "mystery": "The Crowning with Thorns"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 9,
+     "mystery": "The Crowning with Thorns"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 10,
+     "mystery": "The Crowning with Thorns"
+    },
+    {
+     "label": "Glory Be",
+     "text": "Glory be to the Father, and to the Son, and to the Holy Spirit.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen.",
+     "decade": 3,
+     "mystery": "The Crowning with Thorns"
+    },
+    {
+     "label": "The Fatima Prayer",
+     "text": "O my Jesus, forgive us our sins, save us from the fires of hell, lead all souls to Heaven, especially those most in need of Thy mercy. Amen.",
+     "decade": 3,
+     "mystery": "The Crowning with Thorns"
+    },
+    {
+     "label": "Fourth mystery: The Carrying of the Cross · Our Father",
+     "text": "Our Father, who art in heaven, hallowed be Thy name;\nThy kingdom come;\nThy will be done on earth as it is in heaven.\nGive us this day our daily bread; and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen.",
+     "decade": 4,
+     "mystery": "The Carrying of the Cross"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 1,
+     "mystery": "The Carrying of the Cross"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 2,
+     "mystery": "The Carrying of the Cross"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 3,
+     "mystery": "The Carrying of the Cross"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 4,
+     "mystery": "The Carrying of the Cross"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 5,
+     "mystery": "The Carrying of the Cross"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 6,
+     "mystery": "The Carrying of the Cross"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 7,
+     "mystery": "The Carrying of the Cross"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 8,
+     "mystery": "The Carrying of the Cross"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 9,
+     "mystery": "The Carrying of the Cross"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 10,
+     "mystery": "The Carrying of the Cross"
+    },
+    {
+     "label": "Glory Be",
+     "text": "Glory be to the Father, and to the Son, and to the Holy Spirit.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen.",
+     "decade": 4,
+     "mystery": "The Carrying of the Cross"
+    },
+    {
+     "label": "The Fatima Prayer",
+     "text": "O my Jesus, forgive us our sins, save us from the fires of hell, lead all souls to Heaven, especially those most in need of Thy mercy. Amen.",
+     "decade": 4,
+     "mystery": "The Carrying of the Cross"
+    },
+    {
+     "label": "Fifth mystery: The Crucifixion · Our Father",
+     "text": "Our Father, who art in heaven, hallowed be Thy name;\nThy kingdom come;\nThy will be done on earth as it is in heaven.\nGive us this day our daily bread; and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen.",
+     "decade": 5,
+     "mystery": "The Crucifixion"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 1,
+     "mystery": "The Crucifixion"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 2,
+     "mystery": "The Crucifixion"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 3,
+     "mystery": "The Crucifixion"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 4,
+     "mystery": "The Crucifixion"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 5,
+     "mystery": "The Crucifixion"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 6,
+     "mystery": "The Crucifixion"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 7,
+     "mystery": "The Crucifixion"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 8,
+     "mystery": "The Crucifixion"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 9,
+     "mystery": "The Crucifixion"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 10,
+     "mystery": "The Crucifixion"
+    },
+    {
+     "label": "Glory Be",
+     "text": "Glory be to the Father, and to the Son, and to the Holy Spirit.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen.",
+     "decade": 5,
+     "mystery": "The Crucifixion"
+    },
+    {
+     "label": "The Fatima Prayer",
+     "text": "O my Jesus, forgive us our sins, save us from the fires of hell, lead all souls to Heaven, especially those most in need of Thy mercy. Amen.",
+     "decade": 5,
+     "mystery": "The Crucifixion"
+    },
+    {
+     "label": "Hail, Holy Queen",
+     "text": "Hail, holy Queen, Mother of Mercy, our life, our sweetness, and our hope. To thee do we cry, poor banished children of Eve; to thee do we send up our sighs, mourning and weeping in this valley of tears. Turn then, most gracious Advocate, thine eyes of mercy toward us; and after this our exile, show unto us the blessed fruit of thy womb, Jesus. O clement, O loving, O sweet Virgin Mary. Pray for us, O holy Mother of God, that we may be made worthy of the promises of Christ. Amen."
+    },
+    {
+     "label": "The Concluding Prayer",
+     "text": "O God, whose only-begotten Son, by His life, death, and resurrection, has purchased for us the rewards of eternal life; grant, we beseech Thee, that meditating upon these mysteries of the most holy Rosary of the Blessed Virgin Mary, we may imitate what they contain and obtain what they promise, through the same Christ our Lord. Amen."
+    },
+    {
+     "label": "The Sign of the Cross",
+     "text": "In the name of the Father, and of the Son, and of the Holy Spirit. Amen."
+    }
+   ]
+  },
+  "glorious": {
+   "name": "The Glorious Mysteries",
+   "steps": [
+    {
+     "label": "The Sign of the Cross",
+     "text": "In the name of the Father, and of the Son, and of the Holy Spirit. Amen."
+    },
+    {
+     "label": "The Apostles’ Creed",
+     "text": "I believe in God, the Father Almighty,\nCreator of heaven and earth; and in Jesus Christ, His only Son, our Lord; who was conceived by the Holy Ghost, born of the Virgin Mary, suffered under Pontius Pilate, was crucified; died, and was buried. He descended into hell; the third day He arose again from the dead; He ascended into heaven, sitteth at the right hand of God, the Father Almighty; from thence He shall come to judge the living and the dead. I believe in the Holy Ghost, the Holy Catholic Church, the communion of Saints, the forgiveness of sins, the resurrection of the body, and the life everlasting. Amen."
+    },
+    {
+     "label": "Our Father",
+     "text": "Our Father, who art in heaven, hallowed be Thy name;\nThy kingdom come;\nThy will be done on earth as it is in heaven.\nGive us this day our daily bread; and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen."
+    },
+    {
+     "label": "Hail Mary, for an increase of faith",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen."
+    },
+    {
+     "label": "Hail Mary, for an increase of hope",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen."
+    },
+    {
+     "label": "Hail Mary, for an increase of charity",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen."
+    },
+    {
+     "label": "Glory Be",
+     "text": "Glory be to the Father, and to the Son, and to the Holy Spirit.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
+    },
+    {
+     "label": "First mystery: The Resurrection · Our Father",
+     "text": "Our Father, who art in heaven, hallowed be Thy name;\nThy kingdom come;\nThy will be done on earth as it is in heaven.\nGive us this day our daily bread; and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen.",
+     "decade": 1,
+     "mystery": "The Resurrection"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 1,
+     "mystery": "The Resurrection"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 2,
+     "mystery": "The Resurrection"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 3,
+     "mystery": "The Resurrection"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 4,
+     "mystery": "The Resurrection"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 5,
+     "mystery": "The Resurrection"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 6,
+     "mystery": "The Resurrection"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 7,
+     "mystery": "The Resurrection"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 8,
+     "mystery": "The Resurrection"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 9,
+     "mystery": "The Resurrection"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 1,
+     "bead": 10,
+     "mystery": "The Resurrection"
+    },
+    {
+     "label": "Glory Be",
+     "text": "Glory be to the Father, and to the Son, and to the Holy Spirit.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen.",
+     "decade": 1,
+     "mystery": "The Resurrection"
+    },
+    {
+     "label": "The Fatima Prayer",
+     "text": "O my Jesus, forgive us our sins, save us from the fires of hell, lead all souls to Heaven, especially those most in need of Thy mercy. Amen.",
+     "decade": 1,
+     "mystery": "The Resurrection"
+    },
+    {
+     "label": "Second mystery: The Ascension · Our Father",
+     "text": "Our Father, who art in heaven, hallowed be Thy name;\nThy kingdom come;\nThy will be done on earth as it is in heaven.\nGive us this day our daily bread; and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen.",
+     "decade": 2,
+     "mystery": "The Ascension"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 1,
+     "mystery": "The Ascension"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 2,
+     "mystery": "The Ascension"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 3,
+     "mystery": "The Ascension"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 4,
+     "mystery": "The Ascension"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 5,
+     "mystery": "The Ascension"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 6,
+     "mystery": "The Ascension"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 7,
+     "mystery": "The Ascension"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 8,
+     "mystery": "The Ascension"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 9,
+     "mystery": "The Ascension"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 2,
+     "bead": 10,
+     "mystery": "The Ascension"
+    },
+    {
+     "label": "Glory Be",
+     "text": "Glory be to the Father, and to the Son, and to the Holy Spirit.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen.",
+     "decade": 2,
+     "mystery": "The Ascension"
+    },
+    {
+     "label": "The Fatima Prayer",
+     "text": "O my Jesus, forgive us our sins, save us from the fires of hell, lead all souls to Heaven, especially those most in need of Thy mercy. Amen.",
+     "decade": 2,
+     "mystery": "The Ascension"
+    },
+    {
+     "label": "Third mystery: The Descent of the Holy Spirit · Our Father",
+     "text": "Our Father, who art in heaven, hallowed be Thy name;\nThy kingdom come;\nThy will be done on earth as it is in heaven.\nGive us this day our daily bread; and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen.",
+     "decade": 3,
+     "mystery": "The Descent of the Holy Spirit"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 1,
+     "mystery": "The Descent of the Holy Spirit"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 2,
+     "mystery": "The Descent of the Holy Spirit"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 3,
+     "mystery": "The Descent of the Holy Spirit"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 4,
+     "mystery": "The Descent of the Holy Spirit"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 5,
+     "mystery": "The Descent of the Holy Spirit"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 6,
+     "mystery": "The Descent of the Holy Spirit"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 7,
+     "mystery": "The Descent of the Holy Spirit"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 8,
+     "mystery": "The Descent of the Holy Spirit"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 9,
+     "mystery": "The Descent of the Holy Spirit"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 3,
+     "bead": 10,
+     "mystery": "The Descent of the Holy Spirit"
+    },
+    {
+     "label": "Glory Be",
+     "text": "Glory be to the Father, and to the Son, and to the Holy Spirit.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen.",
+     "decade": 3,
+     "mystery": "The Descent of the Holy Spirit"
+    },
+    {
+     "label": "The Fatima Prayer",
+     "text": "O my Jesus, forgive us our sins, save us from the fires of hell, lead all souls to Heaven, especially those most in need of Thy mercy. Amen.",
+     "decade": 3,
+     "mystery": "The Descent of the Holy Spirit"
+    },
+    {
+     "label": "Fourth mystery: The Assumption of Mary · Our Father",
+     "text": "Our Father, who art in heaven, hallowed be Thy name;\nThy kingdom come;\nThy will be done on earth as it is in heaven.\nGive us this day our daily bread; and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen.",
+     "decade": 4,
+     "mystery": "The Assumption of Mary"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 1,
+     "mystery": "The Assumption of Mary"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 2,
+     "mystery": "The Assumption of Mary"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 3,
+     "mystery": "The Assumption of Mary"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 4,
+     "mystery": "The Assumption of Mary"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 5,
+     "mystery": "The Assumption of Mary"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 6,
+     "mystery": "The Assumption of Mary"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 7,
+     "mystery": "The Assumption of Mary"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 8,
+     "mystery": "The Assumption of Mary"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 9,
+     "mystery": "The Assumption of Mary"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 4,
+     "bead": 10,
+     "mystery": "The Assumption of Mary"
+    },
+    {
+     "label": "Glory Be",
+     "text": "Glory be to the Father, and to the Son, and to the Holy Spirit.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen.",
+     "decade": 4,
+     "mystery": "The Assumption of Mary"
+    },
+    {
+     "label": "The Fatima Prayer",
+     "text": "O my Jesus, forgive us our sins, save us from the fires of hell, lead all souls to Heaven, especially those most in need of Thy mercy. Amen.",
+     "decade": 4,
+     "mystery": "The Assumption of Mary"
+    },
+    {
+     "label": "Fifth mystery: The Coronation of Mary · Our Father",
+     "text": "Our Father, who art in heaven, hallowed be Thy name;\nThy kingdom come;\nThy will be done on earth as it is in heaven.\nGive us this day our daily bread; and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen.",
+     "decade": 5,
+     "mystery": "The Coronation of Mary"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 1,
+     "mystery": "The Coronation of Mary"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 2,
+     "mystery": "The Coronation of Mary"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 3,
+     "mystery": "The Coronation of Mary"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 4,
+     "mystery": "The Coronation of Mary"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 5,
+     "mystery": "The Coronation of Mary"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 6,
+     "mystery": "The Coronation of Mary"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 7,
+     "mystery": "The Coronation of Mary"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 8,
+     "mystery": "The Coronation of Mary"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 9,
+     "mystery": "The Coronation of Mary"
+    },
+    {
+     "label": "Hail Mary",
+     "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+     "decade": 5,
+     "bead": 10,
+     "mystery": "The Coronation of Mary"
+    },
+    {
+     "label": "Glory Be",
+     "text": "Glory be to the Father, and to the Son, and to the Holy Spirit.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen.",
+     "decade": 5,
+     "mystery": "The Coronation of Mary"
+    },
+    {
+     "label": "The Fatima Prayer",
+     "text": "O my Jesus, forgive us our sins, save us from the fires of hell, lead all souls to Heaven, especially those most in need of Thy mercy. Amen.",
+     "decade": 5,
+     "mystery": "The Coronation of Mary"
+    },
+    {
+     "label": "Hail, Holy Queen",
+     "text": "Hail, holy Queen, Mother of Mercy, our life, our sweetness, and our hope. To thee do we cry, poor banished children of Eve; to thee do we send up our sighs, mourning and weeping in this valley of tears. Turn then, most gracious Advocate, thine eyes of mercy toward us; and after this our exile, show unto us the blessed fruit of thy womb, Jesus. O clement, O loving, O sweet Virgin Mary. Pray for us, O holy Mother of God, that we may be made worthy of the promises of Christ. Amen."
+    },
+    {
+     "label": "The Concluding Prayer",
+     "text": "O God, whose only-begotten Son, by His life, death, and resurrection, has purchased for us the rewards of eternal life; grant, we beseech Thee, that meditating upon these mysteries of the most holy Rosary of the Blessed Virgin Mary, we may imitate what they contain and obtain what they promise, through the same Christ our Lord. Amen."
+    },
+    {
+     "label": "The Sign of the Cross",
+     "text": "In the name of the Father, and of the Son, and of the Holy Spirit. Amen."
+    }
+   ]
+  }
+ },
+ "labels": {
+  "watchToday": "Prayer of the day",
+  "watchIntentions": "Intentions",
+  "watchRosary": "Rosary",
+  "watchNoIntentions": "Add the people you pray for in Prayer Life on your iPhone.",
+  "watchStale": "Open Prayer Life on your iPhone to update.",
+  "watchNext": "Next bead",
+  "watchRestart": "Start again",
+  "watchDone": "Amen. Rosary complete.",
+  "watchCandle": "A moment with Jesus",
+  "watchBegin": "Begin",
+  "watchEnd": "End",
+  "watchAmen": "Amen.",
+  "watchRemind": "Daily reminder",
+  "watchRemindBody": "A quiet moment to pray.",
+  "watchRemindTime": "Time"
+ }
+}

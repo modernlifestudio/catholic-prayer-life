@@ -81,6 +81,24 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
     });
     _intentions.addListener(_pushWatch);
     Entitlement.instance.addListener(_pushWatch);
+    AppRefresh.tick.addListener(_onRefresh);
+  }
+
+  /// A language or appearance change must reach screens that are already
+  /// built (the tabs' const roots and anything pushed on them), not only the
+  /// MaterialApp. Rebuild every element once after the change, and resend
+  /// the watch labels in the new language.
+  void _onRefresh() {
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      void rebuild(Element e) {
+        e.markNeedsBuild();
+        e.visitChildren(rebuild);
+      }
+
+      (context as Element).visitChildren(rebuild);
+      _pushWatch();
+    });
   }
 
   /// Keeps the Apple Watch companion current (phone → watch only, on-device).
@@ -98,6 +116,7 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
 
   @override
   void dispose() {
+    AppRefresh.tick.removeListener(_onRefresh);
     _intentions.removeListener(_pushWatch);
     Entitlement.instance.removeListener(_pushWatch);
     WidgetsBinding.instance.removeObserver(this);
