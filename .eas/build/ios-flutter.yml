@@ -73,7 +73,7 @@ build:
           set +e
           xcodebuild -version
           mkdir -p ios/build/smoke
-          for IPA in ios/build/*.ipa; do unzip -l "$IPA" | grep -q 'Watch/PrayerLifeWatch.app/' && echo "ARCHIVE watch app present in $IPA" || echo "ARCHIVE watch app MISSING in $IPA"; unzip -l "$IPA" | grep -q 'PlugIns/PrayerLifeWidget.appex/' && echo "ARCHIVE widget present in $IPA" || echo "ARCHIVE widget MISSING in $IPA"; done
+          for IPA in ios/build/*.ipa; do unzip -l "$IPA" > /tmp/ipa-list.txt; grep -q 'Watch/PrayerLifeWatch.app/' /tmp/ipa-list.txt && echo "ARCHIVE watch app present in $IPA" || echo "ARCHIVE watch app MISSING in $IPA"; grep -q 'PlugIns/PrayerLifeWidget.appex/' /tmp/ipa-list.txt && echo "ARCHIVE widget present in $IPA" || echo "ARCHIVE widget MISSING in $IPA"; done
           # With a watch companion, `flutter build ios --simulator` needs a
           # device id, so configure with Flutter and build with xcodebuild.
           flutter build ios --simulator --debug --config-only > ios/build/smoke/sim-build.log 2>&1
@@ -127,7 +127,7 @@ build:
           xcrun simctl install "$UDID" "$APP"
           for SHOT in today church pray prepare family remember moment family-wheel breath moment-music; do
             xcrun simctl terminate "$UDID" com.modernlife.catholicPrayer > /dev/null 2>&1
-            SIMCTL_CHILD_PL_SHOT=$SHOT SIMCTL_CHILD_PL_LANG=en xcrun simctl launch "$UDID" com.modernlife.catholicPrayer
+            SIMCTL_CHILD_PL_SHOT=$SHOT SIMCTL_CHILD_PL_LANG=en xcrun simctl launch "$UDID" com.modernlife.catholicPrayer -flutter.pl_shot "$SHOT" -flutter.pl_lang en
             sleep 20
             xcrun simctl io "$UDID" screenshot "$OUT/shot-iphone-$SHOT.png"
             if xcrun simctl spawn "$UDID" launchctl list | grep -q 'UIKitApplication:com.modernlife.catholicPrayer'; then echo "SHOT $SHOT running"; else echo "SHOT $SHOT NOT RUNNING"; fi
@@ -139,7 +139,7 @@ build:
           for L in es fr pt it; do
             for SHOT in today church pray prepare moment remember; do
               xcrun simctl terminate "$UDID" com.modernlife.catholicPrayer > /dev/null 2>&1
-              SIMCTL_CHILD_PL_SHOT=$SHOT SIMCTL_CHILD_PL_LANG=$L xcrun simctl launch "$UDID" com.modernlife.catholicPrayer > /dev/null
+              SIMCTL_CHILD_PL_SHOT=$SHOT SIMCTL_CHILD_PL_LANG=$L xcrun simctl launch "$UDID" com.modernlife.catholicPrayer -flutter.pl_shot "$SHOT" -flutter.pl_lang "$L" > /dev/null
               sleep 12
               xcrun simctl io "$UDID" screenshot "$OUT/shot-iphone-$L-$SHOT.png" > /dev/null && echo "SHOT $L $SHOT"
             done
@@ -150,9 +150,9 @@ build:
           xcrun simctl list devices | grep "$W"
           xcrun simctl boot "$W"; xcrun simctl bootstatus "$W" -b > /dev/null
           xcrun simctl install "$W" "$APP/Watch/PrayerLifeWatch.app"; echo "watch install exit $?"
-          for PAGE in 3 2 0; do
+          for PAGE in 3 2 1 0; do
             xcrun simctl terminate "$W" com.modernlife.catholicPrayer.watchkitapp > /dev/null 2>&1
-            SIMCTL_CHILD_PL_WATCH_PAGE=$PAGE xcrun simctl launch "$W" com.modernlife.catholicPrayer.watchkitapp; echo "watch launch exit $?"
+            xcrun simctl launch "$W" com.modernlife.catholicPrayer.watchkitapp -PLWatchPage "$PAGE"; echo "watch launch exit $?"
             sleep 12
             xcrun simctl io "$W" screenshot "$OUT/shot-watch-$PAGE.png"
           done

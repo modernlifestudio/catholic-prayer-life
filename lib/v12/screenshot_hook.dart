@@ -15,15 +15,22 @@ import 'hubs.dart';
 class ScreenshotHook {
   const ScreenshotHook._();
 
-  static String? get shot {
+  /// The cloud simulator passes `-flutter.pl_shot <screen>` (and optionally
+  /// `-flutter.pl_lang <code>`) as launch arguments. iOS puts launch
+  /// arguments in the UserDefaults argument domain, which
+  /// shared_preferences reads. SIMCTL_CHILD_ environment variables did not
+  /// reach the app on the EAS simulator, so both are checked.
+  static String? _arg(String key, String env) {
     if (!kDebugMode) return null;
+    String? s;
     try {
-      final String? s = Platform.environment['PL_SHOT'];
-      return (s == null || s.isEmpty) ? null : s;
-    } catch (_) {
-      return null;
-    }
+      s = Platform.environment[env];
+    } catch (_) {}
+    if (s == null || s.isEmpty) s = AppStorage.getStr(key);
+    return (s == null || s.isEmpty) ? null : s;
   }
+
+  static String? get shot => _arg('pl_shot', 'PL_SHOT');
 
   /// Before the first frame: skip onboarding, and for the music check act as
   /// a Complete owner so the music switch is available.
@@ -31,10 +38,8 @@ class ScreenshotHook {
     final String? s = shot;
     if (s == null) return;
     AppStorage.setOnboardSeen();
-    try {
-      final String? lang = Platform.environment['PL_LANG'];
-      if (lang != null && lang.isNotEmpty) AppStorage.setUiLanguage(lang);
-    } catch (_) {}
+    final String? lang = _arg('pl_lang', 'PL_LANG');
+    if (lang != null) AppStorage.setUiLanguage(lang);
     // ignore: invalid_use_of_visible_for_testing_member
     if (s == 'moment-music' || s == 'family-wheel') Entitlement.instance.debugSet(complete: true);
     if (s == 'moment-music') AppStorage.setFlag('moment_music', true);

@@ -4,14 +4,13 @@ struct ContentView: View {
   @EnvironmentObject var store: WatchStore
   @State private var page = ContentView.startPage
 
-  /// Debug builds only: the simulator screenshot step picks a page with
-  /// SIMCTL_CHILD_PL_WATCH_PAGE (0 today, 1 intentions, 2 rosary, 3 candle).
+  /// The simulator screenshot step picks a page with the launch argument
+  /// `-PLWatchPage N` (0 today, 1 intentions, 2 rosary, 3 candle), which
+  /// lands in the argument domain of UserDefaults. Users never pass launch
+  /// arguments, so this is always 0 in normal use.
   static var startPage: Int {
-    #if DEBUG
-      return Int(ProcessInfo.processInfo.environment["PL_WATCH_PAGE"] ?? "") ?? 0
-    #else
-      return 0
-    #endif
+    let n = UserDefaults.standard.integer(forKey: "PLWatchPage")
+    return (0...3).contains(n) ? n : 0
   }
 
   var body: some View {
