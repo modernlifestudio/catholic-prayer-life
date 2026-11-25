@@ -250,8 +250,16 @@ void main() {
       await tester.pumpWidget(MaterialApp(home: TodayScreen(now: DateTime(2026, 12, 8, 9))));
       await tester.pumpAndSettle();
       expect(find.byKey(const Key('church-today')), findsOneWidget);
-      // 1.2.0 UX audit: intentions and the candle are the heart of Today.
+      // Tom, 25 Nov: the need chips lead Today; intentions are one box that
+      // opens Saved, with no names listed on Today itself.
+      expect(find.text('What do you need today?'), findsOneWidget);
       expect(find.byKey(const Key('today-intentions')), findsOneWidget);
+      expect(find.byKey(const Key('today-intentions-count')), findsNothing);
+      expect(find.text('Tap a name to light a candle.'), findsNothing);
+      expect(
+        tester.getTopLeft(find.text('What do you need today?')).dy,
+        lessThan(tester.getTopLeft(find.byKey(const Key('church-today'))).dy),
+      );
       // The feast's invocation, Scripture and the Pope's intention are one tap away.
       expect(find.text('Holy Mary, Mother of God, pray for us.'), findsNothing);
       await tester.ensureVisible(find.byKey(const Key('church-today')));

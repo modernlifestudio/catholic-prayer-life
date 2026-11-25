@@ -19,6 +19,7 @@ import '../core/ui_copy.dart';
 import 'advent_christmas_screen.dart';
 import 'main_shell.dart';
 import 'prayer_detail_screen.dart';
+import 'saved_screen.dart';
 import 'search_screen.dart';
 import '../data/prayer_l10n.dart';
 import 'settings_screen.dart';
@@ -34,7 +35,6 @@ import '../v12/strings.dart';
 import '../v12/church_today_screen.dart';
 import '../core/intentions_controller.dart';
 import '../models/intention.dart';
-import 'candle_screen.dart';
 
 class TodayScreen extends StatefulWidget {
   const TodayScreen({super.key, this.now});
@@ -234,6 +234,15 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
                           ),
                         ],
                         const SizedBox(height: AppSpacing.gap24),
+                        // Tom, 25 Nov: "What do you need today?" is the main
+                        // feature again; intentions are one box that opens
+                        // the full list in Saved.
+                        EyebrowLabel(AppStrings.secNeeds),
+                        const SizedBox(height: AppSpacing.gap8),
+                        _needs(),
+                        const SizedBox(height: AppSpacing.gap12),
+                        _intentionsBox(),
+                        const SizedBox(height: AppSpacing.gap32),
                         if (_prayerOfDay case final Prayer prayer) ...<Widget>[
                           EyebrowLabel(AppStrings.secPotd),
                           const SizedBox(height: AppSpacing.gap8),
@@ -243,8 +252,6 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
                           ),
                           const SizedBox(height: AppSpacing.gap16),
                         ],
-                        _intentionsCard(),
-                        const SizedBox(height: AppSpacing.gap16),
                         if (ChurchCalendar.principal(_now)
                             case final Celebration c) ...<Widget>[
                           _churchRow(c),
@@ -274,10 +281,6 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
                               rootNavigator: true,
                             ).push(HubScreen.route(h, now: widget.now)),
                           ),
-                        const SizedBox(height: AppSpacing.gap32),
-                        EyebrowLabel(AppStrings.secNeeds),
-                        const SizedBox(height: AppSpacing.gap8),
-                        _needs(),
                         const SizedBox(height: AppSpacing.gap24),
                       ],
                     ),
@@ -480,79 +483,72 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
 
   /// The heart of Today with the prayer of the day: the people you pray
   /// for, each one tap from a lit candle.
-  Widget _intentionsCard() {
+  /// One box, a little more prominent than the need chips and in the
+  /// candle's warm accent, that opens the full list of intentions in Saved.
+  Widget _intentionsBox() {
     final IntentionsController store = IntentionsScope.of(context);
-    final List<Intention> open = store.items
-        .where((Intention i) => !i.answered)
-        .toList();
-    final TextStyle link = AppTextStyles.labelStrong.copyWith(
-      color: AppColors.gilt,
-    );
-    void toSaved() => MainShell.tabRequest.value = MainShell.savedTab;
-    return Column(
-      key: const Key('today-intentions'),
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: <Widget>[
-        EyebrowLabel(V12.t('yourIntentions')),
-        const SizedBox(height: AppSpacing.gap8),
-        AppCard(
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: <Widget>[
-              Text(
-                V12.t(open.isEmpty ? 'intentionsEmpty' : 'intentionsHint'),
-                style: AppTextStyles.label.copyWith(color: AppColors.greyWarm),
-              ),
-              const SizedBox(height: AppSpacing.gap4),
-              for (final Intention i in open.take(3))
-                InkWell(
-                  key: Key('today-candle-${i.name}'),
-                  onTap: () {
-                    store.light(i.name);
-                    recordCandleLit(DateTime.now());
-                    Navigator.of(
-                      context,
-                      rootNavigator: true,
-                    ).push(CandleScreen.route(i.name));
-                  },
-                  child: ConstrainedBox(
-                    constraints: const BoxConstraints(minHeight: 44),
-                    child: Row(
-                      children: <Widget>[
-                        Icon(
-                          Icons.local_fire_department_outlined,
-                          size: 18,
-                          color: AppColors.gilt,
-                        ),
-                        const SizedBox(width: AppSpacing.gap8),
-                        Expanded(
-                          child: Text(i.name, style: AppTextStyles.body),
-                        ),
-                      ],
-                    ),
-                  ),
-                ),
-              const SizedBox(height: AppSpacing.gap8),
-              InkWell(
-                key: const Key('today-intentions-open'),
-                onTap: toSaved,
-                child: ConstrainedBox(
-                  constraints: const BoxConstraints(minHeight: 44),
-                  child: Align(
-                    alignment: Alignment.centerLeft,
-                    child: Text(
-                      open.isEmpty
-                          ? V12.t('intentionsAdd')
-                          : V12.t('intentionsAll'),
-                      style: link,
-                    ),
-                  ),
-                ),
-              ),
-            ],
+    final int open = store.items.where((Intention i) => !i.answered).length;
+    final BorderRadius radius = BorderRadius.circular(AppSpacing.radiusCard);
+    void toIntentions() {
+      SavedScreen.segmentRequest.value = 1;
+      MainShell.tabRequest.value = MainShell.savedTab;
+    }
+
+    return Semantics(
+      button: true,
+      label: open > 0 ? '${V12.t('yourIntentions')}, $open' : V12.t('yourIntentions'),
+      excludeSemantics: true,
+      child: Material(
+        key: const Key('today-intentions'),
+        color: AppColors.washWarm.withValues(alpha: AppColors.dark ? 0.16 : 0.12),
+        shape: RoundedRectangleBorder(
+          borderRadius: radius,
+          side: BorderSide(
+            color: AppColors.flameEdge.withValues(alpha: 0.55),
+            width: 1,
           ),
         ),
-      ],
+        child: InkWell(
+          key: const Key('today-intentions-open'),
+          onTap: toIntentions,
+          borderRadius: radius,
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(minHeight: 52),
+            child: Padding(
+              padding: const EdgeInsets.symmetric(
+                horizontal: AppSpacing.gap16,
+                vertical: AppSpacing.gap8,
+              ),
+              child: Row(
+                children: <Widget>[
+                  Icon(
+                    Icons.local_fire_department_outlined,
+                    size: 20,
+                    color: AppColors.dark ? AppColors.flameCore : AppColors.flameEdge,
+                  ),
+                  const SizedBox(width: AppSpacing.gap12),
+                  Expanded(
+                    child: Text(
+                      V12.t('yourIntentions'),
+                      style: AppTextStyles.body.copyWith(color: AppColors.ink),
+                    ),
+                  ),
+                  if (open > 0) ...<Widget>[
+                    const SizedBox(width: AppSpacing.gap8),
+                    Text(
+                      '$open',
+                      key: const Key('today-intentions-count'),
+                      style: AppTextStyles.secondary.copyWith(color: AppColors.greyWarm),
+                    ),
+                  ],
+                  const SizedBox(width: AppSpacing.gap4),
+                  Icon(Icons.chevron_right, size: 20, color: AppColors.greyWarm),
+                ],
+              ),
+            ),
+          ),
+        ),
+      ),
     );
   }
 
