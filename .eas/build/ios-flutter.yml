@@ -32,13 +32,20 @@ build:
         command: |
           set -euo pipefail
           xcodebuild -version
-          if xcodebuild -showsdks | grep -q 'watchos'; then
-            echo "watchOS SDK present"
+          xcodebuild -showsdks | grep -E 'watch(os|simulator)' || true
+          # actool compiles the watch app's asset catalog against a watchOS
+          # simulator runtime, even for a device archive. Build 12's first
+          # run failed at CompileAssetCatalogVariant without one.
+          xcrun simctl list runtimes | grep -i watchos || true
+          WSDK=$(xcodebuild -showsdks | sed -n 's/.*-sdk watchsimulator\([0-9][0-9]*\).*/\1/p' | head -1)
+          echo "watchsimulator SDK major: ${WSDK:-none}"
+          if xcrun simctl list runtimes | grep -qi "watchOS ${WSDK}"; then
+            echo "watchOS ${WSDK} runtime present"
           else
-            echo "watchOS SDK missing; downloading the watchOS platform"
+            echo "watchOS runtime missing; downloading the watchOS platform"
             xcodebuild -downloadPlatform watchOS
           fi
-          xcodebuild -showsdks | grep -E 'watch(os|simulator)'
+          xcrun simctl list runtimes | grep -i watchos
     - eas/resolve_apple_team_id_from_credentials
     - eas/configure_ios_credentials
     - eas/generate_gymfile_from_template:
@@ -47,6 +54,14 @@ build:
           scheme: Runner
           build_configuration: Release
     - eas/run_fastlane
+    - run:
+        name: Show compile errors if the archive failed
+        if: ${ failure() }
+        command: |
+          LOG=/Users/expo/workingdir/logs/Runner-Runner.log
+          if [ -f "$LOG" ]; then
+            grep -nE "error:|warning: .*(actool|xcassets|appiconset)|actool|No simulator runtime" "$LOG" | tail -80 || true
+          fi
     - run:
         name: Launch smoke test on iOS simulators (iPhone and iPad)
         command: |
@@ -105,7 +120,7 @@ build:
           xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID" -b > /dev/null
           xcrun simctl status_bar "$UDID" override --time 9:41 --dataNetwork wifi --wifiBars 3 --cellularBars 4 --batteryState charged --batteryLevel 100
           xcrun simctl install "$UDID" "$APP"
-          for SHOT in today pray prepare family remember moment family-wheel breath moment-music; do
+          for SHOT in today church pray prepare family remember moment family-wheel breath moment-music; do
             xcrun simctl terminate "$UDID" com.modernlife.catholicPrayer > /dev/null 2>&1
             if [ "$SHOT" = today ]; then SIMCTL_CHILD_PL_SHOT=none xcrun simctl launch "$UDID" com.modernlife.catholicPrayer; else SIMCTL_CHILD_PL_SHOT=$SHOT xcrun simctl launch "$UDID" com.modernlife.catholicPrayer; fi
             sleep 20

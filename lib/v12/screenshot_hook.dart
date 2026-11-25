@@ -5,6 +5,8 @@ import 'package:flutter/material.dart';
 
 import '../core/entitlement.dart';
 import '../data/app_storage.dart';
+import '../models/intention.dart';
+import 'church_today_screen.dart';
 import 'hubs.dart';
 
 /// Debug builds only: the cloud simulator smoke test launches the app with
@@ -32,12 +34,26 @@ class ScreenshotHook {
     // ignore: invalid_use_of_visible_for_testing_member
     if (s == 'moment-music' || s == 'family-wheel') Entitlement.instance.debugSet(complete: true);
     if (s == 'moment-music') AppStorage.setFlag('moment_music', true);
+    if (s == 'today') {
+      // Store screenshot of the new Today: a Complete owner with three
+      // intentions (the free tier keeps one).
+      // ignore: invalid_use_of_visible_for_testing_member
+      Entitlement.instance.debugSet(complete: true);
+      if (AppStorage.loadIntentions().isEmpty) {
+        final DateTime now = DateTime.now();
+        AppStorage.saveIntentions(<Intention>[
+          for (final String n in <String>['Mum', 'Peace in the world', 'James, recovering'])
+            Intention(name: n, addedAt: now),
+        ]);
+      }
+    }
   }
 
   static void open(NavigatorState? nav) {
     final String? s = shot;
     if (s == null || nav == null) return;
     final Route<void>? r = switch (s) {
+      'church' => MaterialPageRoute<void>(builder: (_) => const ChurchTodayScreen()),
       'pray' => HubScreen.route(Hub.pray),
       'prepare' => HubScreen.route(Hub.prepare),
       'family' => HubScreen.route(Hub.family),
