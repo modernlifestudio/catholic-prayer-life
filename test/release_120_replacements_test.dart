@@ -55,6 +55,9 @@ void main() {
       'the dayspring from on high',
       'We praise thee, O God; we acknowledge thee',
       'Thomas Merton',
+      'to have Thee for their theme',
+      'they have lifts instead',
+      'I wish no more than this, O Lord',
     ];
     for (final dynamic r in rows) {
       final String text = (r as Map<String, dynamic>)['text'] as String;

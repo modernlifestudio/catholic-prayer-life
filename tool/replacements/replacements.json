@@ -1546,5 +1546,32 @@
   "replaced": "English translation of Story of a Soul (1912 or later), translator’s rights untraced (owner untraced, so treated as copyrighted)",
   "title": null,
   "about": "St Thérèse describes her “little way”: instead of climbing the steep stairs of perfection, she lets Jesus lift her in His arms like the new lifts of her day. The book prints an English translation whose rights could not be confirmed, so the app gives the app’s own translation of her French."
+ },
+ "cpl-0078": {
+  "text": "I offer you, Lord, what I shall think, that it may be directed to you; what I shall say, that it may be about you; what I shall do, that it may be according to you; what I shall bear, that it may be for your sake. I will whatever you will; I will it because you will it, in the way you will it, for as long as you will it. Grant, Lord, that I may be attentive in prayer, sober at table, diligent in my duties and firm in my resolve. May I take care to keep innocence within, modesty without, an example in my conduct and a well-ordered life.",
+  "source": "Our translation from the Latin (Oratio universalis)",
+  "basis": "Oratio universalis attributed to Pope Clement XI (1721), verses “Offero tibi, Domine, cogitanda…”, “Volo quidquid vis…”, “Fac, Domine, ut sim in oratione attentus…” and “Curem habere innocentiam interiorem…”",
+  "kind": "OURS",
+  "replaced": "ICEL, The Roman Missal © 2010 (Preparation for Mass, Universal Prayer attributed to Pope Clement XI); the printed wording follows the ICEL translation",
+  "title": null,
+  "about": "Part of the Universal Prayer, a prayer for every need of the Christian life attributed to Pope Clement XI and long printed in missals for use before or after Mass. The book’s wording follows the copyrighted ICEL translation, so the app gives its own translation of the same verses from the Latin."
+ },
+ "cpl-0092": {
+  "text": "Father,\nI abandon myself into your hands; do with me what you please.\nWhatever you do with me, I thank you.\nI am ready for everything, I accept everything.\nProvided that your will is done in me and in all your creatures,\nI desire nothing else, my God.\nI put my soul into your hands; I give it to you, my God, with all the love of my heart, because I love you, and because for me it is a need of love to give myself, to put myself into your hands without measure, with infinite confidence, for you are my Father. Amen.",
+  "source": "Our translation from the French (St Charles de Foucauld)",
+  "basis": "St Charles de Foucauld (1858–1916), “Mon Père, je m’abandonne à toi”",
+  "kind": "OURS",
+  "replaced": "Modern English translation, translator untraced (owner untraced, so treated as copyrighted); same text as cpl-0033",
+  "title": null,
+  "about": "St Charles de Foucauld’s prayer of abandonment (printed a second time in the book, here for times of worry): a complete handing over of oneself to the Father. The book prints a modern English translation whose translator could not be traced, so the app gives the app’s own translation of the French, as for cpl-0033."
+ },
+ "cpl-0084": {
+  "text": "Let nothing disturb you,\nlet nothing frighten you,\nall things pass:\nGod does not change.\nPatience obtains everything.\nWhoever has God lacks nothing;\nGod alone suffices.",
+  "source": "Our translation from the Spanish (St Teresa of Ávila)",
+  "basis": "St Teresa of Ávila (1515–1582), “Nada te turbe, nada te espante”, found in her breviary",
+  "kind": "OURS",
+  "replaced": "Modern English translation, translator untraced (owner untraced, so treated as copyrighted); same text as cpl-0023",
+  "title": null,
+  "about": "St Teresa of Ávila’s lines from her breviary (printed a second time in the book, here for anxious moments): everything passes, God does not change, and whoever has God lacks nothing. The book prints a modern English translation whose translator could not be traced, so the app gives the app’s own translation of her Spanish, as for cpl-0023."
  }
 }

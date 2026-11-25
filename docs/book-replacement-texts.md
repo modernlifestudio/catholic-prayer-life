@@ -15,7 +15,7 @@ Written Wed 25 Nov 2026, Europe/London (GMT), on branch release/1.2. Tom’s dec
 **Not replaced:** none. The six items that earlier awaited a decision (cpl-0123, 0335, 0393, 0515, 0580, 0585) and every text whose owner could not be traced are now replaced, treated as copyrighted.
 
 
-## ICEL texts (Roman Missal, Liturgy of the Hours, Rite of Penance, Pastoral Care of the Sick, Order of Christian Funerals, Book of Blessings) (39)
+## ICEL texts (Roman Missal, Liturgy of the Hours, Rite of Penance, Pastoral Care of the Sick, Order of Christian Funerals, Book of Blessings) (40)
 
 ### cpl-0015 · printed p. 16 (PDF p. 26) · Essential prayers › 1. The Nicene Creed
 
@@ -43,6 +43,19 @@ O my God, I am heartily sorry for having offended Thee, and I detest all my sins
 ```
 
 **New note (“About this prayer”):** The book also prints a shorter modern Act of Contrition from the Rite of Penance. That wording is copyrighted, so the app gives the traditional Act of Contrition here instead (the same text as the traditional form above). Any sincere act of contrition that expresses sorrow, the resolve to sin no more and trust in God’s mercy may be used in Confession.
+
+### cpl-0078 · printed p. 86 (PDF p. 96) · Strength, Courage and Endurance › 19. Prayer for Daily Faithfulness
+
+- **Printed title:** The Universal Prayer (Pope Clement XI)
+- **Printed text was:** ICEL, The Roman Missal © 2010 (Preparation for Mass, Universal Prayer attributed to Pope Clement XI); the printed wording follows the ICEL translation
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Oratio universalis attributed to Pope Clement XI (1721), verses “Offero tibi, Domine, cogitanda…”, “Volo quidquid vis…”, “Fac, Domine, ut sim in oratione attentus…” and “Curem habere innocentiam interiorem…”.
+- **Credit line in the app:** Our translation from the Latin (Oratio universalis)
+
+```text
+I offer you, Lord, what I shall think, that it may be directed to you; what I shall say, that it may be about you; what I shall do, that it may be according to you; what I shall bear, that it may be for your sake. I will whatever you will; I will it because you will it, in the way you will it, for as long as you will it. Grant, Lord, that I may be attentive in prayer, sober at table, diligent in my duties and firm in my resolve. May I take care to keep innocence within, modesty without, an example in my conduct and a well-ordered life.
+```
+
+**New note (“About this prayer”):** Part of the Universal Prayer, a prayer for every need of the Christian life attributed to Pope Clement XI and long printed in missals for use before or after Mass. The book’s wording follows the copyrighted ICEL translation, so the app gives its own translation of the same verses from the Latin.
 
 ### cpl-0135 · printed p. 140 (PDF p. 150) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer for Better Sleep
 
@@ -1762,7 +1775,7 @@ But the souls of the just are in the hand of God, and the torment of death shall
 ```
 
 
-## Texts whose owner could not be traced, and the Book of Common Prayer General Thanksgiving (treated as copyrighted; replaced 25 Nov) (24)
+## Texts whose owner could not be traced, and the Book of Common Prayer General Thanksgiving (treated as copyrighted; replaced 25 Nov) (26)
 
 ### cpl-0023 · printed p. 25 (PDF p. 35) · Strength, Courage and Endurance › 1. Prayer for Strength
 
@@ -1813,6 +1826,44 @@ I want to look for a way of going to Heaven by a little way, very straight, very
 ```
 
 **New note (“About this prayer”):** St Thérèse describes her “little way”: instead of climbing the steep stairs of perfection, she lets Jesus lift her in His arms like the new lifts of her day. The book prints an English translation whose rights could not be confirmed, so the app gives the app’s own translation of her French.
+
+### cpl-0084 · printed p. 93 (PDF p. 103) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer for Anxiety
+
+- **Printed title:** Let Nothing Disturb You (Nada Te Turbe) — St. Teresa of Ávila
+- **Printed text was:** Modern English translation, translator untraced (owner untraced, so treated as copyrighted); same text as cpl-0023
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). St Teresa of Ávila (1515–1582), “Nada te turbe, nada te espante”, found in her breviary.
+- **Credit line in the app:** Our translation from the Spanish (St Teresa of Ávila)
+
+```text
+Let nothing disturb you,
+let nothing frighten you,
+all things pass:
+God does not change.
+Patience obtains everything.
+Whoever has God lacks nothing;
+God alone suffices.
+```
+
+**New note (“About this prayer”):** St Teresa of Ávila’s lines from her breviary (printed a second time in the book, here for anxious moments): everything passes, God does not change, and whoever has God lacks nothing. The book prints a modern English translation whose translator could not be traced, so the app gives the app’s own translation of her Spanish, as for cpl-0023.
+
+### cpl-0092 · printed p. 105 (PDF p. 115) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer for Stress
+
+- **Printed title:** Prayer of Abandonment — St. Charles de Foucauld
+- **Printed text was:** Modern English translation, translator untraced (owner untraced, so treated as copyrighted); same text as cpl-0033
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). St Charles de Foucauld (1858–1916), “Mon Père, je m’abandonne à toi”.
+- **Credit line in the app:** Our translation from the French (St Charles de Foucauld)
+
+```text
+Father,
+I abandon myself into your hands; do with me what you please.
+Whatever you do with me, I thank you.
+I am ready for everything, I accept everything.
+Provided that your will is done in me and in all your creatures,
+I desire nothing else, my God.
+I put my soul into your hands; I give it to you, my God, with all the love of my heart, because I love you, and because for me it is a need of love to give myself, to put myself into your hands without measure, with infinite confidence, for you are my Father. Amen.
+```
+
+**New note (“About this prayer”):** St Charles de Foucauld’s prayer of abandonment (printed a second time in the book, here for times of worry): a complete handing over of oneself to the Father. The book prints a modern English translation whose translator could not be traced, so the app gives the app’s own translation of the French, as for cpl-0033.
 
 ### cpl-0123 · printed p. 132 (PDF p. 142) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer for Joy
 
