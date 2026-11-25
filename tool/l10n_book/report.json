@@ -21552,6 +21552,1514 @@
 "back": "Jesus, I trust in You. O Sacred Heart of Jesus, I place all my trust in You. Amen."
 },
 {
+"id": "cpl-0523",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 2≠1",
+"sentences 7≠0",
+"numbers differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (title or commentary merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0523",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 2≠1",
+"sentences 7≠0",
+"numbers differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (title or commentary merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0523",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 2≠1",
+"sentences 7≠0",
+"numbers differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (title or commentary merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0523",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 2≠1",
+"sentences 7≠0",
+"numbers differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (title or commentary merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0526",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 2≠1",
+"sentences 3≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (title or commentary merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0526",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 2≠1",
+"sentences 3≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (title or commentary merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0526",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 2≠1",
+"sentences 3≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (title or commentary merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0526",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 2≠1",
+"sentences 3≠0",
+"ellipses differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (title or commentary merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0556",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"numbers differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (title or commentary merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0556",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"numbers differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (title or commentary merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0556",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"numbers differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (title or commentary merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0556",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 5≠0",
+"numbers differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (title or commentary merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0496",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de santo Tomás de Aquino",
+"back": "O merciful God, grant that I may ardently desire, carefully search out, truthfully acknowledge, and perfectly fulfill those things that are pleasing to You, to the praise and glory of Your holy Name. Amen."
+},
+{
+"id": "cpl-0496",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière de saint Thomas d’Aquin",
+"back": "O merciful God, grant that I may ardently desire, carefully search out, truthfully acknowledge, and perfectly fulfill those things that are pleasing to You, to the praise and glory of Your holy Name. Amen."
+},
+{
+"id": "cpl-0496",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de São Tomás de Aquino",
+"back": "O merciful God, grant that I may ardently desire, carefully search out, truthfully acknowledge, and perfectly fulfill those things that are pleasing to You, to the praise and glory of Your holy Name. Amen."
+},
+{
+"id": "cpl-0496",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di san Tommaso d’Aquino",
+"back": "O merciful God, grant that I may ardently desire, carefully search out, truthfully acknowledge, and perfectly fulfill those things that are pleasing to You, to the praise and glory of Your holy Name. Amen."
+},
+{
+"id": "cpl-0497",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Acto de fe (tradicional)",
+"back": "O my God, I firmly believe that You are one God in three divine Persons, Father, Son, and Holy Spirit. I believe that Your divine Son became man, died for our sins, and that He will come to judge the living and the dead. I believe these and all the truths which the Holy Catholic Church teaches, because You have revealed them, who can neither deceive nor be deceived. Amen."
+},
+{
+"id": "cpl-0497",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Acte de foi (traditionnel)",
+"back": "O my God, I firmly believe that You are one God in three divine Persons, Father, Son, and Holy Spirit. I believe that Your divine Son became man, died for our sins, and that He will come to judge the living and the dead. I believe these and all the truths which the Holy Catholic Church teaches, because You have revealed them, who can neither deceive nor be deceived. Amen."
+},
+{
+"id": "cpl-0497",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Ato de fé (tradicional)",
+"back": "O my God, I firmly believe that You are one God in three divine Persons, Father, Son, and Holy Spirit. I believe that Your divine Son became man, died for our sins, and that He will come to judge the living and the dead. I believe these and all the truths which the Holy Catholic Church teaches, because You have revealed them, who can neither deceive nor be deceived. Amen."
+},
+{
+"id": "cpl-0497",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Atto di fede (tradizionale)",
+"back": "O my God, I firmly believe that You are one God in three divine Persons, Father, Son, and Holy Spirit. I believe that Your divine Son became man, died for our sins, and that He will come to judge the living and the dead. I believe these and all the truths which the Holy Catholic Church teaches, because You have revealed them, who can neither deceive nor be deceived. Amen."
+},
+{
+"id": "cpl-0498",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en Marcos 9,24",
+"back": "Lord, I believe; help my unbelief!"
+},
+{
+"id": "cpl-0498",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière fondée sur Marc 9, 24",
+"back": "Lord, I believe; help my unbelief!"
+},
+{
+"id": "cpl-0498",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada em Marcos 9,24",
+"back": "Lord, I believe; help my unbelief!"
+},
+{
+"id": "cpl-0498",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera basata su Marco 9,24",
+"back": "Lord, I believe; help my unbelief!"
+},
+{
+"id": "cpl-0499",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de san Francisco de Sales",
+"back": "O God, how good You are, how lovable You are!\nGrant that I may love You with all my heart, with all my soul, with all my mind, and with all my strength. Let me love You more than myself and all things for Your sake. Amen."
+},
+{
+"id": "cpl-0499",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière de saint François de Sales",
+"back": "O God, how good You are, how lovable You are!\nGrant that I may love You with all my heart, with all my soul, with all my mind, and with all my strength. Let me love You more than myself and all things for Your sake. Amen."
+},
+{
+"id": "cpl-0499",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de São Francisco de Sales",
+"back": "O God, how good You are, how lovable You are!\nGrant that I may love You with all my heart, with all my soul, with all my mind, and with all my strength. Let me love You more than myself and all things for Your sake. Amen."
+},
+{
+"id": "cpl-0499",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di san Francesco di Sales",
+"back": "O God, how good You are, how lovable You are!\nGrant that I may love You with all my heart, with all my soul, with all my mind, and with all my strength. Let me love You more than myself and all things for Your sake. Amen."
+},
+{
+"id": "cpl-0500",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de san Agustín",
+"back": "You have made us for Yourself, O Lord, and our heart is restless until it rests in You. Grant that I may love You, whom I was created to love, and find my true rest only in You. Amen."
+},
+{
+"id": "cpl-0500",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière de saint Augustin",
+"back": "You have made us for Yourself, O Lord, and our heart is restless until it rests in You. Grant that I may love You, whom I was created to love, and find my true rest only in You. Amen."
+},
+{
+"id": "cpl-0500",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de Santo Agostinho",
+"back": "You have made us for Yourself, O Lord, and our heart is restless until it rests in You. Grant that I may love You, whom I was created to love, and find my true rest only in You. Amen."
+},
+{
+"id": "cpl-0500",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di sant’Agostino",
+"back": "You have made us for Yourself, O Lord, and our heart is restless until it rests in You. Grant that I may love You, whom I was created to love, and find my true rest only in You. Amen."
+},
+{
+"id": "cpl-0501",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en 1 Juan 4,19",
+"back": "Let us therefore love God, because God first has loved us.\nLord, increase my love for You each day, that my heart may respond ever more fully to the love You have already given me."
+},
+{
+"id": "cpl-0501",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière fondée sur 1 Jean 4, 19",
+"back": "Let us therefore love God, because God first has loved us.\nLord, increase my love for You each day, that my heart may respond ever more fully to the love You have already given me."
+},
+{
+"id": "cpl-0501",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada em 1 João 4,19",
+"back": "Let us therefore love God, because God first has loved us.\nLord, increase my love for You each day, that my heart may respond ever more fully to the love You have already given me."
+},
+{
+"id": "cpl-0501",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera basata su 1 Giovanni 4,19",
+"back": "Let us therefore love God, because God first has loved us.\nLord, increase my love for You each day, that my heart may respond ever more fully to the love You have already given me."
+},
+{
+"id": "cpl-0502",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por la virtud de la caridad",
+"back": "O my God, I love You above all things, with my whole heart and soul, because You are all-good and worthy of all love. I love my neighbor as myself for the love of You. I forgive all who have injured me, and I ask pardon of all whom I have injured. Amen."
+},
+{
+"id": "cpl-0502",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour la vertu de charité",
+"back": "O my God, I love You above all things, with my whole heart and soul, because You are all-good and worthy of all love. I love my neighbor as myself for the love of You. I forgive all who have injured me, and I ask pardon of all whom I have injured. Amen."
+},
+{
+"id": "cpl-0502",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pela virtude da caridade",
+"back": "O my God, I love You above all things, with my whole heart and soul, because You are all-good and worthy of all love. I love my neighbor as myself for the love of You. I forgive all who have injured me, and I ask pardon of all whom I have injured. Amen."
+},
+{
+"id": "cpl-0502",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per la virtù della carità",
+"back": "O my God, I love You above all things, with my whole heart and soul, because You are all-good and worthy of all love. I love my neighbor as myself for the love of You. I forgive all who have injured me, and I ask pardon of all whom I have injured. Amen."
+},
+{
+"id": "cpl-0503",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de santa Teresa de Lisieux",
+"back": "O Jesus, I ask You for the grace to love You as You have never yet been loved. I desire to love my neighbor with the same love with which You love him. Make me a living flame of Your charity. Amen."
+},
+{
+"id": "cpl-0503",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière de sainte Thérèse de Lisieux",
+"back": "O Jesus, I ask You for the grace to love You as You have never yet been loved. I desire to love my neighbor with the same love with which You love him. Make me a living flame of Your charity. Amen."
+},
+{
+"id": "cpl-0503",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de Santa Teresinha de Lisieux",
+"back": "O Jesus, I ask You for the grace to love You as You have never yet been loved. I desire to love my neighbor with the same love with which You love him. Make me a living flame of Your charity. Amen."
+},
+{
+"id": "cpl-0503",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di santa Teresa di Lisieux",
+"back": "O Jesus, I ask You for the grace to love You as You have never yet been loved. I desire to love my neighbor with the same love with which You love him. Make me a living flame of Your charity. Amen."
+},
+{
+"id": "cpl-0504",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en 1 Corintios 13",
+"back": "Lord, grant that I may have charity: that I may be patient and kind, not jealous or boastful, not arrogant or rude. Let me not insist on my own way, not be irritable or resentful. Let me bear all things, believe all things, hope all things, endure all things. Amen."
+},
+{
+"id": "cpl-0504",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière fondée sur 1 Corinthiens 13",
+"back": "Lord, grant that I may have charity: that I may be patient and kind, not jealous or boastful, not arrogant or rude. Let me not insist on my own way, not be irritable or resentful. Let me bear all things, believe all things, hope all things, endure all things. Amen."
+},
+{
+"id": "cpl-0504",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada em 1 Coríntios 13",
+"back": "Lord, grant that I may have charity: that I may be patient and kind, not jealous or boastful, not arrogant or rude. Let me not insist on my own way, not be irritable or resentful. Let me bear all things, believe all things, hope all things, endure all things. Amen."
+},
+{
+"id": "cpl-0504",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera basata su 1 Corinzi 13",
+"back": "Lord, grant that I may have charity: that I may be patient and kind, not jealous or boastful, not arrogant or rude. Let me not insist on my own way, not be irritable or resentful. Let me bear all things, believe all things, hope all things, endure all things. Amen."
+},
+{
+"id": "cpl-0505",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de san Benito",
+"back": "O Lord, I place myself in Your hands and dedicate myself to You.\nI pledge myself to do Your will in all things: to love the Lord God with all my heart, all my soul, all my strength… to obey the commands of my superiors in all things that are not contrary to the law of God. Amen."
+},
+{
+"id": "cpl-0505",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière de saint Benoît",
+"back": "O Lord, I place myself in Your hands and dedicate myself to You.\nI pledge myself to do Your will in all things: to love the Lord God with all my heart, all my soul, all my strength… to obey the commands of my superiors in all things that are not contrary to the law of God. Amen."
+},
+{
+"id": "cpl-0505",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de São Bento",
+"back": "O Lord, I place myself in Your hands and dedicate myself to You.\nI pledge myself to do Your will in all things: to love the Lord God with all my heart, all my soul, all my strength… to obey the commands of my superiors in all things that are not contrary to the law of God. Amen."
+},
+{
+"id": "cpl-0505",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di san Benedetto",
+"back": "O Lord, I place myself in Your hands and dedicate myself to You.\nI pledge myself to do Your will in all things: to love the Lord God with all my heart, all my soul, all my strength… to obey the commands of my superiors in all things that are not contrary to the law of God. Amen."
+},
+{
+"id": "cpl-0506",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en Hebreos 5,8",
+"back": "Christ, though He was the Son, learned obedience through what He suffered. Lord, form in me the same obedience, even when it costs me something to give."
+},
+{
+"id": "cpl-0506",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière fondée sur Hébreux 5, 8",
+"back": "Christ, though He was the Son, learned obedience through what He suffered. Lord, form in me the same obedience, even when it costs me something to give."
+},
+{
+"id": "cpl-0506",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada em Hebreus 5,8",
+"back": "Christ, though He was the Son, learned obedience through what He suffered. Lord, form in me the same obedience, even when it costs me something to give."
+},
+{
+"id": "cpl-0506",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera basata su Ebrei 5,8",
+"back": "Christ, though He was the Son, learned obedience through what He suffered. Lord, form in me the same obedience, even when it costs me something to give."
+},
+{
+"id": "cpl-0507",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en las palabras de Cristo",
+"back": "Father, if you wilt, remove this chalice from me: but yet not my will, but thine be done."
+},
+{
+"id": "cpl-0507",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière fondée sur les paroles du Christ",
+"back": "Father, if you wilt, remove this chalice from me: but yet not my will, but thine be done."
+},
+{
+"id": "cpl-0507",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada nas palavras de Cristo",
+"back": "Father, if you wilt, remove this chalice from me: but yet not my will, but thine be done."
+},
+{
+"id": "cpl-0507",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera basata sulle parole di Cristo",
+"back": "Father, if you wilt, remove this chalice from me: but yet not my will, but thine be done."
+},
+{
+"id": "cpl-0508",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de san Alfonso María de Ligorio",
+"back": "My God, I give You my heart.\nDetach it from all creatures and unite it perfectly to Your holy will, so that I may never seek anything but what You desire, and that I may always do what is most pleasing to You. Amen."
+},
+{
+"id": "cpl-0508",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière de saint Alphonse de Liguori",
+"back": "My God, I give You my heart.\nDetach it from all creatures and unite it perfectly to Your holy will, so that I may never seek anything but what You desire, and that I may always do what is most pleasing to You. Amen."
+},
+{
+"id": "cpl-0508",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de Santo Afonso Maria de Ligório",
+"back": "My God, I give You my heart.\nDetach it from all creatures and unite it perfectly to Your holy will, so that I may never seek anything but what You desire, and that I may always do what is most pleasing to You. Amen."
+},
+{
+"id": "cpl-0508",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di sant’Alfonso Maria de’ Liguori",
+"back": "My God, I give You my heart.\nDetach it from all creatures and unite it perfectly to Your holy will, so that I may never seek anything but what You desire, and that I may always do what is most pleasing to You. Amen."
+},
+{
+"id": "cpl-0509",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de santa Faustina por la misericordia y la santidad",
+"back": "Help me, O Lord, that my eyes may be merciful, so that I may never suspect or judge by outward appearances, but see what is beautiful in my neighbours’ souls and come to their help. Help me, Lord, that my hands may be merciful and full of good deeds, so that I may know only how to do good to my neighbour, and take upon myself the heavier and more toilsome tasks."
+},
+{
+"id": "cpl-0509",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière de sainte Faustine pour la miséricorde et la sainteté",
+"back": "Help me, O Lord, that my eyes may be merciful, so that I may never suspect or judge by outward appearances, but see what is beautiful in my neighbours’ souls and come to their help. Help me, Lord, that my hands may be merciful and full of good deeds, so that I may know only how to do good to my neighbour, and take upon myself the heavier and more toilsome tasks."
+},
+{
+"id": "cpl-0509",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de Santa Faustina pela misericórdia e pela santidade",
+"back": "Help me, O Lord, that my eyes may be merciful, so that I may never suspect or judge by outward appearances, but see what is beautiful in my neighbours’ souls and come to their help. Help me, Lord, that my hands may be merciful and full of good deeds, so that I may know only how to do good to my neighbour, and take upon myself the heavier and more toilsome tasks."
+},
+{
+"id": "cpl-0509",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di santa Faustina per la misericordia e la santità",
+"back": "Help me, O Lord, that my eyes may be merciful, so that I may never suspect or judge by outward appearances, but see what is beautiful in my neighbours’ souls and come to their help. Help me, Lord, that my hands may be merciful and full of good deeds, so that I may know only how to do good to my neighbour, and take upon myself the heavier and more toilsome tasks."
+},
+{
+"id": "cpl-0510",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en 1 Tesalonicenses 4,3",
+"back": "This is the will of God, your holiness.\nLord, grant me the grace to become holy as You are holy, and to grow each day in the perfection of charity. Amen."
+},
+{
+"id": "cpl-0510",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière fondée sur 1 Thessaloniciens 4, 3",
+"back": "This is the will of God, your holiness.\nLord, grant me the grace to become holy as You are holy, and to grow each day in the perfection of charity. Amen."
+},
+{
+"id": "cpl-0510",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada em 1 Tessalonicenses 4,3",
+"back": "This is the will of God, your holiness.\nLord, grant me the grace to become holy as You are holy, and to grow each day in the perfection of charity. Amen."
+},
+{
+"id": "cpl-0510",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera basata su 1 Tessalonicesi 4,3",
+"back": "This is the will of God, your holiness.\nLord, grant me the grace to become holy as You are holy, and to grow each day in the perfection of charity. Amen."
+},
+{
+"id": "cpl-0511",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Veni Creator Spiritus",
+"back": "Come, Creator Spirit, visit the souls of Your faithful, and fill with heavenly grace the hearts that You have created. You who are called the Paraclete, best gift of God above, living fountain, fire, charity, and spiritual anointing… Amen."
+},
+{
+"id": "cpl-0511",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Veni Creator Spiritus",
+"back": "Come, Creator Spirit, visit the souls of Your faithful, and fill with heavenly grace the hearts that You have created. You who are called the Paraclete, best gift of God above, living fountain, fire, charity, and spiritual anointing… Amen."
+},
+{
+"id": "cpl-0511",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Veni Creator Spiritus",
+"back": "Come, Creator Spirit, visit the souls of Your faithful, and fill with heavenly grace the hearts that You have created. You who are called the Paraclete, best gift of God above, living fountain, fire, charity, and spiritual anointing… Amen."
+},
+{
+"id": "cpl-0511",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Veni Creator Spiritus",
+"back": "Come, Creator Spirit, visit the souls of Your faithful, and fill with heavenly grace the hearts that You have created. You who are called the Paraclete, best gift of God above, living fountain, fire, charity, and spiritual anointing… Amen."
+},
+{
+"id": "cpl-0512",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Veni Sancte Spiritus",
+"back": "Come, Holy Spirit, and send forth from heaven the ray of Your light. Come, Father of the poor; come, Giver of gifts; come, light of hearts… Amen."
+},
+{
+"id": "cpl-0512",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Veni Sancte Spiritus",
+"back": "Come, Holy Spirit, and send forth from heaven the ray of Your light. Come, Father of the poor; come, Giver of gifts; come, light of hearts… Amen."
+},
+{
+"id": "cpl-0512",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Veni Sancte Spiritus",
+"back": "Come, Holy Spirit, and send forth from heaven the ray of Your light. Come, Father of the poor; come, Giver of gifts; come, light of hearts… Amen."
+},
+{
+"id": "cpl-0512",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Veni Sancte Spiritus",
+"back": "Come, Holy Spirit, and send forth from heaven the ray of Your light. Come, Father of the poor; come, Giver of gifts; come, light of hearts… Amen."
+},
+{
+"id": "cpl-0513",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración al Espíritu Santo",
+"back": "Come, Holy Spirit, fill the hearts of Your faithful and kindle in them the fire of Your love. Send forth Your Spirit and they shall be created, and You shall renew the face of the earth. Amen."
+},
+{
+"id": "cpl-0513",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière à l’Esprit Saint",
+"back": "Come, Holy Spirit, fill the hearts of Your faithful and kindle in them the fire of Your love. Send forth Your Spirit and they shall be created, and You shall renew the face of the earth. Amen."
+},
+{
+"id": "cpl-0513",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração ao Espírito Santo",
+"back": "Come, Holy Spirit, fill the hearts of Your faithful and kindle in them the fire of Your love. Send forth Your Spirit and they shall be created, and You shall renew the face of the earth. Amen."
+},
+{
+"id": "cpl-0513",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera allo Spirito Santo",
+"back": "Come, Holy Spirit, fill the hearts of Your faithful and kindle in them the fire of Your love. Send forth Your Spirit and they shall be created, and You shall renew the face of the earth. Amen."
+},
+{
+"id": "cpl-0514",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de santo Tomás de Aquino antes de la Misa",
+"back": "Almighty and everlasting God, behold I come to the Sacrament of Yours only-begotten Son, our Lord Jesus Christ. I come as one infirm to the Physician of life, as one unclean to the Fountain of mercy, as one blind to the Light of eternal brightness… Grant that I may receive not only the Sacrament of the Body and Blood of the Lord, but also the grace and power of the Sacrament. Amen."
+},
+{
+"id": "cpl-0514",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière de saint Thomas d’Aquin avant la messe",
+"back": "Almighty and everlasting God, behold I come to the Sacrament of Yours only-begotten Son, our Lord Jesus Christ. I come as one infirm to the Physician of life, as one unclean to the Fountain of mercy, as one blind to the Light of eternal brightness… Grant that I may receive not only the Sacrament of the Body and Blood of the Lord, but also the grace and power of the Sacrament. Amen."
+},
+{
+"id": "cpl-0514",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de São Tomás de Aquino antes da Missa",
+"back": "Almighty and everlasting God, behold I come to the Sacrament of Yours only-begotten Son, our Lord Jesus Christ. I come as one infirm to the Physician of life, as one unclean to the Fountain of mercy, as one blind to the Light of eternal brightness… Grant that I may receive not only the Sacrament of the Body and Blood of the Lord, but also the grace and power of the Sacrament. Amen."
+},
+{
+"id": "cpl-0514",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di san Tommaso d’Aquino prima della Messa",
+"back": "Almighty and everlasting God, behold I come to the Sacrament of Yours only-begotten Son, our Lord Jesus Christ. I come as one infirm to the Physician of life, as one unclean to the Fountain of mercy, as one blind to the Light of eternal brightness… Grant that I may receive not only the Sacrament of the Body and Blood of the Lord, but also the grace and power of the Sacrament. Amen."
+},
+{
+"id": "cpl-0515",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de san Ambrosio antes de la Misa",
+"back": "To the table of Your most sweet banquet, O loving Lord Jesus Christ, I, a sinner, presuming nothing on my own merits but trusting in Your mercy and goodness, approach with fear and trembling. Amen."
+},
+{
+"id": "cpl-0515",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière de saint Ambroise avant la messe",
+"back": "To the table of Your most sweet banquet, O loving Lord Jesus Christ, I, a sinner, presuming nothing on my own merits but trusting in Your mercy and goodness, approach with fear and trembling. Amen."
+},
+{
+"id": "cpl-0515",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de Santo Ambrósio antes da Missa",
+"back": "To the table of Your most sweet banquet, O loving Lord Jesus Christ, I, a sinner, presuming nothing on my own merits but trusting in Your mercy and goodness, approach with fear and trembling. Amen."
+},
+{
+"id": "cpl-0515",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di sant’Ambrogio prima della Messa",
+"back": "To the table of Your most sweet banquet, O loving Lord Jesus Christ, I, a sinner, presuming nothing on my own merits but trusting in Your mercy and goodness, approach with fear and trembling. Amen."
+},
+{
+"id": "cpl-0516",
+"lang": "es",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Oración antes de la Misa (tradicional)",
+"back": "O God, who under a wonderful Sacrament have left us a memorial of your Passion, grant us, we beseech you, so to venerate the sacred mysteries of your Body and Blood that we may ever feel within us the fruit of your redemption. Who live and reign with God the Father in the unity of the Holy Spirit, God, world without end. Amen."
+},
+{
+"id": "cpl-0516",
+"lang": "fr",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Prière avant la messe (traditionnelle)",
+"back": "O God, who under a wonderful Sacrament have left us a memorial of your Passion, grant us, we beseech you, so to venerate the sacred mysteries of your Body and Blood that we may ever feel within us the fruit of your redemption. Who live and reign with God the Father in the unity of the Holy Spirit, God, world without end. Amen."
+},
+{
+"id": "cpl-0516",
+"lang": "pt",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Oração antes da Missa (tradicional)",
+"back": "O God, who under a wonderful Sacrament have left us a memorial of your Passion, grant us, we beseech you, so to venerate the sacred mysteries of your Body and Blood that we may ever feel within us the fruit of your redemption. Who live and reign with God the Father in the unity of the Holy Spirit, God, world without end. Amen."
+},
+{
+"id": "cpl-0516",
+"lang": "it",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Preghiera prima della Messa (tradizionale)",
+"back": "O God, who under a wonderful Sacrament have left us a memorial of your Passion, grant us, we beseech you, so to venerate the sacred mysteries of your Body and Blood that we may ever feel within us the fruit of your redemption. Who live and reign with God the Father in the unity of the Holy Spirit, God, world without end. Amen."
+},
+{
+"id": "cpl-0517",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de santo Tomás de Aquino después de la Misa",
+"back": "I give you thanks, holy Lord, Father almighty, eternal God, who, not for any merit of mine but solely out of the kindness of your mercy, have been pleased to feed me, a sinner and your unworthy servant, with the precious Body and Blood of your Son, our Lord Jesus Christ. And I pray that this holy communion may not be for me a guilt deserving punishment, but a saving plea for pardon… Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0517",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière de saint Thomas d’Aquin après la messe",
+"back": "I give you thanks, holy Lord, Father almighty, eternal God, who, not for any merit of mine but solely out of the kindness of your mercy, have been pleased to feed me, a sinner and your unworthy servant, with the precious Body and Blood of your Son, our Lord Jesus Christ. And I pray that this holy communion may not be for me a guilt deserving punishment, but a saving plea for pardon… Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0517",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de São Tomás de Aquino depois da Missa",
+"back": "I give you thanks, holy Lord, Father almighty, eternal God, who, not for any merit of mine but solely out of the kindness of your mercy, have been pleased to feed me, a sinner and your unworthy servant, with the precious Body and Blood of your Son, our Lord Jesus Christ. And I pray that this holy communion may not be for me a guilt deserving punishment, but a saving plea for pardon… Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0517",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di san Tommaso d’Aquino dopo la Messa",
+"back": "I give you thanks, holy Lord, Father almighty, eternal God, who, not for any merit of mine but solely out of the kindness of your mercy, have been pleased to feed me, a sinner and your unworthy servant, with the precious Body and Blood of your Son, our Lord Jesus Christ. And I pray that this holy communion may not be for me a guilt deserving punishment, but a saving plea for pardon… Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0518",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Placeat Tibi (oración tradicional después de la Misa)",
+"back": "May the tribute of my humble ministry be pleasing to\nYou, O Holy Trinity.\nGrant that the Sacrifice which I, unworthy as I am, have offered in the presence of Your majesty may be acceptable to You, and through Your mercy be a propitiation for me and for all those for whom I have offered it. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0518",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Placeat Tibi (prière traditionnelle après la messe)",
+"back": "May the tribute of my humble ministry be pleasing to\nYou, O Holy Trinity.\nGrant that the Sacrifice which I, unworthy as I am, have offered in the presence of Your majesty may be acceptable to You, and through Your mercy be a propitiation for me and for all those for whom I have offered it. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0518",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Placeat Tibi (oração tradicional depois da Missa)",
+"back": "May the tribute of my humble ministry be pleasing to\nYou, O Holy Trinity.\nGrant that the Sacrifice which I, unworthy as I am, have offered in the presence of Your majesty may be acceptable to You, and through Your mercy be a propitiation for me and for all those for whom I have offered it. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0518",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Placeat Tibi (preghiera tradizionale dopo la Messa)",
+"back": "May the tribute of my humble ministry be pleasing to\nYou, O Holy Trinity.\nGrant that the Sacrifice which I, unworthy as I am, have offered in the presence of Your majesty may be acceptable to You, and through Your mercy be a propitiation for me and for all those for whom I have offered it. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0519",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración leonina después de la Misa rezada (extracto)",
+"back": "O God, our refuge and our strength, look down in mercy upon Your people who cry to You; and by the intercession of the glorious and Immaculate Virgin Mary, Mother of God, of Saint Joseph her Spouse, of Your blessed Apostles Peter and Paul, and of all the Saints, in mercy and goodness hear our prayers for the conversion of sinners, and for the liberty and exaltation of our holy Mother the Church. Amen."
+},
+{
+"id": "cpl-0519",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière léonine après la messe basse (extrait)",
+"back": "O God, our refuge and our strength, look down in mercy upon Your people who cry to You; and by the intercession of the glorious and Immaculate Virgin Mary, Mother of God, of Saint Joseph her Spouse, of Your blessed Apostles Peter and Paul, and of all the Saints, in mercy and goodness hear our prayers for the conversion of sinners, and for the liberty and exaltation of our holy Mother the Church. Amen."
+},
+{
+"id": "cpl-0519",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração leonina depois da Missa rezada (excerto)",
+"back": "O God, our refuge and our strength, look down in mercy upon Your people who cry to You; and by the intercession of the glorious and Immaculate Virgin Mary, Mother of God, of Saint Joseph her Spouse, of Your blessed Apostles Peter and Paul, and of all the Saints, in mercy and goodness hear our prayers for the conversion of sinners, and for the liberty and exaltation of our holy Mother the Church. Amen."
+},
+{
+"id": "cpl-0519",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera leonina dopo la Messa letta (estratto)",
+"back": "O God, our refuge and our strength, look down in mercy upon Your people who cry to You; and by the intercession of the glorious and Immaculate Virgin Mary, Mother of God, of Saint Joseph her Spouse, of Your blessed Apostles Peter and Paul, and of all the Saints, in mercy and goodness hear our prayers for the conversion of sinners, and for the liberty and exaltation of our holy Mother the Church. Amen."
+},
+{
+"id": "cpl-0520",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Acto de adoración",
+"back": "O Jesus, I adore You present in the Blessed Sacrament.\nI believe that You are truly present, Body, Blood, Soul, and Divinity. I adore You with the faith of the Church, with the love of the saints, and with the devotion of my whole heart. Amen."
+},
+{
+"id": "cpl-0520",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Acte d’adoration",
+"back": "O Jesus, I adore You present in the Blessed Sacrament.\nI believe that You are truly present, Body, Blood, Soul, and Divinity. I adore You with the faith of the Church, with the love of the saints, and with the devotion of my whole heart. Amen."
+},
+{
+"id": "cpl-0520",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Ato de adoração",
+"back": "O Jesus, I adore You present in the Blessed Sacrament.\nI believe that You are truly present, Body, Blood, Soul, and Divinity. I adore You with the faith of the Church, with the love of the saints, and with the devotion of my whole heart. Amen."
+},
+{
+"id": "cpl-0520",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Atto di adorazione",
+"back": "O Jesus, I adore You present in the Blessed Sacrament.\nI believe that You are truly present, Body, Blood, Soul, and Divinity. I adore You with the faith of the Church, with the love of the saints, and with the devotion of my whole heart. Amen."
+},
+{
+"id": "cpl-0521",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de san Alfonso María de Ligorio ante el Santísimo Sacramento",
+"back": "My Lord Jesus Christ, who for the love You bear us remain night and day in this Sacrament, full of compassion and love, waiting for us to come and visit You, I believe that You are present in the Sacrament of the Altar. I adore You from the depths of my nothingness, and I thank You for all the graces You have given me…"
+},
+{
+"id": "cpl-0521",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière de saint Alphonse de Liguori devant le Saint-Sacrement",
+"back": "My Lord Jesus Christ, who for the love You bear us remain night and day in this Sacrament, full of compassion and love, waiting for us to come and visit You, I believe that You are present in the Sacrament of the Altar. I adore You from the depths of my nothingness, and I thank You for all the graces You have given me…"
+},
+{
+"id": "cpl-0521",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de Santo Afonso Maria de Ligório diante do Santíssimo Sacramento",
+"back": "My Lord Jesus Christ, who for the love You bear us remain night and day in this Sacrament, full of compassion and love, waiting for us to come and visit You, I believe that You are present in the Sacrament of the Altar. I adore You from the depths of my nothingness, and I thank You for all the graces You have given me…"
+},
+{
+"id": "cpl-0521",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di sant’Alfonso Maria de’ Liguori davanti al Santissimo Sacramento",
+"back": "My Lord Jesus Christ, who for the love You bear us remain night and day in this Sacrament, full of compassion and love, waiting for us to come and visit You, I believe that You are present in the Sacrament of the Altar. I adore You from the depths of my nothingness, and I thank You for all the graces You have given me…"
+},
+{
+"id": "cpl-0522",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "O Sacrum Convivium (Oh sagrado banquete)",
+"back": "O sacred banquet, in which Christ is received, the memory of His Passion is renewed, the mind is filled with grace, and a pledge of future glory is given to us. Amen."
+},
+{
+"id": "cpl-0522",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "O Sacrum Convivium (Ô banquet sacré)",
+"back": "O sacred banquet, in which Christ is received, the memory of His Passion is renewed, the mind is filled with grace, and a pledge of future glory is given to us. Amen."
+},
+{
+"id": "cpl-0522",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "O Sacrum Convivium (Ó sagrado banquete)",
+"back": "O sacred banquet, in which Christ is received, the memory of His Passion is renewed, the mind is filled with grace, and a pledge of future glory is given to us. Amen."
+},
+{
+"id": "cpl-0522",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "O Sacrum Convivium (O sacro convito)",
+"back": "O sacred banquet, in which Christ is received, the memory of His Passion is renewed, the mind is filled with grace, and a pledge of future glory is given to us. Amen."
+},
+{
+"id": "cpl-0524",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Tantum Ergo (estrofas finales), santo Tomás de Aquino",
+"back": "Down in adoration falling,\nLo, the sacred Host we hail;\nLo, o'er ancient forms departing, newer rites of grace prevail; faith for all defects supplying, where the feeble senses fail. Amen."
+},
+{
+"id": "cpl-0524",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Tantum Ergo (dernières strophes), saint Thomas d’Aquin",
+"back": "Down in adoration falling,\nLo, the sacred Host we hail;\nLo, o'er ancient forms departing, newer rites of grace prevail; faith for all defects supplying, where the feeble senses fail. Amen."
+},
+{
+"id": "cpl-0524",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Tantum Ergo (estrofes finais), São Tomás de Aquino",
+"back": "Down in adoration falling,\nLo, the sacred Host we hail;\nLo, o'er ancient forms departing, newer rites of grace prevail; faith for all defects supplying, where the feeble senses fail. Amen."
+},
+{
+"id": "cpl-0524",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Tantum Ergo (strofe finali), san Tommaso d’Aquino",
+"back": "Down in adoration falling,\nLo, the sacred Host we hail;\nLo, o'er ancient forms departing, newer rites of grace prevail; faith for all defects supplying, where the feeble senses fail. Amen."
+},
+{
+"id": "cpl-0525",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Alabanzas divinas (extracto)",
+"back": "Blessed be God.\nBlessed be His Holy Name.\nBlessed be Jesus Christ, true God and true Man.\nBlessed be the Name of Jesus.\nBlessed be His Most Sacred Heart.\nBlessed be His Most Precious Blood.\nBlessed be Jesus in the Most Holy Sacrament of the\nAltar…"
+},
+{
+"id": "cpl-0525",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Louanges divines (extrait)",
+"back": "Blessed be God.\nBlessed be His Holy Name.\nBlessed be Jesus Christ, true God and true Man.\nBlessed be the Name of Jesus.\nBlessed be His Most Sacred Heart.\nBlessed be His Most Precious Blood.\nBlessed be Jesus in the Most Holy Sacrament of the\nAltar…"
+},
+{
+"id": "cpl-0525",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Louvores divinos (excerto)",
+"back": "Blessed be God.\nBlessed be His Holy Name.\nBlessed be Jesus Christ, true God and true Man.\nBlessed be the Name of Jesus.\nBlessed be His Most Sacred Heart.\nBlessed be His Most Precious Blood.\nBlessed be Jesus in the Most Holy Sacrament of the\nAltar…"
+},
+{
+"id": "cpl-0525",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Lodi divine (estratto)",
+"back": "Blessed be God.\nBlessed be His Holy Name.\nBlessed be Jesus Christ, true God and true Man.\nBlessed be the Name of Jesus.\nBlessed be His Most Sacred Heart.\nBlessed be His Most Precious Blood.\nBlessed be Jesus in the Most Holy Sacrament of the\nAltar…"
+},
+{
+"id": "cpl-0527",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Acto de humildad",
+"back": "Lord, I am not worthy that you should enter under my roof; say but the word, and my soul shall be healed."
+},
+{
+"id": "cpl-0527",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Acte d’humilité",
+"back": "Lord, I am not worthy that you should enter under my roof; say but the word, and my soul shall be healed."
+},
+{
+"id": "cpl-0527",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Ato de humildade",
+"back": "Lord, I am not worthy that you should enter under my roof; say but the word, and my soul shall be healed."
+},
+{
+"id": "cpl-0527",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Atto di umiltà",
+"back": "Lord, I am not worthy that you should enter under my roof; say but the word, and my soul shall be healed."
+},
+{
+"id": "cpl-0528",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de san Ambrosio antes de la Comunión",
+"back": "O loving Lord Jesus Christ,\nI, a sinner, not presuming on my own merits, but trusting in Your goodness and mercy, fear and tremble in drawing near to the Table of Your most sweet Feast… Grant, O Lord, that I may receive not only the Sacrament of the Body and Blood of the Lord, but also the grace and power of the Sacrament. Amen."
+},
+{
+"id": "cpl-0528",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière de saint Ambroise avant la communion",
+"back": "O loving Lord Jesus Christ,\nI, a sinner, not presuming on my own merits, but trusting in Your goodness and mercy, fear and tremble in drawing near to the Table of Your most sweet Feast… Grant, O Lord, that I may receive not only the Sacrament of the Body and Blood of the Lord, but also the grace and power of the Sacrament. Amen."
+},
+{
+"id": "cpl-0528",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de Santo Ambrósio antes da Comunhão",
+"back": "O loving Lord Jesus Christ,\nI, a sinner, not presuming on my own merits, but trusting in Your goodness and mercy, fear and tremble in drawing near to the Table of Your most sweet Feast… Grant, O Lord, that I may receive not only the Sacrament of the Body and Blood of the Lord, but also the grace and power of the Sacrament. Amen."
+},
+{
+"id": "cpl-0528",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di sant’Ambrogio prima della Comunione",
+"back": "O loving Lord Jesus Christ,\nI, a sinner, not presuming on my own merits, but trusting in Your goodness and mercy, fear and tremble in drawing near to the Table of Your most sweet Feast… Grant, O Lord, that I may receive not only the Sacrament of the Body and Blood of the Lord, but also the grace and power of the Sacrament. Amen."
+},
+{
+"id": "cpl-0529",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Anima Christi",
+"back": "Soul of Christ, sanctify me.\nBody of Christ, save me.\nBlood of Christ, inebriate me.\nWater from the side of Christ, wash me.\nPassion of Christ, strengthen me.\nO good Jesus, hear me.\nWithin Your wounds hide me.\nSuffer me not to be separated from You.\nFrom the malicious enemy defend me.\nIn the hour of my death call me, and bid me come to You, that with Your saints I may praise You for ever and ever. Amen."
+},
+{
+"id": "cpl-0529",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Anima Christi",
+"back": "Soul of Christ, sanctify me.\nBody of Christ, save me.\nBlood of Christ, inebriate me.\nWater from the side of Christ, wash me.\nPassion of Christ, strengthen me.\nO good Jesus, hear me.\nWithin Your wounds hide me.\nSuffer me not to be separated from You.\nFrom the malicious enemy defend me.\nIn the hour of my death call me, and bid me come to You, that with Your saints I may praise You for ever and ever. Amen."
+},
+{
+"id": "cpl-0529",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Anima Christi",
+"back": "Soul of Christ, sanctify me.\nBody of Christ, save me.\nBlood of Christ, inebriate me.\nWater from the side of Christ, wash me.\nPassion of Christ, strengthen me.\nO good Jesus, hear me.\nWithin Your wounds hide me.\nSuffer me not to be separated from You.\nFrom the malicious enemy defend me.\nIn the hour of my death call me, and bid me come to You, that with Your saints I may praise You for ever and ever. Amen."
+},
+{
+"id": "cpl-0529",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Anima Christi",
+"back": "Soul of Christ, sanctify me.\nBody of Christ, save me.\nBlood of Christ, inebriate me.\nWater from the side of Christ, wash me.\nPassion of Christ, strengthen me.\nO good Jesus, hear me.\nWithin Your wounds hide me.\nSuffer me not to be separated from You.\nFrom the malicious enemy defend me.\nIn the hour of my death call me, and bid me come to You, that with Your saints I may praise You for ever and ever. Amen."
+},
+{
+"id": "cpl-0530",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de santo Tomás de Aquino después de la Comunión",
+"back": "May it be for me an armour of faith and a shield of good will. May it empty me of my vices and root out evil desire and lust; may it increase in me charity and patience, humility and obedience, and every virtue; may it be a firm defence against the snares of all my enemies, visible and invisible, and the perfect stilling of all my impulses, of the flesh and of the spirit; may it be a firm clinging to you, the one true God, and the happy fulfilment of my end. And I pray you to be pleased to bring me, a sinner, to that unspeakable banquet where you, with your Son and the Holy Spirit, are to your saints true light, full contentment, everlasting joy, perfect gladness and complete happiness. Through the same Christ our Lord. Amen."
+},
+{
+"id": "cpl-0530",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière de saint Thomas d’Aquin après la communion",
+"back": "May it be for me an armour of faith and a shield of good will. May it empty me of my vices and root out evil desire and lust; may it increase in me charity and patience, humility and obedience, and every virtue; may it be a firm defence against the snares of all my enemies, visible and invisible, and the perfect stilling of all my impulses, of the flesh and of the spirit; may it be a firm clinging to you, the one true God, and the happy fulfilment of my end. And I pray you to be pleased to bring me, a sinner, to that unspeakable banquet where you, with your Son and the Holy Spirit, are to your saints true light, full contentment, everlasting joy, perfect gladness and complete happiness. Through the same Christ our Lord. Amen."
+},
+{
+"id": "cpl-0530",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de São Tomás de Aquino depois da Comunhão",
+"back": "May it be for me an armour of faith and a shield of good will. May it empty me of my vices and root out evil desire and lust; may it increase in me charity and patience, humility and obedience, and every virtue; may it be a firm defence against the snares of all my enemies, visible and invisible, and the perfect stilling of all my impulses, of the flesh and of the spirit; may it be a firm clinging to you, the one true God, and the happy fulfilment of my end. And I pray you to be pleased to bring me, a sinner, to that unspeakable banquet where you, with your Son and the Holy Spirit, are to your saints true light, full contentment, everlasting joy, perfect gladness and complete happiness. Through the same Christ our Lord. Amen."
+},
+{
+"id": "cpl-0530",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di san Tommaso d’Aquino dopo la Comunione",
+"back": "May it be for me an armour of faith and a shield of good will. May it empty me of my vices and root out evil desire and lust; may it increase in me charity and patience, humility and obedience, and every virtue; may it be a firm defence against the snares of all my enemies, visible and invisible, and the perfect stilling of all my impulses, of the flesh and of the spirit; may it be a firm clinging to you, the one true God, and the happy fulfilment of my end. And I pray you to be pleased to bring me, a sinner, to that unspeakable banquet where you, with your Son and the Holy Spirit, are to your saints true light, full contentment, everlasting joy, perfect gladness and complete happiness. Through the same Christ our Lord. Amen."
+},
+{
+"id": "cpl-0531",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de san Buenaventura después de la Comunión",
+"back": "Pierce, O most sweet Lord Jesus, my inmost soul with the most joyous and healthful wound of Your love… May my heart ever hunger after You, and find its delight in You, the true Bread from heaven. Amen."
+},
+{
+"id": "cpl-0531",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière de saint Bonaventure après la communion",
+"back": "Pierce, O most sweet Lord Jesus, my inmost soul with the most joyous and healthful wound of Your love… May my heart ever hunger after You, and find its delight in You, the true Bread from heaven. Amen."
+},
+{
+"id": "cpl-0531",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de São Boaventura depois da Comunhão",
+"back": "Pierce, O most sweet Lord Jesus, my inmost soul with the most joyous and healthful wound of Your love… May my heart ever hunger after You, and find its delight in You, the true Bread from heaven. Amen."
+},
+{
+"id": "cpl-0531",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di san Bonaventura dopo la Comunione",
+"back": "Pierce, O most sweet Lord Jesus, my inmost soul with the most joyous and healthful wound of Your love… May my heart ever hunger after You, and find its delight in You, the true Bread from heaven. Amen."
+},
+{
+"id": "cpl-0532",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración tradicional antes de la Escritura",
+"back": "Come, Holy Spirit, fill the hearts of Your faithful and kindle in them the fire of Your love. Send forth Your Spirit and they shall be created, and You shalt renew the face of the earth. O God, who didst teach the hearts of Your faithful people by sending them the light of Your Holy Spirit, grant us by the same Spirit to have a right judgment in all things and evermore to rejoice in His holy comfort. Amen."
+},
+{
+"id": "cpl-0532",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière traditionnelle avant l’Écriture",
+"back": "Come, Holy Spirit, fill the hearts of Your faithful and kindle in them the fire of Your love. Send forth Your Spirit and they shall be created, and You shalt renew the face of the earth. O God, who didst teach the hearts of Your faithful people by sending them the light of Your Holy Spirit, grant us by the same Spirit to have a right judgment in all things and evermore to rejoice in His holy comfort. Amen."
+},
+{
+"id": "cpl-0532",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração tradicional antes da Escritura",
+"back": "Come, Holy Spirit, fill the hearts of Your faithful and kindle in them the fire of Your love. Send forth Your Spirit and they shall be created, and You shalt renew the face of the earth. O God, who didst teach the hearts of Your faithful people by sending them the light of Your Holy Spirit, grant us by the same Spirit to have a right judgment in all things and evermore to rejoice in His holy comfort. Amen."
+},
+{
+"id": "cpl-0532",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera tradizionale prima della Scrittura",
+"back": "Come, Holy Spirit, fill the hearts of Your faithful and kindle in them the fire of Your love. Send forth Your Spirit and they shall be created, and You shalt renew the face of the earth. O God, who didst teach the hearts of Your faithful people by sending them the light of Your Holy Spirit, grant us by the same Spirit to have a right judgment in all things and evermore to rejoice in His holy comfort. Amen."
+},
+{
+"id": "cpl-0533",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de san Juan Crisóstomo antes de leer la Escritura",
+"back": "O Lord Jesus Christ, open the eyes of my heart, that I may hear Your word and understand it and do Your will… Enlighten my mind and my heart that I may understand the things which You hast written for our instruction. Amen."
+},
+{
+"id": "cpl-0533",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière de saint Jean Chrysostome avant la lecture de l’Écriture",
+"back": "O Lord Jesus Christ, open the eyes of my heart, that I may hear Your word and understand it and do Your will… Enlighten my mind and my heart that I may understand the things which You hast written for our instruction. Amen."
+},
+{
+"id": "cpl-0533",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de São João Crisóstomo antes de ler a Escritura",
+"back": "O Lord Jesus Christ, open the eyes of my heart, that I may hear Your word and understand it and do Your will… Enlighten my mind and my heart that I may understand the things which You hast written for our instruction. Amen."
+},
+{
+"id": "cpl-0533",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di san Giovanni Crisostomo prima di leggere la Scrittura",
+"back": "O Lord Jesus Christ, open the eyes of my heart, that I may hear Your word and understand it and do Your will… Enlighten my mind and my heart that I may understand the things which You hast written for our instruction. Amen."
+},
+{
+"id": "cpl-0534",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración basada en el Salmo 119",
+"back": "Your word is a lamp to my feet, and a light to my paths.\nOpen you my eyes: and I will consider the wondrous things of\nyour law.\nGive me understanding, and I will search your law; and I will keep it with my whole heart. Amen."
+},
+{
+"id": "cpl-0534",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière fondée sur le Psaume 119",
+"back": "Your word is a lamp to my feet, and a light to my paths.\nOpen you my eyes: and I will consider the wondrous things of\nyour law.\nGive me understanding, and I will search your law; and I will keep it with my whole heart. Amen."
+},
+{
+"id": "cpl-0534",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração baseada no Salmo 119",
+"back": "Your word is a lamp to my feet, and a light to my paths.\nOpen you my eyes: and I will consider the wondrous things of\nyour law.\nGive me understanding, and I will search your law; and I will keep it with my whole heart. Amen."
+},
+{
+"id": "cpl-0534",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera basata sul Salmo 119",
+"back": "Your word is a lamp to my feet, and a light to my paths.\nOpen you my eyes: and I will consider the wondrous things of\nyour law.\nGive me understanding, and I will search your law; and I will keep it with my whole heart. Amen."
+},
+{
 "id": "cpl-0135",
 "lang": "es",
 "ok": true,
@@ -22270,78 +23778,6 @@
 "problems": [],
 "title": "Colletta per un vescovo defunto (Messale Romano)",
 "back": "O God, who among the apostolic priests raised your servant N. to the dignity of bishop, grant, we beseech you, that he may also be joined to their company for ever. Through our Lord Jesus Christ, your Son, who lives and reigns with you in the unity of the Holy Spirit, God, world without end. Amen."
-},
-{
-"id": "cpl-0516",
-"lang": "es",
-"ok": true,
-"recall": 0.9,
-"problems": [],
-"title": "Oración antes de la Misa (tradicional)",
-"back": "O God, who under a wonderful Sacrament have left us a memorial of your Passion, grant us, we beseech you, so to venerate the sacred mysteries of your Body and Blood that we may ever feel within us the fruit of your redemption. Who live and reign with God the Father in the unity of the Holy Spirit, God, world without end. Amen."
-},
-{
-"id": "cpl-0516",
-"lang": "fr",
-"ok": true,
-"recall": 0.9,
-"problems": [],
-"title": "Prière avant la messe (traditionnelle)",
-"back": "O God, who under a wonderful Sacrament have left us a memorial of your Passion, grant us, we beseech you, so to venerate the sacred mysteries of your Body and Blood that we may ever feel within us the fruit of your redemption. Who live and reign with God the Father in the unity of the Holy Spirit, God, world without end. Amen."
-},
-{
-"id": "cpl-0516",
-"lang": "pt",
-"ok": true,
-"recall": 0.9,
-"problems": [],
-"title": "Oração antes da Missa (tradicional)",
-"back": "O God, who under a wonderful Sacrament have left us a memorial of your Passion, grant us, we beseech you, so to venerate the sacred mysteries of your Body and Blood that we may ever feel within us the fruit of your redemption. Who live and reign with God the Father in the unity of the Holy Spirit, God, world without end. Amen."
-},
-{
-"id": "cpl-0516",
-"lang": "it",
-"ok": true,
-"recall": 0.9,
-"problems": [],
-"title": "Preghiera prima della Messa (tradizionale)",
-"back": "O God, who under a wonderful Sacrament have left us a memorial of your Passion, grant us, we beseech you, so to venerate the sacred mysteries of your Body and Blood that we may ever feel within us the fruit of your redemption. Who live and reign with God the Father in the unity of the Holy Spirit, God, world without end. Amen."
-},
-{
-"id": "cpl-0527",
-"lang": "es",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Acto de humildad",
-"back": "Lord, I am not worthy that you should enter under my roof; say but the word, and my soul shall be healed."
-},
-{
-"id": "cpl-0527",
-"lang": "fr",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Acte d’humilité",
-"back": "Lord, I am not worthy that you should enter under my roof; say but the word, and my soul shall be healed."
-},
-{
-"id": "cpl-0527",
-"lang": "pt",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Ato de humildade",
-"back": "Lord, I am not worthy that you should enter under my roof; say but the word, and my soul shall be healed."
-},
-{
-"id": "cpl-0527",
-"lang": "it",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Atto di umiltà",
-"back": "Lord, I am not worthy that you should enter under my roof; say but the word, and my soul shall be healed."
 },
 {
 "id": "cpl-0173",
@@ -23350,41 +24786,5 @@
 "problems": [],
 "title": "Colletta di Pasqua (Messale Romano)",
 "back": "O God, who on this day, through Your only-begotten Son, conquered death and opened to us the gate of eternity: accompany with Your help the prayers which You inspire by going before us. Through the same Christ our Lord. Amen."
-},
-{
-"id": "cpl-0515",
-"lang": "es",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Oración de san Ambrosio antes de la Misa",
-"back": "To the table of Your most sweet banquet, O loving Lord Jesus Christ, I, a sinner, presuming nothing on my own merits but trusting in Your mercy and goodness, approach with fear and trembling. Amen."
-},
-{
-"id": "cpl-0515",
-"lang": "fr",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Prière de saint Ambroise avant la messe",
-"back": "To the table of Your most sweet banquet, O loving Lord Jesus Christ, I, a sinner, presuming nothing on my own merits but trusting in Your mercy and goodness, approach with fear and trembling. Amen."
-},
-{
-"id": "cpl-0515",
-"lang": "pt",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Oração de Santo Ambrósio antes da Missa",
-"back": "To the table of Your most sweet banquet, O loving Lord Jesus Christ, I, a sinner, presuming nothing on my own merits but trusting in Your mercy and goodness, approach with fear and trembling. Amen."
-},
-{
-"id": "cpl-0515",
-"lang": "it",
-"ok": true,
-"recall": 1.0,
-"problems": [],
-"title": "Preghiera di sant’Ambrogio prima della Messa",
-"back": "To the table of Your most sweet banquet, O loving Lord Jesus Christ, I, a sinner, presuming nothing on my own merits but trusting in Your mercy and goodness, approach with fear and trembling. Amen."
 }
 ]

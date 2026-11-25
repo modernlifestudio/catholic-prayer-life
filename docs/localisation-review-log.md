@@ -125,7 +125,7 @@ Any prayer that failed stays in English and keeps the existing "shown in English
 Standard prayers use the traditional public-domain vernacular wording where one exists (Eternal Rest, We adore you O Christ, the Jesus, Mary and Joseph invocations).
 Never translated: the Nicene Creed (cpl-0015), every Act of Contrition, Latin items, and every text the copyright audit marks as ICEL, third-party or a modern Bible version (/workspace/aso/copyright-audit/do_not_translate.json, which includes cpl-0181).
 
-Passed: 2496 (prayer × language). Failed and kept in English: 64.
+Passed: 2632 (prayer × language). Failed and kept in English: 76.
 
 | Language | Prayer | Title shown | Source | Machine | Reviewed |
 |---|---|---|---|---|---|
@@ -586,9 +586,43 @@ Passed: 2496 (prayer × language). Failed and kept in English: 64.
 | Spanish (es) | cpl-0493 Prayer for Those Who Protect and Rescue | Oración por los que protegen y rescatan | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0494 Prayer invoking St. Michael the Archangel | Oración invocando a san Miguel Arcángel | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0495 Prayer based on John 15:13 | Oración basada en Juan 15:13 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0496 Prayer of St. Thomas Aquinas | Oración de santo Tomás de Aquino | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0497 Act of Faith (traditional) | Acto de fe (tradicional) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0498 Prayer based on Mark 9:24 | Oración basada en Marcos 9,24 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0499 Prayer of St. Francis de Sales | Oración de san Francisco de Sales | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0500 Prayer of St. Augustine | Oración de san Agustín | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0501 Prayer Based on 1 John 4:19 | Oración basada en 1 Juan 4,19 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0502 Prayer for the Virtue of Charity | Oración por la virtud de la caridad | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0503 Prayer of St. Thérèse of Lisieux | Oración de santa Teresa de Lisieux | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0504 Prayer based on 1 Corinthians 13 | Oración basada en 1 Corintios 13 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0505 Prayer of St. Benedict | Oración de san Benito | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0506 Prayer Based on Hebrews 5:8 | Oración basada en Hebreos 5,8 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0507 Prayer based on the words of Christ | Oración basada en las palabras de Cristo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0508 Prayer of St. Alphonsus Liguori | Oración de san Alfonso María de Ligorio | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0509 Prayer of St. Faustina for Mercy and Holiness | Oración de santa Faustina por la misericordia y la santidad | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0510 Prayer based on 1 Thessalonians 4:3 | Oración basada en 1 Tesalonicenses 4,3 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0511 Veni Creator Spiritus | Veni Creator Spiritus | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0512 Veni Sancte Spiritus | Veni Sancte Spiritus | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0513 Prayer to the Holy Spirit | Oración al Espíritu Santo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0514 Prayer of St. Thomas Aquinas before Mass | Oración de santo Tomás de Aquino antes de la Misa | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0515 Prayer of St. Ambrose before Mass | Oración de san Ambrosio antes de la Misa | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0516 Prayer before Mass (traditional) | Oración antes de la Misa (tradicional) | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Spanish (es) | cpl-0517 Prayer of St. Thomas Aquinas after Mass | Oración de santo Tomás de Aquino después de la Misa | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0518 Placeat Tibi (traditional prayer after Mass) | Placeat Tibi (oración tradicional después de la Misa) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0519 Leonine Prayer after Low Mass (excerpt) | Oración leonina después de la Misa rezada (extracto) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0520 Act of Adoration | Acto de adoración | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0521 Prayer of St. Alphonsus Liguori before the Blessed Sacrament | Oración de san Alfonso María de Ligorio ante el Santísimo Sacramento | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0522 O Sacrum Convivium (O Sacred Banquet) | O Sacrum Convivium (Oh sagrado banquete) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0524 Tantum Ergo (closing verses) — St. Thomas Aquinas | Tantum Ergo (estrofas finales), santo Tomás de Aquino | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0525 Divine Praises (excerpt) | Alabanzas divinas (extracto) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0527 Act of Humility | Acto de humildad | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0528 Prayer of St. Ambrose before Communion | Oración de san Ambrosio antes de la Comunión | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0529 Anima Christi | Anima Christi | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0530 Prayer of St. Thomas Aquinas after Communion | Oración de santo Tomás de Aquino después de la Comunión | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0531 Prayer of St. Bonaventure after Communion | Oración de san Buenaventura después de la Comunión | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0532 Traditional Prayer before Scripture | Oración tradicional antes de la Escritura | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0533 Prayer of St. John Chrysostom before Reading Scripture | Oración de san Juan Crisóstomo antes de leer la Escritura | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0534 Prayer based on Psalm 119 | Oración basada en el Salmo 119 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0543 Collect for a Deceased Bishop (Roman Missal) | Colecta por un obispo difunto (Misal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0553 Prayer for Missionaries (Roman Missal) | Oración por los misioneros (Misal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0565 Opening of Morning Prayer (Liturgy of the Hours) | Apertura de Laudes (Liturgia de las Horas) | machine translation of the book's English (back-translation recall 0.75) | machine | no |
@@ -1210,9 +1244,43 @@ Passed: 2496 (prayer × language). Failed and kept in English: 64.
 | French (fr) | cpl-0493 Prayer for Those Who Protect and Rescue | Prière pour ceux qui protègent et secourent | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0494 Prayer invoking St. Michael the Archangel | Prière à saint Michel Archange | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0495 Prayer based on John 15:13 | Prière d’après Jean 15:13 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0496 Prayer of St. Thomas Aquinas | Prière de saint Thomas d’Aquin | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0497 Act of Faith (traditional) | Acte de foi (traditionnel) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0498 Prayer based on Mark 9:24 | Prière fondée sur Marc 9, 24 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0499 Prayer of St. Francis de Sales | Prière de saint François de Sales | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0500 Prayer of St. Augustine | Prière de saint Augustin | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0501 Prayer Based on 1 John 4:19 | Prière fondée sur 1 Jean 4, 19 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0502 Prayer for the Virtue of Charity | Prière pour la vertu de charité | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0503 Prayer of St. Thérèse of Lisieux | Prière de sainte Thérèse de Lisieux | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0504 Prayer based on 1 Corinthians 13 | Prière fondée sur 1 Corinthiens 13 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0505 Prayer of St. Benedict | Prière de saint Benoît | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0506 Prayer Based on Hebrews 5:8 | Prière fondée sur Hébreux 5, 8 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0507 Prayer based on the words of Christ | Prière fondée sur les paroles du Christ | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0508 Prayer of St. Alphonsus Liguori | Prière de saint Alphonse de Liguori | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0509 Prayer of St. Faustina for Mercy and Holiness | Prière de sainte Faustine pour la miséricorde et la sainteté | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0510 Prayer based on 1 Thessalonians 4:3 | Prière fondée sur 1 Thessaloniciens 4, 3 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0511 Veni Creator Spiritus | Veni Creator Spiritus | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0512 Veni Sancte Spiritus | Veni Sancte Spiritus | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0513 Prayer to the Holy Spirit | Prière à l’Esprit Saint | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0514 Prayer of St. Thomas Aquinas before Mass | Prière de saint Thomas d’Aquin avant la messe | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0515 Prayer of St. Ambrose before Mass | Prière de saint Ambroise avant la messe | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0516 Prayer before Mass (traditional) | Prière avant la messe (traditionnelle) | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| French (fr) | cpl-0517 Prayer of St. Thomas Aquinas after Mass | Prière de saint Thomas d’Aquin après la messe | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0518 Placeat Tibi (traditional prayer after Mass) | Placeat Tibi (prière traditionnelle après la messe) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0519 Leonine Prayer after Low Mass (excerpt) | Prière léonine après la messe basse (extrait) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0520 Act of Adoration | Acte d’adoration | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0521 Prayer of St. Alphonsus Liguori before the Blessed Sacrament | Prière de saint Alphonse de Liguori devant le Saint-Sacrement | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0522 O Sacrum Convivium (O Sacred Banquet) | O Sacrum Convivium (Ô banquet sacré) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0524 Tantum Ergo (closing verses) — St. Thomas Aquinas | Tantum Ergo (dernières strophes), saint Thomas d’Aquin | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0525 Divine Praises (excerpt) | Louanges divines (extrait) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0527 Act of Humility | Acte d’humilité | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0528 Prayer of St. Ambrose before Communion | Prière de saint Ambroise avant la communion | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0529 Anima Christi | Anima Christi | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0530 Prayer of St. Thomas Aquinas after Communion | Prière de saint Thomas d’Aquin après la communion | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0531 Prayer of St. Bonaventure after Communion | Prière de saint Bonaventure après la communion | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0532 Traditional Prayer before Scripture | Prière traditionnelle avant l’Écriture | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0533 Prayer of St. John Chrysostom before Reading Scripture | Prière de saint Jean Chrysostome avant la lecture de l’Écriture | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0534 Prayer based on Psalm 119 | Prière fondée sur le Psaume 119 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0543 Collect for a Deceased Bishop (Roman Missal) | Collecte pour un évêque défunt (Missel romain) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0553 Prayer for Missionaries (Roman Missal) | Prière pour les missionnaires (Missel romain) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0565 Opening of Morning Prayer (Liturgy of the Hours) | Ouverture des Laudes (Liturgie des Heures) | machine translation of the book's English (back-translation recall 0.75) | machine | no |
@@ -1834,9 +1902,43 @@ Passed: 2496 (prayer × language). Failed and kept in English: 64.
 | Portuguese (pt) | cpl-0493 Prayer for Those Who Protect and Rescue | Oração pelos que protegem e socorrem | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0494 Prayer invoking St. Michael the Archangel | Oração invocando São Miguel Arcanjo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0495 Prayer based on John 15:13 | Oração baseada em João 15:13 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0496 Prayer of St. Thomas Aquinas | Oração de São Tomás de Aquino | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0497 Act of Faith (traditional) | Ato de fé (tradicional) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0498 Prayer based on Mark 9:24 | Oração baseada em Marcos 9,24 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0499 Prayer of St. Francis de Sales | Oração de São Francisco de Sales | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0500 Prayer of St. Augustine | Oração de Santo Agostinho | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0501 Prayer Based on 1 John 4:19 | Oração baseada em 1 João 4,19 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0502 Prayer for the Virtue of Charity | Oração pela virtude da caridade | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0503 Prayer of St. Thérèse of Lisieux | Oração de Santa Teresinha de Lisieux | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0504 Prayer based on 1 Corinthians 13 | Oração baseada em 1 Coríntios 13 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0505 Prayer of St. Benedict | Oração de São Bento | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0506 Prayer Based on Hebrews 5:8 | Oração baseada em Hebreus 5,8 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0507 Prayer based on the words of Christ | Oração baseada nas palavras de Cristo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0508 Prayer of St. Alphonsus Liguori | Oração de Santo Afonso Maria de Ligório | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0509 Prayer of St. Faustina for Mercy and Holiness | Oração de Santa Faustina pela misericórdia e pela santidade | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0510 Prayer based on 1 Thessalonians 4:3 | Oração baseada em 1 Tessalonicenses 4,3 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0511 Veni Creator Spiritus | Veni Creator Spiritus | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0512 Veni Sancte Spiritus | Veni Sancte Spiritus | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0513 Prayer to the Holy Spirit | Oração ao Espírito Santo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0514 Prayer of St. Thomas Aquinas before Mass | Oração de São Tomás de Aquino antes da Missa | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0515 Prayer of St. Ambrose before Mass | Oração de Santo Ambrósio antes da Missa | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0516 Prayer before Mass (traditional) | Oração antes da Missa (tradicional) | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Portuguese (pt) | cpl-0517 Prayer of St. Thomas Aquinas after Mass | Oração de São Tomás de Aquino depois da Missa | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0518 Placeat Tibi (traditional prayer after Mass) | Placeat Tibi (oração tradicional depois da Missa) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0519 Leonine Prayer after Low Mass (excerpt) | Oração leonina depois da Missa rezada (excerto) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0520 Act of Adoration | Ato de adoração | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0521 Prayer of St. Alphonsus Liguori before the Blessed Sacrament | Oração de Santo Afonso Maria de Ligório diante do Santíssimo Sacramento | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0522 O Sacrum Convivium (O Sacred Banquet) | O Sacrum Convivium (Ó sagrado banquete) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0524 Tantum Ergo (closing verses) — St. Thomas Aquinas | Tantum Ergo (estrofes finais), São Tomás de Aquino | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0525 Divine Praises (excerpt) | Louvores divinos (excerto) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0527 Act of Humility | Ato de humildade | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0528 Prayer of St. Ambrose before Communion | Oração de Santo Ambrósio antes da Comunhão | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0529 Anima Christi | Anima Christi | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0530 Prayer of St. Thomas Aquinas after Communion | Oração de São Tomás de Aquino depois da Comunhão | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0531 Prayer of St. Bonaventure after Communion | Oração de São Boaventura depois da Comunhão | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0532 Traditional Prayer before Scripture | Oração tradicional antes da Escritura | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0533 Prayer of St. John Chrysostom before Reading Scripture | Oração de São João Crisóstomo antes de ler a Escritura | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0534 Prayer based on Psalm 119 | Oração baseada no Salmo 119 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0543 Collect for a Deceased Bishop (Roman Missal) | Coleta por um bispo defunto (Missal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0553 Prayer for Missionaries (Roman Missal) | Oração pelos missionários (Missal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0565 Opening of Morning Prayer (Liturgy of the Hours) | Abertura de Laudes (Liturgia das Horas) | machine translation of the book's English (back-translation recall 0.75) | machine | no |
@@ -2458,9 +2560,43 @@ Passed: 2496 (prayer × language). Failed and kept in English: 64.
 | Italian (it) | cpl-0493 Prayer for Those Who Protect and Rescue | Preghiera per chi protegge e soccorre | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0494 Prayer invoking St. Michael the Archangel | Preghiera a san Michele Arcangelo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0495 Prayer based on John 15:13 | Preghiera da Giovanni 15:13 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0496 Prayer of St. Thomas Aquinas | Preghiera di san Tommaso d’Aquino | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0497 Act of Faith (traditional) | Atto di fede (tradizionale) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0498 Prayer based on Mark 9:24 | Preghiera basata su Marco 9,24 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0499 Prayer of St. Francis de Sales | Preghiera di san Francesco di Sales | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0500 Prayer of St. Augustine | Preghiera di sant’Agostino | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0501 Prayer Based on 1 John 4:19 | Preghiera basata su 1 Giovanni 4,19 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0502 Prayer for the Virtue of Charity | Preghiera per la virtù della carità | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0503 Prayer of St. Thérèse of Lisieux | Preghiera di santa Teresa di Lisieux | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0504 Prayer based on 1 Corinthians 13 | Preghiera basata su 1 Corinzi 13 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0505 Prayer of St. Benedict | Preghiera di san Benedetto | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0506 Prayer Based on Hebrews 5:8 | Preghiera basata su Ebrei 5,8 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0507 Prayer based on the words of Christ | Preghiera basata sulle parole di Cristo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0508 Prayer of St. Alphonsus Liguori | Preghiera di sant’Alfonso Maria de’ Liguori | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0509 Prayer of St. Faustina for Mercy and Holiness | Preghiera di santa Faustina per la misericordia e la santità | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0510 Prayer based on 1 Thessalonians 4:3 | Preghiera basata su 1 Tessalonicesi 4,3 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0511 Veni Creator Spiritus | Veni Creator Spiritus | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0512 Veni Sancte Spiritus | Veni Sancte Spiritus | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0513 Prayer to the Holy Spirit | Preghiera allo Spirito Santo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0514 Prayer of St. Thomas Aquinas before Mass | Preghiera di san Tommaso d’Aquino prima della Messa | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0515 Prayer of St. Ambrose before Mass | Preghiera di sant’Ambrogio prima della Messa | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0516 Prayer before Mass (traditional) | Preghiera prima della Messa (tradizionale) | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Italian (it) | cpl-0517 Prayer of St. Thomas Aquinas after Mass | Preghiera di san Tommaso d’Aquino dopo la Messa | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0518 Placeat Tibi (traditional prayer after Mass) | Placeat Tibi (preghiera tradizionale dopo la Messa) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0519 Leonine Prayer after Low Mass (excerpt) | Preghiera leonina dopo la Messa letta (estratto) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0520 Act of Adoration | Atto di adorazione | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0521 Prayer of St. Alphonsus Liguori before the Blessed Sacrament | Preghiera di sant’Alfonso Maria de’ Liguori davanti al Santissimo Sacramento | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0522 O Sacrum Convivium (O Sacred Banquet) | O Sacrum Convivium (O sacro convito) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0524 Tantum Ergo (closing verses) — St. Thomas Aquinas | Tantum Ergo (strofe finali), san Tommaso d’Aquino | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0525 Divine Praises (excerpt) | Lodi divine (estratto) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0527 Act of Humility | Atto di umiltà | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0528 Prayer of St. Ambrose before Communion | Preghiera di sant’Ambrogio prima della Comunione | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0529 Anima Christi | Anima Christi | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0530 Prayer of St. Thomas Aquinas after Communion | Preghiera di san Tommaso d’Aquino dopo la Comunione | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0531 Prayer of St. Bonaventure after Communion | Preghiera di san Bonaventura dopo la Comunione | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0532 Traditional Prayer before Scripture | Preghiera tradizionale prima della Scrittura | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0533 Prayer of St. John Chrysostom before Reading Scripture | Preghiera di san Giovanni Crisostomo prima di leggere la Scrittura | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0534 Prayer based on Psalm 119 | Preghiera basata sul Salmo 119 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0543 Collect for a Deceased Bishop (Roman Missal) | Colletta per un vescovo defunto (Messale Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0553 Prayer for Missionaries (Roman Missal) | Preghiera per i missionari (Messale Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0565 Opening of Morning Prayer (Liturgy of the Hours) | Apertura delle Lodi (Liturgia delle Ore) | machine translation of the book's English (back-translation recall 0.75) | machine | no |
@@ -2643,6 +2779,9 @@ Failures (kept in English):
 | Spanish (es) | cpl-0203 Prayer Before Starting a New Job | lines 3≠1; sentences 3≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading merged into the prayer); kept in English |
 | Spanish (es) | cpl-0301 Traditional Prayer to the Guardian Angel | back-translation recall 0.31 |
 | Spanish (es) | cpl-0419 Prayer for Grandchildren | lines 3≠1; sentences 3≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading merged into the prayer); kept in English |
+| Spanish (es) | cpl-0523 Thomas Aquinas (1225–1274) for the Feast of Corpus | lines 2≠1; sentences 7≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title or commentary merged into the prayer); kept in English |
+| Spanish (es) | cpl-0526 Prayer of St. Thomas Aquinas before | lines 2≠1; sentences 3≠0; ellipses differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title or commentary merged into the prayer); kept in English |
+| Spanish (es) | cpl-0556 2. Prayer for Missionaries | sentences 5≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title or commentary merged into the prayer); kept in English |
 | Spanish (es) | cpl-0621 Prayer for Widows and Widowers | lines 2≠1; sentences 7≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (fragment of a footnote merged into the prayer); kept in English |
 | Spanish (es) | cpl-0629 From St. Augustine’s The City of God (Book 21) and On | sentences 6≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
 | Spanish (es) | cpl-0633 Psalm 130 (De Profundis), one of the seven Penitential | sentences 5≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
@@ -2659,6 +2798,9 @@ Failures (kept in English):
 | French (fr) | cpl-0203 Prayer Before Starting a New Job | lines 3≠1; sentences 3≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading merged into the prayer); kept in English |
 | French (fr) | cpl-0301 Traditional Prayer to the Guardian Angel | back-translation recall 0.23 |
 | French (fr) | cpl-0419 Prayer for Grandchildren | lines 3≠1; sentences 3≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading merged into the prayer); kept in English |
+| French (fr) | cpl-0523 Thomas Aquinas (1225–1274) for the Feast of Corpus | lines 2≠1; sentences 7≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title or commentary merged into the prayer); kept in English |
+| French (fr) | cpl-0526 Prayer of St. Thomas Aquinas before | lines 2≠1; sentences 3≠0; ellipses differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title or commentary merged into the prayer); kept in English |
+| French (fr) | cpl-0556 2. Prayer for Missionaries | sentences 5≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title or commentary merged into the prayer); kept in English |
 | French (fr) | cpl-0621 Prayer for Widows and Widowers | lines 2≠1; sentences 7≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (fragment of a footnote merged into the prayer); kept in English |
 | French (fr) | cpl-0629 From St. Augustine’s The City of God (Book 21) and On | sentences 6≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
 | French (fr) | cpl-0633 Psalm 130 (De Profundis), one of the seven Penitential | sentences 5≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
@@ -2675,6 +2817,9 @@ Failures (kept in English):
 | Portuguese (pt) | cpl-0203 Prayer Before Starting a New Job | lines 3≠1; sentences 3≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading merged into the prayer); kept in English |
 | Portuguese (pt) | cpl-0301 Traditional Prayer to the Guardian Angel | back-translation recall 0.23 |
 | Portuguese (pt) | cpl-0419 Prayer for Grandchildren | lines 3≠1; sentences 3≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading merged into the prayer); kept in English |
+| Portuguese (pt) | cpl-0523 Thomas Aquinas (1225–1274) for the Feast of Corpus | lines 2≠1; sentences 7≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title or commentary merged into the prayer); kept in English |
+| Portuguese (pt) | cpl-0526 Prayer of St. Thomas Aquinas before | lines 2≠1; sentences 3≠0; ellipses differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title or commentary merged into the prayer); kept in English |
+| Portuguese (pt) | cpl-0556 2. Prayer for Missionaries | sentences 5≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title or commentary merged into the prayer); kept in English |
 | Portuguese (pt) | cpl-0621 Prayer for Widows and Widowers | lines 2≠1; sentences 7≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (fragment of a footnote merged into the prayer); kept in English |
 | Portuguese (pt) | cpl-0629 From St. Augustine’s The City of God (Book 21) and On | sentences 6≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
 | Portuguese (pt) | cpl-0633 Psalm 130 (De Profundis), one of the seven Penitential | sentences 5≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
@@ -2691,6 +2836,9 @@ Failures (kept in English):
 | Italian (it) | cpl-0203 Prayer Before Starting a New Job | lines 3≠1; sentences 3≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading merged into the prayer); kept in English |
 | Italian (it) | cpl-0301 Traditional Prayer to the Guardian Angel | back-translation recall 0.31 |
 | Italian (it) | cpl-0419 Prayer for Grandchildren | lines 3≠1; sentences 3≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading merged into the prayer); kept in English |
+| Italian (it) | cpl-0523 Thomas Aquinas (1225–1274) for the Feast of Corpus | lines 2≠1; sentences 7≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title or commentary merged into the prayer); kept in English |
+| Italian (it) | cpl-0526 Prayer of St. Thomas Aquinas before | lines 2≠1; sentences 3≠0; ellipses differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title or commentary merged into the prayer); kept in English |
+| Italian (it) | cpl-0556 2. Prayer for Missionaries | sentences 5≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title or commentary merged into the prayer); kept in English |
 | Italian (it) | cpl-0621 Prayer for Widows and Widowers | lines 2≠1; sentences 7≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (fragment of a footnote merged into the prayer); kept in English |
 | Italian (it) | cpl-0629 From St. Augustine’s The City of God (Book 21) and On | sentences 6≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
 | Italian (it) | cpl-0633 Psalm 130 (De Profundis), one of the seven Penitential | sentences 5≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |

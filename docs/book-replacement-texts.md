@@ -15,7 +15,7 @@ Written Wed 25 Nov 2026, Europe/London (GMT), on branch release/1.2. Tom’s dec
 **Not replaced:** none. The six items that earlier awaited a decision (cpl-0123, 0335, 0393, 0515, 0580, 0585) and every text whose owner could not be traced are now replaced, treated as copyrighted.
 
 
-## ICEL texts (Roman Missal, Liturgy of the Hours, Rite of Penance, Pastoral Care of the Sick, Order of Christian Funerals, Book of Blessings) (40)
+## ICEL texts (Roman Missal, Liturgy of the Hours, Rite of Penance, Pastoral Care of the Sick, Order of Christian Funerals, Book of Blessings) (42)
 
 ### cpl-0015 · printed p. 16 (PDF p. 26) · Essential prayers › 1. The Nicene Creed
 
@@ -196,6 +196,19 @@ O Lord Jesus Christ, who, being subject to Mary and Joseph, consecrated family l
 O God, who under a wonderful Sacrament hast left us a memorial of Thy Passion: grant us, we beseech Thee, so to venerate the sacred mysteries of Thy Body and Blood, that we may ever feel within us the fruit of Thy redemption. Who livest and reignest with God the Father in the unity of the Holy Ghost, God, world without end. Amen.
 ```
 
+### cpl-0517 · printed p. 333 (PDF p. 343) · FAITH AND SPIRITUAL GROWTH PRAYERS › Prayer After Mass
+
+- **Printed title:** Prayer of St. Thomas Aquinas after Mass
+- **Printed text was:** ICEL, Roman Missal (Prayers after Mass, Prayer of St Thomas Aquinas); the printed wording follows the ICEL translation
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). St Thomas Aquinas (1225–1274), thanksgiving after Mass, “Gratias tibi ago, Domine sancte, Pater omnipotens, aeterne Deus”.
+- **Credit line in the app:** Our translation from the Latin (St Thomas Aquinas)
+
+```text
+I give you thanks, holy Lord, Father almighty, eternal God, who, not for any merit of mine but solely out of the kindness of your mercy, have been pleased to feed me, a sinner and your unworthy servant, with the precious Body and Blood of your Son, our Lord Jesus Christ. And I pray that this holy communion may not be for me a guilt deserving punishment, but a saving plea for pardon… Through Christ our Lord. Amen.
+```
+
+**New note (“About this prayer”):** The opening of St Thomas Aquinas’ thanksgiving after Mass, printed in the Roman Missal among the priest’s prayers after Mass. The book’s wording follows the copyrighted ICEL translation, so the app gives its own translation of the Latin.
+
 ### cpl-0527 · printed p. 340 (PDF p. 350) · FAITH AND SPIRITUAL GROWTH PRAYERS › Prayer Before Receiving Holy Communion
 
 - **Printed title:** Act of Humility
@@ -217,6 +230,20 @@ Lord, I am not worthy that Thou shouldst enter under my roof; say but the word, 
 ```text
 O God, who among the apostolic priests raised Your servant N. to the dignity of bishop, grant, we beseech You, that he may also be joined to their company for ever. Through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end. Amen.
 ```
+
+### cpl-0550 · printed p. 354 (PDF p. 364) · FAITH AND SPIRITUAL GROWTH PRAYERS › Prayer for Religious Sisters and Brothers
+
+- **Printed title:** Prayer for Religious
+- **New title:** Prayer for Religious (Matthew 19)
+- **Printed text was:** ICEL, Roman Missal (Mass for Religious, collect); the printed wording follows the ICEL translation
+- **Replacement:** Traditional public-domain wording. Matthew 19:21, 29, Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+If thou wilt be perfect, go sell what thou hast, and give to the poor, and thou shalt have treasure in heaven: and come follow me. And every one that hath left house, or brethren, or sisters, or father, or mother, or wife, or children, or lands for my name’s sake, shall receive an hundredfold, and shall possess life everlasting.
+```
+
+**New note (“About this prayer”):** Christ’s call to leave everything and follow Him, and His promise to those who do, the root of religious life. The book’s prayer follows the copyrighted ICEL translation of the Missal, so the app gives these words of Christ instead.
 
 ### cpl-0553 · printed p. 356 (PDF p. 366) · FAITH AND SPIRITUAL GROWTH PRAYERS › Prayer for Missionaries
 
@@ -514,7 +541,7 @@ Graciously hear our prayers, O Lord, we beseech You, that as our faith in Your S
 ```
 
 
-## Other publishers and modern authors (Marian Fathers, ICS, Vatican/LEV, Catholic Charities USA, bishops’ conference, Thomas Merton, Prisons Week, Sisters of Life, Missionaries of Charity, EWTN, Fr Puhl’s Spiritual Exercises) (28)
+## Other publishers and modern authors (Marian Fathers, ICS, Vatican/LEV, Catholic Charities USA, bishops’ conference, Thomas Merton, Prisons Week, Sisters of Life, Missionaries of Charity, EWTN, Fr Puhl’s Spiritual Exercises) (29)
 
 ### cpl-0036 · printed p. 38 (PDF p. 48) · Strength, Courage and Endurance › 5. Prayer During Suffering
 
@@ -691,6 +718,19 @@ Take, Lord, and receive all my liberty, my memory, my understanding and all my w
 ```
 
 **New note (“About this prayer”):** The Suscipe (printed a third time in the book): everything we have is God’s gift, so we give it all back and ask only for His love and grace. The book’s wording follows Fr Puhl’s 1951 translation, which is still in copyright, so the app gives its own translation of St Ignatius’ Spanish, as for cpl-0036.
+
+### cpl-0509 · printed p. 329 (PDF p. 339) · FAITH AND SPIRITUAL GROWTH PRAYERS › Prayer for Holiness
+
+- **Printed title:** Prayer of St. Faustina for Mercy and Holiness
+- **Printed text was:** Marians of the Immaculate Conception, Divine Mercy in My Soul (English translation of the Diary), copyright
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). St Faustina Kowalska (1905–1938), Diary 163, “Dopomóż mi do tego, o Panie, aby oczy moje były miłosierne”.
+- **Credit line in the app:** Our translation from the Polish (St Faustina Kowalska)
+
+```text
+Help me, O Lord, that my eyes may be merciful, so that I may never suspect or judge by outward appearances, but see what is beautiful in my neighbours’ souls and come to their help. Help me, Lord, that my hands may be merciful and full of good deeds, so that I may know only how to do good to my neighbour, and take upon myself the heavier and more toilsome tasks.
+```
+
+**New note (“About this prayer”):** Part of St Faustina’s prayer to be transformed into mercy: merciful eyes that do not judge by appearances and merciful hands that take on the heavier work. The book’s wording follows the Marian Fathers’ copyrighted English translation of the Diary, so the app gives its own translation of her Polish.
 
 ### cpl-0637 · printed p. 406 (PDF p. 416) · SOCIETY AND THE WORLD PRAYERS › Prayer for Peace
 
@@ -1856,7 +1896,7 @@ But the souls of the just are in the hand of God, and the torment of death shall
 ```
 
 
-## Texts whose owner could not be traced, and the Book of Common Prayer General Thanksgiving (treated as copyrighted; replaced 25 Nov) (40)
+## Texts whose owner could not be traced, and the Book of Common Prayer General Thanksgiving (treated as copyrighted; replaced 25 Nov) (46)
 
 ### cpl-0023 · printed p. 25 (PDF p. 35) · Strength, Courage and Endurance › 1. Prayer for Strength
 
@@ -2194,6 +2234,90 @@ To the table of Your most sweet banquet, O loving Lord Jesus Christ, I, a sinner
 ```
 
 **New note (“About this prayer”):** The opening of the prayer before Mass long attributed to St Ambrose and printed among the priest’s prayers of preparation in the Roman Missal. The book prints an excerpt in a modern English translation that could not be traced, so the app gives the opening in its own translation from the Latin.
+
+### cpl-0530 · printed p. 342 (PDF p. 352) · FAITH AND SPIRITUAL GROWTH PRAYERS › Prayer After Holy Communion
+
+- **Printed title:** Prayer of St. Thomas Aquinas after
+- **New title:** Prayer of St. Thomas Aquinas after Communion
+- **Printed text was:** Devotional English translation of the same prayer, translator untraced (owner untraced, so treated as copyrighted); the heading word “Communion” had also run into the text
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). St Thomas Aquinas (1225–1274), thanksgiving after Mass, “Gratias tibi ago, Domine sancte, Pater omnipotens, aeterne Deus”, second half from “Sit mihi armatura fidei”.
+- **Credit line in the app:** Our translation from the Latin (St Thomas Aquinas)
+
+```text
+May it be for me an armour of faith and a shield of good will. May it empty me of my vices and root out evil desire and lust; may it increase in me charity and patience, humility and obedience, and every virtue; may it be a firm defence against the snares of all my enemies, visible and invisible, and the perfect stilling of all my impulses, of the flesh and of the spirit; may it be a firm clinging to you, the one true God, and the happy fulfilment of my end. And I pray you to be pleased to bring me, a sinner, to that unspeakable banquet where you, with your Son and the Holy Spirit, are to your saints true light, full contentment, everlasting joy, perfect gladness and complete happiness. Through the same Christ our Lord. Amen.
+```
+
+**New note (“About this prayer”):** The second half of St Thomas Aquinas’ thanksgiving after Mass (the opening is on the previous page): that Holy Communion may be armour and shield, root out vice, grow every virtue and bring the soul at last to the banquet of heaven. The book prints an English translation whose translator could not be traced, so the app gives its own translation of the Latin.
+
+### cpl-0538 · printed p. 346 (PDF p. 356) · FAITH AND SPIRITUAL GROWTH PRAYERS › 1. Prayer for Priests
+
+- **Printed title:** 1. Prayer for Priests
+- **New title:** Prayer for Priests (Psalm 131 and Hebrews 5)
+- **Printed text was:** 20th-century prayer for priests (“O Jesus, Eternal Priest, keep Thy priests…”) (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Psalm 131:9, 16 (Douay numbering) and Hebrews 5:1–2, Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+Let thy priests be clothed with justice: and let thy saints rejoice. I will clothe her priests with salvation: and her saints shall rejoice with exceeding great joy. For every high priest taken from among men, is ordained for men in the things that appertain to God, that he may offer up gifts and sacrifices for sins: who can have compassion on them that are ignorant and that err: because he himself also is compassed with infirmity.
+```
+
+**New note (“About this prayer”):** The psalm asks that God’s priests be clothed with justice and salvation, and Hebrews describes the priest taken from among men who can have compassion because he too is weak. The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.
+
+### cpl-0539 · printed p. 347 (PDF p. 357) · FAITH AND SPIRITUAL GROWTH PRAYERS › 1. Prayer for Priests
+
+- **Printed title:** Prayer of St. Thérèse of Lisieux for Priests
+- **New title:** Prayer for Priests (1 Peter 5)
+- **Printed text was:** 20th-century prayer for priests attributed to St Thérèse of Lisieux; not found in her writings (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. 1 Peter 5:2–4, Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+Feed the flock of God which is among you, taking care of it, not by constraint, but willingly, according to God: not for filthy lucre’s sake, but voluntarily: neither as lording it over the clergy, but being made a pattern of the flock from the heart. And when the prince of pastors shall appear, you shall receive a never fading crown of glory.
+```
+
+**New note (“About this prayer”):** St Peter’s charge to the shepherds of the Church, with the promise of the unfading crown of glory. St Thérèse did pray and offer her life for priests, but the prayer printed in the book is not found in her writings and its author could not be traced, so the app gives this Scripture passage instead.
+
+### cpl-0540 · printed p. 348 (PDF p. 358) · FAITH AND SPIRITUAL GROWTH PRAYERS › 1. Prayer for Priests
+
+- **Printed title:** Prayer from the Raccolta for Priests
+- **New title:** Keep Them from Evil (John 17)
+- **Printed text was:** 20th-century verse prayer for priests (“Keep them, I pray Thee, dearest Lord”), printed as from the Raccolta (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. John 17:15, 17, 19, Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+I pray not that thou shouldst take them out of the world, but that thou shouldst keep them from evil. Sanctify them in truth. Thy word is truth. And for them do I sanctify myself, that they also may be sanctified in truth.
+```
+
+**New note (“About this prayer”):** Christ’s own prayer for His apostles at the Last Supper: not that they be taken out of the world, but kept from evil and sanctified in truth. The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.
+
+### cpl-0546 · printed p. 351 (PDF p. 361) · FAITH AND SPIRITUAL GROWTH PRAYERS › Prayer for the Pope
+
+- **Printed title:** Traditional Prayer for the Pope (Raccolta)
+- **New title:** Prayer for the Pope (Luke 22 and Matthew 16)
+- **Printed text was:** English translation of a Raccolta prayer for the Pope (20th-century translation) (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Luke 22:32 and Matthew 16:18, Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+But I have prayed for thee, that thy faith fail not: and thou, being once converted, confirm thy brethren. And I say to thee: That thou art Peter; and upon this rock I will build my church, and the gates of hell shall not prevail against it.
+```
+
+**New note (“About this prayer”):** Christ prays for Peter that his faith may not fail, and builds His Church on him. The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.
+
+### cpl-0547 · printed p. 352 (PDF p. 362) · FAITH AND SPIRITUAL GROWTH PRAYERS › 1. Prayer for Seminarians
+
+- **Printed title:** 1. Prayer for Seminarians
+- **New title:** Prayer for Seminarians (1 Timothy 4)
+- **Printed text was:** Modern prayer for seminarians (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. 1 Timothy 4:12, 15–16, Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+Let no man despise thy youth: but be thou an example of the faithful in word, in conversation, in charity, in faith, in chastity. Meditate upon these things, be wholly in these things: that thy profiting may be manifest to all. Take heed to thyself and to doctrine: be earnest in them. For in doing this thou shalt both save thyself and them that hear thee.
+```
+
+**New note (“About this prayer”):** St Paul’s advice to the young Timothy: be an example to the faithful, give yourself wholly to these things, and so save yourself and those who hear you. The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.
 
 ### cpl-0580 · printed p. 371 (PDF p. 381) · THE CHRISTIAN LIFE PRAYERS › Prayer Before a Journey
 

@@ -12128,9 +12128,9 @@
       "chapter": "FAITH AND SPIRITUAL GROWTH PRAYERS",
       "section": "Prayer for Holiness",
       "category": "Prayer for Holiness",
-      "text": "Help me, O Lord, that my eyes may be merciful, so that I may never be suspicious or judge by appearances, but always look for what is beautiful in my neighbor and come to their assistance. Help me, that my hands may be merciful and filled with good deeds, so that I may do only good to my neighbor, and take upon myself the more difficult and toilsome tasks.",
+      "text": "Help me, O Lord, that my eyes may be merciful, so that I may never suspect or judge by outward appearances, but see what is beautiful in my neighbours’ souls and come to their help. Help me, Lord, that my hands may be merciful and full of good deeds, so that I may know only how to do good to my neighbour, and take upon myself the heavier and more toilsome tasks.",
       "rubric": null,
-      "about": "Drawn from the Diary of St. Faustina Kowalska (1905– 1938), apostle of Divine Mercy. In this prayer she asks Christ to transform every part of her — eyes, hands, and heart — into instruments of His mercy. The Church has embraced this prayer as a model for growth in holiness through the practical exercise of charity toward one's neighbor.",
+      "about": "Part of St Faustina’s prayer to be transformed into mercy: merciful eyes that do not judge by appearances and merciful hands that take on the heavier work. The book’s wording follows the Marian Fathers’ copyrighted English translation of the Diary, so the app gives its own translation of her Polish.",
       "pdf_page_start": 339,
       "pdf_page_end": 339,
       "printed_page_start": 329,
@@ -12140,8 +12140,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "ce379cb1e9ea2e5c1f0136366263e243885add089d961a3d265d61fa5812d26a",
-      "also_placed_as": []
+      "text_sha256": "6f9dff986a70b3ef96b4f7e2962a6d5107e704a92f4934283747ecf062b56d8b",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer of St. Faustina for Mercy and Holiness",
+        "printed_sha256": "ce379cb1e9ea2e5c1f0136366263e243885add089d961a3d265d61fa5812d26a",
+        "kind": "OURS",
+        "source": "Our translation from the Polish (St Faustina Kowalska)",
+        "basis": "St Faustina Kowalska (1905–1938), Diary 163, “Dopomóż mi do tego, o Panie, aby oczy moje były miłosierne”",
+        "replaced": "Marians of the Immaculate Conception, Divine Mercy in My Soul (English translation of the Diary), copyright"
+      }
     },
     {
       "id": "cpl-0510",
@@ -12320,9 +12328,9 @@
       "chapter": "FAITH AND SPIRITUAL GROWTH PRAYERS",
       "section": "Prayer After Mass",
       "category": "Prayer After Mass",
-      "text": "Lord, Father all-powerful, and ever-living God,\nI thank Thee, for even though I am a sinner, Thy unprofitable servant, not because of my worth, but in the kindness of Thy mercy, Thou hast fed me with the precious Body and Blood of Thy Son, our Lord Jesus Christ. I pray that this holy communion may not bring me condemnation and punishment but forgiveness and salvation… Grant this through Christ our Lord. Amen.",
+      "text": "I give you thanks, holy Lord, Father almighty, eternal God, who, not for any merit of mine but solely out of the kindness of your mercy, have been pleased to feed me, a sinner and your unworthy servant, with the precious Body and Blood of your Son, our Lord Jesus Christ. And I pray that this holy communion may not be for me a guilt deserving punishment, but a saving plea for pardon… Through Christ our Lord. Amen.",
       "rubric": null,
-      "about": "Composed by St. Thomas Aquinas (1225–1274), Doctor of the Church. This traditional prayer of thanksgiving after Mass asks that the Eucharist received may bring pardon rather than judgment, and lead the communicant to the eternal banquet of heaven.",
+      "about": "The opening of St Thomas Aquinas’ thanksgiving after Mass, printed in the Roman Missal among the priest’s prayers after Mass. The book’s wording follows the copyrighted ICEL translation, so the app gives its own translation of the Latin.",
       "pdf_page_start": 343,
       "pdf_page_end": 344,
       "printed_page_start": 333,
@@ -12332,8 +12340,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": true,
-      "text_sha256": "eeafe083f661503263b0ee03ca82c38217cdb32b2e793c09b0d15fb0f170628d",
-      "also_placed_as": []
+      "text_sha256": "e05657380e1a3d42c65e96ff6a957ce9d6d06d02aacbd1f2a49e15ed4b716090",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer of St. Thomas Aquinas after Mass",
+        "printed_sha256": "eeafe083f661503263b0ee03ca82c38217cdb32b2e793c09b0d15fb0f170628d",
+        "kind": "OURS",
+        "source": "Our translation from the Latin (St Thomas Aquinas)",
+        "basis": "St Thomas Aquinas (1225–1274), thanksgiving after Mass, “Gratias tibi ago, Domine sancte, Pater omnipotens, aeterne Deus”",
+        "replaced": "ICEL, Roman Missal (Prayers after Mass, Prayer of St Thomas Aquinas); the printed wording follows the ICEL translation"
+      }
     },
     {
       "id": "cpl-0518",
@@ -12609,14 +12625,14 @@
     },
     {
       "id": "cpl-0530",
-      "title": "Prayer of St. Thomas Aquinas after",
+      "title": "Prayer of St. Thomas Aquinas after Communion",
       "book_number": "2",
       "chapter": "FAITH AND SPIRITUAL GROWTH PRAYERS",
       "section": "Prayer After Holy Communion",
       "category": "Prayer After Holy Communion",
-      "text": "Communion\nI thank You, Lord, Almighty Father, everlasting God, for having been pleased, through no merit of mine, but of Your great mercy alone, to feed me, a sinner, with the precious Body and Blood of Your Son… May this Holy Communion be to me an armor of faith and a shield of good will… May it unite me more closely to You, the one true God, and lead me safely through death to everlasting happiness with You. Amen.",
+      "text": "May it be for me an armour of faith and a shield of good will. May it empty me of my vices and root out evil desire and lust; may it increase in me charity and patience, humility and obedience, and every virtue; may it be a firm defence against the snares of all my enemies, visible and invisible, and the perfect stilling of all my impulses, of the flesh and of the spirit; may it be a firm clinging to you, the one true God, and the happy fulfilment of my end. And I pray you to be pleased to bring me, a sinner, to that unspeakable banquet where you, with your Son and the Holy Spirit, are to your saints true light, full contentment, everlasting joy, perfect gladness and complete happiness. Through the same Christ our Lord. Amen.",
       "rubric": null,
-      "about": "Written by St. Thomas Aquinas. This is the classic prayer of thanksgiving after Communion, asking that the Eucharist may purify the soul, strengthen the virtues, and lead to eternal life.",
+      "about": "The second half of St Thomas Aquinas’ thanksgiving after Mass (the opening is on the previous page): that Holy Communion may be armour and shield, root out vice, grow every virtue and bring the soul at last to the banquet of heaven. The book prints an English translation whose translator could not be traced, so the app gives its own translation of the Latin.",
       "pdf_page_start": 352,
       "pdf_page_end": 352,
       "printed_page_start": 342,
@@ -12625,9 +12641,17 @@
       "about_printed_page": 342,
       "content_language": "en",
       "content_language_label": "English",
-      "excerpt_in_book": true,
-      "text_sha256": "9d69df1712a4c1195092ee9ff5f7a497516f255fa774ef6fa1558cf40547a69d",
-      "also_placed_as": []
+      "excerpt_in_book": false,
+      "text_sha256": "e9807f66bd7029d51660b81a5d139fb6eaa8699bf57db50822f280e72d4d0f4d",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer of St. Thomas Aquinas after",
+        "printed_sha256": "9d69df1712a4c1195092ee9ff5f7a497516f255fa774ef6fa1558cf40547a69d",
+        "kind": "OURS",
+        "source": "Our translation from the Latin (St Thomas Aquinas)",
+        "basis": "St Thomas Aquinas (1225–1274), thanksgiving after Mass, “Gratias tibi ago, Domine sancte, Pater omnipotens, aeterne Deus”, second half from “Sit mihi armatura fidei”",
+        "replaced": "Devotional English translation of the same prayer, translator untraced (owner untraced, so treated as copyrighted); the heading word “Communion” had also run into the text"
+      }
     },
     {
       "id": "cpl-0531",
@@ -12793,14 +12817,14 @@
     },
     {
       "id": "cpl-0538",
-      "title": "1. Prayer for Priests",
+      "title": "Prayer for Priests (Psalm 131 and Hebrews 5)",
       "book_number": null,
       "chapter": "FAITH AND SPIRITUAL GROWTH PRAYERS",
       "section": "1. Prayer for Priests",
       "category": "1. Prayer for Priests",
-      "text": "O Jesus, Eternal Priest, keep Thy priests within the shelter of Thy Sacred Heart, where none may touch them. Keep unstained their anointed hands, which daily touch Thy Sacred Body. Keep unsullied their lips, daily purpled with Thy Precious Blood. Keep pure and unearthly their hearts, sealed with the sublime mark of the priesthood… Amen.",
+      "text": "Let thy priests be clothed with justice: and let thy saints rejoice. I will clothe her priests with salvation: and her saints shall rejoice with exceeding great joy. For every high priest taken from among men, is ordained for men in the things that appertain to God, that he may offer up gifts and sacrifices for sins: who can have compassion on them that are ignorant and that err: because he himself also is compassed with infirmity.",
       "rubric": null,
-      "about": "A traditional prayer for priests widely used in the Church.\nIt places the ordained under the protection of the Sacred\nHeart and asks for the preservation of their purity and fidelity.",
+      "about": "The psalm asks that God’s priests be clothed with justice and salvation, and Hebrews describes the priest taken from among men who can have compassion because he too is weak. The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.",
       "pdf_page_start": 356,
       "pdf_page_end": 357,
       "printed_page_start": 346,
@@ -12809,20 +12833,28 @@
       "about_printed_page": 347,
       "content_language": "en",
       "content_language_label": "English",
-      "excerpt_in_book": true,
-      "text_sha256": "3b4681b382ed0f7dd443195161f99d2a9713f786408a966bac73c67310e0be97",
-      "also_placed_as": []
+      "excerpt_in_book": false,
+      "text_sha256": "eda96f5faaf2d50cc06fafe59e4b973fb5ba2abeb7c57bac74bc9bcf8794415f",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "1. Prayer for Priests",
+        "printed_sha256": "3b4681b382ed0f7dd443195161f99d2a9713f786408a966bac73c67310e0be97",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "Psalm 131:9, 16 (Douay numbering) and Hebrews 5:1–2, Douay-Rheims (Challoner), public domain",
+        "replaced": "20th-century prayer for priests (“O Jesus, Eternal Priest, keep Thy priests…”) (owner untraced, so treated as copyrighted)"
+      }
     },
     {
       "id": "cpl-0539",
-      "title": "Prayer of St. Thérèse of Lisieux for Priests",
+      "title": "Prayer for Priests (1 Peter 5)",
       "book_number": "2",
       "chapter": "FAITH AND SPIRITUAL GROWTH PRAYERS",
       "section": "1. Prayer for Priests",
       "category": "1. Prayer for Priests",
-      "text": "O Jesus, I pray for Thy faithful and fervent priests; for Thy unfaithful and tepid priests; for Thy priests laboring at home or abroad in distant mission fields; for Thy lonely and desolate priests; for Thy young priests; for Thy dying priests; for the souls of Thy priests in Purgatory… Amen.",
+      "text": "Feed the flock of God which is among you, taking care of it, not by constraint, but willingly, according to God: not for filthy lucre’s sake, but voluntarily: neither as lording it over the clergy, but being made a pattern of the flock from the heart. And when the prince of pastors shall appear, you shall receive a never fading crown of glory.",
       "rubric": null,
-      "about": "Written by St. Thérèse of Lisieux (1873–1897), Doctor of the Church. She offered her life especially for priests and missionaries, and this prayer reflects her constant intercession for the clergy.",
+      "about": "St Peter’s charge to the shepherds of the Church, with the promise of the unfading crown of glory. St Thérèse did pray and offer her life for priests, but the prayer printed in the book is not found in her writings and its author could not be traced, so the app gives this Scripture passage instead.",
       "pdf_page_start": 357,
       "pdf_page_end": 357,
       "printed_page_start": 347,
@@ -12831,20 +12863,28 @@
       "about_printed_page": 347,
       "content_language": "en",
       "content_language_label": "English",
-      "excerpt_in_book": true,
-      "text_sha256": "2a7cd6247c018d6dff5e4b9629e7e78ad13672df80f67d762b07a4e29e9b7ca4",
-      "also_placed_as": []
+      "excerpt_in_book": false,
+      "text_sha256": "0dabf4939f85f7892ea6fce69ee9363bc3ec48ed94088bbc38de40fa66696f07",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer of St. Thérèse of Lisieux for Priests",
+        "printed_sha256": "2a7cd6247c018d6dff5e4b9629e7e78ad13672df80f67d762b07a4e29e9b7ca4",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "1 Peter 5:2–4, Douay-Rheims (Challoner), public domain",
+        "replaced": "20th-century prayer for priests attributed to St Thérèse of Lisieux; not found in her writings (owner untraced, so treated as copyrighted)"
+      }
     },
     {
       "id": "cpl-0540",
-      "title": "Prayer from the Raccolta for Priests",
+      "title": "Keep Them from Evil (John 17)",
       "book_number": "3",
       "chapter": "FAITH AND SPIRITUAL GROWTH PRAYERS",
       "section": "1. Prayer for Priests",
       "category": "1. Prayer for Priests",
-      "text": "Keep them, I pray Thee, dearest Lord, keep them, for they are Thine—\nThy priests whose lives burn out before\nThy consecrated shrine…\nKeep them, for they are in the world, though from the world apart; when earthly pleasures tempt, allure— shelter them in Thy Heart. Amen.",
+      "text": "I pray not that thou shouldst take them out of the world, but that thou shouldst keep them from evil. Sanctify them in truth. Thy word is truth. And for them do I sanctify myself, that they also may be sanctified in truth.",
       "rubric": null,
-      "about": "A traditional prayer from the Raccolta and popular\nCatholic devotion. It asks Christ to protect His priests from the dangers of the world and to keep them close to His Heart.",
+      "about": "Christ’s own prayer for His apostles at the Last Supper: not that they be taken out of the world, but kept from evil and sanctified in truth. The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.",
       "pdf_page_start": 358,
       "pdf_page_end": 358,
       "printed_page_start": 348,
@@ -12853,9 +12893,17 @@
       "about_printed_page": 348,
       "content_language": "en",
       "content_language_label": "English",
-      "excerpt_in_book": true,
-      "text_sha256": "8b89050057c96edbf1d911398ce4dbed3e77bbab396a6c82f7ea40725a5d09cd",
-      "also_placed_as": []
+      "excerpt_in_book": false,
+      "text_sha256": "e424d7e745b4c394f8679a83e1c0d26be996d7c2a074634f6dcd5f73a1d45922",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer from the Raccolta for Priests",
+        "printed_sha256": "8b89050057c96edbf1d911398ce4dbed3e77bbab396a6c82f7ea40725a5d09cd",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "John 17:15, 17, 19, Douay-Rheims (Challoner), public domain",
+        "replaced": "20th-century verse prayer for priests (“Keep them, I pray Thee, dearest Lord”), printed as from the Raccolta (owner untraced, so treated as copyrighted)"
+      }
     },
     {
       "id": "cpl-0541",
@@ -12977,14 +13025,14 @@
     },
     {
       "id": "cpl-0546",
-      "title": "Traditional Prayer for the Pope (Raccolta)",
+      "title": "Prayer for the Pope (Luke 22 and Matthew 16)",
       "book_number": "3",
       "chapter": "FAITH AND SPIRITUAL GROWTH PRAYERS",
       "section": "Prayer for the Pope",
       "category": "Prayer for the Pope",
-      "text": "O Lord, we are the millions of believers, humbly kneeling at Thy feet and begging Thee to preserve, defend, and save the Sovereign Pontiff for many years. He is the Father of the great fellowship of souls and our Father as well… Unite our prayers with his, and receive them into the bosom of Thy infinite mercy. Amen.",
+      "text": "But I have prayed for thee, that thy faith fail not: and thou, being once converted, confirm thy brethren. And I say to thee: That thou art Peter; and upon this rock I will build my church, and the gates of hell shall not prevail against it.",
       "rubric": null,
-      "about": "This prayer from the Raccolta unites the faithful with the daily offering of the Mass by the Pope and asks God to preserve and strengthen the Vicar of Christ in his universal ministry.",
+      "about": "Christ prays for Peter that his faith may not fail, and builds His Church on him. The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.",
       "pdf_page_start": 361,
       "pdf_page_end": 362,
       "printed_page_start": 351,
@@ -12993,20 +13041,28 @@
       "about_printed_page": 352,
       "content_language": "en",
       "content_language_label": "English",
-      "excerpt_in_book": true,
-      "text_sha256": "b3fb284ed8d17a856d56979bf2d470d19fe2e8f29c382f0aa073ff4b0d879a59",
-      "also_placed_as": []
+      "excerpt_in_book": false,
+      "text_sha256": "144fb09d63a4f148b5b316849906ab6f31a2d989c0d5585f212b9520445e8fda",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Traditional Prayer for the Pope (Raccolta)",
+        "printed_sha256": "b3fb284ed8d17a856d56979bf2d470d19fe2e8f29c382f0aa073ff4b0d879a59",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "Luke 22:32 and Matthew 16:18, Douay-Rheims (Challoner), public domain",
+        "replaced": "English translation of a Raccolta prayer for the Pope (20th-century translation) (owner untraced, so treated as copyrighted)"
+      }
     },
     {
       "id": "cpl-0547",
-      "title": "1. Prayer for Seminarians",
+      "title": "Prayer for Seminarians (1 Timothy 4)",
       "book_number": null,
       "chapter": "FAITH AND SPIRITUAL GROWTH PRAYERS",
       "section": "1. Prayer for Seminarians",
       "category": "1. Prayer for Seminarians",
-      "text": "O Lord Jesus Christ, great High Priest, lead our seminarians in Your unerring footsteps; so that they may become priests who are models of purity, possessors of wisdom and heroes of sacrifice. Teach them generosity and detachment from worldly goods; but above all, teach them to know You and to love You, the One and Only Eternal Priest. Amen.",
+      "text": "Let no man despise thy youth: but be thou an example of the faithful in word, in conversation, in charity, in faith, in chastity. Meditate upon these things, be wholly in these things: that thy profiting may be manifest to all. Take heed to thyself and to doctrine: be earnest in them. For in doing this thou shalt both save thyself and them that hear thee.",
       "rubric": null,
-      "about": "A traditional prayer long used in Catholic seminaries. It places future priests under the guidance of Christ the High Priest (Hebrews 4:14–15) and asks for the virtues necessary for a holy priesthood.",
+      "about": "St Paul’s advice to the young Timothy: be an example to the faithful, give yourself wholly to these things, and so save yourself and those who hear you. The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.",
       "pdf_page_start": 362,
       "pdf_page_end": 363,
       "printed_page_start": 352,
@@ -13016,8 +13072,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "3cea7dda488202beb003f205a858d31badd7fd310323dbb743de30c5a79b6f88",
-      "also_placed_as": []
+      "text_sha256": "18ca15d1d072b3bc36c8285c69de0a0b783dbe96134d7df8edc754cbdc49dcd2",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "1. Prayer for Seminarians",
+        "printed_sha256": "3cea7dda488202beb003f205a858d31badd7fd310323dbb743de30c5a79b6f88",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "1 Timothy 4:12, 15–16, Douay-Rheims (Challoner), public domain",
+        "replaced": "Modern prayer for seminarians (owner untraced, so treated as copyrighted)"
+      }
     },
     {
       "id": "cpl-0548",
@@ -13073,14 +13137,14 @@
     },
     {
       "id": "cpl-0550",
-      "title": "Prayer for Religious",
+      "title": "Prayer for Religious (Matthew 19)",
       "book_number": "1",
       "chapter": "FAITH AND SPIRITUAL GROWTH PRAYERS",
       "section": "Prayer for Religious Sisters and Brothers",
       "category": "Prayer for Religious Sisters and Brothers",
-      "text": "Father, You call all who believe in You to grow perfect in love by following in the footsteps of Christ Your Son. May those whom You have chosen to serve You as religious provide by their way of life a convincing sign of Your kingdom for the Church and the whole world. Amen.",
+      "text": "If thou wilt be perfect, go sell what thou hast, and give to the poor, and thou shalt have treasure in heaven: and come follow me. And every one that hath left house, or brethren, or sisters, or father, or mother, or wife, or children, or lands for my name’s sake, shall receive an hundredfold, and shall possess life everlasting.",
       "rubric": null,
-      "about": "A traditional prayer from the Church’s liturgical and vocation materials. It asks that consecrated religious, by their vows, become living signs of the Kingdom of Heaven already present in the world.",
+      "about": "Christ’s call to leave everything and follow Him, and His promise to those who do, the root of religious life. The book’s prayer follows the copyrighted ICEL translation of the Missal, so the app gives these words of Christ instead.",
       "pdf_page_start": 364,
       "pdf_page_end": 365,
       "printed_page_start": 354,
@@ -13090,8 +13154,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "24db63d4ffae2954c9c210ada5c023f9e8ebbae06e99ff32ab43f45809517cb5",
-      "also_placed_as": []
+      "text_sha256": "614a913545663d118e3819cea632bc7ec7758e314b4c9f3a424a746e8c40a6bf",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer for Religious",
+        "printed_sha256": "24db63d4ffae2954c9c210ada5c023f9e8ebbae06e99ff32ab43f45809517cb5",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "Matthew 19:21, 29, Douay-Rheims (Challoner), public domain",
+        "replaced": "ICEL, Roman Missal (Mass for Religious, collect); the printed wording follows the ICEL translation"
+      }
     },
     {
       "id": "cpl-0551",

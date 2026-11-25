@@ -64,6 +64,15 @@ void main() {
       'dispose of it wholly according to',
       'God will bury you in his arms',
       'Stay with me, Lord, for it is necessary',
+      'so that I may never be suspicious or judge by appearances',
+      'Thy unprofitable servant, not because of my worth',
+      'Keep unstained their anointed hands',
+      'for Thy unfaithful and tepid priests',
+      'Thy priests whose lives burn out before',
+      'we are the millions of believers',
+      'possessors of wisdom and heroes of sacrifice',
+      'a convincing sign of Your kingdom',
+      'for having been pleased, through no merit of mine',
     ];
     for (final dynamic r in rows) {
       final String text = (r as Map<String, dynamic>)['text'] as String;
