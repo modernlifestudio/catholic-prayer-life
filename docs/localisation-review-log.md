@@ -125,7 +125,7 @@ Any prayer that failed stays in English and keeps the existing "shown in English
 Standard prayers use the traditional public-domain vernacular wording where one exists (Eternal Rest, We adore you O Christ, the Jesus, Mary and Joseph invocations).
 Never translated: the Nicene Creed (cpl-0015), every Act of Contrition, Latin items, and every text the copyright audit marks as ICEL, third-party or a modern Bible version (/workspace/aso/copyright-audit/do_not_translate.json, which includes cpl-0181).
 
-Passed: 2280 (prayer × language). Failed and kept in English: 56.
+Passed: 2356 (prayer × language). Failed and kept in English: 64.
 
 | Language | Prayer | Title shown | Source | Machine | Reviewed |
 |---|---|---|---|---|---|
@@ -142,7 +142,7 @@ Passed: 2280 (prayer × language). Failed and kept in English: 56.
 | Spanish (es) | cpl-0033 Prayer of Abandonment (St. Charles de Foucauld) | Oración de abandono (san Carlos de Foucauld) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0034 Psalm 6 —Have Mercy on Me, for I Am Weak | Salmo 6: Ten piedad de mí, que estoy débil | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0035 Behold, O Good and Most Sweet Jesus (Prayer Before a Crucifix) | Mírame, oh mi amado y buen Jesús (oración ante el crucifijo) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
-| Spanish (es) | cpl-0036 The Suscipe (St. Ignatius of Loyola) | Tomad, Señor, y recibid (san Ignacio de Loyola) | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Spanish (es) | cpl-0036 The Suscipe (St. Ignatius of Loyola) | Tomad, Señor, y recibid (san Ignacio de Loyola) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0037 Psalm 124 — Our Help Is in the Name of the Lord | Salmo 124: Nuestro auxilio es el nombre del Señor | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0038 A Prayer in Tribulation (Thomas à Kempis) | Oración en la tribulación (Tomás de Kempis) | machine translation of the book's English (back-translation recall 0.94) | machine | no |
 | Spanish (es) | cpl-0039 The Breastplate of St. Patrick (Lorica) | La coraza de san Patricio (Lorica) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
@@ -179,6 +179,25 @@ Passed: 2280 (prayer × language). Failed and kept in English: 56.
 | Spanish (es) | cpl-0076 Psalm 143 — Teach Me to Do Thy Will | Salmo 143: Enséñame a cumplir tu voluntad | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0077 The Morning Offering | El ofrecimiento de la mañana | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0078 The Universal Prayer (Pope Clement XI) | La oración universal (papa Clemente XI) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0079 Prayer in Darkness (Psalms 41, 22 and 26) | Oración en la oscuridad (Salmos 41, 22 y 26) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0080 Prayer for the Troubled in Mind (Psalms 33 and 146), with St Dymphna | Oración por los que sufren en la mente (Salmos 33 y 146), con santa Dimpna | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0081 Stay with Us, Lord (Luke 24 and John 15) | Quédate con nosotros, Señor (Lucas 24 y Juan 15) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0082 Psalm 131 — Childlike Trust in the Lord | Salmo 131: Confianza filial en el Señor | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0083 Do Not Fear Tomorrow (Matthew 6, 1 Peter 5 and Isaiah 41) | No temas el mañana (Mateo 6, 1 Pedro 5 e Isaías 41) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0084 Let Nothing Disturb You (Nada Te Turbe) — St. Teresa of Ávila | Nada te turbe (santa Teresa de Jesús) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0085 The Lorica of Saint Patrick | La Lorica de san Patricio | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0086 Psalm 27 — The Lord Is My Light and My Salvation | Salmo 27: El Señor es mi luz y mi salvación | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0087 Psalm 91 (90 in the Vulgate) — Under the Protection of the Most High | Salmo 91 (90 en la Vulgata): Bajo la protección del Altísimo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0088 Prayer of St. Anselm — Seeking God Amid Fear | Oración de san Anselmo: buscar a Dios en medio del temor | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0089 Prayer of Trust (Psalms 55 and 30) | Oración de confianza (Salmos 55 y 30) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0090 Sub Tuum Praesidium (We Fly to Thy Patronage) | Sub tuum praesidium (Bajo tu amparo) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0091 Psalm 23 — The Lord Is My Shepherd | Salmo 23: El Señor es mi pastor | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0092 Prayer of Abandonment — St. Charles de Foucauld | Oración de abandono (san Carlos de Foucauld) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0093 Suscipe ("Take, Lord, Receive") — St. Ignatius of Loyola | Tomad, Señor, y recibid (san Ignacio de Loyola) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0095 Litany of Humility — Cardinal Rafael Merry del Val | Letanía de la humildad (cardenal Rafael Merry del Val) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0096 Abandonment to Providence (Matthew 6 and Psalm 54) | Abandono en la Providencia (Mateo 6 y Salmo 54) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0097 Silence and Peace (Isaiah 30 and Philippians 4) | Silencio y paz (Isaías 30 y Filipenses 4) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0099 Canticle of Simeon (Nunc Dimittis) Luke 2:29– 32 | Cántico de Simeón (Nunc dimittis), Lucas 2,29-32 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0101 Prayer from Philippians 4:6–7 | Oración de Filipenses 4:6–7 | machine translation of the book's English (back-translation recall 0.91) | machine | no |
 | Spanish (es) | cpl-0123 Easter Collect (Roman Missal) | Colecta de Pascua (Misal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0132 Traditional Evening Offering (St. Alphonsus tradition) | Ofrecimiento tradicional de la noche (tradición de san Alfonso) | machine translation of the book's English (back-translation recall 0.9) | machine | no |
@@ -509,7 +528,7 @@ Passed: 2280 (prayer × language). Failed and kept in English: 56.
 | Spanish (es) | cpl-0470 Prayer to St. Joseph in Financial Difficulty | Oración a san José en dificultades económicas | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0471 Prayer based on Romans 13:8 | Oración basada en Romanos 13:8 | machine translation of the book's English (back-translation recall 0.94) | machine | no |
 | Spanish (es) | cpl-0472 Prayer for Generosity (St. Ignatius of Loyola) | Oración por la generosidad (san Ignacio de Loyola) | machine translation of the book's English (back-translation recall 0.95) | machine | no |
-| Spanish (es) | cpl-0473 Prayer of St. Ignatius (Suscipe) | Oración de san Ignacio (Tomad, Señor) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0473 Prayer of St. Ignatius (Suscipe) | Oración de san Ignacio (Suscipe) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0474 Prayer based on 2 Corinthians 9:7 | Oración basada en 2 Corintios 9:7 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0475 Prayer Based on the Parable of the Talents | Oración basada en la parábola de los talentos | machine translation of the book's English (back-translation recall 0.97) | machine | no |
 | Spanish (es) | cpl-0476 Prayer for the Sanctification of Work | Oración por la santificación del trabajo | machine translation of the book's English (back-translation recall 0.95) | machine | no |
@@ -712,7 +731,7 @@ Passed: 2280 (prayer × language). Failed and kept in English: 56.
 | French (fr) | cpl-0033 Prayer of Abandonment (St. Charles de Foucauld) | Prière d’abandon (saint Charles de Foucauld) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0034 Psalm 6 —Have Mercy on Me, for I Am Weak | Psaume 6 : Pitié pour moi, car je suis faible | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0035 Behold, O Good and Most Sweet Jesus (Prayer Before a Crucifix) | Me voici, ô bon et très doux Jésus (prière devant le crucifix) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
-| French (fr) | cpl-0036 The Suscipe (St. Ignatius of Loyola) | Prends, Seigneur, et reçois (saint Ignace de Loyola) | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| French (fr) | cpl-0036 The Suscipe (St. Ignatius of Loyola) | Prends, Seigneur, et reçois (saint Ignace de Loyola) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0037 Psalm 124 — Our Help Is in the Name of the Lord | Psaume 124 : Notre secours est dans le nom du Seigneur | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0038 A Prayer in Tribulation (Thomas à Kempis) | Prière dans la tribulation (Thomas a Kempis) | machine translation of the book's English (back-translation recall 0.94) | machine | no |
 | French (fr) | cpl-0039 The Breastplate of St. Patrick (Lorica) | La cuirasse de saint Patrick (Lorica) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
@@ -749,6 +768,25 @@ Passed: 2280 (prayer × language). Failed and kept in English: 56.
 | French (fr) | cpl-0076 Psalm 143 — Teach Me to Do Thy Will | Psaume 143 : Apprends-moi à faire ta volonté | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0077 The Morning Offering | L’offrande du matin | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0078 The Universal Prayer (Pope Clement XI) | La prière universelle (pape Clément XI) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0079 Prayer in Darkness (Psalms 41, 22 and 26) | Prière dans les ténèbres (Psaumes 41, 22 et 26) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0080 Prayer for the Troubled in Mind (Psalms 33 and 146), with St Dymphna | Prière pour ceux qui souffrent dans leur esprit (Psaumes 33 et 146), avec sainte Dymphne | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0081 Stay with Us, Lord (Luke 24 and John 15) | Reste avec nous, Seigneur (Luc 24 et Jean 15) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0082 Psalm 131 — Childlike Trust in the Lord | Psaume 131 : Confiance filiale dans le Seigneur | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0083 Do Not Fear Tomorrow (Matthew 6, 1 Peter 5 and Isaiah 41) | Ne crains pas le lendemain (Matthieu 6, 1 Pierre 5 et Isaïe 41) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0084 Let Nothing Disturb You (Nada Te Turbe) — St. Teresa of Ávila | Que rien ne te trouble (sainte Thérèse d’Avila) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0085 The Lorica of Saint Patrick | La Lorica de saint Patrick | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0086 Psalm 27 — The Lord Is My Light and My Salvation | Psaume 27 : Le Seigneur est ma lumière et mon salut | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0087 Psalm 91 (90 in the Vulgate) — Under the Protection of the Most High | Psaume 91 (90 dans la Vulgate) : Sous la protection du Très-Haut | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0088 Prayer of St. Anselm — Seeking God Amid Fear | Prière de saint Anselme : chercher Dieu au milieu de la peur | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0089 Prayer of Trust (Psalms 55 and 30) | Prière de confiance (Psaumes 55 et 30) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0090 Sub Tuum Praesidium (We Fly to Thy Patronage) | Sub tuum praesidium (Sous l’abri de ta miséricorde) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0091 Psalm 23 — The Lord Is My Shepherd | Psaume 23 : Le Seigneur est mon berger | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0092 Prayer of Abandonment — St. Charles de Foucauld | Prière d’abandon (saint Charles de Foucauld) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0093 Suscipe ("Take, Lord, Receive") — St. Ignatius of Loyola | Prends, Seigneur, et reçois (saint Ignace de Loyola) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0095 Litany of Humility — Cardinal Rafael Merry del Val | Litanies de l’humilité (cardinal Rafael Merry del Val) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0096 Abandonment to Providence (Matthew 6 and Psalm 54) | Abandon à la Providence (Matthieu 6 et Psaume 54) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0097 Silence and Peace (Isaiah 30 and Philippians 4) | Silence et paix (Isaïe 30 et Philippiens 4) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0099 Canticle of Simeon (Nunc Dimittis) Luke 2:29– 32 | Cantique de Siméon (Nunc dimittis), Luc 2, 29-32 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0101 Prayer from Philippians 4:6–7 | Prière de Philippiens 4:6–7 | machine translation of the book's English (back-translation recall 0.91) | machine | no |
 | French (fr) | cpl-0123 Easter Collect (Roman Missal) | Collecte de Pâques (Missel romain) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0132 Traditional Evening Offering (St. Alphonsus tradition) | Offrande traditionnelle du soir (tradition de saint Alphonse) | machine translation of the book's English (back-translation recall 0.9) | machine | no |
@@ -1282,7 +1320,7 @@ Passed: 2280 (prayer × language). Failed and kept in English: 56.
 | Portuguese (pt) | cpl-0033 Prayer of Abandonment (St. Charles de Foucauld) | Oração de abandono (São Carlos de Foucauld) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0034 Psalm 6 —Have Mercy on Me, for I Am Weak | Salmo 6: Tende piedade de mim, que estou fraco | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0035 Behold, O Good and Most Sweet Jesus (Prayer Before a Crucifix) | Eis-me aqui, ó bom e dulcíssimo Jesus (oração diante do crucifixo) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
-| Portuguese (pt) | cpl-0036 The Suscipe (St. Ignatius of Loyola) | Tomai, Senhor, e recebei (Santo Inácio de Loyola) | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Portuguese (pt) | cpl-0036 The Suscipe (St. Ignatius of Loyola) | Tomai, Senhor, e recebei (Santo Inácio de Loyola) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0037 Psalm 124 — Our Help Is in the Name of the Lord | Salmo 124: O nosso auxílio está no nome do Senhor | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0038 A Prayer in Tribulation (Thomas à Kempis) | Oração na tribulação (Tomás de Kempis) | machine translation of the book's English (back-translation recall 0.94) | machine | no |
 | Portuguese (pt) | cpl-0039 The Breastplate of St. Patrick (Lorica) | A couraça de São Patrício (Lorica) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
@@ -1319,6 +1357,25 @@ Passed: 2280 (prayer × language). Failed and kept in English: 56.
 | Portuguese (pt) | cpl-0076 Psalm 143 — Teach Me to Do Thy Will | Salmo 143: Ensina-me a fazer a tua vontade | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0077 The Morning Offering | O oferecimento da manhã | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0078 The Universal Prayer (Pope Clement XI) | A oração universal (papa Clemente XI) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0079 Prayer in Darkness (Psalms 41, 22 and 26) | Oração nas trevas (Salmos 41, 22 e 26) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0080 Prayer for the Troubled in Mind (Psalms 33 and 146), with St Dymphna | Oração pelos que sofrem na mente (Salmos 33 e 146), com Santa Dinfna | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0081 Stay with Us, Lord (Luke 24 and John 15) | Fica connosco, Senhor (Lucas 24 e João 15) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0082 Psalm 131 — Childlike Trust in the Lord | Salmo 131: Confiança filial no Senhor | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0083 Do Not Fear Tomorrow (Matthew 6, 1 Peter 5 and Isaiah 41) | Não temas o amanhã (Mateus 6, 1 Pedro 5 e Isaías 41) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0084 Let Nothing Disturb You (Nada Te Turbe) — St. Teresa of Ávila | Nada te perturbe (Santa Teresa de Ávila) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0085 The Lorica of Saint Patrick | A Lorica de São Patrício | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0086 Psalm 27 — The Lord Is My Light and My Salvation | Salmo 27: O Senhor é a minha luz e a minha salvação | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0087 Psalm 91 (90 in the Vulgate) — Under the Protection of the Most High | Salmo 91 (90 na Vulgata): Sob a proteção do Altíssimo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0088 Prayer of St. Anselm — Seeking God Amid Fear | Oração de Santo Anselmo: buscar a Deus no meio do medo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0089 Prayer of Trust (Psalms 55 and 30) | Oração de confiança (Salmos 55 e 30) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0090 Sub Tuum Praesidium (We Fly to Thy Patronage) | Sub tuum praesidium (À vossa proteção) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0091 Psalm 23 — The Lord Is My Shepherd | Salmo 23: O Senhor é o meu pastor | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0092 Prayer of Abandonment — St. Charles de Foucauld | Oração de abandono (São Carlos de Foucauld) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0093 Suscipe ("Take, Lord, Receive") — St. Ignatius of Loyola | Tomai, Senhor, e recebei (Santo Inácio de Loyola) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0095 Litany of Humility — Cardinal Rafael Merry del Val | Ladainha da humildade (cardeal Rafael Merry del Val) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0096 Abandonment to Providence (Matthew 6 and Psalm 54) | Abandono à Providência (Mateus 6 e Salmo 54) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0097 Silence and Peace (Isaiah 30 and Philippians 4) | Silêncio e paz (Isaías 30 e Filipenses 4) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0099 Canticle of Simeon (Nunc Dimittis) Luke 2:29– 32 | Cântico de Simeão (Nunc dimittis), Lucas 2,29-32 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0101 Prayer from Philippians 4:6–7 | Oração de Filipenses 4:6–7 | machine translation of the book's English (back-translation recall 0.91) | machine | no |
 | Portuguese (pt) | cpl-0123 Easter Collect (Roman Missal) | Coleta da Páscoa (Missal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0132 Traditional Evening Offering (St. Alphonsus tradition) | Oferecimento tradicional da noite (tradição de Santo Afonso) | machine translation of the book's English (back-translation recall 0.87) | machine | no |
@@ -1649,7 +1706,7 @@ Passed: 2280 (prayer × language). Failed and kept in English: 56.
 | Portuguese (pt) | cpl-0470 Prayer to St. Joseph in Financial Difficulty | Oração a São José nas dificuldades financeiras | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0471 Prayer based on Romans 13:8 | Oração baseada em Romanos 13:8 | machine translation of the book's English (back-translation recall 0.94) | machine | no |
 | Portuguese (pt) | cpl-0472 Prayer for Generosity (St. Ignatius of Loyola) | Oração pela generosidade (Santo Inácio de Loyola) | machine translation of the book's English (back-translation recall 0.95) | machine | no |
-| Portuguese (pt) | cpl-0473 Prayer of St. Ignatius (Suscipe) | Oração de Santo Inácio (Tomai, Senhor) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0473 Prayer of St. Ignatius (Suscipe) | Oração de Santo Inácio (Suscipe) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0474 Prayer based on 2 Corinthians 9:7 | Oração baseada em 2 Coríntios 9:7 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0475 Prayer Based on the Parable of the Talents | Oração baseada na parábola dos talentos | machine translation of the book's English (back-translation recall 0.97) | machine | no |
 | Portuguese (pt) | cpl-0476 Prayer for the Sanctification of Work | Oração pela santificação do trabalho | machine translation of the book's English (back-translation recall 0.95) | machine | no |
@@ -1852,7 +1909,7 @@ Passed: 2280 (prayer × language). Failed and kept in English: 56.
 | Italian (it) | cpl-0033 Prayer of Abandonment (St. Charles de Foucauld) | Preghiera di abbandono (san Charles de Foucauld) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0034 Psalm 6 —Have Mercy on Me, for I Am Weak | Salmo 6: Pietà di me, perché sono debole | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0035 Behold, O Good and Most Sweet Jesus (Prayer Before a Crucifix) | Eccomi, o mio amato e buon Gesù (preghiera davanti al crocifisso) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
-| Italian (it) | cpl-0036 The Suscipe (St. Ignatius of Loyola) | Prendi, Signore, e ricevi (sant’Ignazio di Loyola) | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Italian (it) | cpl-0036 The Suscipe (St. Ignatius of Loyola) | Prendi, Signore, e ricevi (sant’Ignazio di Loyola) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0037 Psalm 124 — Our Help Is in the Name of the Lord | Salmo 124: Il nostro aiuto è nel nome del Signore | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0038 A Prayer in Tribulation (Thomas à Kempis) | Preghiera nella tribolazione (Tommaso da Kempis) | machine translation of the book's English (back-translation recall 0.94) | machine | no |
 | Italian (it) | cpl-0039 The Breastplate of St. Patrick (Lorica) | La corazza di san Patrizio (Lorica) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
@@ -1889,6 +1946,25 @@ Passed: 2280 (prayer × language). Failed and kept in English: 56.
 | Italian (it) | cpl-0076 Psalm 143 — Teach Me to Do Thy Will | Salmo 143: Insegnami a fare la tua volontà | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0077 The Morning Offering | L’offerta del mattino | machine translation of the book's English (back-translation recall 0.93) | machine | no |
 | Italian (it) | cpl-0078 The Universal Prayer (Pope Clement XI) | La preghiera universale (papa Clemente XI) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0079 Prayer in Darkness (Psalms 41, 22 and 26) | Preghiera nell’oscurità (Salmi 41, 22 e 26) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0080 Prayer for the Troubled in Mind (Psalms 33 and 146), with St Dymphna | Preghiera per chi soffre nella mente (Salmi 33 e 146), con santa Dinfna | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0081 Stay with Us, Lord (Luke 24 and John 15) | Resta con noi, Signore (Luca 24 e Giovanni 15) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0082 Psalm 131 — Childlike Trust in the Lord | Salmo 131: Fiducia filiale nel Signore | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0083 Do Not Fear Tomorrow (Matthew 6, 1 Peter 5 and Isaiah 41) | Non temere il domani (Matteo 6, 1 Pietro 5 e Isaia 41) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0084 Let Nothing Disturb You (Nada Te Turbe) — St. Teresa of Ávila | Nulla ti turbi (santa Teresa d’Avila) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0085 The Lorica of Saint Patrick | La Lorica di san Patrizio | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0086 Psalm 27 — The Lord Is My Light and My Salvation | Salmo 27: Il Signore è mia luce e mia salvezza | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0087 Psalm 91 (90 in the Vulgate) — Under the Protection of the Most High | Salmo 91 (90 nella Vulgata): Sotto la protezione dell’Altissimo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0088 Prayer of St. Anselm — Seeking God Amid Fear | Preghiera di sant’Anselmo: cercare Dio nella paura | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0089 Prayer of Trust (Psalms 55 and 30) | Preghiera di fiducia (Salmi 55 e 30) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0090 Sub Tuum Praesidium (We Fly to Thy Patronage) | Sub tuum praesidium (Sotto la tua protezione) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0091 Psalm 23 — The Lord Is My Shepherd | Salmo 23: Il Signore è il mio pastore | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0092 Prayer of Abandonment — St. Charles de Foucauld | Preghiera di abbandono (san Charles de Foucauld) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0093 Suscipe ("Take, Lord, Receive") — St. Ignatius of Loyola | Prendi, Signore, e ricevi (sant’Ignazio di Loyola) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0095 Litany of Humility — Cardinal Rafael Merry del Val | Litanie dell’umiltà (cardinale Rafael Merry del Val) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0096 Abandonment to Providence (Matthew 6 and Psalm 54) | Abbandono alla Provvidenza (Matteo 6 e Salmo 54) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0097 Silence and Peace (Isaiah 30 and Philippians 4) | Silenzio e pace (Isaia 30 e Filippesi 4) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0099 Canticle of Simeon (Nunc Dimittis) Luke 2:29– 32 | Cantico di Simeone (Nunc dimittis), Luca 2,29-32 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0101 Prayer from Philippians 4:6–7 | Preghiera da Filippesi 4:6–7 | machine translation of the book's English (back-translation recall 0.91) | machine | no |
 | Italian (it) | cpl-0123 Easter Collect (Roman Missal) | Colletta di Pasqua (Messale Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0132 Traditional Evening Offering (St. Alphonsus tradition) | Offerta tradizionale della sera (tradizione di sant’Alfonso) | machine translation of the book's English (back-translation recall 0.97) | machine | no |
@@ -2219,7 +2295,7 @@ Passed: 2280 (prayer × language). Failed and kept in English: 56.
 | Italian (it) | cpl-0470 Prayer to St. Joseph in Financial Difficulty | Preghiera a san Giuseppe nelle difficoltà economiche | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0471 Prayer based on Romans 13:8 | Preghiera da Romani 13:8 | machine translation of the book's English (back-translation recall 0.94) | machine | no |
 | Italian (it) | cpl-0472 Prayer for Generosity (St. Ignatius of Loyola) | Preghiera per la generosità (sant’Ignazio di Loyola) | machine translation of the book's English (back-translation recall 0.95) | machine | no |
-| Italian (it) | cpl-0473 Prayer of St. Ignatius (Suscipe) | Preghiera di sant’Ignazio (Prendi, Signore) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0473 Prayer of St. Ignatius (Suscipe) | Preghiera di sant’Ignazio (Suscipe) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0474 Prayer based on 2 Corinthians 9:7 | Preghiera da 2 Corinzi 9:7 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0475 Prayer Based on the Parable of the Talents | Preghiera dalla parabola dei talenti | machine translation of the book's English (back-translation recall 0.97) | machine | no |
 | Italian (it) | cpl-0476 Prayer for the Sanctification of Work | Preghiera per la santificazione del lavoro | machine translation of the book's English (back-translation recall 0.95) | machine | no |
@@ -2420,6 +2496,8 @@ Failures (kept in English):
 | Spanish (es) | cpl-0062 Veni Creator Spiritus — | lines 2≠1; sentences 7≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading or commentary merged into the prayer); kept in English |
 | Spanish (es) | cpl-0069 The Magnificat — | lines 4≠1; sentences 10≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading or commentary merged into the prayer); kept in English |
 | Spanish (es) | cpl-0073 18. Prayer for Confidence in Christ | lines 5≠1; sentences 18≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading or commentary merged into the prayer); kept in English |
+| Spanish (es) | cpl-0094 Prayer for Stress | lines 2≠1; sentences 9≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (commentary or a second prayer merged into the prayer); kept in English |
+| Spanish (es) | cpl-0098 Prayer of St. Thomas More (from the Tower of London) | sentences 6≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (commentary or a second prayer merged into the prayer); kept in English |
 | Spanish (es) | cpl-0157 St. John of God (1495–1550) founded the Brothers | sentences 5≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (biographical note and a second prayer merged into one); kept in English |
 | Spanish (es) | cpl-0189 Prayer for Wisdom | sentences 5≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (commentary and a heading merged into the prayer); kept in English |
 | Spanish (es) | cpl-0203 Prayer Before Starting a New Job | lines 3≠1; sentences 3≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading merged into the prayer); kept in English |
@@ -2434,6 +2512,8 @@ Failures (kept in English):
 | French (fr) | cpl-0062 Veni Creator Spiritus — | lines 2≠1; sentences 7≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading or commentary merged into the prayer); kept in English |
 | French (fr) | cpl-0069 The Magnificat — | lines 4≠1; sentences 10≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading or commentary merged into the prayer); kept in English |
 | French (fr) | cpl-0073 18. Prayer for Confidence in Christ | lines 5≠1; sentences 18≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading or commentary merged into the prayer); kept in English |
+| French (fr) | cpl-0094 Prayer for Stress | lines 2≠1; sentences 9≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (commentary or a second prayer merged into the prayer); kept in English |
+| French (fr) | cpl-0098 Prayer of St. Thomas More (from the Tower of London) | sentences 6≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (commentary or a second prayer merged into the prayer); kept in English |
 | French (fr) | cpl-0157 St. John of God (1495–1550) founded the Brothers | sentences 5≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (biographical note and a second prayer merged into one); kept in English |
 | French (fr) | cpl-0189 Prayer for Wisdom | sentences 5≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (commentary and a heading merged into the prayer); kept in English |
 | French (fr) | cpl-0203 Prayer Before Starting a New Job | lines 3≠1; sentences 3≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading merged into the prayer); kept in English |
@@ -2448,6 +2528,8 @@ Failures (kept in English):
 | Portuguese (pt) | cpl-0062 Veni Creator Spiritus — | lines 2≠1; sentences 7≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading or commentary merged into the prayer); kept in English |
 | Portuguese (pt) | cpl-0069 The Magnificat — | lines 4≠1; sentences 10≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading or commentary merged into the prayer); kept in English |
 | Portuguese (pt) | cpl-0073 18. Prayer for Confidence in Christ | lines 5≠1; sentences 18≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading or commentary merged into the prayer); kept in English |
+| Portuguese (pt) | cpl-0094 Prayer for Stress | lines 2≠1; sentences 9≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (commentary or a second prayer merged into the prayer); kept in English |
+| Portuguese (pt) | cpl-0098 Prayer of St. Thomas More (from the Tower of London) | sentences 6≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (commentary or a second prayer merged into the prayer); kept in English |
 | Portuguese (pt) | cpl-0157 St. John of God (1495–1550) founded the Brothers | sentences 5≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (biographical note and a second prayer merged into one); kept in English |
 | Portuguese (pt) | cpl-0189 Prayer for Wisdom | sentences 5≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (commentary and a heading merged into the prayer); kept in English |
 | Portuguese (pt) | cpl-0203 Prayer Before Starting a New Job | lines 3≠1; sentences 3≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading merged into the prayer); kept in English |
@@ -2462,6 +2544,8 @@ Failures (kept in English):
 | Italian (it) | cpl-0062 Veni Creator Spiritus — | lines 2≠1; sentences 7≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading or commentary merged into the prayer); kept in English |
 | Italian (it) | cpl-0069 The Magnificat — | lines 4≠1; sentences 10≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading or commentary merged into the prayer); kept in English |
 | Italian (it) | cpl-0073 18. Prayer for Confidence in Christ | lines 5≠1; sentences 18≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading or commentary merged into the prayer); kept in English |
+| Italian (it) | cpl-0094 Prayer for Stress | lines 2≠1; sentences 9≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (commentary or a second prayer merged into the prayer); kept in English |
+| Italian (it) | cpl-0098 Prayer of St. Thomas More (from the Tower of London) | sentences 6≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (commentary or a second prayer merged into the prayer); kept in English |
 | Italian (it) | cpl-0157 St. John of God (1495–1550) founded the Brothers | sentences 5≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (biographical note and a second prayer merged into one); kept in English |
 | Italian (it) | cpl-0189 Prayer for Wisdom | sentences 5≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (commentary and a heading merged into the prayer); kept in English |
 | Italian (it) | cpl-0203 Prayer Before Starting a New Job | lines 3≠1; sentences 3≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading merged into the prayer); kept in English |

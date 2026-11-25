@@ -230,14 +230,15 @@ class PrayerLibrary {
 
   static const Prayer suscipe = Prayer(
     title: 'Suscipe',
-    attribution: 'St. Ignatius of Loyola, 1491–1556',
+    attribution:
+        'St. Ignatius of Loyola, 1491–1556 · our translation from the Spanish',
     category: 'Perseverance',
     paragraphs: <String>[
-      'Take, Lord, and receive all my liberty, my memory, my understanding, '
-          'and my entire will — all that I have and possess.',
-      'Thou hast given all to me. To thee, O Lord, I return it. All is thine; '
-          'dispose of it wholly according to thy will. Give me thy love and '
-          'thy grace, for this is enough for me.',
+      'Take, Lord, and receive all my liberty, my memory, my understanding '
+          'and all my will, all that I have and possess.',
+      'You gave it to me; to you, Lord, I return it. All is yours: dispose '
+          'of it entirely according to your will. Give me your love and your '
+          'grace, for that is enough for me.',
     ],
     aboutText:
         'The prayer that closes the Spiritual Exercises. Everything '

@@ -822,9 +822,9 @@
       "chapter": "Strength, Courage and Endurance",
       "section": "5. Prayer During Suffering",
       "category": "5. Prayer During Suffering",
-      "text": "Take, Lord, and receive all my liberty, my memory, my understanding, and my entire will, all that I have and possess. Thou hast given all to me. To Thee, O Lord, I return it. All is Thine, dispose of it wholly according to Thy will. Give me Thy love and Thy grace, for this is sufficient for me.",
+      "text": "Take, Lord, and receive all my liberty, my memory, my understanding and all my will, all that I have and possess. You gave it to me; to you, Lord, I return it. All is yours: dispose of it entirely according to your will. Give me your love and your grace, for that is enough for me.",
       "rubric": null,
-      "about": "St. Ignatius of Loyola (1491–1556) placed this prayer of total surrender at the summit of his Spiritual Exercises, in the “Contemplation to Attain Love.” In suffering it gains a particular force: when illness or sorrow strips away everything a person leaned on, the Suscipe hands even that loss back to God and holds fast to the one thing no affliction can take — His love and His grace. Fittingly, Ignatius wrote the Exercises during a long and painful convalescence, after a cannonball shattered his leg. (Public domain.)",
+      "about": "The Suscipe closes the Contemplation to Attain Love in the Spiritual Exercises: everything we have is God’s gift, so we give it all back and ask only for His love and grace. The book’s wording follows Fr Puhl’s 1951 translation, which is still in copyright, so the app gives its own translation of St Ignatius’ Spanish.",
       "pdf_page_start": 48,
       "pdf_page_end": 48,
       "printed_page_start": 38,
@@ -834,8 +834,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "db9e367f8250497232f18c4607b0635208916d312a164905d645aabbf91690be",
-      "also_placed_as": []
+      "text_sha256": "985a228838b8690eca88bb7b23d0612614c8ca76622b0669527194939fc3a54c",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "The Suscipe (St. Ignatius of Loyola)",
+        "printed_sha256": "db9e367f8250497232f18c4607b0635208916d312a164905d645aabbf91690be",
+        "kind": "OURS",
+        "source": "Our translation from the Spanish (St Ignatius of Loyola)",
+        "basis": "St Ignatius of Loyola (1491–1556), Spiritual Exercises 234, “Tomad, Señor, y recibid”",
+        "replaced": "Louis J. Puhl, SJ, The Spiritual Exercises of St. Ignatius (1951), still in copyright in the UK"
+      }
     },
     {
       "id": "cpl-0037",
@@ -1783,14 +1791,14 @@
     },
     {
       "id": "cpl-0079",
-      "title": "Prayer against Depression (Saint Ignatius of Loyola)",
+      "title": "Prayer in Darkness (Psalms 41, 22 and 26)",
       "book_number": "1",
       "chapter": "MENTAL AND EMOTIONAL WELLBEING PRAYERS",
       "section": "Prayer for Depression",
       "category": "Prayer for Depression",
-      "text": "O Christ Jesus, when all is darkness and we feel our weakness and helplessness, give us the sense of Your presence, Your love, and Your strength. Help us to have perfect trust in Your protecting love and strengthening power, so that nothing may frighten or worry us, for, living close to You, we shall see Your hand, Your purpose, Your will through all things.",
+      "text": "Why art thou sad, O my soul? and why dost thou trouble me? Hope in God, for I will still give praise to him: the salvation of my countenance, and my God. For though I should walk in the midst of the shadow of death, I will fear no evils, for thou art with me. Thy rod and thy staff, they have comforted me. The Lord is my light and my salvation, whom shall I fear? The Lord is the protector of my life: of whom shall I be afraid?",
       "rubric": null,
-      "about": "Traditionally attributed to St. Ignatius of Loyola (1491– 1556), founder of the Jesuits and one of the Church's greatest spiritual masters, this prayer is traditionally used      during     times   of     spiritual  desolation, discouragement, and deep sadness. It encourages complete trust in God's presence even when hope seems distant, reflecting the Psalmist's confidence in God amid distress (Psalm 42:11). The prayer reminds believers that God remains faithful and brings light even through seasons of darkness.",
+      "about": "Three psalms for when everything seems dark: the soul that asks itself why it is sad, the shadow of death walked through with the Lord, and the Lord as light and salvation. The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.",
       "pdf_page_start": 98,
       "pdf_page_end": 99,
       "printed_page_start": 88,
@@ -1800,19 +1808,27 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "a0d1e2fef657f60a792da0bb1d9f2f3dbeb2c2363d3f2f1fe7b0ab17f7300ac2",
-      "also_placed_as": []
+      "text_sha256": "f5280e80593d0f567bee4c6b7a3ee4d405bb7b6519f24e768bcf64cd0e507f20",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer against Depression (Saint Ignatius of Loyola)",
+        "printed_sha256": "a0d1e2fef657f60a792da0bb1d9f2f3dbeb2c2363d3f2f1fe7b0ab17f7300ac2",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "Psalms 41:6–7, 22:4 and 26:1 (Douay numbering), Douay-Rheims (Challoner), public domain",
+        "replaced": "Modern English prayer attributed to St Ignatius of Loyola; no original found (owner untraced, so treated as copyrighted)"
+      }
     },
     {
       "id": "cpl-0080",
-      "title": "Prayer to St. Dymphna (Patron Saint of Mental Illness and Nervous Disorders)",
+      "title": "Prayer for the Troubled in Mind (Psalms 33 and 146), with St Dymphna",
       "book_number": "2",
       "chapter": "MENTAL AND EMOTIONAL WELLBEING PRAYERS",
       "section": "Prayer for Depression",
       "category": "Prayer for Depression",
-      "text": "Saint Dymphna\nLord, our God, you graciously chose St. Dymphna as patroness of those afflicted with mental and nervous disorders. She is thus an inspiration and a symbol of charity to the thousands who ask her intercession. Please grant, Lord, through the prayers of this pure youthful martyr, relief and consolation to all suffering such trials, and especially those for whom we pray.",
+      "text": "The Lord is nigh unto them that are of a contrite heart: and he will save the humble of spirit. Who healeth the broken of heart, and bindeth up their bruises. Saint Dymphna, pray for us.",
       "rubric": null,
-      "about": "This traditional Catholic prayer seeks the intercession of\nSt. Dymphna, a 7th-century Irish virgin and martyr who is venerated as the patron saint of those suffering from mental illness, emotional distress, anxiety, and nervous disorders. Catholics pray this devotion to ask God, through St. Dymphna's intercession, for peace of mind, emotional healing, strength, and consolation for those enduring mental or psychological suffering.",
+      "about": "The Lord is near to the broken-hearted and binds up their wounds; St Dymphna is the traditional patron of those with mental illness. The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.",
       "pdf_page_start": 99,
       "pdf_page_end": 100,
       "printed_page_start": 89,
@@ -1822,19 +1838,27 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "e271d1c28dc229c6f4ab93e968a928ca7561083ef910850b889bcc911f8c29c2",
-      "also_placed_as": []
+      "text_sha256": "7bfbc2a1e8a622d36512a45aa2f82b6565f78ce7de77f2cd7e4e444901283f11",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer to St. Dymphna (Patron Saint of Mental Illness and Nervous Disorders)",
+        "printed_sha256": "e271d1c28dc229c6f4ab93e968a928ca7561083ef910850b889bcc911f8c29c2",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "Psalms 33:19 and 146:3 (Douay numbering), with the invocation of St Dymphna, Douay-Rheims (Challoner), public domain",
+        "replaced": "20th-century prayer to St Dymphna (owner untraced, so treated as copyrighted)"
+      }
     },
     {
       "id": "cpl-0081",
-      "title": "Stay with Me, Lord (Prayer After Holy Communion)",
+      "title": "Stay with Us, Lord (Luke 24 and John 15)",
       "book_number": "3",
       "chapter": "MENTAL AND EMOTIONAL WELLBEING PRAYERS",
       "section": "Prayer for Depression",
       "category": "Prayer for Depression",
-      "text": "Stay with me, Lord, for it is necessary to have you present so that I do not forget you. You know how easily I abandon you. Stay with me, Lord, because I am weak, and I need your strength, so that I may not fall so often. Stay with me, Lord, for you are my life, and without you, I am without fervor. Stay with me, Lord, for you are my light, and without you, I am in darkness. Stay with me, Lord, to show me your will. Stay with me, Lord, so that I hear your voice and follow you. Stay with me, Lord, for I desire to love you very much, and always be in your company. Stay with me, Lord, if you wish me to be faithful to you. Stay with me, Lord, for as poor as my soul is, I want it to be a place of consolation for you, a nest of love. Amen.",
+      "text": "Stay with us, because it is towards evening, and the day is now far spent. Abide in me, and I in you. As the branch cannot bear fruit of itself, unless it abide in the vine, so neither can you, unless you abide in me. I am the vine: you the branches: he that abideth in me, and I in him, the same beareth much fruit: for without me you can do nothing.",
       "rubric": null,
-      "about": "This beloved prayer was composed by St. Pio of\nPietrelcina (Padre Pio), the 20th-century Capuchin priest renowned for his deep devotion to the Holy Eucharist. Traditionally prayed after receiving Holy Communion, it expresses the soul's longing to remain united with Christ, acknowledging human weakness while asking for His constant presence, light, strength, and grace. The prayer reflects St. Padre Pio's profound Eucharistic spirituality and continues to be widely prayed by Catholics seeking a closer relationship with Jesus.",
+      "about": "The disciples at Emmaus beg the risen Lord to stay with them, and in John 15 He asks us to abide in Him as branches in the vine. The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.",
       "pdf_page_start": 100,
       "pdf_page_end": 101,
       "printed_page_start": 90,
@@ -1844,8 +1868,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "66e795bba9f212c9c30f95b708d87bedaaff2f307b01857caed9a5cbc27ae0a8",
-      "also_placed_as": []
+      "text_sha256": "a68f9df7baad704d37609a1818f3107b9d947b724134c3a06b625cc45b336d77",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Stay with Me, Lord (Prayer After Holy Communion)",
+        "printed_sha256": "66e795bba9f212c9c30f95b708d87bedaaff2f307b01857caed9a5cbc27ae0a8",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "Luke 24:29 and John 15:4–5, Douay-Rheims (Challoner), public domain",
+        "replaced": "English translation of the prayer attributed to St Pio of Pietrelcina, translator untraced (owner untraced, so treated as copyrighted)"
+      }
     },
     {
       "id": "cpl-0082",
@@ -1873,14 +1905,14 @@
     },
     {
       "id": "cpl-0083",
-      "title": "The Prayer of St. Francis de Sales",
+      "title": "Do Not Fear Tomorrow (Matthew 6, 1 Peter 5 and Isaiah 41)",
       "book_number": "2",
       "chapter": "MENTAL AND EMOTIONAL WELLBEING PRAYERS",
       "section": "Prayer for Anxiety",
       "category": "Prayer for Anxiety",
-      "text": "Do not look forward in fear to the changes of life; rather look to them with full hope as they arise. God, whose very own you are, will deliver you from out of them. He has kept you hitherto, and He will lead you safely through all things; and when you cannot stand it, God will bury you in his arms. Do not fear what may happen tomorrow; the same everlasting Father who cares for you today will take care of you then and every day. He will either shield you from suffering, or give you unfailing strength to bear it. Be at peace, and put aside all anxious thoughts and imagination.",
+      "text": "Be not therefore solicitous for tomorrow; for the morrow will be solicitous for itself. Sufficient for the day is the evil thereof. Casting all your care upon him, for he hath care of you. Fear not, for I am with thee: turn not aside, for I am thy God: I have strengthened thee, and have helped thee, and the right hand of my just one hath upheld thee.",
       "rubric": null,
-      "about": "St. Francis de Sales (1567–1622), Bishop of Geneva and\nDoctor of the Church, was renowned for his gentle spirituality and unwavering trust in God's providence. His writings frequently encouraged Christians to surrender their fears to God and to face life's uncertainties with peace and confidence. This prayer has become one of the Church's most cherished reflections on overcoming anxiety through trust in God's loving care.",
+      "about": "Christ tells us not to be anxious about tomorrow, St Peter tells us to cast every care on God, and Isaiah hears God promise to hold us up. The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.",
       "pdf_page_start": 102,
       "pdf_page_end": 103,
       "printed_page_start": 92,
@@ -1890,8 +1922,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "a47818303918593cb81e053d6c9d79eb056529e3975ecd2caf4c696d150d0776",
-      "also_placed_as": []
+      "text_sha256": "4279125882ceded6e40d9fe8a9c51fdcf62788dded1c77ce4f4839aa9f66a152",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "The Prayer of St. Francis de Sales",
+        "printed_sha256": "a47818303918593cb81e053d6c9d79eb056529e3975ecd2caf4c696d150d0776",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "Matthew 6:34, 1 Peter 5:7 and Isaiah 41:10, Douay-Rheims (Challoner), public domain",
+        "replaced": "English version of a letter of St Francis de Sales, translator untraced (owner untraced, so treated as copyrighted)"
+      }
     },
     {
       "id": "cpl-0084",
@@ -1998,9 +2038,9 @@
       "chapter": "MENTAL AND EMOTIONAL WELLBEING PRAYERS",
       "section": "Prayer for Panic",
       "category": "Prayer for Panic",
-      "text": "Teach me to seek you, and reveal yourself to me as I seek, for I cannot seek you unless you teach me how, and I cannot find you unless you reveal yourself. Let me seek you in longing, let me long for you in seeking; let me find you in love, and love you in finding.",
+      "text": "Teach me to seek Thee, and reveal Thyself to me when I seek Thee; for I cannot seek Thee, except Thou teach me, nor find Thee, except Thou reveal Thyself. Let me seek Thee in longing, let me long for Thee in seeking; let me find Thee in love, and love Thee in finding.",
       "rubric": null,
-      "about": "Adapted from the opening of the Proslogion of St. Anselm of Canterbury (1033–1109), Archbishop of Canterbury and Doctor of the Church. Written as a meditation seeking the presence of God, it has long been treasured as a prayer for those who feel lost in fear or uncertainty, teaching the soul to seek God's nearness even before it can fully grasp Him.",
+      "about": "The close of the first chapter of St Anselm’s Proslogion, a prayer of someone who longs for God and fears He is far away. The book prints a modern translation whose translator could not be traced, so the app gives Deane’s 1903 public-domain translation, as in “Teach Me to Seek Thee” (cpl-0044).",
       "pdf_page_start": 112,
       "pdf_page_end": 112,
       "printed_page_start": 102,
@@ -2010,19 +2050,27 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "7a23f7f5501426bbd94d8d7c4d06f279dbc9b12c4ec2e92f49f3e125a185f3da",
-      "also_placed_as": []
+      "text_sha256": "35194a6b42c0ded68dac31bbada7fb193f0fa8ceb5d8b2230ca85fe85b97bb7f",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer of St. Anselm — Seeking God Amid Fear",
+        "printed_sha256": "7a23f7f5501426bbd94d8d7c4d06f279dbc9b12c4ec2e92f49f3e125a185f3da",
+        "kind": "PD",
+        "source": "St Anselm, Proslogion 1, translated by S. N. Deane (1903), public domain",
+        "basis": "St Anselm of Canterbury (1033–1109), Proslogion, chapter 1",
+        "replaced": "Modern English translation of the Proslogion, translator untraced (owner untraced, so treated as copyrighted)"
+      }
     },
     {
       "id": "cpl-0089",
-      "title": "Litany of Trust (Selected Invocations) — Sr. Faustina Maria Pia, SV",
+      "title": "Prayer of Trust (Psalms 55 and 30)",
       "book_number": "2",
       "chapter": "MENTAL AND EMOTIONAL WELLBEING PRAYERS",
       "section": "Prayer for Panic",
       "category": "Prayer for Panic",
-      "text": "From the fear that trusting You will leave me more destitute, Deliver me, Jesus. From all suspicion of Your words and promises, Deliver me, Jesus. From the fear that Your will is not my deepest good, Deliver me, Jesus. From anxiety about the future, Deliver me, Jesus. From discouragement, Deliver me, Jesus. That You are continually holding me, sustaining me, loving me, Jesus, I trust in You. That Your love goes deeper than my wounds and sinfulness, Jesus, I trust in You. That You will give me all the strength I need for what is asked, Jesus, I trust in You. That my life is a gift, Jesus, I trust in You. That Your plan is better than anything else, Jesus, I trust in You. Amen.",
+      "text": "From the height of the day I shall fear: but I will trust in thee. In God I will praise my words, in God I have put my trust: I will not fear what flesh can do against me. In thee, O Lord, have I hoped, let me never be confounded: deliver me in thy justice.",
       "rubric": null,
-      "about": "The Litany of Trust was composed by Sr. Faustina Maria\nPia, SV, of the Sisters of Life, and has received ecclesiastical approval for private devotion. While it is a modern Catholic prayer rather than part of the Church's official liturgy, it has become widely cherished for helping believers surrender fear, anxiety, and panic to Christ. Its repeated refrain, \"Jesus, I trust in You,\" echoes the spirituality of Divine Mercy and encourages complete confidence in God's faithful care.",
+      "about": "Two psalms of trust: when fear comes, the psalmist trusts in God and will not fear what flesh can do. The book prints extracts from the Litany of Trust, which is copyrighted by the Sisters of Life, so the app gives these psalm verses instead.",
       "pdf_page_start": 112,
       "pdf_page_end": 113,
       "printed_page_start": 102,
@@ -2032,8 +2080,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "0383f8a49324c517ad498a7ebe8bbd252603e678e90af515185809de5a690b35",
-      "also_placed_as": []
+      "text_sha256": "f0133b0593d0a319aa601dfaf590018573ff77108998fcdce39182f711e7abf8",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Litany of Trust (Selected Invocations) — Sr. Faustina Maria Pia, SV",
+        "printed_sha256": "0383f8a49324c517ad498a7ebe8bbd252603e678e90af515185809de5a690b35",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "Psalms 55:4–5 and 30:2 (Douay numbering), Douay-Rheims (Challoner), public domain",
+        "replaced": "Sr Faustina Maria Pia, SV, Litany of Trust © Sisters of Life"
+      }
     },
     {
       "id": "cpl-0090",
@@ -2118,9 +2174,9 @@
       "chapter": "MENTAL AND EMOTIONAL WELLBEING PRAYERS",
       "section": "Prayer for Stress",
       "category": "Prayer for Stress",
-      "text": "Take, Lord, and receive all my liberty, my memory, my understanding, and my entire will, All I have and possess. You have given all to me. To You, O Lord, I return it. Everything is Yours; do with it what You will. Give me only Your love and Your grace, for this is enough for me. Amen.",
+      "text": "Take, Lord, and receive all my liberty, my memory, my understanding and all my will, all that I have and possess. You gave it to me; to you, Lord, I return it. All is yours: dispose of it entirely according to your will. Give me your love and your grace, for that is enough for me. Amen.",
       "rubric": null,
-      "about": "The Suscipe is one of the best-known prayers of St.",
+      "about": "The Suscipe (printed a second time in the book): everything we have is God’s gift, so we give it all back and ask only for His love and grace. The book’s wording follows Fr Puhl’s 1951 translation, which is still in copyright, so the app gives its own translation of St Ignatius’ Spanish, as for cpl-0036.",
       "pdf_page_start": 116,
       "pdf_page_end": 117,
       "printed_page_start": 106,
@@ -2130,8 +2186,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "4e8b787bf94e62bab9826b2e048e7a97be5c3c3c84a5d395996b62dde696ad5d",
-      "also_placed_as": []
+      "text_sha256": "39b34029ff4df9ab7b72ba77f2185421e9f9674fe1a6cd200607372d63e9270f",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Suscipe (\"Take, Lord, Receive\") — St. Ignatius of Loyola",
+        "printed_sha256": "4e8b787bf94e62bab9826b2e048e7a97be5c3c3c84a5d395996b62dde696ad5d",
+        "kind": "OURS",
+        "source": "Our translation from the Spanish (St Ignatius of Loyola)",
+        "basis": "St Ignatius of Loyola (1491–1556), Spiritual Exercises 234, “Tomad, Señor, y recibid”",
+        "replaced": "Modernised form of Louis J. Puhl, SJ, The Spiritual Exercises of St. Ignatius (1951), still in copyright in the UK"
+      }
     },
     {
       "id": "cpl-0094",
@@ -2179,14 +2243,14 @@
     },
     {
       "id": "cpl-0096",
-      "title": "Prayer of Abandonment to Divine Providence",
+      "title": "Abandonment to Providence (Matthew 6 and Psalm 54)",
       "book_number": "3",
       "chapter": "MENTAL AND EMOTIONAL WELLBEING PRAYERS",
       "section": "Prayer for Stress",
       "category": "Prayer for Stress",
-      "text": "— Jean-Pierre de Caussade, S.J.\nMy Lord and my God,\nI no longer desire to foresee or arrange the events of my life.\nIt is enough for me that You know them.\nI abandon myself entirely to Your fatherly providence.\nTake from me all useless anxiety, restless thoughts, and the desire to control what belongs to You alone. Teach me to live one day at a time, receiving each moment as it comes from Your loving hand. Grant that my heart may remain at peace, trusting that Your holy will is always for my good and Your glory. Through Christ our Lord. Amen.",
+      "text": "Be not solicitous therefore, saying, What shall we eat: or what shall we drink, or wherewith shall we be clothed? For after all these things do the heathens seek. For your Father knoweth that you have need of all these things. Seek ye therefore first the kingdom of God, and his justice, and all these things shall be added unto you. Cast thy care upon the Lord, and he shall sustain thee: he shall not suffer the just to waver for ever.",
       "rubric": null,
-      "about": "Fr. Jean-Pierre de Caussade, S.J. (1675–1751) was a\nFrench Jesuit priest whose classic spiritual work,\nAbandonment to Divine Providence, has profoundly influenced Catholic spirituality. His teaching emphasizes living faithfully in the present moment and surrendering every circumstance to God's providential care. Although this prayer is drawn from the spirituality of his writings rather than the Church's liturgy, it faithfully reflects the Catholic tradition of trusting God's will and is especially appropriate for those burdened by excessive worry, racing thoughts, or the desire to control every outcome.",
+      "about": "Christ’s teaching on trusting the Father’s providence, and the psalm that tells us to cast our care upon the Lord. The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.",
       "pdf_page_start": 119,
       "pdf_page_end": 120,
       "printed_page_start": 109,
@@ -2196,19 +2260,27 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "4776a93b4cbd692c701d29d67dec9b3733819ec164625e13f7710c3dc91c840a",
-      "also_placed_as": []
+      "text_sha256": "99f514e0ba93ba9a0c6cb6b38b7959fd626a3f1a1163370e943ddbfd6975d455",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer of Abandonment to Divine Providence",
+        "printed_sha256": "4776a93b4cbd692c701d29d67dec9b3733819ec164625e13f7710c3dc91c840a",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "Matthew 6:31–33 and Psalm 54:23 (Douay numbering), Douay-Rheims (Challoner), public domain",
+        "replaced": "Modern English prayer attributed to Jean-Pierre de Caussade, SJ; no original found (owner untraced, so treated as copyrighted)"
+      }
     },
     {
       "id": "cpl-0097",
-      "title": "Peace Prayer — St. Teresa of Calcutta",
+      "title": "Silence and Peace (Isaiah 30 and Philippians 4)",
       "book_number": "1",
       "chapter": "MENTAL AND EMOTIONAL WELLBEING PRAYERS",
       "section": "Prayer for Peace of Mind",
       "category": "Prayer for Peace of Mind",
-      "text": "The fruit of silence is prayer. The fruit of prayer is faith.\nThe fruit of faith is love. The fruit of love is service. The fruit of service is peace.",
+      "text": "If you return and be quiet, you shall be saved: in silence and in hope shall your strength be. Be nothing solicitous; but in every thing, by prayer and supplication, with thanksgiving, let your petitions be made known to God. And the peace of God, which surpasseth all understanding, keep your hearts and minds in Christ Jesus.",
       "rubric": null,
-      "about": "These well-known words come from St. Teresa of\nCalcutta (1910–1997), found repeatedly in her spiritual teaching and public addresses. Although brief, they beautifully express the Catholic understanding that lasting peace is not merely the absence of trouble but the fruit of a life rooted in prayer, faith, charity, and service. The prayer reminds believers that interior peace begins with communion with God and naturally overflows into love of neighbor.",
+      "about": "In silence and hope is our strength, and the peace of God keeps the hearts of those who pray. The book prints words of St Teresa of Calcutta, which are copyrighted by the Missionaries of Charity, so the app gives these Scripture verses instead.",
       "pdf_page_start": 120,
       "pdf_page_end": 120,
       "printed_page_start": 110,
@@ -2218,8 +2290,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "2138d9b823a8f8558d3e4fd70787c8af9e3d97780b410b52fa568452d6cc8080",
-      "also_placed_as": []
+      "text_sha256": "078e15c9dcc55c53cff19bedd142f14cae928f1ea937e93c2510a9b9e0f2c2f2",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Peace Prayer — St. Teresa of Calcutta",
+        "printed_sha256": "2138d9b823a8f8558d3e4fd70787c8af9e3d97780b410b52fa568452d6cc8080",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "Isaiah 30:15 and Philippians 4:6–7, Douay-Rheims (Challoner), public domain",
+        "replaced": "St Teresa of Calcutta, “The fruit of silence is prayer…” © Missionaries of Charity"
+      }
     },
     {
       "id": "cpl-0098",
@@ -2341,14 +2421,14 @@
     },
     {
       "id": "cpl-0103",
-      "title": "Prayer of Trust by St. Claude de la Colombière",
+      "title": "Prayer of Trust (Psalms 61 and 4)",
       "book_number": "1",
       "chapter": "MENTAL AND EMOTIONAL WELLBEING PRAYERS",
       "section": "Prayer for Loneliness",
       "category": "Prayer for Loneliness",
-      "text": "My God, I am so convinced that You keep watch over those who hope in You and that we can want for nothing when we rely upon You in all things, that I am resolved in the future to live free from every care, and to turn all my anxieties over to You. People may deprive me of worldly goods and honor; sickness may take away my strength and the means of serving You; I may even lose Your grace through sin. But my hope shall never be lost, for I will keep it to the last moment of my life, and all the powers of hell shall strive in vain to tear it from me. Others may look elsewhere for happiness, but as for me, Lord, my hope has always been in You. I am sure that I shall be forever happy, because I firmly hope so, and because it is from You that I hope for it. Amen.",
+      "text": "Shall not my soul be subject to God? for from him is my salvation. For he is my God and my saviour: he is my protector, I shall be moved no more. In God is my salvation and my glory: he is the God of my help, and my hope is in God. Trust in him, all ye congregation of people: pour out your hearts before him. God is our helper for ever. For thou, O Lord, singularly hast settled me in hope.",
       "rubric": null,
-      "about": "The Prayer of Trust is traditionally attributed to St. Claude de la Colombière, S.J. (1641–1682), the Jesuit priest, renowned preacher, and spiritual director of St. Margaret Mary Alacoque, to whom the Sacred Heart of Jesus revealed His promises. Rooted in the spirituality of complete confidence in Divine Providence, this prayer expresses a wholehearted surrender to God's loving care in the face of suffering, uncertainty, and loneliness. For centuries, Catholics have prayed it to deepen their trust in God's unfailing faithfulness and to find peace amid life's trials. It remains a cherished devotional prayer within the Church, especially among those devoted to the Sacred Heart of Jesus.",
+      "about": "The psalmist rests his whole hope in God; the last line, “Thou, O Lord, singularly hast settled me in hope”, is the verse St Claude de la Colombière quotes in his act of confidence (see cpl-0071). The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.",
       "pdf_page_start": 126,
       "pdf_page_end": 127,
       "printed_page_start": 116,
@@ -2358,8 +2438,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "965c936629d0c9c84608e5bf53d92bbb4229fbbc31eabb278a1c13afa600af19",
-      "also_placed_as": []
+      "text_sha256": "4b91ef2bf7e66f57b83b03fbc379b728353d2edf29fa92e20016b4060f48e848",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer of Trust by St. Claude de la Colombière",
+        "printed_sha256": "965c936629d0c9c84608e5bf53d92bbb4229fbbc31eabb278a1c13afa600af19",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "Psalms 61:2–3, 8–9 and 4:10 (Douay numbering), Douay-Rheims (Challoner), public domain",
+        "replaced": "Modern English translation of St Claude de la Colombière’s act of confidence, translator untraced (owner untraced, so treated as copyrighted)"
+      }
     },
     {
       "id": "cpl-0104",
@@ -2525,14 +2613,14 @@
     },
     {
       "id": "cpl-0111",
-      "title": "Prayer for Consolation in Tribulation – St. Augustine",
+      "title": "Consolation in Tribulation (2 Corinthians 1 and Psalm 45)",
       "book_number": "3",
       "chapter": "MENTAL AND EMOTIONAL WELLBEING PRAYERS",
       "section": "Prayer for Heartbreak",
       "category": "Prayer for Heartbreak",
-      "text": "O Lord, my God, I cry to Thee in my desolation. Thou alone art my refuge and my strength. Look with compassion upon my sorrow and the anguish of my heart. Grant me the grace to bear this cross with patience and to unite my sufferings with those of Thy Son, Jesus Christ. In my weakness, be my strength; in my darkness, be my light; in my grief, be my consolation. Teach me to hope in Thy mercy and to trust in Thy unfailing love, that I may find peace in Thee alone. Amen.",
+      "text": "Blessed be the God and Father of our Lord Jesus Christ, the Father of mercies, and the God of all comfort. Who comforteth us in all our tribulation; that we also may be able to comfort them who are in all distress, by the exhortation wherewith we also are exhorted by God. Our God is our refuge and strength: a helper in troubles, which have found us exceedingly.",
       "rubric": null,
-      "about": "This prayer is drawn from the spirit and writings of St.\nAugustine (354–430), Doctor of the Church and one of the greatest Fathers of the Church. St. Augustine knew deep personal heartbreak and emotional turmoil in his own life before his conversion. His works (especially the Confessions) frequently turn to God as the only true source of consolation amid sorrow, loss, and inner brokenness. This formulation reflects his authentic teachings on suffering and divine mercy.",
+      "about": "St Paul blesses the God of all comfort who comforts us in every tribulation, and the psalm calls God our refuge and strength. The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.",
       "pdf_page_start": 134,
       "pdf_page_end": 134,
       "printed_page_start": 124,
@@ -2542,19 +2630,27 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "3d687210b4d800c4d6478ca2b20267d5e8d0095867559efb389b9ae9c0f46dc6",
-      "also_placed_as": []
+      "text_sha256": "d60c4651914d7b3624cf070ba2c20fe01170d72aeb59bc8309dc80e04ed183bc",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer for Consolation in Tribulation – St. Augustine",
+        "printed_sha256": "3d687210b4d800c4d6478ca2b20267d5e8d0095867559efb389b9ae9c0f46dc6",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "2 Corinthians 1:3–4 and Psalm 45:2 (Douay numbering), Douay-Rheims (Challoner), public domain",
+        "replaced": "Modern English prayer attributed to St Augustine; no original found (owner untraced, so treated as copyrighted)"
+      }
     },
     {
       "id": "cpl-0112",
-      "title": "Prayer for Enemies and Betrayers – St. Francis de Sales",
+      "title": "Prayer for Enemies (Luke 6 and Colossians 3)",
       "book_number": "1",
       "chapter": "MENTAL AND EMOTIONAL WELLBEING PRAYERS",
       "section": "Prayer After Betrayal",
       "category": "Prayer After Betrayal",
-      "text": "O my God, I desire to love my enemies and those who have betrayed or injured me, for Your sake. I renounce all feelings of hatred, resentment, or bitterness. Grant me the grace to forgive them fully, as You have forgiven me. Bless them, Lord, and give them Your peace. Let no root of bitterness grow in my heart, but fill it instead with Your charity. Amen.",
+      "text": "But I say to you that hear: Love your enemies, do good to them that hate you. Bless them that curse you, and pray for them that calumniate you. Bearing with one another, and forgiving one another, if any have a complaint against another: even as the Lord hath forgiven you, so do you also.",
       "rubric": null,
-      "about": "From the teachings and writings of St. Francis de Sales\n(1567–1622), Doctor of the Church and Bishop of\nGeneva, known for his gentle yet profound spirituality. He frequently emphasized forgiving betrayals and loving enemies as essential to Christian life. This prayer reflects his practical guidance on overcoming resentment after being wronged.",
+      "about": "Christ commands us to love and pray for our enemies, and St Paul to forgive as the Lord has forgiven us. The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.",
       "pdf_page_start": 134,
       "pdf_page_end": 135,
       "printed_page_start": 124,
@@ -2564,8 +2660,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "2ded8a632085dc82b497de3eb4deb37045a3c85f3c1e8b6186245394633c3430",
-      "also_placed_as": []
+      "text_sha256": "c9321107efd1ebaa28840c9456f2e53cd5903c148e59dbe79649e40601377159",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer for Enemies and Betrayers – St. Francis de Sales",
+        "printed_sha256": "2ded8a632085dc82b497de3eb4deb37045a3c85f3c1e8b6186245394633c3430",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "Luke 6:27–28 and Colossians 3:13, Douay-Rheims (Challoner), public domain",
+        "replaced": "Modern English prayer attributed to St Francis de Sales; no original found (owner untraced, so treated as copyrighted)"
+      }
     },
     {
       "id": "cpl-0113",
@@ -2717,14 +2821,14 @@
     },
     {
       "id": "cpl-0119",
-      "title": "Prayer for Hope Amid Trials – St. Thomas Aquinas",
+      "title": "Hope amid Trials (Romans 5 and Psalm 26)",
       "book_number": "2",
       "chapter": "MENTAL AND EMOTIONAL WELLBEING PRAYERS",
       "section": "Prayer for Hope",
       "category": "Prayer for Hope",
-      "text": "Grant me, O Lord my God, the grace to hope in You always. Let not my heart be troubled or afraid, but fix my hope firmly upon Your mercy and Your promises. In every difficulty, may I remember that You are with me, and that nothing can separate me from Your love. Amen.",
+      "text": "And not only so; but we glory also in tribulations, knowing that tribulation worketh patience; and patience trial; and trial hope; and hope confoundeth not: because the charity of God is poured forth in our hearts, by the Holy Ghost, who is given to us. Expect the Lord, do manfully, and let thy heart take courage, and wait thou for the Lord.",
       "rubric": null,
-      "about": "Composed by St. Thomas Aquinas (1225–1274), Doctor of the Church. This reflects his theological teaching on the virtue of hope, which relies not on human strength but on God’s power and fidelity. It is especially suited for those facing discouragement or long-lasting trials.",
+      "about": "St Paul shows how tribulation leads through patience to a hope that does not disappoint, and the psalm bids us take courage and wait for the Lord. The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.",
       "pdf_page_start": 140,
       "pdf_page_end": 140,
       "printed_page_start": 130,
@@ -2734,8 +2838,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "b22b44938113ad829d1a6a348e3bee2943e278785fe476baf1a01a227885a7d4",
-      "also_placed_as": []
+      "text_sha256": "6ba5e3db2087d4b06d3d16b361ef94b771a2f1ce6bf0d7f5b743acf9b697e475",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer for Hope Amid Trials – St. Thomas Aquinas",
+        "printed_sha256": "b22b44938113ad829d1a6a348e3bee2943e278785fe476baf1a01a227885a7d4",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "Romans 5:3–5 and Psalm 26:14 (Douay numbering), Douay-Rheims (Challoner), public domain",
+        "replaced": "Modern English prayer attributed to St Thomas Aquinas; no original found (owner untraced, so treated as copyrighted)"
+      }
     },
     {
       "id": "cpl-0120",
@@ -2769,14 +2881,14 @@
     },
     {
       "id": "cpl-0121",
-      "title": "Prayer to St. Philip Neri (Patron of Joy)",
+      "title": "Prayer for Joy (Philippians 4), with St Philip Neri",
       "book_number": "1",
       "chapter": "MENTAL AND EMOTIONAL WELLBEING PRAYERS",
       "section": "Prayer for Joy",
       "category": "Prayer for Joy",
-      "text": "O holy St. Philip Neri, patron saint of joy, you who trusted Scripture’s promise that the Lord is always at hand and that we need not have anxiety about anything, in your compassion heal our worries and sorrows and lift the burdens from our hearts. We come to you as one whose heart swells with abundant love for God and all creation. Hear us, we pray, especially in this need. Keep us safe through your loving intercession, and may the joy of the Holy Spirit which filled your heart, St. Philip, transform our lives and bring us peace. Amen.",
+      "text": "Rejoice in the Lord always; again, I say, rejoice. Let your modesty be known to all men. The Lord is nigh. Be nothing solicitous; but in every thing, by prayer and supplication, with thanksgiving, let your petitions be made known to God. And the peace of God, which surpasseth all understanding, keep your hearts and minds in Christ Jesus. Saint Philip Neri, pray for us.",
       "rubric": null,
-      "about": "St. Philip Neri (1515–1595), known as the “Apostle of\nRome” and founder of the Oratory, was renowned for his radiant Christian joy even amid the challenges of his time. This traditional intercessory prayer asks for a share in the joy of the Holy Spirit that marked his life, reminding the faithful that true Gospel joy is a gift that can transform anxiety into peace.",
+      "about": "St Paul’s call to rejoice always, for the Lord is near, the passage the book’s prayer is built on; St Philip Neri is the saint of Christian joy. The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.",
       "pdf_page_start": 141,
       "pdf_page_end": 141,
       "printed_page_start": 131,
@@ -2786,8 +2898,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "49fd9b2b7ae4a105518505694b4df58353960ebce74e45483b6cba99f6161829",
-      "also_placed_as": []
+      "text_sha256": "c737dbd39e50e746cb7ae1b89cbadc7a9c4ecb39cd3b98817174d727c2649975",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer to St. Philip Neri (Patron of Joy)",
+        "printed_sha256": "49fd9b2b7ae4a105518505694b4df58353960ebce74e45483b6cba99f6161829",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "Philippians 4:4–7, with the invocation of St Philip Neri, Douay-Rheims (Challoner), public domain",
+        "replaced": "Modern prayer to St Philip Neri (owner untraced, so treated as copyrighted)"
+      }
     },
     {
       "id": "cpl-0122",
@@ -2843,14 +2963,14 @@
     },
     {
       "id": "cpl-0124",
-      "title": "Prayer of St. Claude de la Colombière for Those Suffering Despair",
+      "title": "Against Despair (Ezekiel 33 and 1 Timothy 1)",
       "book_number": "1",
       "chapter": "MENTAL AND EMOTIONAL WELLBEING PRAYERS",
       "section": "Prayer Against Despair",
       "category": "Prayer Against Despair",
-      "text": "Lord, I am in this world to show Your mercy to others.\nOther people will glorify You by making visible the power of Your grace by their fidelity and constancy to You. For my part I will glorify You by making known how good You are to sinners, that Your mercy is boundless and that no sinner no matter how great his offences should have reason to despair of pardon. If I have grievously offended You, My Redeemer, let me not offend You even more by thinking that You are not kind enough to pardon me. Amen.",
+      "text": "As I live, saith the Lord God, I desire not the death of the wicked, but that the wicked turn from his way, and live. A faithful saying, and worthy of all acceptation, that Christ Jesus came into this world to save sinners, of whom I am the chief. But for this cause have I obtained mercy: that in me first Christ Jesus might shew forth all patience, for the information of them that shall believe in him unto life everlasting.",
       "rubric": null,
-      "about": "Written by St. Claude de la Colombière (1641–1682), the\nJesuit spiritual director of St. Margaret Mary Alacoque and a great apostle of the Sacred Heart, this prayer was composed for a young religious on the brink of despair. It powerfully affirms the boundless mercy of God and is traditionally used to combat thoughts of hopelessness.",
+      "about": "God desires that the sinner turn and live, and St Paul, “the chief of sinners”, says he obtained mercy as an example of Christ’s patience, the same thought as St Claude de la Colombière’s words in the book. The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.",
       "pdf_page_start": 143,
       "pdf_page_end": 144,
       "printed_page_start": 133,
@@ -2860,8 +2980,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "e763c4b1d21cbfb30ebf6f529d7a26a0bf010dd19491df5bd67b95b10b4e14d6",
-      "also_placed_as": []
+      "text_sha256": "a8358bb67aef5e9c7ec12e3263d4fb62f9795cf84f00acb83cd0da3b38659465",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer of St. Claude de la Colombière for Those Suffering Despair",
+        "printed_sha256": "e763c4b1d21cbfb30ebf6f529d7a26a0bf010dd19491df5bd67b95b10b4e14d6",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "Ezekiel 33:11 and 1 Timothy 1:15–16, Douay-Rheims (Challoner), public domain",
+        "replaced": "Modern English translation of words of St Claude de la Colombière, translator untraced (owner untraced, so treated as copyrighted)"
+      }
     },
     {
       "id": "cpl-0125",
@@ -2997,14 +3125,14 @@
     },
     {
       "id": "cpl-0131",
-      "title": "Night Prayer of St. Bridget of Sweden",
+      "title": "Night Prayer (Psalms 138 and 4)",
       "book_number": "2",
       "chapter": "MENTAL AND EMOTIONAL WELLBEING PRAYERS",
       "section": "Prayer for Rest",
       "category": "Prayer for Rest",
-      "text": "O Lord, make haste and illumine the night. Say to my soul that nothing happens without You permitting it, and that nothing of what You permit is without comfort. O Jesus, Son of God, You Who were silent in the presence of Your accusers, restrain my tongue until I find what I should say and how to say it. Show me the way and make me ready to follow it. It is dangerous to delay, yet perilous to go forward. Answer my petition and show me the way. As the wounded go to the doctor in search of aid, so do I come to You. O Lord, give Your peace to my heart. Amen.",
+      "text": "And I said: Perhaps darkness shall cover me: and night shall be my light in my pleasures. But darkness shall not be dark to thee, and night shall be light as day: the darkness thereof, and the light thereof are alike to thee. In peace in the selfsame I will sleep, and I will rest: for thou, O Lord, singularly hast settled me in hope.",
       "rubric": null,
-      "about": "Composed by St. Bridget of Sweden (1303–1373), mystic and foundress, this prayer is especially suited for the end of the day. It seeks both guidance and the deep peace of heart that only Christ can give, making it a fitting preparation for restful sleep.",
+      "about": "For God the night is as bright as the day, and the psalm of Compline ends: in peace I will sleep and rest, for the Lord has settled me in hope. The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.",
       "pdf_page_start": 148,
       "pdf_page_end": 148,
       "printed_page_start": 138,
@@ -3014,8 +3142,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "1b4c95d8231650eaee4d5ac8787774ddb58b64510d4806251cceb8c97fce453b",
-      "also_placed_as": []
+      "text_sha256": "46e1e5989aa3ce88f1230888499635819a58213e8be302bd5ad0b30de8e4814c",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Night Prayer of St. Bridget of Sweden",
+        "printed_sha256": "1b4c95d8231650eaee4d5ac8787774ddb58b64510d4806251cceb8c97fce453b",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "Psalms 138:11–12 and 4:9–10 (Douay numbering), Douay-Rheims (Challoner), public domain",
+        "replaced": "Modern English prayer attributed to St Bridget of Sweden, translator untraced (owner untraced, so treated as copyrighted)"
+      }
     },
     {
       "id": "cpl-0132",
@@ -3046,9 +3182,9 @@
       "chapter": "MENTAL AND EMOTIONAL WELLBEING PRAYERS",
       "section": "Prayer for Better Sleep",
       "category": "Prayer for Better Sleep",
-      "text": "O Lord our God, as You are good and the Lover of mankind, forgive me wherein I have sinned today in word, deed, and thought. Grant me peaceful and undisturbed sleep; send Your guardian angel to protect me from all evil. For You are the Guardian of our souls and bodies, and unto You do we send up glory: to the Father, and to the Son, and to the Holy Spirit, now and ever, and unto the ages of ages. Amen.",
+      "text": "O Lord our God, in whatever I have sinned this day in word, deed and thought, forgive me, for you are good and love mankind. Give me peaceful and untroubled sleep. Send your guardian angel to shelter me and guard me from all evil. For you are the guardian of our souls and bodies, and to you we give glory, to the Father and to the Son and to the Holy Spirit, now and for ever, and to the ages of ages. Amen.",
       "rubric": null,
-      "about": "This traditional night prayer, found in many Catholic and\nEastern Christian prayer books, asks specifically for peaceful, undisturbed sleep under the protection of one’s guardian angel. It combines contrition, petition, and praise in a form suitable for bedtime.",
+      "about": "A prayer from the Byzantine prayers before sleep, used by Eastern Catholics and Orthodox alike: forgiveness for the day, peaceful sleep and the protection of the guardian angel. The book prints an English translation whose translator could not be traced, so the app gives its own translation of the Greek.",
       "pdf_page_start": 149,
       "pdf_page_end": 149,
       "printed_page_start": 139,
@@ -3058,8 +3194,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "8ea6202982303fdffc11c5fe224cb82c27a0c1d632f9cc8eece9cb9b63db2df8",
-      "also_placed_as": []
+      "text_sha256": "77f28dc09be5313cd3f83d215d8eeced6f237c86d1d3b5d9f65773107267f295",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Traditional Prayer for Peaceful Sleep",
+        "printed_sha256": "8ea6202982303fdffc11c5fe224cb82c27a0c1d632f9cc8eece9cb9b63db2df8",
+        "kind": "OURS",
+        "source": "Our translation from the Greek (Byzantine evening prayers)",
+        "basis": "Byzantine prayers before sleep, “Κύριε ὁ Θεὸς ἡμῶν, ὅσα ἥμαρτον ἐν ταύτῃ τῇ ἡμέρᾳ”",
+        "replaced": "English translation from an Eastern prayer book, translator untraced (owner untraced, so treated as copyrighted)"
+      }
     },
     {
       "id": "cpl-0134",
@@ -3115,14 +3259,14 @@
     },
     {
       "id": "cpl-0136",
-      "title": "Prayer During Burnout",
+      "title": "Prayer in Burnout (Matthew 11 and Isaiah 40)",
       "book_number": "1",
       "chapter": "MENTAL AND EMOTIONAL WELLBEING PRAYERS",
       "section": "Prayer During Burnout",
       "category": "Prayer During Burnout",
-      "text": "Mother Angelica’s Prayer in Times of\nDiscouragement\nO God, my mind whirls around in confusion, and my soul seems destitute of all consolation. It is as if all the world and all my life were telescoped into one moment, and I carry the burden of it all. I cannot see any future except tomorrow being another today. All my yesterdays crowd around me, some accusing and some regret-filled. It is like a prison with a thousand voices shouting for attention. Divine Jailor, You have the key to release my soul from the prison of discouragement. Unlock the doors and let me roam freely into the regions of Your love. Deliver me from the tyranny of my own will. Surely You take no pleasure in my soul disquieted within me, for then I am wrapped in myself: Do I hear You whisper, “Unlock the door for the key is within. I wait, ready to enter and comfort you.”",
+      "text": "Come to me, all you that labour, and are burdened, and I will refresh you. Take up my yoke upon you, and learn of me, because I am meek, and humble of heart: and you shall find rest to your souls. For my yoke is sweet and my burden light. It is he that giveth strength to the weary, and increaseth force and might to them that are not. But they that hope in the Lord shall renew their strength, they shall take wings as eagles, they shall run and not be weary, they shall walk and not faint.",
       "rubric": null,
-      "about": "Written by Mother Mary Angelica of the Annunciation\n(1923–2016), foundress of EWTN, this deeply honest prayer speaks directly to the experience of exhaustion and discouragement. It is especially helpful for those who feel overwhelmed by the weight of daily burdens and need to rediscover Christ’s comforting presence.",
+      "about": "Christ calls all who labour and are burdened to come to Him for rest, and Isaiah promises that those who hope in the Lord will renew their strength. The book prints a prayer by Mother Angelica, which is copyrighted, so the app gives these Scripture passages instead.",
       "pdf_page_start": 151,
       "pdf_page_end": 151,
       "printed_page_start": 141,
@@ -3132,8 +3276,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "0f54b21c621757da24254d43b9915272556b51910caf8d9df2368dfc8096fd28",
-      "also_placed_as": []
+      "text_sha256": "ea482c6ed1788c7eab65d59d1e1ef31cd7d4dfe20ad7ba5974c1d25975b61f0b",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer During Burnout",
+        "printed_sha256": "0f54b21c621757da24254d43b9915272556b51910caf8d9df2368dfc8096fd28",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "Matthew 11:28–30 and Isaiah 40:29, 31, Douay-Rheims (Challoner), public domain",
+        "replaced": "Mother Angelica, prayer in times of discouragement © EWTN"
+      }
     },
     {
       "id": "cpl-0137",
@@ -11120,9 +11272,9 @@
       "chapter": "WORK AND FINANCES PRAYERS",
       "section": "Prayer for Generosity",
       "category": "Prayer for Generosity",
-      "text": "Take, Lord, and receive all my liberty, my memory, my understanding, and my entire will, all that I have and possess. You have given all to me. To You, O Lord, I return it. All is Yours; dispose of it wholly according to Your will. Give me only Your love and Your grace, for this is enough for me. Amen.",
+      "text": "Take, Lord, and receive all my liberty, my memory, my understanding and all my will, all that I have and possess. You gave it to me; to you, Lord, I return it. All is yours: dispose of it entirely according to your will. Give me your love and your grace, for that is enough for me. Amen.",
       "rubric": null,
-      "about": "The famous Suscipe of St. Ignatius of Loyola. It is a complete offering of self and expresses the highest form of Christian generosity—returning everything to God and asking only for His love and grace in return.",
+      "about": "The Suscipe (printed a third time in the book): everything we have is God’s gift, so we give it all back and ask only for His love and grace. The book’s wording follows Fr Puhl’s 1951 translation, which is still in copyright, so the app gives its own translation of St Ignatius’ Spanish, as for cpl-0036.",
       "pdf_page_start": 319,
       "pdf_page_end": 319,
       "printed_page_start": 309,
@@ -11132,8 +11284,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "bfb5e1267d2d154273473e54787402a5eaf65332a3eb4dd253b7ce131c5b5be1",
-      "also_placed_as": []
+      "text_sha256": "39b34029ff4df9ab7b72ba77f2185421e9f9674fe1a6cd200607372d63e9270f",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer of St. Ignatius (Suscipe)",
+        "printed_sha256": "bfb5e1267d2d154273473e54787402a5eaf65332a3eb4dd253b7ce131c5b5be1",
+        "kind": "OURS",
+        "source": "Our translation from the Spanish (St Ignatius of Loyola)",
+        "basis": "St Ignatius of Loyola (1491–1556), Spiritual Exercises 234, “Tomad, Señor, y recibid”",
+        "replaced": "Modernised form of Louis J. Puhl, SJ, The Spiritual Exercises of St. Ignatius (1951), still in copyright in the UK"
+      }
     },
     {
       "id": "cpl-0474",

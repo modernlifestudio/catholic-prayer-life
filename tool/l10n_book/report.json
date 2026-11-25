@@ -13009,8 +13009,8 @@
 "ok": true,
 "recall": 1.0,
 "problems": [],
-"title": "Oración de san Ignacio (Tomad, Señor)",
-"back": "Take, Lord, and receive all my liberty, my memory, my understanding and my entire will, all that I have and possess. You have given all to me. To you, O Lord, I return it. All is yours; dispose of it wholly according to your will. Give me only your love and your grace, for this is enough for me. Amen."
+"title": "Oración de san Ignacio (Suscipe)",
+"back": "Take, Lord, and receive all my liberty, my memory, my understanding and all my will, all that I have and possess. You gave it to me; to you, Lord, I return it. All is yours: dispose of it entirely according to your will. Give me your love and your grace, for that is enough for me. Amen."
 },
 {
 "id": "cpl-0473",
@@ -13019,7 +13019,7 @@
 "recall": 1.0,
 "problems": [],
 "title": "Prière de saint Ignace (Suscipe)",
-"back": "Take, Lord, and receive all my liberty, my memory, my understanding and my entire will, all that I have and possess. You have given all to me. To you, O Lord, I return it. All is yours; dispose of it wholly according to your will. Give me only your love and your grace, for this is enough for me. Amen."
+"back": "Take, Lord, and receive all my liberty, my memory, my understanding and all my will, all that I have and possess. You gave it to me; to you, Lord, I return it. All is yours: dispose of it entirely according to your will. Give me your love and your grace, for that is enough for me. Amen."
 },
 {
 "id": "cpl-0473",
@@ -13027,8 +13027,8 @@
 "ok": true,
 "recall": 1.0,
 "problems": [],
-"title": "Oração de Santo Inácio (Tomai, Senhor)",
-"back": "Take, Lord, and receive all my liberty, my memory, my understanding and my entire will, all that I have and possess. You have given all to me. To you, O Lord, I return it. All is yours; dispose of it wholly according to your will. Give me only your love and your grace, for this is enough for me. Amen."
+"title": "Oração de Santo Inácio (Suscipe)",
+"back": "Take, Lord, and receive all my liberty, my memory, my understanding and all my will, all that I have and possess. You gave it to me; to you, Lord, I return it. All is yours: dispose of it entirely according to your will. Give me your love and your grace, for that is enough for me. Amen."
 },
 {
 "id": "cpl-0473",
@@ -13036,8 +13036,8 @@
 "ok": true,
 "recall": 1.0,
 "problems": [],
-"title": "Preghiera di sant’Ignazio (Prendi, Signore)",
-"back": "Take, Lord, and receive all my liberty, my memory, my understanding and my entire will, all that I have and possess. You have given all to me. To you, O Lord, I return it. All is yours; dispose of it wholly according to your will. Give me only your love and your grace, for this is enough for me. Amen."
+"title": "Preghiera di sant’Ignazio (Suscipe)",
+"back": "Take, Lord, and receive all my liberty, my memory, my understanding and all my will, all that I have and possess. You gave it to me; to you, Lord, I return it. All is yours: dispose of it entirely according to your will. Give me your love and your grace, for that is enough for me. Amen."
 },
 {
 "id": "cpl-0474",
@@ -17967,37 +17967,37 @@
 "id": "cpl-0036",
 "lang": "es",
 "ok": true,
-"recall": 0.9,
+"recall": 1.0,
 "problems": [],
 "title": "Tomad, Señor, y recibid (san Ignacio de Loyola)",
-"back": "Take, Lord, and receive all my liberty, my memory, my understanding, and my entire will, all that I have and possess. You have given all to me. To You, O Lord, I return it. All is Yours, dispose of it wholly according to Your will. Give me Your love and Your grace, for this is enough for me."
+"back": "Take, Lord, and receive all my liberty, my memory, my understanding and all my will, all that I have and possess. You gave it to me; to you, Lord, I return it. All is yours: dispose of it entirely according to your will. Give me your love and your grace, for that is enough for me."
 },
 {
 "id": "cpl-0036",
 "lang": "fr",
 "ok": true,
-"recall": 0.9,
+"recall": 1.0,
 "problems": [],
 "title": "Prends, Seigneur, et reçois (saint Ignace de Loyola)",
-"back": "Take, Lord, and receive all my liberty, my memory, my understanding, and my entire will, all that I have and possess. You have given all to me. To You, O Lord, I return it. All is Yours, dispose of it wholly according to Your will. Give me Your love and Your grace, for this is enough for me."
+"back": "Take, Lord, and receive all my liberty, my memory, my understanding and all my will, all that I have and possess. You gave it to me; to you, Lord, I return it. All is yours: dispose of it entirely according to your will. Give me your love and your grace, for that is enough for me."
 },
 {
 "id": "cpl-0036",
 "lang": "pt",
 "ok": true,
-"recall": 0.9,
+"recall": 1.0,
 "problems": [],
 "title": "Tomai, Senhor, e recebei (Santo Inácio de Loyola)",
-"back": "Take, Lord, and receive all my liberty, my memory, my understanding, and my entire will, all that I have and possess. You have given all to me. To You, O Lord, I return it. All is Yours, dispose of it wholly according to Your will. Give me Your love and Your grace, for this is enough for me."
+"back": "Take, Lord, and receive all my liberty, my memory, my understanding and all my will, all that I have and possess. You gave it to me; to you, Lord, I return it. All is yours: dispose of it entirely according to your will. Give me your love and your grace, for that is enough for me."
 },
 {
 "id": "cpl-0036",
 "lang": "it",
 "ok": true,
-"recall": 0.9,
+"recall": 1.0,
 "problems": [],
 "title": "Prendi, Signore, e ricevi (sant’Ignazio di Loyola)",
-"back": "Take, Lord, and receive all my liberty, my memory, my understanding, and my entire will, all that I have and possess. You have given all to me. To You, O Lord, I return it. All is Yours, dispose of it wholly according to Your will. Give me Your love and Your grace, for this is enough for me."
+"back": "Take, Lord, and receive all my liberty, my memory, my understanding and all my will, all that I have and possess. You gave it to me; to you, Lord, I return it. All is yours: dispose of it entirely according to your will. Give me your love and your grace, for that is enough for me."
 },
 {
 "id": "cpl-0037",
@@ -19490,6 +19490,806 @@
 "problems": [],
 "title": "La preghiera universale (papa Clemente XI)",
 "back": "I offer you, Lord, what I shall think, that it may be directed to you; what I shall say, that it may be about you; what I shall do, that it may be according to you; what I shall bear, that it may be for your sake. I will whatever you will; I will it because you will it, in the way you will it, for as long as you will it. Grant, Lord, that I may be attentive in prayer, sober at table, diligent in my duties and firm in my resolve. May I take care to keep innocence within, modesty without, an example in my conduct and a well-ordered life."
+},
+{
+"id": "cpl-0094",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 2≠1",
+"sentences 9≠0",
+"numbers differ",
+"brackets differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (commentary or a second prayer merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0094",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 2≠1",
+"sentences 9≠0",
+"numbers differ",
+"brackets differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (commentary or a second prayer merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0094",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 2≠1",
+"sentences 9≠0",
+"numbers differ",
+"brackets differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (commentary or a second prayer merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0094",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"lines 2≠1",
+"sentences 9≠0",
+"numbers differ",
+"brackets differ",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (commentary or a second prayer merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0098",
+"lang": "es",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 6≠0",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (commentary or a second prayer merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0098",
+"lang": "fr",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 6≠0",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (commentary or a second prayer merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0098",
+"lang": "pt",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 6≠0",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (commentary or a second prayer merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0098",
+"lang": "it",
+"ok": false,
+"recall": 0.0,
+"problems": [
+"sentences 6≠0",
+"back-translation recall 0.00",
+"meaning: source text garbled by PDF extraction (commentary or a second prayer merged into the prayer); kept in English"
+],
+"title": "",
+"back": ""
+},
+{
+"id": "cpl-0093",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Tomad, Señor, y recibid (san Ignacio de Loyola)",
+"back": "Take, Lord, and receive all my liberty, my memory, my understanding and all my will, all that I have and possess. You gave it to me; to you, Lord, I return it. All is yours: dispose of it entirely according to your will. Give me your love and your grace, for that is enough for me. Amen."
+},
+{
+"id": "cpl-0093",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prends, Seigneur, et reçois (saint Ignace de Loyola)",
+"back": "Take, Lord, and receive all my liberty, my memory, my understanding and all my will, all that I have and possess. You gave it to me; to you, Lord, I return it. All is yours: dispose of it entirely according to your will. Give me your love and your grace, for that is enough for me. Amen."
+},
+{
+"id": "cpl-0093",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Tomai, Senhor, e recebei (Santo Inácio de Loyola)",
+"back": "Take, Lord, and receive all my liberty, my memory, my understanding and all my will, all that I have and possess. You gave it to me; to you, Lord, I return it. All is yours: dispose of it entirely according to your will. Give me your love and your grace, for that is enough for me. Amen."
+},
+{
+"id": "cpl-0093",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prendi, Signore, e ricevi (sant’Ignazio di Loyola)",
+"back": "Take, Lord, and receive all my liberty, my memory, my understanding and all my will, all that I have and possess. You gave it to me; to you, Lord, I return it. All is yours: dispose of it entirely according to your will. Give me your love and your grace, for that is enough for me. Amen."
+},
+{
+"id": "cpl-0079",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración en la oscuridad (Salmos 41, 22 y 26)",
+"back": "Why are you sad, O my soul? and why dost you trouble me? Hope in God, for I will still give praise to him: the salvation of my countenance, and my God. For though I should walk in the midst of the shadow of death, I will fear no evils, for you are with me. Your rod and your staff, they have comforted me. The Lord is my light and my salvation, whom shall I fear? The Lord is the protector of my life: of whom shall I be afraid?"
+},
+{
+"id": "cpl-0079",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière dans les ténèbres (Psaumes 41, 22 et 26)",
+"back": "Why are you sad, O my soul? and why dost you trouble me? Hope in God, for I will still give praise to him: the salvation of my countenance, and my God. For though I should walk in the midst of the shadow of death, I will fear no evils, for you are with me. Your rod and your staff, they have comforted me. The Lord is my light and my salvation, whom shall I fear? The Lord is the protector of my life: of whom shall I be afraid?"
+},
+{
+"id": "cpl-0079",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração nas trevas (Salmos 41, 22 e 26)",
+"back": "Why are you sad, O my soul? and why dost you trouble me? Hope in God, for I will still give praise to him: the salvation of my countenance, and my God. For though I should walk in the midst of the shadow of death, I will fear no evils, for you are with me. Your rod and your staff, they have comforted me. The Lord is my light and my salvation, whom shall I fear? The Lord is the protector of my life: of whom shall I be afraid?"
+},
+{
+"id": "cpl-0079",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera nell’oscurità (Salmi 41, 22 e 26)",
+"back": "Why are you sad, O my soul? and why dost you trouble me? Hope in God, for I will still give praise to him: the salvation of my countenance, and my God. For though I should walk in the midst of the shadow of death, I will fear no evils, for you are with me. Your rod and your staff, they have comforted me. The Lord is my light and my salvation, whom shall I fear? The Lord is the protector of my life: of whom shall I be afraid?"
+},
+{
+"id": "cpl-0080",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por los que sufren en la mente (Salmos 33 y 146), con santa Dimpna",
+"back": "The Lord is nigh unto them that are of a contrite heart: and he will save the humble of spirit. Who healeth the broken of heart, and bindeth up their bruises. Saint Dymphna, pray for us."
+},
+{
+"id": "cpl-0080",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour ceux qui souffrent dans leur esprit (Psaumes 33 et 146), avec sainte Dymphne",
+"back": "The Lord is nigh unto them that are of a contrite heart: and he will save the humble of spirit. Who healeth the broken of heart, and bindeth up their bruises. Saint Dymphna, pray for us."
+},
+{
+"id": "cpl-0080",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pelos que sofrem na mente (Salmos 33 e 146), com Santa Dinfna",
+"back": "The Lord is nigh unto them that are of a contrite heart: and he will save the humble of spirit. Who healeth the broken of heart, and bindeth up their bruises. Saint Dymphna, pray for us."
+},
+{
+"id": "cpl-0080",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per chi soffre nella mente (Salmi 33 e 146), con santa Dinfna",
+"back": "The Lord is nigh unto them that are of a contrite heart: and he will save the humble of spirit. Who healeth the broken of heart, and bindeth up their bruises. Saint Dymphna, pray for us."
+},
+{
+"id": "cpl-0081",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Quédate con nosotros, Señor (Lucas 24 y Juan 15)",
+"back": "Stay with us, because it is towards evening, and the day is now far spent. Abide in me, and I in you. As the branch cannot bear fruit of itself, unless it abide in the vine, so neither can you, unless you abide in me. I am the vine: you the branches: he that abideth in me, and I in him, the same beareth much fruit: for without me you can do nothing."
+},
+{
+"id": "cpl-0081",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Reste avec nous, Seigneur (Luc 24 et Jean 15)",
+"back": "Stay with us, because it is towards evening, and the day is now far spent. Abide in me, and I in you. As the branch cannot bear fruit of itself, unless it abide in the vine, so neither can you, unless you abide in me. I am the vine: you the branches: he that abideth in me, and I in him, the same beareth much fruit: for without me you can do nothing."
+},
+{
+"id": "cpl-0081",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Fica connosco, Senhor (Lucas 24 e João 15)",
+"back": "Stay with us, because it is towards evening, and the day is now far spent. Abide in me, and I in you. As the branch cannot bear fruit of itself, unless it abide in the vine, so neither can you, unless you abide in me. I am the vine: you the branches: he that abideth in me, and I in him, the same beareth much fruit: for without me you can do nothing."
+},
+{
+"id": "cpl-0081",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Resta con noi, Signore (Luca 24 e Giovanni 15)",
+"back": "Stay with us, because it is towards evening, and the day is now far spent. Abide in me, and I in you. As the branch cannot bear fruit of itself, unless it abide in the vine, so neither can you, unless you abide in me. I am the vine: you the branches: he that abideth in me, and I in him, the same beareth much fruit: for without me you can do nothing."
+},
+{
+"id": "cpl-0082",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Salmo 131: Confianza filial en el Señor",
+"back": "Lord, my heart is not exalted: nor are my eyes lofty.\nNeither have I walked in great matters, nor in wonderful things above me. If I was not humbly minded, but exalted my soul: as a child that is weaned is towards his mother, so reward in my soul. Let Israel hope in the Lord, from henceforth now and for ever."
+},
+{
+"id": "cpl-0082",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Psaume 131 : Confiance filiale dans le Seigneur",
+"back": "Lord, my heart is not exalted: nor are my eyes lofty.\nNeither have I walked in great matters, nor in wonderful things above me. If I was not humbly minded, but exalted my soul: as a child that is weaned is towards his mother, so reward in my soul. Let Israel hope in the Lord, from henceforth now and for ever."
+},
+{
+"id": "cpl-0082",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Salmo 131: Confiança filial no Senhor",
+"back": "Lord, my heart is not exalted: nor are my eyes lofty.\nNeither have I walked in great matters, nor in wonderful things above me. If I was not humbly minded, but exalted my soul: as a child that is weaned is towards his mother, so reward in my soul. Let Israel hope in the Lord, from henceforth now and for ever."
+},
+{
+"id": "cpl-0082",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Salmo 131: Fiducia filiale nel Signore",
+"back": "Lord, my heart is not exalted: nor are my eyes lofty.\nNeither have I walked in great matters, nor in wonderful things above me. If I was not humbly minded, but exalted my soul: as a child that is weaned is towards his mother, so reward in my soul. Let Israel hope in the Lord, from henceforth now and for ever."
+},
+{
+"id": "cpl-0083",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "No temas el mañana (Mateo 6, 1 Pedro 5 e Isaías 41)",
+"back": "Be not therefore solicitous for tomorrow; for the morrow will be solicitous for itself. Sufficient for the day is the evil thereof. Casting all your care upon him, for he has care of you. Fear not, for I am with you: turn not aside, for I am your God: I have strengthened you, and have helped you, and the right hand of my just one has upheld you."
+},
+{
+"id": "cpl-0083",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Ne crains pas le lendemain (Matthieu 6, 1 Pierre 5 et Isaïe 41)",
+"back": "Be not therefore solicitous for tomorrow; for the morrow will be solicitous for itself. Sufficient for the day is the evil thereof. Casting all your care upon him, for he has care of you. Fear not, for I am with you: turn not aside, for I am your God: I have strengthened you, and have helped you, and the right hand of my just one has upheld you."
+},
+{
+"id": "cpl-0083",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Não temas o amanhã (Mateus 6, 1 Pedro 5 e Isaías 41)",
+"back": "Be not therefore solicitous for tomorrow; for the morrow will be solicitous for itself. Sufficient for the day is the evil thereof. Casting all your care upon him, for he has care of you. Fear not, for I am with you: turn not aside, for I am your God: I have strengthened you, and have helped you, and the right hand of my just one has upheld you."
+},
+{
+"id": "cpl-0083",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Non temere il domani (Matteo 6, 1 Pietro 5 e Isaia 41)",
+"back": "Be not therefore solicitous for tomorrow; for the morrow will be solicitous for itself. Sufficient for the day is the evil thereof. Casting all your care upon him, for he has care of you. Fear not, for I am with you: turn not aside, for I am your God: I have strengthened you, and have helped you, and the right hand of my just one has upheld you."
+},
+{
+"id": "cpl-0084",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Nada te turbe (santa Teresa de Jesús)",
+"back": "Let nothing disturb you,\nlet nothing frighten you,\nall things pass:\nGod does not change.\nPatience obtains everything.\nWhoever has God lacks nothing;\nGod alone suffices."
+},
+{
+"id": "cpl-0084",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Que rien ne te trouble (sainte Thérèse d’Avila)",
+"back": "Let nothing disturb you,\nlet nothing frighten you,\nall things pass:\nGod does not change.\nPatience obtains everything.\nWhoever has God lacks nothing;\nGod alone suffices."
+},
+{
+"id": "cpl-0084",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Nada te perturbe (Santa Teresa de Ávila)",
+"back": "Let nothing disturb you,\nlet nothing frighten you,\nall things pass:\nGod does not change.\nPatience obtains everything.\nWhoever has God lacks nothing;\nGod alone suffices."
+},
+{
+"id": "cpl-0084",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Nulla ti turbi (santa Teresa d’Avila)",
+"back": "Let nothing disturb you,\nlet nothing frighten you,\nall things pass:\nGod does not change.\nPatience obtains everything.\nWhoever has God lacks nothing;\nGod alone suffices."
+},
+{
+"id": "cpl-0088",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de san Anselmo: buscar a Dios en medio del temor",
+"back": "Teach me to seek You, and reveal Thyself to me when I seek You; for I cannot seek You, except You teach me, nor find You, except You reveal Thyself. Let me seek You in longing, let me long for You in seeking; let me find You in love, and love You in finding."
+},
+{
+"id": "cpl-0088",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière de saint Anselme : chercher Dieu au milieu de la peur",
+"back": "Teach me to seek You, and reveal Thyself to me when I seek You; for I cannot seek You, except You teach me, nor find You, except You reveal Thyself. Let me seek You in longing, let me long for You in seeking; let me find You in love, and love You in finding."
+},
+{
+"id": "cpl-0088",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de Santo Anselmo: buscar a Deus no meio do medo",
+"back": "Teach me to seek You, and reveal Thyself to me when I seek You; for I cannot seek You, except You teach me, nor find You, except You reveal Thyself. Let me seek You in longing, let me long for You in seeking; let me find You in love, and love You in finding."
+},
+{
+"id": "cpl-0088",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di sant’Anselmo: cercare Dio nella paura",
+"back": "Teach me to seek You, and reveal Thyself to me when I seek You; for I cannot seek You, except You teach me, nor find You, except You reveal Thyself. Let me seek You in longing, let me long for You in seeking; let me find You in love, and love You in finding."
+},
+{
+"id": "cpl-0089",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de confianza (Salmos 55 y 30)",
+"back": "From the height of the day I shall fear: but I will trust in you. In God I will praise my words, in God I have put my trust: I will not fear what flesh can do against me. In you, O Lord, have I hoped, let me never be confounded: deliver me in your justice."
+},
+{
+"id": "cpl-0089",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière de confiance (Psaumes 55 et 30)",
+"back": "From the height of the day I shall fear: but I will trust in you. In God I will praise my words, in God I have put my trust: I will not fear what flesh can do against me. In you, O Lord, have I hoped, let me never be confounded: deliver me in your justice."
+},
+{
+"id": "cpl-0089",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de confiança (Salmos 55 e 30)",
+"back": "From the height of the day I shall fear: but I will trust in you. In God I will praise my words, in God I have put my trust: I will not fear what flesh can do against me. In you, O Lord, have I hoped, let me never be confounded: deliver me in your justice."
+},
+{
+"id": "cpl-0089",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di fiducia (Salmi 55 e 30)",
+"back": "From the height of the day I shall fear: but I will trust in you. In God I will praise my words, in God I have put my trust: I will not fear what flesh can do against me. In you, O Lord, have I hoped, let me never be confounded: deliver me in your justice."
+},
+{
+"id": "cpl-0090",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Sub tuum praesidium (Bajo tu amparo)",
+"back": "We fly to your patronage,\nO holy Mother of God; despise not our petitions in our necessities, but deliver us always from all dangers, O glorious and blessed Virgin. Amen."
+},
+{
+"id": "cpl-0090",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Sub tuum praesidium (Sous l’abri de ta miséricorde)",
+"back": "We fly to your patronage,\nO holy Mother of God; despise not our petitions in our necessities, but deliver us always from all dangers, O glorious and blessed Virgin. Amen."
+},
+{
+"id": "cpl-0090",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Sub tuum praesidium (À vossa proteção)",
+"back": "We fly to your patronage,\nO holy Mother of God; despise not our petitions in our necessities, but deliver us always from all dangers, O glorious and blessed Virgin. Amen."
+},
+{
+"id": "cpl-0090",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Sub tuum praesidium (Sotto la tua protezione)",
+"back": "We fly to your patronage,\nO holy Mother of God; despise not our petitions in our necessities, but deliver us always from all dangers, O glorious and blessed Virgin. Amen."
+},
+{
+"id": "cpl-0085",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "La Lorica de san Patricio",
+"back": "I arise today\nThrough a mighty strength, the invocation of the Trinity,\nThrough belief in the Threeness,\nThrough confession of the Oneness of the Creator of creation.\nI arise today\nThrough the strength of Christ's birth with His baptism,\nThrough the strength of His crucifixion with His burial,\nThrough the strength of His resurrection with His ascension, Through the strength of His descent for the judgment of doom. I arise today Through the strength of the love of cherubim, In the obedience of angels, In the service of archangels, In the hope of resurrection to meet with reward, In the prayers of patriarchs, In the predictions of prophets, In the preaching of apostles, In the faith of confessors, In the innocence of holy virgins, In the deeds of righteous men. I arise today, through The strength of heaven, The light of the sun, The radiance of the moon, The splendor of fire, The speed of lightning, The swiftness of wind, The depth of the sea, The stability of the earth, The firmness of rock. I arise today, through God's strength to pilot me, God's might to uphold me, God's wisdom to guide me, God's eye to look before me, God's ear to hear me, God's word to speak for me, God's hand to guard me, God's shield to protect me, God's host to save me From snares of devils, From temptation of vices, From everyone who shall wish me ill, afar and near. I summon today All these powers between me and those evils, Against every cruel and merciless power that may oppose my body and soul, Against incantations of false prophets, Against black laws of pagandom, Against false laws of heretics, Against craft of idolatry, Against spells of witches and smiths and wizards, Against every knowledge that corrupts man's body and soul; Christ to shield me today Against poison, against burning, Against drowning, against wounding, So that there may come to me an abundance of reward. Christ with me, Christ before me, Christ behind me, Christ in me, Christ beneath me, Christ above me, Christ on my right, Christ on my left, Christ when I lie down, Christ when I sit down, Christ when I arise, Christ in the heart of every man who thinks of me, Christ in the mouth of everyone who speaks of me, Christ in every eye that sees me, Christ in every ear that hears me."
+},
+{
+"id": "cpl-0085",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "La Lorica de saint Patrick",
+"back": "I arise today\nThrough a mighty strength, the invocation of the Trinity,\nThrough belief in the Threeness,\nThrough confession of the Oneness of the Creator of creation.\nI arise today\nThrough the strength of Christ's birth with His baptism,\nThrough the strength of His crucifixion with His burial,\nThrough the strength of His resurrection with His ascension, Through the strength of His descent for the judgment of doom. I arise today Through the strength of the love of cherubim, In the obedience of angels, In the service of archangels, In the hope of resurrection to meet with reward, In the prayers of patriarchs, In the predictions of prophets, In the preaching of apostles, In the faith of confessors, In the innocence of holy virgins, In the deeds of righteous men. I arise today, through The strength of heaven, The light of the sun, The radiance of the moon, The splendor of fire, The speed of lightning, The swiftness of wind, The depth of the sea, The stability of the earth, The firmness of rock. I arise today, through God's strength to pilot me, God's might to uphold me, God's wisdom to guide me, God's eye to look before me, God's ear to hear me, God's word to speak for me, God's hand to guard me, God's shield to protect me, God's host to save me From snares of devils, From temptation of vices, From everyone who shall wish me ill, afar and near. I summon today All these powers between me and those evils, Against every cruel and merciless power that may oppose my body and soul, Against incantations of false prophets, Against black laws of pagandom, Against false laws of heretics, Against craft of idolatry, Against spells of witches and smiths and wizards, Against every knowledge that corrupts man's body and soul; Christ to shield me today Against poison, against burning, Against drowning, against wounding, So that there may come to me an abundance of reward. Christ with me, Christ before me, Christ behind me, Christ in me, Christ beneath me, Christ above me, Christ on my right, Christ on my left, Christ when I lie down, Christ when I sit down, Christ when I arise, Christ in the heart of every man who thinks of me, Christ in the mouth of everyone who speaks of me, Christ in every eye that sees me, Christ in every ear that hears me."
+},
+{
+"id": "cpl-0085",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "A Lorica de São Patrício",
+"back": "I arise today\nThrough a mighty strength, the invocation of the Trinity,\nThrough belief in the Threeness,\nThrough confession of the Oneness of the Creator of creation.\nI arise today\nThrough the strength of Christ's birth with His baptism,\nThrough the strength of His crucifixion with His burial,\nThrough the strength of His resurrection with His ascension, Through the strength of His descent for the judgment of doom. I arise today Through the strength of the love of cherubim, In the obedience of angels, In the service of archangels, In the hope of resurrection to meet with reward, In the prayers of patriarchs, In the predictions of prophets, In the preaching of apostles, In the faith of confessors, In the innocence of holy virgins, In the deeds of righteous men. I arise today, through The strength of heaven, The light of the sun, The radiance of the moon, The splendor of fire, The speed of lightning, The swiftness of wind, The depth of the sea, The stability of the earth, The firmness of rock. I arise today, through God's strength to pilot me, God's might to uphold me, God's wisdom to guide me, God's eye to look before me, God's ear to hear me, God's word to speak for me, God's hand to guard me, God's shield to protect me, God's host to save me From snares of devils, From temptation of vices, From everyone who shall wish me ill, afar and near. I summon today All these powers between me and those evils, Against every cruel and merciless power that may oppose my body and soul, Against incantations of false prophets, Against black laws of pagandom, Against false laws of heretics, Against craft of idolatry, Against spells of witches and smiths and wizards, Against every knowledge that corrupts man's body and soul; Christ to shield me today Against poison, against burning, Against drowning, against wounding, So that there may come to me an abundance of reward. Christ with me, Christ before me, Christ behind me, Christ in me, Christ beneath me, Christ above me, Christ on my right, Christ on my left, Christ when I lie down, Christ when I sit down, Christ when I arise, Christ in the heart of every man who thinks of me, Christ in the mouth of everyone who speaks of me, Christ in every eye that sees me, Christ in every ear that hears me."
+},
+{
+"id": "cpl-0085",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "La Lorica di san Patrizio",
+"back": "I arise today\nThrough a mighty strength, the invocation of the Trinity,\nThrough belief in the Threeness,\nThrough confession of the Oneness of the Creator of creation.\nI arise today\nThrough the strength of Christ's birth with His baptism,\nThrough the strength of His crucifixion with His burial,\nThrough the strength of His resurrection with His ascension, Through the strength of His descent for the judgment of doom. I arise today Through the strength of the love of cherubim, In the obedience of angels, In the service of archangels, In the hope of resurrection to meet with reward, In the prayers of patriarchs, In the predictions of prophets, In the preaching of apostles, In the faith of confessors, In the innocence of holy virgins, In the deeds of righteous men. I arise today, through The strength of heaven, The light of the sun, The radiance of the moon, The splendor of fire, The speed of lightning, The swiftness of wind, The depth of the sea, The stability of the earth, The firmness of rock. I arise today, through God's strength to pilot me, God's might to uphold me, God's wisdom to guide me, God's eye to look before me, God's ear to hear me, God's word to speak for me, God's hand to guard me, God's shield to protect me, God's host to save me From snares of devils, From temptation of vices, From everyone who shall wish me ill, afar and near. I summon today All these powers between me and those evils, Against every cruel and merciless power that may oppose my body and soul, Against incantations of false prophets, Against black laws of pagandom, Against false laws of heretics, Against craft of idolatry, Against spells of witches and smiths and wizards, Against every knowledge that corrupts man's body and soul; Christ to shield me today Against poison, against burning, Against drowning, against wounding, So that there may come to me an abundance of reward. Christ with me, Christ before me, Christ behind me, Christ in me, Christ beneath me, Christ above me, Christ on my right, Christ on my left, Christ when I lie down, Christ when I sit down, Christ when I arise, Christ in the heart of every man who thinks of me, Christ in the mouth of everyone who speaks of me, Christ in every eye that sees me, Christ in every ear that hears me."
+},
+{
+"id": "cpl-0086",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Salmo 27: El Señor es mi luz y mi salvación",
+"back": "A psalm for David before he was anointed.\nThe Lord is my light and my salvation, whom shall I fear?\nThe Lord is the protector of my life: of whom shall I be afraid?\nWhilst the wicked draw near against me, to eat my flesh.\nMy enemies that trouble me, have themselves been weakened, and have fallen. If armies in camp should stand together against me, my heart shall not fear. If a battle should rise up against me, in this will I be confident. One thing I have asked of the Lord, this will I seek after; that I may dwell in the house of the Lord all the days of my life. That I may behold the delight of the Lord, and may visit his temple. For he has hidden me in his tabernacle; in the day of evils, he has protected me in the secret place of his tabernacle. He has exalted me upon a rock: and now he has lifted up my head above my enemies. I have gone round, and have offered up in his tabernacle a sacrifice of jubilation: I will sing, and recite a psalm to the Lord. Hear, O Lord, my voice, with which I have cried to you: have mercy on me and hear me. My heart has said to you: My face has sought you: your face, O Lord, will I still seek. Turn not away your face from me; decline not in your wrath from your servant. Be you my helper, forsake me not; do not you despise me, O God my Saviour. For my father and my mother have left me: but the Lord has taken me up. Set me, O Lord, a law in your way, and guide me in the right path, because of my enemies. Deliver me not over to the will of them that trouble me: for unjust witnesses have risen up against me, and iniquity has lied to itself. I believe to see the good things of the Lord in the land of the living. Expect the Lord, do manfully, and let your heart take courage, and wait you for the Lord."
+},
+{
+"id": "cpl-0086",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Psaume 27 : Le Seigneur est ma lumière et mon salut",
+"back": "A psalm for David before he was anointed.\nThe Lord is my light and my salvation, whom shall I fear?\nThe Lord is the protector of my life: of whom shall I be afraid?\nWhilst the wicked draw near against me, to eat my flesh.\nMy enemies that trouble me, have themselves been weakened, and have fallen. If armies in camp should stand together against me, my heart shall not fear. If a battle should rise up against me, in this will I be confident. One thing I have asked of the Lord, this will I seek after; that I may dwell in the house of the Lord all the days of my life. That I may behold the delight of the Lord, and may visit his temple. For he has hidden me in his tabernacle; in the day of evils, he has protected me in the secret place of his tabernacle. He has exalted me upon a rock: and now he has lifted up my head above my enemies. I have gone round, and have offered up in his tabernacle a sacrifice of jubilation: I will sing, and recite a psalm to the Lord. Hear, O Lord, my voice, with which I have cried to you: have mercy on me and hear me. My heart has said to you: My face has sought you: your face, O Lord, will I still seek. Turn not away your face from me; decline not in your wrath from your servant. Be you my helper, forsake me not; do not you despise me, O God my Saviour. For my father and my mother have left me: but the Lord has taken me up. Set me, O Lord, a law in your way, and guide me in the right path, because of my enemies. Deliver me not over to the will of them that trouble me: for unjust witnesses have risen up against me, and iniquity has lied to itself. I believe to see the good things of the Lord in the land of the living. Expect the Lord, do manfully, and let your heart take courage, and wait you for the Lord."
+},
+{
+"id": "cpl-0086",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Salmo 27: O Senhor é a minha luz e a minha salvação",
+"back": "A psalm for David before he was anointed.\nThe Lord is my light and my salvation, whom shall I fear?\nThe Lord is the protector of my life: of whom shall I be afraid?\nWhilst the wicked draw near against me, to eat my flesh.\nMy enemies that trouble me, have themselves been weakened, and have fallen. If armies in camp should stand together against me, my heart shall not fear. If a battle should rise up against me, in this will I be confident. One thing I have asked of the Lord, this will I seek after; that I may dwell in the house of the Lord all the days of my life. That I may behold the delight of the Lord, and may visit his temple. For he has hidden me in his tabernacle; in the day of evils, he has protected me in the secret place of his tabernacle. He has exalted me upon a rock: and now he has lifted up my head above my enemies. I have gone round, and have offered up in his tabernacle a sacrifice of jubilation: I will sing, and recite a psalm to the Lord. Hear, O Lord, my voice, with which I have cried to you: have mercy on me and hear me. My heart has said to you: My face has sought you: your face, O Lord, will I still seek. Turn not away your face from me; decline not in your wrath from your servant. Be you my helper, forsake me not; do not you despise me, O God my Saviour. For my father and my mother have left me: but the Lord has taken me up. Set me, O Lord, a law in your way, and guide me in the right path, because of my enemies. Deliver me not over to the will of them that trouble me: for unjust witnesses have risen up against me, and iniquity has lied to itself. I believe to see the good things of the Lord in the land of the living. Expect the Lord, do manfully, and let your heart take courage, and wait you for the Lord."
+},
+{
+"id": "cpl-0086",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Salmo 27: Il Signore è mia luce e mia salvezza",
+"back": "A psalm for David before he was anointed.\nThe Lord is my light and my salvation, whom shall I fear?\nThe Lord is the protector of my life: of whom shall I be afraid?\nWhilst the wicked draw near against me, to eat my flesh.\nMy enemies that trouble me, have themselves been weakened, and have fallen. If armies in camp should stand together against me, my heart shall not fear. If a battle should rise up against me, in this will I be confident. One thing I have asked of the Lord, this will I seek after; that I may dwell in the house of the Lord all the days of my life. That I may behold the delight of the Lord, and may visit his temple. For he has hidden me in his tabernacle; in the day of evils, he has protected me in the secret place of his tabernacle. He has exalted me upon a rock: and now he has lifted up my head above my enemies. I have gone round, and have offered up in his tabernacle a sacrifice of jubilation: I will sing, and recite a psalm to the Lord. Hear, O Lord, my voice, with which I have cried to you: have mercy on me and hear me. My heart has said to you: My face has sought you: your face, O Lord, will I still seek. Turn not away your face from me; decline not in your wrath from your servant. Be you my helper, forsake me not; do not you despise me, O God my Saviour. For my father and my mother have left me: but the Lord has taken me up. Set me, O Lord, a law in your way, and guide me in the right path, because of my enemies. Deliver me not over to the will of them that trouble me: for unjust witnesses have risen up against me, and iniquity has lied to itself. I believe to see the good things of the Lord in the land of the living. Expect the Lord, do manfully, and let your heart take courage, and wait you for the Lord."
+},
+{
+"id": "cpl-0087",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Salmo 91 (90 en la Vulgata): Bajo la protección del Altísimo",
+"back": "He that dwelleth in the aid of the most High, shall abide under the protection of the God of Jacob. He shall say to the Lord: You are my protector, and my refuge: my God, in him will I trust. For he has delivered me from the snare of the hunters: and from the sharp word. He will overshadow you with his shoulders: and under his wings you shalt trust. His truth shall compass you with a shield: you shalt not be afraid of the terror of the night. Of the arrow that flieth in the day, of the business that walketh about in the dark: of invasion, or of the noonday devil. A thousand shall fall at your side, and ten thousand at your right hand: but it shall not come nigh you. But you shalt consider with your eyes: and shalt see the reward of the wicked. Because you, O Lord, are my hope: you hast made the most High your refuge. There shall no evil come to you: nor shall the scourge come near your dwelling. For he has given his angels charge over you; to keep you in all your ways. In their hands they shall bear you up: lest you dash your foot against a stone. You shalt walk upon the asp and the basilisk: and you shalt trample underfoot the lion and the dragon. Because he hoped in me I will deliver him: I will protect him because he has known my name. He shall cry to me, and I will hear him: I am with him in tribulation, I will deliver him, and I will glorify him. I will fill him with length of days: and I will shew him my salvation."
+},
+{
+"id": "cpl-0087",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Psaume 91 (90 dans la Vulgate) : Sous la protection du Très-Haut",
+"back": "He that dwelleth in the aid of the most High, shall abide under the protection of the God of Jacob. He shall say to the Lord: You are my protector, and my refuge: my God, in him will I trust. For he has delivered me from the snare of the hunters: and from the sharp word. He will overshadow you with his shoulders: and under his wings you shalt trust. His truth shall compass you with a shield: you shalt not be afraid of the terror of the night. Of the arrow that flieth in the day, of the business that walketh about in the dark: of invasion, or of the noonday devil. A thousand shall fall at your side, and ten thousand at your right hand: but it shall not come nigh you. But you shalt consider with your eyes: and shalt see the reward of the wicked. Because you, O Lord, are my hope: you hast made the most High your refuge. There shall no evil come to you: nor shall the scourge come near your dwelling. For he has given his angels charge over you; to keep you in all your ways. In their hands they shall bear you up: lest you dash your foot against a stone. You shalt walk upon the asp and the basilisk: and you shalt trample underfoot the lion and the dragon. Because he hoped in me I will deliver him: I will protect him because he has known my name. He shall cry to me, and I will hear him: I am with him in tribulation, I will deliver him, and I will glorify him. I will fill him with length of days: and I will shew him my salvation."
+},
+{
+"id": "cpl-0087",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Salmo 91 (90 na Vulgata): Sob a proteção do Altíssimo",
+"back": "He that dwelleth in the aid of the most High, shall abide under the protection of the God of Jacob. He shall say to the Lord: You are my protector, and my refuge: my God, in him will I trust. For he has delivered me from the snare of the hunters: and from the sharp word. He will overshadow you with his shoulders: and under his wings you shalt trust. His truth shall compass you with a shield: you shalt not be afraid of the terror of the night. Of the arrow that flieth in the day, of the business that walketh about in the dark: of invasion, or of the noonday devil. A thousand shall fall at your side, and ten thousand at your right hand: but it shall not come nigh you. But you shalt consider with your eyes: and shalt see the reward of the wicked. Because you, O Lord, are my hope: you hast made the most High your refuge. There shall no evil come to you: nor shall the scourge come near your dwelling. For he has given his angels charge over you; to keep you in all your ways. In their hands they shall bear you up: lest you dash your foot against a stone. You shalt walk upon the asp and the basilisk: and you shalt trample underfoot the lion and the dragon. Because he hoped in me I will deliver him: I will protect him because he has known my name. He shall cry to me, and I will hear him: I am with him in tribulation, I will deliver him, and I will glorify him. I will fill him with length of days: and I will shew him my salvation."
+},
+{
+"id": "cpl-0087",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Salmo 91 (90 nella Vulgata): Sotto la protezione dell’Altissimo",
+"back": "He that dwelleth in the aid of the most High, shall abide under the protection of the God of Jacob. He shall say to the Lord: You are my protector, and my refuge: my God, in him will I trust. For he has delivered me from the snare of the hunters: and from the sharp word. He will overshadow you with his shoulders: and under his wings you shalt trust. His truth shall compass you with a shield: you shalt not be afraid of the terror of the night. Of the arrow that flieth in the day, of the business that walketh about in the dark: of invasion, or of the noonday devil. A thousand shall fall at your side, and ten thousand at your right hand: but it shall not come nigh you. But you shalt consider with your eyes: and shalt see the reward of the wicked. Because you, O Lord, are my hope: you hast made the most High your refuge. There shall no evil come to you: nor shall the scourge come near your dwelling. For he has given his angels charge over you; to keep you in all your ways. In their hands they shall bear you up: lest you dash your foot against a stone. You shalt walk upon the asp and the basilisk: and you shalt trample underfoot the lion and the dragon. Because he hoped in me I will deliver him: I will protect him because he has known my name. He shall cry to me, and I will hear him: I am with him in tribulation, I will deliver him, and I will glorify him. I will fill him with length of days: and I will shew him my salvation."
+},
+{
+"id": "cpl-0091",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Salmo 23: El Señor es mi pastor",
+"back": "The Lord ruleth me: and I shall want nothing.\nHe has set me in a place of pasture. He has brought me up, on the water of refreshment: He has converted my soul. He has led me on the paths of justice, for his own name's sake. For though I should walk in the midst of the shadow of death, I will fear no evils, for you are with me. Your rod and your staff, they have comforted me. You hast prepared a table before me against them that afflict me. You hast anointed my head with oil; and my chalice which inebriateth me, how goodly is it! And your mercy will follow me all the days of my life. And that I may dwell in the house of the Lord unto length of days."
+},
+{
+"id": "cpl-0091",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Psaume 23 : Le Seigneur est mon berger",
+"back": "The Lord ruleth me: and I shall want nothing.\nHe has set me in a place of pasture. He has brought me up, on the water of refreshment: He has converted my soul. He has led me on the paths of justice, for his own name's sake. For though I should walk in the midst of the shadow of death, I will fear no evils, for you are with me. Your rod and your staff, they have comforted me. You hast prepared a table before me against them that afflict me. You hast anointed my head with oil; and my chalice which inebriateth me, how goodly is it! And your mercy will follow me all the days of my life. And that I may dwell in the house of the Lord unto length of days."
+},
+{
+"id": "cpl-0091",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Salmo 23: O Senhor é o meu pastor",
+"back": "The Lord ruleth me: and I shall want nothing.\nHe has set me in a place of pasture. He has brought me up, on the water of refreshment: He has converted my soul. He has led me on the paths of justice, for his own name's sake. For though I should walk in the midst of the shadow of death, I will fear no evils, for you are with me. Your rod and your staff, they have comforted me. You hast prepared a table before me against them that afflict me. You hast anointed my head with oil; and my chalice which inebriateth me, how goodly is it! And your mercy will follow me all the days of my life. And that I may dwell in the house of the Lord unto length of days."
+},
+{
+"id": "cpl-0091",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Salmo 23: Il Signore è il mio pastore",
+"back": "The Lord ruleth me: and I shall want nothing.\nHe has set me in a place of pasture. He has brought me up, on the water of refreshment: He has converted my soul. He has led me on the paths of justice, for his own name's sake. For though I should walk in the midst of the shadow of death, I will fear no evils, for you are with me. Your rod and your staff, they have comforted me. You hast prepared a table before me against them that afflict me. You hast anointed my head with oil; and my chalice which inebriateth me, how goodly is it! And your mercy will follow me all the days of my life. And that I may dwell in the house of the Lord unto length of days."
+},
+{
+"id": "cpl-0092",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de abandono (san Carlos de Foucauld)",
+"back": "Father,\nI abandon myself into your hands; do with me what you please.\nWhatever you do with me, I thank you.\nI am ready for everything, I accept everything.\nProvided that your will is done in me and in all your creatures,\nI desire nothing else, my God.\nI put my soul into your hands; I give it to you, my God, with all the love of my heart, because I love you, and because for me it is a need of love to give myself, to put myself into your hands without measure, with infinite confidence, for you are my Father. Amen."
+},
+{
+"id": "cpl-0092",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière d’abandon (saint Charles de Foucauld)",
+"back": "Father,\nI abandon myself into your hands; do with me what you please.\nWhatever you do with me, I thank you.\nI am ready for everything, I accept everything.\nProvided that your will is done in me and in all your creatures,\nI desire nothing else, my God.\nI put my soul into your hands; I give it to you, my God, with all the love of my heart, because I love you, and because for me it is a need of love to give myself, to put myself into your hands without measure, with infinite confidence, for you are my Father. Amen."
+},
+{
+"id": "cpl-0092",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de abandono (São Carlos de Foucauld)",
+"back": "Father,\nI abandon myself into your hands; do with me what you please.\nWhatever you do with me, I thank you.\nI am ready for everything, I accept everything.\nProvided that your will is done in me and in all your creatures,\nI desire nothing else, my God.\nI put my soul into your hands; I give it to you, my God, with all the love of my heart, because I love you, and because for me it is a need of love to give myself, to put myself into your hands without measure, with infinite confidence, for you are my Father. Amen."
+},
+{
+"id": "cpl-0092",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di abbandono (san Charles de Foucauld)",
+"back": "Father,\nI abandon myself into your hands; do with me what you please.\nWhatever you do with me, I thank you.\nI am ready for everything, I accept everything.\nProvided that your will is done in me and in all your creatures,\nI desire nothing else, my God.\nI put my soul into your hands; I give it to you, my God, with all the love of my heart, because I love you, and because for me it is a need of love to give myself, to put myself into your hands without measure, with infinite confidence, for you are my Father. Amen."
+},
+{
+"id": "cpl-0095",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Letanía de la humildad (cardenal Rafael Merry del Val)",
+"back": "O Jesus! meek and humble of heart, Hear me.\nFrom the desire of being esteemed, Deliver me, Jesus.\nFrom the desire of being loved, Deliver me, Jesus.\nFrom the desire of being extolled, Deliver me, Jesus.\nFrom the fear of being humiliated, Deliver me, Jesus.\nFrom the fear of being despised, Deliver me, Jesus.\nFrom the fear of suffering rebukes, Deliver me, Jesus.\nThat others may be loved more than I, Jesus, grant me the grace to desire it. That others may increase and I may decrease, Jesus, grant me the grace to desire it. Amen."
+},
+{
+"id": "cpl-0095",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Litanies de l’humilité (cardinal Rafael Merry del Val)",
+"back": "O Jesus! meek and humble of heart, Hear me.\nFrom the desire of being esteemed, Deliver me, Jesus.\nFrom the desire of being loved, Deliver me, Jesus.\nFrom the desire of being extolled, Deliver me, Jesus.\nFrom the fear of being humiliated, Deliver me, Jesus.\nFrom the fear of being despised, Deliver me, Jesus.\nFrom the fear of suffering rebukes, Deliver me, Jesus.\nThat others may be loved more than I, Jesus, grant me the grace to desire it. That others may increase and I may decrease, Jesus, grant me the grace to desire it. Amen."
+},
+{
+"id": "cpl-0095",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Ladainha da humildade (cardeal Rafael Merry del Val)",
+"back": "O Jesus! meek and humble of heart, Hear me.\nFrom the desire of being esteemed, Deliver me, Jesus.\nFrom the desire of being loved, Deliver me, Jesus.\nFrom the desire of being extolled, Deliver me, Jesus.\nFrom the fear of being humiliated, Deliver me, Jesus.\nFrom the fear of being despised, Deliver me, Jesus.\nFrom the fear of suffering rebukes, Deliver me, Jesus.\nThat others may be loved more than I, Jesus, grant me the grace to desire it. That others may increase and I may decrease, Jesus, grant me the grace to desire it. Amen."
+},
+{
+"id": "cpl-0095",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Litanie dell’umiltà (cardinale Rafael Merry del Val)",
+"back": "O Jesus! meek and humble of heart, Hear me.\nFrom the desire of being esteemed, Deliver me, Jesus.\nFrom the desire of being loved, Deliver me, Jesus.\nFrom the desire of being extolled, Deliver me, Jesus.\nFrom the fear of being humiliated, Deliver me, Jesus.\nFrom the fear of being despised, Deliver me, Jesus.\nFrom the fear of suffering rebukes, Deliver me, Jesus.\nThat others may be loved more than I, Jesus, grant me the grace to desire it. That others may increase and I may decrease, Jesus, grant me the grace to desire it. Amen."
+},
+{
+"id": "cpl-0096",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Abandono en la Providencia (Mateo 6 y Salmo 54)",
+"back": "Be not solicitous therefore, saying, What shall we eat: or what shall we drink, or wherewith shall we be clothed? For after all these things do the heathens seek. For your Father knoweth that you have need of all these things. Seek ye therefore first the kingdom of God, and his justice, and all these things shall be added unto you. Cast your care upon the Lord, and he shall sustain you: he shall not suffer the just to waver for ever."
+},
+{
+"id": "cpl-0096",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Abandon à la Providence (Matthieu 6 et Psaume 54)",
+"back": "Be not solicitous therefore, saying, What shall we eat: or what shall we drink, or wherewith shall we be clothed? For after all these things do the heathens seek. For your Father knoweth that you have need of all these things. Seek ye therefore first the kingdom of God, and his justice, and all these things shall be added unto you. Cast your care upon the Lord, and he shall sustain you: he shall not suffer the just to waver for ever."
+},
+{
+"id": "cpl-0096",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Abandono à Providência (Mateus 6 e Salmo 54)",
+"back": "Be not solicitous therefore, saying, What shall we eat: or what shall we drink, or wherewith shall we be clothed? For after all these things do the heathens seek. For your Father knoweth that you have need of all these things. Seek ye therefore first the kingdom of God, and his justice, and all these things shall be added unto you. Cast your care upon the Lord, and he shall sustain you: he shall not suffer the just to waver for ever."
+},
+{
+"id": "cpl-0096",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Abbandono alla Provvidenza (Matteo 6 e Salmo 54)",
+"back": "Be not solicitous therefore, saying, What shall we eat: or what shall we drink, or wherewith shall we be clothed? For after all these things do the heathens seek. For your Father knoweth that you have need of all these things. Seek ye therefore first the kingdom of God, and his justice, and all these things shall be added unto you. Cast your care upon the Lord, and he shall sustain you: he shall not suffer the just to waver for ever."
+},
+{
+"id": "cpl-0097",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Silencio y paz (Isaías 30 y Filipenses 4)",
+"back": "If you return and be quiet, you shall be saved: in silence and in hope shall your strength be. Be nothing solicitous; but in every thing, by prayer and supplication, with thanksgiving, let your petitions be made known to God. And the peace of God, which surpasseth all understanding, keep your hearts and minds in Christ Jesus."
+},
+{
+"id": "cpl-0097",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Silence et paix (Isaïe 30 et Philippiens 4)",
+"back": "If you return and be quiet, you shall be saved: in silence and in hope shall your strength be. Be nothing solicitous; but in every thing, by prayer and supplication, with thanksgiving, let your petitions be made known to God. And the peace of God, which surpasseth all understanding, keep your hearts and minds in Christ Jesus."
+},
+{
+"id": "cpl-0097",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Silêncio e paz (Isaías 30 e Filipenses 4)",
+"back": "If you return and be quiet, you shall be saved: in silence and in hope shall your strength be. Be nothing solicitous; but in every thing, by prayer and supplication, with thanksgiving, let your petitions be made known to God. And the peace of God, which surpasseth all understanding, keep your hearts and minds in Christ Jesus."
+},
+{
+"id": "cpl-0097",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Silenzio e pace (Isaia 30 e Filippesi 4)",
+"back": "If you return and be quiet, you shall be saved: in silence and in hope shall your strength be. Be nothing solicitous; but in every thing, by prayer and supplication, with thanksgiving, let your petitions be made known to God. And the peace of God, which surpasseth all understanding, keep your hearts and minds in Christ Jesus."
+},
+{
+"id": "cpl-0099",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Cántico de Simeón (Nunc dimittis), Lucas 2,29-32",
+"back": "Now you dost dismiss your servant, O Lord, according to your word in peace; Because my eyes have seen your salvation, Which you hast prepared before the face of all peoples: A light to the revelation of the Gentiles, and the glory of your people Israel."
+},
+{
+"id": "cpl-0099",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Cantique de Siméon (Nunc dimittis), Luc 2, 29-32",
+"back": "Now you dost dismiss your servant, O Lord, according to your word in peace; Because my eyes have seen your salvation, Which you hast prepared before the face of all peoples: A light to the revelation of the Gentiles, and the glory of your people Israel."
+},
+{
+"id": "cpl-0099",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Cântico de Simeão (Nunc dimittis), Lucas 2,29-32",
+"back": "Now you dost dismiss your servant, O Lord, according to your word in peace; Because my eyes have seen your salvation, Which you hast prepared before the face of all peoples: A light to the revelation of the Gentiles, and the glory of your people Israel."
+},
+{
+"id": "cpl-0099",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Cantico di Simeone (Nunc dimittis), Luca 2,29-32",
+"back": "Now you dost dismiss your servant, O Lord, according to your word in peace; Because my eyes have seen your salvation, Which you hast prepared before the face of all peoples: A light to the revelation of the Gentiles, and the glory of your people Israel."
 },
 {
 "id": "cpl-0135",

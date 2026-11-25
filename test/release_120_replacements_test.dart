@@ -58,6 +58,12 @@ void main() {
       'to have Thee for their theme',
       'they have lifts instead',
       'I wish no more than this, O Lord',
+      'The fruit of silence is prayer',
+      'trusting You will leave me more destitute',
+      'Divine Jailor',
+      'dispose of it wholly according to',
+      'God will bury you in his arms',
+      'Stay with me, Lord, for it is necessary',
     ];
     for (final dynamic r in rows) {
       final String text = (r as Map<String, dynamic>)['text'] as String;

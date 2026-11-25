@@ -7,7 +7,7 @@ Written Wed 25 Nov 2026, Europe/London (GMT), on branch release/1.2. Tom’s dec
 **Caveats (please read):**
 - Fresh translations were made by us from the Latin (or Polish, Spanish, Umbrian) original as I know it; I did not check each Latin text against a printed edition today. A Latin-literate reviewer should compare them with the Missale Romanum (2002/1962), Liturgia Horarum and Rituale Romanum before the book goes to print.
 - Short liturgical formulas translate almost the same way whoever translates them; resemblance to the ICEL wording in a few phrases is unavoidable and is not copying.
-- Where the printed prayer was written in English by a publisher and has no Latin original (several Book of Blessings prayers, Catholic Charities, Pope Francis, Pope Leo XIV, the bishops’ conference prayer, the Faustina Diary 950 prayer, Thomas Merton), I could not translate an original, so the replacement is a different traditional prayer or Scripture passage for the same need. Each note says so, and the titles were changed where the old title no longer fits.
+- Where the printed prayer was written in English by a publisher and has no Latin original (several Book of Blessings prayers, Catholic Charities, Pope Francis, Pope Leo XIV, the bishops’ conference prayer, the Faustina Diary 950 prayer, Thomas Merton, the Sisters of Life’s Litany of Trust, St Teresa of Calcutta, Mother Angelica, and modern prayers wrongly or untraceably attributed to older saints), I could not translate an original, so the replacement is a different traditional prayer or Scripture passage for the same need. Each note says so, and the titles were changed where the old title no longer fits.
 - Douay-Rheims quotations in the Scripture section were checked word for word against the 1899 American edition (eBible.org engDRA, public domain); entries found in the second pass (part C) were taken directly from that text, and gaps inside a verse are marked with “…”.
 - Other traditional public-domain wording (the pre-1970 Creed, the traditional Act of Contrition, old missal prayers) is quoted from memory of the standard texts and should be proofread against a printed copy.
 - Not legal advice.
@@ -514,7 +514,75 @@ Graciously hear our prayers, O Lord, we beseech You, that as our faith in Your S
 ```
 
 
-## Other publishers (Marian Fathers, ICS, Vatican/LEV, Catholic Charities USA, bishops’ conference, Thomas Merton, Prisons Week) (22)
+## Other publishers and modern authors (Marian Fathers, ICS, Vatican/LEV, Catholic Charities USA, bishops’ conference, Thomas Merton, Prisons Week, Sisters of Life, Missionaries of Charity, EWTN, Fr Puhl’s Spiritual Exercises) (28)
+
+### cpl-0036 · printed p. 38 (PDF p. 48) · Strength, Courage and Endurance › 5. Prayer During Suffering
+
+- **Printed title:** The Suscipe (St. Ignatius of Loyola)
+- **Printed text was:** Louis J. Puhl, SJ, The Spiritual Exercises of St. Ignatius (1951), still in copyright in the UK
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). St Ignatius of Loyola (1491–1556), Spiritual Exercises 234, “Tomad, Señor, y recibid”.
+- **Credit line in the app:** Our translation from the Spanish (St Ignatius of Loyola)
+
+```text
+Take, Lord, and receive all my liberty, my memory, my understanding and all my will, all that I have and possess. You gave it to me; to you, Lord, I return it. All is yours: dispose of it entirely according to your will. Give me your love and your grace, for that is enough for me.
+```
+
+**New note (“About this prayer”):** The Suscipe closes the Contemplation to Attain Love in the Spiritual Exercises: everything we have is God’s gift, so we give it all back and ask only for His love and grace. The book’s wording follows Fr Puhl’s 1951 translation, which is still in copyright, so the app gives its own translation of St Ignatius’ Spanish.
+
+### cpl-0089 · printed p. 102 (PDF p. 112) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer for Panic
+
+- **Printed title:** Litany of Trust (Selected Invocations) — Sr. Faustina Maria Pia, SV
+- **New title:** Prayer of Trust (Psalms 55 and 30)
+- **Printed text was:** Sr Faustina Maria Pia, SV, Litany of Trust © Sisters of Life
+- **Replacement:** Traditional public-domain wording. Psalms 55:4–5 and 30:2 (Douay numbering), Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+From the height of the day I shall fear: but I will trust in thee. In God I will praise my words, in God I have put my trust: I will not fear what flesh can do against me. In thee, O Lord, have I hoped, let me never be confounded: deliver me in thy justice.
+```
+
+**New note (“About this prayer”):** Two psalms of trust: when fear comes, the psalmist trusts in God and will not fear what flesh can do. The book prints extracts from the Litany of Trust, which is copyrighted by the Sisters of Life, so the app gives these psalm verses instead.
+
+### cpl-0093 · printed p. 106 (PDF p. 116) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer for Stress
+
+- **Printed title:** Suscipe ("Take, Lord, Receive") — St. Ignatius of Loyola
+- **Printed text was:** Modernised form of Louis J. Puhl, SJ, The Spiritual Exercises of St. Ignatius (1951), still in copyright in the UK
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). St Ignatius of Loyola (1491–1556), Spiritual Exercises 234, “Tomad, Señor, y recibid”.
+- **Credit line in the app:** Our translation from the Spanish (St Ignatius of Loyola)
+
+```text
+Take, Lord, and receive all my liberty, my memory, my understanding and all my will, all that I have and possess. You gave it to me; to you, Lord, I return it. All is yours: dispose of it entirely according to your will. Give me your love and your grace, for that is enough for me. Amen.
+```
+
+**New note (“About this prayer”):** The Suscipe (printed a second time in the book): everything we have is God’s gift, so we give it all back and ask only for His love and grace. The book’s wording follows Fr Puhl’s 1951 translation, which is still in copyright, so the app gives its own translation of St Ignatius’ Spanish, as for cpl-0036.
+
+### cpl-0097 · printed p. 110 (PDF p. 120) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer for Peace of Mind
+
+- **Printed title:** Peace Prayer — St. Teresa of Calcutta
+- **New title:** Silence and Peace (Isaiah 30 and Philippians 4)
+- **Printed text was:** St Teresa of Calcutta, “The fruit of silence is prayer…” © Missionaries of Charity
+- **Replacement:** Traditional public-domain wording. Isaiah 30:15 and Philippians 4:6–7, Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+If you return and be quiet, you shall be saved: in silence and in hope shall your strength be. Be nothing solicitous; but in every thing, by prayer and supplication, with thanksgiving, let your petitions be made known to God. And the peace of God, which surpasseth all understanding, keep your hearts and minds in Christ Jesus.
+```
+
+**New note (“About this prayer”):** In silence and hope is our strength, and the peace of God keeps the hearts of those who pray. The book prints words of St Teresa of Calcutta, which are copyrighted by the Missionaries of Charity, so the app gives these Scripture verses instead.
+
+### cpl-0136 · printed p. 141 (PDF p. 151) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer During Burnout
+
+- **Printed title:** Prayer During Burnout
+- **New title:** Prayer in Burnout (Matthew 11 and Isaiah 40)
+- **Printed text was:** Mother Angelica, prayer in times of discouragement © EWTN
+- **Replacement:** Traditional public-domain wording. Matthew 11:28–30 and Isaiah 40:29, 31, Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+Come to me, all you that labour, and are burdened, and I will refresh you. Take up my yoke upon you, and learn of me, because I am meek, and humble of heart: and you shall find rest to your souls. For my yoke is sweet and my burden light. It is he that giveth strength to the weary, and increaseth force and might to them that are not. But they that hope in the Lord shall renew their strength, they shall take wings as eagles, they shall run and not be weary, they shall walk and not faint.
+```
+
+**New note (“About this prayer”):** Christ calls all who labour and are burdened to come to Him for rest, and Isaiah promises that those who hope in the Lord will renew their strength. The book prints a prayer by Mother Angelica, which is copyrighted, so the app gives these Scripture passages instead.
 
 ### cpl-0191 · printed p. 169 (PDF p. 179) · GUIDANCE AND WISDOM PRAYERS › Prayer for Discernment
 
@@ -610,6 +678,19 @@ Praised be You, my Lord, with all Your creatures. Praised be You, my Lord, for o
 ```text
 Live in faith and hope, even though it be in darkness, for in that darkness God shelters the soul. Cast your care upon God, for He holds you and will not forget you. Do not think that He is leaving you alone, for that would be to wrong Him.
 ```
+
+### cpl-0473 · printed p. 309 (PDF p. 319) · WORK AND FINANCES PRAYERS › Prayer for Generosity
+
+- **Printed title:** Prayer of St. Ignatius (Suscipe)
+- **Printed text was:** Modernised form of Louis J. Puhl, SJ, The Spiritual Exercises of St. Ignatius (1951), still in copyright in the UK
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). St Ignatius of Loyola (1491–1556), Spiritual Exercises 234, “Tomad, Señor, y recibid”.
+- **Credit line in the app:** Our translation from the Spanish (St Ignatius of Loyola)
+
+```text
+Take, Lord, and receive all my liberty, my memory, my understanding and all my will, all that I have and possess. You gave it to me; to you, Lord, I return it. All is yours: dispose of it entirely according to your will. Give me your love and your grace, for that is enough for me. Amen.
+```
+
+**New note (“About this prayer”):** The Suscipe (printed a third time in the book): everything we have is God’s gift, so we give it all back and ask only for His love and grace. The book’s wording follows Fr Puhl’s 1951 translation, which is still in copyright, so the app gives its own translation of St Ignatius’ Spanish, as for cpl-0036.
 
 ### cpl-0637 · printed p. 406 (PDF p. 416) · SOCIETY AND THE WORLD PRAYERS › Prayer for Peace
 
@@ -1775,7 +1856,7 @@ But the souls of the just are in the hand of God, and the torment of death shall
 ```
 
 
-## Texts whose owner could not be traced, and the Book of Common Prayer General Thanksgiving (treated as copyrighted; replaced 25 Nov) (26)
+## Texts whose owner could not be traced, and the Book of Common Prayer General Thanksgiving (treated as copyrighted; replaced 25 Nov) (40)
 
 ### cpl-0023 · printed p. 25 (PDF p. 35) · Strength, Courage and Endurance › 1. Prayer for Strength
 
@@ -1827,6 +1908,62 @@ I want to look for a way of going to Heaven by a little way, very straight, very
 
 **New note (“About this prayer”):** St Thérèse describes her “little way”: instead of climbing the steep stairs of perfection, she lets Jesus lift her in His arms like the new lifts of her day. The book prints an English translation whose rights could not be confirmed, so the app gives the app’s own translation of her French.
 
+### cpl-0079 · printed p. 88 (PDF p. 98) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer for Depression
+
+- **Printed title:** Prayer against Depression (Saint Ignatius of Loyola)
+- **New title:** Prayer in Darkness (Psalms 41, 22 and 26)
+- **Printed text was:** Modern English prayer attributed to St Ignatius of Loyola; no original found (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Psalms 41:6–7, 22:4 and 26:1 (Douay numbering), Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+Why art thou sad, O my soul? and why dost thou trouble me? Hope in God, for I will still give praise to him: the salvation of my countenance, and my God. For though I should walk in the midst of the shadow of death, I will fear no evils, for thou art with me. Thy rod and thy staff, they have comforted me. The Lord is my light and my salvation, whom shall I fear? The Lord is the protector of my life: of whom shall I be afraid?
+```
+
+**New note (“About this prayer”):** Three psalms for when everything seems dark: the soul that asks itself why it is sad, the shadow of death walked through with the Lord, and the Lord as light and salvation. The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.
+
+### cpl-0080 · printed p. 89 (PDF p. 99) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer for Depression
+
+- **Printed title:** Prayer to St. Dymphna (Patron Saint of Mental Illness and Nervous Disorders)
+- **New title:** Prayer for the Troubled in Mind (Psalms 33 and 146), with St Dymphna
+- **Printed text was:** 20th-century prayer to St Dymphna (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Psalms 33:19 and 146:3 (Douay numbering), with the invocation of St Dymphna, Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+The Lord is nigh unto them that are of a contrite heart: and he will save the humble of spirit. Who healeth the broken of heart, and bindeth up their bruises. Saint Dymphna, pray for us.
+```
+
+**New note (“About this prayer”):** The Lord is near to the broken-hearted and binds up their wounds; St Dymphna is the traditional patron of those with mental illness. The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.
+
+### cpl-0081 · printed p. 90 (PDF p. 100) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer for Depression
+
+- **Printed title:** Stay with Me, Lord (Prayer After Holy Communion)
+- **New title:** Stay with Us, Lord (Luke 24 and John 15)
+- **Printed text was:** English translation of the prayer attributed to St Pio of Pietrelcina, translator untraced (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Luke 24:29 and John 15:4–5, Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+Stay with us, because it is towards evening, and the day is now far spent. Abide in me, and I in you. As the branch cannot bear fruit of itself, unless it abide in the vine, so neither can you, unless you abide in me. I am the vine: you the branches: he that abideth in me, and I in him, the same beareth much fruit: for without me you can do nothing.
+```
+
+**New note (“About this prayer”):** The disciples at Emmaus beg the risen Lord to stay with them, and in John 15 He asks us to abide in Him as branches in the vine. The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.
+
+### cpl-0083 · printed p. 92 (PDF p. 102) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer for Anxiety
+
+- **Printed title:** The Prayer of St. Francis de Sales
+- **New title:** Do Not Fear Tomorrow (Matthew 6, 1 Peter 5 and Isaiah 41)
+- **Printed text was:** English version of a letter of St Francis de Sales, translator untraced (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Matthew 6:34, 1 Peter 5:7 and Isaiah 41:10, Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+Be not therefore solicitous for tomorrow; for the morrow will be solicitous for itself. Sufficient for the day is the evil thereof. Casting all your care upon him, for he hath care of you. Fear not, for I am with thee: turn not aside, for I am thy God: I have strengthened thee, and have helped thee, and the right hand of my just one hath upheld thee.
+```
+
+**New note (“About this prayer”):** Christ tells us not to be anxious about tomorrow, St Peter tells us to cast every care on God, and Isaiah hears God promise to hold us up. The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.
+
 ### cpl-0084 · printed p. 93 (PDF p. 103) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer for Anxiety
 
 - **Printed title:** Let Nothing Disturb You (Nada Te Turbe) — St. Teresa of Ávila
@@ -1845,6 +1982,19 @@ God alone suffices.
 ```
 
 **New note (“About this prayer”):** St Teresa of Ávila’s lines from her breviary (printed a second time in the book, here for anxious moments): everything passes, God does not change, and whoever has God lacks nothing. The book prints a modern English translation whose translator could not be traced, so the app gives the app’s own translation of her Spanish, as for cpl-0023.
+
+### cpl-0088 · printed p. 102 (PDF p. 112) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer for Panic
+
+- **Printed title:** Prayer of St. Anselm — Seeking God Amid Fear
+- **Printed text was:** Modern English translation of the Proslogion, translator untraced (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. St Anselm of Canterbury (1033–1109), Proslogion, chapter 1.
+- **Credit line in the app:** St Anselm, Proslogion 1, translated by S. N. Deane (1903), public domain
+
+```text
+Teach me to seek Thee, and reveal Thyself to me when I seek Thee; for I cannot seek Thee, except Thou teach me, nor find Thee, except Thou reveal Thyself. Let me seek Thee in longing, let me long for Thee in seeking; let me find Thee in love, and love Thee in finding.
+```
+
+**New note (“About this prayer”):** The close of the first chapter of St Anselm’s Proslogion, a prayer of someone who longs for God and fears He is far away. The book prints a modern translation whose translator could not be traced, so the app gives Deane’s 1903 public-domain translation, as in “Teach Me to Seek Thee” (cpl-0044).
 
 ### cpl-0092 · printed p. 105 (PDF p. 115) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer for Stress
 
@@ -1865,6 +2015,90 @@ I put my soul into your hands; I give it to you, my God, with all the love of my
 
 **New note (“About this prayer”):** St Charles de Foucauld’s prayer of abandonment (printed a second time in the book, here for times of worry): a complete handing over of oneself to the Father. The book prints a modern English translation whose translator could not be traced, so the app gives the app’s own translation of the French, as for cpl-0033.
 
+### cpl-0096 · printed p. 109 (PDF p. 119) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer for Stress
+
+- **Printed title:** Prayer of Abandonment to Divine Providence
+- **New title:** Abandonment to Providence (Matthew 6 and Psalm 54)
+- **Printed text was:** Modern English prayer attributed to Jean-Pierre de Caussade, SJ; no original found (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Matthew 6:31–33 and Psalm 54:23 (Douay numbering), Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+Be not solicitous therefore, saying, What shall we eat: or what shall we drink, or wherewith shall we be clothed? For after all these things do the heathens seek. For your Father knoweth that you have need of all these things. Seek ye therefore first the kingdom of God, and his justice, and all these things shall be added unto you. Cast thy care upon the Lord, and he shall sustain thee: he shall not suffer the just to waver for ever.
+```
+
+**New note (“About this prayer”):** Christ’s teaching on trusting the Father’s providence, and the psalm that tells us to cast our care upon the Lord. The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.
+
+### cpl-0103 · printed p. 116 (PDF p. 126) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer for Loneliness
+
+- **Printed title:** Prayer of Trust by St. Claude de la Colombière
+- **New title:** Prayer of Trust (Psalms 61 and 4)
+- **Printed text was:** Modern English translation of St Claude de la Colombière’s act of confidence, translator untraced (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Psalms 61:2–3, 8–9 and 4:10 (Douay numbering), Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+Shall not my soul be subject to God? for from him is my salvation. For he is my God and my saviour: he is my protector, I shall be moved no more. In God is my salvation and my glory: he is the God of my help, and my hope is in God. Trust in him, all ye congregation of people: pour out your hearts before him. God is our helper for ever. For thou, O Lord, singularly hast settled me in hope.
+```
+
+**New note (“About this prayer”):** The psalmist rests his whole hope in God; the last line, “Thou, O Lord, singularly hast settled me in hope”, is the verse St Claude de la Colombière quotes in his act of confidence (see cpl-0071). The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.
+
+### cpl-0111 · printed p. 124 (PDF p. 134) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer for Heartbreak
+
+- **Printed title:** Prayer for Consolation in Tribulation – St. Augustine
+- **New title:** Consolation in Tribulation (2 Corinthians 1 and Psalm 45)
+- **Printed text was:** Modern English prayer attributed to St Augustine; no original found (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. 2 Corinthians 1:3–4 and Psalm 45:2 (Douay numbering), Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+Blessed be the God and Father of our Lord Jesus Christ, the Father of mercies, and the God of all comfort. Who comforteth us in all our tribulation; that we also may be able to comfort them who are in all distress, by the exhortation wherewith we also are exhorted by God. Our God is our refuge and strength: a helper in troubles, which have found us exceedingly.
+```
+
+**New note (“About this prayer”):** St Paul blesses the God of all comfort who comforts us in every tribulation, and the psalm calls God our refuge and strength. The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.
+
+### cpl-0112 · printed p. 124 (PDF p. 134) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer After Betrayal
+
+- **Printed title:** Prayer for Enemies and Betrayers – St. Francis de Sales
+- **New title:** Prayer for Enemies (Luke 6 and Colossians 3)
+- **Printed text was:** Modern English prayer attributed to St Francis de Sales; no original found (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Luke 6:27–28 and Colossians 3:13, Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+But I say to you that hear: Love your enemies, do good to them that hate you. Bless them that curse you, and pray for them that calumniate you. Bearing with one another, and forgiving one another, if any have a complaint against another: even as the Lord hath forgiven you, so do you also.
+```
+
+**New note (“About this prayer”):** Christ commands us to love and pray for our enemies, and St Paul to forgive as the Lord has forgiven us. The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.
+
+### cpl-0119 · printed p. 130 (PDF p. 140) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer for Hope
+
+- **Printed title:** Prayer for Hope Amid Trials – St. Thomas Aquinas
+- **New title:** Hope amid Trials (Romans 5 and Psalm 26)
+- **Printed text was:** Modern English prayer attributed to St Thomas Aquinas; no original found (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Romans 5:3–5 and Psalm 26:14 (Douay numbering), Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+And not only so; but we glory also in tribulations, knowing that tribulation worketh patience; and patience trial; and trial hope; and hope confoundeth not: because the charity of God is poured forth in our hearts, by the Holy Ghost, who is given to us. Expect the Lord, do manfully, and let thy heart take courage, and wait thou for the Lord.
+```
+
+**New note (“About this prayer”):** St Paul shows how tribulation leads through patience to a hope that does not disappoint, and the psalm bids us take courage and wait for the Lord. The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.
+
+### cpl-0121 · printed p. 131 (PDF p. 141) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer for Joy
+
+- **Printed title:** Prayer to St. Philip Neri (Patron of Joy)
+- **New title:** Prayer for Joy (Philippians 4), with St Philip Neri
+- **Printed text was:** Modern prayer to St Philip Neri (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Philippians 4:4–7, with the invocation of St Philip Neri, Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+Rejoice in the Lord always; again, I say, rejoice. Let your modesty be known to all men. The Lord is nigh. Be nothing solicitous; but in every thing, by prayer and supplication, with thanksgiving, let your petitions be made known to God. And the peace of God, which surpasseth all understanding, keep your hearts and minds in Christ Jesus. Saint Philip Neri, pray for us.
+```
+
+**New note (“About this prayer”):** St Paul’s call to rejoice always, for the Lord is near, the passage the book’s prayer is built on; St Philip Neri is the saint of Christian joy. The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.
+
 ### cpl-0123 · printed p. 132 (PDF p. 142) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer for Joy
 
 - **Printed title:** Prayer of St. Gregory the Great for Easter Joy
@@ -1878,6 +2112,47 @@ O God, who on this day, through Your only-begotten Son, conquered death and open
 ```
 
 **New note (“About this prayer”):** The Collect of Easter Sunday, found already in the Gregorian Sacramentary: on this day Christ conquered death and opened the gate of eternal life. The book prints a modern English prayer attributed to St Gregory the Great whose source could not be traced, so the app gives this ancient Easter prayer in its own translation from the Latin.
+
+### cpl-0124 · printed p. 133 (PDF p. 143) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer Against Despair
+
+- **Printed title:** Prayer of St. Claude de la Colombière for Those Suffering Despair
+- **New title:** Against Despair (Ezekiel 33 and 1 Timothy 1)
+- **Printed text was:** Modern English translation of words of St Claude de la Colombière, translator untraced (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Ezekiel 33:11 and 1 Timothy 1:15–16, Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+As I live, saith the Lord God, I desire not the death of the wicked, but that the wicked turn from his way, and live. A faithful saying, and worthy of all acceptation, that Christ Jesus came into this world to save sinners, of whom I am the chief. But for this cause have I obtained mercy: that in me first Christ Jesus might shew forth all patience, for the information of them that shall believe in him unto life everlasting.
+```
+
+**New note (“About this prayer”):** God desires that the sinner turn and live, and St Paul, “the chief of sinners”, says he obtained mercy as an example of Christ’s patience, the same thought as St Claude de la Colombière’s words in the book. The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.
+
+### cpl-0131 · printed p. 138 (PDF p. 148) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer for Rest
+
+- **Printed title:** Night Prayer of St. Bridget of Sweden
+- **New title:** Night Prayer (Psalms 138 and 4)
+- **Printed text was:** Modern English prayer attributed to St Bridget of Sweden, translator untraced (owner untraced, so treated as copyrighted)
+- **Replacement:** Traditional public-domain wording. Psalms 138:11–12 and 4:9–10 (Douay numbering), Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+And I said: Perhaps darkness shall cover me: and night shall be my light in my pleasures. But darkness shall not be dark to thee, and night shall be light as day: the darkness thereof, and the light thereof are alike to thee. In peace in the selfsame I will sleep, and I will rest: for thou, O Lord, singularly hast settled me in hope.
+```
+
+**New note (“About this prayer”):** For God the night is as bright as the day, and the psalm of Compline ends: in peace I will sleep and rest, for the Lord has settled me in hope. The book prints a modern prayer whose author or translator could not be traced, so it is treated as copyrighted and the app gives this Scripture passage instead.
+
+### cpl-0133 · printed p. 139 (PDF p. 149) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer for Better Sleep
+
+- **Printed title:** Traditional Prayer for Peaceful Sleep
+- **Printed text was:** English translation from an Eastern prayer book, translator untraced (owner untraced, so treated as copyrighted)
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). Byzantine prayers before sleep, “Κύριε ὁ Θεὸς ἡμῶν, ὅσα ἥμαρτον ἐν ταύτῃ τῇ ἡμέρᾳ”.
+- **Credit line in the app:** Our translation from the Greek (Byzantine evening prayers)
+
+```text
+O Lord our God, in whatever I have sinned this day in word, deed and thought, forgive me, for you are good and love mankind. Give me peaceful and untroubled sleep. Send your guardian angel to shelter me and guard me from all evil. For you are the guardian of our souls and bodies, and to you we give glory, to the Father and to the Son and to the Holy Spirit, now and for ever, and to the ages of ages. Amen.
+```
+
+**New note (“About this prayer”):** A prayer from the Byzantine prayers before sleep, used by Eastern Catholics and Orthodox alike: forgiveness for the day, peaceful sleep and the protection of the guardian angel. The book prints an English translation whose translator could not be traced, so the app gives its own translation of the Greek.
 
 ### cpl-0335 · printed p. 238 (PDF p. 248) · GRATITUDE AND THANKSGIVING PRAYERS › Prayer of Thanksgiving
 
@@ -2207,7 +2482,7 @@ O Lord Jesus, I accept this sleep in the love with which Thou didst sanctify it 
 
 ## App-only changes (not in the book)
 
-The app’s own small library (lib/data/prayer_library.dart) also used copyrighted wording, now replaced: Psalm 23 (King James Version) and the Magnificat, Benedictus and Nunc Dimittis (Book of Common Prayer 1662 wording; Crown rights in the UK) now follow the Douay-Rheims Bible, the Te Deum is our own translation from the Latin and the Canticle of the Sun our own translation from the Umbrian; the Nicene Creed (traditional public-domain text, as cpl-0015), Compline (our translation of “In manus tuas” and “Salva nos”), the Confiteor (our translation of the Latin of the Order of Mass, replacing ICEL 2010), Psalm 4 (Douay-Rheims, replacing NRSV) and the Divine Mercy Chaplet (our translation from St Faustina’s Polish, replacing the Marian Fathers’ wording).
+The app’s own small library (lib/data/prayer_library.dart) also used copyrighted wording, now replaced: Psalm 23 (King James Version) and the Magnificat, Benedictus and Nunc Dimittis (Book of Common Prayer 1662 wording; Crown rights in the UK) now follow the Douay-Rheims Bible, the Te Deum is our own translation from the Latin, the Suscipe (Fr Puhl’s 1951 wording) our own translation from the Spanish and the Canticle of the Sun our own translation from the Umbrian; the Nicene Creed (traditional public-domain text, as cpl-0015), Compline (our translation of “In manus tuas” and “Salva nos”), the Confiteor (our translation of the Latin of the Order of Mass, replacing ICEL 2010), Psalm 4 (Douay-Rheims, replacing NRSV) and the Divine Mercy Chaplet (our translation from St Faustina’s Polish, replacing the Marian Fathers’ wording).
 
 
 ## Credit lines for the book’s copyright page
