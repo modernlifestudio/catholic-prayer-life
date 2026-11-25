@@ -309,7 +309,7 @@ void main() {
       expect(PrayerL10n.isTranslated(byId('cpl-0015')), isFalse);
       expect(PrayerL10n.isTranslated(byId('cpl-0017')), isFalse);
       expect(PrayerL10n.isTranslated(byId('cpl-0008')), isFalse, reason: 'Latin stays Latin');
-      expect(PrayerL10n.isTranslated(byId('cpl-0139')), isFalse);
+      expect(PrayerL10n.isTranslated(byId('cpl-0123')), isFalse, reason: 'uncertain item awaiting decision stays English');
       UiCopy.debugSystemCode = 'en';
       expect(PrayerL10n.shown(ourFather).title, 'Our Father');
     });

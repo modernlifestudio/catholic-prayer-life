@@ -9,7 +9,8 @@ cp /workspace/aso/localisation-review-log.md /workspace/prayer-life-1.0.2/src/do
 cd /workspace/prayer-life-1.0.2/src
 export PATH=/home/box/sdk/flutter/bin:$PATH
 flutter analyze 2>&1 | tail -1
-flutter test 2>&1 | tail -1
+flutter test > /tmp/finish_test.txt 2>&1 || { tail -5 /tmp/finish_test.txt; echo 'TESTS FAILED - not committing'; exit 1; }
+tail -1 /tmp/finish_test.txt
 git add -A
 git commit -qm "Machine-translate $1 (es/fr/pt/it, checked, logged as machine, reviewed: no)"
 git log --oneline | head -1
