@@ -3294,46 +3294,38 @@
 {
 "id": "cpl-0181",
 "lang": "es",
-"ok": false,
+"ok": true,
 "recall": 1.0,
-"problems": [
-"sentences 3≠4"
-],
+"problems": [],
 "title": "Oración tradicional por los moribundos",
-"back": "Go forth, Christian soul, from this world, in the name of God the Father almighty, who created you; in the name of Jesus Christ, the Son of the living God, who suffered for you; in the name of the Holy Spirit, who was poured out upon you. May your place be in peace this day, and your dwelling in holy Zion, with the holy Mother of God, the Virgin Mary, with blessed Joseph, and with all the Angels and Saints of God. Through Christ our Lord. Amen."
+"back": "Go forth, Christian soul, from this world, in the name of God the Father almighty, who created you; in the name of Jesus Christ, the Son of the living God, who suffered for you; in the name of the Holy Spirit, who was poured out upon you. May your place be in peace this day, and your dwelling with God in holy Zion, with the holy Mother of God, the Virgin Mary, with blessed Joseph, and with all the Angels and Saints of God. Amen."
 },
 {
 "id": "cpl-0181",
 "lang": "fr",
-"ok": false,
+"ok": true,
 "recall": 1.0,
-"problems": [
-"sentences 3≠4"
-],
+"problems": [],
 "title": "Prière traditionnelle pour les mourants",
-"back": "Go forth, Christian soul, from this world, in the name of God the Father almighty, who created you; in the name of Jesus Christ, the Son of the living God, who suffered for you; in the name of the Holy Spirit, who was poured out upon you. May your place be in peace this day, and your dwelling in holy Zion, with the holy Mother of God, the Virgin Mary, with blessed Joseph, and with all the Angels and Saints of God. Through Christ our Lord. Amen."
+"back": "Go forth, Christian soul, from this world, in the name of God the Father almighty, who created you; in the name of Jesus Christ, the Son of the living God, who suffered for you; in the name of the Holy Spirit, who was poured out upon you. May your place be in peace this day, and your dwelling with God in holy Zion, with the holy Mother of God, the Virgin Mary, with blessed Joseph, and with all the Angels and Saints of God. Amen."
 },
 {
 "id": "cpl-0181",
 "lang": "pt",
-"ok": false,
+"ok": true,
 "recall": 1.0,
-"problems": [
-"sentences 3≠4"
-],
+"problems": [],
 "title": "Oração tradicional pelos moribundos",
-"back": "Go forth, Christian soul, from this world, in the name of God the Father almighty, who created you; in the name of Jesus Christ, the Son of the living God, who suffered for you; in the name of the Holy Spirit, who was poured out upon you. May your place be in peace this day, and your dwelling in holy Zion, with the holy Mother of God, the Virgin Mary, with blessed Joseph, and with all the Angels and Saints of God. Through Christ our Lord. Amen."
+"back": "Go forth, Christian soul, from this world, in the name of God the Father almighty, who created you; in the name of Jesus Christ, the Son of the living God, who suffered for you; in the name of the Holy Spirit, who was poured out upon you. May your place be in peace this day, and your dwelling with God in holy Zion, with the holy Mother of God, the Virgin Mary, with blessed Joseph, and with all the Angels and Saints of God. Amen."
 },
 {
 "id": "cpl-0181",
 "lang": "it",
-"ok": false,
+"ok": true,
 "recall": 1.0,
-"problems": [
-"sentences 3≠4"
-],
+"problems": [],
 "title": "Preghiera tradizionale per i morenti",
-"back": "Go forth, Christian soul, from this world, in the name of God the Father almighty, who created you; in the name of Jesus Christ, the Son of the living God, who suffered for you; in the name of the Holy Spirit, who was poured out upon you. May your place be in peace this day, and your dwelling in holy Zion, with the holy Mother of God, the Virgin Mary, with blessed Joseph, and with all the Angels and Saints of God. Through Christ our Lord. Amen."
+"back": "Go forth, Christian soul, from this world, in the name of God the Father almighty, who created you; in the name of Jesus Christ, the Son of the living God, who suffered for you; in the name of the Holy Spirit, who was poured out upon you. May your place be in peace this day, and your dwelling with God in holy Zion, with the holy Mother of God, the Virgin Mary, with blessed Joseph, and with all the Angels and Saints of God. Amen."
 },
 {
 "id": "cpl-0178",
@@ -22426,7 +22418,7 @@
 "recall": 1.0,
 "problems": [],
 "title": "Oración de san Ambrosio antes de la Misa",
-"back": "To the table of Your most sweet banquet, O loving Lord Jesus Christ, I, a sinner, presuming nothing on my own merits but trusting in Your mercy and goodness, approach with fear and trembling. Amen."
+"back": "To the table of Your most sweet banquet, O loving Lord Jesus Christ, I, a sinner, presuming nothing on my own merits but trusting in Your mercy and goodness, fear and tremble to approach. Amen."
 },
 {
 "id": "cpl-0515",
@@ -22435,7 +22427,7 @@
 "recall": 1.0,
 "problems": [],
 "title": "Prière de saint Ambroise avant la messe",
-"back": "To the table of Your most sweet banquet, O loving Lord Jesus Christ, I, a sinner, presuming nothing on my own merits but trusting in Your mercy and goodness, approach with fear and trembling. Amen."
+"back": "To the table of Your most sweet banquet, O loving Lord Jesus Christ, I, a sinner, presuming nothing on my own merits but trusting in Your mercy and goodness, fear and tremble to approach. Amen."
 },
 {
 "id": "cpl-0515",
@@ -22444,7 +22436,7 @@
 "recall": 1.0,
 "problems": [],
 "title": "Oração de Santo Ambrósio antes da Missa",
-"back": "To the table of Your most sweet banquet, O loving Lord Jesus Christ, I, a sinner, presuming nothing on my own merits but trusting in Your mercy and goodness, approach with fear and trembling. Amen."
+"back": "To the table of Your most sweet banquet, O loving Lord Jesus Christ, I, a sinner, presuming nothing on my own merits but trusting in Your mercy and goodness, fear and tremble to approach. Amen."
 },
 {
 "id": "cpl-0515",
@@ -22453,7 +22445,7 @@
 "recall": 1.0,
 "problems": [],
 "title": "Preghiera di sant’Ambrogio prima della Messa",
-"back": "To the table of Your most sweet banquet, O loving Lord Jesus Christ, I, a sinner, presuming nothing on my own merits but trusting in Your mercy and goodness, approach with fear and trembling. Amen."
+"back": "To the table of Your most sweet banquet, O loving Lord Jesus Christ, I, a sinner, presuming nothing on my own merits but trusting in Your mercy and goodness, fear and tremble to approach. Amen."
 },
 {
 "id": "cpl-0516",
@@ -24148,194 +24140,6 @@
 "back": "Amen, amen I say to you: if you ask the Father any thing in my name, he will give it you. But he that shall persevere to the end, he shall be saved."
 },
 {
-"id": "cpl-0139",
-"lang": "es",
-"ok": true,
-"recall": 0.8,
-"problems": [],
-"title": "Oración por la curación física",
-"back": "Look down, O Lord, upon your servant N., who is suffering in bodily sickness, and refresh the soul you created, so that, made better by his/her chastening, he/she may soon know himself/herself saved by your healing. Through Christ our Lord. Amen."
-},
-{
-"id": "cpl-0139",
-"lang": "fr",
-"ok": true,
-"recall": 0.8,
-"problems": [],
-"title": "Prière pour la guérison physique",
-"back": "Look down, O Lord, upon your servant N., who is suffering in bodily sickness, and refresh the soul you created, so that, made better by his/her chastening, he/she may soon know himself/herself saved by your healing. Through Christ our Lord. Amen."
-},
-{
-"id": "cpl-0139",
-"lang": "pt",
-"ok": true,
-"recall": 0.8,
-"problems": [],
-"title": "Oração pela cura física",
-"back": "Look down, O Lord, upon your servant N., who is suffering in bodily sickness, and refresh the soul you created, so that, made better by his/her chastening, he/she may soon know himself/herself saved by your healing. Through Christ our Lord. Amen."
-},
-{
-"id": "cpl-0139",
-"lang": "it",
-"ok": true,
-"recall": 0.8,
-"problems": [],
-"title": "Preghiera per la guarigione fisica",
-"back": "Look down, O Lord, upon your servant N., who is suffering in bodily sickness, and refresh the soul you created, so that, made better by his/her chastening, he/she may soon know himself/herself saved by your healing. Through Christ our Lord. Amen."
-},
-{
-"id": "cpl-0692",
-"lang": "es",
-"ok": false,
-"recall": 1.0,
-"problems": [
-"sentences 3≠4"
-],
-"title": "Oración de san León Magno sobre la Natividad",
-"back": "Recognise, O Christian, your dignity, and, having been made a sharer in the divine nature, do not return by unworthy conduct to your former baseness. Remember of what Head and of what Body you are a member. Recall that you have been rescued from the power of darkness and brought over into the light and kingdom of God. Amen."
-},
-{
-"id": "cpl-0692",
-"lang": "fr",
-"ok": false,
-"recall": 1.0,
-"problems": [
-"sentences 3≠4"
-],
-"title": "Prière de saint Léon le Grand sur la Nativité",
-"back": "Recognise, O Christian, your dignity, and, having been made a sharer in the divine nature, do not return by unworthy conduct to your former baseness. Remember of what Head and of what Body you are a member. Recall that you have been rescued from the power of darkness and brought over into the light and kingdom of God. Amen."
-},
-{
-"id": "cpl-0692",
-"lang": "pt",
-"ok": false,
-"recall": 1.0,
-"problems": [
-"sentences 3≠4"
-],
-"title": "Oração de São Leão Magno sobre a Natividade",
-"back": "Recognise, O Christian, your dignity, and, having been made a sharer in the divine nature, do not return by unworthy conduct to your former baseness. Remember of what Head and of what Body you are a member. Recall that you have been rescued from the power of darkness and brought over into the light and kingdom of God. Amen."
-},
-{
-"id": "cpl-0692",
-"lang": "it",
-"ok": false,
-"recall": 1.0,
-"problems": [
-"sentences 3≠4"
-],
-"title": "Preghiera di san Leone Magno sul Natale",
-"back": "Recognise, O Christian, your dignity, and, having been made a sharer in the divine nature, do not return by unworthy conduct to your former baseness. Remember of what Head and of what Body you are a member. Recall that you have been rescued from the power of darkness and brought over into the light and kingdom of God. Amen."
-},
-{
-"id": "cpl-0175",
-"lang": "es",
-"ok": true,
-"recall": 0.91,
-"problems": [],
-"title": "Oración por una persona que sufre una adicción",
-"back": "O God, the singular protection of human weakness, show the power of your help upon your servant N., that, aided by your mercy, he/she may be restored safe and sound to your holy Church. Through Christ our Lord. Amen."
-},
-{
-"id": "cpl-0175",
-"lang": "fr",
-"ok": true,
-"recall": 0.91,
-"problems": [],
-"title": "Prière pour une personne souffrant d’une addiction",
-"back": "O God, the singular protection of human weakness, show the power of your help upon your servant N., that, aided by your mercy, he/she may be restored safe and sound to your holy Church. Through Christ our Lord. Amen."
-},
-{
-"id": "cpl-0175",
-"lang": "pt",
-"ok": true,
-"recall": 0.91,
-"problems": [],
-"title": "Oração por uma pessoa que sofre de dependência",
-"back": "O God, the singular protection of human weakness, show the power of your help upon your servant N., that, aided by your mercy, he/she may be restored safe and sound to your holy Church. Through Christ our Lord. Amen."
-},
-{
-"id": "cpl-0175",
-"lang": "it",
-"ok": true,
-"recall": 0.91,
-"problems": [],
-"title": "Preghiera per una persona che soffre di dipendenza",
-"back": "O God, the singular protection of human weakness, show the power of your help upon your servant N., that, aided by your mercy, he/she may be restored safe and sound to your holy Church. Through Christ our Lord. Amen."
-},
-{
-"id": "cpl-0728",
-"lang": "es",
-"ok": true,
-"recall": 0.74,
-"problems": [],
-"title": "Colecta de los Fieles Difuntos (Misal Romano)",
-"back": "Graciously hear our prayers, O Lord, we beseech you, that as our faith in your Son, raised from the dead, grows stronger, so our hope may wait more firmly for the resurrection of your servants. Through Christ our Lord. Amen."
-},
-{
-"id": "cpl-0728",
-"lang": "fr",
-"ok": true,
-"recall": 0.74,
-"problems": [],
-"title": "Collecte de la Commémoration des fidèles défunts (Missel romain)",
-"back": "Graciously hear our prayers, O Lord, we beseech you, that as our faith in your Son, raised from the dead, grows stronger, so our hope may wait more firmly for the resurrection of your servants. Through Christ our Lord. Amen."
-},
-{
-"id": "cpl-0728",
-"lang": "pt",
-"ok": true,
-"recall": 0.74,
-"problems": [],
-"title": "Coleta dos Fiéis Defuntos (Missal Romano)",
-"back": "Graciously hear our prayers, O Lord, we beseech you, that as our faith in your Son, raised from the dead, grows stronger, so our hope may wait more firmly for the resurrection of your servants. Through Christ our Lord. Amen."
-},
-{
-"id": "cpl-0728",
-"lang": "it",
-"ok": true,
-"recall": 0.74,
-"problems": [],
-"title": "Colletta della Commemorazione dei fedeli defunti (Messale Romano)",
-"back": "Graciously hear our prayers, O Lord, we beseech you, that as our faith in your Son, raised from the dead, grows stronger, so our hope may wait more firmly for the resurrection of your servants. Through Christ our Lord. Amen."
-},
-{
-"id": "cpl-0605",
-"lang": "es",
-"ok": true,
-"recall": 0.97,
-"problems": [],
-"title": "Colecta de Santa María, Madre de Dios",
-"back": "O God, who through the fruitful virginity of blessed Mary bestowed on the human race the rewards of eternal salvation, grant, we beseech you, that we may know the help of her intercession, through whom we were found worthy to receive the Author of life, our Lord Jesus Christ, your Son. Who lives and reigns with you in the unity of the Holy Spirit, God, world without end. Amen."
-},
-{
-"id": "cpl-0605",
-"lang": "fr",
-"ok": true,
-"recall": 0.97,
-"problems": [],
-"title": "Collecte de sainte Marie, Mère de Dieu",
-"back": "O God, who through the fruitful virginity of blessed Mary bestowed on the human race the rewards of eternal salvation, grant, we beseech you, that we may know the help of her intercession, through whom we were found worthy to receive the Author of life, our Lord Jesus Christ, your Son. Who lives and reigns with you in the unity of the Holy Spirit, God, world without end. Amen."
-},
-{
-"id": "cpl-0605",
-"lang": "pt",
-"ok": true,
-"recall": 0.97,
-"problems": [],
-"title": "Coleta de Santa Maria, Mãe de Deus",
-"back": "O God, who through the fruitful virginity of blessed Mary bestowed on the human race the rewards of eternal salvation, grant, we beseech you, that we may know the help of her intercession, through whom we were found worthy to receive the Author of life, our Lord Jesus Christ, your Son. Who lives and reigns with you in the unity of the Holy Spirit, God, world without end. Amen."
-},
-{
-"id": "cpl-0605",
-"lang": "it",
-"ok": true,
-"recall": 0.97,
-"problems": [],
-"title": "Colletta di Maria Santissima Madre di Dio",
-"back": "O God, who through the fruitful virginity of blessed Mary bestowed on the human race the rewards of eternal salvation, grant, we beseech you, that we may know the help of her intercession, through whom we were found worthy to receive the Author of life, our Lord Jesus Christ, your Son. Who lives and reigns with you in the unity of the Holy Spirit, God, world without end. Amen."
-},
-{
 "id": "cpl-0135",
 "lang": "es",
 "ok": true,
@@ -24622,6 +24426,42 @@
 "problems": [],
 "title": "Colletta della Natività del Signore (Messa della notte)",
 "back": "O God, who made this most holy night shine with the brightness of the true Light, grant, we beseech you, that we who have known the mysteries of his light on earth may also delight in his joys in heaven. Who lives and reigns with you in the unity of the Holy Spirit, God, world without end. Amen."
+},
+{
+"id": "cpl-0605",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Colecta de Santa María, Madre de Dios",
+"back": "O God, who through the fruitful virginity of blessed Mary bestowed on the human race the rewards of eternal salvation, grant, we beseech You, that we may experience her interceding for us, through whom we were found worthy to receive the Author of life, our Lord Jesus Christ, Your Son. Who lives and reigns with You in the unity of the Holy Spirit, God, world without end. Amen."
+},
+{
+"id": "cpl-0605",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Collecte de sainte Marie, Mère de Dieu",
+"back": "O God, who through the fruitful virginity of blessed Mary bestowed on the human race the rewards of eternal salvation, grant, we beseech You, that we may experience her interceding for us, through whom we were found worthy to receive the Author of life, our Lord Jesus Christ, Your Son. Who lives and reigns with You in the unity of the Holy Spirit, God, world without end. Amen."
+},
+{
+"id": "cpl-0605",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Coleta de Santa Maria, Mãe de Deus",
+"back": "O God, who through the fruitful virginity of blessed Mary bestowed on the human race the rewards of eternal salvation, grant, we beseech You, that we may experience her interceding for us, through whom we were found worthy to receive the Author of life, our Lord Jesus Christ, Your Son. Who lives and reigns with You in the unity of the Holy Spirit, God, world without end. Amen."
+},
+{
+"id": "cpl-0605",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Colletta di Maria Santissima Madre di Dio",
+"back": "O God, who through the fruitful virginity of blessed Mary bestowed on the human race the rewards of eternal salvation, grant, we beseech You, that we may experience her interceding for us, through whom we were found worthy to receive the Author of life, our Lord Jesus Christ, Your Son. Who lives and reigns with You in the unity of the Holy Spirit, God, world without end. Amen."
 },
 {
 "id": "cpl-0697",
@@ -24948,6 +24788,42 @@
 "back": "Almighty and eternal God, who have granted us to honour in one solemn feast the merits of all your Saints, grant us, we beseech you, through so many intercessors, the abundance of your mercy for which we long. Through Christ our Lord. Amen."
 },
 {
+"id": "cpl-0728",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Colecta de los Fieles Difuntos (Misal Romano)",
+"back": "Graciously hear our prayers, O Lord, we beseech You, that, as our faith in Your Son, raised from the dead, is deepened, our hope too may be made firm in the awaited resurrection of Your servants. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0728",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Collecte de la Commémoration des fidèles défunts (Missel romain)",
+"back": "Graciously hear our prayers, O Lord, we beseech You, that, as our faith in Your Son, raised from the dead, is deepened, our hope too may be made firm in the awaited resurrection of Your servants. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0728",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Coleta dos Fiéis Defuntos (Missal Romano)",
+"back": "Graciously hear our prayers, O Lord, we beseech You, that, as our faith in Your Son, raised from the dead, is deepened, our hope too may be made firm in the awaited resurrection of Your servants. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0728",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Colletta della Commemorazione dei fedeli defunti (Messale Romano)",
+"back": "Graciously hear our prayers, O Lord, we beseech You, that, as our faith in Your Son, raised from the dead, is deepened, our hope too may be made firm in the awaited resurrection of Your servants. Through Christ our Lord. Amen."
+},
+{
 "id": "cpl-0173",
 "lang": "es",
 "ok": true,
@@ -25020,6 +24896,42 @@
 "back": "Glory to God in the highest; and on earth peace to men of good will. Amen."
 },
 {
+"id": "cpl-0692",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de san León Magno sobre la Natividad",
+"back": "Recognise, O Christian, your dignity, and, having been made a sharer in the divine nature, do not return by unworthy conduct to your former baseness. Remember of what Head and of what Body you are a member. Recall that you have been rescued from the power of darkness and brought over into the light and kingdom of God."
+},
+{
+"id": "cpl-0692",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière de saint Léon le Grand sur la Nativité",
+"back": "Recognise, O Christian, your dignity, and, having been made a sharer in the divine nature, do not return by unworthy conduct to your former baseness. Remember of what Head and of what Body you are a member. Recall that you have been rescued from the power of darkness and brought over into the light and kingdom of God."
+},
+{
+"id": "cpl-0692",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de São Leão Magno sobre a Natividade",
+"back": "Recognise, O Christian, your dignity, and, having been made a sharer in the divine nature, do not return by unworthy conduct to your former baseness. Remember of what Head and of what Body you are a member. Recall that you have been rescued from the power of darkness and brought over into the light and kingdom of God."
+},
+{
+"id": "cpl-0692",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di san Leone Magno sul Natale",
+"back": "Recognise, O Christian, your dignity, and, having been made a sharer in the divine nature, do not return by unworthy conduct to your former baseness. Remember of what Head and of what Body you are a member. Recall that you have been rescued from the power of darkness and brought over into the light and kingdom of God."
+},
+{
 "id": "cpl-0627",
 "lang": "es",
 "ok": true,
@@ -25054,6 +24966,78 @@
 "problems": [],
 "title": "Subvenite: Venite in suo aiuto, santi di Dio (responsorio delle esequie)",
 "back": "Come to his/her aid, you Saints of God; hasten to meet him/her, you Angels of the Lord, receiving his/her soul and offering it in the sight of the Most High. May Christ, who called you, receive you, and may the Angels lead you into Abraham’s bosom."
+},
+{
+"id": "cpl-0139",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por la curación física",
+"back": "Look down, O Lord, upon Your servant N., who is suffering in bodily sickness, and refresh the soul that You created, so that, amended by chastisements, it may at once feel itself saved by Your healing. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0139",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour la guérison physique",
+"back": "Look down, O Lord, upon Your servant N., who is suffering in bodily sickness, and refresh the soul that You created, so that, amended by chastisements, it may at once feel itself saved by Your healing. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0139",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pela cura física",
+"back": "Look down, O Lord, upon Your servant N., who is suffering in bodily sickness, and refresh the soul that You created, so that, amended by chastisements, it may at once feel itself saved by Your healing. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0139",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per la guarigione fisica",
+"back": "Look down, O Lord, upon Your servant N., who is suffering in bodily sickness, and refresh the soul that You created, so that, amended by chastisements, it may at once feel itself saved by Your healing. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0175",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por una persona que sufre una adicción",
+"back": "O God, the singular protection of human weakness, show the power of Your help upon Your servant N., that, aided by Your mercy, he/she may be found worthy to be restored safe and sound to Your holy Church. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0175",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour une personne souffrant d’une addiction",
+"back": "O God, the singular protection of human weakness, show the power of Your help upon Your servant N., that, aided by Your mercy, he/she may be found worthy to be restored safe and sound to Your holy Church. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0175",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração por uma pessoa que sofre de dependência",
+"back": "O God, the singular protection of human weakness, show the power of Your help upon Your servant N., that, aided by Your mercy, he/she may be found worthy to be restored safe and sound to Your holy Church. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0175",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per una persona che soffre di dipendenza",
+"back": "O God, the singular protection of human weakness, show the power of Your help upon Your servant N., that, aided by Your mercy, he/she may be found worthy to be restored safe and sound to Your holy Church. Through Christ our Lord. Amen."
 },
 {
 "id": "cpl-0214",

@@ -1278,7 +1278,7 @@
 "cpl-0605": {
 "src": "M",
 "title": "Colecta de Santa María, Madre de Dios",
-"text": "Oh Dios, que por la virginidad fecunda de la bienaventurada María diste al género humano los premios de la salvación eterna, concédenos, te rogamos, experimentar la ayuda de su intercesión, pues por ella merecimos recibir al Autor de la vida, nuestro Señor Jesucristo, tu Hijo. Que vive y reina contigo en la unidad del Espíritu Santo y es Dios por los siglos de los siglos. Amén."
+"text": "Oh Dios, que por la virginidad fecunda de la bienaventurada María diste al género humano los premios de la salvación eterna, concédenos, te rogamos, experimentar que ella intercede por nosotros, pues por ella merecimos recibir al Autor de la vida, nuestro Señor Jesucristo, tu Hijo. Que vive y reina contigo en la unidad del Espíritu Santo y es Dios por los siglos de los siglos. Amén."
 },
 "cpl-0697": {
 "src": "M",
@@ -1328,7 +1328,7 @@
 "cpl-0728": {
 "src": "M",
 "title": "Colecta de los Fieles Difuntos (Misal Romano)",
-"text": "Escucha con bondad nuestras súplicas, Señor, te rogamos, para que, al crecer nuestra fe en tu Hijo resucitado de entre los muertos, se afiance también nuestra esperanza en la resurrección de tus siervos. Por Cristo nuestro Señor. Amén."
+"text": "Escucha con bondad nuestras súplicas, Señor, te rogamos, para que, al hacerse más profunda nuestra fe en tu Hijo resucitado de entre los muertos, se afiance también nuestra esperanza en la esperada resurrección de tus siervos. Por Cristo nuestro Señor. Amén."
 },
 "cpl-0543": {
 "src": "M",
@@ -1383,12 +1383,12 @@
 "cpl-0139": {
 "src": "M",
 "title": "Oración por la curación física",
-"text": "Mira, Señor, a tu siervo N., que sufre por la enfermedad del cuerpo, y reanima el alma que creaste, para que, mejorado por la prueba, pronto se sienta salvado por tu curación. Por Cristo nuestro Señor. Amén."
+"text": "Mira, Señor, a tu siervo N., que sufre por la enfermedad del cuerpo, y reanima el alma que creaste, para que, enmendada por los castigos, se sienta enseguida salvada por tu curación. Por Cristo nuestro Señor. Amén."
 },
 "cpl-0175": {
 "src": "M",
 "title": "Oración por una persona que sufre una adicción",
-"text": "Oh Dios, protección singular de la debilidad humana, muestra el poder de tu auxilio sobre tu siervo N., para que, ayudado por tu misericordia, sea devuelto sano y salvo a tu santa Iglesia. Por Cristo nuestro Señor. Amén."
+"text": "Oh Dios, protección singular de la debilidad humana, muestra el poder de tu auxilio sobre tu siervo N., para que, ayudado por tu misericordia, merezca ser devuelto sano y salvo a tu santa Iglesia. Por Cristo nuestro Señor. Amén."
 },
 "cpl-0214": {
 "src": "M",
@@ -2683,7 +2683,7 @@
 "cpl-0515": {
 "src": "M",
 "title": "Oración de san Ambrosio antes de la Misa",
-"text": "A la mesa de tu dulcísimo banquete, oh piadoso Señor Jesucristo, yo, pecador, sin presumir nada de mis propios méritos, sino confiando en tu misericordia y bondad, me acerco con temor y temblor. Amén."
+"text": "A la mesa de tu dulcísimo banquete, oh piadoso Señor Jesucristo, yo, pecador, sin presumir nada de mis propios méritos, sino confiando en tu misericordia y bondad, temo y tiemblo al acercarme. Amén."
 },
 "cpl-0022": {
 "src": "M",
@@ -3509,6 +3509,16 @@
 "src": "M",
 "title": "Perseverancia en la gracia (Juan 16 y Mateo 24)",
 "text": "En verdad, en verdad os digo: si pedís algo al Padre en mi nombre, os lo dará. Pero el que persevere hasta el fin, ese se salvará."
+},
+"cpl-0181": {
+"src": "M",
+"title": "Oración tradicional por los moribundos",
+"text": "Sal, alma cristiana, de este mundo, en el nombre de Dios Padre todopoderoso, que te creó; en el nombre de Jesucristo, Hijo de Dios vivo, que padeció por ti; en el nombre del Espíritu Santo, que fue derramado sobre ti. Que tu lugar sea hoy en la paz y tu morada junto a Dios en la santa Sión, con la santa Madre de Dios, la Virgen María, con san José y con todos los ángeles y santos de Dios. Amén."
+},
+"cpl-0692": {
+"src": "M",
+"title": "Oración de san León Magno sobre la Natividad",
+"text": "Reconoce, cristiano, tu dignidad y, hecho partícipe de la naturaleza divina, no vuelvas con una conducta indigna a tu antigua bajeza. Recuerda de qué Cabeza y de qué Cuerpo eres miembro. Acuérdate de que, arrancado del poder de las tinieblas, has sido trasladado a la luz y al reino de Dios."
 }
 },
 "fr": {
@@ -4795,7 +4805,7 @@
 "cpl-0605": {
 "src": "M",
 "title": "Collecte de sainte Marie, Mère de Dieu",
-"text": "Ô Dieu, qui par la virginité féconde de la bienheureuse Marie as donné au genre humain les biens du salut éternel, accorde-nous, nous t’en prions, de ressentir l’aide de son intercession, elle par qui nous avons été jugés dignes de recevoir l’Auteur de la vie, notre Seigneur Jésus-Christ, ton Fils. Lui qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles. Amen."
+"text": "Ô Dieu, qui par la virginité féconde de la bienheureuse Marie as donné au genre humain les biens du salut éternel, accorde-nous, nous t’en prions, de sentir qu’elle intercède pour nous, elle par qui nous avons été jugés dignes de recevoir l’Auteur de la vie, notre Seigneur Jésus-Christ, ton Fils. Lui qui vit et règne avec toi dans l’unité du Saint-Esprit, Dieu, pour les siècles des siècles. Amen."
 },
 "cpl-0697": {
 "src": "M",
@@ -4845,7 +4855,7 @@
 "cpl-0728": {
 "src": "M",
 "title": "Collecte de la Commémoration des fidèles défunts (Missel romain)",
-"text": "Écoute avec bonté nos prières, Seigneur, nous t’en prions, afin que, à mesure que grandit notre foi en ton Fils ressuscité d’entre les morts, notre espérance attende plus fermement la résurrection de tes serviteurs. Par le Christ notre Seigneur. Amen."
+"text": "Écoute avec bonté nos prières, Seigneur, nous t’en prions, afin que, à mesure que s’approfondit notre foi en ton Fils ressuscité d’entre les morts, notre espérance aussi soit affermie dans la résurrection attendue de tes serviteurs. Par le Christ notre Seigneur. Amen."
 },
 "cpl-0543": {
 "src": "M",
@@ -4895,12 +4905,12 @@
 "cpl-0139": {
 "src": "M",
 "title": "Prière pour la guérison physique",
-"text": "Regarde, Seigneur, ton serviteur N., qui souffre dans la maladie de son corps, et ranime l’âme que tu as créée, afin que, rendu meilleur par l’épreuve, il se sente bientôt sauvé par ta guérison. Par le Christ notre Seigneur. Amen."
+"text": "Regarde, Seigneur, ton serviteur N., qui souffre dans la maladie de son corps, et ranime l’âme que tu as créée, afin que, amendée par les châtiments, elle se sente aussitôt sauvée par ta guérison. Par le Christ notre Seigneur. Amen."
 },
 "cpl-0175": {
 "src": "M",
 "title": "Prière pour une personne souffrant d’une addiction",
-"text": "Ô Dieu, protection singulière de la faiblesse humaine, montre la puissance de ton secours envers ton serviteur N., afin que, aidé par ta miséricorde, il soit rendu sain et sauf à ta sainte Église. Par le Christ notre Seigneur. Amen."
+"text": "Ô Dieu, protection singulière de la faiblesse humaine, montre la puissance de ton secours envers ton serviteur N., afin que, aidé par ta miséricorde, il mérite d’être rendu sain et sauf à ta sainte Église. Par le Christ notre Seigneur. Amen."
 },
 "cpl-0214": {
 "src": "M",
@@ -6195,7 +6205,7 @@
 "cpl-0515": {
 "src": "M",
 "title": "Prière de saint Ambroise avant la messe",
-"text": "À la table de ton très doux banquet, ô bon Seigneur Jésus-Christ, moi, pécheur, ne présumant rien de mes propres mérites mais me confiant en ta miséricorde et ta bonté, je m’approche avec crainte et tremblement. Amen."
+"text": "À la table de ton très doux banquet, ô bon Seigneur Jésus-Christ, moi, pécheur, ne présumant rien de mes propres mérites mais me confiant en ta miséricorde et ta bonté, je crains et je tremble de m’approcher. Amen."
 },
 "cpl-0022": {
 "src": "M",
@@ -7021,6 +7031,16 @@
 "src": "M",
 "title": "Persévérance dans la grâce (Jean 16 et Matthieu 24)",
 "text": "En vérité, en vérité, je vous le dis : si vous demandez quelque chose au Père en mon nom, il vous le donnera. Mais celui qui persévérera jusqu’à la fin, celui-là sera sauvé."
+},
+"cpl-0181": {
+"src": "M",
+"title": "Prière traditionnelle pour les mourants",
+"text": "Pars de ce monde, âme chrétienne, au nom de Dieu le Père tout-puissant, qui t’a créée ; au nom de Jésus-Christ, le Fils du Dieu vivant, qui a souffert pour toi ; au nom de l’Esprit Saint, qui a été répandu en toi. Que ta demeure soit aujourd’hui dans la paix et ton séjour auprès de Dieu dans la sainte Sion, avec la sainte Mère de Dieu, la Vierge Marie, avec saint Joseph et avec tous les anges et les saints de Dieu. Amen."
+},
+"cpl-0692": {
+"src": "M",
+"title": "Prière de saint Léon le Grand sur la Nativité",
+"text": "Reconnais, ô chrétien, ta dignité et, devenu participant de la nature divine, ne retourne pas par une conduite indigne à ton ancienne bassesse. Souviens-toi de quelle Tête et de quel Corps tu es membre. Rappelle-toi que, arraché au pouvoir des ténèbres, tu as été transféré dans la lumière et le royaume de Dieu."
 }
 },
 "pt": {
@@ -8307,7 +8327,7 @@
 "cpl-0605": {
 "src": "M",
 "title": "Coleta de Santa Maria, Mãe de Deus",
-"text": "Ó Deus, que pela virgindade fecunda da bem-aventurada Maria destes ao género humano os prémios da salvação eterna, concedei-nos, Vos pedimos, sentir a ajuda da sua intercessão, pois por ela merecemos receber o Autor da vida, Nosso Senhor Jesus Cristo, vosso Filho. Que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. Amém."
+"text": "Ó Deus, que pela virgindade fecunda da bem-aventurada Maria destes ao género humano os prémios da salvação eterna, concedei-nos, Vos pedimos, sentir que ela intercede por nós, pois por ela merecemos receber o Autor da vida, Nosso Senhor Jesus Cristo, vosso Filho. Que convosco vive e reina na unidade do Espírito Santo, Deus, por todos os séculos dos séculos. Amém."
 },
 "cpl-0697": {
 "src": "M",
@@ -8357,7 +8377,7 @@
 "cpl-0728": {
 "src": "M",
 "title": "Coleta dos Fiéis Defuntos (Missal Romano)",
-"text": "Escutai com bondade as nossas preces, Senhor, Vos pedimos, para que, ao crescer a nossa fé no vosso Filho ressuscitado dos mortos, se firme também a nossa esperança na ressurreição dos vossos servos. Por Cristo, Nosso Senhor. Amém."
+"text": "Escutai com bondade as nossas preces, Senhor, Vos pedimos, para que, ao aprofundar-se a nossa fé no vosso Filho ressuscitado dos mortos, se firme também a nossa esperança na esperada ressurreição dos vossos servos. Por Cristo, Nosso Senhor. Amém."
 },
 "cpl-0543": {
 "src": "M",
@@ -8407,12 +8427,12 @@
 "cpl-0139": {
 "src": "M",
 "title": "Oração pela cura física",
-"text": "Olhai, Senhor, para o vosso servo N., que sofre na doença do corpo, e reanimai a alma que criastes, para que, melhorado pela provação, depressa se sinta salvo pela vossa cura. Por Cristo, Nosso Senhor. Amém."
+"text": "Olhai, Senhor, para o vosso servo N., que sofre na doença do corpo, e reanimai a alma que criastes, para que, emendada pelos castigos, se sinta logo salva pela vossa cura. Por Cristo, Nosso Senhor. Amém."
 },
 "cpl-0175": {
 "src": "M",
 "title": "Oração por uma pessoa que sofre de dependência",
-"text": "Ó Deus, proteção singular da fraqueza humana, mostrai o poder do vosso auxílio sobre o vosso servo N., para que, ajudado pela vossa misericórdia, seja restituído são e salvo à vossa santa Igreja. Por Cristo, Nosso Senhor. Amém."
+"text": "Ó Deus, proteção singular da fraqueza humana, mostrai o poder do vosso auxílio sobre o vosso servo N., para que, ajudado pela vossa misericórdia, mereça ser restituído são e salvo à vossa santa Igreja. Por Cristo, Nosso Senhor. Amém."
 },
 "cpl-0214": {
 "src": "M",
@@ -9707,7 +9727,7 @@
 "cpl-0515": {
 "src": "M",
 "title": "Oração de Santo Ambrósio antes da Missa",
-"text": "À mesa do vosso dulcíssimo banquete, ó piedoso Senhor Jesus Cristo, eu, pecador, nada presumindo dos meus próprios méritos, mas confiando na vossa misericórdia e bondade, aproximo-me com temor e tremor. Amém."
+"text": "À mesa do vosso dulcíssimo banquete, ó piedoso Senhor Jesus Cristo, eu, pecador, nada presumindo dos meus próprios méritos, mas confiando na vossa misericórdia e bondade, temo e tremo ao aproximar-me. Amém."
 },
 "cpl-0022": {
 "src": "M",
@@ -10533,6 +10553,16 @@
 "src": "M",
 "title": "Perseverança na graça (João 16 e Mateus 24)",
 "text": "Em verdade, em verdade vos digo: se pedirdes alguma coisa ao Pai em meu nome, ele vo-la dará. Mas aquele que perseverar até ao fim, esse será salvo."
+},
+"cpl-0181": {
+"src": "M",
+"title": "Oração tradicional pelos moribundos",
+"text": "Parte deste mundo, alma cristã, em nome de Deus Pai todo-poderoso, que te criou; em nome de Jesus Cristo, Filho de Deus vivo, que padeceu por ti; em nome do Espírito Santo, que foi derramado sobre ti. Que hoje o teu lugar seja na paz e a tua morada junto de Deus na santa Sião, com a santa Mãe de Deus, a Virgem Maria, com São José e com todos os anjos e santos de Deus. Amém."
+},
+"cpl-0692": {
+"src": "M",
+"title": "Oração de São Leão Magno sobre a Natividade",
+"text": "Reconhece, ó cristão, a tua dignidade e, feito participante da natureza divina, não voltes por uma conduta indigna à tua antiga baixeza. Lembra-te de que Cabeça e de que Corpo és membro. Recorda que, arrancado ao poder das trevas, foste transferido para a luz e o reino de Deus."
 }
 },
 "it": {
@@ -11819,7 +11849,7 @@
 "cpl-0605": {
 "src": "M",
 "title": "Colletta di Maria Santissima Madre di Dio",
-"text": "O Dio, che per la verginità feconda della beata Maria hai donato al genere umano i beni della salvezza eterna, concedi, ti preghiamo, che sperimentiamo l’aiuto della sua intercessione, poiché per mezzo di lei abbiamo meritato di ricevere l’Autore della vita, il nostro Signore Gesù Cristo, tuo Figlio. Egli vive e regna con te nell’unità dello Spirito Santo, Dio, per tutti i secoli dei secoli. Amen."
+"text": "O Dio, che per la verginità feconda della beata Maria hai donato al genere umano i beni della salvezza eterna, concedi, ti preghiamo, che sperimentiamo la sua intercessione per noi, poiché per mezzo di lei abbiamo meritato di ricevere l’Autore della vita, il nostro Signore Gesù Cristo, tuo Figlio. Egli vive e regna con te nell’unità dello Spirito Santo, Dio, per tutti i secoli dei secoli. Amen."
 },
 "cpl-0697": {
 "src": "M",
@@ -11869,7 +11899,7 @@
 "cpl-0728": {
 "src": "M",
 "title": "Colletta della Commemorazione dei fedeli defunti (Messale Romano)",
-"text": "Ascolta benigno le nostre preghiere, Signore, ti preghiamo, perché, mentre cresce la nostra fede nel tuo Figlio risorto dai morti, si rafforzi anche la nostra speranza nella risurrezione dei tuoi servi. Per Cristo nostro Signore. Amen."
+"text": "Ascolta benigno le nostre preghiere, Signore, ti preghiamo, perché, mentre si approfondisce la nostra fede nel tuo Figlio risorto dai morti, si rafforzi anche la nostra speranza nell’attesa risurrezione dei tuoi servi. Per Cristo nostro Signore. Amen."
 },
 "cpl-0543": {
 "src": "M",
@@ -11919,12 +11949,12 @@
 "cpl-0139": {
 "src": "M",
 "title": "Preghiera per la guarigione fisica",
-"text": "Guarda, Signore, il tuo servo N., che soffre per l’infermità del corpo, e ristora l’anima che hai creato, perché, reso migliore dalla prova, si senta presto salvato dalla tua guarigione. Per Cristo nostro Signore. Amen."
+"text": "Guarda, Signore, il tuo servo N., che soffre per l’infermità del corpo, e ristora l’anima che hai creato, perché, emendata dai castighi, si senta subito salvata dalla tua guarigione. Per Cristo nostro Signore. Amen."
 },
 "cpl-0175": {
 "src": "M",
 "title": "Preghiera per una persona che soffre di dipendenza",
-"text": "O Dio, singolare protezione dell’umana debolezza, mostra la potenza del tuo aiuto sul tuo servo N., perché, sostenuto dalla tua misericordia, sia restituito sano e salvo alla tua santa Chiesa. Per Cristo nostro Signore. Amen."
+"text": "O Dio, singolare protezione dell’umana debolezza, mostra la potenza del tuo aiuto sul tuo servo N., perché, sostenuto dalla tua misericordia, meriti di essere restituito sano e salvo alla tua santa Chiesa. Per Cristo nostro Signore. Amen."
 },
 "cpl-0214": {
 "src": "M",
@@ -13219,7 +13249,7 @@
 "cpl-0515": {
 "src": "M",
 "title": "Preghiera di sant’Ambrogio prima della Messa",
-"text": "Alla mensa del tuo dolcissimo convito, o pio Signore Gesù Cristo, io, peccatore, nulla presumendo dei miei meriti ma confidando nella tua misericordia e bontà, mi accosto con timore e tremore. Amen."
+"text": "Alla mensa del tuo dolcissimo convito, o pio Signore Gesù Cristo, io, peccatore, nulla presumendo dei miei meriti ma confidando nella tua misericordia e bontà, temo e tremo nell’accostarmi. Amen."
 },
 "cpl-0022": {
 "src": "M",
@@ -14045,6 +14075,16 @@
 "src": "M",
 "title": "Perseveranza nella grazia (Giovanni 16 e Matteo 24)",
 "text": "In verità, in verità vi dico: se chiederete qualche cosa al Padre nel mio nome, egli ve la darà. Ma chi persevererà fino alla fine, sarà salvato."
+},
+"cpl-0181": {
+"src": "M",
+"title": "Preghiera tradizionale per i morenti",
+"text": "Parti, anima cristiana, da questo mondo, nel nome di Dio Padre onnipotente, che ti ha creato; nel nome di Gesù Cristo, Figlio del Dio vivo, che ha patito per te; nel nome dello Spirito Santo, che è stato effuso su di te. Oggi sia nella pace il tuo luogo e la tua dimora presso Dio nella santa Sion, con la santa Madre di Dio, la Vergine Maria, con san Giuseppe e con tutti gli angeli e i santi di Dio. Amen."
+},
+"cpl-0692": {
+"src": "M",
+"title": "Preghiera di san Leone Magno sul Natale",
+"text": "Riconosci, o cristiano, la tua dignità e, reso partecipe della natura divina, non voler tornare con una condotta indegna all’antica bassezza. Ricorda di quale Capo e di quale Corpo sei membro. Ricorda che, strappato al potere delle tenebre, sei stato trasferito nella luce e nel regno di Dio."
 }
 }
 }

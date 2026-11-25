@@ -1,4 +1,4 @@
-# Stage 3 (25 Nov 2026): automated check of the fresh translations against published originals. Texts fixed in English are re-translated here (overrides earlier batches); cpl-0548 replaced by Newman's own 1893 text. cpl-0033/0092 es: also fixed a mistranslation ("amarte es darme" -> "es una necesidad de amor darme", French "ce m'est un besoin d'amour de me donner").
+# (named S1 so it loads after the R batches) Stage 3 (25 Nov 2026): automated check of the fresh translations against published originals. Texts fixed in English are re-translated here (overrides earlier batches); cpl-0548 replaced by Newman's own 1893 text. cpl-0033/0092 es: also fixed a mistranslation ("amarte es darme" -> "es una necesidad de amor darme", French "ce m'est un besoin d'amour de me donner").
 import json,re
 _ps={p['id']:p for p in json.load(open('/workspace/prayer-life-1.0.2/src/assets/data/book_prayers.json'))['prayers']}
 def _mod(s):
