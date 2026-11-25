@@ -326,7 +326,10 @@ void main() {
     });
 
     test('Spanish, French, Portuguese and Italian words find English prayers', () {
-      for (final String q in <String>['duelo', 'malade', 'ansiedade', 'lutto', 'enfermo']) {
+      for (final String q in <String>[
+        'grief', 'anxiety', 'surgery', 'duelo', 'ansiedad', 'cirugía', 'deuil', 'anxiété',
+        'opération', 'malade', 'luto', 'ansiedade', 'cirurgia', 'lutto', 'ansia', 'intervento', 'enfermo',
+      ]) {
         expect(PrayerRepository.search(q), isNotEmpty, reason: q);
       }
     });

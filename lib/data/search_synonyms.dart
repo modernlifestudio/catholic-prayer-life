@@ -69,7 +69,7 @@ class SearchSynonyms {
     'santo': <String>['saint'], 'santa': <String>['saint'], 'cirugía': <String>['surgery'], 'operación': <String>['surgery', 'operation'],
     // French
     'deuil': <String>['grief', 'mourn', 'departed'], 'malade': <String>['sick', 'ill', 'heal'],
-    'maladie': <String>['sick', 'ill', 'heal'], 'guérison': <String>['heal'], 'anxiété': <String>['anxi', 'worry', 'peace'],
+    'maladie': <String>['sick', 'ill', 'heal'], 'guérison': <String>['heal'], 'opération': <String>['surgery', 'operation'], 'chirurgie': <String>['surgery'], 'anxiété': <String>['anxi', 'worry', 'peace'],
     'peur': <String>['fear', 'afraid'], 'paix': <String>['peace'], 'espérance': <String>['hope'], 'espoir': <String>['hope'],
     'famille': <String>['famil'], 'enfants': <String>['child'], 'travail': <String>['work', 'job'],
     'argent': <String>['money', 'financ'], 'mariage': <String>['marri'], 'mort': <String>['death', 'dying'],
