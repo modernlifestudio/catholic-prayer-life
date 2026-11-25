@@ -12,7 +12,7 @@ end
 
 watch = proj.new_target(:application, 'PrayerLifeWatch', :watchos, '10.0', proj.products_group, :swift)
 group = proj.main_group.new_group('PrayerLifeWatch', 'PrayerLifeWatch')
-sources = %w[PrayerLifeWatchApp.swift WatchStore.swift ContentView.swift RosaryCounterView.swift]
+sources = %w[PrayerLifeWatchApp.swift WatchStore.swift ContentView.swift RosaryCounterView.swift CandleTimerView.swift]
 refs = sources.map { |f| group.new_reference(f) }
 watch.add_file_references(refs)
 assets = group.new_reference('Assets.xcassets')

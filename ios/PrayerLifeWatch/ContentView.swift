@@ -8,6 +8,7 @@ struct ContentView: View {
       TodayView()
       IntentionsView()
       RosaryCounterView()
+      CandleTimerView()
     }
     .tabViewStyle(.verticalPage)
   }

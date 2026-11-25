@@ -24,7 +24,7 @@ T = {
 'bookLink': ['The book on Amazon','El libro en Amazon','Le livre sur Amazon','O livro na Amazon','Il libro su Amazon'],
 'bookLinkSub': ['The prayer book this app is built on','El libro de oraciones en que se basa la app','Le livre de prières à l’origine de l’app','O livro de orações em que a app se baseia','Il libro di preghiere su cui si basa l’app'],
 'musicCredit': ['Music: Erik Satie, Gymnopédie No. 1, played by Robin Alciatore (Musopen), public domain.','Música: Erik Satie, Gymnopédie n.º 1, interpretada por Robin Alciatore (Musopen), dominio público.','Musique : Erik Satie, Gymnopédie n° 1, jouée par Robin Alciatore (Musopen), domaine public.','Música: Erik Satie, Gymnopédie n.º 1, tocada por Robin Alciatore (Musopen), domínio público.','Musica: Erik Satie, Gymnopédie n. 1, suonata da Robin Alciatore (Musopen), pubblico dominio.'],
-'prayersFor_confession': ['Prayers before and after confession','Oraciones antes y después de la confesión','Prières avant et après la confession','Orações antes e depois da confissão','Preghiere prima e dopo la confessione'],
+'prayersFor_confession': ['Prayers before and after Confession','Oraciones antes y después de la confesión','Prières avant et après la confession','Orações antes e depois da confissão','Preghiere prima e dopo la confessione'],
 'prayersFor_mass': ['Prayers before and after Mass','Oraciones antes y después de Misa','Prières avant et après la messe','Orações antes e depois da Missa','Preghiere prima e dopo la Messa'],
 'prayersFor_family': ['Family prayers and graces','Oraciones en familia y bendición de la mesa','Prières en famille et bénédicités','Orações em família e ação de graças','Preghiere in famiglia e benedizioni della mensa'],
 'prayersFor_remember': ['Prayers for the dead','Oraciones por los difuntos','Prières pour les défunts','Orações pelos falecidos','Preghiere per i defunti'],
@@ -81,6 +81,13 @@ T = {
 'novenaRemind': ['Remind me each evening','Recordármelo cada tarde','Me le rappeler chaque soir','Lembrar-me todas as noites','Ricordamelo ogni sera'],
 'novenaNotifTitle': ['Your novena','Tu novena','Votre neuvaine','A sua novena','La tua novena'],
 'novenaNotifBody': ['Day {0}: {1}','Día {0}: {1}','Jour {0} : {1}','Dia {0}: {1}','Giorno {0}: {1}'],
+'watchCandle': ['A moment with Jesus','Un momento con Jesús','Un moment avec Jésus','Um momento com Jesus','Un momento con Gesù'],
+'watchBegin': ['Begin','Empezar','Commencer','Começar','Inizia'],
+'watchEnd': ['End','Terminar','Terminer','Terminar','Termina'],
+'watchAmen': ['Amen.','Amén.','Amen.','Ámen.','Amen.'],
+'watchRemind': ['Daily reminder','Recordatorio diario','Rappel quotidien','Lembrete diário','Promemoria quotidiano'],
+'watchRemindBody': ['A quiet moment to pray.','Un momento tranquilo para rezar.','Un moment de calme pour prier.','Um momento tranquilo para rezar.','Un momento tranquillo per pregare.'],
+'watchRemindTime': ['Time','Hora','Heure','Hora','Ora'],
 }
 P = [
  ['Thank God for one good thing today','Dad gracias a Dios por algo bueno de hoy','Remerciez Dieu pour une bonne chose aujourd’hui','Agradeçam a Deus uma coisa boa de hoje','Ringraziate Dio per una cosa bella di oggi'],

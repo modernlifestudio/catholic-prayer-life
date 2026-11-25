@@ -1,7 +1,8 @@
 import SwiftUI
 
 /// Prayer Life on Apple Watch (1.2.0): the prayer of the day, the user's
-/// intentions and a Rosary bead counter. Everything arrives from the iPhone
+/// intentions, a Rosary bead counter, and a lit candle with a short prayer
+/// timer and a gentle daily reminder. Everything arrives from the iPhone
 /// app over WatchConnectivity and is kept on the watch; nothing goes to a
 /// server. UNTESTED on a real watch (written without a Mac or a watch).
 @main

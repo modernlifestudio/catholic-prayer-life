@@ -9,6 +9,7 @@ import '../models/prayer.dart';
 import 'prayer_l10n.dart';
 import 'prayer_repository.dart';
 import 'rosary.dart';
+import '../v12/strings.dart';
 
 /// Sends what the Apple Watch companion shows (1.2.0).
 ///
@@ -100,6 +101,12 @@ class WatchSync {
           'watchDone',
         ])
           k: S12.t(k),
+        // 1.2.0 additions: candle, prayer timer, gentle reminder.
+        for (final String k in const <String>[
+          'watchCandle', 'watchBegin', 'watchEnd', 'watchAmen',
+          'watchRemind', 'watchRemindBody', 'watchRemindTime',
+        ])
+          k: V12.t(k),
       },
     };
   }
