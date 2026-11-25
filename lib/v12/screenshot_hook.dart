@@ -1,78 +1,84 @@
-import 'dart:io' show Platform;
+import 'dart:async';
 
-import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
+import '../core/app_refresh.dart';
 import '../core/entitlement.dart';
+import '../core/intentions_controller.dart';
 import '../data/app_storage.dart';
-import '../models/intention.dart';
 import 'church_today_screen.dart';
 import 'hubs.dart';
 
-/// Debug builds only: the cloud simulator smoke test launches the app with
-/// `SIMCTL_CHILD_PL_SHOT=screen` to open one screen for a screenshot.
-/// Never active in release builds (kDebugMode is a compile-time constant).
+/// Store-screenshot slideshow for the cloud simulator.
+///
+/// Only compiled in when the simulator build passes
+/// `--dart-define=PL_SLIDESHOW=true` (a compile-time constant, so release
+/// builds never contain it). The app then steps through [steps] on a fixed
+/// timer and the build script takes a screenshot of each.
+/// Environment variables and launch arguments did not reach the app on the
+/// EAS simulator, so nothing here reads runtime input.
 class ScreenshotHook {
   const ScreenshotHook._();
 
-  /// The cloud simulator passes `-flutter.pl_shot <screen>` (and optionally
-  /// `-flutter.pl_lang <code>`) as launch arguments. iOS puts launch
-  /// arguments in the UserDefaults argument domain, which
-  /// shared_preferences reads. SIMCTL_CHILD_ environment variables did not
-  /// reach the app on the EAS simulator, so both are checked.
-  static String? _arg(String key, String env) {
-    if (!kDebugMode) return null;
-    String? s;
-    try {
-      s = Platform.environment[env];
-    } catch (_) {}
-    if (s == null || s.isEmpty) s = AppStorage.getStr(key);
-    return (s == null || s.isEmpty) ? null : s;
-  }
+  static const bool enabled = bool.fromEnvironment('PL_SLIDESHOW');
 
-  static String? get shot => _arg('pl_shot', 'PL_SHOT');
+  /// Seconds after the first frame when step 0 is shown, and per step.
+  static const int firstAt = 12;
+  static const int every = 12;
 
-  /// Before the first frame: skip onboarding, and for the music check act as
-  /// a Complete owner so the music switch is available.
+  static const List<String> enPages = <String>[
+    'today', 'church', 'pray', 'prepare', 'family', 'remember', 'moment',
+  ];
+  static const List<String> otherPages = <String>[
+    'today', 'church', 'pray', 'prepare', 'moment', 'remember',
+  ];
+
+  /// (language, page) in order. The build script uses the same order.
+  static List<(String, String)> get steps => <(String, String)>[
+        for (final String p in enPages) ('en', p),
+        for (final String l in <String>['es', 'fr', 'pt', 'it'])
+          for (final String p in otherPages) (l, p),
+      ];
+
   static void prepare() {
-    final String? s = shot;
-    if (s == null) return;
+    if (!enabled) return;
     AppStorage.setOnboardSeen();
-    final String? lang = _arg('pl_lang', 'PL_LANG');
-    if (lang != null) AppStorage.setUiLanguage(lang);
-    // ignore: invalid_use_of_visible_for_testing_member
-    if (s == 'moment-music' || s == 'family-wheel') Entitlement.instance.debugSet(complete: true);
-    if (s == 'moment-music') AppStorage.setFlag('moment_music', true);
-    if (s == 'today') {
-      // Store screenshot of the new Today: a Complete owner with three
-      // intentions (the free tier keeps one).
-      // ignore: invalid_use_of_visible_for_testing_member
-      Entitlement.instance.debugSet(complete: true);
-      if (AppStorage.loadIntentions().isEmpty) {
-        final DateTime now = DateTime.now();
-        AppStorage.saveIntentions(<Intention>[
-          for (final String n in <String>['Mum', 'Peace in the world', 'James, recovering'])
-            Intention(name: n, addedAt: now),
-        ]);
-      }
-    }
+    AppStorage.setUiLanguage('en');
   }
 
   static void open(NavigatorState? nav) {
-    final String? s = shot;
-    if (s == null || nav == null) return;
-    final Route<void>? r = switch (s) {
+    if (!enabled || nav == null) return;
+    // A Complete owner with three intentions (the free tier keeps one).
+    // ignore: invalid_use_of_visible_for_testing_member
+    Entitlement.instance.debugSet(complete: true);
+    final IntentionsController store = IntentionsScope.of(nav.context);
+    if (store.items.isEmpty) {
+      for (final String n in <String>['Mum', 'Peace in the world', 'James, recovering']) {
+        store.add(n);
+      }
+      store.light('Mum');
+    }
+    final List<(String, String)> all = steps;
+    for (int i = 0; i < all.length; i++) {
+      Timer(Duration(seconds: firstAt + every * i), () => _show(nav, all[i].$1, all[i].$2));
+    }
+  }
+
+  static void _show(NavigatorState nav, String lang, String page) {
+    nav.popUntil((Route<dynamic> r) => r.isFirst);
+    if (AppStorage.uiLanguage != lang) {
+      AppStorage.setUiLanguage(lang);
+      AppRefresh.bump();
+    }
+    final Route<void>? r = switch (page) {
       'church' => MaterialPageRoute<void>(builder: (_) => const ChurchTodayScreen()),
       'pray' => HubScreen.route(Hub.pray),
       'prepare' => HubScreen.route(Hub.prepare),
       'family' => HubScreen.route(Hub.family),
       'remember' => HubScreen.route(Hub.remember),
       'moment' => MomentScreen.route(),
-      'moment-music' => MaterialPageRoute<void>(builder: (_) => const MomentScreen(autostart: true)),
-      'family-wheel' => FamilyWheelScreen.route(),
-      'breath' => BreathScreen.route(),
       _ => null,
     };
-    if (r != null) nav.push(r);
+    if (r != null) Future<void>.delayed(const Duration(seconds: 1), () => nav.push(r));
   }
 }
