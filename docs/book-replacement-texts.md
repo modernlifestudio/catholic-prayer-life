@@ -637,7 +637,7 @@ All ye works of the Lord, bless the Lord: praise and exalt him above all for eve
 **New note (“About this prayer”):** Verses from the Canticle of the Three Young Men (Daniel 3), which the Church prays at Morning Prayer on Sundays and feasts. Every creature is called to bless its Creator. The book prints a 2025 prayer of Pope Leo XIV here; its text belongs to the Vatican publisher, so the app gives these public-domain verses instead.
 
 
-## Modern copyrighted Bible translations (9)
+## Modern copyrighted Bible translations (11)
 
 ### cpl-0101 · printed p. 114 (PDF p. 124) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer for Emotional Healing
 
@@ -676,6 +676,17 @@ Have mercy on me, O God, according to thy great mercy. And according to the mult
 
 **New note (“About this prayer”):** Psalm 51 (the Miserere), traditionally attributed to King David after his sin with Bathsheba, is the Church’s principal penitential psalm. It has been prayed for centuries in the Liturgy of the Hours, in preparation for Confession, and in times of personal repentance. Its plea for a clean heart and the restoration of joy remains the model of true contrition.
 
+### cpl-0265 · printed p. 205 (PDF p. 215) · FORGIVENESS AND MERCY PRAYERS › Prayer for Purity of Heart
+
+- **Printed title:** Prayer for a Clean Heart
+- **Printed text was:** ESV © Crossway, Psalm 51:10–12 verbatim (found while translating the Forgiveness chapter)
+- **Replacement:** Traditional public-domain wording. Psalm 50:12–14 (Hebrew numbering 51:10–12), Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+Create a clean heart in me, O God: and renew a right spirit within my bowels. Cast me not away from thy face; and take not thy holy spirit from me. Restore unto me the joy of thy salvation, and strengthen me with a perfect spirit. Amen.
+```
+
 ### cpl-0278 · printed p. 211 (PDF p. 221) · FORGIVENESS AND MERCY PRAYERS › Prayer Against Greed
 
 - **Printed title:** Prayer for Detachment
@@ -685,6 +696,17 @@ Have mercy on me, O God, according to thy great mercy. And according to the mult
 
 ```text
 Lord Jesus, You said, “Take heed and beware of all covetousness; for a man’s life doth not consist in the abundance of things which he possesseth.” Free me from the love of money and the desire to possess. Teach me to seek first the Kingdom of God. Amen.
+```
+
+### cpl-0395 · printed p. 265 (PDF p. 275) · HOPE AND JOY PRAYERS › Prayer for Renewal
+
+- **Printed title:** Prayer for Interior Renewal
+- **Printed text was:** ESV © Crossway, Psalm 51:10, 12 (found while translating the Forgiveness chapter)
+- **Replacement:** Traditional public-domain wording. Psalm 50:12, 14 (Hebrew numbering 51:10, 12), Douay-Rheims (Challoner), public domain.
+- **Credit line in the app:** Douay-Rheims Bible (public domain)
+
+```text
+Create a clean heart in me, O God: and renew a right spirit within my bowels. Restore unto me the joy of thy salvation, and strengthen me with a perfect spirit. Amen.
 ```
 
 ### cpl-0399 · printed p. 267 (PDF p. 277) · HOPE AND JOY PRAYERS › Prayer for Inner Peace

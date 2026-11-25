@@ -125,7 +125,7 @@ Any prayer that failed stays in English and keeps the existing "shown in English
 Standard prayers use the traditional public-domain vernacular wording where one exists (Eternal Rest, We adore you O Christ, the Jesus, Mary and Joseph invocations).
 Never translated: the Nicene Creed (cpl-0015), every Act of Contrition, Latin items, and every text the copyright audit marks as ICEL, third-party or a modern Bible version (/workspace/aso/copyright-audit/do_not_translate.json, which includes cpl-0181).
 
-Passed: 1144 (prayer × language). Failed and kept in English: 36.
+Passed: 1304 (prayer × language). Failed and kept in English: 36.
 
 | Language | Prayer | Title shown | Source | Machine | Reviewed |
 |---|---|---|---|---|---|
@@ -184,9 +184,49 @@ Passed: 1144 (prayer × language). Failed and kept in English: 36.
 | Spanish (es) | cpl-0223 Prayer Based on the Canticle of Zechariah | Oración basada en el Cántico de Zacarías | machine translation of the book's English (back-translation recall 0.92) | machine | no |
 | Spanish (es) | cpl-0241 The Miserere (Psalm 51) | El Miserere (Salmo 51) | machine translation of the book's English (back-translation recall 0.95) | machine | no |
 | Spanish (es) | cpl-0242 Prayer for Sincere Repentance | Oración por un arrepentimiento sincero | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0245 Prayer to the Holy Spirit Before Confession | Oración al Espíritu Santo antes de la confesión | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| Spanish (es) | cpl-0246 Prayer for a Good Confession | Oración por una buena confesión | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0247 Prayer of Thanksgiving After Confession | Oración de acción de gracias después de la confesión | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0248 Prayer for Perseverance After Absolution | Oración por la perseverancia después de la absolución | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0249 Short Act of Thanksgiving | Breve acto de acción de gracias | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0251 Prayer of the Prodigal Son (Luke 15:18–19) | Oración del hijo pródigo (Lucas 15:18–19) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0252 Jesus Prayer for Forgiveness | Oración de Jesús para pedir perdón | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0253 Prayer for the Grace to Forgive | Oración por la gracia de perdonar | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0254 Prayer for Freedom from Unforgiveness | Oración para liberarse de la falta de perdón | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0255 Prayer Based on the Beatitudes | Oración basada en las Bienaventuranzas | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Spanish (es) | cpl-0256 Prayer for Acceptance of God’s Forgiveness | Oración para aceptar el perdón de Dios | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0257 Prayer Against Self-Condemnation | Oración contra la autocondena | machine translation of the book's English (back-translation recall 0.95) | machine | no |
 | Spanish (es) | cpl-0258 Traditional Divine Mercy Aspiration | Aspiración tradicional a la Divina Misericordia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0259 Prayer for Divine Mercy | Oración a la Divina Misericordia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0260 Kyrie Eleison | Kyrie eleison | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0261 Prayer of the Publican | Oración del publicano | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0262 Prayer for Personal Conversion | Oración por la conversión personal | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0263 Prayer for the Conversion of Sinners | Oración por la conversión de los pecadores | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0264 Prayer for Ongoing Conversion | Oración por una conversión continua | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0265 Prayer for a Clean Heart | Oración por un corazón limpio | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Spanish (es) | cpl-0266 Prayer to Jesus for Purity | Oración a Jesús por la pureza | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Spanish (es) | cpl-0267 Short Aspiration for Purity | Breve aspiración por la pureza | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0268 1. Prayer Against Pride | 1. Oración contra la soberbia | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| Spanish (es) | cpl-0269 2. Prayer for Humility | 2. Oración por la humildad | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| Spanish (es) | cpl-0270 Traditional Aspiration Against Pride | Aspiración tradicional contra la soberbia | machine translation of the book's English (back-translation recall 0.91) | machine | no |
+| Spanish (es) | cpl-0271 1. Prayer Against Anger | 1. Oración contra la ira | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Spanish (es) | cpl-0272 Prayer for Meekness | Oración por la mansedumbre | machine translation of the book's English (back-translation recall 0.85) | machine | no |
+| Spanish (es) | cpl-0273 Traditional Prayer in Anger | Oración tradicional en la ira | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| Spanish (es) | cpl-0274 1. Prayer Against Envy | 1. Oración contra la envidia | machine translation of the book's English (back-translation recall 0.97) | machine | no |
+| Spanish (es) | cpl-0275 Prayer for Freedom from Envy | Oración para liberarse de la envidia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0276 Traditional Aspiration Against Envy | Aspiración tradicional contra la envidia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0277 Prayer Against Greed (Avarice) | Oración contra la avaricia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0278 Prayer for Detachment | Oración por el desprendimiento | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0279 Traditional Aspiration Against Avarice | Aspiración tradicional contra la avaricia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0280 1. Prayer Against Lust | 1. Oración contra la lujuria | machine translation of the book's English (back-translation recall 0.97) | machine | no |
+| Spanish (es) | cpl-0281 Prayer for Chastity | Oración por la castidad | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0282 Traditional Aspiration for Purity of Heart | Aspiración tradicional por la pureza de corazón | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| Spanish (es) | cpl-0283 Prayer Against Sloth (Acedia) | Oración contra la pereza (acedia) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0284 Prayer for Diligence | Oración por la diligencia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0285 Traditional Aspiration Against Sloth | Aspiración tradicional contra la pereza | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0286 1. Prayer Against Gluttony | 1. Oración contra la gula | machine translation of the book's English (back-translation recall 0.87) | machine | no |
+| Spanish (es) | cpl-0287 Prayer for Temperance | Oración por la templanza | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Spanish (es) | cpl-0288 Traditional Aspiration Against Gluttony | Aspiración tradicional contra la gula | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0289 Prayer for Divine Protection | Oración para pedir la protección divina | machine translation of the book's English (back-translation recall 0.95) | machine | no |
 | Spanish (es) | cpl-0290 Prayer of Entrustment for Protection | Oración de entrega para pedir protección | machine translation of the book's English (back-translation recall 0.85) | machine | no |
 | Spanish (es) | cpl-0291 Traditional Prayer for Protection | Oración tradicional de protección | machine translation of the book's English (back-translation recall 1.0) | machine | no |
@@ -290,7 +330,7 @@ Passed: 1144 (prayer × language). Failed and kept in English: 36.
 | Spanish (es) | cpl-0391 Prayer for Christian Confidence (St. Paul and the saints) | Oración por la confianza cristiana (san Pablo y los santos) | machine translation of the book's English (back-translation recall 0.95) | machine | no |
 | Spanish (es) | cpl-0392 Prayer for a Hopeful Outlook | Oración por una mirada llena de esperanza | machine translation of the book's English (back-translation recall 0.91) | machine | no |
 | Spanish (es) | cpl-0394 Breathe in Me — Prayer of St. Augustine | Respira en mí: oración de san Agustín | machine translation of the book's English (back-translation recall 1.0) | machine | no |
-| Spanish (es) | cpl-0395 Prayer for Interior Renewal | Oración por la renovación interior | machine translation of the book's English (back-translation recall 0.62) | machine | no |
+| Spanish (es) | cpl-0395 Prayer for Interior Renewal | Oración por la renovación interior | machine translation of the book's English (back-translation recall 0.87) | machine | no |
 | Spanish (es) | cpl-0396 Traditional Prayer for Spiritual Renewal | Oración tradicional por la renovación espiritual | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | Spanish (es) | cpl-0397 Prayer Based on Isaiah 26:3 | Oración basada en Isaías 26:3 | machine translation of the book's English (back-translation recall 0.83) | machine | no |
 | Spanish (es) | cpl-0398 Prayer for the Peace of Christ | Oración por la paz de Cristo | machine translation of the book's English (back-translation recall 0.94) | machine | no |
@@ -470,9 +510,49 @@ Passed: 1144 (prayer × language). Failed and kept in English: 36.
 | French (fr) | cpl-0223 Prayer Based on the Canticle of Zechariah | Prière d’après le Cantique de Zacharie | machine translation of the book's English (back-translation recall 0.92) | machine | no |
 | French (fr) | cpl-0241 The Miserere (Psalm 51) | Le Miserere (Psaume 51) | machine translation of the book's English (back-translation recall 0.95) | machine | no |
 | French (fr) | cpl-0242 Prayer for Sincere Repentance | Prière pour un repentir sincère | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0245 Prayer to the Holy Spirit Before Confession | Prière à l’Esprit Saint avant la confession | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| French (fr) | cpl-0246 Prayer for a Good Confession | Prière pour une bonne confession | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0247 Prayer of Thanksgiving After Confession | Prière d’action de grâce après la confession | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0248 Prayer for Perseverance After Absolution | Prière pour la persévérance après l’absolution | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0249 Short Act of Thanksgiving | Bref acte d’action de grâce | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0251 Prayer of the Prodigal Son (Luke 15:18–19) | Prière du fils prodigue (Luc 15:18–19) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0252 Jesus Prayer for Forgiveness | Prière de Jésus pour le pardon | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0253 Prayer for the Grace to Forgive | Prière pour la grâce de pardonner | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0254 Prayer for Freedom from Unforgiveness | Prière pour être libéré du refus de pardonner | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0255 Prayer Based on the Beatitudes | Prière d’après les Béatitudes | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| French (fr) | cpl-0256 Prayer for Acceptance of God’s Forgiveness | Prière pour accueillir le pardon de Dieu | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0257 Prayer Against Self-Condemnation | Prière contre l’auto-condamnation | machine translation of the book's English (back-translation recall 0.95) | machine | no |
 | French (fr) | cpl-0258 Traditional Divine Mercy Aspiration | Invocation traditionnelle à la Divine Miséricorde | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0259 Prayer for Divine Mercy | Prière à la Divine Miséricorde | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0260 Kyrie Eleison | Kyrie eleison | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0261 Prayer of the Publican | Prière du publicain | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0262 Prayer for Personal Conversion | Prière pour la conversion personnelle | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0263 Prayer for the Conversion of Sinners | Prière pour la conversion des pécheurs | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0264 Prayer for Ongoing Conversion | Prière pour une conversion continue | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0265 Prayer for a Clean Heart | Prière pour un cœur pur | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| French (fr) | cpl-0266 Prayer to Jesus for Purity | Prière à Jésus pour la pureté | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| French (fr) | cpl-0267 Short Aspiration for Purity | Brève invocation pour la pureté | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0268 1. Prayer Against Pride | 1. Prière contre l’orgueil | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| French (fr) | cpl-0269 2. Prayer for Humility | 2. Prière pour l’humilité | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| French (fr) | cpl-0270 Traditional Aspiration Against Pride | Invocation traditionnelle contre l’orgueil | machine translation of the book's English (back-translation recall 0.91) | machine | no |
+| French (fr) | cpl-0271 1. Prayer Against Anger | 1. Prière contre la colère | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| French (fr) | cpl-0272 Prayer for Meekness | Prière pour la douceur | machine translation of the book's English (back-translation recall 0.85) | machine | no |
+| French (fr) | cpl-0273 Traditional Prayer in Anger | Prière traditionnelle dans la colère | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| French (fr) | cpl-0274 1. Prayer Against Envy | 1. Prière contre l’envie | machine translation of the book's English (back-translation recall 0.97) | machine | no |
+| French (fr) | cpl-0275 Prayer for Freedom from Envy | Prière pour être libéré de l’envie | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0276 Traditional Aspiration Against Envy | Invocation traditionnelle contre l’envie | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0277 Prayer Against Greed (Avarice) | Prière contre l’avarice | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0278 Prayer for Detachment | Prière pour le détachement | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0279 Traditional Aspiration Against Avarice | Invocation traditionnelle contre l’avarice | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0280 1. Prayer Against Lust | 1. Prière contre la luxure | machine translation of the book's English (back-translation recall 0.97) | machine | no |
+| French (fr) | cpl-0281 Prayer for Chastity | Prière pour la chasteté | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0282 Traditional Aspiration for Purity of Heart | Invocation traditionnelle pour la pureté du cœur | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| French (fr) | cpl-0283 Prayer Against Sloth (Acedia) | Prière contre la paresse (acédie) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0284 Prayer for Diligence | Prière pour l’ardeur au travail | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0285 Traditional Aspiration Against Sloth | Invocation traditionnelle contre la paresse | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0286 1. Prayer Against Gluttony | 1. Prière contre la gourmandise | machine translation of the book's English (back-translation recall 0.87) | machine | no |
+| French (fr) | cpl-0287 Prayer for Temperance | Prière pour la tempérance | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| French (fr) | cpl-0288 Traditional Aspiration Against Gluttony | Invocation traditionnelle contre la gourmandise | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0289 Prayer for Divine Protection | Prière pour la protection divine | machine translation of the book's English (back-translation recall 0.76) | machine | no |
 | French (fr) | cpl-0290 Prayer of Entrustment for Protection | Prière de remise de soi pour la protection | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | French (fr) | cpl-0291 Traditional Prayer for Protection | Prière traditionnelle de protection | machine translation of the book's English (back-translation recall 0.88) | machine | no |
@@ -576,7 +656,7 @@ Passed: 1144 (prayer × language). Failed and kept in English: 36.
 | French (fr) | cpl-0391 Prayer for Christian Confidence (St. Paul and the saints) | Prière pour la confiance chrétienne (saint Paul et les saints) | machine translation of the book's English (back-translation recall 0.91) | machine | no |
 | French (fr) | cpl-0392 Prayer for a Hopeful Outlook | Prière pour un regard plein d’espérance | machine translation of the book's English (back-translation recall 0.95) | machine | no |
 | French (fr) | cpl-0394 Breathe in Me — Prayer of St. Augustine | Respire en moi : prière de saint Augustin | machine translation of the book's English (back-translation recall 1.0) | machine | no |
-| French (fr) | cpl-0395 Prayer for Interior Renewal | Prière pour le renouveau intérieur | machine translation of the book's English (back-translation recall 0.69) | machine | no |
+| French (fr) | cpl-0395 Prayer for Interior Renewal | Prière pour le renouveau intérieur | machine translation of the book's English (back-translation recall 0.87) | machine | no |
 | French (fr) | cpl-0396 Traditional Prayer for Spiritual Renewal | Prière traditionnelle pour le renouveau spirituel | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | French (fr) | cpl-0397 Prayer Based on Isaiah 26:3 | Prière inspirée d’Isaïe 26, 3 | machine translation of the book's English (back-translation recall 0.83) | machine | no |
 | French (fr) | cpl-0398 Prayer for the Peace of Christ | Prière pour la paix du Christ | machine translation of the book's English (back-translation recall 0.94) | machine | no |
@@ -756,9 +836,49 @@ Passed: 1144 (prayer × language). Failed and kept in English: 36.
 | Portuguese (pt) | cpl-0223 Prayer Based on the Canticle of Zechariah | Oração baseada no Cântico de Zacarias | machine translation of the book's English (back-translation recall 0.92) | machine | no |
 | Portuguese (pt) | cpl-0241 The Miserere (Psalm 51) | O Miserere (Salmo 51) | machine translation of the book's English (back-translation recall 0.95) | machine | no |
 | Portuguese (pt) | cpl-0242 Prayer for Sincere Repentance | Oração por um arrependimento sincero | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0245 Prayer to the Holy Spirit Before Confession | Oração ao Espírito Santo antes da confissão | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| Portuguese (pt) | cpl-0246 Prayer for a Good Confession | Oração por uma boa confissão | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0247 Prayer of Thanksgiving After Confession | Oração de ação de graças depois da confissão | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0248 Prayer for Perseverance After Absolution | Oração pela perseverança depois da absolvição | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0249 Short Act of Thanksgiving | Breve ato de ação de graças | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0251 Prayer of the Prodigal Son (Luke 15:18–19) | Oração do filho pródigo (Lucas 15:18–19) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0252 Jesus Prayer for Forgiveness | Oração de Jesus pelo perdão | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0253 Prayer for the Grace to Forgive | Oração pela graça de perdoar | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0254 Prayer for Freedom from Unforgiveness | Oração para se libertar da falta de perdão | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0255 Prayer Based on the Beatitudes | Oração baseada nas Bem-aventuranças | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Portuguese (pt) | cpl-0256 Prayer for Acceptance of God’s Forgiveness | Oração para aceitar o perdão de Deus | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0257 Prayer Against Self-Condemnation | Oração contra a autocondenação | machine translation of the book's English (back-translation recall 0.95) | machine | no |
 | Portuguese (pt) | cpl-0258 Traditional Divine Mercy Aspiration | Jaculatória tradicional à Divina Misericórdia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0259 Prayer for Divine Mercy | Oração à Divina Misericórdia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0260 Kyrie Eleison | Kyrie eleison | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0261 Prayer of the Publican | Oração do publicano | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0262 Prayer for Personal Conversion | Oração pela conversão pessoal | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0263 Prayer for the Conversion of Sinners | Oração pela conversão dos pecadores | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0264 Prayer for Ongoing Conversion | Oração por uma conversão contínua | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0265 Prayer for a Clean Heart | Oração por um coração puro | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Portuguese (pt) | cpl-0266 Prayer to Jesus for Purity | Oração a Jesus pela pureza | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Portuguese (pt) | cpl-0267 Short Aspiration for Purity | Breve jaculatória pela pureza | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0268 1. Prayer Against Pride | 1. Oração contra a soberba | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| Portuguese (pt) | cpl-0269 2. Prayer for Humility | 2. Oração pela humildade | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| Portuguese (pt) | cpl-0270 Traditional Aspiration Against Pride | Jaculatória tradicional contra a soberba | machine translation of the book's English (back-translation recall 0.91) | machine | no |
+| Portuguese (pt) | cpl-0271 1. Prayer Against Anger | 1. Oração contra a ira | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Portuguese (pt) | cpl-0272 Prayer for Meekness | Oração pela mansidão | machine translation of the book's English (back-translation recall 0.85) | machine | no |
+| Portuguese (pt) | cpl-0273 Traditional Prayer in Anger | Oração tradicional na ira | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| Portuguese (pt) | cpl-0274 1. Prayer Against Envy | 1. Oração contra a inveja | machine translation of the book's English (back-translation recall 0.97) | machine | no |
+| Portuguese (pt) | cpl-0275 Prayer for Freedom from Envy | Oração para se libertar da inveja | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0276 Traditional Aspiration Against Envy | Jaculatória tradicional contra a inveja | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0277 Prayer Against Greed (Avarice) | Oração contra a avareza | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0278 Prayer for Detachment | Oração pelo desapego | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0279 Traditional Aspiration Against Avarice | Jaculatória tradicional contra a avareza | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0280 1. Prayer Against Lust | 1. Oração contra a luxúria | machine translation of the book's English (back-translation recall 0.97) | machine | no |
+| Portuguese (pt) | cpl-0281 Prayer for Chastity | Oração pela castidade | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0282 Traditional Aspiration for Purity of Heart | Jaculatória tradicional pela pureza de coração | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| Portuguese (pt) | cpl-0283 Prayer Against Sloth (Acedia) | Oração contra a preguiça (acédia) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0284 Prayer for Diligence | Oração pela diligência | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0285 Traditional Aspiration Against Sloth | Jaculatória tradicional contra a preguiça | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0286 1. Prayer Against Gluttony | 1. Oração contra a gula | machine translation of the book's English (back-translation recall 0.87) | machine | no |
+| Portuguese (pt) | cpl-0287 Prayer for Temperance | Oração pela temperança | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Portuguese (pt) | cpl-0288 Traditional Aspiration Against Gluttony | Jaculatória tradicional contra a gula | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0289 Prayer for Divine Protection | Oração pela proteção divina | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | Portuguese (pt) | cpl-0290 Prayer of Entrustment for Protection | Oração de entrega para pedir proteção | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | Portuguese (pt) | cpl-0291 Traditional Prayer for Protection | Oração tradicional de proteção | machine translation of the book's English (back-translation recall 0.88) | machine | no |
@@ -862,7 +982,7 @@ Passed: 1144 (prayer × language). Failed and kept in English: 36.
 | Portuguese (pt) | cpl-0391 Prayer for Christian Confidence (St. Paul and the saints) | Oração pela confiança cristã (São Paulo e os santos) | machine translation of the book's English (back-translation recall 0.86) | machine | no |
 | Portuguese (pt) | cpl-0392 Prayer for a Hopeful Outlook | Oração por um olhar cheio de esperança | machine translation of the book's English (back-translation recall 0.91) | machine | no |
 | Portuguese (pt) | cpl-0394 Breathe in Me — Prayer of St. Augustine | Respira em mim: oração de Santo Agostinho | machine translation of the book's English (back-translation recall 1.0) | machine | no |
-| Portuguese (pt) | cpl-0395 Prayer for Interior Renewal | Oração pela renovação interior | machine translation of the book's English (back-translation recall 0.77) | machine | no |
+| Portuguese (pt) | cpl-0395 Prayer for Interior Renewal | Oração pela renovação interior | machine translation of the book's English (back-translation recall 0.87) | machine | no |
 | Portuguese (pt) | cpl-0396 Traditional Prayer for Spiritual Renewal | Oração tradicional pela renovação espiritual | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | Portuguese (pt) | cpl-0397 Prayer Based on Isaiah 26:3 | Oração baseada em Isaías 26,3 | machine translation of the book's English (back-translation recall 0.83) | machine | no |
 | Portuguese (pt) | cpl-0398 Prayer for the Peace of Christ | Oração pela paz de Cristo | machine translation of the book's English (back-translation recall 0.94) | machine | no |
@@ -1042,9 +1162,49 @@ Passed: 1144 (prayer × language). Failed and kept in English: 36.
 | Italian (it) | cpl-0223 Prayer Based on the Canticle of Zechariah | Preghiera dal Cantico di Zaccaria | machine translation of the book's English (back-translation recall 0.92) | machine | no |
 | Italian (it) | cpl-0241 The Miserere (Psalm 51) | Il Miserere (Salmo 51) | machine translation of the book's English (back-translation recall 0.95) | machine | no |
 | Italian (it) | cpl-0242 Prayer for Sincere Repentance | Preghiera per un sincero pentimento | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0245 Prayer to the Holy Spirit Before Confession | Preghiera allo Spirito Santo prima della confessione | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| Italian (it) | cpl-0246 Prayer for a Good Confession | Preghiera per una buona confessione | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0247 Prayer of Thanksgiving After Confession | Preghiera di ringraziamento dopo la confessione | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0248 Prayer for Perseverance After Absolution | Preghiera per la perseveranza dopo l’assoluzione | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0249 Short Act of Thanksgiving | Breve atto di ringraziamento | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0251 Prayer of the Prodigal Son (Luke 15:18–19) | Preghiera del figlio prodigo (Luca 15:18–19) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0252 Jesus Prayer for Forgiveness | Preghiera di Gesù per il perdono | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0253 Prayer for the Grace to Forgive | Preghiera per la grazia di perdonare | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0254 Prayer for Freedom from Unforgiveness | Preghiera per liberarsi dal rancore | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0255 Prayer Based on the Beatitudes | Preghiera dalle Beatitudini | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Italian (it) | cpl-0256 Prayer for Acceptance of God’s Forgiveness | Preghiera per accogliere il perdono di Dio | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0257 Prayer Against Self-Condemnation | Preghiera contro l’autocondanna | machine translation of the book's English (back-translation recall 0.95) | machine | no |
 | Italian (it) | cpl-0258 Traditional Divine Mercy Aspiration | Giaculatoria tradizionale alla Divina Misericordia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0259 Prayer for Divine Mercy | Preghiera alla Divina Misericordia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0260 Kyrie Eleison | Kyrie eleison | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0261 Prayer of the Publican | Preghiera del pubblicano | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0262 Prayer for Personal Conversion | Preghiera per la conversione personale | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0263 Prayer for the Conversion of Sinners | Preghiera per la conversione dei peccatori | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0264 Prayer for Ongoing Conversion | Preghiera per una conversione continua | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0265 Prayer for a Clean Heart | Preghiera per un cuore puro | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Italian (it) | cpl-0266 Prayer to Jesus for Purity | Preghiera a Gesù per la purezza | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Italian (it) | cpl-0267 Short Aspiration for Purity | Breve giaculatoria per la purezza | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0268 1. Prayer Against Pride | 1. Preghiera contro la superbia | machine translation of the book's English (back-translation recall 0.88) | machine | no |
+| Italian (it) | cpl-0269 2. Prayer for Humility | 2. Preghiera per l’umiltà | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| Italian (it) | cpl-0270 Traditional Aspiration Against Pride | Giaculatoria tradizionale contro la superbia | machine translation of the book's English (back-translation recall 0.91) | machine | no |
+| Italian (it) | cpl-0271 1. Prayer Against Anger | 1. Preghiera contro l’ira | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Italian (it) | cpl-0272 Prayer for Meekness | Preghiera per la mitezza | machine translation of the book's English (back-translation recall 0.85) | machine | no |
+| Italian (it) | cpl-0273 Traditional Prayer in Anger | Preghiera tradizionale nell’ira | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| Italian (it) | cpl-0274 1. Prayer Against Envy | 1. Preghiera contro l’invidia | machine translation of the book's English (back-translation recall 0.97) | machine | no |
+| Italian (it) | cpl-0275 Prayer for Freedom from Envy | Preghiera per liberarsi dall’invidia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0276 Traditional Aspiration Against Envy | Giaculatoria tradizionale contro l’invidia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0277 Prayer Against Greed (Avarice) | Preghiera contro l’avarizia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0278 Prayer for Detachment | Preghiera per il distacco | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0279 Traditional Aspiration Against Avarice | Giaculatoria tradizionale contro l’avarizia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0280 1. Prayer Against Lust | 1. Preghiera contro la lussuria | machine translation of the book's English (back-translation recall 0.97) | machine | no |
+| Italian (it) | cpl-0281 Prayer for Chastity | Preghiera per la castità | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0282 Traditional Aspiration for Purity of Heart | Giaculatoria tradizionale per la purezza di cuore | machine translation of the book's English (back-translation recall 0.93) | machine | no |
+| Italian (it) | cpl-0283 Prayer Against Sloth (Acedia) | Preghiera contro l’accidia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0284 Prayer for Diligence | Preghiera per la diligenza | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0285 Traditional Aspiration Against Sloth | Giaculatoria tradizionale contro l’accidia | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0286 1. Prayer Against Gluttony | 1. Preghiera contro la gola | machine translation of the book's English (back-translation recall 0.87) | machine | no |
+| Italian (it) | cpl-0287 Prayer for Temperance | Preghiera per la temperanza | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Italian (it) | cpl-0288 Traditional Aspiration Against Gluttony | Giaculatoria tradizionale contro la gola | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0289 Prayer for Divine Protection | Preghiera per la protezione divina | machine translation of the book's English (back-translation recall 0.76) | machine | no |
 | Italian (it) | cpl-0290 Prayer of Entrustment for Protection | Preghiera di affidamento per la protezione | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | Italian (it) | cpl-0291 Traditional Prayer for Protection | Preghiera tradizionale di protezione | machine translation of the book's English (back-translation recall 1.0) | machine | no |
@@ -1148,7 +1308,7 @@ Passed: 1144 (prayer × language). Failed and kept in English: 36.
 | Italian (it) | cpl-0391 Prayer for Christian Confidence (St. Paul and the saints) | Preghiera per la fiducia cristiana (san Paolo e i santi) | machine translation of the book's English (back-translation recall 0.95) | machine | no |
 | Italian (it) | cpl-0392 Prayer for a Hopeful Outlook | Preghiera per uno sguardo pieno di speranza | machine translation of the book's English (back-translation recall 0.95) | machine | no |
 | Italian (it) | cpl-0394 Breathe in Me — Prayer of St. Augustine | Respira in me: preghiera di sant’Agostino | machine translation of the book's English (back-translation recall 1.0) | machine | no |
-| Italian (it) | cpl-0395 Prayer for Interior Renewal | Preghiera per il rinnovamento interiore | machine translation of the book's English (back-translation recall 0.54) | machine | no |
+| Italian (it) | cpl-0395 Prayer for Interior Renewal | Preghiera per il rinnovamento interiore | machine translation of the book's English (back-translation recall 0.87) | machine | no |
 | Italian (it) | cpl-0396 Traditional Prayer for Spiritual Renewal | Preghiera tradizionale per il rinnovamento spirituale | machine translation of the book's English (back-translation recall 0.9) | machine | no |
 | Italian (it) | cpl-0397 Prayer Based on Isaiah 26:3 | Preghiera da Isaia 26,3 | machine translation of the book's English (back-translation recall 0.83) | machine | no |
 | Italian (it) | cpl-0398 Prayer for the Peace of Christ | Preghiera per la pace di Cristo | machine translation of the book's English (back-translation recall 0.88) | machine | no |

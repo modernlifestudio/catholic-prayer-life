@@ -99,6 +99,12 @@ add('cpl-0241','Have mercy on me, O God, according to thy great mercy. And accor
  title='The Miserere (Psalm 51)',
  about='Psalm 51 (the Miserere), traditionally attributed to King David after his sin with Bathsheba, is the Church’s principal penitential psalm. It has been prayed for centuries in the Liturgy of the Hours, in preparation for Confession, and in times of personal repentance. Its plea for a clean heart and the restoration of joy remains the model of true contrition.')
 
+add('cpl-0265','Create a clean heart in me, O God: and renew a right spirit within my bowels. Cast me not away from thy face; and take not thy holy spirit from me. Restore unto me the joy of thy salvation, and strengthen me with a perfect spirit. Amen.',
+ DR,'Psalm 50:12–14 (Hebrew numbering 51:10–12), Douay-Rheims (Challoner), public domain','PD','ESV © Crossway, Psalm 51:10–12 verbatim (found while translating the Forgiveness chapter)')
+
+add('cpl-0395','Create a clean heart in me, O God: and renew a right spirit within my bowels. Restore unto me the joy of thy salvation, and strengthen me with a perfect spirit. Amen.',
+ DR,'Psalm 50:12, 14 (Hebrew numbering 51:10, 12), Douay-Rheims (Challoner), public domain','PD','ESV © Crossway, Psalm 51:10, 12 (found while translating the Forgiveness chapter)')
+
 # Canticle of the Creatures (fresh from the Umbrian original, replacing a likely Vatican/Franciscan translation)
 add('cpl-0676','Most High, all-powerful, good Lord, Yours are the praises, the glory and the honour and every blessing. To You alone, Most High, do they belong… Praised be You, my Lord, with all Your creatures, especially my lord Brother Sun… Praised be You, my Lord, for Sister Moon and the stars… Praised be You, my Lord, for Brother Wind and for the air… Praised be You, my Lord, for Sister Water… Praised be You, my Lord, for Brother Fire… Praised be You, my Lord, for our sister Mother Earth, who sustains and governs us… Praised be You, my Lord, for those who forgive for love of You… Praised be You, my Lord, for our Sister Bodily Death… Praise and bless my Lord, and give Him thanks, and serve Him with great humility.',
  'Our translation from the Umbrian (St Francis of Assisi)','St Francis of Assisi, Cantico delle creature (c. 1224–1226), Umbrian original “Altissimu, onnipotente, bon Signore”','OURS','Likely the Vatican (Laudato si’) or a Franciscan English translation')

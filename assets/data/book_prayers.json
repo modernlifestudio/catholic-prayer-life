@@ -5960,7 +5960,7 @@
       "chapter": "FORGIVENESS AND MERCY PRAYERS",
       "section": "Prayer for Purity of Heart",
       "category": "Prayer for Purity of Heart",
-      "text": "Create in me a clean heart, O God, and renew a right spirit within me. Cast me not away from Your presence, and take not Your Holy Spirit from me. Restore to me the joy of Your salvation, and uphold me with a willing spirit. Amen.",
+      "text": "Create a clean heart in me, O God: and renew a right spirit within my bowels. Cast me not away from thy face; and take not thy holy spirit from me. Restore unto me the joy of thy salvation, and strengthen me with a perfect spirit. Amen.",
       "rubric": null,
       "about": "Taken from Psalm 51 (the Miserere), this plea for interior purity has been prayed by the Church for two thousand years. It asks not merely for external correctness but for a heart renewed by the Holy Spirit—the pure heart that Jesus declares blessed in the Beatitudes (Matthew 5:8).",
       "pdf_page_start": 215,
@@ -5972,8 +5972,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "f6754894038b30759c39f85132c96ab4f7598e87ad234e575c89a0cd43f7b8b6",
-      "also_placed_as": []
+      "text_sha256": "c0b9aecf055b2d3a2c90b6110a5e99317b915716550f7507a727eb43596ef1e5",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer for a Clean Heart",
+        "printed_sha256": "f6754894038b30759c39f85132c96ab4f7598e87ad234e575c89a0cd43f7b8b6",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "Psalm 50:12–14 (Hebrew numbering 51:10–12), Douay-Rheims (Challoner), public domain",
+        "replaced": "ESV © Crossway, Psalm 51:10–12 verbatim (found while translating the Forgiveness chapter)"
+      }
     },
     {
       "id": "cpl-0266",
@@ -8892,7 +8900,7 @@
       "chapter": "HOPE AND JOY PRAYERS",
       "section": "Prayer for Renewal",
       "category": "Prayer for Renewal",
-      "text": "Create in me a clean heart, O God, and renew a right spirit within me. Restore to me the joy of Your salvation and uphold me with a willing spirit. Amen.",
+      "text": "Create a clean heart in me, O God: and renew a right spirit within my bowels. Restore unto me the joy of thy salvation, and strengthen me with a perfect spirit. Amen.",
       "rubric": null,
       "about": "Taken from Psalm 51, this prayer is the Church’s classic petition for interior renewal. It was prayed by King David after his repentance and has been used by the saints— especially St. Augustine and the penitential tradition—as a request for a new heart and a steadfast spirit.",
       "pdf_page_start": 275,
@@ -8904,8 +8912,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "da22999a7807513417f50c95a6a0f5a7e61bf6aa51727a3ee116c4758156ee80",
-      "also_placed_as": []
+      "text_sha256": "3a3d4b427d54bbb2f668df7a2e622173e557508dbacbe9961c179e4abd0c1de8",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer for Interior Renewal",
+        "printed_sha256": "da22999a7807513417f50c95a6a0f5a7e61bf6aa51727a3ee116c4758156ee80",
+        "kind": "PD",
+        "source": "Douay-Rheims Bible (public domain)",
+        "basis": "Psalm 50:12, 14 (Hebrew numbering 51:10, 12), Douay-Rheims (Challoner), public domain",
+        "replaced": "ESV © Crossway, Psalm 51:10, 12 (found while translating the Forgiveness chapter)"
+      }
     },
     {
       "id": "cpl-0396",

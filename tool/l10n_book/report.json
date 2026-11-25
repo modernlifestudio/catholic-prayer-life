@@ -5819,37 +5819,37 @@
 "id": "cpl-0395",
 "lang": "es",
 "ok": true,
-"recall": 0.62,
+"recall": 0.87,
 "problems": [],
 "title": "Oración por la renovación interior",
-"back": "Create in me, O God, a pure heart, and renew within me a firm spirit. Give me back the joy of your salvation and sustain me with a generous spirit. Amen."
+"back": "Create a clean heart in me, O God: and renew a right spirit within me. Restore to me the joy of your salvation, and strengthen me with a perfect spirit. Amen."
 },
 {
 "id": "cpl-0395",
 "lang": "fr",
 "ok": true,
-"recall": 0.69,
+"recall": 0.87,
 "problems": [],
 "title": "Prière pour le renouveau intérieur",
-"back": "Create in me a pure heart, O God, and renew deep within me a right spirit. Give me back the joy of your salvation and may a generous spirit sustain me. Amen."
+"back": "Create a clean heart in me, O God: and renew a right spirit within me. Restore to me the joy of your salvation, and strengthen me with a perfect spirit. Amen."
 },
 {
 "id": "cpl-0395",
 "lang": "pt",
 "ok": true,
-"recall": 0.77,
+"recall": 0.87,
 "problems": [],
 "title": "Oração pela renovação interior",
-"back": "Create in me, O God, a pure heart, and renew within me a right spirit. Restore to me the joy of your salvation and sustain me with a generous spirit. Amen."
+"back": "Create a clean heart in me, O God: and renew a right spirit within me. Restore to me the joy of your salvation, and strengthen me with a perfect spirit. Amen."
 },
 {
 "id": "cpl-0395",
 "lang": "it",
 "ok": true,
-"recall": 0.54,
+"recall": 0.87,
 "problems": [],
 "title": "Preghiera per il rinnovamento interiore",
-"back": "Create in me, O God, a pure heart, renew in me a firm spirit. Give me back the joy of your salvation and sustain me with a generous spirit. Amen."
+"back": "Create a clean heart in me, O God: and renew a right spirit within me. Restore to me the joy of your salvation, and strengthen me with a perfect spirit. Amen."
 },
 {
 "id": "cpl-0396",
@@ -9034,6 +9034,1446 @@
 "problems": [],
 "title": "Breve atto di ringraziamento",
 "back": "We thank you, Lord, for the years of your faithful love. Keep us in this same love until we see you face to face. Amen."
+},
+{
+"id": "cpl-0245",
+"lang": "es",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Oración al Espíritu Santo antes de la confesión",
+"back": "Come, Holy Spirit, enlighten my mind that I may clearly see my sins, touch my heart that I may be sorry for them, and amend my life that I may walk in your ways for ever. Amen."
+},
+{
+"id": "cpl-0245",
+"lang": "fr",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Prière à l’Esprit Saint avant la confession",
+"back": "Come, Holy Spirit, enlighten my mind that I may clearly see my sins, touch my heart that I may be sorry for them, and amend my life that I may walk in your ways for ever. Amen."
+},
+{
+"id": "cpl-0245",
+"lang": "pt",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Oração ao Espírito Santo antes da confissão",
+"back": "Come, Holy Spirit, enlighten my mind that I may clearly see my sins, touch my heart that I may be sorry for them, and amend my life that I may walk in your ways for ever. Amen."
+},
+{
+"id": "cpl-0245",
+"lang": "it",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "Preghiera allo Spirito Santo prima della confessione",
+"back": "Come, Holy Spirit, enlighten my mind that I may clearly see my sins, touch my heart that I may be sorry for them, and amend my life that I may walk in your ways for ever. Amen."
+},
+{
+"id": "cpl-0246",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por una buena confesión",
+"back": "O Lord, grant to your servant, my confessor, the spirit of wisdom and understanding, that he may be a guide to my soul on the way of salvation. Help him to see my heart as you see it, that he may give me the counsel I need to overcome my sins and grow in your love. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0246",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour une bonne confession",
+"back": "O Lord, grant to your servant, my confessor, the spirit of wisdom and understanding, that he may be a guide to my soul on the way of salvation. Help him to see my heart as you see it, that he may give me the counsel I need to overcome my sins and grow in your love. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0246",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração por uma boa confissão",
+"back": "O Lord, grant to your servant, my confessor, the spirit of wisdom and understanding, that he may be a guide to my soul on the way of salvation. Help him to see my heart as you see it, that he may give me the counsel I need to overcome my sins and grow in your love. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0246",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per una buona confessione",
+"back": "O Lord, grant to your servant, my confessor, the spirit of wisdom and understanding, that he may be a guide to my soul on the way of salvation. Help him to see my heart as you see it, that he may give me the counsel I need to overcome my sins and grow in your love. Through Christ our Lord. Amen."
+},
+{
+"id": "cpl-0247",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de acción de gracias después de la confesión",
+"back": "Lord Jesus Christ, I thank you for the mercy you have shown me in this Sacrament. You have washed me clean and restored me to friendship with the Father. Help me to live the new life you have given me, to avoid the occasions of sin, and to grow in love of you and of my neighbour. Amen."
+},
+{
+"id": "cpl-0247",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière d’action de grâce après la confession",
+"back": "Lord Jesus Christ, I thank you for the mercy you have shown me in this Sacrament. You have washed me clean and restored me to friendship with the Father. Help me to live the new life you have given me, to avoid the occasions of sin, and to grow in love of you and of my neighbour. Amen."
+},
+{
+"id": "cpl-0247",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de ação de graças depois da confissão",
+"back": "Lord Jesus Christ, I thank you for the mercy you have shown me in this Sacrament. You have washed me clean and restored me to friendship with the Father. Help me to live the new life you have given me, to avoid the occasions of sin, and to grow in love of you and of my neighbour. Amen."
+},
+{
+"id": "cpl-0247",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di ringraziamento dopo la confessione",
+"back": "Lord Jesus Christ, I thank you for the mercy you have shown me in this Sacrament. You have washed me clean and restored me to friendship with the Father. Help me to live the new life you have given me, to avoid the occasions of sin, and to grow in love of you and of my neighbour. Amen."
+},
+{
+"id": "cpl-0248",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por la perseverancia después de la absolución",
+"back": "My God, I thank you for forgiving my sins. Give me the grace to keep the resolutions I have made, to do my penance faithfully, and to avoid whatever leads me to sin. May the peace of this Confession remain with me. Amen."
+},
+{
+"id": "cpl-0248",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour la persévérance après l’absolution",
+"back": "My God, I thank you for forgiving my sins. Give me the grace to keep the resolutions I have made, to do my penance faithfully, and to avoid whatever leads me to sin. May the peace of this Confession remain with me. Amen."
+},
+{
+"id": "cpl-0248",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pela perseverança depois da absolvição",
+"back": "My God, I thank you for forgiving my sins. Give me the grace to keep the resolutions I have made, to do my penance faithfully, and to avoid whatever leads me to sin. May the peace of this Confession remain with me. Amen."
+},
+{
+"id": "cpl-0248",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per la perseveranza dopo l’assoluzione",
+"back": "My God, I thank you for forgiving my sins. Give me the grace to keep the resolutions I have made, to do my penance faithfully, and to avoid whatever leads me to sin. May the peace of this Confession remain with me. Amen."
+},
+{
+"id": "cpl-0249",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve acto de acción de gracias",
+"back": "Jesus, I trust in your mercy. Thank you for forgiving me. Help me to sin no more. Amen."
+},
+{
+"id": "cpl-0249",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Bref acte d’action de grâce",
+"back": "Jesus, I trust in your mercy. Thank you for forgiving me. Help me to sin no more. Amen."
+},
+{
+"id": "cpl-0249",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve ato de ação de graças",
+"back": "Jesus, I trust in your mercy. Thank you for forgiving me. Help me to sin no more. Amen."
+},
+{
+"id": "cpl-0249",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve atto di ringraziamento",
+"back": "Jesus, I trust in your mercy. Thank you for forgiving me. Help me to sin no more. Amen."
+},
+{
+"id": "cpl-0251",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración del hijo pródigo (Lucas 15:18–19)",
+"back": "Father, I have sinned against heaven and before you; I am no longer worthy to be called your son; treat me as one of your hired servants. Lord, receive me back as you received the prodigal, and clothe me again in the robe of your grace. Amen."
+},
+{
+"id": "cpl-0251",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière du fils prodigue (Luc 15:18–19)",
+"back": "Father, I have sinned against heaven and before you; I am no longer worthy to be called your son; treat me as one of your hired servants. Lord, receive me back as you received the prodigal, and clothe me again in the robe of your grace. Amen."
+},
+{
+"id": "cpl-0251",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração do filho pródigo (Lucas 15:18–19)",
+"back": "Father, I have sinned against heaven and before you; I am no longer worthy to be called your son; treat me as one of your hired servants. Lord, receive me back as you received the prodigal, and clothe me again in the robe of your grace. Amen."
+},
+{
+"id": "cpl-0251",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera del figlio prodigo (Luca 15:18–19)",
+"back": "Father, I have sinned against heaven and before you; I am no longer worthy to be called your son; treat me as one of your hired servants. Lord, receive me back as you received the prodigal, and clothe me again in the robe of your grace. Amen."
+},
+{
+"id": "cpl-0252",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración de Jesús para pedir perdón",
+"back": "Lord Jesus Christ, Son of God, have mercy on me, a sinner."
+},
+{
+"id": "cpl-0252",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière de Jésus pour le pardon",
+"back": "Lord Jesus Christ, Son of God, have mercy on me, a sinner."
+},
+{
+"id": "cpl-0252",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração de Jesus pelo perdão",
+"back": "Lord Jesus Christ, Son of God, have mercy on me, a sinner."
+},
+{
+"id": "cpl-0252",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera di Gesù per il perdono",
+"back": "Lord Jesus Christ, Son of God, have mercy on me, a sinner."
+},
+{
+"id": "cpl-0253",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por la gracia de perdonar",
+"back": "Lord Jesus, you taught us to forgive as we have been forgiven. Give me the grace to forgive those who have hurt me, just as you forgave those who crucified you. Heal the wounds in my heart and free me from resentment, so that I may love as you love. Amen."
+},
+{
+"id": "cpl-0253",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour la grâce de pardonner",
+"back": "Lord Jesus, you taught us to forgive as we have been forgiven. Give me the grace to forgive those who have hurt me, just as you forgave those who crucified you. Heal the wounds in my heart and free me from resentment, so that I may love as you love. Amen."
+},
+{
+"id": "cpl-0253",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pela graça de perdoar",
+"back": "Lord Jesus, you taught us to forgive as we have been forgiven. Give me the grace to forgive those who have hurt me, just as you forgave those who crucified you. Heal the wounds in my heart and free me from resentment, so that I may love as you love. Amen."
+},
+{
+"id": "cpl-0253",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per la grazia di perdonare",
+"back": "Lord Jesus, you taught us to forgive as we have been forgiven. Give me the grace to forgive those who have hurt me, just as you forgave those who crucified you. Heal the wounds in my heart and free me from resentment, so that I may love as you love. Amen."
+},
+{
+"id": "cpl-0254",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración para liberarse de la falta de perdón",
+"back": "Heavenly Father, I choose to forgive [name] for the harm done to me. I release this person into your hands and ask you to bless him/her. Heal my memory of the pain and replace it with your peace. Amen."
+},
+{
+"id": "cpl-0254",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour être libéré du refus de pardonner",
+"back": "Heavenly Father, I choose to forgive [name] for the harm done to me. I release this person into your hands and ask you to bless him/her. Heal my memory of the pain and replace it with your peace. Amen."
+},
+{
+"id": "cpl-0254",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração para se libertar da falta de perdão",
+"back": "Heavenly Father, I choose to forgive [name] for the harm done to me. I release this person into your hands and ask you to bless him/her. Heal my memory of the pain and replace it with your peace. Amen."
+},
+{
+"id": "cpl-0254",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per liberarsi dal rancore",
+"back": "Heavenly Father, I choose to forgive [name] for the harm done to me. I release this person into your hands and ask you to bless him/her. Heal my memory of the pain and replace it with your peace. Amen."
+},
+{
+"id": "cpl-0255",
+"lang": "es",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oración basada en las Bienaventuranzas",
+"back": "Lord Jesus Christ, you said, “Blessed are the merciful, for they shall obtain mercy.” Yet I am so quick to condemn and so slow to forgive. Have mercy on me and teach me to show mercy. Amen."
+},
+{
+"id": "cpl-0255",
+"lang": "fr",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Prière d’après les Béatitudes",
+"back": "Lord Jesus Christ, you said, “Blessed are the merciful, for they shall obtain mercy.” Yet I am so quick to condemn and so slow to forgive. Have mercy on me and teach me to show mercy. Amen."
+},
+{
+"id": "cpl-0255",
+"lang": "pt",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oração baseada nas Bem-aventuranças",
+"back": "Lord Jesus Christ, you said, “Blessed are the merciful, for they shall obtain mercy.” Yet I am so quick to condemn and so slow to forgive. Have mercy on me and teach me to show mercy. Amen."
+},
+{
+"id": "cpl-0255",
+"lang": "it",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Preghiera dalle Beatitudini",
+"back": "Lord Jesus Christ, you said, “Blessed are the merciful, for they shall obtain mercy.” Yet I am so quick to condemn and so slow to forgive. Have mercy on me and teach me to show mercy. Amen."
+},
+{
+"id": "cpl-0256",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración para aceptar el perdón de Dios",
+"back": "Lord, you have forgiven me in Confession. Help me now to accept your mercy and to forgive myself. Free me from the burden of past guilt and let me live in the freedom of the children of God. Amen."
+},
+{
+"id": "cpl-0256",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour accueillir le pardon de Dieu",
+"back": "Lord, you have forgiven me in Confession. Help me now to accept your mercy and to forgive myself. Free me from the burden of past guilt and let me live in the freedom of the children of God. Amen."
+},
+{
+"id": "cpl-0256",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração para aceitar o perdão de Deus",
+"back": "Lord, you have forgiven me in Confession. Help me now to accept your mercy and to forgive myself. Free me from the burden of past guilt and let me live in the freedom of the children of God. Amen."
+},
+{
+"id": "cpl-0256",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per accogliere il perdono di Dio",
+"back": "Lord, you have forgiven me in Confession. Help me now to accept your mercy and to forgive myself. Free me from the burden of past guilt and let me live in the freedom of the children of God. Amen."
+},
+{
+"id": "cpl-0257",
+"lang": "es",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oración contra la autocondena",
+"back": "Jesus, you did not come to condemn the world but to save it. Deliver me from the voice that keeps accusing me after you have already forgiven. Let me hear only your word of mercy and peace. Amen."
+},
+{
+"id": "cpl-0257",
+"lang": "fr",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Prière contre l’auto-condamnation",
+"back": "Jesus, you did not come to condemn the world but to save it. Deliver me from the voice that keeps accusing me after you have already forgiven. Let me hear only your word of mercy and peace. Amen."
+},
+{
+"id": "cpl-0257",
+"lang": "pt",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oração contra a autocondenação",
+"back": "Jesus, you did not come to condemn the world but to save it. Deliver me from the voice that keeps accusing me after you have already forgiven. Let me hear only your word of mercy and peace. Amen."
+},
+{
+"id": "cpl-0257",
+"lang": "it",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Preghiera contro l’autocondanna",
+"back": "Jesus, you did not come to condemn the world but to save it. Deliver me from the voice that keeps accusing me after you have already forgiven. Let me hear only your word of mercy and peace. Amen."
+},
+{
+"id": "cpl-0260",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Kyrie eleison",
+"back": "Lord, have mercy. Christ, have mercy. Lord, have mercy."
+},
+{
+"id": "cpl-0260",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Kyrie eleison",
+"back": "Lord, have mercy. Christ, have mercy. Lord, have mercy."
+},
+{
+"id": "cpl-0260",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Kyrie eleison",
+"back": "Lord, have mercy. Christ, have mercy. Lord, have mercy."
+},
+{
+"id": "cpl-0260",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Kyrie eleison",
+"back": "Lord, have mercy. Christ, have mercy. Lord, have mercy."
+},
+{
+"id": "cpl-0261",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración del publicano",
+"back": "God, be merciful to me, a sinner."
+},
+{
+"id": "cpl-0261",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière du publicain",
+"back": "God, be merciful to me, a sinner."
+},
+{
+"id": "cpl-0261",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração do publicano",
+"back": "God, be merciful to me, a sinner."
+},
+{
+"id": "cpl-0261",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera del pubblicano",
+"back": "God, be merciful to me, a sinner."
+},
+{
+"id": "cpl-0262",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por la conversión personal",
+"back": "Lord Jesus, I want to turn away from sin and turn towards you with my whole heart. Give me the grace of true conversion: new eyes to see, a new heart to love, and a new will to follow you. Amen."
+},
+{
+"id": "cpl-0262",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour la conversion personnelle",
+"back": "Lord Jesus, I want to turn away from sin and turn towards you with my whole heart. Give me the grace of true conversion: new eyes to see, a new heart to love, and a new will to follow you. Amen."
+},
+{
+"id": "cpl-0262",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pela conversão pessoal",
+"back": "Lord Jesus, I want to turn away from sin and turn towards you with my whole heart. Give me the grace of true conversion: new eyes to see, a new heart to love, and a new will to follow you. Amen."
+},
+{
+"id": "cpl-0262",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per la conversione personale",
+"back": "Lord Jesus, I want to turn away from sin and turn towards you with my whole heart. Give me the grace of true conversion: new eyes to see, a new heart to love, and a new will to follow you. Amen."
+},
+{
+"id": "cpl-0263",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por la conversión de los pecadores",
+"back": "O Jesus, I offer you my prayers and sufferings, united with yours on the Cross, for the conversion of sinners. In your great mercy, grant that we may sincerely repent and humbly receive your forgiveness. Amen."
+},
+{
+"id": "cpl-0263",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour la conversion des pécheurs",
+"back": "O Jesus, I offer you my prayers and sufferings, united with yours on the Cross, for the conversion of sinners. In your great mercy, grant that we may sincerely repent and humbly receive your forgiveness. Amen."
+},
+{
+"id": "cpl-0263",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pela conversão dos pecadores",
+"back": "O Jesus, I offer you my prayers and sufferings, united with yours on the Cross, for the conversion of sinners. In your great mercy, grant that we may sincerely repent and humbly receive your forgiveness. Amen."
+},
+{
+"id": "cpl-0263",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per la conversione dei peccatori",
+"back": "O Jesus, I offer you my prayers and sufferings, united with yours on the Cross, for the conversion of sinners. In your great mercy, grant that we may sincerely repent and humbly receive your forgiveness. Amen."
+},
+{
+"id": "cpl-0264",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por una conversión continua",
+"back": "Holy Spirit, continue the work of conversion in me. Root out whatever still resists your grace, strengthen what is weak, and lead me daily closer to the likeness of Christ. Amen."
+},
+{
+"id": "cpl-0264",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour une conversion continue",
+"back": "Holy Spirit, continue the work of conversion in me. Root out whatever still resists your grace, strengthen what is weak, and lead me daily closer to the likeness of Christ. Amen."
+},
+{
+"id": "cpl-0264",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração por uma conversão contínua",
+"back": "Holy Spirit, continue the work of conversion in me. Root out whatever still resists your grace, strengthen what is weak, and lead me daily closer to the likeness of Christ. Amen."
+},
+{
+"id": "cpl-0264",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per una conversione continua",
+"back": "Holy Spirit, continue the work of conversion in me. Root out whatever still resists your grace, strengthen what is weak, and lead me daily closer to the likeness of Christ. Amen."
+},
+{
+"id": "cpl-0265",
+"lang": "es",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Oración por un corazón limpio",
+"back": "Create a clean heart in me, O God: and renew a right spirit within me. Cast me not away from your face; and take not your holy spirit from me. Restore to me the joy of your salvation, and strengthen me with a perfect spirit. Amen."
+},
+{
+"id": "cpl-0265",
+"lang": "fr",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Prière pour un cœur pur",
+"back": "Create a clean heart in me, O God: and renew a right spirit within me. Cast me not away from your face; and take not your holy spirit from me. Restore to me the joy of your salvation, and strengthen me with a perfect spirit. Amen."
+},
+{
+"id": "cpl-0265",
+"lang": "pt",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Oração por um coração puro",
+"back": "Create a clean heart in me, O God: and renew a right spirit within me. Cast me not away from your face; and take not your holy spirit from me. Restore to me the joy of your salvation, and strengthen me with a perfect spirit. Amen."
+},
+{
+"id": "cpl-0265",
+"lang": "it",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "Preghiera per un cuore puro",
+"back": "Create a clean heart in me, O God: and renew a right spirit within me. Cast me not away from your face; and take not your holy spirit from me. Restore to me the joy of your salvation, and strengthen me with a perfect spirit. Amen."
+},
+{
+"id": "cpl-0266",
+"lang": "es",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oración a Jesús por la pureza",
+"back": "O Lord Jesus Christ, Guardian of chaste souls and Lover of purity, who were pleased to take our nature and to be born of an Immaculate Virgin: mercifully look upon my weakness. Help me to drive away all evil thoughts, to conquer every sinful desire, and so to serve you with a chaste body and please you with a pure heart. Amen."
+},
+{
+"id": "cpl-0266",
+"lang": "fr",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Prière à Jésus pour la pureté",
+"back": "O Lord Jesus Christ, Guardian of chaste souls and Lover of purity, who were pleased to take our nature and to be born of an Immaculate Virgin: mercifully look upon my weakness. Help me to drive away all evil thoughts, to conquer every sinful desire, and so to serve you with a chaste body and please you with a pure heart. Amen."
+},
+{
+"id": "cpl-0266",
+"lang": "pt",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Oração a Jesus pela pureza",
+"back": "O Lord Jesus Christ, Guardian of chaste souls and Lover of purity, who were pleased to take our nature and to be born of an Immaculate Virgin: mercifully look upon my weakness. Help me to drive away all evil thoughts, to conquer every sinful desire, and so to serve you with a chaste body and please you with a pure heart. Amen."
+},
+{
+"id": "cpl-0266",
+"lang": "it",
+"ok": true,
+"recall": 0.94,
+"problems": [],
+"title": "Preghiera a Gesù per la purezza",
+"back": "O Lord Jesus Christ, Guardian of chaste souls and Lover of purity, who were pleased to take our nature and to be born of an Immaculate Virgin: mercifully look upon my weakness. Help me to drive away all evil thoughts, to conquer every sinful desire, and so to serve you with a chaste body and please you with a pure heart. Amen."
+},
+{
+"id": "cpl-0267",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve aspiración por la pureza",
+"back": "Jesus, Mary and Joseph, I give you my heart and my soul. Keep me pure in thought, word and deed. Amen."
+},
+{
+"id": "cpl-0267",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Brève invocation pour la pureté",
+"back": "Jesus, Mary and Joseph, I give you my heart and my soul. Keep me pure in thought, word and deed. Amen."
+},
+{
+"id": "cpl-0267",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve jaculatória pela pureza",
+"back": "Jesus, Mary and Joseph, I give you my heart and my soul. Keep me pure in thought, word and deed. Amen."
+},
+{
+"id": "cpl-0267",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Breve giaculatoria per la purezza",
+"back": "Jesus, Mary and Joseph, I give you my heart and my soul. Keep me pure in thought, word and deed. Amen."
+},
+{
+"id": "cpl-0268",
+"lang": "es",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "1. Oración contra la soberbia",
+"back": "O Lord Jesus Christ, Pattern of humility, who emptied yourself of your glory and took upon you the form of a servant: root out of us all pride and conceit of heart, that, owning ourselves miserable and guilty sinners, we may willingly bear contempt and reproaches for your sake, and, glorying in nothing but you, may esteem ourselves lowly in your sight. Amen."
+},
+{
+"id": "cpl-0268",
+"lang": "fr",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "1. Prière contre l’orgueil",
+"back": "O Lord Jesus Christ, Pattern of humility, who emptied yourself of your glory and took upon you the form of a servant: root out of us all pride and conceit of heart, that, owning ourselves miserable and guilty sinners, we may willingly bear contempt and reproaches for your sake, and, glorying in nothing but you, may esteem ourselves lowly in your sight. Amen."
+},
+{
+"id": "cpl-0268",
+"lang": "pt",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "1. Oração contra a soberba",
+"back": "O Lord Jesus Christ, Pattern of humility, who emptied yourself of your glory and took upon you the form of a servant: root out of us all pride and conceit of heart, that, owning ourselves miserable and guilty sinners, we may willingly bear contempt and reproaches for your sake, and, glorying in nothing but you, may esteem ourselves lowly in your sight. Amen."
+},
+{
+"id": "cpl-0268",
+"lang": "it",
+"ok": true,
+"recall": 0.88,
+"problems": [],
+"title": "1. Preghiera contro la superbia",
+"back": "O Lord Jesus Christ, Pattern of humility, who emptied yourself of your glory and took upon you the form of a servant: root out of us all pride and conceit of heart, that, owning ourselves miserable and guilty sinners, we may willingly bear contempt and reproaches for your sake, and, glorying in nothing but you, may esteem ourselves lowly in your sight. Amen."
+},
+{
+"id": "cpl-0269",
+"lang": "es",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "2. Oración por la humildad",
+"back": "O Jesus, meek and humble of heart, hear me. From the desire of being esteemed, deliver me, Jesus. From the desire of being honoured, deliver me, Jesus. From the desire of being praised, deliver me, Jesus. From the desire of being preferred to others, deliver me, Jesus. Amen."
+},
+{
+"id": "cpl-0269",
+"lang": "fr",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "2. Prière pour l’humilité",
+"back": "O Jesus, meek and humble of heart, hear me. From the desire of being esteemed, deliver me, Jesus. From the desire of being honoured, deliver me, Jesus. From the desire of being praised, deliver me, Jesus. From the desire of being preferred to others, deliver me, Jesus. Amen."
+},
+{
+"id": "cpl-0269",
+"lang": "pt",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "2. Oração pela humildade",
+"back": "O Jesus, meek and humble of heart, hear me. From the desire of being esteemed, deliver me, Jesus. From the desire of being honoured, deliver me, Jesus. From the desire of being praised, deliver me, Jesus. From the desire of being preferred to others, deliver me, Jesus. Amen."
+},
+{
+"id": "cpl-0269",
+"lang": "it",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "2. Preghiera per l’umiltà",
+"back": "O Jesus, meek and humble of heart, hear me. From the desire of being esteemed, deliver me, Jesus. From the desire of being honoured, deliver me, Jesus. From the desire of being praised, deliver me, Jesus. From the desire of being preferred to others, deliver me, Jesus. Amen."
+},
+{
+"id": "cpl-0270",
+"lang": "es",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Aspiración tradicional contra la soberbia",
+"back": "Jesus, meek and humble of heart, make my heart like yours. God, be merciful to me, a sinner. (Luke 18:13) Amen."
+},
+{
+"id": "cpl-0270",
+"lang": "fr",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Invocation traditionnelle contre l’orgueil",
+"back": "Jesus, meek and humble of heart, make my heart like yours. God, be merciful to me, a sinner. (Luke 18:13) Amen."
+},
+{
+"id": "cpl-0270",
+"lang": "pt",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Jaculatória tradicional contra a soberba",
+"back": "Jesus, meek and humble of heart, make my heart like yours. God, be merciful to me, a sinner. (Luke 18:13) Amen."
+},
+{
+"id": "cpl-0270",
+"lang": "it",
+"ok": true,
+"recall": 0.91,
+"problems": [],
+"title": "Giaculatoria tradizionale contro la superbia",
+"back": "Jesus, meek and humble of heart, make my heart like yours. God, be merciful to me, a sinner. (Luke 18:13) Amen."
+},
+{
+"id": "cpl-0271",
+"lang": "es",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "1. Oración contra la ira",
+"back": "O most meek Jesus, Prince of Peace, who, when you were reviled, did not revile, and on the Cross prayed for your murderers: implant in our hearts the virtues of gentleness and patience, that, restraining the fierceness of anger, impatience and resentment, we may overcome evil with good, love our enemies for your sake, and evermore rejoice in your peace. Amen."
+},
+{
+"id": "cpl-0271",
+"lang": "fr",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "1. Prière contre la colère",
+"back": "O most meek Jesus, Prince of Peace, who, when you were reviled, did not revile, and on the Cross prayed for your murderers: implant in our hearts the virtues of gentleness and patience, that, restraining the fierceness of anger, impatience and resentment, we may overcome evil with good, love our enemies for your sake, and evermore rejoice in your peace. Amen."
+},
+{
+"id": "cpl-0271",
+"lang": "pt",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "1. Oração contra a ira",
+"back": "O most meek Jesus, Prince of Peace, who, when you were reviled, did not revile, and on the Cross prayed for your murderers: implant in our hearts the virtues of gentleness and patience, that, restraining the fierceness of anger, impatience and resentment, we may overcome evil with good, love our enemies for your sake, and evermore rejoice in your peace. Amen."
+},
+{
+"id": "cpl-0271",
+"lang": "it",
+"ok": true,
+"recall": 0.9,
+"problems": [],
+"title": "1. Preghiera contro l’ira",
+"back": "O most meek Jesus, Prince of Peace, who, when you were reviled, did not revile, and on the Cross prayed for your murderers: implant in our hearts the virtues of gentleness and patience, that, restraining the fierceness of anger, impatience and resentment, we may overcome evil with good, love our enemies for your sake, and evermore rejoice in your peace. Amen."
+},
+{
+"id": "cpl-0272",
+"lang": "es",
+"ok": true,
+"recall": 0.85,
+"problems": [],
+"title": "Oración por la mansedumbre",
+"back": "Lord Jesus, you said, “Blessed are the meek, for they shall possess the land.” Deliver me from the spirit of anger and retaliation. Teach me to be slow to anger and quick to forgive, that I may find rest for my soul in you. Amen."
+},
+{
+"id": "cpl-0272",
+"lang": "fr",
+"ok": true,
+"recall": 0.85,
+"problems": [],
+"title": "Prière pour la douceur",
+"back": "Lord Jesus, you said, “Blessed are the meek, for they shall possess the land.” Deliver me from the spirit of anger and retaliation. Teach me to be slow to anger and quick to forgive, that I may find rest for my soul in you. Amen."
+},
+{
+"id": "cpl-0272",
+"lang": "pt",
+"ok": true,
+"recall": 0.85,
+"problems": [],
+"title": "Oração pela mansidão",
+"back": "Lord Jesus, you said, “Blessed are the meek, for they shall possess the land.” Deliver me from the spirit of anger and retaliation. Teach me to be slow to anger and quick to forgive, that I may find rest for my soul in you. Amen."
+},
+{
+"id": "cpl-0272",
+"lang": "it",
+"ok": true,
+"recall": 0.85,
+"problems": [],
+"title": "Preghiera per la mitezza",
+"back": "Lord Jesus, you said, “Blessed are the meek, for they shall possess the land.” Deliver me from the spirit of anger and retaliation. Teach me to be slow to anger and quick to forgive, that I may find rest for my soul in you. Amen."
+},
+{
+"id": "cpl-0273",
+"lang": "es",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Oración tradicional en la ira",
+"back": "Jesus, meek and humble of heart, make my heart like yours. Deliver me from the spirit of anger and grant me the peace of your Holy Spirit. Amen."
+},
+{
+"id": "cpl-0273",
+"lang": "fr",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Prière traditionnelle dans la colère",
+"back": "Jesus, meek and humble of heart, make my heart like yours. Deliver me from the spirit of anger and grant me the peace of your Holy Spirit. Amen."
+},
+{
+"id": "cpl-0273",
+"lang": "pt",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Oração tradicional na ira",
+"back": "Jesus, meek and humble of heart, make my heart like yours. Deliver me from the spirit of anger and grant me the peace of your Holy Spirit. Amen."
+},
+{
+"id": "cpl-0273",
+"lang": "it",
+"ok": true,
+"recall": 0.92,
+"problems": [],
+"title": "Preghiera tradizionale nell’ira",
+"back": "Jesus, meek and humble of heart, make my heart like yours. Deliver me from the spirit of anger and grant me the peace of your Holy Spirit. Amen."
+},
+{
+"id": "cpl-0274",
+"lang": "es",
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "1. Oración contra la envidia",
+"back": "O most loving Jesus, Pattern of charity, who make all the commandments of the law consist in love towards God and towards man: grant us so to love you and our neighbour that all envy, harshness and ill will may die in us. Fill our hearts with kindness and compassion, so that, rejoicing in the happiness of others and sympathising with them in their sorrows, we may put away all envious thoughts. Amen."
+},
+{
+"id": "cpl-0274",
+"lang": "fr",
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "1. Prière contre l’envie",
+"back": "O most loving Jesus, Pattern of charity, who make all the commandments of the law consist in love towards God and towards man: grant us so to love you and our neighbour that all envy, harshness and ill will may die in us. Fill our hearts with kindness and compassion, so that, rejoicing in the happiness of others and sympathising with them in their sorrows, we may put away all envious thoughts. Amen."
+},
+{
+"id": "cpl-0274",
+"lang": "pt",
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "1. Oração contra a inveja",
+"back": "O most loving Jesus, Pattern of charity, who make all the commandments of the law consist in love towards God and towards man: grant us so to love you and our neighbour that all envy, harshness and ill will may die in us. Fill our hearts with kindness and compassion, so that, rejoicing in the happiness of others and sympathising with them in their sorrows, we may put away all envious thoughts. Amen."
+},
+{
+"id": "cpl-0274",
+"lang": "it",
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "1. Preghiera contro l’invidia",
+"back": "O most loving Jesus, Pattern of charity, who make all the commandments of the law consist in love towards God and towards man: grant us so to love you and our neighbour that all envy, harshness and ill will may die in us. Fill our hearts with kindness and compassion, so that, rejoicing in the happiness of others and sympathising with them in their sorrows, we may put away all envious thoughts. Amen."
+},
+{
+"id": "cpl-0275",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración para liberarse de la envidia",
+"back": "Lord, deliver me from the sadness that arises when others succeed. Teach me to give thanks for the gifts you have given them and for the gifts you have given me. Replace envy with gratitude and charity. Amen."
+},
+{
+"id": "cpl-0275",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour être libéré de l’envie",
+"back": "Lord, deliver me from the sadness that arises when others succeed. Teach me to give thanks for the gifts you have given them and for the gifts you have given me. Replace envy with gratitude and charity. Amen."
+},
+{
+"id": "cpl-0275",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração para se libertar da inveja",
+"back": "Lord, deliver me from the sadness that arises when others succeed. Teach me to give thanks for the gifts you have given them and for the gifts you have given me. Replace envy with gratitude and charity. Amen."
+},
+{
+"id": "cpl-0275",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per liberarsi dall’invidia",
+"back": "Lord, deliver me from the sadness that arises when others succeed. Teach me to give thanks for the gifts you have given them and for the gifts you have given me. Replace envy with gratitude and charity. Amen."
+},
+{
+"id": "cpl-0276",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Aspiración tradicional contra la envidia",
+"back": "Lord, free me from the spirit of envy. Teach me to rejoice in the good of others and to seek only your glory. Amen."
+},
+{
+"id": "cpl-0276",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Invocation traditionnelle contre l’envie",
+"back": "Lord, free me from the spirit of envy. Teach me to rejoice in the good of others and to seek only your glory. Amen."
+},
+{
+"id": "cpl-0276",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Jaculatória tradicional contra a inveja",
+"back": "Lord, free me from the spirit of envy. Teach me to rejoice in the good of others and to seek only your glory. Amen."
+},
+{
+"id": "cpl-0276",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Giaculatoria tradizionale contro l’invidia",
+"back": "Lord, free me from the spirit of envy. Teach me to rejoice in the good of others and to seek only your glory. Amen."
+},
+{
+"id": "cpl-0277",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración contra la avaricia",
+"back": "O Father of the poor, help me to avoid all covetousness for earthly goods and give me a love for heavenly things. Inspire me to give to the needy, just as you gave your life that I might inherit eternal treasures. Amen."
+},
+{
+"id": "cpl-0277",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière contre l’avarice",
+"back": "O Father of the poor, help me to avoid all covetousness for earthly goods and give me a love for heavenly things. Inspire me to give to the needy, just as you gave your life that I might inherit eternal treasures. Amen."
+},
+{
+"id": "cpl-0277",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração contra a avareza",
+"back": "O Father of the poor, help me to avoid all covetousness for earthly goods and give me a love for heavenly things. Inspire me to give to the needy, just as you gave your life that I might inherit eternal treasures. Amen."
+},
+{
+"id": "cpl-0277",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera contro l’avarizia",
+"back": "O Father of the poor, help me to avoid all covetousness for earthly goods and give me a love for heavenly things. Inspire me to give to the needy, just as you gave your life that I might inherit eternal treasures. Amen."
+},
+{
+"id": "cpl-0279",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Aspiración tradicional contra la avaricia",
+"back": "Jesus, poor and humble of heart, deliver me from the love of money and the desire for possessions. Give me a heart that seeks first the Kingdom of God. Amen."
+},
+{
+"id": "cpl-0279",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Invocation traditionnelle contre l’avarice",
+"back": "Jesus, poor and humble of heart, deliver me from the love of money and the desire for possessions. Give me a heart that seeks first the Kingdom of God. Amen."
+},
+{
+"id": "cpl-0279",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Jaculatória tradicional contra a avareza",
+"back": "Jesus, poor and humble of heart, deliver me from the love of money and the desire for possessions. Give me a heart that seeks first the Kingdom of God. Amen."
+},
+{
+"id": "cpl-0279",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Giaculatoria tradizionale contro l’avarizia",
+"back": "Jesus, poor and humble of heart, deliver me from the love of money and the desire for possessions. Give me a heart that seeks first the Kingdom of God. Amen."
+},
+{
+"id": "cpl-0280",
+"lang": "es",
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "1. Oración contra la lujuria",
+"back": "O Lord Jesus Christ, Guardian of chaste souls and Lover of purity, who were pleased to take our nature and to be born of an Immaculate Virgin: create in me a clean heart and renew a right spirit within me. Help me to drive away all evil thoughts, to conquer every sinful desire, and to serve you with a chaste body and a pure heart. Amen."
+},
+{
+"id": "cpl-0280",
+"lang": "fr",
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "1. Prière contre la luxure",
+"back": "O Lord Jesus Christ, Guardian of chaste souls and Lover of purity, who were pleased to take our nature and to be born of an Immaculate Virgin: create in me a clean heart and renew a right spirit within me. Help me to drive away all evil thoughts, to conquer every sinful desire, and to serve you with a chaste body and a pure heart. Amen."
+},
+{
+"id": "cpl-0280",
+"lang": "pt",
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "1. Oração contra a luxúria",
+"back": "O Lord Jesus Christ, Guardian of chaste souls and Lover of purity, who were pleased to take our nature and to be born of an Immaculate Virgin: create in me a clean heart and renew a right spirit within me. Help me to drive away all evil thoughts, to conquer every sinful desire, and to serve you with a chaste body and a pure heart. Amen."
+},
+{
+"id": "cpl-0280",
+"lang": "it",
+"ok": true,
+"recall": 0.97,
+"problems": [],
+"title": "1. Preghiera contro la lussuria",
+"back": "O Lord Jesus Christ, Guardian of chaste souls and Lover of purity, who were pleased to take our nature and to be born of an Immaculate Virgin: create in me a clean heart and renew a right spirit within me. Help me to drive away all evil thoughts, to conquer every sinful desire, and to serve you with a chaste body and a pure heart. Amen."
+},
+{
+"id": "cpl-0281",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por la castidad",
+"back": "Lord, grant me the grace of chastity in thought, word and deed. Purify my imagination, strengthen my will, and teach me to love others with the pure love that comes from you. Amen."
+},
+{
+"id": "cpl-0281",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour la chasteté",
+"back": "Lord, grant me the grace of chastity in thought, word and deed. Purify my imagination, strengthen my will, and teach me to love others with the pure love that comes from you. Amen."
+},
+{
+"id": "cpl-0281",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pela castidade",
+"back": "Lord, grant me the grace of chastity in thought, word and deed. Purify my imagination, strengthen my will, and teach me to love others with the pure love that comes from you. Amen."
+},
+{
+"id": "cpl-0281",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per la castità",
+"back": "Lord, grant me the grace of chastity in thought, word and deed. Purify my imagination, strengthen my will, and teach me to love others with the pure love that comes from you. Amen."
+},
+{
+"id": "cpl-0282",
+"lang": "es",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Aspiración tradicional por la pureza de corazón",
+"back": "Create in me a clean heart, O God, and renew a right spirit within me. (Psalm 51:10) Jesus, meek and humble of heart, make my heart like yours. Amen."
+},
+{
+"id": "cpl-0282",
+"lang": "fr",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Invocation traditionnelle pour la pureté du cœur",
+"back": "Create in me a clean heart, O God, and renew a right spirit within me. (Psalm 51:10) Jesus, meek and humble of heart, make my heart like yours. Amen."
+},
+{
+"id": "cpl-0282",
+"lang": "pt",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Jaculatória tradicional pela pureza de coração",
+"back": "Create in me a clean heart, O God, and renew a right spirit within me. (Psalm 51:10) Jesus, meek and humble of heart, make my heart like yours. Amen."
+},
+{
+"id": "cpl-0282",
+"lang": "it",
+"ok": true,
+"recall": 0.93,
+"problems": [],
+"title": "Giaculatoria tradizionale per la purezza di cuore",
+"back": "Create in me a clean heart, O God, and renew a right spirit within me. (Psalm 51:10) Jesus, meek and humble of heart, make my heart like yours. Amen."
+},
+{
+"id": "cpl-0283",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración contra la pereza (acedia)",
+"back": "O zealous Lover of souls, keep me from all sloth of mind or body. Inspire me with zeal for your glory, so that I may do all things for you and in you. Amen."
+},
+{
+"id": "cpl-0283",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière contre la paresse (acédie)",
+"back": "O zealous Lover of souls, keep me from all sloth of mind or body. Inspire me with zeal for your glory, so that I may do all things for you and in you. Amen."
+},
+{
+"id": "cpl-0283",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração contra a preguiça (acédia)",
+"back": "O zealous Lover of souls, keep me from all sloth of mind or body. Inspire me with zeal for your glory, so that I may do all things for you and in you. Amen."
+},
+{
+"id": "cpl-0283",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera contro l’accidia",
+"back": "O zealous Lover of souls, keep me from all sloth of mind or body. Inspire me with zeal for your glory, so that I may do all things for you and in you. Amen."
+},
+{
+"id": "cpl-0284",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oración por la diligencia",
+"back": "Lord, deliver me from the spirit of laziness and discouragement. Give me the strength to begin the work that is before me, to persevere in it, and to offer it to you with love. Amen."
+},
+{
+"id": "cpl-0284",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Prière pour l’ardeur au travail",
+"back": "Lord, deliver me from the spirit of laziness and discouragement. Give me the strength to begin the work that is before me, to persevere in it, and to offer it to you with love. Amen."
+},
+{
+"id": "cpl-0284",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Oração pela diligência",
+"back": "Lord, deliver me from the spirit of laziness and discouragement. Give me the strength to begin the work that is before me, to persevere in it, and to offer it to you with love. Amen."
+},
+{
+"id": "cpl-0284",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Preghiera per la diligenza",
+"back": "Lord, deliver me from the spirit of laziness and discouragement. Give me the strength to begin the work that is before me, to persevere in it, and to offer it to you with love. Amen."
+},
+{
+"id": "cpl-0285",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Aspiración tradicional contra la pereza",
+"back": "Lord, deliver me from the spirit of sloth and discouragement. Grant me the grace of diligence and holy zeal for your service. Amen."
+},
+{
+"id": "cpl-0285",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Invocation traditionnelle contre la paresse",
+"back": "Lord, deliver me from the spirit of sloth and discouragement. Grant me the grace of diligence and holy zeal for your service. Amen."
+},
+{
+"id": "cpl-0285",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Jaculatória tradicional contra a preguiça",
+"back": "Lord, deliver me from the spirit of sloth and discouragement. Grant me the grace of diligence and holy zeal for your service. Amen."
+},
+{
+"id": "cpl-0285",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Giaculatoria tradizionale contro l’accidia",
+"back": "Lord, deliver me from the spirit of sloth and discouragement. Grant me the grace of diligence and holy zeal for your service. Amen."
+},
+{
+"id": "cpl-0286",
+"lang": "es",
+"ok": true,
+"recall": 0.87,
+"problems": [],
+"title": "1. Oración contra la gula",
+"back": "O Lord Jesus Christ, Mirror of abstinence, who, to teach us the virtue of abstinence, fasted forty days and forty nights: grant that, serving you and not our own appetites, we may live soberly and piously with contentment, without greed or gluttony, that, your will being our food and drink, we may hunger and thirst for justice. Amen."
+},
+{
+"id": "cpl-0286",
+"lang": "fr",
+"ok": true,
+"recall": 0.87,
+"problems": [],
+"title": "1. Prière contre la gourmandise",
+"back": "O Lord Jesus Christ, Mirror of abstinence, who, to teach us the virtue of abstinence, fasted forty days and forty nights: grant that, serving you and not our own appetites, we may live soberly and piously with contentment, without greed or gluttony, that, your will being our food and drink, we may hunger and thirst for justice. Amen."
+},
+{
+"id": "cpl-0286",
+"lang": "pt",
+"ok": true,
+"recall": 0.87,
+"problems": [],
+"title": "1. Oração contra a gula",
+"back": "O Lord Jesus Christ, Mirror of abstinence, who, to teach us the virtue of abstinence, fasted forty days and forty nights: grant that, serving you and not our own appetites, we may live soberly and piously with contentment, without greed or gluttony, that, your will being our food and drink, we may hunger and thirst for justice. Amen."
+},
+{
+"id": "cpl-0286",
+"lang": "it",
+"ok": true,
+"recall": 0.87,
+"problems": [],
+"title": "1. Preghiera contro la gola",
+"back": "O Lord Jesus Christ, Mirror of abstinence, who, to teach us the virtue of abstinence, fasted forty days and forty nights: grant that, serving you and not our own appetites, we may live soberly and piously with contentment, without greed or gluttony, that, your will being our food and drink, we may hunger and thirst for justice. Amen."
+},
+{
+"id": "cpl-0287",
+"lang": "es",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oración por la templanza",
+"back": "Lord, teach me to use the good things of creation with moderation and gratitude. Keep me from excess in eating and drinking, and help me to offer my body as a living sacrifice, holy and pleasing to you. Amen."
+},
+{
+"id": "cpl-0287",
+"lang": "fr",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Prière pour la tempérance",
+"back": "Lord, teach me to use the good things of creation with moderation and gratitude. Keep me from excess in eating and drinking, and help me to offer my body as a living sacrifice, holy and pleasing to you. Amen."
+},
+{
+"id": "cpl-0287",
+"lang": "pt",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Oração pela temperança",
+"back": "Lord, teach me to use the good things of creation with moderation and gratitude. Keep me from excess in eating and drinking, and help me to offer my body as a living sacrifice, holy and pleasing to you. Amen."
+},
+{
+"id": "cpl-0287",
+"lang": "it",
+"ok": true,
+"recall": 0.95,
+"problems": [],
+"title": "Preghiera per la temperanza",
+"back": "Lord, teach me to use the good things of creation with moderation and gratitude. Keep me from excess in eating and drinking, and help me to offer my body as a living sacrifice, holy and pleasing to you. Amen."
+},
+{
+"id": "cpl-0288",
+"lang": "es",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Aspiración tradicional contra la gula",
+"back": "Lord, give me the grace of temperance. Help me to use the good things of your creation with gratitude and self-control. Amen."
+},
+{
+"id": "cpl-0288",
+"lang": "fr",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Invocation traditionnelle contre la gourmandise",
+"back": "Lord, give me the grace of temperance. Help me to use the good things of your creation with gratitude and self-control. Amen."
+},
+{
+"id": "cpl-0288",
+"lang": "pt",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Jaculatória tradicional contra a gula",
+"back": "Lord, give me the grace of temperance. Help me to use the good things of your creation with gratitude and self-control. Amen."
+},
+{
+"id": "cpl-0288",
+"lang": "it",
+"ok": true,
+"recall": 1.0,
+"problems": [],
+"title": "Giaculatoria tradizionale contro la gola",
+"back": "Lord, give me the grace of temperance. Help me to use the good things of your creation with gratitude and self-control. Amen."
 },
 {
 "id": "cpl-0135",

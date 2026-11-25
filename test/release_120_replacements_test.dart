@@ -33,6 +33,7 @@ void main() {
       'consubstantial',
       'In choosing to do wrong',
       'run forth to meet',
+      'uphold me with a willing spirit',
       'Protect us, Lord, as we stay awake',
       'dearly beloved Son',
       'For the sake of His sorrowful',
