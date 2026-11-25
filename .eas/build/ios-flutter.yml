@@ -127,7 +127,7 @@ build:
           xcrun simctl install "$UDID" "$APP"
           for SHOT in today church pray prepare family remember moment family-wheel breath moment-music; do
             xcrun simctl terminate "$UDID" com.modernlife.catholicPrayer > /dev/null 2>&1
-            if [ "$SHOT" = today ]; then SIMCTL_CHILD_PL_SHOT=none xcrun simctl launch "$UDID" com.modernlife.catholicPrayer; else SIMCTL_CHILD_PL_SHOT=$SHOT xcrun simctl launch "$UDID" com.modernlife.catholicPrayer; fi
+            SIMCTL_CHILD_PL_SHOT=$SHOT SIMCTL_CHILD_PL_LANG=en xcrun simctl launch "$UDID" com.modernlife.catholicPrayer
             sleep 20
             xcrun simctl io "$UDID" screenshot "$OUT/shot-iphone-$SHOT.png"
             if xcrun simctl spawn "$UDID" launchctl list | grep -q 'UIKitApplication:com.modernlife.catholicPrayer'; then echo "SHOT $SHOT running"; else echo "SHOT $SHOT NOT RUNNING"; fi
@@ -136,6 +136,14 @@ build:
           xcrun simctl spawn "$UDID" log show --last 3m --style compact --predicate 'eventMessage CONTAINS "PrayerLifeAudio"' | tail -5
           xcrun simctl spawn "$UDID" log show --last 3m --style compact --predicate 'eventMessage CONTAINS "PrayerLifeAudio"' | grep -q 'play started' && echo "MUSIC STARTED" || echo "MUSIC NOT CONFIRMED"
           xcrun simctl spawn "$UDID" log show --last 10m --style compact --predicate 'process == "Runner" AND messageType == error' | tail -15
+          for L in es fr pt it; do
+            for SHOT in today church pray prepare moment remember; do
+              xcrun simctl terminate "$UDID" com.modernlife.catholicPrayer > /dev/null 2>&1
+              SIMCTL_CHILD_PL_SHOT=$SHOT SIMCTL_CHILD_PL_LANG=$L xcrun simctl launch "$UDID" com.modernlife.catholicPrayer > /dev/null
+              sleep 12
+              xcrun simctl io "$UDID" screenshot "$OUT/shot-iphone-$L-$SHOT.png" > /dev/null && echo "SHOT $L $SHOT"
+            done
+          done
           xcrun simctl shutdown "$UDID"
           W=$(pick 'Apple Watch Series 1[01].*46' watchOS); [ -z "$W" ] && W=$(pick 'Apple Watch Ultra' watchOS); [ -z "$W" ] && W=$(pick 'Apple Watch' watchOS)
           echo "== SHOTS Watch $W"; [ -z "$W" ] && { echo "WATCH SKIPPED (no watch simulator)"; exit 0; }

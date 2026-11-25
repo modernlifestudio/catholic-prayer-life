@@ -31,6 +31,10 @@ class ScreenshotHook {
     final String? s = shot;
     if (s == null) return;
     AppStorage.setOnboardSeen();
+    try {
+      final String? lang = Platform.environment['PL_LANG'];
+      if (lang != null && lang.isNotEmpty) AppStorage.setUiLanguage(lang);
+    } catch (_) {}
     // ignore: invalid_use_of_visible_for_testing_member
     if (s == 'moment-music' || s == 'family-wheel') Entitlement.instance.debugSet(complete: true);
     if (s == 'moment-music') AppStorage.setFlag('moment_music', true);
