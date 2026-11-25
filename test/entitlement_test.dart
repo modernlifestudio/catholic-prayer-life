@@ -363,6 +363,10 @@ void main() {
       expect(u('catholicprayerlife://intentions'), const DeepLink(LinkKind.intentions));
       expect(u('catholicprayerlife://saved'), const DeepLink(LinkKind.saved));
       expect(u('catholicprayerlife://today'), const DeepLink(LinkKind.today));
+      expect(u('catholicprayerlife://hub/prepare'), const DeepLink(LinkKind.page, 'prepare'));
+      expect(u('catholicprayerlife://church'), const DeepLink(LinkKind.page, 'church'));
+      expect(u('catholicprayerlife://moment'), const DeepLink(LinkKind.page, 'moment'));
+      expect(u('catholicprayerlife://hub/nowhere'), isNull);
       expect(u('catholicprayerlife:///need/grief'), const DeepLink(LinkKind.need, 'grief'));
       expect(u('https://modernlife.studio/advent'), const DeepLink(LinkKind.advent));
       expect(DeepLinks.parseRoute('/advent'), const DeepLink(LinkKind.advent));

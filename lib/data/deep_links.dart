@@ -1,7 +1,7 @@
 import '../models/section.dart';
 import 'prayer_repository.dart';
 
-enum LinkKind { advent, lent, need, intentions, saved, today }
+enum LinkKind { advent, lent, need, intentions, saved, today, page }
 
 /// A parsed app link, e.g. catholicprayerlife://need/healing.
 class DeepLink {
@@ -48,6 +48,11 @@ class DeepLinks {
     'gratitude': 'gratitude',
     'guidance': 'guidance',
     'faith': 'faith',
+  };
+
+  /// Pages for [LinkKind.page].
+  static const Set<String> pageSlugs = <String>{
+    'pray', 'prepare', 'family', 'remember', 'church', 'moment',
   };
 
   static DeepLink? parseUri(Uri uri) {
@@ -110,6 +115,16 @@ class DeepLinks {
         return const DeepLink(LinkKind.saved);
       case 'today':
         return const DeepLink(LinkKind.today);
+      // 1.2.0 pages, for product pages and events: hub/pray, hub/prepare,
+      // hub/family, hub/remember, church, moment.
+      case 'hub':
+        if (seg.length >= 2 && pageSlugs.contains(seg[1])) {
+          return DeepLink(LinkKind.page, seg[1]);
+        }
+        return null;
+      case 'church':
+      case 'moment':
+        return DeepLink(LinkKind.page, head);
       case 'need':
         if (seg.length >= 2 && needSlugs.containsKey(seg[1])) {
           return DeepLink(LinkKind.need, seg[1]);

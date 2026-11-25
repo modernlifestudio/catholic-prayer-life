@@ -26,6 +26,8 @@ import 'screens/advent_christmas_screen.dart';
 import 'screens/prayer_detail_screen.dart';
 import 'screens/main_shell.dart';
 import 'screens/unmatched_reminder_screen.dart';
+import 'v12/church_today_screen.dart';
+import 'v12/hubs.dart';
 import 'v12/screenshot_hook.dart';
 
 final GlobalKey<NavigatorState> navigatorKey = GlobalKey<NavigatorState>();
@@ -159,6 +161,16 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
           settings: RouteSettings(name: '/need/${link.slug}'),
           builder: (_) => SectionDetailScreen(section: section),
         );
+      case LinkKind.page:
+        return switch (link.slug) {
+          'pray' => HubScreen.route(Hub.pray),
+          'prepare' => HubScreen.route(Hub.prepare),
+          'family' => HubScreen.route(Hub.family),
+          'remember' => HubScreen.route(Hub.remember),
+          'church' => MaterialPageRoute<void>(builder: (_) => const ChurchTodayScreen()),
+          'moment' => MomentScreen.route(),
+          _ => null,
+        };
       case LinkKind.intentions:
       case LinkKind.saved:
       case LinkKind.today:
@@ -184,6 +196,7 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
       case LinkKind.advent:
       case LinkKind.lent:
       case LinkKind.need:
+      case LinkKind.page:
         break;
     }
   }

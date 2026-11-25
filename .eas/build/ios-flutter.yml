@@ -125,24 +125,22 @@ build:
           xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID" -b > /dev/null
           xcrun simctl status_bar "$UDID" override --time 9:41 --dataNetwork wifi --wifiBars 3 --cellularBars 4 --batteryState charged --batteryLevel 100
           xcrun simctl install "$UDID" "$APP"
-          for SHOT in today church pray prepare family remember moment family-wheel breath moment-music; do
+          INTS='[{"name":"Mum","lit":1},{"name":"Peace in the world","lit":0},{"name":"James, recovering","lit":0}]'
+          url_for() { case "$1" in church) echo church;; moment) echo moment;; pray|prepare|family|remember) echo "hub/$1";; *) echo "";; esac; }
+          shot() { # shot LANG SHOT FILE
             xcrun simctl terminate "$UDID" com.modernlife.catholicPrayer > /dev/null 2>&1
-            SIMCTL_CHILD_PL_SHOT=$SHOT SIMCTL_CHILD_PL_LANG=en xcrun simctl launch "$UDID" com.modernlife.catholicPrayer -flutter.pl_shot "$SHOT" -flutter.pl_lang en
-            sleep 20
-            xcrun simctl io "$UDID" screenshot "$OUT/shot-iphone-$SHOT.png"
-            if xcrun simctl spawn "$UDID" launchctl list | grep -q 'UIKitApplication:com.modernlife.catholicPrayer'; then echo "SHOT $SHOT running"; else echo "SHOT $SHOT NOT RUNNING"; fi
-          done
+            xcrun simctl launch "$UDID" com.modernlife.catholicPrayer -flutter.onboard_seen YES -flutter.ui_language "$1" -flutter.intentions "$INTS" -flutter.pl_shot "$2" -flutter.pl_lang "$1" > /dev/null
+            sleep 14
+            U=$(url_for "$2"); if [ -n "$U" ]; then xcrun simctl openurl "$UDID" "catholicprayerlife://$U"; sleep 6; fi
+            xcrun simctl io "$UDID" screenshot "$3" > /dev/null && echo "SHOT $1 $2 -> $(basename $3)"
+          }
+          for SHOT in today church pray prepare family remember moment; do shot en "$SHOT" "$OUT/shot-iphone-$SHOT.png"; done
           echo "== MUSIC log"
           xcrun simctl spawn "$UDID" log show --last 3m --style compact --predicate 'eventMessage CONTAINS "PrayerLifeAudio"' | tail -5
           xcrun simctl spawn "$UDID" log show --last 3m --style compact --predicate 'eventMessage CONTAINS "PrayerLifeAudio"' | grep -q 'play started' && echo "MUSIC STARTED" || echo "MUSIC NOT CONFIRMED"
           xcrun simctl spawn "$UDID" log show --last 10m --style compact --predicate 'process == "Runner" AND messageType == error' | tail -15
           for L in es fr pt it; do
-            for SHOT in today church pray prepare moment remember; do
-              xcrun simctl terminate "$UDID" com.modernlife.catholicPrayer > /dev/null 2>&1
-              SIMCTL_CHILD_PL_SHOT=$SHOT SIMCTL_CHILD_PL_LANG=$L xcrun simctl launch "$UDID" com.modernlife.catholicPrayer -flutter.pl_shot "$SHOT" -flutter.pl_lang "$L" > /dev/null
-              sleep 12
-              xcrun simctl io "$UDID" screenshot "$OUT/shot-iphone-$L-$SHOT.png" > /dev/null && echo "SHOT $L $SHOT"
-            done
+            for SHOT in today church pray prepare moment remember; do shot "$L" "$SHOT" "$OUT/shot-iphone-$L-$SHOT.png"; done
           done
           xcrun simctl shutdown "$UDID"
           W=$(pick 'Apple Watch Series 1[01].*46' watchOS); [ -z "$W" ] && W=$(pick 'Apple Watch Ultra' watchOS); [ -z "$W" ] && W=$(pick 'Apple Watch' watchOS)
