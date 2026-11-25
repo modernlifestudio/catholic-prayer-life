@@ -1762,7 +1762,57 @@ But the souls of the just are in the hand of God, and the torment of death shall
 ```
 
 
-## Texts whose owner could not be traced, and the Book of Common Prayer General Thanksgiving (treated as copyrighted; replaced 25 Nov) (21)
+## Texts whose owner could not be traced, and the Book of Common Prayer General Thanksgiving (treated as copyrighted; replaced 25 Nov) (24)
+
+### cpl-0023 · printed p. 25 (PDF p. 35) · Strength, Courage and Endurance › 1. Prayer for Strength
+
+- **Printed title:** Let Nothing Disturb You (St. Teresa of Ávila)
+- **Printed text was:** Modern English translation, translator untraced (owner untraced, so treated as copyrighted)
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). St Teresa of Ávila (1515–1582), “Nada te turbe, nada te espante”, found in her breviary.
+- **Credit line in the app:** Our translation from the Spanish (St Teresa of Ávila)
+
+```text
+Let nothing disturb you, let nothing frighten you.
+All things pass:
+God does not change.
+Patience obtains everything.
+Whoever has God lacks nothing;
+God alone suffices.
+```
+
+**New note (“About this prayer”):** St Teresa of Ávila kept these lines in her breviary: everything passes, God does not change, and whoever has God lacks nothing. The book prints a modern English translation whose translator could not be traced, so the app gives the app’s own translation of her Spanish.
+
+### cpl-0033 · printed p. 34 (PDF p. 44) · Strength, Courage and Endurance › 4. Prayer for Endurance
+
+- **Printed title:** Prayer of Abandonment (St. Charles de Foucauld)
+- **Printed text was:** Modern English translation, translator untraced (owner untraced, so treated as copyrighted)
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). St Charles de Foucauld (1858–1916), “Mon Père, je m’abandonne à toi”.
+- **Credit line in the app:** Our translation from the French (St Charles de Foucauld)
+
+```text
+Father, I abandon myself into your hands; do with me what you please.
+Whatever you do with me, I thank you:
+I am ready for everything, I accept everything.
+Provided that your will is done in me and in all your creatures,
+I desire nothing else, my God.
+I put my soul into your hands;
+I give it to you, my God, with all the love of my heart, because I love you, and because for me it is a need of love to give myself, to put myself into your hands without measure, with infinite confidence, for you are my Father.
+```
+
+**New note (“About this prayer”):** St Charles de Foucauld’s prayer of abandonment, drawn from his meditations: a complete handing over of oneself to the Father, with Jesus’ last words on the cross, “Into your hands I commend my spirit.” The book prints a modern English translation whose translator could not be traced, so the app gives the app’s own translation of the French.
+
+### cpl-0050 · printed p. 51 (PDF p. 61) · Strength, Courage and Endurance › 10. Prayer When Feeling Weak
+
+- **Printed title:** The Little Way (St. Thérèse of Lisieux)
+- **Printed text was:** English translation of Story of a Soul (1912 or later), translator’s rights untraced (owner untraced, so treated as copyrighted)
+- **Replacement:** Fresh translation from the original (ours, may be used in the book). St Thérèse of Lisieux (1873–1897), Manuscript C (Story of a Soul), the “little way” and the lift.
+- **Credit line in the app:** Our translation from the French (St Thérèse of Lisieux)
+
+```text
+I want to look for a way of going to Heaven by a little way, very straight, very short, a little way that is quite new. We are in an age of inventions; now there is no need to climb the steps of a staircase, for in the houses of the rich a lift does it better. I too would like to find a lift to raise me up to Jesus, for I am too little to climb the rough stairway of perfection. The lift that is to raise me up to Heaven is your arms, O Jesus! For that I have no need to grow up; on the contrary, I must stay little, and become so more and more.
+```
+
+**New note (“About this prayer”):** St Thérèse describes her “little way”: instead of climbing the steep stairs of perfection, she lets Jesus lift her in His arms like the new lifts of her day. The book prints an English translation whose rights could not be confirmed, so the app gives the app’s own translation of her French.
 
 ### cpl-0123 · printed p. 132 (PDF p. 142) · MENTAL AND EMOTIONAL WELLBEING PRAYERS › Prayer for Joy
 

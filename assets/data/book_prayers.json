@@ -518,9 +518,9 @@
       "chapter": "Strength, Courage and Endurance",
       "section": "1. Prayer for Strength",
       "category": "1. Prayer for Strength",
-      "text": "Let nothing disturb you, let nothing frighten you.\nAll things are passing away:\nGod never changes.\nPatience obtains all things.\nWhoever has God lacks nothing;\nGod alone suffices.",
+      "text": "Let nothing disturb you, let nothing frighten you.\nAll things pass:\nGod does not change.\nPatience obtains everything.\nWhoever has God lacks nothing;\nGod alone suffices.",
       "rubric": null,
-      "about": "Found written on a bookmark tucked inside the breviary of St. Teresa of Ávila (1515–1582) after her death, these lines — known in Spanish as Nada te turbe — distill a lifetime of trust in God amid illness, opposition, and the labour of reforming her religious order. Their strength rests on the unchanging nature of God (Malachi 3:6; James 1:17) and the sufficiency of His presence (Psalm 73:25–26).",
+      "about": "St Teresa of Ávila kept these lines in her breviary: everything passes, God does not change, and whoever has God lacks nothing. The book prints a modern English translation whose translator could not be traced, so the app gives the app’s own translation of her Spanish.",
       "pdf_page_start": 35,
       "pdf_page_end": 35,
       "printed_page_start": 25,
@@ -530,10 +530,18 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "4998e61e046ac6b8de066ea45c3a5a682a77846cdf171698cbb9a58abfc5e5f7",
+      "text_sha256": "e77e45ccca43d2f2a44b36908a74e98263e673c92da9fe462f666a0977bdf2b1",
       "also_placed_as": [
         "cpl-0084"
-      ]
+      ],
+      "replacement": {
+        "printed_title": "Let Nothing Disturb You (St. Teresa of Ávila)",
+        "printed_sha256": "4998e61e046ac6b8de066ea45c3a5a682a77846cdf171698cbb9a58abfc5e5f7",
+        "kind": "OURS",
+        "source": "Our translation from the Spanish (St Teresa of Ávila)",
+        "basis": "St Teresa of Ávila (1515–1582), “Nada te turbe, nada te espante”, found in her breviary",
+        "replaced": "Modern English translation, translator untraced (owner untraced, so treated as copyrighted)"
+      }
     },
     {
       "id": "cpl-0024",
@@ -740,9 +748,9 @@
       "chapter": "Strength, Courage and Endurance",
       "section": "4. Prayer for Endurance",
       "category": "4. Prayer for Endurance",
-      "text": "Father, I abandon myself into your hands; do with me what you will.\nWhatever you may do, I thank you:\nI am ready for all, I accept all.\nLet only your will be done in me, and in all your creatures —\nI wish no more than this, O Lord.\nInto your hands I commend my soul;\nI offer it to you with all the love of my heart, for I love you, Lord, and so need to give myself, to surrender myself into your hands without reserve, and with boundless confidence, for you are my Father.",
+      "text": "Father, I abandon myself into your hands; do with me what you please.\nWhatever you do with me, I thank you:\nI am ready for everything, I accept everything.\nProvided that your will is done in me and in all your creatures,\nI desire nothing else, my God.\nI put my soul into your hands;\nI give it to you, my God, with all the love of my heart, because I love you, and because for me it is a need of love to give myself, to put myself into your hands without measure, with infinite confidence, for you are my Father.",
       "rubric": null,
-      "about": "St. Charles de Foucauld (1858–1916) — soldier, explorer, and finally a hermit-priest living among the Tuareg in the Sahara — drew this prayer from a meditation on Christ’s last words from the Cross, “Father, into thy hands I commend my spirit” (Luke 23:46). It is endurance distilled to its purest form: “I am ready for all, I accept all.” He was killed at his hermitage in the desert in 1916 and canonized in 2022. (Public domain.)",
+      "about": "St Charles de Foucauld’s prayer of abandonment, drawn from his meditations: a complete handing over of oneself to the Father, with Jesus’ last words on the cross, “Into your hands I commend my spirit.” The book prints a modern English translation whose translator could not be traced, so the app gives the app’s own translation of the French.",
       "pdf_page_start": 44,
       "pdf_page_end": 45,
       "printed_page_start": 34,
@@ -752,8 +760,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "de3cb50613adf28c5e48bd4bad52ae614916474c5315ea55b07e0b8254bfa74d",
-      "also_placed_as": []
+      "text_sha256": "211f8221c23c23360a15c2ba42218c25d904c2e605175f72132b288479ed29b2",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "Prayer of Abandonment (St. Charles de Foucauld)",
+        "printed_sha256": "de3cb50613adf28c5e48bd4bad52ae614916474c5315ea55b07e0b8254bfa74d",
+        "kind": "OURS",
+        "source": "Our translation from the French (St Charles de Foucauld)",
+        "basis": "St Charles de Foucauld (1858–1916), “Mon Père, je m’abandonne à toi”",
+        "replaced": "Modern English translation, translator untraced (owner untraced, so treated as copyrighted)"
+      }
     },
     {
       "id": "cpl-0034",
@@ -1114,9 +1130,9 @@
       "chapter": "Strength, Courage and Endurance",
       "section": "10. Prayer When Feeling Weak",
       "category": "10. Prayer When Feeling Weak",
-      "text": "I will seek out a means of getting to Heaven by a little way very short and very straight, a little way that is wholly new. We live in an age of inventions; nowadays the rich need not trouble to climb the stairs, they have lifts instead. I mean to try and find a lift by which I may be raised unto God, for I am too tiny to climb the steep stairway of perfection. Thine arms, then, O Jesus, are the lift which must raise me up even unto Heaven. To get there I need not grow; on the contrary, I must remain little, I must become still less.",
+      "text": "I want to look for a way of going to Heaven by a little way, very straight, very short, a little way that is quite new. We are in an age of inventions; now there is no need to climb the steps of a staircase, for in the houses of the rich a lift does it better. I too would like to find a lift to raise me up to Jesus, for I am too little to climb the rough stairway of perfection. The lift that is to raise me up to Heaven is your arms, O Jesus! For that I have no need to grow up; on the contrary, I must stay little, and become so more and more.",
       "rubric": null,
-      "about": "St. Thérèse of Lisieux (1873–1897), a Carmelite who died at twenty-four and was later named a Doctor of the Church, is the saint of “the little way.” Knowing herself far too weak to climb the heights the great saints had scaled, she made her very littleness the path — she would simply let herself be carried. These words from her autobiography, Story of a Soul, are the heart of it, and a gospel for anyone who feels too weak to go on: “I must remain little.” (cf. Matthew 18:3, “unless you become as little children.”) (Public domain; Taylor translation, 1912.)",
+      "about": "St Thérèse describes her “little way”: instead of climbing the steep stairs of perfection, she lets Jesus lift her in His arms like the new lifts of her day. The book prints an English translation whose rights could not be confirmed, so the app gives the app’s own translation of her French.",
       "pdf_page_start": 61,
       "pdf_page_end": 62,
       "printed_page_start": 51,
@@ -1126,8 +1142,16 @@
       "content_language": "en",
       "content_language_label": "English",
       "excerpt_in_book": false,
-      "text_sha256": "adb6f2230c23a26755566c4bb77d503ad1251d239febf7b46c45593077c37d6b",
-      "also_placed_as": []
+      "text_sha256": "ccadacc40accec0b34b13a52f430cba22332cadc0de58ead0a7fcb9710e1e8a4",
+      "also_placed_as": [],
+      "replacement": {
+        "printed_title": "The Little Way (St. Thérèse of Lisieux)",
+        "printed_sha256": "adb6f2230c23a26755566c4bb77d503ad1251d239febf7b46c45593077c37d6b",
+        "kind": "OURS",
+        "source": "Our translation from the French (St Thérèse of Lisieux)",
+        "basis": "St Thérèse of Lisieux (1873–1897), Manuscript C (Story of a Soul), the “little way” and the lift",
+        "replaced": "English translation of Story of a Soul (1912 or later), translator’s rights untraced (owner untraced, so treated as copyrighted)"
+      }
     },
     {
       "id": "cpl-0051",

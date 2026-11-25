@@ -141,6 +141,9 @@ On release/1.2 (not built or released) the app now shows the texts below instead
 |---|---|---|---|
 | cpl-0015 | ICEL, The Roman Missal © 2010 (Creed) | public domain | Traditional English Nicene Creed of the pre-1970 Roman Missal (Credo in unum Deum), public domain |
 | cpl-0017 | ICEL, Rite of Penance © 1974 (Act of Contrition “My God, I am sorry for my sins with all my heart…”) | public domain | Traditional English Act of Contrition, as cpl-0016, public domain |
+| cpl-0023 | Modern English translation, translator untraced (owner untraced, so treated as copyrighted) | our translation | St Teresa of Ávila (1515–1582), “Nada te turbe, nada te espante”, found in her breviary |
+| cpl-0033 | Modern English translation, translator untraced (owner untraced, so treated as copyrighted) | our translation | St Charles de Foucauld (1858–1916), “Mon Père, je m’abandonne à toi” |
+| cpl-0050 | English translation of Story of a Soul (1912 or later), translator’s rights untraced (owner untraced, so treated as copyrighted) | our translation | St Thérèse of Lisieux (1873–1897), Manuscript C (Story of a Soul), the “little way” and the lift |
 | cpl-0101 | RSV-2CE (© NCC/Ignatius), and the label did not match the wording quoted in the note | public domain | Philippians 4:6–7, Douay-Rheims (Challoner), public domain |
 | cpl-0110 | RSV © NCC (found while translating the remaining chapters) | public domain | Lamentations 3:22–23, Douay-Rheims (Challoner), public domain; the rest is the book’s own wording |
 | cpl-0113 | RSV © NCC (found while translating the remaining chapters) | public domain | Matthew 5:44 and Luke 23:34, Douay-Rheims (Challoner), public domain |

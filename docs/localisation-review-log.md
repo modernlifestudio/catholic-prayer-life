@@ -125,10 +125,36 @@ Any prayer that failed stays in English and keeps the existing "shown in English
 Standard prayers use the traditional public-domain vernacular wording where one exists (Eternal Rest, We adore you O Christ, the Jesus, Mary and Joseph invocations).
 Never translated: the Nicene Creed (cpl-0015), every Act of Contrition, Latin items, and every text the copyright audit marks as ICEL, third-party or a modern Bible version (/workspace/aso/copyright-audit/do_not_translate.json, which includes cpl-0181).
 
-Passed: 2084 (prayer × language). Failed and kept in English: 32.
+Passed: 2188 (prayer × language). Failed and kept in English: 40.
 
 | Language | Prayer | Title shown | Source | Machine | Reviewed |
 |---|---|---|---|---|---|
+| Spanish (es) | cpl-0022 Psalm 46 — God is Our Refuge and Strength | Salmo 46: Dios es nuestro refugio y fortaleza | machine translation of the book's English (back-translation recall 0.99) | machine | no |
+| Spanish (es) | cpl-0023 Let Nothing Disturb You (St. Teresa of Ávila) | Nada te turbe (santa Teresa de Jesús) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0024 Be at Peace (St. Francis de Sales) | Vive en paz (san Francisco de Sales) | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Spanish (es) | cpl-0025 Prayer for Courage | Oración pidiendo valor | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0026 Prayer for Generosity (St. Ignatius of Loyola) | Oración por la generosidad (san Ignacio de Loyola) | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Spanish (es) | cpl-0027 Prayer for Courage in Fear | Oración pidiendo valor en el miedo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0028 Psalm 121 — The Lord is Thy Keeper | Salmo 121: El Señor es tu guardián | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Spanish (es) | cpl-0030 Prayer for Ordering a Life Wisely (St. Thomas Aquinas) | Oración para ordenar sabiamente la vida (santo Tomás de Aquino) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0031 Psalm 13 —How Long, O Lord? | Salmo 13: ¿Hasta cuándo, Señor? | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| Spanish (es) | cpl-0032 Lead, Kindly Light (St. John Henry Newman) | Guíame, Luz amable (san John Henry Newman) | machine translation of the book's English (back-translation recall 0.98) | machine | no |
+| Spanish (es) | cpl-0033 Prayer of Abandonment (St. Charles de Foucauld) | Oración de abandono (san Carlos de Foucauld) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0034 Psalm 6 —Have Mercy on Me, for I Am Weak | Salmo 6: Ten piedad de mí, que estoy débil | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0035 Behold, O Good and Most Sweet Jesus (Prayer Before a Crucifix) | Mírame, oh mi amado y buen Jesús (oración ante el crucifijo) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0036 The Suscipe (St. Ignatius of Loyola) | Tomad, Señor, y recibid (san Ignacio de Loyola) | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Spanish (es) | cpl-0037 Psalm 124 — Our Help Is in the Name of the Lord | Salmo 124: Nuestro auxilio es el nombre del Señor | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0038 A Prayer in Tribulation (Thomas à Kempis) | Oración en la tribulación (Tomás de Kempis) | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Spanish (es) | cpl-0039 The Breastplate of St. Patrick (Lorica) | La coraza de san Patricio (Lorica) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0040 Psalm 141 — Set a Watch Before My Mouth | Salmo 141: Pon guarda a mi boca | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0041 Give What Thou Commandest (St. Augustine) | Da lo que mandas (san Agustín) | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| Spanish (es) | cpl-0043 Psalm 42 — As the Hart Panteth After the Water | Salmo 42: Como el ciervo desea las fuentes | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Spanish (es) | cpl-0044 Teach Me to Seek Thee (St. Anselm) | Enséñame a buscarte (san Anselmo) | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Spanish (es) | cpl-0046 Lamentations 3 — His Mercies Are New Every Morning | Lamentaciones 3: Sus misericordias son nuevas cada mañana | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Spanish (es) | cpl-0047 Support Us All the Day Long (St. John Henry Newman) | Sostennos todo el día (san John Henry Newman) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Spanish (es) | cpl-0048 God, of Thy Goodness, Give Me Thyself (Julian of Norwich) | Dios, por tu bondad, dame a ti mismo (Juliana de Norwich) | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Spanish (es) | cpl-0049 Psalm 71 — When My Strength Shall Fail | Salmo 71: Cuando me falten las fuerzas | machine translation of the book's English (back-translation recall 0.98) | machine | no |
+| Spanish (es) | cpl-0050 The Little Way (St. Thérèse of Lisieux) | El caminito (santa Teresa de Lisieux) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0077 The Morning Offering | El ofrecimiento de la mañana | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0101 Prayer from Philippians 4:6–7 | Oración de Filipenses 4:6–7 | machine translation of the book's English (back-translation recall 0.91) | machine | no |
 | Spanish (es) | cpl-0123 Easter Collect (Roman Missal) | Colecta de Pascua (Misal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
@@ -650,6 +676,32 @@ Passed: 2084 (prayer × language). Failed and kept in English: 32.
 | Spanish (es) | cpl-0727 Traditional Prayer for the Faithful Departed | Oración tradicional por los fieles difuntos | machine translation of the book's English (back-translation recall 0.7) | machine | no |
 | Spanish (es) | cpl-0728 Collect for All Souls (Roman Missal) | Colecta de los Fieles Difuntos (Misal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Spanish (es) | cpl-0729 Prayer Based on Wisdom 3:1–3 | Oración basada en Sabiduría 3:1–3 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0022 Psalm 46 — God is Our Refuge and Strength | Psaume 46 : Dieu est notre refuge et notre force | machine translation of the book's English (back-translation recall 0.99) | machine | no |
+| French (fr) | cpl-0023 Let Nothing Disturb You (St. Teresa of Ávila) | Que rien ne te trouble (sainte Thérèse d’Avila) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0024 Be at Peace (St. Francis de Sales) | Sois en paix (saint François de Sales) | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| French (fr) | cpl-0025 Prayer for Courage | Prière pour le courage | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0026 Prayer for Generosity (St. Ignatius of Loyola) | Prière pour la générosité (saint Ignace de Loyola) | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| French (fr) | cpl-0027 Prayer for Courage in Fear | Prière pour le courage dans la peur | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0028 Psalm 121 — The Lord is Thy Keeper | Psaume 121 : Le Seigneur est ton gardien | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| French (fr) | cpl-0030 Prayer for Ordering a Life Wisely (St. Thomas Aquinas) | Prière pour ordonner sagement sa vie (saint Thomas d’Aquin) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0031 Psalm 13 —How Long, O Lord? | Psaume 13 : Jusques à quand, Seigneur ? | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| French (fr) | cpl-0032 Lead, Kindly Light (St. John Henry Newman) | Conduis-moi, douce Lumière (saint John Henry Newman) | machine translation of the book's English (back-translation recall 0.98) | machine | no |
+| French (fr) | cpl-0033 Prayer of Abandonment (St. Charles de Foucauld) | Prière d’abandon (saint Charles de Foucauld) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0034 Psalm 6 —Have Mercy on Me, for I Am Weak | Psaume 6 : Pitié pour moi, car je suis faible | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0035 Behold, O Good and Most Sweet Jesus (Prayer Before a Crucifix) | Me voici, ô bon et très doux Jésus (prière devant le crucifix) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0036 The Suscipe (St. Ignatius of Loyola) | Prends, Seigneur, et reçois (saint Ignace de Loyola) | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| French (fr) | cpl-0037 Psalm 124 — Our Help Is in the Name of the Lord | Psaume 124 : Notre secours est dans le nom du Seigneur | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0038 A Prayer in Tribulation (Thomas à Kempis) | Prière dans la tribulation (Thomas a Kempis) | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| French (fr) | cpl-0039 The Breastplate of St. Patrick (Lorica) | La cuirasse de saint Patrick (Lorica) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0040 Psalm 141 — Set a Watch Before My Mouth | Psaume 141 : Mets une garde à ma bouche | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0041 Give What Thou Commandest (St. Augustine) | Donne ce que tu commandes (saint Augustin) | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| French (fr) | cpl-0043 Psalm 42 — As the Hart Panteth After the Water | Psaume 42 : Comme le cerf soupire après les sources | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| French (fr) | cpl-0044 Teach Me to Seek Thee (St. Anselm) | Apprends-moi à te chercher (saint Anselme) | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| French (fr) | cpl-0046 Lamentations 3 — His Mercies Are New Every Morning | Lamentations 3 : Ses miséricordes se renouvellent chaque matin | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| French (fr) | cpl-0047 Support Us All the Day Long (St. John Henry Newman) | Soutiens-nous tout au long du jour (saint John Henry Newman) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| French (fr) | cpl-0048 God, of Thy Goodness, Give Me Thyself (Julian of Norwich) | Dieu, par ta bonté, donne-toi à moi (Julienne de Norwich) | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| French (fr) | cpl-0049 Psalm 71 — When My Strength Shall Fail | Psaume 71 : Quand ma force défaillira | machine translation of the book's English (back-translation recall 0.98) | machine | no |
+| French (fr) | cpl-0050 The Little Way (St. Thérèse of Lisieux) | La petite voie (sainte Thérèse de Lisieux) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0077 The Morning Offering | L’offrande du matin | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0101 Prayer from Philippians 4:6–7 | Prière de Philippiens 4:6–7 | machine translation of the book's English (back-translation recall 0.91) | machine | no |
 | French (fr) | cpl-0123 Easter Collect (Roman Missal) | Collecte de Pâques (Missel romain) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
@@ -1171,6 +1223,32 @@ Passed: 2084 (prayer × language). Failed and kept in English: 32.
 | French (fr) | cpl-0727 Traditional Prayer for the Faithful Departed | Prière traditionnelle pour les fidèles défunts | machine translation of the book's English (back-translation recall 0.7) | machine | no |
 | French (fr) | cpl-0728 Collect for All Souls (Roman Missal) | Collecte de la Commémoration des fidèles défunts (Missel romain) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | French (fr) | cpl-0729 Prayer Based on Wisdom 3:1–3 | Prière d’après Sagesse 3:1–3 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0022 Psalm 46 — God is Our Refuge and Strength | Salmo 46: Deus é o nosso refúgio e fortaleza | machine translation of the book's English (back-translation recall 0.99) | machine | no |
+| Portuguese (pt) | cpl-0023 Let Nothing Disturb You (St. Teresa of Ávila) | Nada te perturbe (Santa Teresa de Ávila) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0024 Be at Peace (St. Francis de Sales) | Vive em paz (São Francisco de Sales) | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Portuguese (pt) | cpl-0025 Prayer for Courage | Oração pedindo coragem | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0026 Prayer for Generosity (St. Ignatius of Loyola) | Oração pela generosidade (Santo Inácio de Loyola) | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Portuguese (pt) | cpl-0027 Prayer for Courage in Fear | Oração pedindo coragem no medo | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0028 Psalm 121 — The Lord is Thy Keeper | Salmo 121: O Senhor é o teu guarda | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Portuguese (pt) | cpl-0030 Prayer for Ordering a Life Wisely (St. Thomas Aquinas) | Oração para ordenar sabiamente a vida (São Tomás de Aquino) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0031 Psalm 13 —How Long, O Lord? | Salmo 13: Até quando, Senhor? | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| Portuguese (pt) | cpl-0032 Lead, Kindly Light (St. John Henry Newman) | Guia-me, Luz amável (São John Henry Newman) | machine translation of the book's English (back-translation recall 0.98) | machine | no |
+| Portuguese (pt) | cpl-0033 Prayer of Abandonment (St. Charles de Foucauld) | Oração de abandono (São Carlos de Foucauld) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0034 Psalm 6 —Have Mercy on Me, for I Am Weak | Salmo 6: Tende piedade de mim, que estou fraco | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0035 Behold, O Good and Most Sweet Jesus (Prayer Before a Crucifix) | Eis-me aqui, ó bom e dulcíssimo Jesus (oração diante do crucifixo) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0036 The Suscipe (St. Ignatius of Loyola) | Tomai, Senhor, e recebei (Santo Inácio de Loyola) | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Portuguese (pt) | cpl-0037 Psalm 124 — Our Help Is in the Name of the Lord | Salmo 124: O nosso auxílio está no nome do Senhor | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0038 A Prayer in Tribulation (Thomas à Kempis) | Oração na tribulação (Tomás de Kempis) | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Portuguese (pt) | cpl-0039 The Breastplate of St. Patrick (Lorica) | A couraça de São Patrício (Lorica) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0040 Psalm 141 — Set a Watch Before My Mouth | Salmo 141: Põe guarda à minha boca | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0041 Give What Thou Commandest (St. Augustine) | Dá o que mandas (Santo Agostinho) | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| Portuguese (pt) | cpl-0043 Psalm 42 — As the Hart Panteth After the Water | Salmo 42: Como o cervo anseia pelas fontes | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Portuguese (pt) | cpl-0044 Teach Me to Seek Thee (St. Anselm) | Ensina-me a buscar-te (Santo Anselmo) | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Portuguese (pt) | cpl-0046 Lamentations 3 — His Mercies Are New Every Morning | Lamentações 3: As suas misericórdias renovam-se cada manhã | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Portuguese (pt) | cpl-0047 Support Us All the Day Long (St. John Henry Newman) | Sustenta-nos todo o dia (São John Henry Newman) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Portuguese (pt) | cpl-0048 God, of Thy Goodness, Give Me Thyself (Julian of Norwich) | Deus, pela tua bondade, dá-te a mim (Juliana de Norwich) | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Portuguese (pt) | cpl-0049 Psalm 71 — When My Strength Shall Fail | Salmo 71: Quando me faltarem as forças | machine translation of the book's English (back-translation recall 0.98) | machine | no |
+| Portuguese (pt) | cpl-0050 The Little Way (St. Thérèse of Lisieux) | O pequeno caminho (Santa Teresinha do Menino Jesus) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0077 The Morning Offering | O oferecimento da manhã | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0101 Prayer from Philippians 4:6–7 | Oração de Filipenses 4:6–7 | machine translation of the book's English (back-translation recall 0.91) | machine | no |
 | Portuguese (pt) | cpl-0123 Easter Collect (Roman Missal) | Coleta da Páscoa (Missal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
@@ -1692,6 +1770,32 @@ Passed: 2084 (prayer × language). Failed and kept in English: 32.
 | Portuguese (pt) | cpl-0727 Traditional Prayer for the Faithful Departed | Oração tradicional pelos fiéis defuntos | machine translation of the book's English (back-translation recall 0.7) | machine | no |
 | Portuguese (pt) | cpl-0728 Collect for All Souls (Roman Missal) | Coleta dos Fiéis Defuntos (Missal Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Portuguese (pt) | cpl-0729 Prayer Based on Wisdom 3:1–3 | Oração baseada em Sabedoria 3:1–3 | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0022 Psalm 46 — God is Our Refuge and Strength | Salmo 46: Dio è il nostro rifugio e la nostra forza | machine translation of the book's English (back-translation recall 0.99) | machine | no |
+| Italian (it) | cpl-0023 Let Nothing Disturb You (St. Teresa of Ávila) | Nulla ti turbi (santa Teresa d’Avila) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0024 Be at Peace (St. Francis de Sales) | Vivi in pace (san Francesco di Sales) | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Italian (it) | cpl-0025 Prayer for Courage | Preghiera per il coraggio | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0026 Prayer for Generosity (St. Ignatius of Loyola) | Preghiera per la generosità (sant’Ignazio di Loyola) | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Italian (it) | cpl-0027 Prayer for Courage in Fear | Preghiera per il coraggio nella paura | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0028 Psalm 121 — The Lord is Thy Keeper | Salmo 121: Il Signore è il tuo custode | machine translation of the book's English (back-translation recall 0.95) | machine | no |
+| Italian (it) | cpl-0030 Prayer for Ordering a Life Wisely (St. Thomas Aquinas) | Preghiera per ordinare saggiamente la vita (san Tommaso d’Aquino) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0031 Psalm 13 —How Long, O Lord? | Salmo 13: Fino a quando, Signore? | machine translation of the book's English (back-translation recall 0.92) | machine | no |
+| Italian (it) | cpl-0032 Lead, Kindly Light (St. John Henry Newman) | Guidami, Luce gentile (san John Henry Newman) | machine translation of the book's English (back-translation recall 0.98) | machine | no |
+| Italian (it) | cpl-0033 Prayer of Abandonment (St. Charles de Foucauld) | Preghiera di abbandono (san Charles de Foucauld) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0034 Psalm 6 —Have Mercy on Me, for I Am Weak | Salmo 6: Pietà di me, perché sono debole | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0035 Behold, O Good and Most Sweet Jesus (Prayer Before a Crucifix) | Eccomi, o mio amato e buon Gesù (preghiera davanti al crocifisso) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0036 The Suscipe (St. Ignatius of Loyola) | Prendi, Signore, e ricevi (sant’Ignazio di Loyola) | machine translation of the book's English (back-translation recall 0.9) | machine | no |
+| Italian (it) | cpl-0037 Psalm 124 — Our Help Is in the Name of the Lord | Salmo 124: Il nostro aiuto è nel nome del Signore | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0038 A Prayer in Tribulation (Thomas à Kempis) | Preghiera nella tribolazione (Tommaso da Kempis) | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Italian (it) | cpl-0039 The Breastplate of St. Patrick (Lorica) | La corazza di san Patrizio (Lorica) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0040 Psalm 141 — Set a Watch Before My Mouth | Salmo 141: Poni una guardia alla mia bocca | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0041 Give What Thou Commandest (St. Augustine) | Dammi ciò che comandi (sant’Agostino) | machine translation of the book's English (back-translation recall 0.89) | machine | no |
+| Italian (it) | cpl-0043 Psalm 42 — As the Hart Panteth After the Water | Salmo 42: Come la cerva anela alle fonti | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Italian (it) | cpl-0044 Teach Me to Seek Thee (St. Anselm) | Insegnami a cercarti (sant’Anselmo) | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Italian (it) | cpl-0046 Lamentations 3 — His Mercies Are New Every Morning | Lamentazioni 3: Le sue misericordie si rinnovano ogni mattina | machine translation of the book's English (back-translation recall 0.96) | machine | no |
+| Italian (it) | cpl-0047 Support Us All the Day Long (St. John Henry Newman) | Sostienici per tutto il giorno (san John Henry Newman) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
+| Italian (it) | cpl-0048 God, of Thy Goodness, Give Me Thyself (Julian of Norwich) | Dio, per la tua bontà, dammi te stesso (Giuliana di Norwich) | machine translation of the book's English (back-translation recall 0.94) | machine | no |
+| Italian (it) | cpl-0049 Psalm 71 — When My Strength Shall Fail | Salmo 71: Quando verranno meno le mie forze | machine translation of the book's English (back-translation recall 0.98) | machine | no |
+| Italian (it) | cpl-0050 The Little Way (St. Thérèse of Lisieux) | La piccola via (santa Teresa di Lisieux) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
 | Italian (it) | cpl-0077 The Morning Offering | L’offerta del mattino | machine translation of the book's English (back-translation recall 0.93) | machine | no |
 | Italian (it) | cpl-0101 Prayer from Philippians 4:6–7 | Preghiera da Filippesi 4:6–7 | machine translation of the book's English (back-translation recall 0.91) | machine | no |
 | Italian (it) | cpl-0123 Easter Collect (Roman Missal) | Colletta di Pasqua (Messale Romano) | machine translation of the book's English (back-translation recall 1.0) | machine | no |
@@ -2218,6 +2322,8 @@ Failures (kept in English):
 
 | Language | Prayer | Reason |
 |---|---|---|
+| Spanish (es) | cpl-0042 From the Confessions (Book X), written around AD 400 by | lines 2≠1; sentences 9≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (commentary and another prayer merged into the text); kept in English |
+| Spanish (es) | cpl-0045 From the Proslogion (1077–78), a book-length prayer by | lines 2≠1; sentences 14≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (commentary and another prayer merged into the text); kept in English |
 | Spanish (es) | cpl-0157 St. John of God (1495–1550) founded the Brothers | sentences 5≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (biographical note and a second prayer merged into one); kept in English |
 | Spanish (es) | cpl-0189 Prayer for Wisdom | sentences 5≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (commentary and a heading merged into the prayer); kept in English |
 | Spanish (es) | cpl-0203 Prayer Before Starting a New Job | lines 3≠1; sentences 3≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading merged into the prayer); kept in English |
@@ -2226,6 +2332,8 @@ Failures (kept in English):
 | Spanish (es) | cpl-0621 Prayer for Widows and Widowers | lines 2≠1; sentences 7≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (fragment of a footnote merged into the prayer); kept in English |
 | Spanish (es) | cpl-0629 From St. Augustine’s The City of God (Book 21) and On | sentences 6≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
 | Spanish (es) | cpl-0633 Psalm 130 (De Profundis), one of the seven Penitential | sentences 5≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
+| French (fr) | cpl-0042 From the Confessions (Book X), written around AD 400 by | lines 2≠1; sentences 9≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (commentary and another prayer merged into the text); kept in English |
+| French (fr) | cpl-0045 From the Proslogion (1077–78), a book-length prayer by | lines 2≠1; sentences 14≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (commentary and another prayer merged into the text); kept in English |
 | French (fr) | cpl-0157 St. John of God (1495–1550) founded the Brothers | sentences 5≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (biographical note and a second prayer merged into one); kept in English |
 | French (fr) | cpl-0189 Prayer for Wisdom | sentences 5≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (commentary and a heading merged into the prayer); kept in English |
 | French (fr) | cpl-0203 Prayer Before Starting a New Job | lines 3≠1; sentences 3≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading merged into the prayer); kept in English |
@@ -2234,6 +2342,8 @@ Failures (kept in English):
 | French (fr) | cpl-0621 Prayer for Widows and Widowers | lines 2≠1; sentences 7≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (fragment of a footnote merged into the prayer); kept in English |
 | French (fr) | cpl-0629 From St. Augustine’s The City of God (Book 21) and On | sentences 6≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
 | French (fr) | cpl-0633 Psalm 130 (De Profundis), one of the seven Penitential | sentences 5≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
+| Portuguese (pt) | cpl-0042 From the Confessions (Book X), written around AD 400 by | lines 2≠1; sentences 9≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (commentary and another prayer merged into the text); kept in English |
+| Portuguese (pt) | cpl-0045 From the Proslogion (1077–78), a book-length prayer by | lines 2≠1; sentences 14≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (commentary and another prayer merged into the text); kept in English |
 | Portuguese (pt) | cpl-0157 St. John of God (1495–1550) founded the Brothers | sentences 5≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (biographical note and a second prayer merged into one); kept in English |
 | Portuguese (pt) | cpl-0189 Prayer for Wisdom | sentences 5≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (commentary and a heading merged into the prayer); kept in English |
 | Portuguese (pt) | cpl-0203 Prayer Before Starting a New Job | lines 3≠1; sentences 3≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading merged into the prayer); kept in English |
@@ -2242,6 +2352,8 @@ Failures (kept in English):
 | Portuguese (pt) | cpl-0621 Prayer for Widows and Widowers | lines 2≠1; sentences 7≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (fragment of a footnote merged into the prayer); kept in English |
 | Portuguese (pt) | cpl-0629 From St. Augustine’s The City of God (Book 21) and On | sentences 6≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
 | Portuguese (pt) | cpl-0633 Psalm 130 (De Profundis), one of the seven Penitential | sentences 5≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (title/commentary fragments merged with the prayer); kept in English |
+| Italian (it) | cpl-0042 From the Confessions (Book X), written around AD 400 by | lines 2≠1; sentences 9≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (commentary and another prayer merged into the text); kept in English |
+| Italian (it) | cpl-0045 From the Proslogion (1077–78), a book-length prayer by | lines 2≠1; sentences 14≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (commentary and another prayer merged into the text); kept in English |
 | Italian (it) | cpl-0157 St. John of God (1495–1550) founded the Brothers | sentences 5≠0; numbers differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (biographical note and a second prayer merged into one); kept in English |
 | Italian (it) | cpl-0189 Prayer for Wisdom | sentences 5≠0; numbers differ; brackets differ; back-translation recall 0.00; meaning: source text garbled by PDF extraction (commentary and a heading merged into the prayer); kept in English |
 | Italian (it) | cpl-0203 Prayer Before Starting a New Job | lines 3≠1; sentences 3≠0; back-translation recall 0.00; meaning: source text garbled by PDF extraction (a heading merged into the prayer); kept in English |
