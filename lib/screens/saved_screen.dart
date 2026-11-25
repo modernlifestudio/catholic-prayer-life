@@ -106,7 +106,10 @@ class _SavedScreenState extends State<SavedScreen> {
       current: _intentions.length,
       complete: Entitlement.instance.isComplete,
     )) {
-      await PaywallSheet.show(context, leadBody: AppStrings.secondIntentionPrompt);
+      await PaywallSheet.show(
+        context,
+        leadBody: AppStrings.secondIntentionPrompt,
+      );
       if (!mounted || !Entitlement.instance.isComplete) return;
     }
     final String? typed = await AddIntentionDialog.show(context);
@@ -124,65 +127,77 @@ class _SavedScreenState extends State<SavedScreen> {
   }
 
   Future<void> _shareYouPrayed() async {
-    await SharePlus.instance.share(ShareParams(text: AppStrings.prayedShareText));
+    await SharePlus.instance.share(
+      ShareParams(text: AppStrings.prayedShareText),
+    );
   }
 
   Future<void> _intentionOptions(Intention n) async {
     final String? choice = await showModalBottomSheet<String>(
       context: context,
+      isScrollControlled: true,
       builder: (BuildContext context) => SafeArea(
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          children: <Widget>[
-            if (!n.answered) ...<Widget>[
-              ListTile(
-                key: const Key('opt-date'),
-                leading: const Icon(Icons.event_outlined),
-                title: Text(AppStrings.intentionDateLabel),
-                subtitle: n.date == null ? null : Text(AppStrings.shortDate(n.date!)),
-                onTap: () => Navigator.pop(context, 'date'),
-              ),
-              if (n.date != null)
+        child: SingleChildScrollView(
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: <Widget>[
+              if (!n.answered) ...<Widget>[
                 ListTile(
-                  title: Text(AppStrings.intentionDateClear),
-                  onTap: () => Navigator.pop(context, 'nodate'),
+                  key: const Key('opt-date'),
+                  leading: const Icon(Icons.event_outlined),
+                  title: Text(AppStrings.intentionDateLabel),
+                  subtitle: n.date == null
+                      ? null
+                      : Text(AppStrings.shortDate(n.date!)),
+                  onTap: () => Navigator.pop(context, 'date'),
                 ),
+                if (n.date != null)
+                  ListTile(
+                    title: Text(AppStrings.intentionDateClear),
+                    onTap: () => Navigator.pop(context, 'nodate'),
+                  ),
+              ],
+              ListTile(
+                key: const Key('opt-answered'),
+                leading: Icon(n.answered ? Icons.undo : Icons.check),
+                title: Text(
+                  n.answered
+                      ? AppStrings.unmarkAnswered
+                      : AppStrings.markAnswered,
+                ),
+                onTap: () =>
+                    Navigator.pop(context, n.answered ? 'unanswer' : 'answer'),
+              ),
+              ListTile(
+                key: const Key('opt-category'),
+                leading: const Icon(Icons.label_outline),
+                title: Text(S12.t('optCategory')),
+                subtitle: IntentionExtras.category(n.name) == null
+                    ? null
+                    : Text(S12.t(IntentionExtras.category(n.name)!)),
+                onTap: () => Navigator.pop(context, 'category'),
+              ),
+              ListTile(
+                key: const Key('opt-reflection'),
+                leading: const Icon(Icons.edit_note),
+                title: Text(S12.t('optReflection')),
+                subtitle: IntentionExtras.reflection(n.name) == null
+                    ? null
+                    : Text(
+                        IntentionExtras.reflection(n.name)!,
+                        maxLines: 2,
+                        overflow: TextOverflow.ellipsis,
+                      ),
+                onTap: () => Navigator.pop(context, 'reflection'),
+              ),
+              ListTile(
+                key: const Key('opt-delete'),
+                leading: const Icon(Icons.delete_outline),
+                title: Text(S12.t('optDelete')),
+                onTap: () => Navigator.pop(context, 'delete'),
+              ),
             ],
-            ListTile(
-              key: const Key('opt-answered'),
-              leading: Icon(n.answered ? Icons.undo : Icons.check),
-              title: Text(n.answered ? AppStrings.unmarkAnswered : AppStrings.markAnswered),
-              onTap: () => Navigator.pop(context, n.answered ? 'unanswer' : 'answer'),
-            ),
-            ListTile(
-              key: const Key('opt-category'),
-              leading: const Icon(Icons.label_outline),
-              title: Text(S12.t('optCategory')),
-              subtitle: IntentionExtras.category(n.name) == null
-                  ? null
-                  : Text(S12.t(IntentionExtras.category(n.name)!)),
-              onTap: () => Navigator.pop(context, 'category'),
-            ),
-            ListTile(
-              key: const Key('opt-reflection'),
-              leading: const Icon(Icons.edit_note),
-              title: Text(S12.t('optReflection')),
-              subtitle: IntentionExtras.reflection(n.name) == null
-                  ? null
-                  : Text(
-                      IntentionExtras.reflection(n.name)!,
-                      maxLines: 2,
-                      overflow: TextOverflow.ellipsis,
-                    ),
-              onTap: () => Navigator.pop(context, 'reflection'),
-            ),
-            ListTile(
-              key: const Key('opt-delete'),
-              leading: const Icon(Icons.delete_outline),
-              title: Text(S12.t('optDelete')),
-              onTap: () => Navigator.pop(context, 'delete'),
-            ),
-          ],
+          ),
         ),
       ),
     );
@@ -240,8 +255,9 @@ class _SavedScreenState extends State<SavedScreen> {
   }
 
   Future<void> _editReflection(Intention n) async {
-    final TextEditingController field =
-        TextEditingController(text: IntentionExtras.reflection(n.name) ?? '');
+    final TextEditingController field = TextEditingController(
+      text: IntentionExtras.reflection(n.name) ?? '',
+    );
     final bool? ok = await showDialog<bool>(
       context: context,
       builder: (BuildContext context) => AlertDialog(
@@ -424,7 +440,9 @@ class _SavedScreenState extends State<SavedScreen> {
           onLink: _addIntention,
         )
       else ...<Widget>[
-        for (final Intention n in _intentions.where((Intention i) => !i.answered))
+        for (final Intention n in _intentions.where(
+          (Intention i) => !i.answered,
+        ))
           SwipeToRemove(
             itemKey: n.name,
             onRemoved: () {
@@ -438,7 +456,7 @@ class _SavedScreenState extends State<SavedScreen> {
               meta: IntentionExtras.category(n.name) == null
                   ? null
                   : '${S12.t(IntentionExtras.category(n.name)!)} · '
-                      '${AppStrings.intentionMeta(n.litCount, AppStrings.lastLitLabel(n.lastLitAt, now))}',
+                        '${AppStrings.intentionMeta(n.litCount, AppStrings.lastLitLabel(n.lastLitAt, now))}',
               onTap: () => _lightFor(n),
               onOptions: () => _intentionOptions(n),
               chipLabel: n.showLetThemKnow(now) ? AppStrings.letThemKnow : null,
@@ -456,8 +474,9 @@ class _SavedScreenState extends State<SavedScreen> {
                 style: AppTextStyles.labelStrong,
               ),
               children: <Widget>[
-                for (final Intention n
-                    in _intentions.where((Intention i) => i.answered))
+                for (final Intention n in _intentions.where(
+                  (Intention i) => i.answered,
+                ))
                   IntentionRow(
                     name: n.name,
                     litCount: n.litCount,
