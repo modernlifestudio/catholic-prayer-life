@@ -1,3 +1,4 @@
+import 'search_synonyms.dart';
 import 'package:flutter/foundation.dart';
 
 import '../models/need.dart';
@@ -283,15 +284,27 @@ class PrayerRepository {
       for (final String paragraph in p.paragraphs) ..._wordsIn(paragraph),
     };
 
+    int scoreTerm(String term) {
+      if (_startsAWord(title, term)) return _titleWeight;
+      if (_startsAWord(labels, term)) return _labelWeight;
+      if (_startsAWord(body, term)) return _bodyWeight;
+      return 0;
+    }
+
     int score = 0;
     for (final String term in terms) {
-      if (_startsAWord(title, term)) {
-        score += _titleWeight;
-      } else if (_startsAWord(labels, term)) {
-        score += _labelWeight;
-      } else if (_startsAWord(body, term)) {
-        score += _bodyWeight;
+      final int direct = scoreTerm(term);
+      if (direct > 0) {
+        score += direct;
+        continue;
       }
+      // Related words count for a little less than the word itself.
+      int best = 0;
+      for (final String related in SearchSynonyms.forTerm(term)) {
+        final int s = scoreTerm(related);
+        if (s > best) best = s;
+      }
+      if (best > 0) score += best > 1 ? best - 1 : 1;
     }
     return score;
   }
