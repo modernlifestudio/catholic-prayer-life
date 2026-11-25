@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 import '../core/app_colors.dart';
 import '../core/app_text_styles.dart';
@@ -88,6 +89,28 @@ class LearnPageScreen extends StatelessWidget {
             for (final String x in page.closing) ...<Widget>[
               const SizedBox(height: AppSpacing.gap8),
               Text(x, style: AppTextStyles.body),
+            ],
+            if (page.sources.isNotEmpty) ...<Widget>[
+              const SizedBox(height: AppSpacing.gap24),
+              Text('Sources', style: AppTextStyles.heading),
+              const SizedBox(height: AppSpacing.gap6),
+              for (final List<String> src in page.sources)
+                InkWell(
+                  key: Key('source-${src[1]}'),
+                  onTap: () => launchUrl(Uri.parse(src[1]),
+                      mode: LaunchMode.externalApplication),
+                  child: Padding(
+                    padding: const EdgeInsets.symmetric(vertical: AppSpacing.gap6),
+                    child: Text(src[0],
+                        style: AppTextStyles.label.copyWith(
+                            color: AppColors.gilt,
+                            decoration: TextDecoration.underline)),
+                  ),
+                ),
+              const SizedBox(height: AppSpacing.gap8),
+              Text(
+                  'Our own words, from these sources. Short quotations are attributed.',
+                  style: meta),
             ],
           ],
         ),

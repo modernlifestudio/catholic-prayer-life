@@ -1,3 +1,4 @@
+import AVFoundation
 import Flutter
 import Security
 import StoreKit
@@ -8,6 +9,7 @@ import WatchConnectivity
 @objc class AppDelegate: FlutterAppDelegate, FlutterImplicitEngineDelegate {
   private var entitlementBridge: EntitlementBridge?
   private var watchBridge: WatchBridge?
+  private var audioBridge: AudioBridge?
 
   override func application(
     _ application: UIApplication,
@@ -28,6 +30,9 @@ import WatchConnectivity
     }
     if let registrar = engineBridge.pluginRegistry.registrar(forPlugin: "PrayerLifeWatchBridge") {
       watchBridge = WatchBridge(messenger: registrar.messenger())
+    }
+    if let registrar = engineBridge.pluginRegistry.registrar(forPlugin: "PrayerLifeAudioBridge") {
+      audioBridge = AudioBridge(registrar: registrar)
     }
   }
 }
@@ -345,5 +350,55 @@ final class WatchBridge: NSObject, WCSessionDelegate {
   func sessionDidDeactivate(_ session: WCSession) {
     // The user switched watches; activate again for the new one.
     WCSession.default.activate()
+  }
+}
+
+/// Gentle background music for "A moment with Jesus" (channel
+/// "prayerlife/audio"): plays one bundled Flutter asset on a loop.
+/// Ambient session, so the silent switch mutes it and other audio is not
+/// interrupted. UNTESTED on a device.
+final class AudioBridge: NSObject {
+  private let channel: FlutterMethodChannel
+  private let registrar: FlutterPluginRegistrar
+  private var player: AVAudioPlayer?
+
+  init(registrar: FlutterPluginRegistrar) {
+    self.registrar = registrar
+    channel = FlutterMethodChannel(name: "prayerlife/audio", binaryMessenger: registrar.messenger())
+    super.init()
+    channel.setMethodCallHandler { [weak self] call, result in
+      guard let bridge = self else {
+        result(FlutterMethodNotImplemented)
+        return
+      }
+      switch call.method {
+      case "play":
+        let asset = (call.arguments as? [String: Any])?["asset"] as? String ?? ""
+        result(bridge.play(asset))
+      case "stop":
+        bridge.player?.stop()
+        bridge.player = nil
+        result(nil)
+      default:
+        result(FlutterMethodNotImplemented)
+      }
+    }
+  }
+
+  private func play(_ asset: String) -> Bool {
+    let key = registrar.lookupKey(forAsset: asset)
+    guard let path = Bundle.main.path(forResource: key, ofType: nil) else { return false }
+    do {
+      try AVAudioSession.sharedInstance().setCategory(.ambient, options: [.mixWithOthers])
+      try AVAudioSession.sharedInstance().setActive(true)
+      let p = try AVAudioPlayer(contentsOf: URL(fileURLWithPath: path))
+      p.numberOfLoops = -1
+      p.volume = 0.6
+      p.play()
+      player = p
+      return true
+    } catch {
+      return false
+    }
   }
 }

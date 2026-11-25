@@ -102,6 +102,15 @@ class _SavedScreenState extends State<SavedScreen> {
 
   List<Intention> get _intentions => _intentionStore.items;
 
+  /// 1.2.0: the paragraph written about an intention shows as a short
+  /// snippet under it (the "prayer journal" is this, not a new screen).
+  String? _metaWithReflection(String name, String? meta) {
+    final String r = (IntentionExtras.reflection(name) ?? '').trim();
+    if (r.isEmpty) return meta;
+    final String snip = r.length > 70 ? '${r.substring(0, 70).trimRight()}…' : r;
+    return meta == null ? snip : '$meta\n$snip';
+  }
+
   Future<void> _addIntention() async {
     if (!FreeTier.canAddIntention(
       current: _intentions.length,
@@ -434,10 +443,13 @@ class _SavedScreenState extends State<SavedScreen> {
               name: n.name,
               litCount: n.litCount,
               lastLit: AppStrings.lastLitLabel(n.lastLitAt, now),
-              meta: IntentionExtras.category(n.name) == null
-                  ? null
-                  : '${S12.t(IntentionExtras.category(n.name)!)} · '
-                        '${AppStrings.intentionMeta(n.litCount, AppStrings.lastLitLabel(n.lastLitAt, now))}',
+              meta: _metaWithReflection(
+                n.name,
+                IntentionExtras.category(n.name) == null
+                    ? null
+                    : '${S12.t(IntentionExtras.category(n.name)!)} · '
+                          '${AppStrings.intentionMeta(n.litCount, AppStrings.lastLitLabel(n.lastLitAt, now))}',
+              ),
               onTap: () => _lightFor(n),
               onOptions: () => _intentionOptions(n),
               chipLabel: n.showLetThemKnow(now) ? AppStrings.letThemKnow : null,

@@ -157,11 +157,11 @@ void main() {
   test('prayer counter does not repeat Prayer for', () {
     expect(
       AppStrings.prayerCounter('Prayer for Advent', 1, 3),
-      'PRAYER FOR ADVENT · 1 OF 3',
+      'Prayer for Advent · 1 of 3',
     );
     expect(
       AppStrings.prayerCounter('Anxiety', 1, 2),
-      'PRAYER FOR ANXIETY · 1 OF 2',
+      'Prayer for Anxiety · 1 of 2',
     );
   });
 }

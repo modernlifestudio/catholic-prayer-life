@@ -1,9 +1,11 @@
 import '../models/need.dart';
 import '../models/prayer.dart';
 import '../models/section.dart';
+import '../v12/extras.dart';
 import 'prayer_repository.dart';
 
-/// What stays free without Prayer Life Complete (1.1.1).
+/// What stays free without Prayer Life Complete (1.1.1; 1.2.0 adds the
+/// prayer offered with Today in the Church).
 ///
 /// Free, always: the prayer of the day and the whole Essential prayers
 /// chapter. One intention (so one candle). Search, browsing and titles stay
@@ -26,6 +28,8 @@ class FreeTier {
     if (_alwaysFree(library).contains(id)) return true;
     final Prayer? potd = PrayerRepository.prayerForDay(today);
     if (potd != null && potd.bookId == id) return true;
+    // 1.2.0: the prayer offered with Today in the Church is free that day.
+    if (ChurchDayPrayer.freeIdFor(today) == id) return true;
     return false;
   }
 

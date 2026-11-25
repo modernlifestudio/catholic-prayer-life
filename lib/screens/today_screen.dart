@@ -17,7 +17,6 @@ import '../widgets/need_chip.dart';
 import '../widgets/season_ribbon.dart';
 import '../core/ui_copy.dart';
 import 'advent_christmas_screen.dart';
-import 'candle_screen.dart';
 import 'main_shell.dart';
 import 'prayer_detail_screen.dart';
 import 'search_screen.dart';
@@ -28,16 +27,11 @@ import '../data/review_prompt.dart';
 import '../widgets/paywall_sheet.dart';
 import '../core/s12.dart';
 import '../data/church_calendar.dart';
-import '../data/rosary.dart';
 import '../widgets/complete_gate.dart';
 import 'church_calendar_screen.dart';
-import 'rosary_screen.dart';
-import 'devotions_screen.dart';
-import 'learn_screen.dart';
-import '../core/feature_flags.dart';
-import '../data/learn_pages.dart';
-import '../data/devotions.dart';
-import 'routine_screen.dart';
+import '../v12/extras.dart';
+import '../v12/hubs.dart';
+import '../v12/strings.dart';
 
 class TodayScreen extends StatefulWidget {
   const TodayScreen({super.key, this.now});
@@ -245,17 +239,13 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
                           _churchTodayCard(c),
                           const SizedBox(height: AppSpacing.gap16),
                         ],
-                        _routineCard(),
-                        const SizedBox(height: AppSpacing.gap16),
-                        _rosaryCard(),
-                        if (Devotions.all.isNotEmpty) ...<Widget>[
-                          const SizedBox(height: AppSpacing.gap12),
-                          _devotionsCard(),
+                        if (Scripture.forDay(_now) case final Passage pass) ...<Widget>[
+                          EyebrowLabel(V12.t('scriptureToday')),
+                          const SizedBox(height: AppSpacing.gap8),
+                          _scriptureCard(pass),
+                          const SizedBox(height: AppSpacing.gap16),
                         ],
-                        if (FeatureFlags.anyLearn && LearnPages.visible.isNotEmpty) ...<Widget>[
-                          const SizedBox(height: AppSpacing.gap12),
-                          _learnCard(),
-                        ],
+                        _popeLine(),
                         const SizedBox(height: AppSpacing.gap16),
                         if (AdventChristmas.isInSeason(_now)) ...<Widget>[
                           EyebrowLabel(AppStrings.eyebrowSeason),
@@ -270,15 +260,14 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
                           _lentCard(),
                           const SizedBox(height: AppSpacing.gap16),
                         ],
-                        SizedBox(
-                          height: AppSpacing.hitTarget,
-                          width: double.infinity,
-                          child: OutlinedButton(
-                            onPressed: () => Navigator.of(context, rootNavigator: true)
-                                .push(CandleScreen.route()),
-                            child: Text(UiCopy.t('lightCandle')),
+                        for (final Hub h in Hub.values)
+                          HubRow(
+                            key: Key('today-hub-${h.name}'),
+                            title: hubTitle(h),
+                            subtitle: hubLine(h),
+                            onTap: () => Navigator.of(context, rootNavigator: true)
+                                .push(HubScreen.route(h, now: widget.now)),
                           ),
-                        ),
                         const SizedBox(height: AppSpacing.gap32),
                         EyebrowLabel(AppStrings.secNeeds),
                         const SizedBox(height: AppSpacing.gap8),
@@ -475,79 +464,90 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
               style: AppTextStyles.excerpt,
             ),
           ],
+          if (ChurchDayPrayer.invocation(c) case final String inv) ...<Widget>[
+            const SizedBox(height: AppSpacing.gap8),
+            Text(inv, key: const Key('church-invocation'), style: AppTextStyles.prayerBody),
+          ],
           const SizedBox(height: AppSpacing.gap12),
-          Text(
-            S12.t('calendarOpen'),
-            style: AppTextStyles.labelStrong.copyWith(color: AppColors.gilt),
+          Row(
+            children: <Widget>[
+              InkWell(
+                key: const Key('church-pray'),
+                onTap: () => openPrayers(
+                  context,
+                  c.name,
+                  bookPrayers(<String>[ChurchDayPrayer.prayerIdFor(c)]),
+                ),
+                child: Text(
+                  V12.t('churchPrayer'),
+                  style: AppTextStyles.labelStrong.copyWith(color: AppColors.gilt),
+                ),
+              ),
+              const SizedBox(width: AppSpacing.gap24),
+              Text(
+                S12.t('calendarOpen'),
+                style: AppTextStyles.labelStrong.copyWith(color: AppColors.gilt),
+              ),
+            ],
           ),
         ],
       ),
     );
   }
 
-  Widget _routineCard() {
+  Widget _scriptureCard(Passage p) {
     return AppCard(
-      key: const Key('routine-card'),
-      onTap: () => Navigator.of(context, rootNavigator: true)
-          .push(RoutineScreen.route(now: widget.now)),
+      key: const Key('scripture-today'),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: <Widget>[
-          Text(S12.t('routineTitle'), style: AppTextStyles.heading),
-          const SizedBox(height: AppSpacing.gap6),
-          Text(S12.t('routineCard'), style: AppTextStyles.excerpt),
-        ],
-      ),
-    );
-  }
-
-  Widget _devotionsCard() {
-    return AppCard(
-      key: const Key('devotions-card'),
-      onTap: () => Navigator.of(context, rootNavigator: true)
-          .push(DevotionsScreen.route()),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: <Widget>[
-          Text(S12.t('devotionsTitle'), style: AppTextStyles.heading),
-          const SizedBox(height: AppSpacing.gap6),
-          Text(S12.t('devotionsCard'), style: AppTextStyles.excerpt),
-        ],
-      ),
-    );
-  }
-
-  Widget _learnCard() {
-    return AppCard(
-      key: const Key('learn-card'),
-      onTap: () => Navigator.of(context, rootNavigator: true)
-          .push(LearnScreen.route(LearnPages.visible)),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: <Widget>[
-          Text(S12.t('learnTitle'), style: AppTextStyles.heading),
-          const SizedBox(height: AppSpacing.gap6),
-          Text(S12.t('learnCard'), style: AppTextStyles.excerpt),
-        ],
-      ),
-    );
-  }
-
-  Widget _rosaryCard() {
-    return AppCard(
-      key: const Key('rosary-card'),
-      onTap: () => Navigator.of(context, rootNavigator: true)
-          .push(RosaryScreen.route(now: widget.now)),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: <Widget>[
-          Text(S12.t('rosaryTitle'), style: AppTextStyles.heading),
+          Text(p.text, style: AppTextStyles.prayerBody),
           const SizedBox(height: AppSpacing.gap6),
           Text(
-            S12.t('rosaryToday', <Object>[Rosary.setName(Rosary.forDay(_now))]),
-            style: AppTextStyles.excerpt,
+            UiCopy.code == 'en' ? p.ref : '${p.ref} · ${V12.t('scriptureDra')}',
+            style: AppTextStyles.label.copyWith(color: AppColors.greyWarm),
+          ),
+          const SizedBox(height: AppSpacing.gap12),
+          InkWell(
+            key: const Key('mass-readings'),
+            onTap: () => openLink(Scripture.massReadingsUrl),
+            child: Text(
+              V12.t('massReadings'),
+              style: AppTextStyles.labelStrong.copyWith(color: AppColors.gilt),
+            ),
           ),
         ],
+      ),
+    );
+  }
+
+  /// One quiet line: the Pope's intention this month, linked to the full
+  /// text on popesprayer.va (not copied).
+  Widget _popeLine() {
+    final ({String title, String summary})? pi = PopeIntention.forMonth(_now);
+    return InkWell(
+      key: const Key('pope-intention'),
+      onTap: () => openLink(PopeIntention.url),
+      child: Padding(
+        padding: const EdgeInsets.only(bottom: AppSpacing.gap16),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: <Widget>[
+            EyebrowLabel(V12.t('popeIntention')),
+            const SizedBox(height: AppSpacing.gap6),
+            if (pi != null) ...<Widget>[
+              Text(pi.title, style: AppTextStyles.heading),
+              const SizedBox(height: 2),
+              Text(pi.summary, style: AppTextStyles.excerpt),
+            ] else
+              Text(V12.t('popeNoYear'), style: AppTextStyles.excerpt),
+            const SizedBox(height: AppSpacing.gap6),
+            Text(
+              V12.t('popeIntentionLink'),
+              style: AppTextStyles.labelStrong.copyWith(color: AppColors.gilt),
+            ),
+          ],
+        ),
       ),
     );
   }

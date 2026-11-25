@@ -106,14 +106,14 @@ class AppStrings {
   static String get purchasePending => UiCopy.tr('purchasePending', 'Your purchase is waiting for approval. It will unlock as soon as it is approved.');
   static String get purchaseFailed => UiCopy.tr('purchaseFailed', 'The purchase did not go through. You have not been charged.');
   static String get lockedLabel => UiCopy.tr('lockedLabel', 'Part of Prayer Life Complete');
-  static String get groupComplete => UiCopy.tr('groupComplete', 'PRAYER LIFE COMPLETE');
+  static String get groupComplete => UiCopy.tr('groupComplete', 'Prayer Life Complete');
 
-  static String get secPotd => UiCopy.tr('secPotd', 'PRAYER OF THE DAY');
+  static String get secPotd => UiCopy.tr('secPotd', 'Prayer of the day');
   static String get potdAction => UiCopy.tr('potdAction', 'Pray now');
 
   static String potdDuration(int minutes) => '· $minutes min';
 
-  static String get secNeeds => UiCopy.tr('secNeeds', 'WHAT DO YOU NEED TODAY?');
+  static String get secNeeds => UiCopy.tr('secNeeds', 'What do you need today?');
   static List<String> get needs => UiCopy.trList('needs', needsEn);
   static const List<String> needsEn = <String>[
     'Anxiety',
@@ -128,16 +128,16 @@ class AppStrings {
   static String findMeta(int prayers, int sections) =>
       '$prayers ${prayers == 1 ? UiCopy.tr('prayerOne', 'prayer') : UiCopy.tr('prayerMany', 'prayers')} · '
       '$sections ${sections == 1 ? UiCopy.tr('sectionOne', 'section') : UiCopy.tr('sectionMany', 'sections')}';
-  static String get secByNeed => UiCopy.tr('secByNeed', 'BY NEED');
+  static String get secByNeed => UiCopy.tr('secByNeed', 'By need');
 
   static const String searchQuery = "i can't sleep";
-  static const String _resultsMetaSuffix = 'PRAYERS · CLOSEST FIRST';
+  static const String _resultsMetaSuffix = 'prayers · closest first';
   static const String searchResultsMeta = '18 $_resultsMetaSuffix';
 
   static String searchResultsMetaFor(int count) =>
       '$count ${UiCopy.tr('resultsMetaSuffix', _resultsMetaSuffix)}';
 
-  static String get secPlainly => UiCopy.tr('secPlainly', 'OR TELL IT PLAINLY');
+  static String get secPlainly => UiCopy.tr('secPlainly', 'Or tell it plainly');
   static String get chipMoney => UiCopy.tr('chipMoney', "I'm worried about money");
   static String get chipIll => UiCopy.tr('chipIll', 'Someone is ill');
   static const String clearGlyph = '✕';
@@ -148,7 +148,7 @@ class AppStrings {
 
   static String get backFind => UiCopy.tr('backFind', 'Find');
   static const String backGlyph = '‹';
-  static const String sectionEyebrow = 'SECTION ';
+  static const String sectionEyebrow = 'Section ';
   static const String needsMetaFormat = '{needs} needs · {prayers} prayers';
 
   static String sectionEyebrowFor(String numeral) => '$sectionEyebrow$numeral';
@@ -161,14 +161,14 @@ class AppStrings {
   static String get actMaySleep => UiCopy.tr('actMaySleep', 'Screen may sleep');
   static String get actAmen => UiCopy.tr('actAmen', 'Amen');
   static String get actLight => UiCopy.tr('actLight', 'Light for someone');
-  static String get timerPrefix => UiCopy.tr('timerPrefix', 'CANDLE LIT · ');
+  static String get timerPrefix => UiCopy.tr('timerPrefix', 'Candle lit · ');
 
   static String get backSearch => UiCopy.tr('backSearch', 'Search');
   static String get backSaved => UiCopy.tr('backSaved', 'Saved');
   static const String textSize = 'Aa';
   static String get prevPrayer => UiCopy.tr('prevPrayer', 'Previous prayer');
   static String get nextPrayer => UiCopy.tr('nextPrayer', 'Next prayer');
-  static String get aboutHead => UiCopy.tr('aboutHead', 'ABOUT THE PRAYER');
+  static String get aboutHead => UiCopy.tr('aboutHead', 'About the prayer');
   static String get actListen => UiCopy.tr('actListen', 'Listen');
 
   static String get actStop => UiCopy.tr('actStop', 'Stop');
@@ -214,15 +214,15 @@ class AppStrings {
       label = label.replaceFirst(prefix, '');
     }
     if (UiCopy.code != 'en') {
-      return '${need.trim().toUpperCase()} · $index / $total';
+      return '${need.trim()} · $index / $total';
     }
-    return 'PRAYER FOR ${label.toUpperCase()} · $index OF $total';
+    return 'Prayer for $label · $index of $total';
   }
 
   static String get backToday => UiCopy.tr('backToday', 'Today');
   static String get settingsTitle => UiCopy.tr('settingsTitle', 'Settings');
-  static String get groupReading => UiCopy.tr('groupReading', 'READING');
-  static String get groupAbout => UiCopy.tr('groupAbout', 'ABOUT');
+  static String get groupReading => UiCopy.tr('groupReading', 'Reading');
+  static String get groupAbout => UiCopy.tr('groupAbout', 'About');
   static String get rowTextSize => UiCopy.tr('rowTextSize', 'Text size');
   static String get rowDailyPrayer => UiCopy.tr('rowDailyPrayer', 'Daily prayer');
   static String get rowReminder => UiCopy.tr('rowReminder', 'Reminder time');

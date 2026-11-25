@@ -28,6 +28,8 @@ import '../widgets/home_indicator.dart';
 import '../widgets/settings_row.dart';
 import '../widgets/soft_prompt_dialog.dart';
 import '../widgets/text_size_stepper.dart';
+import '../v12/extras.dart';
+import '../v12/strings.dart';
 
 class SettingsScreen extends StatefulWidget {
   const SettingsScreen({super.key});
@@ -453,7 +455,16 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       trailing: const SettingsChevron(),
                       onTap: () => _openInfo(
                         S12.t('ackTitle'),
-                        AppStrings.acknowledgements,
+                        <String>[...AppStrings.acknowledgements, V12.t('musicCredit')],
+                      ),
+                    ),
+                    SettingsRow(
+                      V12.t('bookLink'),
+                      key: const Key('settings-book-link'),
+                      trailing: const SettingsChevron(),
+                      onTap: () => launchUrl(
+                        BookLink.uri(),
+                        mode: LaunchMode.externalApplication,
                       ),
                     ),
                     SettingsRow(

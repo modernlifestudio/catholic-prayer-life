@@ -1,193 +1,106 @@
-# Prayer Life 1.2.0: examination of conscience and teaching pages, for priest review
+# Prayer Life 1.2.0: sources for the teaching pages (no priest sign-off needed)
+
+Tom's decision (25 Nov 2026, 13:50 GMT): features that would have needed a priest's sign-off are instead taken from Catholic sources (the Catechism, the Vatican, bishops' conferences), so no priest review is required. The pages are written in our own words, quote only short attributed phrases, and link every source. Feature flags are ON for 1.2.0. Every quoted phrase marked (CCC n) is checked automatically against the vatican.va English Catechism when the pages are generated. Generated from tool/learn/learn_pages.py and pages_more.py.
+
+## Examination of conscience  (prepare)
+
+- Catechism of the Catholic Church 1385: https://www.vatican.va/archive/ENG0015/__P42.HTM
+- Catechism of the Catholic Church 1451, 1453, 1454, 1457: https://www.vatican.va/archive/ENG0015/__P4D.HTM
+- Catechism of the Catholic Church 1857, 1859: https://www.vatican.va/archive/ENG0015/__P6C.HTM
+- Catechism of the Catholic Church 2041, 2042, 2043: https://www.vatican.va/archive/ENG0015/__P75.HTM
+- Catechism of the Catholic Church 2084: https://www.vatican.va/archive/ENG0015/__P7C.HTM
+- Catechism of the Catholic Church 2141: https://www.vatican.va/archive/ENG0015/__P7G.HTM
+- Catechism of the Catholic Church 2142: https://www.vatican.va/archive/ENG0015/__P7I.HTM
+- Catechism of the Catholic Church 2167: https://www.vatican.va/archive/ENG0015/__P7L.HTM
+- Catechism of the Catholic Church 2168: https://www.vatican.va/archive/ENG0015/__P7N.HTM
+- Catechism of the Catholic Church 2180, 2181: https://www.vatican.va/archive/ENG0015/__P7O.HTM
+- Catechism of the Catholic Church 2195: https://www.vatican.va/archive/ENG0015/__P7P.HTM
+- Catechism of the Catholic Church 2197: https://www.vatican.va/archive/ENG0015/__P7R.HTM
+- Catechism of the Catholic Church 2257: https://www.vatican.va/archive/ENG0015/__P7X.HTM
+- Catechism of the Catholic Church 2258: https://www.vatican.va/archive/ENG0015/__P7Y.HTM
+- Catechism of the Catholic Church 2270, 2283: https://www.vatican.va/archive/ENG0015/__P7Z.HTM
+- Catechism of the Catholic Church 2284, 2287: https://www.vatican.va/archive/ENG0015/__P80.HTM
+- Catechism of the Catholic Church 2330: https://www.vatican.va/archive/ENG0015/__P82.HTM
+- Catechism of the Catholic Church 2331: https://www.vatican.va/archive/ENG0015/__P84.HTM
+- Catechism of the Catholic Church 2400: https://www.vatican.va/archive/ENG0015/__P88.HTM
+- Catechism of the Catholic Church 2401: https://www.vatican.va/archive/ENG0015/__P89.HTM
+- Catechism of the Catholic Church 2443, 2449: https://www.vatican.va/archive/ENG0015/__P8F.HTM
+- Catechism of the Catholic Church 2463: https://www.vatican.va/archive/ENG0015/__P8G.HTM
+- Catechism of the Catholic Church 2464: https://www.vatican.va/archive/ENG0015/__P8H.HTM
+- Catechism of the Catholic Church 2477, 2479: https://www.vatican.va/archive/ENG0015/__P8K.HTM
+- Catechism of the Catholic Church 2513: https://www.vatican.va/archive/ENG0015/__P8O.HTM
+- Catechism of the Catholic Church 2514: https://www.vatican.va/archive/ENG0015/__P8P.HTM
+- Catechism of the Catholic Church 2533: https://www.vatican.va/archive/ENG0015/__P8S.HTM
+- Catechism of the Catholic Church 2534: https://www.vatican.va/archive/ENG0015/__P8T.HTM
+- Catechism of the Catholic Church 2557: https://www.vatican.va/archive/ENG0015/__P8Y.HTM
+
+## About the Rosary  (pray)
+
+- Catechism of the Catholic Church 971: https://www.vatican.va/archive/ENG0015/__P2C.HTM
+- Catechism of the Catholic Church 2678: https://www.vatican.va/archive/ENG0015/__P9F.HTM
+- Catechism of the Catholic Church 2708: https://www.vatican.va/archive/ENG0015/__P9L.HTM
+
+## Holy days of obligation  (pray)
+
+- Catechism of the Catholic Church 2043: https://www.vatican.va/archive/ENG0015/__P75.HTM
+- Catechism of the Catholic Church 2180, 2181: https://www.vatican.va/archive/ENG0015/__P7O.HTM
+
+## Why Catholics light candles  (pray)
+
+- Catechism of the Catholic Church 1243: https://www.vatican.va/archive/ENG0015/__P3J.HTM
+- Catechism of the Catholic Church 1667: https://www.vatican.va/archive/ENG0015/__P58.HTM
+- Catechism of the Catholic Church 1679: https://www.vatican.va/archive/ENG0015/__P59.HTM
+
+## How to go to Confession  (prepare)
+
+- Catechism of the Catholic Church 1451, 1453, 1454, 1456, 1458, 1459, 1460: https://www.vatican.va/archive/ENG0015/__P4D.HTM
+- Catechism of the Catholic Church 1465, 1467: https://www.vatican.va/archive/ENG0015/__P4E.HTM
+- Catechism of the Catholic Church 1468: https://www.vatican.va/archive/ENG0015/__P4F.HTM
+- Catechism of the Catholic Church 1480: https://www.vatican.va/archive/ENG0015/__P4H.HTM
+- USCCB: The Sacrament of Penance: https://www.usccb.org/prayer-and-worship/sacraments-and-sacramentals/penance
+
+## Coming back  (prepare)
+
+- Catechism of the Catholic Church 1415: https://www.vatican.va/archive/ENG0015/__P44.HTM
+- Catechism of the Catholic Church 1439: https://www.vatican.va/archive/ENG0015/__P4B.HTM
+- Catechism of the Catholic Church 1456: https://www.vatican.va/archive/ENG0015/__P4D.HTM
+- Catechism of the Catholic Church 1465: https://www.vatican.va/archive/ENG0015/__P4E.HTM
+- Catechism of the Catholic Church 1484: https://www.vatican.va/archive/ENG0015/__P4H.HTM
+- Catechism of the Catholic Church 1847: https://www.vatican.va/archive/ENG0015/__P69.HTM
+- Catechism of the Catholic Church 2181: https://www.vatican.va/archive/ENG0015/__P7O.HTM
+- Pope Francis, Evangelii Gaudium (2013), 3: https://www.vatican.va/content/francesco/en/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html
+- USCCB: The Sacrament of Penance: https://www.usccb.org/prayer-and-worship/sacraments-and-sacramentals/penance
+
+## Before Mass  (prepare)
+
+- Catechism of the Catholic Church 1324: https://www.vatican.va/archive/ENG0015/__P3X.HTM
+- Catechism of the Catholic Church 1385, 1386, 1387: https://www.vatican.va/archive/ENG0015/__P42.HTM
+- Catechism of the Catholic Church 1415: https://www.vatican.va/archive/ENG0015/__P44.HTM
+- Code of Canon Law, can. 919: https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann879-958_en.html
+- USCCB: The Mass: https://www.usccb.org/prayer-and-worship/the-mass
+
+## After Mass  (prepare)
+
+- Catechism of the Catholic Church 1332: https://www.vatican.va/archive/ENG0015/__P3Y.HTM
+- Catechism of the Catholic Church 1391, 1394, 1396: https://www.vatican.va/archive/ENG0015/__P42.HTM
+- USCCB: The Mass: https://www.usccb.org/prayer-and-worship/the-mass
+
+## Praying as a family  (family)
+
+- Catechism of the Catholic Church 2205: https://www.vatican.va/archive/ENG0015/__P7S.HTM
+- Catechism of the Catholic Church 2223, 2226: https://www.vatican.va/archive/ENG0015/__P7U.HTM
+- Catechism of the Catholic Church 2685: https://www.vatican.va/archive/ENG0015/__P9H.HTM
+
+## Praying for those who have died  (remember)
+
+- Catechism of the Catholic Church 958: https://www.vatican.va/archive/ENG0015/__P2B.HTM
+- Catechism of the Catholic Church 1030, 1031, 1032: https://www.vatican.va/archive/ENG0015/__P2N.HTM
+- Catechism of the Catholic Church 1371: https://www.vatican.va/archive/ENG0015/__P41.HTM
+- Catechism of the Catholic Church 1689: https://www.vatican.va/archive/ENG0015/__P5C.HTM
+- Catechism of the Catholic Church 2300, 2301: https://www.vatican.va/archive/ENG0015/__P80.HTM
+- Congregation for the Doctrine of the Faith, Ad resurgendum cum Christo (2016): https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20160815_ad-resurgendum-cum-christo_en.html
 
-Written for Prayer Life (not from the book the app is built on). Behind feature flags that are OFF (`FeatureFlags.examination` and `FeatureFlags.learnPages` in lib/core/feature_flags.dart); nothing below is visible in the app until a priest has reviewed it and the flags are turned on. English only. References are to the Catechism of the Catholic Church (CCC) and the 1983 Code of Canon Law.
+## What to say to someone grieving  (remember)
 
-Please check: doctrinal accuracy, pastoral tone, anything missing or that should go, and whether each reference is right. Generated from tool/learn/learn_pages.py.
-
-## Examination of conscience
-
-An examination of conscience is a quiet look back at your life in the light of God's word, usually before Confession. The Church asks us to prepare for the sacrament this way (CCC 1454).
-
-Begin by asking the Holy Spirit for light. Go slowly; you don't have to answer every question. Then make an act of contrition and, if you can, go to Confession.
-
-Grave (mortal) sin needs three things together: grave matter, full knowledge and deliberate consent (CCC 1857–1859). If you are unsure about something, ask a priest. Catholics are to confess grave sins at least once a year (CCC 1457, 2042).
-
-This guide is written for Prayer Life, following the Ten Commandments as the Catechism of the Catholic Church sets them out. It is not from the book the app is built on.
-
-### I am the Lord your God: you shall not have strange gods before me  
-*CCC 2084–2141*
-
-- Have I made time for God in prayer, or have I let days go by without turning to him?
-- Have I doubted or denied my faith deliberately, or put myself in the way of losing it?
-- Have I trusted in horoscopes, fortune-telling, charms or the occult?
-- Have I let money, success, pleasure or another person take God's place in my life?
-- Have I received Holy Communion while aware of unconfessed grave sin (CCC 1385)?
-- Have I been ashamed to be known as a Christian?
-
-### You shall not take the name of the Lord your God in vain  
-*CCC 2142–2167*
-
-- Have I used the name of God, Jesus, Mary or the saints carelessly or in anger?
-- Have I sworn an oath falsely or broken a promise made to God?
-- Have I mocked holy things or people consecrated to God?
-
-### Remember to keep holy the Lord’s Day  
-*CCC 2168–2195*
-
-- Have I missed Mass on a Sunday or holy day of obligation without a serious reason (CCC 2180–2181)?
-- At Mass, have I let myself be distracted on purpose, or arrived late or left early without reason?
-- Have I kept Sunday as a day of rest, family and worship, as far as I can?
-- Have I made others work unnecessarily on Sunday?
-
-### Honour your father and your mother  
-*CCC 2197–2257*
-
-- Have I shown respect, gratitude and care to my parents, especially in their old age or illness?
-- As a parent, have I cared for my children's bodies and souls, taught them the faith and given them a good example?
-- Have I been unjust or harsh towards those in my care, or disrespectful to those in lawful authority?
-- Have I neglected my duties as a citizen, or the common good?
-
-### You shall not kill  
-*CCC 2258–2330*
-
-- Have I harmed anyone in body or mind, or wished harm on anyone?
-- Have I held on to anger, hatred or a refusal to forgive?
-- Have I taken part in, encouraged or helped with an abortion or euthanasia (CCC 2270–2283)?
-- Have I damaged my own health through excess of food, alcohol or drugs, or driven dangerously?
-- Have I led anyone into sin by my words or example (scandal, CCC 2284–2287)?
-
-### You shall not commit adultery  
-*CCC 2331–2400*
-
-- Have I been faithful to my husband or wife in thought, word and deed?
-- Have I looked at pornography or deliberately entertained impure thoughts?
-- Have I engaged in sexual acts outside marriage?
-- Have I treated others as objects rather than as persons?
-- Have I been modest and chaste in the way I speak and act?
-
-### You shall not steal  
-*CCC 2401–2463*
-
-- Have I taken or kept anything that does not belong to me? Have I made restitution?
-- Have I cheated an employer, employee, customer or the tax system?
-- Have I done honest work for honest pay, and paid others fairly and on time?
-- Have I wasted things or been careless with what belongs to others?
-- Have I shared what I have with the poor (CCC 2443–2449)?
-
-### You shall not bear false witness against your neighbour  
-*CCC 2464–2513*
-
-- Have I lied, or deceived someone?
-- Have I damaged someone's good name by gossip, detraction or calumny (CCC 2477–2479)?
-- Have I given away secrets I should have kept?
-- Have I flattered, boasted or been two-faced?
-
-### You shall not covet your neighbour’s wife  
-*CCC 2514–2533*
-
-- Have I deliberately desired someone who is not my husband or wife?
-- Have I guarded my eyes, my imagination and what I choose to watch and read?
-
-### You shall not covet your neighbour’s goods  
-*CCC 2534–2557*
-
-- Have I been envious of what others have, or resentful of their good fortune?
-- Have I been greedy, or set my heart too much on possessions?
-- Have I been content and grateful for what God has given me?
-
-### The precepts of the Church  
-*CCC 2041–2043*
-
-- Have I attended Mass on Sundays and holy days of obligation?
-- Have I confessed my sins at least once a year?
-- Have I received Holy Communion at least during the Easter season?
-- Have I kept the days of fasting and abstinence?
-- Have I helped to provide for the needs of the Church?
-
-When you have finished, tell God you are sorry. Sorrow that comes from love of God is called perfect contrition; sorrow that comes from other motives, such as fear of punishment, is imperfect, and both are good starting points (CCC 1451–1453).
-
-In Confession, tell the priest your sins, especially grave sins with their number as far as you can remember. He will help you if you are unsure what to say.
-
-## About the Rosary
-
-### What it is  
-*CCC 971, 2678, 2708*
-
-The Rosary is a prayer of the heart and of the lips together: while we say the Hail Mary, we think about events in the lives of Jesus and Mary, called the mysteries.
-
-The Catechism describes it as a prayer that developed in the Middle Ages in the West and calls it, quoting Pope Paul VI, an “epitome of the whole Gospel” (CCC 971, 2678).
-
-### How it goes
-
-Begin with the Sign of the Cross, the Apostles’ Creed, an Our Father, three Hail Marys and a Glory Be.
-
-Then pray five decades. For each decade, name the mystery, say one Our Father, ten Hail Marys and a Glory Be.
-
-End with the Hail, Holy Queen and the Sign of the Cross.
-
-### The mysteries
-
-Joyful mysteries, usually on Mondays and Saturdays: the Annunciation, the Visitation, the Nativity, the Presentation, and the Finding in the Temple.
-
-Sorrowful mysteries, usually on Tuesdays and Fridays: the Agony in the Garden, the Scourging, the Crowning with Thorns, the Carrying of the Cross, and the Crucifixion.
-
-Glorious mysteries, usually on Wednesdays and Sundays: the Resurrection, the Ascension, the Descent of the Holy Spirit, the Assumption, and the Coronation of Mary.
-
-Luminous mysteries, usually on Thursdays: the Baptism of Jesus, the Wedding at Cana, the Proclamation of the Kingdom, the Transfiguration, and the Institution of the Eucharist. Pope St John Paul II added these in 2002 in his letter Rosarium Virginis Mariae.
-
-### When to pray it
-
-At any time, alone or with others. October is the month of the Rosary, and the feast of Our Lady of the Rosary is on 7 October.
-
-If a whole Rosary is too much, one decade prayed well is a good beginning.
-
-## Holy days of obligation
-
-### What they are  
-*Code of Canon Law, canons 1246–1248; CCC 2180*
-
-Sunday is the first holy day: on Sundays and other holy days of obligation, Catholics are to take part in Mass and avoid work that keeps them from worship and rest.
-
-The obligation is met by attending Mass in a Catholic rite on the day itself or on the evening before.
-
-### Which days
-
-The Church’s universal law lists, besides Sundays: Christmas, the Epiphany, the Ascension, the Body and Blood of Christ, Mary, Mother of God (1 January), the Immaculate Conception (8 December), the Assumption (15 August), St Joseph (19 March), Sts Peter and Paul (29 June) and All Saints (1 November).
-
-Bishops’ conferences may, with the Holy See’s approval, move some of these to a Sunday or remove the obligation. The rules therefore differ from country to country, and sometimes depend on the day of the week the feast falls on. Your parish or diocese will tell you which days apply where you live.
-
-### If you cannot go  
-*CCC 2181*
-
-A serious reason, such as illness or caring for an infant, excuses from the obligation. If you are unsure, ask a priest.
-
-### Fasting and abstinence  
-*Code of Canon Law, canons 1250–1253; CCC 2043*
-
-Ash Wednesday and Good Friday are days of fasting and abstinence. The law of fasting binds adults from age 18 until the beginning of their sixtieth year; the law of abstinence from meat binds from age 14 (canon 1252).
-
-Fridays through the year are days of penance. Bishops’ conferences set how this is kept; in some countries it means abstaining from meat.
-
-## Why Catholics light candles
-
-### A sign of Christ, the light  
-*John 8:12; CCC 1243*
-
-Jesus said, “I am the light of the world.” At the Easter Vigil the Paschal candle is lit and carried into the dark church, and at Baptism a candle lit from it is given to the newly baptised as a sign that Christ has enlightened them.
-
-### Votive candles  
-*CCC 1667–1679*
-
-Lighting a candle before the Blessed Sacrament, an image of Our Lady or a saint is an old custom. The candle goes on burning after we leave, a sign of a prayer we want to continue. Such customs belong to the Church’s sacramentals and popular devotions, which prepare us to receive grace and lead us to the sacraments.
-
-### Candlemas
-
-On 2 February, the Presentation of the Lord, candles are traditionally blessed, recalling Simeon’s words that the child Jesus is “a light for revelation to the Gentiles” (Luke 2:32).
-
-### The candle in Prayer Life
-
-The candle in this app is a reminder to keep praying for someone. It is not blessed and is not a sacramental, and it does not replace lighting a candle in church.
-
----
-
-Reviewer: ____________________  Date: __________  Approved / changes requested
+- Catechism of the Catholic Church 1687: https://www.vatican.va/archive/ENG0015/__P5C.HTM
+- Catechism of the Catholic Church 2447: https://www.vatican.va/archive/ENG0015/__P8F.HTM

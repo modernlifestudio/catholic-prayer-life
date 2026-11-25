@@ -21,7 +21,15 @@ class LearnPage {
     required this.intro,
     required this.sections,
     required this.closing,
+    this.hub = 'pray',
+    this.sources = const <List<String>>[],
   });
+
+  /// Which hub shows the page: pray, prepare, family or remember.
+  final String hub;
+
+  /// [label, url] for every source the page draws on.
+  final List<List<String>> sources;
 
   final String id;
   final String kind;
@@ -41,6 +49,11 @@ class LearnPage {
     title: j['title'] as String,
     intro: _strings(j['intro']),
     closing: _strings(j['closing']),
+    hub: (j['hub'] as String?) ?? 'pray',
+    sources: <List<String>>[
+      for (final dynamic s in (j['sources'] as List<dynamic>? ?? <dynamic>[]))
+        <String>['${(s as List<dynamic>)[0]}', '${s[1]}'],
+    ],
     sections: <LearnSection>[
       for (final dynamic s in j['sections'] as List<dynamic>)
         LearnSection(
@@ -67,6 +80,16 @@ class LearnPages {
       .where((LearnPage p) =>
           p.isExamination ? FeatureFlags.examination : FeatureFlags.learnPages)
       .toList();
+
+  static List<LearnPage> inHub(String hub) =>
+      visible.where((LearnPage p) => p.hub == hub).toList();
+
+  static LearnPage? byId(String id) {
+    for (final LearnPage p in _all) {
+      if (p.id == id) return p;
+    }
+    return null;
+  }
 
   static Future<void> load() async {
     if (!FeatureFlags.anyLearn) return;

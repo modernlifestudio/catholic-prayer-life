@@ -9,6 +9,7 @@ import '../core/ui_copy.dart';
 import '../data/devotions.dart';
 import '../widgets/eyebrow_label.dart';
 import '../widgets/paywall_sheet.dart';
+import '../v12/hubs.dart';
 
 /// List of the public-domain devotions, grouped by kind.
 class DevotionsScreen extends StatelessWidget {
@@ -146,6 +147,8 @@ class DevotionDetailScreen extends StatelessWidget {
                 const SizedBox(height: AppSpacing.gap6),
                 Text(S12.t('shownInEnglishShort'), style: meta),
               ],
+              if (d.kind == DevotionKind.novena)
+                NovenaCompanion(id: d.id, title: d.title),
               const SizedBox(height: AppSpacing.gap16),
               for (final DevotionSection s in d.sections) ...<Widget>[
                 if (s.heading.isNotEmpty) ...<Widget>[

@@ -250,6 +250,14 @@ void main() {
       await tester.pumpWidget(MaterialApp(home: TodayScreen(now: DateTime(2026, 12, 8, 9))));
       await tester.pumpAndSettle();
       expect(find.byKey(const Key('church-today')), findsOneWidget);
+      // 1.2.0 consolidation: the routine and the Rosary live in the Pray hub.
+      expect(find.text('Holy Mary, Mother of God, pray for us.'), findsOneWidget);
+      for (final String h in <String>['pray', 'prepare', 'family', 'remember']) {
+        expect(find.byKey(Key('today-hub-$h')), findsOneWidget);
+      }
+      await tester.ensureVisible(find.byKey(const Key('today-hub-pray')));
+      await tester.tap(find.byKey(const Key('today-hub-pray')));
+      await tester.pumpAndSettle();
       expect(find.byKey(const Key('routine-card')), findsOneWidget);
       expect(find.byKey(const Key('rosary-card')), findsOneWidget);
     });

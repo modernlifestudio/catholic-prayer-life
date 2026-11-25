@@ -9,6 +9,7 @@ import 'data/prayer_l10n.dart';
 import 'data/devotions.dart';
 import 'data/learn_pages.dart';
 import 'data/prayer_repository.dart';
+import 'v12/extras.dart';
 
 /// The same startup sequence [main] uses. Tests call this so they exercise
 /// the manuscript install, not only the hand-authored fallback.
@@ -41,6 +42,7 @@ class AppBootstrap {
       await ChurchCalendar.load();
       await Devotions.load();
       await LearnPages.load();
+      await Scripture.load();
       final book = await BookCorpus.load();
       if (book.isNotEmpty) PrayerRepository.install(book);
     } catch (_) {

@@ -434,12 +434,13 @@ class AppTextStyles {
     color: AppColors.greyWarm,
   );
 
+  /// Section labels: sentence case, never capitals (1.2.0).
   static TextStyle get eyebrow => TextStyle(
     fontFamily: sansFamily,
-    fontSize: 10,
-    height: 1.2,
+    fontSize: 13,
+    height: 1.3,
     fontWeight: FontWeight.w600,
-    letterSpacing: 1.4,
+    letterSpacing: 0.1,
     color: AppColors.gilt,
   );
 }

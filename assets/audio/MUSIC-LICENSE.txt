@@ -1,0 +1,9 @@
+gymnopedie1.m4a
+Music: Erik Satie (1866-1925), Gymnopedie No. 1 ("Lent et douloureux", 1888), solo piano.
+Composition: public domain (composer died 1925).
+Recording: Robin Alciatore, released via Musopen (musopen.com); marked public domain
+on Wikimedia Commons (category PD-author):
+https://commons.wikimedia.org/wiki/File:Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg
+Musopen asks for credit and that its recordings are not sold on their own. Here the
+recording is background music in an app feature, credited in Settings > About.
+Converted 25 Nov 2026: mono AAC 64 kbps, 2 s fade in, 5 s fade out, full length (3:04), looped.

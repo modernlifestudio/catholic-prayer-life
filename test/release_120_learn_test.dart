@@ -14,10 +14,23 @@ void main() {
     LearnPages.install(File('assets/data/learn_pages.json').readAsStringSync());
   });
 
-  test('examination and teaching pages are OFF for release', () {
-    expect(FeatureFlags.examination, isFalse);
-    expect(FeatureFlags.learnPages, isFalse);
-    expect(LearnPages.visible, isEmpty);
+  test('examination and teaching pages are ON for 1.2.0 (sourced, Tom 25 Nov 13:50)', () {
+    expect(FeatureFlags.examination, isTrue);
+    expect(FeatureFlags.learnPages, isTrue);
+    expect(LearnPages.visible.length, LearnPages.all.length);
+  });
+
+  test('every page links its sources and belongs to a hub', () {
+    for (final LearnPage p in LearnPages.all) {
+      expect(p.sources, isNotEmpty, reason: p.id);
+      expect(<String>['pray', 'prepare', 'family', 'remember'], contains(p.hub));
+      for (final List<String> s in p.sources) {
+        expect(s[1], startsWith('https://'));
+      }
+    }
+    for (final String hub in <String>['prepare', 'family', 'remember']) {
+      expect(LearnPages.inHub(hub), isNotEmpty, reason: hub);
+    }
   });
 
   test('content: ten commandments plus precepts, every section referenced', () {
@@ -31,15 +44,14 @@ void main() {
         containsAll(<String>['learn-rosary', 'learn-holy-days', 'learn-candles']));
   });
 
-  test('the priest-review export matches the shipped JSON', () {
+  test('the sources list matches the shipped JSON', () {
     final File f = File('/workspace/aso/priest-review-1.2.0.md');
     if (!f.existsSync()) return; // Only on the build box.
     final String md = f.readAsStringSync();
     for (final LearnPage p in LearnPages.all) {
-      for (final LearnSection s in p.sections) {
-        for (final String x in s.paragraphs) {
-          expect(md, contains(x));
-        }
+      expect(md, contains(p.title));
+      for (final List<String> s in p.sources) {
+        expect(md, contains(s[1]));
       }
     }
   });

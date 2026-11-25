@@ -7,6 +7,7 @@ import '../core/ui_copy.dart';
 import '../models/need.dart';
 import '../models/prayer.dart';
 import '../models/section.dart';
+import '../v12/extras.dart';
 
 /// Vernacular forms of the Essential prayers (es, fr, pt, it).
 ///
@@ -98,7 +99,13 @@ class PrayerL10n {
   }
 
   /// Chapter names are translated; need and prayer names stay as printed.
-  static String chapter(String english) => UiCopy.tr('ch:$english', english);
+  /// Chapter names as shown: the book sets some in capitals and some with a
+  /// trailing "Prayers"; shown consistently (1.2.0 typography).
+  static String chapter(String english) {
+    final String s = UiCopy.tr('ch:$english', english);
+    if (s != english) return sentenceCaseTitle(s);
+    return Scripture.chapterKey(english);
+  }
 
   static String sectionSubtitle(Section section, {required bool essential}) {
     if (UiCopy.code == 'en') return section.subtitle;

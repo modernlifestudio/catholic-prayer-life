@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../core/app_colors.dart';
 import '../core/app_text_styles.dart';
+import 'eyebrow_label.dart';
 
 class SectionDivider extends StatelessWidget {
   const SectionDivider({
@@ -36,7 +37,7 @@ class SectionDivider extends StatelessWidget {
           line,
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: AppSpacing.gap16),
-            child: Text(label!.toUpperCase(), style: AppTextStyles.eyebrow),
+            child: Text(displayLabel(label!), style: AppTextStyles.eyebrow),
           ),
           line,
         ],

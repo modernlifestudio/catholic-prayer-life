@@ -41,7 +41,7 @@ class SavedPrayersController extends ChangeNotifier {
     _saved.insert(
       0,
       SavedPrayer(
-        category: prayer.category.toUpperCase(),
+        category: prayer.category,
         title: prayer.title,
         source: prayer.attribution,
         origin: prayer.bookId == null ? 'original' : 'manuscript',

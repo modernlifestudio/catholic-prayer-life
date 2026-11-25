@@ -12,6 +12,7 @@ import '../widgets/need_row.dart';
 import '../widgets/season_ribbon.dart';
 import '../data/prayer_l10n.dart';
 import 'prayer_detail_screen.dart';
+import '../v12/hubs.dart';
 
 class SectionDetailScreen extends StatefulWidget {
   const SectionDetailScreen({
@@ -74,6 +75,7 @@ class _SectionDetailScreenState extends State<SectionDetailScreen> {
                           _emptyState()
                         else
                           ..._needRows(section),
+                        ScriptureBlock(chapter: section.name),
                         const SizedBox(height: AppSpacing.gap24),
                       ],
                     ),

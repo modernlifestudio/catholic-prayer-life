@@ -16,6 +16,7 @@ import 'app_storage.dart';
 import 'church_calendar.dart';
 import '../models/prayer.dart';
 import 'prayer_repository.dart';
+import '../v12/strings.dart';
 
 class NotificationService {
   NotificationService._();
@@ -435,6 +436,65 @@ class NotificationService {
     if (!_ready) return;
     for (int i = 0; i < feastCapacity; i++) {
       await _plugin.cancel(id: _feastBaseId + i);
+    }
+  }
+
+  // ---- 1.2.0: novena companion ---------------------------------------
+
+  static const int _novenaBaseId = 5000;
+  static const int novenaDays = 9;
+
+  @visibleForTesting
+  final List<({DateTime when, String body})> debugNovena =
+      <({DateTime when, String body})>[];
+
+  /// One gentle reminder a day, at 7pm, for the days of the novena still to
+  /// come. One novena at a time; starting another replaces it.
+  static List<({DateTime when, String body})> novenaPlan(
+    String title,
+    DateTime started,
+    DateTime now,
+  ) {
+    return <({DateTime when, String body})>[
+      for (int d = 0; d < novenaDays; d++)
+        if (DateTime(started.year, started.month, started.day + d, 19)
+            case final DateTime at
+            when at.isAfter(now))
+          (when: at, body: V12.t('novenaNotifBody', <Object>[d + 1, title])),
+    ];
+  }
+
+  Future<void> scheduleNovena(String title, DateTime started, {DateTime? now}) async {
+    await cancelNovena();
+    final List<({DateTime when, String body})> plan =
+        novenaPlan(title, started, now ?? DateTime.now());
+    if (_fakeGranted != null) {
+      if (_fakeGranted!) debugNovena.addAll(plan);
+      return;
+    }
+    if (!_ready) return;
+    if (!await isPermissionGranted()) return;
+    for (int i = 0; i < plan.length; i++) {
+      await _plugin.zonedSchedule(
+        id: _novenaBaseId + i,
+        title: V12.t('novenaNotifTitle'),
+        body: plan[i].body,
+        scheduledDate: tz.TZDateTime.from(plan[i].when, tz.local),
+        notificationDetails: _details(),
+        payload: todayPayload,
+        androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
+      );
+    }
+  }
+
+  Future<void> cancelNovena() async {
+    if (_fakeGranted != null) {
+      debugNovena.clear();
+      return;
+    }
+    if (!_ready) return;
+    for (int i = 0; i < novenaDays; i++) {
+      await _plugin.cancel(id: _novenaBaseId + i);
     }
   }
 

@@ -1,7 +1,9 @@
 """Single source for the 1.2.0 examination of conscience and teaching pages.
-Generates assets/data/learn_pages.json (hidden behind FeatureFlags, OFF) and
-/workspace/aso/priest-review-1.2.0.md for a priest to review. Original text written
-for Prayer Life; not from the book. English only until reviewed."""
+Generates assets/data/learn_pages.json (ON in 1.2.0, Tom 25 Nov 13:50) and
+/workspace/aso/priest-review-1.2.0.md, now a SOURCES LIST: every page is written in our own words
+from the Catechism (paragraph numbers), Vatican documents and bishops' conferences, with short
+attributed quotes checked automatically against the vatican.va Catechism and a link to each source.
+Not from the book. English only."""
 import json,os
 PAGES=[
 {'id':'examination','title':'Examination of conscience','kind':'examination',
@@ -114,23 +116,59 @@ PAGES=[
  ]},
 ]
 here=os.path.dirname(os.path.abspath(__file__))
-out={'version':1,'status':'awaiting priest review','pages':[]}
+import re,sys
+sys.path.insert(0,here); from pages_more import MORE,HUB
+PAGES=PAGES+MORE
+CCC=json.load(open('/workspace/ccc-cache/ccc.json')) if os.path.exists('/workspace/ccc-cache/ccc.json') else None
+LOC=json.load(open(os.path.join(here,'ccc_pages.json')))
+def norm(x): return re.sub(r"[“”\"'’‘]","",x).lower().replace(' the ',' the ')
+problems=[]
+def ccc_nums(t):
+    out=[]
+    for m in re.finditer(r'CCC ([0-9–,\- ]+)',t):
+        for part in re.split(r',\s*',m.group(1).strip(' ,')):
+            part=part.strip()
+            if not part: continue
+            a,_,b=part.replace('-','–').partition('–')
+            if a.isdigit(): out.append(int(a))
+            if b.strip().isdigit(): out.append(int(b))
+    return out
+def check_quotes(t):
+    for m in re.finditer(r'“([^”]{6,})”[^“]{0,40}?\(CCC (\d+)',t):
+        q,n=m.group(1),m.group(2)
+        if CCC is None: continue
+        hay=' '.join(CCC.get(str(k),'') for k in range(int(n)-1,int(n)+2))
+        if norm(q) not in norm(hay): problems.append(f'quote not found in CCC {n}: {q}')
+out={'version':2,'status':'sourced (Catechism, Vatican, bishops); no priest sign-off needed (Tom, 25 Nov 13:50)','pages':[]}
 for p in PAGES:
-    out['pages'].append({'id':p['id'],'kind':p['kind'],'title':p['title'],'intro':p.get('intro',[]),
-      'sections':[{'heading':h,'refs':r,'paragraphs':ps} for h,r,ps in p['sections']],'closing':p.get('closing',[])})
+    text=' '.join(p.get('intro',[])+p.get('closing',[])+[h+' '+r+' '+' '.join(ps) for h,r,ps in p['sections']])
+    check_quotes(text)
+    nums=sorted(set(ccc_nums(text)))
+    srcs=[]
+    for n in nums:
+        if str(n) not in LOC: problems.append(f"{p['id']}: CCC {n} not located"); continue
+        srcs.append([f'Catechism of the Catholic Church {n}','https://www.vatican.va/archive/ENG0015/'+LOC[str(n)]])
+    seen=set(); links=[]
+    for l,u in srcs+[list(x) for x in p.get('links',[])]:
+        if u in seen and l.startswith('Catechism'):
+            links[-1][0]=links[-1][0] if False else links[-1][0]
+        links.append([l,u]); seen.add(u)
+    # merge CCC numbers sharing a page into one link
+    merged=[]
+    for l,u in links:
+        if merged and merged[-1][1]==u and l.startswith('Catechism') and merged[-1][0].startswith('Catechism'):
+            merged[-1][0]+=', '+l.split()[-1]
+        else: merged.append([l,u])
+    out['pages'].append({'id':p['id'],'hub':p.get('hub') or HUB.get(p['id'],'pray'),'kind':p['kind'],'title':p['title'],'intro':p.get('intro',[]),
+      'sections':[{'heading':h,'refs':r,'paragraphs':ps} for h,r,ps in p['sections']],'closing':p.get('closing',[]),'sources':merged})
+assert not problems, problems
 json.dump(out,open(os.path.join(here,'..','..','assets','data','learn_pages.json'),'w'),ensure_ascii=False,indent=1)
-md=["# Prayer Life 1.2.0: examination of conscience and teaching pages, for priest review","",
-"Written for Prayer Life (not from the book the app is built on). Behind feature flags that are OFF (`FeatureFlags.examination` and `FeatureFlags.learnPages` in lib/core/feature_flags.dart); nothing below is visible in the app until a priest has reviewed it and the flags are turned on. English only. References are to the Catechism of the Catholic Church (CCC) and the 1983 Code of Canon Law.","",
-"Please check: doctrinal accuracy, pastoral tone, anything missing or that should go, and whether each reference is right. Generated from tool/learn/learn_pages.py.",""]
+md=["# Prayer Life 1.2.0: sources for the teaching pages (no priest sign-off needed)","",
+"Tom's decision (25 Nov 2026, 13:50 GMT): features that would have needed a priest's sign-off are instead taken from Catholic sources (the Catechism, the Vatican, bishops' conferences), so no priest review is required. The pages are written in our own words, quote only short attributed phrases, and link every source. Feature flags are ON for 1.2.0. Every quoted phrase marked (CCC n) is checked automatically against the vatican.va English Catechism when the pages are generated. Generated from tool/learn/learn_pages.py and pages_more.py.",""]
 for p in out['pages']:
-    md.append(f"## {p['title']}"); md.append("")
-    for x in p['intro']: md+= [x,""]
-    for s in p['sections']:
-        md.append(f"### {s['heading']}" + (f"  \n*{s['refs']}*" if s['refs'] else "")); md.append("")
-        if p['kind']=='examination': md+= [f"- {x}" for x in s['paragraphs']]+[""]
-        else:
-            for x in s['paragraphs']: md+=[x,""]
-    for x in p['closing']: md+=[x,""]
-md+=["---","","Reviewer: ____________________  Date: __________  Approved / changes requested",""]
+    md.append(f"## {p['title']}  ({p['hub']})"); md.append("")
+    for l,u in p['sources']: md.append(f"- {l}: {u}")
+    md.append("")
 open('/workspace/aso/priest-review-1.2.0.md','w').write('\n'.join(md))
-print(len(out['pages']), sum(len(s['paragraphs']) for p in out['pages'] for s in p['sections']))
+open(os.path.join(here,'priest-review-1.2.0.md'),'w').write('\n'.join(md))
+print(len(out['pages']),'pages; sources:',sum(len(p['sources']) for p in out['pages']))

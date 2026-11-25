@@ -38,11 +38,11 @@ void main() {
     await tester.pumpAndSettle();
 
     await pushLink(tester, 'catholicprayerlife://need/healing');
-    expect(find.text('HEALING PRAYERS'), findsOneWidget);
+    expect(find.text('Healing'), findsOneWidget);
 
     await pushLink(tester, 'catholicprayerlife://advent');
     expect(find.text(AppStrings.adventChristmasTitle), findsWidgets);
-    expect(find.text('HEALING PRAYERS'), findsNothing);
+    expect(find.text('Healing'), findsNothing);
 
     await pushLink(tester, 'catholicprayerlife://lent');
     expect(find.text(AppStrings.lentEasterTitle), findsOneWidget);
@@ -63,7 +63,7 @@ void main() {
     addTearDown(tester.binding.platformDispatcher.clearDefaultRouteNameTestValue);
     await tester.pumpWidget(const CatholicPrayerApp());
     await tester.pumpAndSettle();
-    expect(find.text('TIMES OF LOSS PRAYERS'), findsOneWidget);
+    expect(find.text('Times of Loss'), findsOneWidget);
   });
 
   testWidgets('cold start: unknown route opens home without error', (
