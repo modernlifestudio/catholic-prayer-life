@@ -3,6 +3,9 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 
+import 'package:catholic_prayer/core/app_strings.dart';
+import 'package:catholic_prayer/core/app_strings_l10n.dart';
+import 'package:catholic_prayer/core/strings_v12.dart';
 import 'package:catholic_prayer/core/ui_copy.dart';
 import 'package:catholic_prayer/data/book_corpus.dart';
 import 'package:catholic_prayer/data/prayer_l10n.dart';
@@ -88,22 +91,46 @@ void main() {
       }
     });
 
-    test('machine translations are labelled as such, and sections say how many', () {
+    test('machine-translated prayers are not labelled as such', () {
       UiCopy.debugSystemCode = 'es';
       final Prayer p = byId('cpl-0626');
       expect(PrayerL10n.isTranslated(p), isTrue);
       expect(PrayerL10n.isMachine(p), isTrue);
-      expect(PrayerL10n.sourceLine(p), contains('automática'));
+      expect(PrayerL10n.sourceLine(p), isNull);
       final Section loss = library.firstWhere((Section s) => s.name.contains('LOSS'));
-      expect(PrayerL10n.sectionSubtitle(loss, essential: false), contains('automáticamente'));
+      final String lossSub = PrayerL10n.sectionSubtitle(loss, essential: false);
+      expect(lossSub.toLowerCase(), isNot(contains('automátic')));
+      expect(lossSub, contains('inglés'));
       final Section work = library.firstWhere((Section s) => s.name.contains('WORK'));
-      final bool anyWork = work.needs.any((n) => n.prayers.any(PrayerL10n.isTranslated));
-      if (!anyWork) {
-        expect(PrayerL10n.sectionSubtitle(work, essential: false), contains('inglés'));
-      }
+      expect(
+        PrayerL10n.sectionSubtitle(work, essential: false).toLowerCase(),
+        isNot(contains('automátic')),
+      );
       UiCopy.debugSystemCode = 'en';
       expect(PrayerL10n.isTranslated(p), isFalse);
       UiCopy.debugSystemCode = null;
+    });
+
+    test('no user-facing string mentions machine translation', () {
+      final RegExp banned = RegExp(
+        r'machine[- ]translat|traducci[oó]n autom[aá]tica|traducidas autom[aá]ticamente|'
+        r'traduction automatique|traduites automatiquement|'
+        r'tradu[cç][aã]o autom[aá]tica|traduzidas automaticamente|'
+        r'traduzione automatica|tradotte automaticamente',
+        caseSensitive: false,
+      );
+      void check(String label, String value) {
+        expect(banned.hasMatch(value), isFalse, reason: '$label: $value');
+      }
+
+      for (final String code in <String>['en', 'es', 'fr', 'pt', 'it']) {
+        v12Strings[code]!.forEach((String k, String v) => check('v12 $code.$k', v));
+        (appStringsL10n[code] ?? <String, String>{}).forEach((String k, String v) => check('app $code.$k', v));
+        UiCopy.debugSystemCode = code;
+        check('sourcesBody $code', AppStrings.sourcesBody.join('\n'));
+      }
+      UiCopy.debugSystemCode = null;
+      check('widget texts', File('ios/PrayerLifeWidget/WidgetTexts.swift').readAsStringSync());
     });
   });
 

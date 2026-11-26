@@ -92,7 +92,8 @@ class PrayerL10n {
       case 'C':
         return UiCopy.t('translatedCollect');
       case 'M':
-        return S12.t('machineTranslated');
+        // Internal src remains 'M'; no user-visible machine-translation label.
+        return null;
       default:
         return UiCopy.t('traditionalForm');
     }
@@ -116,11 +117,11 @@ class PrayerL10n {
     final int total = all.length;
     final int done = all.where(isTranslated).length;
     if (done == 0) return UiCopy.tr('sectionInEnglish', section.subtitle);
-    if (done == total) return S12.t('sectionAllMachine');
+    if (done == total) return section.subtitle;
     return S12.t('sectionPartly', <Object>[done, total]);
   }
 
-  /// True when the prayer is shown in a machine translation that no one has reviewed.
+  /// Internal: the prayer's l10n source is 'M'. Not shown to users.
   static bool isMachine(Prayer prayer) => _entry(prayer)?['src'] == 'M';
 
   /// Every id with a translation, per language (for tests and the log).

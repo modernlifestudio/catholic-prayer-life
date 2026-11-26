@@ -33,6 +33,10 @@ void main() {
     }
     // Only the opening is bundled: no full prayer text (both are Complete prayers).
     expect(swift, isNot(contains('reunion of all Christians')));
-    expect(RegExp(r'note: "Tradu').allMatches(swift).length, greaterThanOrEqualTo(4));
+    expect(RegExp(r'note: "Tradu').allMatches(swift), isEmpty);
+    expect(swift, isNot(contains('Traducción automática')));
+    expect(swift, isNot(contains('Traduction automatique')));
+    expect(swift, isNot(contains('Tradução automática')));
+    expect(swift, isNot(contains('Traduzione automatica')));
   });
 }

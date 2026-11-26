@@ -618,6 +618,7 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
     if (_isLocked(original)) return _lockedPage(original, index);
     final Prayer prayer = PrayerL10n.shown(original);
     final String? sourceLine = PrayerL10n.sourceLine(original);
+    final bool translated = PrayerL10n.isTranslated(original);
     final TextScaleController scale = TextScaleScope.of(context);
     return NotificationListener<ScrollNotification>(
       onNotification: (ScrollNotification n) => _onScroll(n, original),
@@ -635,12 +636,19 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
             const SizedBox(height: AppSpacing.gap8),
             Text(prayer.title, style: scale.scaled(AppTextStyles.title)),
             const SizedBox(height: AppSpacing.gap8),
-            Text(
-              sourceLine ?? UiCopy.originalLanguageLine(prayer.contentLanguage),
-              key: const Key('prayer-language-line'),
-              style: AppTextStyles.secondary,
-            ),
-            if (sourceLine == null && UiCopy.code != 'en') ...<Widget>[
+            if (sourceLine != null)
+              Text(
+                sourceLine,
+                key: const Key('prayer-language-line'),
+                style: AppTextStyles.secondary,
+              )
+            else if (!translated)
+              Text(
+                UiCopy.originalLanguageLine(prayer.contentLanguage),
+                key: const Key('prayer-language-line'),
+                style: AppTextStyles.secondary,
+              ),
+            if (!translated && UiCopy.code != 'en') ...<Widget>[
               const SizedBox(height: AppSpacing.gap8),
               Text(UiCopy.t('shownInEnglish'), style: AppTextStyles.secondary),
             ],

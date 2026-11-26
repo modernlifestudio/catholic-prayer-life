@@ -160,9 +160,7 @@ S = {
 'routineDone': ("Amen. Go in peace.","Amén. Ve en paz.","Amen. Allez en paix.","Amém. Vá em paz.","Amen. Va’ in pace."),
 'routineSkipped': ("Some steps are part of Prayer Life Complete and are left out.","Algunos pasos forman parte de Prayer Life Complete y se omiten.","Certaines étapes font partie de Prayer Life Complete et sont omises.","Alguns passos fazem parte do Prayer Life Complete e ficam de fora.","Alcuni passi fanno parte di Prayer Life Complete e sono omessi."),
 # Machine translation of the book's prayers (1.2.0). Honest labels.
-'machineTranslated': ("Machine translation of the book's English text, not yet reviewed","Traducción automática del texto inglés del libro, aún no revisada","Traduction automatique du texte anglais du livre, pas encore relue","Tradução automática do texto em inglês do livro, ainda não revista","Traduzione automatica del testo inglese del libro, non ancora rivista"),
-'sectionPartly': ("{0} of {1} prayers machine-translated; the rest in English","{0} de {1} oraciones traducidas automáticamente; el resto, en inglés","{0} prières sur {1} traduites automatiquement ; les autres en anglais","{0} de {1} orações traduzidas automaticamente; as restantes em inglês","{0} preghiere su {1} tradotte automaticamente; le altre in inglese"),
-'sectionAllMachine': ("Machine translation, not yet reviewed","Traducción automática, aún no revisada","Traduction automatique, pas encore relue","Tradução automática, ainda não revista","Traduzione automatica, non ancora rivista"),
+'sectionPartly': ("{0} of {1} prayers translated; the rest in English","{0} de {1} oraciones traducidas; el resto, en inglés","{0} prières sur {1} traduites ; les autres en anglais","{0} de {1} orações traduzidas; as restantes em inglês","{0} preghiere su {1} tradotte; le altre in inglese"),
 # Apple Watch companion (1.2.0). Sent to the watch with each sync.
 'watchToday': ("Prayer of the day","Oración del día","Prière du jour","Oração do dia","Preghiera del giorno"),
 'watchIntentions': ("Intentions","Intenciones","Intentions","Intenções","Intenzioni"),
