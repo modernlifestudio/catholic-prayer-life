@@ -200,6 +200,10 @@ const Map<String, Map<String, String>> appStringsL10n = <String, Map<String, Str
     'ch:TIMES OF LOSS PRAYERS': 'Tiempos de pérdida',
     'translatedFromBook': 'Traducción del texto inglés del libro',
     'translatedCollect': 'Traducción de la oración latina tradicional',
+    'updateAvailableTitle': 'Hay una versión nueva',
+    'updateAvailableBody': 'Hay una versión más reciente en el App Store.',
+    'updateAvailableAction': 'Actualizar',
+    'updateAvailableLater': 'Ahora no',
   },
   'fr': <String, String>{
     'seasonAdvent': 'Avent',
@@ -399,6 +403,10 @@ const Map<String, Map<String, String>> appStringsL10n = <String, Map<String, Str
     'ch:TIMES OF LOSS PRAYERS': 'Temps de deuil',
     'translatedFromBook': 'Traduction du texte anglais du livre',
     'translatedCollect': 'Traduction de l’oraison latine traditionnelle',
+    'updateAvailableTitle': 'Une nouvelle version est disponible',
+    'updateAvailableBody': 'Une version plus récente est prête sur l’App Store.',
+    'updateAvailableAction': 'Mettre à jour',
+    'updateAvailableLater': 'Pas maintenant',
   },
   'pt': <String, String>{
     'seasonAdvent': 'Advento',
@@ -598,6 +606,10 @@ const Map<String, Map<String, String>> appStringsL10n = <String, Map<String, Str
     'ch:TIMES OF LOSS PRAYERS': 'Tempos de perda',
     'translatedFromBook': 'Tradução do texto em inglês do livro',
     'translatedCollect': 'Tradução da oração latina tradicional',
+    'updateAvailableTitle': 'Há uma nova versão disponível',
+    'updateAvailableBody': 'Uma versão mais recente está pronta na App Store.',
+    'updateAvailableAction': 'Atualizar',
+    'updateAvailableLater': 'Agora não',
   },
   'it': <String, String>{
     'seasonAdvent': 'Avvento',
@@ -797,5 +809,9 @@ const Map<String, Map<String, String>> appStringsL10n = <String, Map<String, Str
     'ch:TIMES OF LOSS PRAYERS': 'Tempi di lutto',
     'translatedFromBook': 'Traduzione del testo inglese del libro',
     'translatedCollect': 'Traduzione dell’orazione latina tradizionale',
+    'updateAvailableTitle': 'È disponibile una nuova versione',
+    'updateAvailableBody': 'Una versione più recente è pronta sull’App Store.',
+    'updateAvailableAction': 'Aggiorna',
+    'updateAvailableLater': 'Non ora',
   },
 };

@@ -573,6 +573,18 @@ class AppStrings {
     return '$weekday ${day.day} ${UiCopy.tr('dateOf', '')}$month';
   }
 
+  static String get updateAvailableTitle =>
+      UiCopy.tr('updateAvailableTitle', 'A new version is available');
+  static String get updateAvailableBody =>
+      UiCopy.tr(
+        'updateAvailableBody',
+        'A newer version is ready on the App Store.',
+      );
+  static String get updateAvailableAction =>
+      UiCopy.tr('updateAvailableAction', 'Update');
+  static String get updateAvailableLater =>
+      UiCopy.tr('updateAvailableLater', 'Not now');
+
   static String shortDate(DateTime d) =>
       '${d.day} ${UiCopy.month(d.month, monthNames[d.month - 1])} ${d.year}';
 }

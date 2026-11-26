@@ -25,6 +25,7 @@ import '../data/prayer_l10n.dart';
 import 'settings_screen.dart';
 import '../data/app_storage.dart';
 import '../data/review_prompt.dart';
+import '../data/app_update.dart';
 import '../widgets/paywall_sheet.dart';
 import '../core/s12.dart';
 import '../data/church_calendar.dart';
@@ -100,6 +101,7 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
   @override
   void didPopNext() {
     maybeAskOnHome(DateTime.now());
+    AppUpdate.maybePrompt(context);
   }
 
   @override
@@ -111,17 +113,24 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
 
   /// One welcome screen on first launch: what is free and what Complete
   /// unlocks. No price, no timer, skippable. Complete owners never see it.
-  Future<void> _maybeShowOnboarding() async {
-    if (_onboardChecked || !mounted) return;
+  ///
+  /// Returns true when onboarding has already been seen, or has just
+  /// finished (or been skipped). False if we must wait (no device store,
+  /// or entitlement still loading) — the update prompt must not appear
+  /// before this returns true.
+  Future<bool> _maybeShowOnboarding() async {
+    if (!mounted) return false;
     // Only on a real device store (never in widget tests), only once.
-    if (!AppStorage.isReady || AppStorage.onboardSeen) return;
+    if (!AppStorage.isReady) return false;
+    if (AppStorage.onboardSeen) return true;
+    if (_onboardChecked) return false;
     final Entitlement entitlement = Entitlement.instance;
     // Wait for StoreKit's answer; the entitlement listener calls back here.
-    if (!entitlement.ready) return;
+    if (!entitlement.ready) return false;
     _onboardChecked = true;
     if (entitlement.isComplete) {
       AppStorage.setOnboardSeen();
-      return;
+      return true;
     }
     AppStorage.setOnboardSeen();
     final bool? seeComplete = await showDialog<bool>(
@@ -143,12 +152,13 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
         ],
       ),
     );
-    if (!mounted) return;
+    if (!mounted) return true;
     if (seeComplete == true) {
       await PaywallSheet.show(context);
     } else if (seeComplete == false) {
       _openPrayerOfTheDay();
     }
+    return true;
   }
 
   /// The one-time thank-you for people who bought the app while it was paid.
@@ -158,7 +168,8 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
     try {
       final Entitlement entitlement = Entitlement.instance;
       if (!await entitlement.shouldShowLegacyNote() || !mounted) {
-        await _maybeShowOnboarding();
+        final bool readyForUpdate = await _maybeShowOnboarding();
+        if (readyForUpdate && mounted) await AppUpdate.maybePrompt(context);
         return;
       }
       AppStorage.setOnboardSeen();
@@ -177,6 +188,7 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
           ],
         ),
       );
+      if (mounted) await AppUpdate.maybePrompt(context);
     } finally {
       _checkingNote = false;
     }
