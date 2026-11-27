@@ -86,7 +86,7 @@ def main():
             }
 
     devs = {d['id']: d for d in json.loads((ROOT / 'assets/data/devotions.json').read_text())['devotions']}
-    for f in sorted((HERE / 'devotions').glob('*.py')):
+    for f in sorted((HERE / 'devotions').glob('[!_]*.py')):
         T = runpy.run_path(str(f))['T']
         did = f.stem
         en = devs.get(did) or fail(f'unknown devotion {did}')
