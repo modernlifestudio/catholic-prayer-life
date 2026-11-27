@@ -236,6 +236,18 @@ class NotificationService {
     } on MissingPluginException {}
   }
 
+  /// The same wall-clock time [days] calendar days after [t]. Adding
+  /// `Duration(days: n)` would drift an hour after a clock change.
+  @visibleForTesting
+  static tz.TZDateTime nextDay(tz.TZDateTime t, int days) => tz.TZDateTime(
+    t.location,
+    t.year,
+    t.month,
+    t.day + days,
+    t.hour,
+    t.minute,
+  );
+
   Future<void> scheduleDaily(TimeOfDay time) async {
     await cancelDaily();
     if (_fakeGranted != null) {
@@ -254,12 +266,10 @@ class NotificationService {
       time.hour,
       time.minute,
     );
-    if (!first.isAfter(now)) {
-      first = first.add(const Duration(days: 1));
-    }
+    if (!first.isAfter(now)) first = nextDay(first, 1);
 
     for (int day = 0; day < scheduledDays; day++) {
-      final tz.TZDateTime when = first.add(Duration(days: day));
+      final tz.TZDateTime when = nextDay(first, day);
       final Prayer? prayer = PrayerRepository.prayerForDay(when);
       if (prayer == null) return;
 
@@ -361,13 +371,13 @@ class NotificationService {
     tz.TZDateTime first = tz.TZDateTime(
       tz.local, now.year, now.month, now.day, time.hour, time.minute,
     );
-    if (!first.isAfter(now)) first = first.add(const Duration(days: 1));
+    if (!first.isAfter(now)) first = nextDay(first, 1);
     for (int day = 0; day < scheduledDays; day++) {
       await _plugin.zonedSchedule(
         id: _eveningBaseId + day,
         title: S12.t('eveningTitle'),
         body: S12.t('eveningBody'),
-        scheduledDate: first.add(Duration(days: day)),
+        scheduledDate: nextDay(first, day),
         notificationDetails: _details(),
         payload: todayPayload,
         androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,

@@ -3,6 +3,7 @@ import 'dart:ui' show PlatformDispatcher;
 
 import 'package:flutter/services.dart';
 
+import '../core/day_math.dart';
 import '../core/ui_copy.dart';
 import '../data/app_storage.dart';
 import '../data/church_calendar.dart';
@@ -55,9 +56,7 @@ class Scripture {
 
   static Passage? forDay(DateTime day) {
     if (_daily.isEmpty) return null;
-    final int n = DateTime(day.year, day.month, day.day)
-        .difference(DateTime(day.year))
-        .inDays;
+    final int n = DayMath.daysBetween(DateTime(day.year), day);
     return _daily[(n + day.year) % _daily.length];
   }
 
@@ -290,7 +289,7 @@ class NovenaProgress {
   static int? day(String id, DateTime now) {
     final DateTime? s = started(id);
     if (s == null) return null;
-    final int d = DateTime(now.year, now.month, now.day).difference(s).inDays + 1;
+    final int d = DayMath.daysBetween(s, now) + 1;
     return d < 1 ? 1 : (d > 9 ? 10 : d);
   }
 }

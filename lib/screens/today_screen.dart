@@ -3,6 +3,8 @@ import 'package:flutter/material.dart';
 import '../core/app_colors.dart';
 import '../core/app_strings.dart';
 import '../core/app_text_styles.dart';
+import '../core/day_clock.dart';
+import '../core/day_math.dart';
 import '../core/entitlement.dart';
 import '../data/advent_christmas.dart';
 import '../data/lent_easter.dart';
@@ -69,7 +71,14 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
     super.initState();
     _decideWelcomeBack();
     Entitlement.instance.addListener(_maybeShowLegacyNote);
+    DayClock.instance.tick.addListener(_onClockTick);
     WidgetsBinding.instance.addPostFrameCallback((_) => _maybeShowLegacyNote());
+  }
+
+  /// Midnight or a resume: re-read the clock so the prayer of the day, the
+  /// date line and the greeting are current.
+  void _onClockTick() {
+    if (mounted) setState(() {});
   }
 
   /// "Welcome back" shows once after a gap of 2 or more days. No streaks,
@@ -79,13 +88,7 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
     if (_welcomeBackDecided == null) {
       final DateTime? last = AppStorage.lastOpen;
       _welcomeBackDecided =
-          last != null &&
-          DateTime(
-                now.year,
-                now.month,
-                now.day,
-              ).difference(DateTime(last.year, last.month, last.day)).inDays >=
-              2;
+          last != null && DayMath.daysBetween(last, now) >= 2;
       AppStorage.setLastOpen(now);
     }
     _welcomeBack = _welcomeBackDecided!;
@@ -108,6 +111,7 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
   void dispose() {
     homeRouteObserver.unsubscribe(this);
     Entitlement.instance.removeListener(_maybeShowLegacyNote);
+    DayClock.instance.tick.removeListener(_onClockTick);
     super.dispose();
   }
 
@@ -194,7 +198,7 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
     }
   }
 
-  DateTime get _now => widget.now ?? DateTime.now();
+  DateTime get _now => widget.now ?? DayClock.instance.now();
 
   LiturgicalSeason get _season => LiturgicalCalendar.seasonFor(_now);
 

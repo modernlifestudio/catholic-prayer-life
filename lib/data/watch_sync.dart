@@ -2,6 +2,7 @@ import 'dart:io' show Platform;
 
 import 'package:flutter/services.dart';
 
+import '../core/day_math.dart';
 import '../core/s12.dart';
 import '../core/ui_copy.dart';
 import '../models/intention.dart';
@@ -37,10 +38,9 @@ class WatchSync {
     required List<Intention> intentions,
     required bool complete,
   }) {
-    final DateTime today = DateTime(now.year, now.month, now.day);
     final List<Map<String, Object?>> days = <Map<String, Object?>>[];
     for (int i = 0; i < daysAhead; i++) {
-      final DateTime day = today.add(Duration(days: i));
+      final DateTime day = DayMath.addDays(now, i); // DST-safe
       final Prayer? p = PrayerRepository.prayerForDay(day);
       if (p == null) continue;
       final Prayer shown = PrayerL10n.shown(p);

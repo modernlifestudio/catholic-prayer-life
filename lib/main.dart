@@ -4,6 +4,7 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import 'app_bootstrap.dart';
 import 'core/app_colors.dart';
 import 'core/app_refresh.dart';
+import 'core/day_clock.dart';
 import 'core/app_strings.dart';
 import 'core/app_text_styles.dart';
 import 'core/entitlement.dart';
@@ -82,13 +83,20 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
     _intentions.addListener(_pushWatch);
     Entitlement.instance.addListener(_pushWatch);
     AppRefresh.tick.addListener(_onRefresh);
+    DayClock.instance.date.addListener(_onNewDay);
+    DayClock.instance.start();
   }
 
-  /// A language or appearance change must reach screens that are already
-  /// built (the tabs' const roots and anything pushed on them), not only the
-  /// MaterialApp. Rebuild every element once after the change, and resend
-  /// the watch labels in the new language.
-  void _onRefresh() {
+  /// A new local day (midnight with the app open, or a resume on a later
+  /// day): rebuild every screen so the prayer of the day, date line, Today
+  /// in the Church and seasonal card move on; resend the watch's week and
+  /// top up the reminder schedule.
+  void _onNewDay() {
+    _rebuildAll();
+    _topUpSchedule();
+  }
+
+  void _rebuildAll() {
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (!mounted) return;
       void rebuild(Element e) {
@@ -99,7 +107,14 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
       (context as Element).visitChildren(rebuild);
       _pushWatch();
     });
+    WidgetsBinding.instance.scheduleFrame();
   }
+
+  /// A language or appearance change must reach screens that are already
+  /// built (the tabs' const roots and anything pushed on them), not only the
+  /// MaterialApp. Rebuild every element once after the change, and resend
+  /// the watch labels in the new language.
+  void _onRefresh() => _rebuildAll();
 
   /// Keeps the Apple Watch companion current (phone → watch only, on-device).
   void _pushWatch() {
@@ -111,12 +126,17 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
 
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
-    if (state == AppLifecycleState.resumed) _pushWatch();
+    if (state == AppLifecycleState.resumed) {
+      // A date change rebuilds everything (and pushes the watch) itself.
+      if (!DayClock.instance.check()) _pushWatch();
+    }
   }
 
   @override
   void dispose() {
     AppRefresh.tick.removeListener(_onRefresh);
+    DayClock.instance.date.removeListener(_onNewDay);
+    DayClock.instance.stop();
     _intentions.removeListener(_pushWatch);
     Entitlement.instance.removeListener(_pushWatch);
     WidgetsBinding.instance.removeObserver(this);

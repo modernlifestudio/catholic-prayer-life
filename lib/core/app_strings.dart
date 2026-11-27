@@ -1,4 +1,5 @@
 import 's12.dart';
+import 'day_math.dart';
 import 'ui_copy.dart';
 
 class AppStrings {
@@ -271,9 +272,7 @@ class AppStrings {
 
   static String lastLitLabel(DateTime? at, DateTime now) {
     if (at == null) return '';
-    final DateTime day = DateTime(at.year, at.month, at.day);
-    final DateTime today = DateTime(now.year, now.month, now.day);
-    final int days = today.difference(day).inDays;
+    final int days = DayMath.daysBetween(at, now);
     if (days <= 0) return UiCopy.tr('today', 'today');
     if (days == 1) return UiCopy.tr('yesterday', 'yesterday');
     return '${at.day} ${_months[at.month - 1]}';

@@ -1,3 +1,4 @@
+import Combine
 import SwiftUI
 
 struct ContentView: View {
@@ -26,6 +27,10 @@ struct ContentView: View {
 
 struct TodayView: View {
   @EnvironmentObject var store: WatchStore
+  @Environment(\.scenePhase) private var scenePhase
+  /// Re-read at midnight and whenever the app becomes active, so the prayer
+  /// of the day moves on even if the app stays open across midnight.
+  @State private var now = Date()
 
   var body: some View {
     ScrollView {
@@ -33,7 +38,7 @@ struct TodayView: View {
         Text(store.label("watchToday", "Prayer of the day"))
           .font(.footnote)
           .foregroundStyle(.secondary)
-        if let p = store.prayerForToday() {
+        if let p = store.prayerForToday(now) {
           Text(p.title).font(.headline)
           Text(p.text).font(.body)
           if !p.attribution.isEmpty {
@@ -48,6 +53,13 @@ struct TodayView: View {
         }
       }
       .frame(maxWidth: .infinity, alignment: .leading)
+    }
+    .onReceive(
+      NotificationCenter.default.publisher(for: .NSCalendarDayChanged)
+        .receive(on: RunLoop.main)
+    ) { _ in now = Date() }
+    .onChange(of: scenePhase) { _, phase in
+      if phase == .active { now = Date() }
     }
   }
 }

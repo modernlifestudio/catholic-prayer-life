@@ -42,11 +42,8 @@ class AdventChristmas {
 
   /// First Sunday of Advent: the Sunday from 27 Nov to 3 Dec.
   static DateTime firstSundayOfAdvent(int year) {
-    DateTime d = DateTime(year, 11, 27);
-    while (d.weekday != DateTime.sunday) {
-      d = d.add(const Duration(days: 1));
-    }
-    return d;
+    final int weekday = DateTime.utc(year, 11, 27).weekday; // 1 Mon … 7 Sun
+    return DateTime(year, 11, 27 + (DateTime.sunday - weekday) % 7);
   }
 
   /// On the four Sundays of Advent and on Christmas Day the prayer of the
