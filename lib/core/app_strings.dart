@@ -1,6 +1,7 @@
 import 's12.dart';
 import '../v12/strings.dart';
 import 'day_math.dart';
+import 'legal_l10n.dart';
 import 'ui_copy.dart';
 
 class AppStrings {
@@ -292,104 +293,89 @@ class AppStrings {
   static String candleLitFor(String name) =>
       UiCopy.tr('candleLitFor', 'A candle is lit for {0}.').replaceAll('{0}', name);
 
-  static String privacyPageTitle = "Privacy Policy";
-  static String privacyPolicyText = "Privacy Policy – Catholic Prayer Life";
-  static String effective = "Effective date:";
-  static String date = " December 1, 2026";
-  static String personalInformation =
-      "Catholic Prayer Life (the App) is published by Modern Life (we, us, our). This policy explains how the App handles your information. In short: we do not collect your personal information.";
+  /// The privacy policy and contact page in the app language (see
+  /// legal_l10n.dart); English when a key has no translation.
+  static String _legal(String key, String english) =>
+      UiCopy.code == 'en' ? english : (legalL10n[UiCopy.code]?[key] ?? english);
 
-  static String summary = "Summary";
-  static String summaryText =
-      "- The App does not require an account or sign-in.\n- We do not collect, store on our servers, sell, or share your personal information.\n- The App contains no advertising, analytics, or tracking.\n- Everything you create in the App stays on your device.";
+  static String get privacyPageTitle => _legal('privacyPageTitle', "Privacy Policy");
+  static String get privacyPolicyText => _legal('privacyPolicyText', "Privacy Policy – Catholic Prayer Life");
+  static String get effective => _legal('effective', "Effective date:");
+  static String get date => _legal('date', " December 1, 2026");
+  static String get personalInformation => _legal('personalInformation', "Catholic Prayer Life (the App) is published by Modern Life (we, us, our). This policy explains how the App handles your information. In short: we do not collect your personal information.");
 
-  static String informationCollect = "Information we collect";
-  static String informationText =
-      "We do not collect any personal information through the App.";
+  static String get summary => _legal('summary', "Summary");
+  static String get summaryText => _legal('summaryText', "- The App does not require an account or sign-in.\n- We do not collect, store on our servers, sell, or share your personal information.\n- The App contains no advertising, analytics, or tracking.\n- Everything you create in the App stays on your device.");
 
-  static String informationStored = "Information stored on your device";
-  static String informationStoredText =
-      "To work as you would expect, the App stores the following only on your device:";
+  static String get informationCollect => _legal('informationCollect', "Information we collect");
+  static String get informationText => _legal('informationText', "We do not collect any personal information through the App.");
 
-  static String savedPrayers = "Saved prayers";
-  static String choose = "– the prayers you choose to save.";
+  static String get informationStored => _legal('informationStored', "Information stored on your device");
+  static String get informationStoredText => _legal('informationStoredText', "To work as you would expect, the App stores the following only on your device:");
 
-  static String prayerIntentions = "Prayer intentions";
-  static String prayerIntentionsText =
-      "– the intentions, people, and situations you add. You decide what to write.";
+  static String get savedPrayers => _legal('savedPrayers', "Saved prayers");
+  static String get choose => _legal('choose', "– the prayers you choose to save.");
 
-  static String candle = "Candles";
-  static String candleText =
-      "– the candles you light and any dedication you add";
+  static String get prayerIntentions => _legal('prayerIntentions', "Prayer intentions");
+  static String get prayerIntentionsText => _legal('prayerIntentionsText', "– the intentions, people, and situations you add. You decide what to write.");
 
-  static String settingText = "– such as your reminder time and preferences";
+  static String get candle => _legal('candle', "Candles");
+  static String get candleText => _legal('candleText', "– the candles you light and any dedication you add");
 
-  static String thisInformation =
-      "This information is never sent to us or to any third party. It remains on your device until you delete it within the App or delete the App. Depending on your device settings, it may be included in your own device backups (for example, iCloud or Google backup), which are controlled by you and by Apple or Google under their own terms.";
+  static String get journalRow => _legal('journalRow', "Journal and lists");
+  static String get journalRowText => _legal('journalRowText', "– your journal notes, the names you add for those who have died and for the family wheel, and your novena progress");
 
-  static String pleaseRemember =
-      "Please remember that anything you enter, such as names or personal circumstances, is stored on your device, so you may wish to protect your device with a passcode.";
+  static String get settingText => _legal('settingText', "– such as your reminder time and preferences");
 
-  static String notification = "Notifications";
-  static String notificationText =
-      "If you choose to turn on prayer reminders, the App asks for permission to send notifications. Reminders are local notifications scheduled on your device. They do not use a push notification service, and no information about them is sent to us. You can turn notifications off at any time in your device settings.";
+  static String get thisInformation => _legal('thisInformation', "This information is never sent to us or to any third party. It remains on your device until you delete it within the App or delete the App. Depending on your device settings, it may be included in your own device backups (for example, iCloud or Google backup), which are controlled by you and by Apple or Google under their own terms.");
 
-  static String sharing = "Sharing";
-  static String sharingText =
-      "If you choose to share a prayer using your device's share feature, the content you select is passed to the app or service you pick. This happens only when you start it, and what happens next is governed by that app's or service's own privacy policy.";
+  static String get pleaseRemember => _legal('pleaseRemember', "Please remember that anything you enter, such as names or personal circumstances, is stored on your device, so you may wish to protect your device with a passcode.");
 
-  static String textSpeech = "Text-to-speech";
-  static String textSpeechText =
-      "If the App offers to read a prayer aloud, it uses your device's built-in speech features. We do not receive any text or audio.";
+  static String get notification => _legal('notification', "Notifications");
+  static String get notificationText => _legal('notificationText', "If you choose to turn on prayer reminders, the App asks for permission to send notifications. Reminders are local notifications scheduled on your device. They do not use a push notification service, and no information about them is sent to us. You can turn notifications off at any time in your device settings.");
 
-  static String purchases = "Purchases";
-  static String purchasesText =
-      "The App is sold through the Apple App Store (and, where available, other app stores). Payments are handled entirely by the store. We do not receive your name, address, or payment details. We may receive anonymous, aggregated sales and download reports from the store. The store's handling of your information is governed by its own privacy policy.";
+  static String get sharing => _legal('sharing', "Sharing");
+  static String get sharingText => _legal('sharingText', "If you choose to share a prayer using your device's share feature, the content you select is passed to the app or service you pick. This happens only when you start it, and what happens next is governed by that app's or service's own privacy policy.");
 
-  static String thirdParty = "Third-party services";
-  static String thirdPartyText =
-      "The App does not include third-party advertising, analytics, or tracking services, and does not connect to our servers. To tell you when a new version is available, the App asks the Apple App Store for the latest version number, at most once a day; no personal information is sent.";
+  static String get textSpeech => _legal('textSpeech', "Text-to-speech");
+  static String get textSpeechText => _legal('textSpeechText', "If the App offers to read a prayer aloud, it uses your device's built-in speech features. We do not receive any text or audio.");
 
-  static String childrenPrivacy = "Children's privacy";
-  static String childrenPrivacyText =
-      "The App does not collect personal information from anyone, including children under 13 (or the applicable age in your country).";
+  static String get purchases => _legal('purchases', "Purchases");
+  static String get purchasesText => _legal('purchasesText', "The App is sold through the Apple App Store (and, where available, other app stores). Payments are handled entirely by the store. We do not receive your name, address, or payment details. We may receive anonymous, aggregated sales and download reports from the store. The store's handling of your information is governed by its own privacy policy.");
 
-  static String yourRights = "Your rights";
-  static String yourRightsText =
-      "Because we do not collect or hold your personal information, there is no personal data on our side to access, correct, or delete. You can delete everything the App stores at any time by removing items within the App or by deleting the App from your device. If you have a privacy question or request, contact us using the details below.";
+  static String get thirdParty => _legal('thirdParty', "Third-party services");
+  static String get thirdPartyText => _legal('thirdPartyText', "The App does not include third-party advertising, analytics, or tracking services, and does not connect to our servers. To tell you when a new version is available, the App asks the Apple App Store for the latest version number, at most once a day; no personal information is sent.");
 
-  static String internationalUser = "International users";
-  static String internationalUserText =
-      "The App works the same way worldwide. Because your information stays on your device, it is not transferred internationally by us.";
+  static String get childrenPrivacy => _legal('childrenPrivacy', "Children's privacy");
+  static String get childrenPrivacyText => _legal('childrenPrivacyText', "The App does not collect personal information from anyone, including children under 13 (or the applicable age in your country).");
 
-  static String changesPolicy = "Changes to this policy";
-  static String changesPolicyText =
-      "We may update this policy from time to time, for example if the App's features change. The effective date above shows when it was last updated. Material changes will be reflected in the updated policy and, where appropriate, in the App.";
+  static String get yourRights => _legal('yourRights', "Your rights");
+  static String get yourRightsText => _legal('yourRightsText', "Because we do not collect or hold your personal information, there is no personal data on our side to access, correct, or delete. You can delete everything the App stores at any time by removing items within the App or by deleting the App from your device. If you have a privacy question or request, contact us using the details below.");
 
-  static String contact = "Contact";
-  static String contactText =
-      "Modern Life\n45 Palmer Road, Sandbach CW11 4EZ, United Kingdom\nEmail: hello@modernlife.studio\nWebsite: https://modernlife.studio ";
+  static String get internationalUser => _legal('internationalUser', "International users");
+  static String get internationalUserText => _legal('internationalUserText', "The App works the same way worldwide. Because your information stays on your device, it is not transferred internationally by us.");
 
-  static String contactInfo = "Get in touch";
-  static String aboutQuestion =
-      "Have a question about Modern Life’s Catholic apps, church IT services, or books? We’d love to hear from you. Send an email and we’ll get back to you as soon as we can.";
+  static String get changesPolicy => _legal('changesPolicy', "Changes to this policy");
+  static String get changesPolicyText => _legal('changesPolicyText', "We may update this policy from time to time, for example if the App's features change. The effective date above shows when it was last updated. Material changes will be reflected in the updated policy and, where appropriate, in the App.");
 
-  static String canHelp = "How we can help";
-  static String catholicApps = "Catholic apps";
-  static String catholicAppText =
-      "Questions about Catholic Prayer Life and our other apps, including features, support, and feedback.";
+  static String get contact => _legal('contact', "Contact");
+  static String get contactText => _legal('contactText', "Modern Life\n45 Palmer Road, Sandbach CW11 4EZ, United Kingdom\nEmail: hello@modernlife.studio\nWebsite: https://modernlife.studio ");
 
-  static String churchServices = "Church IT services";
-  static String churchServicesText =
-      "Enquiries from parishes and dioceses about websites, livestreaming, digital giving, and parish tech audits.";
+  static String get contactInfo => _legal('contactInfo', "Get in touch");
+  static String get aboutQuestion => _legal('aboutQuestion', "Have a question about Modern Life’s Catholic apps, church IT services, or books? We’d love to hear from you. Send an email and we’ll get back to you as soon as we can.");
 
-  static String books = "Books";
-  static String booksText =
-      "Questions about our books, availability, bulk orders, or press and review copies.";
+  static String get canHelp => _legal('canHelp', "How we can help");
+  static String get catholicApps => _legal('catholicApps', "Catholic apps");
+  static String get catholicAppText => _legal('catholicAppText', "Questions about Catholic Prayer Life and our other apps, including features, support, and feedback.");
 
-  static String preferWrite = "Prefer to write directly?";
-  static String preferWriteText =
-      "Email is the best way to reach us. We read every message and reply as promptly as we can.";
+  static String get churchServices => _legal('churchServices', "Church IT services");
+  static String get churchServicesText => _legal('churchServicesText', "Enquiries from parishes and dioceses about websites, livestreaming, digital giving, and parish tech audits.");
+
+  static String get books => _legal('books', "Books");
+  static String get booksText => _legal('booksText', "Questions about our books, availability, bulk orders, or press and review copies.");
+
+  static String get preferWrite => _legal('preferWrite', "Prefer to write directly?");
+  static String get preferWriteText => _legal('preferWriteText', "Email is the best way to reach us. We read every message and reply as promptly as we can.");
 
   static String get aboutPageTitle => UiCopy.tr('aboutPageTitle', 'About this app');
   static List<String> get aboutPageBody => UiCopy.trList('aboutPageBody', const <String>[

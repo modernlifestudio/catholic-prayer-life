@@ -30,4 +30,12 @@ enum WidgetTexts {
             "evening": WidgetPrayerText(label: "Sera", title: "Offerta tradizionale della sera (tradizione di sant’Alfonso)", opening: "Gesù Cristo, mio Dio, ti adoro e ti ringrazio per tutte le grazie che mi hai dato in questo giorno. Ti offro…", note: ""),
         ],
     ]
+
+    static let gallery: [String: (name: String, description: String)] = [
+        "en": (name: "Morning & Evening Offering", description: "The Morning Offering until 3 pm, then the Evening Offering."),
+        "es": (name: "Ofrecimiento de la mañana y de la noche", description: "El ofrecimiento de la mañana hasta las 15:00 y después el de la noche."),
+        "fr": (name: "Offrande du matin et du soir", description: "L’offrande du matin jusqu’à 15 h, puis l’offrande du soir."),
+        "pt": (name: "Oferecimento da manhã e da noite", description: "O oferecimento da manhã até às 15h e depois o da noite."),
+        "it": (name: "Offerta del mattino e della sera", description: "L’offerta del mattino fino alle 15, poi l’offerta della sera."),
+    ]
 }

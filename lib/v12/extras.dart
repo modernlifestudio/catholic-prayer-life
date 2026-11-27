@@ -364,14 +364,52 @@ class BreathPrayer {
   final String exhale;
   final String source;
 
-  static const List<BreathPrayer> all = <BreathPrayer>[
-    BreathPrayer('Lord Jesus Christ, Son of God,', 'have mercy on me, a sinner.',
-        'The Jesus Prayer (Luke 18:13; traditional)'),
-    BreathPrayer('Be still,', 'and see that I am God.', 'Psalm 45:11 (Douay-Rheims)'),
-    BreathPrayer('Jesus, Mary and Joseph,', 'I give you my heart and my soul.',
-        'Traditional aspiration (Raccolta)'),
-    BreathPrayer('Jesus,', 'I trust in You.', 'St Faustina, Diary 47 (“Jezu, ufam Tobie”)'),
-  ];
+  /// The breath prayers in the app language (traditional vernacular forms;
+  /// the psalm verse follows the Vulgate numbering, as Douay-Rheims does).
+  static List<BreathPrayer> get all => _byLang[UiCopy.code] ?? _byLang['en']!;
+
+  static const Map<String, List<BreathPrayer>> _byLang = <String, List<BreathPrayer>>{
+    'en': <BreathPrayer>[
+      BreathPrayer('Lord Jesus Christ, Son of God,', 'have mercy on me, a sinner.',
+          'The Jesus Prayer (Luke 18:13; traditional)'),
+      BreathPrayer('Be still,', 'and see that I am God.', 'Psalm 45:11 (Douay-Rheims)'),
+      BreathPrayer('Jesus, Mary and Joseph,', 'I give you my heart and my soul.',
+          'Traditional aspiration (Raccolta)'),
+      BreathPrayer('Jesus,', 'I trust in You.', 'St Faustina, Diary 47 (“Jezu, ufam Tobie”)'),
+    ],
+    'es': <BreathPrayer>[
+      BreathPrayer('Señor Jesucristo, Hijo de Dios,', 'ten piedad de mí, pecador.',
+          'Oración de Jesús (Lucas 18,13; tradicional)'),
+      BreathPrayer('Deteneos,', 'y reconoced que yo soy Dios.', 'Salmo 45,11 (Vulgata)'),
+      BreathPrayer('Jesús, José y María,', 'os doy el corazón y el alma mía.',
+          'Jaculatoria tradicional (Raccolta)'),
+      BreathPrayer('Jesús,', 'en ti confío.', 'Santa Faustina, Diario 47 («Jezu, ufam Tobie»)'),
+    ],
+    'fr': <BreathPrayer>[
+      BreathPrayer('Seigneur Jésus-Christ, Fils de Dieu,', 'aie pitié de moi, pécheur.',
+          'Prière de Jésus (Luc 18,13 ; tradition)'),
+      BreathPrayer('Arrêtez,', 'et sachez que je suis Dieu.', 'Psaume 45,11 (Vulgate)'),
+      BreathPrayer('Jésus, Marie, Joseph,', 'je vous donne mon cœur et mon âme.',
+          'Oraison jaculatoire traditionnelle (Raccolta)'),
+      BreathPrayer('Jésus,', 'j’ai confiance en toi.', 'Sainte Faustine, Petit Journal 47 (« Jezu, ufam Tobie »)'),
+    ],
+    'pt': <BreathPrayer>[
+      BreathPrayer('Senhor Jesus Cristo, Filho de Deus,', 'tende piedade de mim, pecador.',
+          'Oração de Jesus (Lucas 18,13; tradicional)'),
+      BreathPrayer('Parai,', 'e sabei que eu sou Deus.', 'Salmo 45,11 (Vulgata)'),
+      BreathPrayer('Jesus, Maria e José,', 'eu vos dou o meu coração e a minha alma.',
+          'Jaculatória tradicional (Raccolta)'),
+      BreathPrayer('Jesus,', 'eu confio em Vós.', 'Santa Faustina, Diário 47 («Jezu, ufam Tobie»)'),
+    ],
+    'it': <BreathPrayer>[
+      BreathPrayer('Signore Gesù Cristo, Figlio di Dio,', 'abbi pietà di me peccatore.',
+          'Preghiera di Gesù (Luca 18,13; tradizionale)'),
+      BreathPrayer('Fermatevi,', 'e riconoscete che io sono Dio.', 'Salmo 45,11 (Vulgata)'),
+      BreathPrayer('Gesù, Giuseppe e Maria,', 'vi dono il cuore e l’anima mia.',
+          'Giaculatoria tradizionale (Raccolta)'),
+      BreathPrayer('Gesù,', 'confido in te.', 'Santa Faustina, Diario 47 («Jezu, ufam Tobie»)'),
+    ],
+  };
 }
 
 /// Nine-day novena companion: which day you are on, and an optional gentle

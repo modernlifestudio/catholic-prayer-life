@@ -128,12 +128,17 @@ struct WidgetBackground: ViewModifier {
 }
 
 struct OfferingWidget: Widget {
+    /// The widget gallery's name and description in the device language.
+    static var gallery: (name: String, description: String) {
+        WidgetTexts.gallery[OfferingSchedule.language()] ?? WidgetTexts.gallery["en"]!
+    }
+
     var body: some WidgetConfiguration {
         StaticConfiguration(kind: "PrayerLifeOffering", provider: OfferingProvider()) { entry in
             OfferingWidgetView(entry: entry)
         }
-        .configurationDisplayName("Morning & Evening Offering")
-        .description("The Morning Offering until 3 pm, then the Evening Offering.")
+        .configurationDisplayName(OfferingWidget.gallery.name)
+        .description(OfferingWidget.gallery.description)
         .supportedFamilies([.systemSmall, .systemMedium, .accessoryRectangular, .accessoryInline])
     }
 }

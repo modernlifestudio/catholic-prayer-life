@@ -24,6 +24,18 @@ for lang in ['en','es','fr','pt','it']:
             else: title,text,note=book[i]['title'],book[i]['text'],''
         out.append(f'            "{slot}": WidgetPrayerText(label: {sw(lab)}, title: {sw(title)}, opening: {sw(opening(text))}, note: {sw(note)}),')
     out.append('        ],')
+out+=['    ]','']
+# The widget gallery's name and description, per language (Tom, 27 Nov).
+GALLERY={
+ 'en':('Morning & Evening Offering','The Morning Offering until 3 pm, then the Evening Offering.'),
+ 'es':('Ofrecimiento de la mañana y de la noche','El ofrecimiento de la mañana hasta las 15:00 y después el de la noche.'),
+ 'fr':('Offrande du matin et du soir','L’offrande du matin jusqu’à 15 h, puis l’offrande du soir.'),
+ 'pt':('Oferecimento da manhã e da noite','O oferecimento da manhã até às 15h e depois o da noite.'),
+ 'it':('Offerta del mattino e della sera','L’offerta del mattino fino alle 15, poi l’offerta della sera.'),
+}
+out.append('    static let gallery: [String: (name: String, description: String)] = [')
+for lang in ['en','es','fr','pt','it']:
+    out.append(f'        "{lang}": (name: {sw(GALLERY[lang][0])}, description: {sw(GALLERY[lang][1])}),')
 out+=['    ]','}','']
 open(os.path.join(root,'ios/PrayerLifeWidget/WidgetTexts.swift'),'w').write('\n'.join(out))
 print('ok')
