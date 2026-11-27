@@ -1,0 +1,16 @@
+# Veni Sancte Spiritus with its versicle and the collects "Deus, qui corda" and
+# "Actiones nostras", in traditional vernacular forms (our own renderings, not Missal texts).
+VENI = {
+'es': ['Ven, Espíritu Santo, llena los corazones de tus fieles y enciende en ellos el fuego de tu amor divino.', 'V. Envía tu Espíritu y serán creados.', 'R. Y renovarás la faz de la tierra.'],
+'fr': ['Venez, Esprit Saint, remplissez les cœurs de vos fidèles et allumez en eux le feu de votre divin amour.', 'V. Envoyez votre Esprit et ils seront créés.', 'R. Et vous renouvellerez la face de la terre.'],
+'pt': ['Vinde, Espírito Santo, enchei os corações dos vossos fiéis e acendei neles o fogo do vosso divino amor.', 'V. Enviai o vosso Espírito e tudo será criado.', 'R. E renovareis a face da terra.'],
+'it': ['Vieni, Santo Spirito, riempi i cuori dei tuoi fedeli e accendi in essi il fuoco del tuo divino amore.', 'V. Manda il tuo Spirito e tutto sarà creato.', 'R. E rinnoverai la faccia della terra.'],
+}
+LETUS = {'es': 'Oremos', 'fr': 'Prions', 'pt': 'Oremos', 'it': 'Preghiamo'}
+COLLECTS = {
+'es': ['Oh Dios, que instruiste los corazones de tus fieles con la luz del Espíritu Santo, concédenos, por el mismo Espíritu, saborear lo que es recto y gozar siempre de su consuelo.', 'Previene, Señor, te rogamos, nuestras acciones con tu inspiración y acompáñalas con tu continua ayuda, para que toda nuestra oración y obra comience siempre en ti y por ti felizmente se acabe. Por nuestro Señor Jesucristo, que vive y reina contigo en la unidad del mismo Espíritu, Dios, por los siglos de los siglos. Amén.'],
+'fr': ['Ô Dieu, qui avez instruit les cœurs de vos fidèles par la lumière du Saint-Esprit, donnez-nous, par ce même Esprit, de goûter ce qui est bien et de jouir toujours de ses consolations.', 'Prévenez, Seigneur, nous vous en prions, nos actions par votre inspiration et soutenez-les par votre aide continuelle, afin que toutes nos prières et nos œuvres commencent par vous et, par vous, s’achèvent heureusement. Par notre Seigneur Jésus-Christ, qui vit et règne avec vous dans l’unité du même Esprit, Dieu, pour les siècles des siècles. Amen.'],
+'pt': ['Ó Deus, que instruístes os corações dos vossos fiéis com a luz do Espírito Santo, concedei-nos, no mesmo Espírito, saborear o que é reto e gozar sempre da sua consolação.', 'Prevenei, Senhor, vos pedimos, as nossas ações com a vossa inspiração e acompanhai-as com o vosso contínuo auxílio, para que toda a nossa oração e obra comece sempre em vós e por vós termine felizmente. Por nosso Senhor Jesus Cristo, que convosco vive e reina na unidade do mesmo Espírito, Deus, por todos os séculos dos séculos. Ámen.'],
+'it': ['O Dio, che hai istruito i cuori dei tuoi fedeli con la luce dello Spirito Santo, concedi a noi di gustare, nello stesso Spirito, ciò che è retto e di godere sempre della sua consolazione.', 'Previeni, o Signore, ti preghiamo, le nostre azioni con la tua ispirazione e accompagnale con il tuo continuo aiuto, perché ogni nostra preghiera e opera abbia sempre da te il suo inizio e per te felicemente si compia. Per il nostro Signore Gesù Cristo, che vive e regna con te nell’unità dello stesso Spirito, Dio, per tutti i secoli dei secoli. Amen.'],
+}
+LANGS = ['es', 'fr', 'pt', 'it']
