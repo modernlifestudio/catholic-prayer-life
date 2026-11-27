@@ -2,9 +2,12 @@ import 'dart:convert';
 
 import 'package:flutter/services.dart';
 
+import 'content_l10n.dart';
+
 /// Traditional devotions (litanies, the Stations of the Cross, novenas)
 /// taken from public-domain Catholic prayer books. Not part of the book the
-/// app is built on, and always labelled as such. English only.
+/// app is built on, and always labelled as such. Shown in es/fr/pt/it from
+/// [ContentL10n] where translated, otherwise in English as printed.
 ///
 /// Built by tool/devotions/build.py; sources are logged in
 /// /workspace/aso/devotions-sources.md.
@@ -28,7 +31,11 @@ class Devotion {
     required this.excerpt,
     required this.sections,
     this.omitted,
+    this.translated = false,
   });
+
+  /// True when this copy is a translation of the English source.
+  final bool translated;
 
   final String id;
   final DevotionKind kind;
@@ -40,6 +47,36 @@ class Devotion {
   final bool excerpt;
   final String? omitted;
   final List<DevotionSection> sections;
+
+  /// This devotion in the app language; English as printed when there is no
+  /// translation or its shape does not match the source.
+  Devotion shown() {
+    final Map<String, dynamic>? t = ContentL10n.devotion(id);
+    if (t == null) return this;
+    final List<dynamic> ts = (t['sections'] as List<dynamic>?) ?? <dynamic>[];
+    if (ts.length != sections.length) return this;
+    return Devotion(
+      id: id,
+      kind: kind,
+      title: (t['title'] as String?) ?? title,
+      book: book,
+      year: year,
+      url: url,
+      note: (t['note'] as String?) ?? note,
+      excerpt: excerpt,
+      omitted: (t['omitted'] as String?) ?? omitted,
+      translated: true,
+      sections: <DevotionSection>[
+        for (int i = 0; i < sections.length; i++)
+          DevotionSection(
+            ((ts[i] as Map<String, dynamic>)['heading'] as String?) ?? sections[i].heading,
+            ts[i].containsKey('paragraphs')
+                ? <String>[for (final dynamic p in ts[i]['paragraphs'] as List<dynamic>) '$p']
+                : sections[i].paragraphs,
+          ),
+      ],
+    );
+  }
 
   factory Devotion.fromJson(Map<String, dynamic> j) {
     final Map<String, dynamic> src = j['source'] as Map<String, dynamic>;
@@ -75,7 +112,11 @@ class Devotions {
   static const bool requiresComplete = true;
 
   static List<Devotion> _all = <Devotion>[];
-  static List<Devotion> get all => _all;
+  static List<Devotion> get all =>
+      <Devotion>[for (final Devotion d in _all) d.shown()];
+
+  /// True when every devotion is shown in the app language.
+  static bool get allTranslated => all.every((Devotion d) => d.translated);
 
   static Future<void> load() async {
     try {
@@ -94,11 +135,11 @@ class Devotions {
   }
 
   static List<Devotion> ofKind(DevotionKind k) =>
-      _all.where((Devotion d) => d.kind == k).toList();
+      all.where((Devotion d) => d.kind == k).toList();
 
   static Devotion? byId(String id) {
     for (final Devotion d in _all) {
-      if (d.id == id) return d;
+      if (d.id == id) return d.shown();
     }
     return null;
   }

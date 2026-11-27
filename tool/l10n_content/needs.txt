@@ -1,0 +1,234 @@
+The Sign of the Cross|La señal de la cruz|Le signe de la croix|O sinal da cruz|Il segno della croce
+The Hail Mary|El avemaría|Je vous salue Marie|A Ave-Maria|L’Ave Maria
+The Lord’s Prayer|El padrenuestro|Le Notre Père|O Pai-Nosso|Il Padre nostro
+Prayers of the Eucharist|Oraciones de la Eucaristía|Prières de l’Eucharistie|Orações da Eucaristia|Preghiere dell’Eucaristia
+The Glory Be|El gloria|Gloire au Père|O Glória|Il Gloria
+The Apostles’ Creed|El credo de los apóstoles|Le Symbole des Apôtres|O Credo dos Apóstolos|Il Simbolo degli Apostoli
+The Nicene Creed|El credo niceno|Le Symbole de Nicée|O Credo Niceno|Il Simbolo niceno
+The Act of Contrition|El acto de contrición|L’acte de contrition|O ato de contrição|L’atto di dolore
+The Rosary|El rosario|Le chapelet|O Rosário|Il Rosario
+Prayer for Strength|Oración para pedir fortaleza|Prière pour demander la force|Oração para pedir força|Preghiera per chiedere forza
+Prayer for Courage|Oración para pedir valor|Prière pour demander le courage|Oração para pedir coragem|Preghiera per chiedere coraggio
+Prayer for Perseverance|Oración por la perseverancia|Prière pour la persévérance|Oração pela perseverança|Preghiera per la perseveranza
+Prayer for Endurance|Oración para resistir|Prière pour l’endurance|Oração pela resistência|Preghiera per la resistenza
+Prayer During Suffering|Oración en el sufrimiento|Prière dans la souffrance|Oração no sofrimento|Preghiera nella sofferenza
+Prayer During Trials|Oración en las pruebas|Prière dans les épreuves|Oração nas provações|Preghiera nelle prove
+Prayer During Temptation|Oración en la tentación|Prière dans la tentation|Oração na tentação|Preghiera nella tentazione
+Prayer During Spiritual Dryness|Oración en la aridez espiritual|Prière dans la sécheresse spirituelle|Oração na aridez espiritual|Preghiera nell’aridità spirituale
+Prayer Against Discouragement|Oración contra el desánimo|Prière contre le découragement|Oração contra o desânimo|Preghiera contro lo scoraggiamento
+Prayer When Feeling Weak|Oración cuando me siento débil|Prière quand je me sens faible|Oração quando me sinto fraco|Preghiera quando mi sento debole
+Prayer for Resilience|Oración para no rendirse|Prière pour tenir bon|Oração para não desistir|Preghiera per non arrendersi
+Prayer During Persecution|Oración en la persecución|Prière dans la persécution|Oração na perseguição|Preghiera nella persecuzione
+Prayer for Fortitude|Oración por el don de fortaleza|Prière pour le don de force|Oração pelo dom da fortaleza|Preghiera per il dono della fortezza
+Prayer for Self-Control|Oración por el dominio de sí|Prière pour la maîtrise de soi|Oração pelo domínio de si|Preghiera per il dominio di sé
+Prayer for Humility|Oración por la humildad|Prière pour l’humilité|Oração pela humildade|Preghiera per l’umiltà
+Prayer for Trust in God|Oración por la confianza en Dios|Prière pour la confiance en Dieu|Oração pela confiança em Deus|Preghiera per la fiducia in Dio
+Prayer for Confidence in Christ|Oración por la confianza en Cristo|Prière pour la confiance dans le Christ|Oração pela confiança em Cristo|Preghiera per la fiducia in Cristo
+Prayer for Daily Faithfulness|Oración por la fidelidad de cada día|Prière pour la fidélité de chaque jour|Oração pela fidelidade de cada dia|Preghiera per la fedeltà di ogni giorno
+Prayer for Depression|Oración en la depresión|Prière dans la dépression|Oração na depressão|Preghiera nella depressione
+Prayer for Anxiety|Oración en la ansiedad|Prière dans l’anxiété|Oração na ansiedade|Preghiera nell’ansia
+Prayer for Fear|Oración en el miedo|Prière dans la peur|Oração no medo|Preghiera nella paura
+Prayer for Panic|Oración en el pánico|Prière dans la panique|Oração no pânico|Preghiera nel panico
+Prayer for Stress|Oración en el estrés|Prière dans le stress|Oração no stress|Preghiera nello stress
+Prayer for Peace of Mind|Oración por la paz interior|Prière pour la paix de l’esprit|Oração pela paz de espírito|Preghiera per la serenità
+Prayer for Emotional Healing|Oración por la sanación emocional|Prière pour la guérison intérieure|Oração pela cura emocional|Preghiera per la guarigione interiore
+Prayer for Loneliness|Oración en la soledad|Prière dans la solitude|Oração na solidão|Preghiera nella solitudine
+Prayer for Grief|Oración en el duelo|Prière dans le deuil|Oração no luto|Preghiera nel lutto
+Prayer for Heartbreak|Oración con el corazón roto|Prière quand le cœur est brisé|Oração com o coração partido|Preghiera con il cuore spezzato
+Prayer After Betrayal|Oración después de una traición|Prière après une trahison|Oração depois de uma traição|Preghiera dopo un tradimento
+Prayer After Rejection|Oración después de un rechazo|Prière après un rejet|Oração depois de uma rejeição|Preghiera dopo un rifiuto
+Prayer for Hope|Oración por la esperanza|Prière pour l’espérance|Oração pela esperança|Preghiera per la speranza
+Prayer for Joy|Oración por la alegría|Prière pour la joie|Oração pela alegria|Preghiera per la gioia
+Prayer Against Despair|Oración contra la desesperación|Prière contre le désespoir|Oração contra o desespero|Preghiera contro la disperazione
+Prayer for Contentment|Oración por la serenidad del corazón|Prière pour le contentement|Oração pelo contentamento|Preghiera per la contentezza
+Prayer for Rest|Oración por el descanso|Prière pour le repos|Oração pelo descanso|Preghiera per il riposo
+Prayer for Better Sleep|Oración para dormir mejor|Prière pour mieux dormir|Oração para dormir melhor|Preghiera per dormire meglio
+Prayer During Burnout|Oración en el agotamiento|Prière dans l’épuisement|Oração no esgotamento|Preghiera nell’esaurimento
+Prayer for Physical Healing|Oración por la sanación física|Prière pour la guérison du corps|Oração pela cura física|Preghiera per la guarigione fisica
+Prayer Before Surgery|Oración antes de una operación|Prière avant une opération|Oração antes de uma cirurgia|Preghiera prima di un intervento
+Prayer After Surgery|Oración después de una operación|Prière après une opération|Oração depois de uma cirurgia|Preghiera dopo un intervento
+Prayer During Cancer Treatment|Oración durante el tratamiento del cáncer|Prière pendant un traitement contre le cancer|Oração durante o tratamento do cancro|Preghiera durante la cura del cancro
+Prayer During Chronic Illness|Oración en la enfermedad crónica|Prière dans la maladie chronique|Oração na doença crónica|Preghiera nella malattia cronica
+Prayer During Hospital Stay|Oración durante una hospitalización|Prière pendant une hospitalisation|Oração durante um internamento|Preghiera durante un ricovero
+Prayer for Healing of a Child|Oración por la curación de un hijo|Prière pour la guérison d’un enfant|Oração pela cura de um filho|Preghiera per la guarigione di un figlio
+Prayer for Healing of a Parent|Oración por la curación de un padre o una madre|Prière pour la guérison d’un parent|Oração pela cura de um pai ou de uma mãe|Preghiera per la guarigione di un genitore
+Prayer for Healing of a Spouse|Oración por la curación del cónyuge|Prière pour la guérison de son conjoint|Oração pela cura do cônjuge|Preghiera per la guarigione del coniuge
+Prayer for Spiritual Healing|Oración por la sanación espiritual|Prière pour la guérison spirituelle|Oração pela cura espiritual|Preghiera per la guarigione spirituale
+Prayer for Healing from Addiction|Oración para sanar de una adicción|Prière pour la guérison d’une dépendance|Oração pela cura de uma dependência|Preghiera per la guarigione da una dipendenza
+Prayer for Healing from Trauma|Oración para sanar de un trauma|Prière pour la guérison d’un traumatisme|Oração pela cura de um trauma|Preghiera per la guarigione da un trauma
+Prayer for the Dying|Oración por los moribundos|Prière pour les mourants|Oração pelos moribundos|Preghiera per i moribondi
+Prayer for Caregivers|Oración por los cuidadores|Prière pour les aidants|Oração pelos cuidadores|Preghiera per chi assiste i malati
+Prayer for Wisdom|Oración por la sabiduría|Prière pour la sagesse|Oração pela sabedoria|Preghiera per la sapienza
+Prayer for Discernment|Oración por el discernimiento|Prière pour le discernement|Oração pelo discernimento|Preghiera per il discernimento
+Prayer Before Making a Decision|Oración antes de tomar una decisión|Prière avant de prendre une décision|Oração antes de tomar uma decisão|Preghiera prima di prendere una decisione
+Prayer for God’s Will|Oración para cumplir la voluntad de Dios|Prière pour faire la volonté de Dieu|Oração para fazer a vontade de Deus|Preghiera per compiere la volontà di Dio
+Prayer Before an Interview|Oración antes de una entrevista|Prière avant un entretien|Oração antes de uma entrevista|Preghiera prima di un colloquio
+Prayer Before Starting a New Job|Oración antes de empezar un nuevo trabajo|Prière avant de commencer un nouveau travail|Oração antes de começar um novo trabalho|Preghiera prima di iniziare un nuovo lavoro
+Prayer Before Retirement|Oración antes de la jubilación|Prière avant la retraite|Oração antes da reforma|Preghiera prima della pensione
+Prayer Before University|Oración antes de empezar la universidad|Prière avant l’entrée à l’université|Oração antes de entrar na universidade|Preghiera prima dell’università
+Prayer Before an Exam|Oración antes de un examen|Prière avant un examen|Oração antes de um exame|Preghiera prima di un esame
+Prayer Before Moving Home|Oración antes de una mudanza|Prière avant un déménagement|Oração antes de uma mudança de casa|Preghiera prima di un trasloco
+Prayer Before Buying a House|Oración antes de comprar una casa|Prière avant d’acheter une maison|Oração antes de comprar uma casa|Preghiera prima di comprare casa
+Prayer Before Selling a House|Oración antes de vender una casa|Prière avant de vendre une maison|Oração antes de vender uma casa|Preghiera prima di vendere casa
+Prayer Before Travelling|Oración antes de un viaje|Prière avant un voyage|Oração antes de uma viagem|Preghiera prima di un viaggio
+Prayer Before a Difficult Conversation|Oración antes de una conversación difícil|Prière avant une conversation difficile|Oração antes de uma conversa difícil|Preghiera prima di una conversazione difficile
+Prayer Before Public Speaking|Oración antes de hablar en público|Prière avant de parler en public|Oração antes de falar em público|Preghiera prima di parlare in pubblico
+Prayer for Good Judgement|Oración por el buen juicio|Prière pour le bon jugement|Oração pelo bom discernimento|Preghiera per il buon giudizio
+Prayer for Knowledge|Oración por el conocimiento|Prière pour la connaissance|Oração pelo conhecimento|Preghiera per la conoscenza
+Prayer for Understanding|Oración por el entendimiento|Prière pour l’intelligence|Oração pelo entendimento|Preghiera per l’intelletto
+FORGIVENESS AND MERCY PRAYERS|Oraciones de perdón y misericordia|Prières de pardon et de miséricorde|Orações de perdão e misericórdia|Preghiere di perdono e misericordia
+Prayer Before Confession|Oración antes de la confesión|Prière avant la confession|Oração antes da confissão|Preghiera prima della confessione
+Prayer After Confession|Oración después de la confesión|Prière après la confession|Oração depois da confissão|Preghiera dopo la confessione
+Prayer for Forgiveness|Oración para pedir perdón|Prière pour demander pardon|Oração para pedir perdão|Preghiera per chiedere perdono
+Prayer to Forgive Others|Oración para perdonar a los demás|Prière pour pardonner aux autres|Oração para perdoar aos outros|Preghiera per perdonare gli altri
+Prayer to Forgive Yourself|Oración para perdonarse a uno mismo|Prière pour se pardonner à soi-même|Oração para se perdoar a si mesmo|Preghiera per perdonare se stessi
+Prayer for Mercy|Oración para pedir misericordia|Prière pour demander miséricorde|Oração para pedir misericórdia|Preghiera per chiedere misericordia
+Prayer for Conversion|Oración por la conversión|Prière pour la conversion|Oração pela conversão|Preghiera per la conversione
+Prayer for Purity of Heart|Oración por la pureza de corazón|Prière pour la pureté du cœur|Oração pela pureza de coração|Preghiera per la purezza di cuore
+Prayer Against Pride|Oración contra la soberbia|Prière contre l’orgueil|Oração contra a soberba|Preghiera contro la superbia
+Prayer Against Anger|Oración contra la ira|Prière contre la colère|Oração contra a ira|Preghiera contro l’ira
+Prayer Against Envy|Oración contra la envidia|Prière contre l’envie|Oração contra a inveja|Preghiera contro l’invidia
+Prayer Against Greed|Oración contra la avaricia|Prière contre l’avarice|Oração contra a avareza|Preghiera contro l’avarizia
+Prayer Against Lust|Oración contra la lujuria|Prière contre la luxure|Oração contra a luxúria|Preghiera contro la lussuria
+Prayer Against Sloth|Oración contra la pereza|Prière contre la paresse|Oração contra a preguiça|Preghiera contro l’accidia
+Prayer Against Gluttony|Oración contra la gula|Prière contre la gourmandise|Oração contra a gula|Preghiera contro la gola
+Prayer for Protection|Oración para pedir protección|Prière pour demander la protection|Oração para pedir proteção|Preghiera per chiedere protezione
+Morning Prayer for Protection|Oración de la mañana para pedir protección|Prière du matin pour demander la protection|Oração da manhã para pedir proteção|Preghiera del mattino per chiedere protezione
+Evening Prayer for Protection|Oración de la noche para pedir protección|Prière du soir pour demander la protection|Oração da noite para pedir proteção|Preghiera della sera per chiedere protezione
+Prayer to St. Michael|Oración a san Miguel|Prière à saint Michel|Oração a São Miguel|Preghiera a san Michele
+Prayer to Your Guardian Angel|Oración al ángel de la guarda|Prière à l’ange gardien|Oração ao anjo da guarda|Preghiera all’angelo custode
+Prayer Against Evil|Oración contra el mal|Prière contre le mal|Oração contra o mal|Preghiera contro il male
+Prayer Against Temptation|Oración contra la tentación|Prière contre la tentation|Oração contra a tentação|Preghiera contro la tentazione
+Prayer for Safe Travel|Oración por un viaje seguro|Prière pour un voyage en sécurité|Oração por uma viagem segura|Preghiera per un viaggio sicuro
+Prayer During Storms|Oración durante una tormenta|Prière pendant un orage|Oração durante uma tempestade|Preghiera durante un temporale
+Prayer During Natural Disasters|Oración en las catástrofes naturales|Prière lors des catastrophes naturelles|Oração nas catástrofes naturais|Preghiera nelle calamità naturali
+Prayer for Internet Safety|Oración por la seguridad en internet|Prière pour la sécurité sur internet|Oração pela segurança na internet|Preghiera per la sicurezza in rete
+Prayer for Children|Oración por los hijos|Prière pour les enfants|Oração pelos filhos|Preghiera per i figli
+Prayer for the Home|Oración por el hogar|Prière pour la maison|Oração pelo lar|Preghiera per la casa
+Prayer Before Driving|Oración antes de conducir|Prière avant de prendre le volant|Oração antes de conduzir|Preghiera prima di mettersi alla guida
+Prayer During Emergencies|Oración en una emergencia|Prière dans une urgence|Oração numa emergência|Preghiera in un’emergenza
+Prayer of Thanksgiving|Oración de acción de gracias|Prière d’action de grâce|Oração de ação de graças|Preghiera di ringraziamento
+Prayer of Gratitude|Oración de gratitud|Prière de gratitude|Oração de gratidão|Preghiera di gratitudine
+Prayer After Receiving Good News|Oración al recibir una buena noticia|Prière après une bonne nouvelle|Oração ao receber uma boa notícia|Preghiera dopo una bella notizia
+Prayer After Recovery|Oración después de recuperar la salud|Prière après une guérison|Oração depois de uma recuperação|Preghiera dopo la guarigione
+Prayer Before Meals|Bendición de la mesa|Bénédicité|Oração antes das refeições|Preghiera prima dei pasti
+Prayer After Meals|Acción de gracias después de comer|Action de grâce après le repas|Oração depois das refeições|Preghiera dopo i pasti
+Prayer for Daily Blessings|Oración por las bendiciones de cada día|Prière pour les bienfaits de chaque jour|Oração pelas bênçãos de cada dia|Preghiera per i doni di ogni giorno
+Prayer for Family|Oración por la familia|Prière pour la famille|Oração pela família|Preghiera per la famiglia
+Prayer for Friends|Oración por los amigos|Prière pour les amis|Oração pelos amigos|Preghiera per gli amici
+Prayer for God’s Mercy|Oración por la misericordia de Dios|Prière pour la miséricorde de Dieu|Oração pela misericórdia de Deus|Preghiera per la misericordia di Dio
+Prayer for Creation|Oración por la creación|Prière pour la création|Oração pela criação|Preghiera per il creato
+Prayer for Answered Prayer|Oración por una oración escuchada|Prière pour une prière exaucée|Oração por uma oração atendida|Preghiera per una preghiera esaudita
+Prayer During Darkness|Oración en la oscuridad|Prière dans la nuit intérieure|Oração na escuridão|Preghiera nel buio
+Prayer for New Beginnings|Oración por un nuevo comienzo|Prière pour un nouveau départ|Oração por um novo começo|Preghiera per un nuovo inizio
+Prayer During Waiting|Oración en la espera|Prière dans l’attente|Oração na espera|Preghiera nell’attesa
+Prayer When God’s Plan is Unclear|Oración cuando no veo el plan de Dios|Prière quand le dessein de Dieu reste obscur|Oração quando o plano de Deus não é claro|Preghiera quando il disegno di Dio non è chiaro
+Prayer for Encouragement|Oración para recobrar el ánimo|Prière pour reprendre courage|Oração para ganhar ânimo|Preghiera per ritrovare coraggio
+Prayer for Optimism|Oración por una mirada confiada|Prière pour un regard confiant|Oração por um olhar confiante|Preghiera per uno sguardo fiducioso
+Prayer for Renewal|Oración por la renovación|Prière pour le renouveau|Oração pela renovação|Preghiera per il rinnovamento
+Prayer for Inner Peace|Oración por la paz interior|Prière pour la paix intérieure|Oração pela paz interior|Preghiera per la pace interiore
+Prayer for Marriage|Oración por el matrimonio|Prière pour le mariage|Oração pelo matrimónio|Preghiera per il matrimonio
+Prayer for Husband|Oración por el esposo|Prière pour son mari|Oração pelo marido|Preghiera per il marito
+Prayer for Wife|Oración por la esposa|Prière pour son épouse|Oração pela esposa|Preghiera per la moglie
+Prayer for Parents|Oración por los padres|Prière pour les parents|Oração pelos pais|Preghiera per i genitori
+Prayer for Grandparents|Oración por los abuelos|Prière pour les grands-parents|Oração pelos avós|Preghiera per i nonni
+Prayer for Grandchildren|Oración por los nietos|Prière pour les petits-enfants|Oração pelos netos|Preghiera per i nipoti
+Prayer for Siblings|Oración por los hermanos|Prière pour les frères et sœurs|Oração pelos irmãos|Preghiera per i fratelli e le sorelle
+Prayer for Adoption|Oración por la adopción|Prière pour l’adoption|Oração pela adoção|Preghiera per l’adozione
+Prayer During Pregnancy|Oración durante el embarazo|Prière pendant la grossesse|Oração durante a gravidez|Preghiera durante la gravidanza
+Prayer for an Unborn Child|Oración por un niño que va a nacer|Prière pour un enfant à naître|Oração por uma criança que vai nascer|Preghiera per un bambino che deve nascere
+Prayer for New Parents|Oración por los nuevos padres|Prière pour les jeunes parents|Oração pelos novos pais|Preghiera per i neogenitori
+Prayer for Family Unity|Oración por la unidad familiar|Prière pour l’unité de la famille|Oração pela unidade da família|Preghiera per l’unità della famiglia
+Prayer After Divorce|Oración después de un divorcio|Prière après un divorce|Oração depois de um divórcio|Preghiera dopo un divorzio
+Prayer for Reconciliation|Oración por la reconciliación|Prière pour la réconciliation|Oração pela reconciliação|Preghiera per la riconciliazione
+Prayer for Friendships|Oración por las amistades|Prière pour les amitiés|Oração pelas amizades|Preghiera per le amicizie
+Prayer for Employment|Oración para encontrar trabajo|Prière pour trouver du travail|Oração para encontrar trabalho|Preghiera per trovare lavoro
+Prayer While Unemployed|Oración en el desempleo|Prière pendant le chômage|Oração no desemprego|Preghiera nella disoccupazione
+Prayer Before Work|Oración antes del trabajo|Prière avant le travail|Oração antes do trabalho|Preghiera prima del lavoro
+Prayer before Work|Oración antes del trabajo|Prière avant le travail|Oração antes do trabalho|Preghiera prima del lavoro
+Prayer After Work|Oración después del trabajo|Prière après le travail|Oração depois do trabalho|Preghiera dopo il lavoro
+Prayer for Business|Oración por un negocio|Prière pour une entreprise|Oração por um negócio|Preghiera per un’attività
+Prayer for Success|Oración por el éxito|Prière pour la réussite|Oração pelo êxito|Preghiera per la buona riuscita
+Prayer for Financial Wisdom|Oración por la prudencia con el dinero|Prière pour la sagesse dans les finances|Oração pela sabedoria nas finanças|Preghiera per la saggezza nelle finanze
+Prayer During Debt|Oración en las deudas|Prière dans l’endettement|Oração nas dívidas|Preghiera nei debiti
+Prayer for Generosity|Oración por la generosidad|Prière pour la générosité|Oração pela generosidade|Preghiera per la generosità
+Prayer for Honest Work|Oración por un trabajo honrado|Prière pour un travail honnête|Oração por um trabalho honesto|Preghiera per un lavoro onesto
+Prayer for Employers|Oración por los empresarios|Prière pour les employeurs|Oração pelos empregadores|Preghiera per i datori di lavoro
+Prayer for Employees|Oración por los trabajadores|Prière pour les salariés|Oração pelos trabalhadores|Preghiera per i lavoratori
+Prayer for Farmers|Oración por los agricultores|Prière pour les agriculteurs|Oração pelos agricultores|Preghiera per gli agricoltori
+Prayer for Teachers|Oración por los maestros|Prière pour les enseignants|Oração pelos professores|Preghiera per gli insegnanti
+Prayer for Healthcare Workers|Oración por el personal sanitario|Prière pour les soignants|Oração pelos profissionais de saúde|Preghiera per gli operatori sanitari
+Prayer for Emergency Services|Oración por los servicios de emergencia|Prière pour les services de secours|Oração pelos serviços de emergência|Preghiera per i soccorritori
+Prayer for Faith|Oración por la fe|Prière pour la foi|Oração pela fé|Preghiera per la fede
+Prayer for Love of God|Oración por el amor de Dios|Prière pour l’amour de Dieu|Oração pelo amor de Deus|Preghiera per l’amore di Dio
+Prayer for Charity|Oración por la caridad|Prière pour la charité|Oração pela caridade|Preghiera per la carità
+Prayer for Obedience|Oración por la obediencia|Prière pour l’obéissance|Oração pela obediência|Preghiera per l’obbedienza
+Prayer for Holiness|Oración por la santidad|Prière pour la sainteté|Oração pela santidade|Preghiera per la santità
+Prayer for the Holy Spirit|Oración al Espíritu Santo|Prière à l’Esprit Saint|Oração ao Espírito Santo|Preghiera allo Spirito Santo
+Prayer Before Mass|Oración antes de misa|Prière avant la messe|Oração antes da Missa|Preghiera prima della Messa
+Prayer After Mass|Oración después de misa|Prière après la messe|Oração depois da Missa|Preghiera dopo la Messa
+Prayer Before Eucharistic Adoration|Oración antes de la adoración eucarística|Prière avant l’adoration eucharistique|Oração antes da adoração eucarística|Preghiera prima dell’adorazione eucaristica
+Prayer Before Receiving Holy Communion|Oración antes de comulgar|Prière avant la communion|Oração antes da Comunhão|Preghiera prima della Comunione
+Prayer After Holy Communion|Oración después de comulgar|Prière après la communion|Oração depois da Comunhão|Preghiera dopo la Comunione
+Prayer Before Reading Scripture|Oración antes de leer la Escritura|Prière avant de lire l’Écriture|Oração antes de ler a Escritura|Preghiera prima di leggere la Scrittura
+Prayer for Vocations|Oración por las vocaciones|Prière pour les vocations|Oração pelas vocações|Preghiera per le vocazioni
+Prayer for Priests|Oración por los sacerdotes|Prière pour les prêtres|Oração pelos sacerdotes|Preghiera per i sacerdoti
+Prayer for Bishops|Oración por los obispos|Prière pour les évêques|Oração pelos bispos|Preghiera per i vescovi
+Prayer for the Pope|Oración por el Papa|Prière pour le Pape|Oração pelo Papa|Preghiera per il Papa
+Prayer for Seminarians|Oración por los seminaristas|Prière pour les séminaristes|Oração pelos seminaristas|Preghiera per i seminaristi
+Prayer for Religious Sisters and Brothers|Oración por las religiosas y los religiosos|Prière pour les religieuses et les religieux|Oração pelas religiosas e pelos religiosos|Preghiera per le religiose e i religiosi
+Prayer for Missionaries|Oración por los misioneros|Prière pour les missionnaires|Oração pelos missionários|Preghiera per i missionari
+Prayer for RCIA Candidates|Oración por los catecúmenos|Prière pour les catéchumènes|Oração pelos catecúmenos|Preghiera per i catecumeni
+Prayer for Converts|Oración por los conversos|Prière pour les convertis|Oração pelos convertidos|Preghiera per i convertiti
+Morning Prayer|Oración de la mañana|Prière du matin|Oração da manhã|Preghiera del mattino
+Evening Prayer|Oración de la noche|Prière du soir|Oração da noite|Preghiera della sera
+Prayer at Noon|Oración del mediodía|Prière de midi|Oração do meio-dia|Preghiera di mezzogiorno
+Prayer Before Sleep|Oración antes de dormir|Prière avant de dormir|Oração antes de dormir|Preghiera prima di dormire
+Prayer Upon Waking|Oración al despertar|Prière au réveil|Oração ao acordar|Preghiera al risveglio
+Prayer Before a Journey|Oración antes de emprender un viaje|Prière avant de prendre la route|Oração antes de partir em viagem|Preghiera prima di mettersi in cammino
+Prayer After Returning Home|Oración al volver a casa|Prière au retour à la maison|Oração ao voltar para casa|Preghiera al ritorno a casa
+Prayer Before a Meal|Oración antes de comer|Prière avant le repas|Oração antes da refeição|Preghiera prima del pasto
+Prayer Before Meetings|Oración antes de una reunión|Prière avant une réunion|Oração antes de uma reunião|Preghiera prima di una riunione
+Prayer Before Studying|Oración antes de estudiar|Prière avant d’étudier|Oração antes de estudar|Preghiera prima di studiare
+Prayer Before Exercise|Oración antes de hacer deporte|Prière avant le sport|Oração antes do exercício físico|Preghiera prima dell’attività fisica
+Prayer Before Important Events|Oración antes de un acontecimiento importante|Prière avant un événement important|Oração antes de um acontecimento importante|Preghiera prima di un evento importante
+Prayer for the New Year|Oración por el año nuevo|Prière pour la nouvelle année|Oração pelo ano novo|Preghiera per il nuovo anno
+Birthday Prayer|Oración de cumpleaños|Prière d’anniversaire|Oração de aniversário|Preghiera per il compleanno
+Anniversary Prayer|Oración de aniversario|Prière pour un anniversaire de mariage|Oração de aniversário de casamento|Preghiera per un anniversario
+Prayer at the Death of a Loved One|Oración ante la muerte de un ser querido|Prière à la mort d’un proche|Oração pela morte de um ente querido|Preghiera per la morte di una persona cara
+Prayer for the Bereaved|Oración por los que están de luto|Prière pour les personnes en deuil|Oração pelos que estão de luto|Preghiera per chi è nel lutto
+Prayer for Widows and Widowers|Oración por las viudas y los viudos|Prière pour les veuves et les veufs|Oração pelas viúvas e pelos viúvos|Preghiera per le vedove e i vedovi
+Prayer During Mourning|Oración en el duelo|Prière pendant le deuil|Oração durante o luto|Preghiera durante il lutto
+Prayer at a Funeral|Oración en un funeral|Prière lors des obsèques|Oração num funeral|Preghiera a un funerale
+Prayer for the Faithful Departed|Oración por los fieles difuntos|Prière pour les fidèles défunts|Oração pelos fiéis defuntos|Preghiera per i fedeli defunti
+Prayer for Souls in Purgatory|Oración por las almas del purgatorio|Prière pour les âmes du purgatoire|Oração pelas almas do purgatório|Preghiera per le anime del purgatorio
+Prayer on an Anniversary of Death|Oración en el aniversario de una muerte|Prière pour l’anniversaire d’un décès|Oração no aniversário de um falecimento|Preghiera nell’anniversario di una morte
+Prayer for Peace|Oración por la paz|Prière pour la paix|Oração pela paz|Preghiera per la pace
+Prayer for Justice|Oración por la justicia|Prière pour la justice|Oração pela justiça|Preghiera per la giustizia
+Prayer for the Poor|Oración por los pobres|Prière pour les pauvres|Oração pelos pobres|Preghiera per i poveri
+Prayer for Refugees|Oración por los refugiados|Prière pour les réfugiés|Oração pelos refugiados|Preghiera per i rifugiati
+Prayer for the Homeless|Oración por las personas sin hogar|Prière pour les sans-abri|Oração pelos sem-abrigo|Preghiera per i senzatetto
+Prayer for the Sick|Oración por los enfermos|Prière pour les malades|Oração pelos doentes|Preghiera per i malati
+Prayer for Prisoners|Oración por los presos|Prière pour les prisonniers|Oração pelos presos|Preghiera per i detenuti
+Prayer for World Leaders|Oración por los gobernantes del mundo|Prière pour les dirigeants du monde|Oração pelos governantes do mundo|Preghiera per i governanti del mondo
+Prayer for Local Government|Oración por las autoridades locales|Prière pour les élus locaux|Oração pelas autoridades locais|Preghiera per le autorità locali
+Prayer for Doctors|Oración por los médicos|Prière pour les médecins|Oração pelos médicos|Preghiera per i medici
+Prayer for Nurses|Oración por los enfermeros|Prière pour les infirmiers|Oração pelos enfermeiros|Preghiera per gli infermieri
+Prayer for Scientists|Oración por los científicos|Prière pour les scientifiques|Oração pelos cientistas|Preghiera per gli scienziati
+Prayer for the Environment|Oración por el medio ambiente|Prière pour l’environnement|Oração pelo ambiente|Preghiera per l’ambiente
+Prayer During War|Oración en tiempo de guerra|Prière en temps de guerre|Oração em tempo de guerra|Preghiera in tempo di guerra
+Prayer During Economic Hardship|Oración en tiempos de dificultad económica|Prière dans les difficultés économiques|Oração nas dificuldades económicas|Preghiera nelle difficoltà economiche
+Prayer During Pandemics|Oración en tiempo de pandemia|Prière en temps de pandémie|Oração em tempo de pandemia|Preghiera in tempo di pandemia
+Prayer for Advent|Oración de Adviento|Prière pour l’Avent|Oração do Advento|Preghiera per l’Avvento
+Prayer for Christmas|Oración de Navidad|Prière pour Noël|Oração de Natal|Preghiera per il Natale
+Prayer for Lent|Oración de Cuaresma|Prière pour le Carême|Oração da Quaresma|Preghiera per la Quaresima
+Prayer During Holy Week|Oración en Semana Santa|Prière pendant la Semaine sainte|Oração na Semana Santa|Preghiera nella Settimana Santa
+Prayer for Palm Sunday|Oración para el Domingo de Ramos|Prière pour le dimanche des Rameaux|Oração para o Domingo de Ramos|Preghiera per la Domenica delle Palme
+Prayer for Holy Thursday|Oración para el Jueves Santo|Prière pour le Jeudi saint|Oração para Quinta-feira Santa|Preghiera per il Giovedì santo
+Prayer for Good Friday|Oración para el Viernes Santo|Prière pour le Vendredi saint|Oração para Sexta-feira Santa|Preghiera per il Venerdì santo
+Prayer for Holy Saturday|Oración para el Sábado Santo|Prière pour le Samedi saint|Oração para Sábado Santo|Preghiera per il Sabato santo
+Prayer for Easter|Oración de Pascua|Prière pour Pâques|Oração da Páscoa|Preghiera per la Pasqua
+Prayer for Pentecost|Oración de Pentecostés|Prière pour la Pentecôte|Oração do Pentecostes|Preghiera per la Pentecoste
+Prayer for Ordinary Time|Oración para el tiempo ordinario|Prière pour le temps ordinaire|Oração para o tempo comum|Preghiera per il tempo ordinario
+Prayer for All Saints’ Day|Oración para el día de Todos los Santos|Prière pour la Toussaint|Oração para o dia de Todos os Santos|Preghiera per la solennità di Tutti i Santi
+Prayer for All Souls’ Day|Oración para el día de los Fieles Difuntos|Prière pour le jour des défunts|Oração para o dia de Fiéis Defuntos|Preghiera per la Commemorazione dei defunti

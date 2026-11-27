@@ -5,6 +5,7 @@ import '../core/app_strings.dart';
 import '../core/entitlement.dart';
 import '../core/app_text_styles.dart';
 import '../core/s12.dart';
+import '../v12/strings.dart';
 import '../core/ui_copy.dart';
 import '../data/devotions.dart';
 import '../widgets/eyebrow_label.dart';
@@ -64,7 +65,7 @@ class DevotionsScreen extends StatelessWidget {
           key: const Key('devotions-list'),
           padding: const EdgeInsets.all(AppSpacing.pagePadding),
           children: <Widget>[
-            if (UiCopy.code != 'en') ...<Widget>[
+            if (UiCopy.code != 'en' && !Devotions.allTranslated) ...<Widget>[
               Text(
                 S12.t('devotionsEnglishOnly'),
                 key: const Key('devotions-english-only'),
@@ -145,7 +146,11 @@ class DevotionDetailScreen extends StatelessWidget {
               ],
               if (UiCopy.code != 'en') ...<Widget>[
                 const SizedBox(height: AppSpacing.gap6),
-                Text(S12.t('shownInEnglishShort'), style: meta),
+                Text(
+                  d.translated ? V12.t('devotionInLanguage') : S12.t('shownInEnglishShort'),
+                  key: const Key('devotion-language'),
+                  style: meta,
+                ),
               ],
               if (d.kind == DevotionKind.novena)
                 NovenaCompanion(id: d.id, title: d.title),

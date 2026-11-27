@@ -13,6 +13,7 @@ import '../widgets/season_ribbon.dart';
 import '../data/prayer_l10n.dart';
 import 'prayer_detail_screen.dart';
 import '../v12/hubs.dart';
+import '../data/content_l10n.dart';
 
 class SectionDetailScreen extends StatefulWidget {
   const SectionDetailScreen({
@@ -103,7 +104,7 @@ class _SectionDetailScreenState extends State<SectionDetailScreen> {
     return List<Widget>.generate(section.needs.length, (int i) {
       final Need need = section.needs[i];
       return NeedRow(
-        name: need.name,
+        name: ContentL10n.needName(need.name),
         description: PrayerL10n.needDescription(need),
         count: need.prayerCount,
         onTap: () => Navigator.of(context, rootNavigator: true).push(

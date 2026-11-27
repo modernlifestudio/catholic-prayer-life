@@ -32,6 +32,7 @@ import '../widgets/reminder_sheet.dart';
 import '../widgets/save_heart_button.dart';
 import '../widgets/season_ribbon.dart';
 import '../widgets/soft_prompt_dialog.dart';
+import '../data/content_l10n.dart';
 import 'pray_mode_screen.dart';
 
 class PrayerDetailScreen extends StatefulWidget {
@@ -445,7 +446,7 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
         Expanded(
           child: EyebrowLabel(
             AppStrings.prayerCounter(
-              widget.need.name,
+              ContentL10n.needName(widget.need.name),
               index + 1,
               _prayers.length,
             ),
@@ -694,7 +695,7 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
         builder: (_) => PrayerDetailScreen(
           need: need,
           initialIndex: index,
-          originLabel: widget.need.name,
+          originLabel: ContentL10n.needName(widget.need.name),
         ),
       ),
     );

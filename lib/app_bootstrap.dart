@@ -6,6 +6,7 @@ import 'data/book_corpus.dart';
 import 'data/church_calendar.dart';
 import 'data/notification_service.dart';
 import 'data/prayer_l10n.dart';
+import 'data/content_l10n.dart';
 import 'data/devotions.dart';
 import 'data/learn_pages.dart';
 import 'data/prayer_repository.dart';
@@ -40,6 +41,7 @@ class AppBootstrap {
     try {
       await PrayerL10n.load();
       await ChurchCalendar.load();
+      await ContentL10n.load();
       await Devotions.load();
       await LearnPages.load();
       await Scripture.load();

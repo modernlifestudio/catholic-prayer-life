@@ -1,0 +1,3164 @@
+{
+ "needs": {
+  "es": {
+   "The Sign of the Cross": "La señal de la cruz",
+   "The Hail Mary": "El avemaría",
+   "The Lord’s Prayer": "El padrenuestro",
+   "Prayers of the Eucharist": "Oraciones de la Eucaristía",
+   "The Glory Be": "El gloria",
+   "The Apostles’ Creed": "El credo de los apóstoles",
+   "The Nicene Creed": "El credo niceno",
+   "The Act of Contrition": "El acto de contrición",
+   "The Rosary": "El rosario",
+   "Prayer for Strength": "Oración para pedir fortaleza",
+   "Prayer for Courage": "Oración para pedir valor",
+   "Prayer for Perseverance": "Oración por la perseverancia",
+   "Prayer for Endurance": "Oración para resistir",
+   "Prayer During Suffering": "Oración en el sufrimiento",
+   "Prayer During Trials": "Oración en las pruebas",
+   "Prayer During Temptation": "Oración en la tentación",
+   "Prayer During Spiritual Dryness": "Oración en la aridez espiritual",
+   "Prayer Against Discouragement": "Oración contra el desánimo",
+   "Prayer When Feeling Weak": "Oración cuando me siento débil",
+   "Prayer for Resilience": "Oración para no rendirse",
+   "Prayer During Persecution": "Oración en la persecución",
+   "Prayer for Fortitude": "Oración por el don de fortaleza",
+   "Prayer for Self-Control": "Oración por el dominio de sí",
+   "Prayer for Humility": "Oración por la humildad",
+   "Prayer for Trust in God": "Oración por la confianza en Dios",
+   "Prayer for Confidence in Christ": "Oración por la confianza en Cristo",
+   "Prayer for Daily Faithfulness": "Oración por la fidelidad de cada día",
+   "Prayer for Depression": "Oración en la depresión",
+   "Prayer for Anxiety": "Oración en la ansiedad",
+   "Prayer for Fear": "Oración en el miedo",
+   "Prayer for Panic": "Oración en el pánico",
+   "Prayer for Stress": "Oración en el estrés",
+   "Prayer for Peace of Mind": "Oración por la paz interior",
+   "Prayer for Emotional Healing": "Oración por la sanación emocional",
+   "Prayer for Loneliness": "Oración en la soledad",
+   "Prayer for Grief": "Oración en el duelo",
+   "Prayer for Heartbreak": "Oración con el corazón roto",
+   "Prayer After Betrayal": "Oración después de una traición",
+   "Prayer After Rejection": "Oración después de un rechazo",
+   "Prayer for Hope": "Oración por la esperanza",
+   "Prayer for Joy": "Oración por la alegría",
+   "Prayer Against Despair": "Oración contra la desesperación",
+   "Prayer for Contentment": "Oración por la serenidad del corazón",
+   "Prayer for Rest": "Oración por el descanso",
+   "Prayer for Better Sleep": "Oración para dormir mejor",
+   "Prayer During Burnout": "Oración en el agotamiento",
+   "Prayer for Physical Healing": "Oración por la sanación física",
+   "Prayer Before Surgery": "Oración antes de una operación",
+   "Prayer After Surgery": "Oración después de una operación",
+   "Prayer During Cancer Treatment": "Oración durante el tratamiento del cáncer",
+   "Prayer During Chronic Illness": "Oración en la enfermedad crónica",
+   "Prayer During Hospital Stay": "Oración durante una hospitalización",
+   "Prayer for Healing of a Child": "Oración por la curación de un hijo",
+   "Prayer for Healing of a Parent": "Oración por la curación de un padre o una madre",
+   "Prayer for Healing of a Spouse": "Oración por la curación del cónyuge",
+   "Prayer for Spiritual Healing": "Oración por la sanación espiritual",
+   "Prayer for Healing from Addiction": "Oración para sanar de una adicción",
+   "Prayer for Healing from Trauma": "Oración para sanar de un trauma",
+   "Prayer for the Dying": "Oración por los moribundos",
+   "Prayer for Caregivers": "Oración por los cuidadores",
+   "Prayer for Wisdom": "Oración por la sabiduría",
+   "Prayer for Discernment": "Oración por el discernimiento",
+   "Prayer Before Making a Decision": "Oración antes de tomar una decisión",
+   "Prayer for God’s Will": "Oración para cumplir la voluntad de Dios",
+   "Prayer Before an Interview": "Oración antes de una entrevista",
+   "Prayer Before Starting a New Job": "Oración antes de empezar un nuevo trabajo",
+   "Prayer Before Retirement": "Oración antes de la jubilación",
+   "Prayer Before University": "Oración antes de empezar la universidad",
+   "Prayer Before an Exam": "Oración antes de un examen",
+   "Prayer Before Moving Home": "Oración antes de una mudanza",
+   "Prayer Before Buying a House": "Oración antes de comprar una casa",
+   "Prayer Before Selling a House": "Oración antes de vender una casa",
+   "Prayer Before Travelling": "Oración antes de un viaje",
+   "Prayer Before a Difficult Conversation": "Oración antes de una conversación difícil",
+   "Prayer Before Public Speaking": "Oración antes de hablar en público",
+   "Prayer for Good Judgement": "Oración por el buen juicio",
+   "Prayer for Knowledge": "Oración por el conocimiento",
+   "Prayer for Understanding": "Oración por el entendimiento",
+   "FORGIVENESS AND MERCY PRAYERS": "Oraciones de perdón y misericordia",
+   "Prayer Before Confession": "Oración antes de la confesión",
+   "Prayer After Confession": "Oración después de la confesión",
+   "Prayer for Forgiveness": "Oración para pedir perdón",
+   "Prayer to Forgive Others": "Oración para perdonar a los demás",
+   "Prayer to Forgive Yourself": "Oración para perdonarse a uno mismo",
+   "Prayer for Mercy": "Oración para pedir misericordia",
+   "Prayer for Conversion": "Oración por la conversión",
+   "Prayer for Purity of Heart": "Oración por la pureza de corazón",
+   "Prayer Against Pride": "Oración contra la soberbia",
+   "Prayer Against Anger": "Oración contra la ira",
+   "Prayer Against Envy": "Oración contra la envidia",
+   "Prayer Against Greed": "Oración contra la avaricia",
+   "Prayer Against Lust": "Oración contra la lujuria",
+   "Prayer Against Sloth": "Oración contra la pereza",
+   "Prayer Against Gluttony": "Oración contra la gula",
+   "Prayer for Protection": "Oración para pedir protección",
+   "Morning Prayer for Protection": "Oración de la mañana para pedir protección",
+   "Evening Prayer for Protection": "Oración de la noche para pedir protección",
+   "Prayer to St. Michael": "Oración a san Miguel",
+   "Prayer to Your Guardian Angel": "Oración al ángel de la guarda",
+   "Prayer Against Evil": "Oración contra el mal",
+   "Prayer Against Temptation": "Oración contra la tentación",
+   "Prayer for Safe Travel": "Oración por un viaje seguro",
+   "Prayer During Storms": "Oración durante una tormenta",
+   "Prayer During Natural Disasters": "Oración en las catástrofes naturales",
+   "Prayer for Internet Safety": "Oración por la seguridad en internet",
+   "Prayer for Children": "Oración por los hijos",
+   "Prayer for the Home": "Oración por el hogar",
+   "Prayer Before Driving": "Oración antes de conducir",
+   "Prayer During Emergencies": "Oración en una emergencia",
+   "Prayer of Thanksgiving": "Oración de acción de gracias",
+   "Prayer of Gratitude": "Oración de gratitud",
+   "Prayer After Receiving Good News": "Oración al recibir una buena noticia",
+   "Prayer After Recovery": "Oración después de recuperar la salud",
+   "Prayer Before Meals": "Bendición de la mesa",
+   "Prayer After Meals": "Acción de gracias después de comer",
+   "Prayer for Daily Blessings": "Oración por las bendiciones de cada día",
+   "Prayer for Family": "Oración por la familia",
+   "Prayer for Friends": "Oración por los amigos",
+   "Prayer for God’s Mercy": "Oración por la misericordia de Dios",
+   "Prayer for Creation": "Oración por la creación",
+   "Prayer for Answered Prayer": "Oración por una oración escuchada",
+   "Prayer During Darkness": "Oración en la oscuridad",
+   "Prayer for New Beginnings": "Oración por un nuevo comienzo",
+   "Prayer During Waiting": "Oración en la espera",
+   "Prayer When God’s Plan is Unclear": "Oración cuando no veo el plan de Dios",
+   "Prayer for Encouragement": "Oración para recobrar el ánimo",
+   "Prayer for Optimism": "Oración por una mirada confiada",
+   "Prayer for Renewal": "Oración por la renovación",
+   "Prayer for Inner Peace": "Oración por la paz interior",
+   "Prayer for Marriage": "Oración por el matrimonio",
+   "Prayer for Husband": "Oración por el esposo",
+   "Prayer for Wife": "Oración por la esposa",
+   "Prayer for Parents": "Oración por los padres",
+   "Prayer for Grandparents": "Oración por los abuelos",
+   "Prayer for Grandchildren": "Oración por los nietos",
+   "Prayer for Siblings": "Oración por los hermanos",
+   "Prayer for Adoption": "Oración por la adopción",
+   "Prayer During Pregnancy": "Oración durante el embarazo",
+   "Prayer for an Unborn Child": "Oración por un niño que va a nacer",
+   "Prayer for New Parents": "Oración por los nuevos padres",
+   "Prayer for Family Unity": "Oración por la unidad familiar",
+   "Prayer After Divorce": "Oración después de un divorcio",
+   "Prayer for Reconciliation": "Oración por la reconciliación",
+   "Prayer for Friendships": "Oración por las amistades",
+   "Prayer for Employment": "Oración para encontrar trabajo",
+   "Prayer While Unemployed": "Oración en el desempleo",
+   "Prayer Before Work": "Oración antes del trabajo",
+   "Prayer before Work": "Oración antes del trabajo",
+   "Prayer After Work": "Oración después del trabajo",
+   "Prayer for Business": "Oración por un negocio",
+   "Prayer for Success": "Oración por el éxito",
+   "Prayer for Financial Wisdom": "Oración por la prudencia con el dinero",
+   "Prayer During Debt": "Oración en las deudas",
+   "Prayer for Generosity": "Oración por la generosidad",
+   "Prayer for Honest Work": "Oración por un trabajo honrado",
+   "Prayer for Employers": "Oración por los empresarios",
+   "Prayer for Employees": "Oración por los trabajadores",
+   "Prayer for Farmers": "Oración por los agricultores",
+   "Prayer for Teachers": "Oración por los maestros",
+   "Prayer for Healthcare Workers": "Oración por el personal sanitario",
+   "Prayer for Emergency Services": "Oración por los servicios de emergencia",
+   "Prayer for Faith": "Oración por la fe",
+   "Prayer for Love of God": "Oración por el amor de Dios",
+   "Prayer for Charity": "Oración por la caridad",
+   "Prayer for Obedience": "Oración por la obediencia",
+   "Prayer for Holiness": "Oración por la santidad",
+   "Prayer for the Holy Spirit": "Oración al Espíritu Santo",
+   "Prayer Before Mass": "Oración antes de misa",
+   "Prayer After Mass": "Oración después de misa",
+   "Prayer Before Eucharistic Adoration": "Oración antes de la adoración eucarística",
+   "Prayer Before Receiving Holy Communion": "Oración antes de comulgar",
+   "Prayer After Holy Communion": "Oración después de comulgar",
+   "Prayer Before Reading Scripture": "Oración antes de leer la Escritura",
+   "Prayer for Vocations": "Oración por las vocaciones",
+   "Prayer for Priests": "Oración por los sacerdotes",
+   "Prayer for Bishops": "Oración por los obispos",
+   "Prayer for the Pope": "Oración por el Papa",
+   "Prayer for Seminarians": "Oración por los seminaristas",
+   "Prayer for Religious Sisters and Brothers": "Oración por las religiosas y los religiosos",
+   "Prayer for Missionaries": "Oración por los misioneros",
+   "Prayer for RCIA Candidates": "Oración por los catecúmenos",
+   "Prayer for Converts": "Oración por los conversos",
+   "Morning Prayer": "Oración de la mañana",
+   "Evening Prayer": "Oración de la noche",
+   "Prayer at Noon": "Oración del mediodía",
+   "Prayer Before Sleep": "Oración antes de dormir",
+   "Prayer Upon Waking": "Oración al despertar",
+   "Prayer Before a Journey": "Oración antes de emprender un viaje",
+   "Prayer After Returning Home": "Oración al volver a casa",
+   "Prayer Before a Meal": "Oración antes de comer",
+   "Prayer Before Meetings": "Oración antes de una reunión",
+   "Prayer Before Studying": "Oración antes de estudiar",
+   "Prayer Before Exercise": "Oración antes de hacer deporte",
+   "Prayer Before Important Events": "Oración antes de un acontecimiento importante",
+   "Prayer for the New Year": "Oración por el año nuevo",
+   "Birthday Prayer": "Oración de cumpleaños",
+   "Anniversary Prayer": "Oración de aniversario",
+   "Prayer at the Death of a Loved One": "Oración ante la muerte de un ser querido",
+   "Prayer for the Bereaved": "Oración por los que están de luto",
+   "Prayer for Widows and Widowers": "Oración por las viudas y los viudos",
+   "Prayer During Mourning": "Oración en el duelo",
+   "Prayer at a Funeral": "Oración en un funeral",
+   "Prayer for the Faithful Departed": "Oración por los fieles difuntos",
+   "Prayer for Souls in Purgatory": "Oración por las almas del purgatorio",
+   "Prayer on an Anniversary of Death": "Oración en el aniversario de una muerte",
+   "Prayer for Peace": "Oración por la paz",
+   "Prayer for Justice": "Oración por la justicia",
+   "Prayer for the Poor": "Oración por los pobres",
+   "Prayer for Refugees": "Oración por los refugiados",
+   "Prayer for the Homeless": "Oración por las personas sin hogar",
+   "Prayer for the Sick": "Oración por los enfermos",
+   "Prayer for Prisoners": "Oración por los presos",
+   "Prayer for World Leaders": "Oración por los gobernantes del mundo",
+   "Prayer for Local Government": "Oración por las autoridades locales",
+   "Prayer for Doctors": "Oración por los médicos",
+   "Prayer for Nurses": "Oración por los enfermeros",
+   "Prayer for Scientists": "Oración por los científicos",
+   "Prayer for the Environment": "Oración por el medio ambiente",
+   "Prayer During War": "Oración en tiempo de guerra",
+   "Prayer During Economic Hardship": "Oración en tiempos de dificultad económica",
+   "Prayer During Pandemics": "Oración en tiempo de pandemia",
+   "Prayer for Advent": "Oración de Adviento",
+   "Prayer for Christmas": "Oración de Navidad",
+   "Prayer for Lent": "Oración de Cuaresma",
+   "Prayer During Holy Week": "Oración en Semana Santa",
+   "Prayer for Palm Sunday": "Oración para el Domingo de Ramos",
+   "Prayer for Holy Thursday": "Oración para el Jueves Santo",
+   "Prayer for Good Friday": "Oración para el Viernes Santo",
+   "Prayer for Holy Saturday": "Oración para el Sábado Santo",
+   "Prayer for Easter": "Oración de Pascua",
+   "Prayer for Pentecost": "Oración de Pentecostés",
+   "Prayer for Ordinary Time": "Oración para el tiempo ordinario",
+   "Prayer for All Saints’ Day": "Oración para el día de Todos los Santos",
+   "Prayer for All Souls’ Day": "Oración para el día de los Fieles Difuntos"
+  },
+  "fr": {
+   "The Sign of the Cross": "Le signe de la croix",
+   "The Hail Mary": "Je vous salue Marie",
+   "The Lord’s Prayer": "Le Notre Père",
+   "Prayers of the Eucharist": "Prières de l’Eucharistie",
+   "The Glory Be": "Gloire au Père",
+   "The Apostles’ Creed": "Le Symbole des Apôtres",
+   "The Nicene Creed": "Le Symbole de Nicée",
+   "The Act of Contrition": "L’acte de contrition",
+   "The Rosary": "Le chapelet",
+   "Prayer for Strength": "Prière pour demander la force",
+   "Prayer for Courage": "Prière pour demander le courage",
+   "Prayer for Perseverance": "Prière pour la persévérance",
+   "Prayer for Endurance": "Prière pour l’endurance",
+   "Prayer During Suffering": "Prière dans la souffrance",
+   "Prayer During Trials": "Prière dans les épreuves",
+   "Prayer During Temptation": "Prière dans la tentation",
+   "Prayer During Spiritual Dryness": "Prière dans la sécheresse spirituelle",
+   "Prayer Against Discouragement": "Prière contre le découragement",
+   "Prayer When Feeling Weak": "Prière quand je me sens faible",
+   "Prayer for Resilience": "Prière pour tenir bon",
+   "Prayer During Persecution": "Prière dans la persécution",
+   "Prayer for Fortitude": "Prière pour le don de force",
+   "Prayer for Self-Control": "Prière pour la maîtrise de soi",
+   "Prayer for Humility": "Prière pour l’humilité",
+   "Prayer for Trust in God": "Prière pour la confiance en Dieu",
+   "Prayer for Confidence in Christ": "Prière pour la confiance dans le Christ",
+   "Prayer for Daily Faithfulness": "Prière pour la fidélité de chaque jour",
+   "Prayer for Depression": "Prière dans la dépression",
+   "Prayer for Anxiety": "Prière dans l’anxiété",
+   "Prayer for Fear": "Prière dans la peur",
+   "Prayer for Panic": "Prière dans la panique",
+   "Prayer for Stress": "Prière dans le stress",
+   "Prayer for Peace of Mind": "Prière pour la paix de l’esprit",
+   "Prayer for Emotional Healing": "Prière pour la guérison intérieure",
+   "Prayer for Loneliness": "Prière dans la solitude",
+   "Prayer for Grief": "Prière dans le deuil",
+   "Prayer for Heartbreak": "Prière quand le cœur est brisé",
+   "Prayer After Betrayal": "Prière après une trahison",
+   "Prayer After Rejection": "Prière après un rejet",
+   "Prayer for Hope": "Prière pour l’espérance",
+   "Prayer for Joy": "Prière pour la joie",
+   "Prayer Against Despair": "Prière contre le désespoir",
+   "Prayer for Contentment": "Prière pour le contentement",
+   "Prayer for Rest": "Prière pour le repos",
+   "Prayer for Better Sleep": "Prière pour mieux dormir",
+   "Prayer During Burnout": "Prière dans l’épuisement",
+   "Prayer for Physical Healing": "Prière pour la guérison du corps",
+   "Prayer Before Surgery": "Prière avant une opération",
+   "Prayer After Surgery": "Prière après une opération",
+   "Prayer During Cancer Treatment": "Prière pendant un traitement contre le cancer",
+   "Prayer During Chronic Illness": "Prière dans la maladie chronique",
+   "Prayer During Hospital Stay": "Prière pendant une hospitalisation",
+   "Prayer for Healing of a Child": "Prière pour la guérison d’un enfant",
+   "Prayer for Healing of a Parent": "Prière pour la guérison d’un parent",
+   "Prayer for Healing of a Spouse": "Prière pour la guérison de son conjoint",
+   "Prayer for Spiritual Healing": "Prière pour la guérison spirituelle",
+   "Prayer for Healing from Addiction": "Prière pour la guérison d’une dépendance",
+   "Prayer for Healing from Trauma": "Prière pour la guérison d’un traumatisme",
+   "Prayer for the Dying": "Prière pour les mourants",
+   "Prayer for Caregivers": "Prière pour les aidants",
+   "Prayer for Wisdom": "Prière pour la sagesse",
+   "Prayer for Discernment": "Prière pour le discernement",
+   "Prayer Before Making a Decision": "Prière avant de prendre une décision",
+   "Prayer for God’s Will": "Prière pour faire la volonté de Dieu",
+   "Prayer Before an Interview": "Prière avant un entretien",
+   "Prayer Before Starting a New Job": "Prière avant de commencer un nouveau travail",
+   "Prayer Before Retirement": "Prière avant la retraite",
+   "Prayer Before University": "Prière avant l’entrée à l’université",
+   "Prayer Before an Exam": "Prière avant un examen",
+   "Prayer Before Moving Home": "Prière avant un déménagement",
+   "Prayer Before Buying a House": "Prière avant d’acheter une maison",
+   "Prayer Before Selling a House": "Prière avant de vendre une maison",
+   "Prayer Before Travelling": "Prière avant un voyage",
+   "Prayer Before a Difficult Conversation": "Prière avant une conversation difficile",
+   "Prayer Before Public Speaking": "Prière avant de parler en public",
+   "Prayer for Good Judgement": "Prière pour le bon jugement",
+   "Prayer for Knowledge": "Prière pour la connaissance",
+   "Prayer for Understanding": "Prière pour l’intelligence",
+   "FORGIVENESS AND MERCY PRAYERS": "Prières de pardon et de miséricorde",
+   "Prayer Before Confession": "Prière avant la confession",
+   "Prayer After Confession": "Prière après la confession",
+   "Prayer for Forgiveness": "Prière pour demander pardon",
+   "Prayer to Forgive Others": "Prière pour pardonner aux autres",
+   "Prayer to Forgive Yourself": "Prière pour se pardonner à soi-même",
+   "Prayer for Mercy": "Prière pour demander miséricorde",
+   "Prayer for Conversion": "Prière pour la conversion",
+   "Prayer for Purity of Heart": "Prière pour la pureté du cœur",
+   "Prayer Against Pride": "Prière contre l’orgueil",
+   "Prayer Against Anger": "Prière contre la colère",
+   "Prayer Against Envy": "Prière contre l’envie",
+   "Prayer Against Greed": "Prière contre l’avarice",
+   "Prayer Against Lust": "Prière contre la luxure",
+   "Prayer Against Sloth": "Prière contre la paresse",
+   "Prayer Against Gluttony": "Prière contre la gourmandise",
+   "Prayer for Protection": "Prière pour demander la protection",
+   "Morning Prayer for Protection": "Prière du matin pour demander la protection",
+   "Evening Prayer for Protection": "Prière du soir pour demander la protection",
+   "Prayer to St. Michael": "Prière à saint Michel",
+   "Prayer to Your Guardian Angel": "Prière à l’ange gardien",
+   "Prayer Against Evil": "Prière contre le mal",
+   "Prayer Against Temptation": "Prière contre la tentation",
+   "Prayer for Safe Travel": "Prière pour un voyage en sécurité",
+   "Prayer During Storms": "Prière pendant un orage",
+   "Prayer During Natural Disasters": "Prière lors des catastrophes naturelles",
+   "Prayer for Internet Safety": "Prière pour la sécurité sur internet",
+   "Prayer for Children": "Prière pour les enfants",
+   "Prayer for the Home": "Prière pour la maison",
+   "Prayer Before Driving": "Prière avant de prendre le volant",
+   "Prayer During Emergencies": "Prière dans une urgence",
+   "Prayer of Thanksgiving": "Prière d’action de grâce",
+   "Prayer of Gratitude": "Prière de gratitude",
+   "Prayer After Receiving Good News": "Prière après une bonne nouvelle",
+   "Prayer After Recovery": "Prière après une guérison",
+   "Prayer Before Meals": "Bénédicité",
+   "Prayer After Meals": "Action de grâce après le repas",
+   "Prayer for Daily Blessings": "Prière pour les bienfaits de chaque jour",
+   "Prayer for Family": "Prière pour la famille",
+   "Prayer for Friends": "Prière pour les amis",
+   "Prayer for God’s Mercy": "Prière pour la miséricorde de Dieu",
+   "Prayer for Creation": "Prière pour la création",
+   "Prayer for Answered Prayer": "Prière pour une prière exaucée",
+   "Prayer During Darkness": "Prière dans la nuit intérieure",
+   "Prayer for New Beginnings": "Prière pour un nouveau départ",
+   "Prayer During Waiting": "Prière dans l’attente",
+   "Prayer When God’s Plan is Unclear": "Prière quand le dessein de Dieu reste obscur",
+   "Prayer for Encouragement": "Prière pour reprendre courage",
+   "Prayer for Optimism": "Prière pour un regard confiant",
+   "Prayer for Renewal": "Prière pour le renouveau",
+   "Prayer for Inner Peace": "Prière pour la paix intérieure",
+   "Prayer for Marriage": "Prière pour le mariage",
+   "Prayer for Husband": "Prière pour son mari",
+   "Prayer for Wife": "Prière pour son épouse",
+   "Prayer for Parents": "Prière pour les parents",
+   "Prayer for Grandparents": "Prière pour les grands-parents",
+   "Prayer for Grandchildren": "Prière pour les petits-enfants",
+   "Prayer for Siblings": "Prière pour les frères et sœurs",
+   "Prayer for Adoption": "Prière pour l’adoption",
+   "Prayer During Pregnancy": "Prière pendant la grossesse",
+   "Prayer for an Unborn Child": "Prière pour un enfant à naître",
+   "Prayer for New Parents": "Prière pour les jeunes parents",
+   "Prayer for Family Unity": "Prière pour l’unité de la famille",
+   "Prayer After Divorce": "Prière après un divorce",
+   "Prayer for Reconciliation": "Prière pour la réconciliation",
+   "Prayer for Friendships": "Prière pour les amitiés",
+   "Prayer for Employment": "Prière pour trouver du travail",
+   "Prayer While Unemployed": "Prière pendant le chômage",
+   "Prayer Before Work": "Prière avant le travail",
+   "Prayer before Work": "Prière avant le travail",
+   "Prayer After Work": "Prière après le travail",
+   "Prayer for Business": "Prière pour une entreprise",
+   "Prayer for Success": "Prière pour la réussite",
+   "Prayer for Financial Wisdom": "Prière pour la sagesse dans les finances",
+   "Prayer During Debt": "Prière dans l’endettement",
+   "Prayer for Generosity": "Prière pour la générosité",
+   "Prayer for Honest Work": "Prière pour un travail honnête",
+   "Prayer for Employers": "Prière pour les employeurs",
+   "Prayer for Employees": "Prière pour les salariés",
+   "Prayer for Farmers": "Prière pour les agriculteurs",
+   "Prayer for Teachers": "Prière pour les enseignants",
+   "Prayer for Healthcare Workers": "Prière pour les soignants",
+   "Prayer for Emergency Services": "Prière pour les services de secours",
+   "Prayer for Faith": "Prière pour la foi",
+   "Prayer for Love of God": "Prière pour l’amour de Dieu",
+   "Prayer for Charity": "Prière pour la charité",
+   "Prayer for Obedience": "Prière pour l’obéissance",
+   "Prayer for Holiness": "Prière pour la sainteté",
+   "Prayer for the Holy Spirit": "Prière à l’Esprit Saint",
+   "Prayer Before Mass": "Prière avant la messe",
+   "Prayer After Mass": "Prière après la messe",
+   "Prayer Before Eucharistic Adoration": "Prière avant l’adoration eucharistique",
+   "Prayer Before Receiving Holy Communion": "Prière avant la communion",
+   "Prayer After Holy Communion": "Prière après la communion",
+   "Prayer Before Reading Scripture": "Prière avant de lire l’Écriture",
+   "Prayer for Vocations": "Prière pour les vocations",
+   "Prayer for Priests": "Prière pour les prêtres",
+   "Prayer for Bishops": "Prière pour les évêques",
+   "Prayer for the Pope": "Prière pour le Pape",
+   "Prayer for Seminarians": "Prière pour les séminaristes",
+   "Prayer for Religious Sisters and Brothers": "Prière pour les religieuses et les religieux",
+   "Prayer for Missionaries": "Prière pour les missionnaires",
+   "Prayer for RCIA Candidates": "Prière pour les catéchumènes",
+   "Prayer for Converts": "Prière pour les convertis",
+   "Morning Prayer": "Prière du matin",
+   "Evening Prayer": "Prière du soir",
+   "Prayer at Noon": "Prière de midi",
+   "Prayer Before Sleep": "Prière avant de dormir",
+   "Prayer Upon Waking": "Prière au réveil",
+   "Prayer Before a Journey": "Prière avant de prendre la route",
+   "Prayer After Returning Home": "Prière au retour à la maison",
+   "Prayer Before a Meal": "Prière avant le repas",
+   "Prayer Before Meetings": "Prière avant une réunion",
+   "Prayer Before Studying": "Prière avant d’étudier",
+   "Prayer Before Exercise": "Prière avant le sport",
+   "Prayer Before Important Events": "Prière avant un événement important",
+   "Prayer for the New Year": "Prière pour la nouvelle année",
+   "Birthday Prayer": "Prière d’anniversaire",
+   "Anniversary Prayer": "Prière pour un anniversaire de mariage",
+   "Prayer at the Death of a Loved One": "Prière à la mort d’un proche",
+   "Prayer for the Bereaved": "Prière pour les personnes en deuil",
+   "Prayer for Widows and Widowers": "Prière pour les veuves et les veufs",
+   "Prayer During Mourning": "Prière pendant le deuil",
+   "Prayer at a Funeral": "Prière lors des obsèques",
+   "Prayer for the Faithful Departed": "Prière pour les fidèles défunts",
+   "Prayer for Souls in Purgatory": "Prière pour les âmes du purgatoire",
+   "Prayer on an Anniversary of Death": "Prière pour l’anniversaire d’un décès",
+   "Prayer for Peace": "Prière pour la paix",
+   "Prayer for Justice": "Prière pour la justice",
+   "Prayer for the Poor": "Prière pour les pauvres",
+   "Prayer for Refugees": "Prière pour les réfugiés",
+   "Prayer for the Homeless": "Prière pour les sans-abri",
+   "Prayer for the Sick": "Prière pour les malades",
+   "Prayer for Prisoners": "Prière pour les prisonniers",
+   "Prayer for World Leaders": "Prière pour les dirigeants du monde",
+   "Prayer for Local Government": "Prière pour les élus locaux",
+   "Prayer for Doctors": "Prière pour les médecins",
+   "Prayer for Nurses": "Prière pour les infirmiers",
+   "Prayer for Scientists": "Prière pour les scientifiques",
+   "Prayer for the Environment": "Prière pour l’environnement",
+   "Prayer During War": "Prière en temps de guerre",
+   "Prayer During Economic Hardship": "Prière dans les difficultés économiques",
+   "Prayer During Pandemics": "Prière en temps de pandémie",
+   "Prayer for Advent": "Prière pour l’Avent",
+   "Prayer for Christmas": "Prière pour Noël",
+   "Prayer for Lent": "Prière pour le Carême",
+   "Prayer During Holy Week": "Prière pendant la Semaine sainte",
+   "Prayer for Palm Sunday": "Prière pour le dimanche des Rameaux",
+   "Prayer for Holy Thursday": "Prière pour le Jeudi saint",
+   "Prayer for Good Friday": "Prière pour le Vendredi saint",
+   "Prayer for Holy Saturday": "Prière pour le Samedi saint",
+   "Prayer for Easter": "Prière pour Pâques",
+   "Prayer for Pentecost": "Prière pour la Pentecôte",
+   "Prayer for Ordinary Time": "Prière pour le temps ordinaire",
+   "Prayer for All Saints’ Day": "Prière pour la Toussaint",
+   "Prayer for All Souls’ Day": "Prière pour le jour des défunts"
+  },
+  "pt": {
+   "The Sign of the Cross": "O sinal da cruz",
+   "The Hail Mary": "A Ave-Maria",
+   "The Lord’s Prayer": "O Pai-Nosso",
+   "Prayers of the Eucharist": "Orações da Eucaristia",
+   "The Glory Be": "O Glória",
+   "The Apostles’ Creed": "O Credo dos Apóstolos",
+   "The Nicene Creed": "O Credo Niceno",
+   "The Act of Contrition": "O ato de contrição",
+   "The Rosary": "O Rosário",
+   "Prayer for Strength": "Oração para pedir força",
+   "Prayer for Courage": "Oração para pedir coragem",
+   "Prayer for Perseverance": "Oração pela perseverança",
+   "Prayer for Endurance": "Oração pela resistência",
+   "Prayer During Suffering": "Oração no sofrimento",
+   "Prayer During Trials": "Oração nas provações",
+   "Prayer During Temptation": "Oração na tentação",
+   "Prayer During Spiritual Dryness": "Oração na aridez espiritual",
+   "Prayer Against Discouragement": "Oração contra o desânimo",
+   "Prayer When Feeling Weak": "Oração quando me sinto fraco",
+   "Prayer for Resilience": "Oração para não desistir",
+   "Prayer During Persecution": "Oração na perseguição",
+   "Prayer for Fortitude": "Oração pelo dom da fortaleza",
+   "Prayer for Self-Control": "Oração pelo domínio de si",
+   "Prayer for Humility": "Oração pela humildade",
+   "Prayer for Trust in God": "Oração pela confiança em Deus",
+   "Prayer for Confidence in Christ": "Oração pela confiança em Cristo",
+   "Prayer for Daily Faithfulness": "Oração pela fidelidade de cada dia",
+   "Prayer for Depression": "Oração na depressão",
+   "Prayer for Anxiety": "Oração na ansiedade",
+   "Prayer for Fear": "Oração no medo",
+   "Prayer for Panic": "Oração no pânico",
+   "Prayer for Stress": "Oração no stress",
+   "Prayer for Peace of Mind": "Oração pela paz de espírito",
+   "Prayer for Emotional Healing": "Oração pela cura emocional",
+   "Prayer for Loneliness": "Oração na solidão",
+   "Prayer for Grief": "Oração no luto",
+   "Prayer for Heartbreak": "Oração com o coração partido",
+   "Prayer After Betrayal": "Oração depois de uma traição",
+   "Prayer After Rejection": "Oração depois de uma rejeição",
+   "Prayer for Hope": "Oração pela esperança",
+   "Prayer for Joy": "Oração pela alegria",
+   "Prayer Against Despair": "Oração contra o desespero",
+   "Prayer for Contentment": "Oração pelo contentamento",
+   "Prayer for Rest": "Oração pelo descanso",
+   "Prayer for Better Sleep": "Oração para dormir melhor",
+   "Prayer During Burnout": "Oração no esgotamento",
+   "Prayer for Physical Healing": "Oração pela cura física",
+   "Prayer Before Surgery": "Oração antes de uma cirurgia",
+   "Prayer After Surgery": "Oração depois de uma cirurgia",
+   "Prayer During Cancer Treatment": "Oração durante o tratamento do cancro",
+   "Prayer During Chronic Illness": "Oração na doença crónica",
+   "Prayer During Hospital Stay": "Oração durante um internamento",
+   "Prayer for Healing of a Child": "Oração pela cura de um filho",
+   "Prayer for Healing of a Parent": "Oração pela cura de um pai ou de uma mãe",
+   "Prayer for Healing of a Spouse": "Oração pela cura do cônjuge",
+   "Prayer for Spiritual Healing": "Oração pela cura espiritual",
+   "Prayer for Healing from Addiction": "Oração pela cura de uma dependência",
+   "Prayer for Healing from Trauma": "Oração pela cura de um trauma",
+   "Prayer for the Dying": "Oração pelos moribundos",
+   "Prayer for Caregivers": "Oração pelos cuidadores",
+   "Prayer for Wisdom": "Oração pela sabedoria",
+   "Prayer for Discernment": "Oração pelo discernimento",
+   "Prayer Before Making a Decision": "Oração antes de tomar uma decisão",
+   "Prayer for God’s Will": "Oração para fazer a vontade de Deus",
+   "Prayer Before an Interview": "Oração antes de uma entrevista",
+   "Prayer Before Starting a New Job": "Oração antes de começar um novo trabalho",
+   "Prayer Before Retirement": "Oração antes da reforma",
+   "Prayer Before University": "Oração antes de entrar na universidade",
+   "Prayer Before an Exam": "Oração antes de um exame",
+   "Prayer Before Moving Home": "Oração antes de uma mudança de casa",
+   "Prayer Before Buying a House": "Oração antes de comprar uma casa",
+   "Prayer Before Selling a House": "Oração antes de vender uma casa",
+   "Prayer Before Travelling": "Oração antes de uma viagem",
+   "Prayer Before a Difficult Conversation": "Oração antes de uma conversa difícil",
+   "Prayer Before Public Speaking": "Oração antes de falar em público",
+   "Prayer for Good Judgement": "Oração pelo bom discernimento",
+   "Prayer for Knowledge": "Oração pelo conhecimento",
+   "Prayer for Understanding": "Oração pelo entendimento",
+   "FORGIVENESS AND MERCY PRAYERS": "Orações de perdão e misericórdia",
+   "Prayer Before Confession": "Oração antes da confissão",
+   "Prayer After Confession": "Oração depois da confissão",
+   "Prayer for Forgiveness": "Oração para pedir perdão",
+   "Prayer to Forgive Others": "Oração para perdoar aos outros",
+   "Prayer to Forgive Yourself": "Oração para se perdoar a si mesmo",
+   "Prayer for Mercy": "Oração para pedir misericórdia",
+   "Prayer for Conversion": "Oração pela conversão",
+   "Prayer for Purity of Heart": "Oração pela pureza de coração",
+   "Prayer Against Pride": "Oração contra a soberba",
+   "Prayer Against Anger": "Oração contra a ira",
+   "Prayer Against Envy": "Oração contra a inveja",
+   "Prayer Against Greed": "Oração contra a avareza",
+   "Prayer Against Lust": "Oração contra a luxúria",
+   "Prayer Against Sloth": "Oração contra a preguiça",
+   "Prayer Against Gluttony": "Oração contra a gula",
+   "Prayer for Protection": "Oração para pedir proteção",
+   "Morning Prayer for Protection": "Oração da manhã para pedir proteção",
+   "Evening Prayer for Protection": "Oração da noite para pedir proteção",
+   "Prayer to St. Michael": "Oração a São Miguel",
+   "Prayer to Your Guardian Angel": "Oração ao anjo da guarda",
+   "Prayer Against Evil": "Oração contra o mal",
+   "Prayer Against Temptation": "Oração contra a tentação",
+   "Prayer for Safe Travel": "Oração por uma viagem segura",
+   "Prayer During Storms": "Oração durante uma tempestade",
+   "Prayer During Natural Disasters": "Oração nas catástrofes naturais",
+   "Prayer for Internet Safety": "Oração pela segurança na internet",
+   "Prayer for Children": "Oração pelos filhos",
+   "Prayer for the Home": "Oração pelo lar",
+   "Prayer Before Driving": "Oração antes de conduzir",
+   "Prayer During Emergencies": "Oração numa emergência",
+   "Prayer of Thanksgiving": "Oração de ação de graças",
+   "Prayer of Gratitude": "Oração de gratidão",
+   "Prayer After Receiving Good News": "Oração ao receber uma boa notícia",
+   "Prayer After Recovery": "Oração depois de uma recuperação",
+   "Prayer Before Meals": "Oração antes das refeições",
+   "Prayer After Meals": "Oração depois das refeições",
+   "Prayer for Daily Blessings": "Oração pelas bênçãos de cada dia",
+   "Prayer for Family": "Oração pela família",
+   "Prayer for Friends": "Oração pelos amigos",
+   "Prayer for God’s Mercy": "Oração pela misericórdia de Deus",
+   "Prayer for Creation": "Oração pela criação",
+   "Prayer for Answered Prayer": "Oração por uma oração atendida",
+   "Prayer During Darkness": "Oração na escuridão",
+   "Prayer for New Beginnings": "Oração por um novo começo",
+   "Prayer During Waiting": "Oração na espera",
+   "Prayer When God’s Plan is Unclear": "Oração quando o plano de Deus não é claro",
+   "Prayer for Encouragement": "Oração para ganhar ânimo",
+   "Prayer for Optimism": "Oração por um olhar confiante",
+   "Prayer for Renewal": "Oração pela renovação",
+   "Prayer for Inner Peace": "Oração pela paz interior",
+   "Prayer for Marriage": "Oração pelo matrimónio",
+   "Prayer for Husband": "Oração pelo marido",
+   "Prayer for Wife": "Oração pela esposa",
+   "Prayer for Parents": "Oração pelos pais",
+   "Prayer for Grandparents": "Oração pelos avós",
+   "Prayer for Grandchildren": "Oração pelos netos",
+   "Prayer for Siblings": "Oração pelos irmãos",
+   "Prayer for Adoption": "Oração pela adoção",
+   "Prayer During Pregnancy": "Oração durante a gravidez",
+   "Prayer for an Unborn Child": "Oração por uma criança que vai nascer",
+   "Prayer for New Parents": "Oração pelos novos pais",
+   "Prayer for Family Unity": "Oração pela unidade da família",
+   "Prayer After Divorce": "Oração depois de um divórcio",
+   "Prayer for Reconciliation": "Oração pela reconciliação",
+   "Prayer for Friendships": "Oração pelas amizades",
+   "Prayer for Employment": "Oração para encontrar trabalho",
+   "Prayer While Unemployed": "Oração no desemprego",
+   "Prayer Before Work": "Oração antes do trabalho",
+   "Prayer before Work": "Oração antes do trabalho",
+   "Prayer After Work": "Oração depois do trabalho",
+   "Prayer for Business": "Oração por um negócio",
+   "Prayer for Success": "Oração pelo êxito",
+   "Prayer for Financial Wisdom": "Oração pela sabedoria nas finanças",
+   "Prayer During Debt": "Oração nas dívidas",
+   "Prayer for Generosity": "Oração pela generosidade",
+   "Prayer for Honest Work": "Oração por um trabalho honesto",
+   "Prayer for Employers": "Oração pelos empregadores",
+   "Prayer for Employees": "Oração pelos trabalhadores",
+   "Prayer for Farmers": "Oração pelos agricultores",
+   "Prayer for Teachers": "Oração pelos professores",
+   "Prayer for Healthcare Workers": "Oração pelos profissionais de saúde",
+   "Prayer for Emergency Services": "Oração pelos serviços de emergência",
+   "Prayer for Faith": "Oração pela fé",
+   "Prayer for Love of God": "Oração pelo amor de Deus",
+   "Prayer for Charity": "Oração pela caridade",
+   "Prayer for Obedience": "Oração pela obediência",
+   "Prayer for Holiness": "Oração pela santidade",
+   "Prayer for the Holy Spirit": "Oração ao Espírito Santo",
+   "Prayer Before Mass": "Oração antes da Missa",
+   "Prayer After Mass": "Oração depois da Missa",
+   "Prayer Before Eucharistic Adoration": "Oração antes da adoração eucarística",
+   "Prayer Before Receiving Holy Communion": "Oração antes da Comunhão",
+   "Prayer After Holy Communion": "Oração depois da Comunhão",
+   "Prayer Before Reading Scripture": "Oração antes de ler a Escritura",
+   "Prayer for Vocations": "Oração pelas vocações",
+   "Prayer for Priests": "Oração pelos sacerdotes",
+   "Prayer for Bishops": "Oração pelos bispos",
+   "Prayer for the Pope": "Oração pelo Papa",
+   "Prayer for Seminarians": "Oração pelos seminaristas",
+   "Prayer for Religious Sisters and Brothers": "Oração pelas religiosas e pelos religiosos",
+   "Prayer for Missionaries": "Oração pelos missionários",
+   "Prayer for RCIA Candidates": "Oração pelos catecúmenos",
+   "Prayer for Converts": "Oração pelos convertidos",
+   "Morning Prayer": "Oração da manhã",
+   "Evening Prayer": "Oração da noite",
+   "Prayer at Noon": "Oração do meio-dia",
+   "Prayer Before Sleep": "Oração antes de dormir",
+   "Prayer Upon Waking": "Oração ao acordar",
+   "Prayer Before a Journey": "Oração antes de partir em viagem",
+   "Prayer After Returning Home": "Oração ao voltar para casa",
+   "Prayer Before a Meal": "Oração antes da refeição",
+   "Prayer Before Meetings": "Oração antes de uma reunião",
+   "Prayer Before Studying": "Oração antes de estudar",
+   "Prayer Before Exercise": "Oração antes do exercício físico",
+   "Prayer Before Important Events": "Oração antes de um acontecimento importante",
+   "Prayer for the New Year": "Oração pelo ano novo",
+   "Birthday Prayer": "Oração de aniversário",
+   "Anniversary Prayer": "Oração de aniversário de casamento",
+   "Prayer at the Death of a Loved One": "Oração pela morte de um ente querido",
+   "Prayer for the Bereaved": "Oração pelos que estão de luto",
+   "Prayer for Widows and Widowers": "Oração pelas viúvas e pelos viúvos",
+   "Prayer During Mourning": "Oração durante o luto",
+   "Prayer at a Funeral": "Oração num funeral",
+   "Prayer for the Faithful Departed": "Oração pelos fiéis defuntos",
+   "Prayer for Souls in Purgatory": "Oração pelas almas do purgatório",
+   "Prayer on an Anniversary of Death": "Oração no aniversário de um falecimento",
+   "Prayer for Peace": "Oração pela paz",
+   "Prayer for Justice": "Oração pela justiça",
+   "Prayer for the Poor": "Oração pelos pobres",
+   "Prayer for Refugees": "Oração pelos refugiados",
+   "Prayer for the Homeless": "Oração pelos sem-abrigo",
+   "Prayer for the Sick": "Oração pelos doentes",
+   "Prayer for Prisoners": "Oração pelos presos",
+   "Prayer for World Leaders": "Oração pelos governantes do mundo",
+   "Prayer for Local Government": "Oração pelas autoridades locais",
+   "Prayer for Doctors": "Oração pelos médicos",
+   "Prayer for Nurses": "Oração pelos enfermeiros",
+   "Prayer for Scientists": "Oração pelos cientistas",
+   "Prayer for the Environment": "Oração pelo ambiente",
+   "Prayer During War": "Oração em tempo de guerra",
+   "Prayer During Economic Hardship": "Oração nas dificuldades económicas",
+   "Prayer During Pandemics": "Oração em tempo de pandemia",
+   "Prayer for Advent": "Oração do Advento",
+   "Prayer for Christmas": "Oração de Natal",
+   "Prayer for Lent": "Oração da Quaresma",
+   "Prayer During Holy Week": "Oração na Semana Santa",
+   "Prayer for Palm Sunday": "Oração para o Domingo de Ramos",
+   "Prayer for Holy Thursday": "Oração para Quinta-feira Santa",
+   "Prayer for Good Friday": "Oração para Sexta-feira Santa",
+   "Prayer for Holy Saturday": "Oração para Sábado Santo",
+   "Prayer for Easter": "Oração da Páscoa",
+   "Prayer for Pentecost": "Oração do Pentecostes",
+   "Prayer for Ordinary Time": "Oração para o tempo comum",
+   "Prayer for All Saints’ Day": "Oração para o dia de Todos os Santos",
+   "Prayer for All Souls’ Day": "Oração para o dia de Fiéis Defuntos"
+  },
+  "it": {
+   "The Sign of the Cross": "Il segno della croce",
+   "The Hail Mary": "L’Ave Maria",
+   "The Lord’s Prayer": "Il Padre nostro",
+   "Prayers of the Eucharist": "Preghiere dell’Eucaristia",
+   "The Glory Be": "Il Gloria",
+   "The Apostles’ Creed": "Il Simbolo degli Apostoli",
+   "The Nicene Creed": "Il Simbolo niceno",
+   "The Act of Contrition": "L’atto di dolore",
+   "The Rosary": "Il Rosario",
+   "Prayer for Strength": "Preghiera per chiedere forza",
+   "Prayer for Courage": "Preghiera per chiedere coraggio",
+   "Prayer for Perseverance": "Preghiera per la perseveranza",
+   "Prayer for Endurance": "Preghiera per la resistenza",
+   "Prayer During Suffering": "Preghiera nella sofferenza",
+   "Prayer During Trials": "Preghiera nelle prove",
+   "Prayer During Temptation": "Preghiera nella tentazione",
+   "Prayer During Spiritual Dryness": "Preghiera nell’aridità spirituale",
+   "Prayer Against Discouragement": "Preghiera contro lo scoraggiamento",
+   "Prayer When Feeling Weak": "Preghiera quando mi sento debole",
+   "Prayer for Resilience": "Preghiera per non arrendersi",
+   "Prayer During Persecution": "Preghiera nella persecuzione",
+   "Prayer for Fortitude": "Preghiera per il dono della fortezza",
+   "Prayer for Self-Control": "Preghiera per il dominio di sé",
+   "Prayer for Humility": "Preghiera per l’umiltà",
+   "Prayer for Trust in God": "Preghiera per la fiducia in Dio",
+   "Prayer for Confidence in Christ": "Preghiera per la fiducia in Cristo",
+   "Prayer for Daily Faithfulness": "Preghiera per la fedeltà di ogni giorno",
+   "Prayer for Depression": "Preghiera nella depressione",
+   "Prayer for Anxiety": "Preghiera nell’ansia",
+   "Prayer for Fear": "Preghiera nella paura",
+   "Prayer for Panic": "Preghiera nel panico",
+   "Prayer for Stress": "Preghiera nello stress",
+   "Prayer for Peace of Mind": "Preghiera per la serenità",
+   "Prayer for Emotional Healing": "Preghiera per la guarigione interiore",
+   "Prayer for Loneliness": "Preghiera nella solitudine",
+   "Prayer for Grief": "Preghiera nel lutto",
+   "Prayer for Heartbreak": "Preghiera con il cuore spezzato",
+   "Prayer After Betrayal": "Preghiera dopo un tradimento",
+   "Prayer After Rejection": "Preghiera dopo un rifiuto",
+   "Prayer for Hope": "Preghiera per la speranza",
+   "Prayer for Joy": "Preghiera per la gioia",
+   "Prayer Against Despair": "Preghiera contro la disperazione",
+   "Prayer for Contentment": "Preghiera per la contentezza",
+   "Prayer for Rest": "Preghiera per il riposo",
+   "Prayer for Better Sleep": "Preghiera per dormire meglio",
+   "Prayer During Burnout": "Preghiera nell’esaurimento",
+   "Prayer for Physical Healing": "Preghiera per la guarigione fisica",
+   "Prayer Before Surgery": "Preghiera prima di un intervento",
+   "Prayer After Surgery": "Preghiera dopo un intervento",
+   "Prayer During Cancer Treatment": "Preghiera durante la cura del cancro",
+   "Prayer During Chronic Illness": "Preghiera nella malattia cronica",
+   "Prayer During Hospital Stay": "Preghiera durante un ricovero",
+   "Prayer for Healing of a Child": "Preghiera per la guarigione di un figlio",
+   "Prayer for Healing of a Parent": "Preghiera per la guarigione di un genitore",
+   "Prayer for Healing of a Spouse": "Preghiera per la guarigione del coniuge",
+   "Prayer for Spiritual Healing": "Preghiera per la guarigione spirituale",
+   "Prayer for Healing from Addiction": "Preghiera per la guarigione da una dipendenza",
+   "Prayer for Healing from Trauma": "Preghiera per la guarigione da un trauma",
+   "Prayer for the Dying": "Preghiera per i moribondi",
+   "Prayer for Caregivers": "Preghiera per chi assiste i malati",
+   "Prayer for Wisdom": "Preghiera per la sapienza",
+   "Prayer for Discernment": "Preghiera per il discernimento",
+   "Prayer Before Making a Decision": "Preghiera prima di prendere una decisione",
+   "Prayer for God’s Will": "Preghiera per compiere la volontà di Dio",
+   "Prayer Before an Interview": "Preghiera prima di un colloquio",
+   "Prayer Before Starting a New Job": "Preghiera prima di iniziare un nuovo lavoro",
+   "Prayer Before Retirement": "Preghiera prima della pensione",
+   "Prayer Before University": "Preghiera prima dell’università",
+   "Prayer Before an Exam": "Preghiera prima di un esame",
+   "Prayer Before Moving Home": "Preghiera prima di un trasloco",
+   "Prayer Before Buying a House": "Preghiera prima di comprare casa",
+   "Prayer Before Selling a House": "Preghiera prima di vendere casa",
+   "Prayer Before Travelling": "Preghiera prima di un viaggio",
+   "Prayer Before a Difficult Conversation": "Preghiera prima di una conversazione difficile",
+   "Prayer Before Public Speaking": "Preghiera prima di parlare in pubblico",
+   "Prayer for Good Judgement": "Preghiera per il buon giudizio",
+   "Prayer for Knowledge": "Preghiera per la conoscenza",
+   "Prayer for Understanding": "Preghiera per l’intelletto",
+   "FORGIVENESS AND MERCY PRAYERS": "Preghiere di perdono e misericordia",
+   "Prayer Before Confession": "Preghiera prima della confessione",
+   "Prayer After Confession": "Preghiera dopo la confessione",
+   "Prayer for Forgiveness": "Preghiera per chiedere perdono",
+   "Prayer to Forgive Others": "Preghiera per perdonare gli altri",
+   "Prayer to Forgive Yourself": "Preghiera per perdonare se stessi",
+   "Prayer for Mercy": "Preghiera per chiedere misericordia",
+   "Prayer for Conversion": "Preghiera per la conversione",
+   "Prayer for Purity of Heart": "Preghiera per la purezza di cuore",
+   "Prayer Against Pride": "Preghiera contro la superbia",
+   "Prayer Against Anger": "Preghiera contro l’ira",
+   "Prayer Against Envy": "Preghiera contro l’invidia",
+   "Prayer Against Greed": "Preghiera contro l’avarizia",
+   "Prayer Against Lust": "Preghiera contro la lussuria",
+   "Prayer Against Sloth": "Preghiera contro l’accidia",
+   "Prayer Against Gluttony": "Preghiera contro la gola",
+   "Prayer for Protection": "Preghiera per chiedere protezione",
+   "Morning Prayer for Protection": "Preghiera del mattino per chiedere protezione",
+   "Evening Prayer for Protection": "Preghiera della sera per chiedere protezione",
+   "Prayer to St. Michael": "Preghiera a san Michele",
+   "Prayer to Your Guardian Angel": "Preghiera all’angelo custode",
+   "Prayer Against Evil": "Preghiera contro il male",
+   "Prayer Against Temptation": "Preghiera contro la tentazione",
+   "Prayer for Safe Travel": "Preghiera per un viaggio sicuro",
+   "Prayer During Storms": "Preghiera durante un temporale",
+   "Prayer During Natural Disasters": "Preghiera nelle calamità naturali",
+   "Prayer for Internet Safety": "Preghiera per la sicurezza in rete",
+   "Prayer for Children": "Preghiera per i figli",
+   "Prayer for the Home": "Preghiera per la casa",
+   "Prayer Before Driving": "Preghiera prima di mettersi alla guida",
+   "Prayer During Emergencies": "Preghiera in un’emergenza",
+   "Prayer of Thanksgiving": "Preghiera di ringraziamento",
+   "Prayer of Gratitude": "Preghiera di gratitudine",
+   "Prayer After Receiving Good News": "Preghiera dopo una bella notizia",
+   "Prayer After Recovery": "Preghiera dopo la guarigione",
+   "Prayer Before Meals": "Preghiera prima dei pasti",
+   "Prayer After Meals": "Preghiera dopo i pasti",
+   "Prayer for Daily Blessings": "Preghiera per i doni di ogni giorno",
+   "Prayer for Family": "Preghiera per la famiglia",
+   "Prayer for Friends": "Preghiera per gli amici",
+   "Prayer for God’s Mercy": "Preghiera per la misericordia di Dio",
+   "Prayer for Creation": "Preghiera per il creato",
+   "Prayer for Answered Prayer": "Preghiera per una preghiera esaudita",
+   "Prayer During Darkness": "Preghiera nel buio",
+   "Prayer for New Beginnings": "Preghiera per un nuovo inizio",
+   "Prayer During Waiting": "Preghiera nell’attesa",
+   "Prayer When God’s Plan is Unclear": "Preghiera quando il disegno di Dio non è chiaro",
+   "Prayer for Encouragement": "Preghiera per ritrovare coraggio",
+   "Prayer for Optimism": "Preghiera per uno sguardo fiducioso",
+   "Prayer for Renewal": "Preghiera per il rinnovamento",
+   "Prayer for Inner Peace": "Preghiera per la pace interiore",
+   "Prayer for Marriage": "Preghiera per il matrimonio",
+   "Prayer for Husband": "Preghiera per il marito",
+   "Prayer for Wife": "Preghiera per la moglie",
+   "Prayer for Parents": "Preghiera per i genitori",
+   "Prayer for Grandparents": "Preghiera per i nonni",
+   "Prayer for Grandchildren": "Preghiera per i nipoti",
+   "Prayer for Siblings": "Preghiera per i fratelli e le sorelle",
+   "Prayer for Adoption": "Preghiera per l’adozione",
+   "Prayer During Pregnancy": "Preghiera durante la gravidanza",
+   "Prayer for an Unborn Child": "Preghiera per un bambino che deve nascere",
+   "Prayer for New Parents": "Preghiera per i neogenitori",
+   "Prayer for Family Unity": "Preghiera per l’unità della famiglia",
+   "Prayer After Divorce": "Preghiera dopo un divorzio",
+   "Prayer for Reconciliation": "Preghiera per la riconciliazione",
+   "Prayer for Friendships": "Preghiera per le amicizie",
+   "Prayer for Employment": "Preghiera per trovare lavoro",
+   "Prayer While Unemployed": "Preghiera nella disoccupazione",
+   "Prayer Before Work": "Preghiera prima del lavoro",
+   "Prayer before Work": "Preghiera prima del lavoro",
+   "Prayer After Work": "Preghiera dopo il lavoro",
+   "Prayer for Business": "Preghiera per un’attività",
+   "Prayer for Success": "Preghiera per la buona riuscita",
+   "Prayer for Financial Wisdom": "Preghiera per la saggezza nelle finanze",
+   "Prayer During Debt": "Preghiera nei debiti",
+   "Prayer for Generosity": "Preghiera per la generosità",
+   "Prayer for Honest Work": "Preghiera per un lavoro onesto",
+   "Prayer for Employers": "Preghiera per i datori di lavoro",
+   "Prayer for Employees": "Preghiera per i lavoratori",
+   "Prayer for Farmers": "Preghiera per gli agricoltori",
+   "Prayer for Teachers": "Preghiera per gli insegnanti",
+   "Prayer for Healthcare Workers": "Preghiera per gli operatori sanitari",
+   "Prayer for Emergency Services": "Preghiera per i soccorritori",
+   "Prayer for Faith": "Preghiera per la fede",
+   "Prayer for Love of God": "Preghiera per l’amore di Dio",
+   "Prayer for Charity": "Preghiera per la carità",
+   "Prayer for Obedience": "Preghiera per l’obbedienza",
+   "Prayer for Holiness": "Preghiera per la santità",
+   "Prayer for the Holy Spirit": "Preghiera allo Spirito Santo",
+   "Prayer Before Mass": "Preghiera prima della Messa",
+   "Prayer After Mass": "Preghiera dopo la Messa",
+   "Prayer Before Eucharistic Adoration": "Preghiera prima dell’adorazione eucaristica",
+   "Prayer Before Receiving Holy Communion": "Preghiera prima della Comunione",
+   "Prayer After Holy Communion": "Preghiera dopo la Comunione",
+   "Prayer Before Reading Scripture": "Preghiera prima di leggere la Scrittura",
+   "Prayer for Vocations": "Preghiera per le vocazioni",
+   "Prayer for Priests": "Preghiera per i sacerdoti",
+   "Prayer for Bishops": "Preghiera per i vescovi",
+   "Prayer for the Pope": "Preghiera per il Papa",
+   "Prayer for Seminarians": "Preghiera per i seminaristi",
+   "Prayer for Religious Sisters and Brothers": "Preghiera per le religiose e i religiosi",
+   "Prayer for Missionaries": "Preghiera per i missionari",
+   "Prayer for RCIA Candidates": "Preghiera per i catecumeni",
+   "Prayer for Converts": "Preghiera per i convertiti",
+   "Morning Prayer": "Preghiera del mattino",
+   "Evening Prayer": "Preghiera della sera",
+   "Prayer at Noon": "Preghiera di mezzogiorno",
+   "Prayer Before Sleep": "Preghiera prima di dormire",
+   "Prayer Upon Waking": "Preghiera al risveglio",
+   "Prayer Before a Journey": "Preghiera prima di mettersi in cammino",
+   "Prayer After Returning Home": "Preghiera al ritorno a casa",
+   "Prayer Before a Meal": "Preghiera prima del pasto",
+   "Prayer Before Meetings": "Preghiera prima di una riunione",
+   "Prayer Before Studying": "Preghiera prima di studiare",
+   "Prayer Before Exercise": "Preghiera prima dell’attività fisica",
+   "Prayer Before Important Events": "Preghiera prima di un evento importante",
+   "Prayer for the New Year": "Preghiera per il nuovo anno",
+   "Birthday Prayer": "Preghiera per il compleanno",
+   "Anniversary Prayer": "Preghiera per un anniversario",
+   "Prayer at the Death of a Loved One": "Preghiera per la morte di una persona cara",
+   "Prayer for the Bereaved": "Preghiera per chi è nel lutto",
+   "Prayer for Widows and Widowers": "Preghiera per le vedove e i vedovi",
+   "Prayer During Mourning": "Preghiera durante il lutto",
+   "Prayer at a Funeral": "Preghiera a un funerale",
+   "Prayer for the Faithful Departed": "Preghiera per i fedeli defunti",
+   "Prayer for Souls in Purgatory": "Preghiera per le anime del purgatorio",
+   "Prayer on an Anniversary of Death": "Preghiera nell’anniversario di una morte",
+   "Prayer for Peace": "Preghiera per la pace",
+   "Prayer for Justice": "Preghiera per la giustizia",
+   "Prayer for the Poor": "Preghiera per i poveri",
+   "Prayer for Refugees": "Preghiera per i rifugiati",
+   "Prayer for the Homeless": "Preghiera per i senzatetto",
+   "Prayer for the Sick": "Preghiera per i malati",
+   "Prayer for Prisoners": "Preghiera per i detenuti",
+   "Prayer for World Leaders": "Preghiera per i governanti del mondo",
+   "Prayer for Local Government": "Preghiera per le autorità locali",
+   "Prayer for Doctors": "Preghiera per i medici",
+   "Prayer for Nurses": "Preghiera per gli infermieri",
+   "Prayer for Scientists": "Preghiera per gli scienziati",
+   "Prayer for the Environment": "Preghiera per l’ambiente",
+   "Prayer During War": "Preghiera in tempo di guerra",
+   "Prayer During Economic Hardship": "Preghiera nelle difficoltà economiche",
+   "Prayer During Pandemics": "Preghiera in tempo di pandemia",
+   "Prayer for Advent": "Preghiera per l’Avvento",
+   "Prayer for Christmas": "Preghiera per il Natale",
+   "Prayer for Lent": "Preghiera per la Quaresima",
+   "Prayer During Holy Week": "Preghiera nella Settimana Santa",
+   "Prayer for Palm Sunday": "Preghiera per la Domenica delle Palme",
+   "Prayer for Holy Thursday": "Preghiera per il Giovedì santo",
+   "Prayer for Good Friday": "Preghiera per il Venerdì santo",
+   "Prayer for Holy Saturday": "Preghiera per il Sabato santo",
+   "Prayer for Easter": "Preghiera per la Pasqua",
+   "Prayer for Pentecost": "Preghiera per la Pentecoste",
+   "Prayer for Ordinary Time": "Preghiera per il tempo ordinario",
+   "Prayer for All Saints’ Day": "Preghiera per la solennità di Tutti i Santi",
+   "Prayer for All Souls’ Day": "Preghiera per la Commemorazione dei defunti"
+  }
+ },
+ "learn": {
+  "es": {
+   "after-mass": {
+    "title": "Después de misa",
+    "intro": [
+     "La misa termina enviándonos: la misma palabra «misa» viene del envío de los fieles, para que cumplan la voluntad de Dios en su vida cotidiana (CEC 1332)."
+    ],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "Unos minutos de acción de gracias",
+      "refs": "CEC 1391, 1394",
+      "paragraphs": [
+       "Si puedes, quédate un momento después de comulgar o al terminar la misa. El fruto principal de la comunión es «la unión íntima con Cristo Jesús» (CEC 1391).",
+       "Dale gracias con sencillez, con tus propias palabras, o usa una de las oraciones del libro para después de misa y de la comunión, en Confesión y Misa."
+      ]
+     },
+     {
+      "heading": "Llevarla a la semana",
+      "refs": "CEC 1394, 1396",
+      "paragraphs": [
+       "La comunión fortalece la caridad, que la vida diaria tiende a debilitar (CEC 1394). Piensa en una persona a la que puedas servir esta semana.",
+       "La Eucaristía nos hace un solo Cuerpo con todos los que la reciben (CEC 1396): acuérdate de las personas con las que has rezado."
+      ]
+     }
+    ],
+    "sources": [
+     "Catecismo de la Iglesia Católica 1332",
+     "Catecismo de la Iglesia Católica 1391, 1394, 1396",
+     "USCCB: The Mass"
+    ]
+   },
+   "examination": {
+    "title": "Examen de conciencia",
+    "intro": [
+     "El examen de conciencia es una mirada serena a la propia vida a la luz de la palabra de Dios, normalmente antes de la confesión. La Iglesia nos pide que nos preparemos así para el sacramento (CEC 1454).",
+     "Empieza pidiendo luz al Espíritu Santo. Ve despacio; no hace falta responder a todas las preguntas. Después haz un acto de contrición y, si puedes, ve a confesarte.",
+     "El pecado grave (mortal) requiere tres cosas a la vez: materia grave, pleno conocimiento y consentimiento deliberado (CEC 1857–1859). Si tienes dudas sobre algo, pregunta a un sacerdote. Los católicos deben confesar los pecados graves al menos una vez al año (CEC 1457, 2042).",
+     "Esta guía está escrita para Prayer Life y sigue los Diez Mandamientos tal como los expone el Catecismo de la Iglesia Católica. No procede del libro en el que se basa la app."
+    ],
+    "closing": [
+     "Cuando termines, di a Dios que te arrepientes. El dolor que nace del amor a Dios se llama contrición perfecta; el que nace de otros motivos, como el temor al castigo, es imperfecto, y ambos son un buen punto de partida (CEC 1451–1453).",
+     "En la confesión, di al sacerdote tus pecados, sobre todo los graves, con su número en la medida en que lo recuerdes. Él te ayudará si no sabes bien qué decir."
+    ],
+    "sections": [
+     {
+      "heading": "Yo soy el Señor, tu Dios: no tendrás otros dioses fuera de mí",
+      "refs": "CEC 2084–2141",
+      "paragraphs": [
+       "¿He dedicado tiempo a Dios en la oración, o he dejado pasar días sin dirigirme a él?",
+       "¿He dudado de mi fe o la he negado deliberadamente, o me he puesto en peligro de perderla?",
+       "¿He confiado en horóscopos, adivinación, amuletos o lo oculto?",
+       "¿He dejado que el dinero, el éxito, el placer u otra persona ocupen en mi vida el lugar de Dios?",
+       "¿He comulgado siendo consciente de un pecado grave no confesado (CEC 1385)?",
+       "¿Me he avergonzado de que me conozcan como cristiano?"
+      ]
+     },
+     {
+      "heading": "No tomarás el nombre de Dios en vano",
+      "refs": "CEC 2142–2167",
+      "paragraphs": [
+       "¿He usado el nombre de Dios, de Jesús, de María o de los santos sin respeto o con ira?",
+       "¿He jurado en falso o he roto una promesa hecha a Dios?",
+       "¿Me he burlado de las cosas santas o de personas consagradas a Dios?"
+      ]
+     },
+     {
+      "heading": "Santificarás las fiestas",
+      "refs": "CEC 2168–2195",
+      "paragraphs": [
+       "¿He faltado a misa un domingo o una fiesta de precepto sin un motivo grave (CEC 2180–2181)?",
+       "En misa, ¿me he distraído a propósito, o he llegado tarde o me he ido antes sin motivo?",
+       "¿He vivido el domingo como día de descanso, de familia y de culto, en la medida de lo posible?",
+       "¿He hecho trabajar a otros sin necesidad en domingo?"
+      ]
+     },
+     {
+      "heading": "Honrarás a tu padre y a tu madre",
+      "refs": "CEC 2197–2257",
+      "paragraphs": [
+       "¿He mostrado respeto, gratitud y cuidado a mis padres, sobre todo en su vejez o enfermedad?",
+       "Como padre o madre, ¿he cuidado el cuerpo y el alma de mis hijos, les he enseñado la fe y les he dado buen ejemplo?",
+       "¿He sido injusto o duro con quienes están a mi cargo, o irrespetuoso con la autoridad legítima?",
+       "¿He descuidado mis deberes como ciudadano o el bien común?"
+      ]
+     },
+     {
+      "heading": "No matarás",
+      "refs": "CEC 2258–2330",
+      "paragraphs": [
+       "¿He hecho daño a alguien en el cuerpo o en el ánimo, o he deseado mal a alguien?",
+       "¿He guardado ira, odio o me he negado a perdonar?",
+       "¿He participado, animado o ayudado en un aborto o una eutanasia (CEC 2270–2283)?",
+       "¿He dañado mi salud con excesos de comida, alcohol o drogas, o he conducido de forma peligrosa?",
+       "¿He llevado a alguien al pecado con mis palabras o mi ejemplo (escándalo, CEC 2284–2287)?"
+      ]
+     },
+     {
+      "heading": "No cometerás actos impuros",
+      "refs": "CEC 2331–2400",
+      "paragraphs": [
+       "¿He sido fiel a mi esposo o esposa de pensamiento, palabra y obra?",
+       "¿He visto pornografía o he consentido deliberadamente pensamientos impuros?",
+       "¿He tenido relaciones sexuales fuera del matrimonio?",
+       "¿He tratado a otros como objetos y no como personas?",
+       "¿He sido modesto y casto en mi manera de hablar y de actuar?"
+      ]
+     },
+     {
+      "heading": "No robarás",
+      "refs": "CEC 2401–2463",
+      "paragraphs": [
+       "¿He tomado o me he quedado con algo que no me pertenece? ¿Lo he restituido?",
+       "¿He engañado a un empleador, a un empleado, a un cliente o a Hacienda?",
+       "¿He hecho un trabajo honrado por un salario justo, y he pagado a otros con justicia y a tiempo?",
+       "¿He malgastado cosas o he descuidado lo que pertenece a otros?",
+       "¿He compartido lo que tengo con los pobres (CEC 2443–2449)?"
+      ]
+     },
+     {
+      "heading": "No darás falso testimonio ni mentirás",
+      "refs": "CEC 2464–2513",
+      "paragraphs": [
+       "¿He mentido o engañado a alguien?",
+       "¿He dañado la buena fama de alguien con chismes, maledicencia o calumnia (CEC 2477–2479)?",
+       "¿He revelado secretos que debía guardar?",
+       "¿He adulado, presumido o actuado con doblez?"
+      ]
+     },
+     {
+      "heading": "No consentirás pensamientos ni deseos impuros",
+      "refs": "CEC 2514–2533",
+      "paragraphs": [
+       "¿He deseado deliberadamente a alguien que no es mi esposo o mi esposa?",
+       "¿He cuidado mis ojos, mi imaginación y lo que elijo ver y leer?"
+      ]
+     },
+     {
+      "heading": "No codiciarás los bienes ajenos",
+      "refs": "CEC 2534–2557",
+      "paragraphs": [
+       "¿He envidiado lo que tienen otros, o me ha molestado su buena suerte?",
+       "¿He sido codicioso o he puesto demasiado el corazón en las posesiones?",
+       "¿He vivido contento y agradecido por lo que Dios me ha dado?"
+      ]
+     },
+     {
+      "heading": "Los mandamientos de la Iglesia",
+      "refs": "CEC 2041–2043",
+      "paragraphs": [
+       "¿He ido a misa los domingos y fiestas de precepto?",
+       "¿He confesado mis pecados al menos una vez al año?",
+       "¿He comulgado al menos en tiempo de Pascua?",
+       "¿He guardado los días de ayuno y abstinencia?",
+       "¿He ayudado a la Iglesia en sus necesidades?"
+      ]
+     }
+    ],
+    "sources": [
+     "Catecismo de la Iglesia Católica 1385",
+     "Catecismo de la Iglesia Católica 1451, 1453, 1454, 1457",
+     "Catecismo de la Iglesia Católica 1857, 1859",
+     "Catecismo de la Iglesia Católica 2041, 2042, 2043",
+     "Catecismo de la Iglesia Católica 2084",
+     "Catecismo de la Iglesia Católica 2141",
+     "Catecismo de la Iglesia Católica 2142",
+     "Catecismo de la Iglesia Católica 2167",
+     "Catecismo de la Iglesia Católica 2168",
+     "Catecismo de la Iglesia Católica 2180, 2181",
+     "Catecismo de la Iglesia Católica 2195",
+     "Catecismo de la Iglesia Católica 2197",
+     "Catecismo de la Iglesia Católica 2257",
+     "Catecismo de la Iglesia Católica 2258",
+     "Catecismo de la Iglesia Católica 2270, 2283",
+     "Catecismo de la Iglesia Católica 2284, 2287",
+     "Catecismo de la Iglesia Católica 2330",
+     "Catecismo de la Iglesia Católica 2331",
+     "Catecismo de la Iglesia Católica 2400",
+     "Catecismo de la Iglesia Católica 2401",
+     "Catecismo de la Iglesia Católica 2443, 2449",
+     "Catecismo de la Iglesia Católica 2463",
+     "Catecismo de la Iglesia Católica 2464",
+     "Catecismo de la Iglesia Católica 2477, 2479",
+     "Catecismo de la Iglesia Católica 2513",
+     "Catecismo de la Iglesia Católica 2514",
+     "Catecismo de la Iglesia Católica 2533",
+     "Catecismo de la Iglesia Católica 2534",
+     "Catecismo de la Iglesia Católica 2557"
+    ]
+   },
+   "family-prayer": {
+    "title": "Rezar en familia",
+    "intro": [
+     "El Catecismo presenta a la familia como el primer lugar de la educación en la oración (CEC 2685): la iglesia doméstica, donde los hijos aprenden a rezar rezando con sus padres."
+    ],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "Breve y constante",
+      "refs": "CEC 2685, 2205",
+      "paragraphs": [
+       "Para empezar basta una bendición de la mesa y unos minutos antes de dormir. La oración diaria y la lectura de la Palabra de Dios fortalecen a la familia en la caridad (CEC 2205).",
+       "Que todos dirijan por turnos; la ruleta de Familia puede elegir quién dirige hoy."
+      ]
+     },
+     {
+      "heading": "Primero los padres",
+      "refs": "CEC 2223, 2226",
+      "paragraphs": [
+       "Los padres son los primeros educadores de sus hijos (CEC 2223), y la educación en la fe empieza desde la más tierna infancia (CEC 2226). Los hijos aprenden sobre todo viendo rezar a sus padres."
+      ]
+     }
+    ],
+    "sources": [
+     "Catecismo de la Iglesia Católica 2205",
+     "Catecismo de la Iglesia Católica 2223, 2226",
+     "Catecismo de la Iglesia Católica 2685"
+    ]
+   },
+   "learn-candles": {
+    "title": "Por qué los católicos encienden velas",
+    "intro": [],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "Un signo de Cristo, la luz",
+      "refs": "John 8:12; CEC 1243",
+      "paragraphs": [
+       "Jesús dijo: «Yo soy la luz del mundo». En la Vigilia pascual se enciende el cirio pascual y se lleva a la iglesia a oscuras, y en el bautismo se entrega al recién bautizado una vela encendida en él, como signo de que Cristo lo ha iluminado."
+      ]
+     },
+     {
+      "heading": "Velas votivas",
+      "refs": "CEC 1667–1679",
+      "paragraphs": [
+       "Encender una vela ante el Santísimo Sacramento, una imagen de la Virgen o de un santo es una costumbre antigua. La vela sigue ardiendo cuando nos vamos, signo de una oración que queremos prolongar. Estas costumbres forman parte de los sacramentales y de la piedad popular de la Iglesia, que nos disponen a recibir la gracia y nos llevan a los sacramentos."
+      ]
+     },
+     {
+      "heading": "La Candelaria",
+      "refs": "",
+      "paragraphs": [
+       "El 2 de febrero, fiesta de la Presentación del Señor, se bendicen tradicionalmente las velas, recordando las palabras de Simeón: el niño Jesús es «luz para alumbrar a las naciones» (Lucas 2,32)."
+      ]
+     },
+     {
+      "heading": "La vela en Prayer Life",
+      "refs": "",
+      "paragraphs": [
+       "La vela de esta app es un recordatorio para seguir rezando por alguien. No está bendecida ni es un sacramental, y no sustituye a encender una vela en la iglesia."
+      ]
+     }
+    ],
+    "sources": [
+     "Catecismo de la Iglesia Católica 1243",
+     "Catecismo de la Iglesia Católica 1667",
+     "Catecismo de la Iglesia Católica 1679"
+    ]
+   },
+   "learn-holy-days": {
+    "title": "Fiestas de precepto",
+    "intro": [],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "Qué son",
+      "refs": "Código de Derecho Canónico, cánones 1246–1248; CEC 2180",
+      "paragraphs": [
+       "El domingo es la primera fiesta: los domingos y las demás fiestas de precepto, los católicos deben participar en la misa y evitar los trabajos que les impidan el culto y el descanso.",
+       "El precepto se cumple asistiendo a misa en un rito católico el mismo día o la tarde del día anterior."
+      ]
+     },
+     {
+      "heading": "Qué días",
+      "refs": "",
+      "paragraphs": [
+       "La ley universal de la Iglesia enumera, además de los domingos: Navidad, la Epifanía, la Ascensión, el Cuerpo y la Sangre de Cristo, Santa María, Madre de Dios (1 de enero), la Inmaculada Concepción (8 de diciembre), la Asunción (15 de agosto), San José (19 de marzo), San Pedro y San Pablo (29 de junio) y Todos los Santos (1 de noviembre).",
+       "Las conferencias episcopales pueden, con la aprobación de la Santa Sede, trasladar algunas de ellas a un domingo o suprimir el precepto. Por eso las normas cambian de un país a otro y a veces dependen del día de la semana en que cae la fiesta. Tu parroquia o tu diócesis te dirán qué días se aplican donde vives."
+      ]
+     },
+     {
+      "heading": "Si no puedes ir",
+      "refs": "CEC 2181",
+      "paragraphs": [
+       "Un motivo grave, como una enfermedad o el cuidado de un niño pequeño, dispensa del precepto. Si tienes dudas, pregunta a un sacerdote."
+      ]
+     },
+     {
+      "heading": "Ayuno y abstinencia",
+      "refs": "Código de Derecho Canónico, cánones 1250–1253; CEC 2043",
+      "paragraphs": [
+       "El Miércoles de Ceniza y el Viernes Santo son días de ayuno y abstinencia. La ley del ayuno obliga a los mayores de edad desde los 18 años hasta los 59 cumplidos; la ley de la abstinencia de carne obliga desde los 14 años (canon 1252).",
+       "Los viernes del año son días penitenciales. Las conferencias episcopales determinan cómo se viven; en algunos países significa abstenerse de carne."
+      ]
+     }
+    ],
+    "sources": [
+     "Catecismo de la Iglesia Católica 2043",
+     "Catecismo de la Iglesia Católica 2180, 2181"
+    ]
+   },
+   "learn-rosary": {
+    "title": "Sobre el rosario",
+    "intro": [],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "Qué es",
+      "refs": "CEC 971, 2678, 2708",
+      "paragraphs": [
+       "El rosario es una oración del corazón y de los labios a la vez: mientras rezamos el avemaría, meditamos los acontecimientos de la vida de Jesús y de María, llamados misterios.",
+       "El Catecismo la presenta como una oración que nació en la Edad Media en Occidente y, citando a san Pablo VI, la llama «compendio de todo el Evangelio» (CEC 971, 2678)."
+      ]
+     },
+     {
+      "heading": "Cómo se reza",
+      "refs": "",
+      "paragraphs": [
+       "Se empieza con la señal de la cruz, el credo de los apóstoles, un padrenuestro, tres avemarías y un gloria.",
+       "Después se rezan cinco decenas. En cada decena se enuncia el misterio y se reza un padrenuestro, diez avemarías y un gloria.",
+       "Se termina con la salve y la señal de la cruz."
+      ]
+     },
+     {
+      "heading": "Los misterios",
+      "refs": "",
+      "paragraphs": [
+       "Misterios gozosos, normalmente los lunes y sábados: la Anunciación, la Visitación, el Nacimiento, la Presentación y el Niño perdido y hallado en el Templo.",
+       "Misterios dolorosos, normalmente los martes y viernes: la Oración en el huerto, la Flagelación, la Coronación de espinas, Jesús con la cruz a cuestas y la Crucifixión.",
+       "Misterios gloriosos, normalmente los miércoles y domingos: la Resurrección, la Ascensión, la Venida del Espíritu Santo, la Asunción y la Coronación de María.",
+       "Misterios luminosos, normalmente los jueves: el Bautismo de Jesús, las bodas de Caná, el anuncio del Reino, la Transfiguración y la institución de la Eucaristía. San Juan Pablo II los añadió en 2002 en su carta Rosarium Virginis Mariae."
+      ]
+     },
+     {
+      "heading": "Cuándo rezarlo",
+      "refs": "",
+      "paragraphs": [
+       "En cualquier momento, solo o con otros. Octubre es el mes del rosario, y la fiesta de Nuestra Señora del Rosario es el 7 de octubre.",
+       "Si un rosario entero es demasiado, una decena bien rezada es un buen comienzo."
+      ]
+     }
+    ],
+    "sources": [
+     "Catecismo de la Iglesia Católica 971",
+     "Catecismo de la Iglesia Católica 2678",
+     "Catecismo de la Iglesia Católica 2708"
+    ]
+   },
+   "prepare-confession": {
+    "title": "Cómo confesarse",
+    "intro": [
+     "La confesión (el sacramento de la penitencia o de la reconciliación) es el lugar donde Cristo perdona nuestros pecados por medio del sacerdote. El Catecismo enseña que toda su fuerza consiste en devolvernos la gracia de Dios y unirnos a él en una amistad profunda (CEC 1468)."
+    ],
+    "closing": [
+     "El horario de confesiones suele estar en la web o la hoja parroquial. Si estás nervioso, díselo al sacerdote; está ahí para ayudarte (CEC 1465)."
+    ],
+    "sections": [
+     {
+      "heading": "Antes de ir",
+      "refs": "CEC 1454, 1451–1453",
+      "paragraphs": [
+       "Dedica unos minutos de silencio al examen de conciencia de esta app. Pide luz al Espíritu Santo.",
+       "Arrepiéntete de tus pecados. El dolor que nace del amor a Dios es el mejor, pero el dolor por miedo a perder el cielo también es un verdadero comienzo (CEC 1451–1453)."
+      ]
+     },
+     {
+      "heading": "En el confesonario",
+      "refs": "CEC 1480, 1456",
+      "paragraphs": [
+       "El sacerdote te saluda; haces la señal de la cruz. Puedes decir cuánto tiempo hace de tu última confesión.",
+       "Dile tus pecados con sencillez. Los pecados graves deben nombrarse, con cuántas veces aproximadamente, en la medida en que lo recuerdes (CEC 1456). También se pueden confesar los pecados veniales, y la Iglesia lo recomienda vivamente (CEC 1458).",
+       "Escucha su consejo y acepta la penitencia que te dé: normalmente una oración o una buena obra (CEC 1460).",
+       "Reza un acto de contrición. El acto de contrición tradicional está en Oraciones esenciales; sirven también otras palabras de sincero arrepentimiento.",
+       "El sacerdote te da la absolución. Responde «Amén»."
+      ]
+     },
+     {
+      "heading": "Después",
+      "refs": "CEC 1459, 1467",
+      "paragraphs": [
+       "Cumple pronto la penitencia y repara, en lo que puedas, el daño que hayas hecho (CEC 1459). Da gracias a Dios; las oraciones del libro para después de la confesión están en Confesión y Misa.",
+       "Todo lo que confiesas está bajo sigilo: el sacerdote no puede revelarlo nunca, bajo penas muy severas (CEC 1467)."
+      ]
+     }
+    ],
+    "sources": [
+     "Catecismo de la Iglesia Católica 1451, 1453, 1454, 1456, 1458, 1459, 1460",
+     "Catecismo de la Iglesia Católica 1465, 1467",
+     "Catecismo de la Iglesia Católica 1468",
+     "Catecismo de la Iglesia Católica 1480",
+     "USCCB: The Sacrament of Penance"
+    ]
+   },
+   "prepare-mass": {
+    "title": "Antes de misa",
+    "intro": [
+     "La Eucaristía es «fuente y culmen de toda la vida cristiana» (CEC 1324). Un poco de preparación nos ayuda a participar con el corazón y la mente."
+    ],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "El día antes o de camino",
+      "refs": "CEC 1385, 1415",
+      "paragraphs": [
+       "Lee las lecturas del día si puedes (en Hoy hay un enlace). Lleva una intención para ofrecerla en la misa.",
+       "Mira tu conciencia. Quien sea consciente de haber pecado gravemente debe confesarse antes de comulgar (CEC 1385, 1415)."
+      ]
+     },
+     {
+      "heading": "El ayuno eucarístico",
+      "refs": "Código de Derecho Canónico, can. 919; CEC 1387",
+      "paragraphs": [
+       "No comas ni bebas nada al menos durante una hora antes de comulgar; el agua y las medicinas están permitidas (can. 919 §1). Los ancianos, los enfermos y quienes los cuidan están dispensados (can. 919 §3).",
+       "Viste y compórtate de un modo que exprese el respeto, la solemnidad y la alegría de este momento en que Cristo se hace nuestro huésped (CEC 1387)."
+      ]
+     },
+     {
+      "heading": "Justo antes",
+      "refs": "CEC 1386",
+      "paragraphs": [
+       "Llega unos minutos antes y arrodíllate o siéntate en silencio. Las oraciones del libro para antes de misa están en Confesión y Misa.",
+       "Antes de comulgar decimos con el centurión: «Señor, no soy digno» (CEC 1386)."
+      ]
+     }
+    ],
+    "sources": [
+     "Catecismo de la Iglesia Católica 1324",
+     "Catecismo de la Iglesia Católica 1385, 1386, 1387",
+     "Catecismo de la Iglesia Católica 1415",
+     "Código de Derecho Canónico, can. 919",
+     "USCCB: The Mass"
+    ]
+   },
+   "prepare-return": {
+    "title": "Volver",
+    "intro": [
+     "Hayan pasado unos meses o muchos años desde tu última confesión o tu última misa, eres bienvenido. La Iglesia describe la conversión con la parábola de Jesús del hijo pródigo, «cuyo centro es el padre misericordioso» (CEC 1439).",
+     "El papa Francisco escribió: «Cada vez que uno da un paso hacia Jesús, descubre que Él ya estaba allí, esperándolo con los brazos abiertos» (Evangelii Gaudium 3)."
+    ],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "Un primer paso",
+      "refs": "CEC 1847, 1465",
+      "paragraphs": [
+       "Dios da el primer paso, pero espera el nuestro. El Catecismo cita a san Agustín: «Dios te creó sin ti, pero no te salvará sin ti» (CEC 1847).",
+       "En la confesión, el sacerdote actúa como el padre que espera al hijo pródigo y lo acoge a su vuelta (CEC 1465)."
+      ]
+     },
+     {
+      "heading": "Confesarse después de mucho tiempo",
+      "refs": "CEC 1456, 1484",
+      "paragraphs": [
+       "No hace falta que lo recuerdes todo. Dile al sacerdote que hace mucho tiempo y que te gustaría que te ayudara. Él te guiará.",
+       "Nombra los pecados graves que recuerdes, lo mejor que puedas (CEC 1456). Los pecados que de verdad hayas olvidado quedan perdonados con los demás.",
+       "Si lo prefieres, pide cita en tu parroquia en lugar de esperar en el horario habitual."
+      ]
+     },
+     {
+      "heading": "Volver a misa",
+      "refs": "CEC 2181, 1415",
+      "paragraphs": [
+       "Ven a misa incluso antes de haberte confesado; eres bienvenido. Si eres consciente de un pecado grave, espera a confesarte antes de comulgar (CEC 1415); mientras tanto puedes hacer una comunión espiritual (la oración está en Oraciones esenciales).",
+       "Si tu situación es complicada (por ejemplo, un matrimonio fuera de la Iglesia), habla con un sacerdote. Normalmente hay un camino."
+      ]
+     }
+    ],
+    "sources": [
+     "Catecismo de la Iglesia Católica 1415",
+     "Catecismo de la Iglesia Católica 1439",
+     "Catecismo de la Iglesia Católica 1456",
+     "Catecismo de la Iglesia Católica 1465",
+     "Catecismo de la Iglesia Católica 1484",
+     "Catecismo de la Iglesia Católica 1847",
+     "Catecismo de la Iglesia Católica 2181",
+     "Pope Francis, Evangelii Gaudium (2013), 3",
+     "USCCB: The Sacrament of Penance"
+    ]
+   },
+   "remember-teaching": {
+    "title": "Rezar por los difuntos",
+    "intro": [
+     "Desde los primeros tiempos, la Iglesia ha honrado la memoria de los difuntos y ha ofrecido sufragios por ellos (CEC 1032). Nuestro amor y nuestra oración todavía pueden ayudarles."
+    ],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "Por qué rezamos por los difuntos",
+      "refs": "CEC 958, 1030–1032",
+      "paragraphs": [
+       "Quienes mueren en la amistad de Dios pero aún no están plenamente purificados tienen asegurado el cielo; la Iglesia llama purgatorio a esta purificación final (CEC 1030–1031). Nuestras oraciones, las buenas obras y sobre todo la misa les ayudan (CEC 1032).",
+       "Seguimos siendo una sola familia en Cristo con los que han muerto (CEC 958)."
+      ]
+     },
+     {
+      "heading": "Cosas prácticas que puedes hacer",
+      "refs": "CEC 1371, 1689",
+      "paragraphs": [
+       "Pide a tu parroquia que ofrezca una misa por esa persona: el sacrificio eucarístico se ofrece por los fieles difuntos (CEC 1371, 1689).",
+       "Reza por ellos en su aniversario, en su cumpleaños, el día de los Fieles Difuntos (2 de noviembre) y durante todo noviembre. Visita su tumba si puedes.",
+       "Guárdalos en Los difuntos para que la app te lo recuerde."
+      ]
+     },
+     {
+      "heading": "Funerales, sepultura y cenizas",
+      "refs": "CEC 2300–2301; Ad resurgendum cum Christo (2016)",
+      "paragraphs": [
+       "Los cuerpos de los difuntos deben ser tratados con respeto y caridad, en la fe y la esperanza de la resurrección (CEC 2300).",
+       "La Iglesia permite la cremación, siempre que no exprese una negación de la fe en la resurrección (CEC 2301). Las cenizas deben conservarse en un lugar sagrado, como un cementerio; no deben esparcirse, dividirse ni guardarse en casa (Ad resurgendum cum Christo, 5–7). Tu parroquia te ayudará con el funeral."
+      ]
+     }
+    ],
+    "sources": [
+     "Catecismo de la Iglesia Católica 958",
+     "Catecismo de la Iglesia Católica 1030, 1031, 1032",
+     "Catecismo de la Iglesia Católica 1371",
+     "Catecismo de la Iglesia Católica 1689",
+     "Catecismo de la Iglesia Católica 2300, 2301",
+     "Congregation for the Doctrine of the Faith, Ad resurgendum cum Christo (2016)"
+    ]
+   },
+   "remember-what-to-say": {
+    "title": "Qué decir a alguien que está de duelo",
+    "intro": [
+     "Consolar al triste y rezar por los vivos y los difuntos son obras de misericordia (CEC 2447). No necesitas palabras perfectas; lo que más importa es estar."
+    ],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "Lo que ayuda",
+      "refs": "CEC 2447, 1687",
+      "paragraphs": [
+       "Di el nombre de la persona y comparte un recuerdo si lo tienes.",
+       "«Lo siento muchísimo. Estoy rezando por ti y por N.» Y luego cumple la promesa: añádelos a tus intenciones.",
+       "Ofrece algo concreto: una comida, llevarle en coche, ayuda con los niños, una llamada la semana que viene.",
+       "En un funeral, la Iglesia acoge a los que lloran con una palabra de consuelo en la esperanza de la resurrección (CEC 1687). Un sencillo «Descanse en paz» o la oración del Dales, Señor, el descanso eterno lo expresan bien."
+      ]
+     },
+     {
+      "heading": "Lo que conviene evitar",
+      "refs": "",
+      "paragraphs": [
+       "Evita explicar su pérdida o meter prisa a su duelo. Escucha más de lo que hablas.",
+       "Acuérdate de ellos más adelante: los aniversarios y la primera Navidad suelen ser lo más duro."
+      ]
+     }
+    ],
+    "sources": [
+     "Catecismo de la Iglesia Católica 1687",
+     "Catecismo de la Iglesia Católica 2447"
+    ]
+   }
+  },
+  "fr": {
+   "after-mass": {
+    "title": "Après la messe",
+    "intro": [
+     "La messe se termine par un envoi : le mot même de « messe » vient de l’envoi des fidèles, afin qu’ils accomplissent la volonté de Dieu dans leur vie quotidienne (CEC 1332)."
+    ],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "Quelques minutes d’action de grâce",
+      "refs": "CEC 1391, 1394",
+      "paragraphs": [
+       "Si vous le pouvez, restez un moment après la communion ou après la messe. Le fruit principal de la communion est « l’union intime avec le Christ Jésus » (CEC 1391).",
+       "Remerciez-le simplement, avec vos propres mots, ou utilisez l’une des prières du livre après la messe et la communion, dans Confession et messe."
+      ]
+     },
+     {
+      "heading": "La vivre pendant la semaine",
+      "refs": "CEC 1394, 1396",
+      "paragraphs": [
+       "La communion fortifie la charité, que la vie quotidienne tend à affaiblir (CEC 1394). Pensez à une personne que vous pourriez servir cette semaine.",
+       "L’Eucharistie fait de nous un seul Corps avec tous ceux qui la reçoivent (CEC 1396) : souvenez-vous des personnes avec qui vous avez prié."
+      ]
+     }
+    ],
+    "sources": [
+     "Catéchisme de l’Église catholique 1332",
+     "Catéchisme de l’Église catholique 1391, 1394, 1396",
+     "USCCB: The Mass"
+    ]
+   },
+   "examination": {
+    "title": "Examen de conscience",
+    "intro": [
+     "L’examen de conscience est un regard paisible sur sa vie à la lumière de la parole de Dieu, habituellement avant la confession. L’Église nous demande de nous préparer ainsi au sacrement (CEC 1454).",
+     "Commencez par demander la lumière de l’Esprit Saint. Allez lentement ; il n’est pas nécessaire de répondre à toutes les questions. Faites ensuite un acte de contrition et, si vous le pouvez, allez vous confesser.",
+     "Le péché grave (mortel) suppose trois conditions réunies : une matière grave, la pleine connaissance et le consentement délibéré (CEC 1857–1859). En cas de doute, demandez à un prêtre. Les catholiques doivent confesser leurs péchés graves au moins une fois par an (CEC 1457, 2042).",
+     "Ce guide a été écrit pour Prayer Life ; il suit les dix commandements tels que les présente le Catéchisme de l’Église catholique. Il ne vient pas du livre sur lequel l’application est fondée."
+    ],
+    "closing": [
+     "Quand vous avez terminé, dites à Dieu que vous regrettez. Le regret qui naît de l’amour de Dieu s’appelle contrition parfaite ; celui qui naît d’autres motifs, comme la crainte du châtiment, est imparfait, et tous deux sont un bon point de départ (CEC 1451–1453).",
+     "En confession, dites vos péchés au prêtre, surtout les péchés graves avec leur nombre, autant que vous vous en souvenez. Il vous aidera si vous ne savez pas quoi dire."
+    ],
+    "sections": [
+     {
+      "heading": "Je suis le Seigneur ton Dieu : tu n’auras pas d’autres dieux devant moi",
+      "refs": "CEC 2084–2141",
+      "paragraphs": [
+       "Ai-je pris du temps pour Dieu dans la prière, ou ai-je laissé passer des jours sans me tourner vers lui ?",
+       "Ai-je douté de ma foi ou l’ai-je reniée délibérément, ou me suis-je mis en danger de la perdre ?",
+       "Ai-je eu recours aux horoscopes, à la voyance, aux porte-bonheur ou à l’occultisme ?",
+       "Ai-je laissé l’argent, la réussite, le plaisir ou une autre personne prendre dans ma vie la place de Dieu ?",
+       "Ai-je communié en ayant conscience d’un péché grave non confessé (CEC 1385) ?",
+       "Ai-je eu honte d’être reconnu comme chrétien ?"
+      ]
+     },
+     {
+      "heading": "Tu ne prononceras pas le nom du Seigneur ton Dieu en vain",
+      "refs": "CEC 2142–2167",
+      "paragraphs": [
+       "Ai-je prononcé le nom de Dieu, de Jésus, de Marie ou des saints à la légère ou sous le coup de la colère ?",
+       "Ai-je fait un faux serment ou manqué à une promesse faite à Dieu ?",
+       "Me suis-je moqué des choses saintes ou des personnes consacrées à Dieu ?"
+      ]
+     },
+     {
+      "heading": "Souviens-toi du jour du Seigneur pour le sanctifier",
+      "refs": "CEC 2168–2195",
+      "paragraphs": [
+       "Ai-je manqué la messe un dimanche ou un jour de précepte sans raison grave (CEC 2180–2181) ?",
+       "À la messe, me suis-je laissé distraire volontairement, ou suis-je arrivé en retard ou parti plus tôt sans raison ?",
+       "Ai-je vécu le dimanche comme un jour de repos, de famille et de culte, autant que possible ?",
+       "Ai-je fait travailler d’autres personnes sans nécessité le dimanche ?"
+      ]
+     },
+     {
+      "heading": "Honore ton père et ta mère",
+      "refs": "CEC 2197–2257",
+      "paragraphs": [
+       "Ai-je montré respect, reconnaissance et attention à mes parents, surtout dans leur vieillesse ou leur maladie ?",
+       "Comme parent, ai-je pris soin du corps et de l’âme de mes enfants, leur ai-je transmis la foi et donné le bon exemple ?",
+       "Ai-je été injuste ou dur envers ceux qui me sont confiés, ou irrespectueux envers l’autorité légitime ?",
+       "Ai-je négligé mes devoirs de citoyen ou le bien commun ?"
+      ]
+     },
+     {
+      "heading": "Tu ne tueras pas",
+      "refs": "CEC 2258–2330",
+      "paragraphs": [
+       "Ai-je fait du mal à quelqu’un dans son corps ou dans son esprit, ou souhaité du mal à quelqu’un ?",
+       "Ai-je entretenu la colère, la haine ou le refus de pardonner ?",
+       "Ai-je participé à un avortement ou à une euthanasie, ou y ai-je encouragé ou aidé (CEC 2270–2283) ?",
+       "Ai-je nui à ma santé par l’excès de nourriture, d’alcool ou de drogues, ou conduit de façon dangereuse ?",
+       "Ai-je entraîné quelqu’un au péché par mes paroles ou mon exemple (scandale, CEC 2284–2287) ?"
+      ]
+     },
+     {
+      "heading": "Tu ne commettras pas d’adultère",
+      "refs": "CEC 2331–2400",
+      "paragraphs": [
+       "Ai-je été fidèle à mon mari ou à ma femme en pensée, en parole et en acte ?",
+       "Ai-je regardé de la pornographie ou entretenu volontairement des pensées impures ?",
+       "Ai-je eu des relations sexuelles hors du mariage ?",
+       "Ai-je traité les autres comme des objets plutôt que comme des personnes ?",
+       "Ai-je été pudique et chaste dans ma manière de parler et d’agir ?"
+      ]
+     },
+     {
+      "heading": "Tu ne voleras pas",
+      "refs": "CEC 2401–2463",
+      "paragraphs": [
+       "Ai-je pris ou gardé quelque chose qui ne m’appartient pas ? L’ai-je restitué ?",
+       "Ai-je trompé un employeur, un employé, un client ou le fisc ?",
+       "Ai-je fourni un travail honnête pour un salaire honnête, et payé les autres justement et à temps ?",
+       "Ai-je gaspillé ou pris peu de soin de ce qui appartient aux autres ?",
+       "Ai-je partagé ce que j’ai avec les pauvres (CEC 2443–2449) ?"
+      ]
+     },
+     {
+      "heading": "Tu ne porteras pas de faux témoignage contre ton prochain",
+      "refs": "CEC 2464–2513",
+      "paragraphs": [
+       "Ai-je menti ou trompé quelqu’un ?",
+       "Ai-je nui à la réputation de quelqu’un par des commérages, la médisance ou la calomnie (CEC 2477–2479) ?",
+       "Ai-je révélé des secrets que j’aurais dû garder ?",
+       "Ai-je flatté, me suis-je vanté ou ai-je eu un double langage ?"
+      ]
+     },
+     {
+      "heading": "Tu ne convoiteras pas la femme de ton prochain",
+      "refs": "CEC 2514–2533",
+      "paragraphs": [
+       "Ai-je désiré délibérément une personne qui n’est pas mon mari ou ma femme ?",
+       "Ai-je gardé mes yeux, mon imagination, et veillé à ce que je choisis de regarder et de lire ?"
+      ]
+     },
+     {
+      "heading": "Tu ne convoiteras pas les biens de ton prochain",
+      "refs": "CEC 2534–2557",
+      "paragraphs": [
+       "Ai-je envié ce que possèdent les autres, ou mal supporté leur bonheur ?",
+       "Ai-je été avide, ou ai-je trop attaché mon cœur aux biens matériels ?",
+       "Ai-je été content et reconnaissant de ce que Dieu m’a donné ?"
+      ]
+     },
+     {
+      "heading": "Les commandements de l’Église",
+      "refs": "CEC 2041–2043",
+      "paragraphs": [
+       "Ai-je participé à la messe les dimanches et les jours de précepte ?",
+       "Ai-je confessé mes péchés au moins une fois par an ?",
+       "Ai-je communié au moins au temps pascal ?",
+       "Ai-je observé les jours de jeûne et d’abstinence ?",
+       "Ai-je aidé l’Église à subvenir à ses besoins ?"
+      ]
+     }
+    ],
+    "sources": [
+     "Catéchisme de l’Église catholique 1385",
+     "Catéchisme de l’Église catholique 1451, 1453, 1454, 1457",
+     "Catéchisme de l’Église catholique 1857, 1859",
+     "Catéchisme de l’Église catholique 2041, 2042, 2043",
+     "Catéchisme de l’Église catholique 2084",
+     "Catéchisme de l’Église catholique 2141",
+     "Catéchisme de l’Église catholique 2142",
+     "Catéchisme de l’Église catholique 2167",
+     "Catéchisme de l’Église catholique 2168",
+     "Catéchisme de l’Église catholique 2180, 2181",
+     "Catéchisme de l’Église catholique 2195",
+     "Catéchisme de l’Église catholique 2197",
+     "Catéchisme de l’Église catholique 2257",
+     "Catéchisme de l’Église catholique 2258",
+     "Catéchisme de l’Église catholique 2270, 2283",
+     "Catéchisme de l’Église catholique 2284, 2287",
+     "Catéchisme de l’Église catholique 2330",
+     "Catéchisme de l’Église catholique 2331",
+     "Catéchisme de l’Église catholique 2400",
+     "Catéchisme de l’Église catholique 2401",
+     "Catéchisme de l’Église catholique 2443, 2449",
+     "Catéchisme de l’Église catholique 2463",
+     "Catéchisme de l’Église catholique 2464",
+     "Catéchisme de l’Église catholique 2477, 2479",
+     "Catéchisme de l’Église catholique 2513",
+     "Catéchisme de l’Église catholique 2514",
+     "Catéchisme de l’Église catholique 2533",
+     "Catéchisme de l’Église catholique 2534",
+     "Catéchisme de l’Église catholique 2557"
+    ]
+   },
+   "family-prayer": {
+    "title": "Prier en famille",
+    "intro": [
+     "Le Catéchisme présente la famille comme le premier lieu de l’éducation à la prière (CEC 2685) : l’Église domestique, où les enfants apprennent à prier en priant avec leurs parents."
+    ],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "Court et régulier",
+      "refs": "CEC 2685, 2205",
+      "paragraphs": [
+       "Un bénédicité avant le repas et quelques minutes au coucher suffisent pour commencer. La prière quotidienne et la lecture de la Parole de Dieu fortifient la famille dans la charité (CEC 2205).",
+       "Que chacun guide à son tour ; la roue de Famille peut choisir qui guide ce soir."
+      ]
+     },
+     {
+      "heading": "D’abord les parents",
+      "refs": "CEC 2223, 2226",
+      "paragraphs": [
+       "Les parents sont les premiers éducateurs de leurs enfants (CEC 2223), et l’éducation à la foi commence dès le plus jeune âge (CEC 2226). Les enfants apprennent surtout en voyant leurs parents prier."
+      ]
+     }
+    ],
+    "sources": [
+     "Catéchisme de l’Église catholique 2205",
+     "Catéchisme de l’Église catholique 2223, 2226",
+     "Catéchisme de l’Église catholique 2685"
+    ]
+   },
+   "learn-candles": {
+    "title": "Pourquoi les catholiques allument des cierges",
+    "intro": [],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "Un signe du Christ, la lumière",
+      "refs": "John 8:12; CEC 1243",
+      "paragraphs": [
+       "Jésus a dit : « Je suis la lumière du monde. » À la Veillée pascale, le cierge pascal est allumé et porté dans l’église plongée dans l’obscurité, et au baptême on remet au nouveau baptisé un cierge allumé à ce cierge, signe que le Christ l’a illuminé."
+      ]
+     },
+     {
+      "heading": "Les cierges votifs",
+      "refs": "CEC 1667–1679",
+      "paragraphs": [
+       "Allumer un cierge devant le Saint-Sacrement, une image de la Vierge ou d’un saint est une coutume ancienne. Le cierge continue de brûler après notre départ, signe d’une prière que nous voulons prolonger. Ces coutumes font partie des sacramentaux et de la piété populaire de l’Église, qui nous disposent à recevoir la grâce et nous conduisent aux sacrements."
+      ]
+     },
+     {
+      "heading": "La Chandeleur",
+      "refs": "",
+      "paragraphs": [
+       "Le 2 février, fête de la Présentation du Seigneur, on bénit traditionnellement les cierges, en rappelant les paroles de Syméon : l’enfant Jésus est « la lumière qui se révèle aux nations » (Luc 2,32)."
+      ]
+     },
+     {
+      "heading": "La bougie dans Prayer Life",
+      "refs": "",
+      "paragraphs": [
+       "La bougie de cette application est un rappel pour continuer à prier pour quelqu’un. Elle n’est pas bénie, ce n’est pas un sacramental, et elle ne remplace pas un cierge allumé à l’église."
+      ]
+     }
+    ],
+    "sources": [
+     "Catéchisme de l’Église catholique 1243",
+     "Catéchisme de l’Église catholique 1667",
+     "Catéchisme de l’Église catholique 1679"
+    ]
+   },
+   "learn-holy-days": {
+    "title": "Fêtes d’obligation",
+    "intro": [],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "Ce qu’elles sont",
+      "refs": "Code de droit canonique, canons 1246–1248; CEC 2180",
+      "paragraphs": [
+       "Le dimanche est la première fête : le dimanche et les autres fêtes d’obligation, les catholiques sont tenus de participer à la messe et d’éviter les travaux qui les empêchent de rendre le culte à Dieu et de se reposer.",
+       "On satisfait au précepte en assistant à la messe célébrée dans un rite catholique le jour même ou le soir de la veille."
+      ]
+     },
+     {
+      "heading": "Quels jours",
+      "refs": "",
+      "paragraphs": [
+       "Le droit universel de l’Église mentionne, outre les dimanches : Noël, l’Épiphanie, l’Ascension, le Saint-Sacrement du Corps et du Sang du Christ, Sainte Marie, Mère de Dieu (1er janvier), l’Immaculée Conception (8 décembre), l’Assomption (15 août), saint Joseph (19 mars), saints Pierre et Paul (29 juin) et la Toussaint (1er novembre).",
+       "Les conférences des évêques peuvent, avec l’approbation du Saint-Siège, reporter certaines de ces fêtes au dimanche ou en supprimer l’obligation. Les règles varient donc d’un pays à l’autre, et dépendent parfois du jour de la semaine où tombe la fête. Votre paroisse ou votre diocèse vous indiquera les jours qui s’appliquent là où vous vivez."
+      ]
+     },
+     {
+      "heading": "Si vous ne pouvez pas y aller",
+      "refs": "CEC 2181",
+      "paragraphs": [
+       "Une raison grave, comme la maladie ou le soin d’un nourrisson, dispense de l’obligation. En cas de doute, demandez à un prêtre."
+      ]
+     },
+     {
+      "heading": "Jeûne et abstinence",
+      "refs": "Code de droit canonique, canons 1250–1253; CEC 2043",
+      "paragraphs": [
+       "Le mercredi des Cendres et le Vendredi saint sont des jours de jeûne et d’abstinence. La loi du jeûne oblige les majeurs à partir de 18 ans jusqu’au début de leur soixantième année ; la loi de l’abstinence de viande oblige à partir de 14 ans (canon 1252).",
+       "Les vendredis de l’année sont des jours de pénitence. Les conférences des évêques fixent la manière de les observer ; dans certains pays, cela veut dire s’abstenir de viande."
+      ]
+     }
+    ],
+    "sources": [
+     "Catéchisme de l’Église catholique 2043",
+     "Catéchisme de l’Église catholique 2180, 2181"
+    ]
+   },
+   "learn-rosary": {
+    "title": "Le chapelet",
+    "intro": [],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "Ce que c’est",
+      "refs": "CEC 971, 2678, 2708",
+      "paragraphs": [
+       "Le chapelet est une prière du cœur et des lèvres à la fois : en disant le Je vous salue Marie, nous méditons les événements de la vie de Jésus et de Marie, appelés mystères.",
+       "Le Catéchisme le présente comme une prière née au Moyen Âge en Occident et, citant saint Paul VI, l’appelle un « abrégé de tout l’Évangile » (CEC 971, 2678)."
+      ]
+     },
+     {
+      "heading": "Comment le prier",
+      "refs": "",
+      "paragraphs": [
+       "On commence par le signe de la croix, le Symbole des Apôtres, un Notre Père, trois Je vous salue Marie et un Gloire au Père.",
+       "Puis on prie cinq dizaines. Pour chaque dizaine, on annonce le mystère et on dit un Notre Père, dix Je vous salue Marie et un Gloire au Père.",
+       "On termine par le Salve Regina et le signe de la croix."
+      ]
+     },
+     {
+      "heading": "Les mystères",
+      "refs": "",
+      "paragraphs": [
+       "Mystères joyeux, habituellement le lundi et le samedi : l’Annonciation, la Visitation, la Nativité, la Présentation au Temple et le Recouvrement de Jésus au Temple.",
+       "Mystères douloureux, habituellement le mardi et le vendredi : l’Agonie au jardin, la Flagellation, le Couronnement d’épines, le Portement de la croix et la Crucifixion.",
+       "Mystères glorieux, habituellement le mercredi et le dimanche : la Résurrection, l’Ascension, la Pentecôte, l’Assomption et le Couronnement de Marie.",
+       "Mystères lumineux, habituellement le jeudi : le Baptême de Jésus, les noces de Cana, l’annonce du Royaume, la Transfiguration et l’institution de l’Eucharistie. Saint Jean-Paul II les a ajoutés en 2002 dans sa lettre Rosarium Virginis Mariae."
+      ]
+     },
+     {
+      "heading": "Quand le prier",
+      "refs": "",
+      "paragraphs": [
+       "À tout moment, seul ou avec d’autres. Octobre est le mois du Rosaire, et la fête de Notre-Dame du Rosaire est le 7 octobre.",
+       "Si un chapelet entier vous semble trop long, une dizaine bien priée est un bon début."
+      ]
+     }
+    ],
+    "sources": [
+     "Catéchisme de l’Église catholique 971",
+     "Catéchisme de l’Église catholique 2678",
+     "Catéchisme de l’Église catholique 2708"
+    ]
+   },
+   "prepare-confession": {
+    "title": "Comment se confesser",
+    "intro": [
+     "La confession (le sacrement de pénitence, ou de réconciliation) est le lieu où le Christ pardonne nos péchés par le ministère du prêtre. Le Catéchisme enseigne que toute sa force est de nous rétablir dans la grâce de Dieu et de nous unir à lui dans une profonde amitié (CEC 1468)."
+    ],
+    "closing": [
+     "Les horaires des confessions figurent en général sur le site ou la feuille paroissiale. Si vous êtes intimidé, dites-le au prêtre ; il est là pour vous aider (CEC 1465)."
+    ],
+    "sections": [
+     {
+      "heading": "Avant d’y aller",
+      "refs": "CEC 1454, 1451–1453",
+      "paragraphs": [
+       "Prenez quelques minutes de silence avec l’examen de conscience de cette application. Demandez la lumière de l’Esprit Saint.",
+       "Regrettez vos péchés. Le regret qui naît de l’amour de Dieu est le meilleur, mais le regret par crainte de perdre le ciel est aussi un vrai commencement (CEC 1451–1453)."
+      ]
+     },
+     {
+      "heading": "Au confessionnal",
+      "refs": "CEC 1480, 1456",
+      "paragraphs": [
+       "Le prêtre vous accueille ; vous faites le signe de la croix. Vous pouvez dire depuis combien de temps vous ne vous êtes pas confessé.",
+       "Dites-lui vos péchés simplement. Les péchés graves doivent être nommés, avec leur fréquence approximative, autant que vous vous en souvenez (CEC 1456). Les péchés véniels peuvent aussi être confessés, et l’Église le recommande vivement (CEC 1458).",
+       "Écoutez ses conseils et acceptez la pénitence qu’il vous donne : en général une prière ou une bonne action (CEC 1460).",
+       "Dites un acte de contrition. L’acte de contrition traditionnel se trouve dans les Prières essentielles ; toute parole de regret sincère convient.",
+       "Le prêtre vous donne l’absolution. Répondez « Amen »."
+      ]
+     },
+     {
+      "heading": "Ensuite",
+      "refs": "CEC 1459, 1467",
+      "paragraphs": [
+       "Accomplissez bientôt votre pénitence et réparez, autant que possible, le tort que vous avez causé (CEC 1459). Rendez grâce à Dieu ; les prières du livre pour après la confession sont dans Confession et messe.",
+       "Tout ce que vous confessez est sous le sceau : le prêtre ne peut jamais le révéler, sous des peines très sévères (CEC 1467)."
+      ]
+     }
+    ],
+    "sources": [
+     "Catéchisme de l’Église catholique 1451, 1453, 1454, 1456, 1458, 1459, 1460",
+     "Catéchisme de l’Église catholique 1465, 1467",
+     "Catéchisme de l’Église catholique 1468",
+     "Catéchisme de l’Église catholique 1480",
+     "USCCB: The Sacrament of Penance"
+    ]
+   },
+   "prepare-mass": {
+    "title": "Avant la messe",
+    "intro": [
+     "L’Eucharistie est « source et sommet de toute la vie chrétienne » (CEC 1324). Un peu de préparation nous aide à y participer de tout cœur et de toute notre intelligence."
+    ],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "La veille ou en chemin",
+      "refs": "CEC 1385, 1415",
+      "paragraphs": [
+       "Lisez les lectures du jour si vous le pouvez (Aujourd’hui propose un lien). Apportez une intention à offrir pendant la messe.",
+       "Regardez votre conscience. Celui qui a conscience d’avoir péché gravement doit se confesser avant de communier (CEC 1385, 1415)."
+      ]
+     },
+     {
+      "heading": "Le jeûne eucharistique",
+      "refs": "Code de droit canonique, can. 919; CEC 1387",
+      "paragraphs": [
+       "Ne mangez et ne buvez rien pendant au moins une heure avant la communion ; l’eau et les médicaments sont permis (can. 919 §1). Les personnes âgées, les malades et ceux qui les soignent en sont dispensés (can. 919 §3).",
+       "Habillez-vous et tenez-vous d’une manière qui exprime le respect, la solennité et la joie de ce moment où le Christ devient notre hôte (CEC 1387)."
+      ]
+     },
+     {
+      "heading": "Juste avant",
+      "refs": "CEC 1386",
+      "paragraphs": [
+       "Arrivez quelques minutes en avance et agenouillez-vous ou asseyez-vous en silence. Les prières du livre avant la messe sont dans Confession et messe.",
+       "Avant la communion, nous disons avec le centurion : « Seigneur, je ne suis pas digne » (CEC 1386)."
+      ]
+     }
+    ],
+    "sources": [
+     "Catéchisme de l’Église catholique 1324",
+     "Catéchisme de l’Église catholique 1385, 1386, 1387",
+     "Catéchisme de l’Église catholique 1415",
+     "Code de droit canonique, can. 919",
+     "USCCB: The Mass"
+    ]
+   },
+   "prepare-return": {
+    "title": "Revenir",
+    "intro": [
+     "Qu’il y ait quelques mois ou de nombreuses années depuis votre dernière confession ou votre dernière messe, vous êtes le bienvenu. L’Église décrit la conversion à travers la parabole de Jésus du fils prodigue, dont le centre est le père miséricordieux (CEC 1439).",
+     "Le pape François a écrit : « chaque fois que quelqu’un fait un pas vers Jésus, il découvre que Lui attendait déjà sa venue à bras ouverts » (Evangelii Gaudium 3)."
+    ],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "Un premier pas",
+      "refs": "CEC 1847, 1465",
+      "paragraphs": [
+       "Dieu fait le premier pas, mais il attend le nôtre. Le Catéchisme cite saint Augustin : « Dieu nous a créés sans nous, il n’a pas voulu nous sauver sans nous » (CEC 1847).",
+       "Dans la confession, le prêtre agit comme le père qui attend le fils prodigue et l’accueille à son retour (CEC 1465)."
+      ]
+     },
+     {
+      "heading": "Se confesser après longtemps",
+      "refs": "CEC 1456, 1484",
+      "paragraphs": [
+       "Vous n’avez pas besoin de tout vous rappeler. Dites au prêtre que cela fait longtemps et que vous aimeriez qu’il vous aide. Il vous guidera.",
+       "Nommez les péchés graves dont vous vous souvenez, aussi bien que possible (CEC 1456). Les péchés vraiment oubliés sont pardonnés avec les autres.",
+       "Si vous préférez, demandez un rendez-vous à votre paroisse plutôt que d’attendre aux heures habituelles."
+      ]
+     },
+     {
+      "heading": "Revenir à la messe",
+      "refs": "CEC 2181, 1415",
+      "paragraphs": [
+       "Venez à la messe avant même de vous être confessé ; vous êtes le bienvenu. Si vous avez conscience d’un péché grave, attendez de vous être confessé pour communier (CEC 1415) ; vous pouvez faire une communion spirituelle (la prière se trouve dans les Prières essentielles).",
+       "Si votre situation est compliquée (par exemple un mariage hors de l’Église), parlez-en à un prêtre. Il y a en général un chemin."
+      ]
+     }
+    ],
+    "sources": [
+     "Catéchisme de l’Église catholique 1415",
+     "Catéchisme de l’Église catholique 1439",
+     "Catéchisme de l’Église catholique 1456",
+     "Catéchisme de l’Église catholique 1465",
+     "Catéchisme de l’Église catholique 1484",
+     "Catéchisme de l’Église catholique 1847",
+     "Catéchisme de l’Église catholique 2181",
+     "Pope Francis, Evangelii Gaudium (2013), 3",
+     "USCCB: The Sacrament of Penance"
+    ]
+   },
+   "remember-teaching": {
+    "title": "Prier pour les défunts",
+    "intro": [
+     "Dès les premiers temps, l’Église a honoré la mémoire des défunts et offert des suffrages en leur faveur (CEC 1032). Notre amour et notre prière peuvent encore les aider."
+    ],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "Pourquoi prier pour les défunts",
+      "refs": "CEC 958, 1030–1032",
+      "paragraphs": [
+       "Ceux qui meurent dans l’amitié de Dieu sans être encore pleinement purifiés sont assurés du ciel ; l’Église appelle purgatoire cette purification finale (CEC 1030–1031). Nos prières, nos bonnes œuvres et surtout la messe leur viennent en aide (CEC 1032).",
+       "Nous restons une seule famille dans le Christ avec ceux qui sont morts (CEC 958)."
+      ]
+     },
+     {
+      "heading": "Ce que vous pouvez faire concrètement",
+      "refs": "CEC 1371, 1689",
+      "paragraphs": [
+       "Demandez à votre paroisse de célébrer une messe pour la personne : le sacrifice eucharistique est offert pour les fidèles défunts (CEC 1371, 1689).",
+       "Priez pour eux le jour anniversaire de leur décès, de leur naissance, le jour des défunts (2 novembre) et pendant tout le mois de novembre. Allez sur leur tombe si vous le pouvez.",
+       "Enregistrez-les dans Les défunts pour que l’application vous le rappelle."
+      ]
+     },
+     {
+      "heading": "Obsèques, inhumation et cendres",
+      "refs": "CEC 2300–2301; Ad resurgendum cum Christo (2016)",
+      "paragraphs": [
+       "Les corps des défunts doivent être traités avec respect et charité, dans la foi et l’espérance de la résurrection (CEC 2300).",
+       "L’Église permet la crémation, pourvu qu’elle n’exprime pas une négation de la foi en la résurrection (CEC 2301). Les cendres doivent être conservées dans un lieu sacré, comme un cimetière ; elles ne doivent être ni dispersées, ni partagées, ni gardées à la maison (Ad resurgendum cum Christo, 5–7). Votre paroisse vous aidera pour les obsèques."
+      ]
+     }
+    ],
+    "sources": [
+     "Catéchisme de l’Église catholique 958",
+     "Catéchisme de l’Église catholique 1030, 1031, 1032",
+     "Catéchisme de l’Église catholique 1371",
+     "Catéchisme de l’Église catholique 1689",
+     "Catéchisme de l’Église catholique 2300, 2301",
+     "Congregation for the Doctrine of the Faith, Ad resurgendum cum Christo (2016)"
+    ]
+   },
+   "remember-what-to-say": {
+    "title": "Que dire à une personne en deuil",
+    "intro": [
+     "Consoler les affligés et prier pour les vivants et les morts sont des œuvres de miséricorde (CEC 2447). Vous n’avez pas besoin de mots parfaits ; l’essentiel est d’être là."
+    ],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "Ce qui aide",
+      "refs": "CEC 2447, 1687",
+      "paragraphs": [
+       "Dites le prénom de la personne, et partagez un souvenir si vous en avez un.",
+       "« Je suis vraiment désolé. Je prie pour toi et pour N. » Puis tenez parole : ajoutez-les à vos intentions.",
+       "Proposez quelque chose de précis : un repas, un trajet en voiture, de l’aide avec les enfants, un appel la semaine prochaine.",
+       "Aux obsèques, l’Église accueille ceux qui pleurent par une parole de consolation dans l’espérance de la résurrection (CEC 1687). Un simple « Qu’il repose en paix » ou la prière du Repos éternel le dit bien."
+      ]
+     },
+     {
+      "heading": "Ce qu’il vaut mieux éviter",
+      "refs": "",
+      "paragraphs": [
+       "Évitez d’expliquer leur perte ou de presser leur deuil. Écoutez plus que vous ne parlez.",
+       "Souvenez-vous d’eux plus tard : les anniversaires et le premier Noël sont souvent les plus difficiles."
+      ]
+     }
+    ],
+    "sources": [
+     "Catéchisme de l’Église catholique 1687",
+     "Catéchisme de l’Église catholique 2447"
+    ]
+   }
+  },
+  "pt": {
+   "after-mass": {
+    "title": "Depois da Missa",
+    "intro": [
+     "A Missa termina enviando-nos: a própria palavra «Missa» vem do envio dos fiéis, para que cumpram a vontade de Deus na sua vida de todos os dias (CIC 1332)."
+    ],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "Alguns minutos de ação de graças",
+      "refs": "CIC 1391, 1394",
+      "paragraphs": [
+       "Se puder, fique um momento depois da Comunhão ou no fim da Missa. O fruto principal da Comunhão é «a união íntima com Cristo Jesus» (CIC 1391).",
+       "Agradeça-lhe com simplicidade, por palavras suas, ou use uma das orações do livro para depois da Missa e da Comunhão, em Confissão e Missa."
+      ]
+     },
+     {
+      "heading": "Levá-la para a semana",
+      "refs": "CIC 1394, 1396",
+      "paragraphs": [
+       "A Comunhão fortalece a caridade, que a vida diária tende a enfraquecer (CIC 1394). Pense numa pessoa que possa servir esta semana.",
+       "A Eucaristia faz de nós um só Corpo com todos os que a recebem (CIC 1396): lembre-se das pessoas com quem rezou."
+      ]
+     }
+    ],
+    "sources": [
+     "Catecismo da Igreja Católica 1332",
+     "Catecismo da Igreja Católica 1391, 1394, 1396",
+     "USCCB: The Mass"
+    ]
+   },
+   "examination": {
+    "title": "Exame de consciência",
+    "intro": [
+     "O exame de consciência é um olhar sereno sobre a própria vida à luz da palavra de Deus, normalmente antes da confissão. A Igreja pede-nos que nos preparemos assim para o sacramento (CIC 1454).",
+     "Comece por pedir luz ao Espírito Santo. Vá devagar; não precisa de responder a todas as perguntas. Depois faça um ato de contrição e, se puder, vá confessar-se.",
+     "O pecado grave (mortal) exige três coisas em conjunto: matéria grave, pleno conhecimento e consentimento deliberado (CIC 1857–1859). Se tiver dúvidas, pergunte a um sacerdote. Os católicos devem confessar os pecados graves pelo menos uma vez por ano (CIC 1457, 2042).",
+     "Este guia foi escrito para o Prayer Life e segue os Dez Mandamentos tal como o Catecismo da Igreja Católica os apresenta. Não vem do livro em que a app se baseia."
+    ],
+    "closing": [
+     "Quando terminar, diga a Deus que está arrependido. A dor que nasce do amor de Deus chama-se contrição perfeita; a que nasce de outros motivos, como o medo do castigo, é imperfeita, e ambas são um bom ponto de partida (CIC 1451–1453).",
+     "Na confissão, diga ao sacerdote os seus pecados, sobretudo os graves, com o seu número, tanto quanto se lembrar. Ele ajudá-lo-á se não souber bem o que dizer."
+    ],
+    "sections": [
+     {
+      "heading": "Eu sou o Senhor teu Deus: não terás outros deuses diante de mim",
+      "refs": "CIC 2084–2141",
+      "paragraphs": [
+       "Dediquei tempo a Deus na oração, ou deixei passar dias sem me voltar para ele?",
+       "Duvidei da minha fé ou neguei-a deliberadamente, ou expus-me ao perigo de a perder?",
+       "Confiei em horóscopos, adivinhação, amuletos ou no oculto?",
+       "Deixei que o dinheiro, o sucesso, o prazer ou outra pessoa ocupassem na minha vida o lugar de Deus?",
+       "Comunguei consciente de um pecado grave não confessado (CIC 1385)?",
+       "Tive vergonha de ser conhecido como cristão?"
+      ]
+     },
+     {
+      "heading": "Não invocarás em vão o nome do Senhor teu Deus",
+      "refs": "CIC 2142–2167",
+      "paragraphs": [
+       "Usei o nome de Deus, de Jesus, de Maria ou dos santos sem respeito ou com ira?",
+       "Jurei falso ou quebrei uma promessa feita a Deus?",
+       "Trocei das coisas santas ou de pessoas consagradas a Deus?"
+      ]
+     },
+     {
+      "heading": "Guardarás o dia do Senhor",
+      "refs": "CIC 2168–2195",
+      "paragraphs": [
+       "Faltei à Missa ao domingo ou num dia santo de preceito sem motivo grave (CIC 2180–2181)?",
+       "Na Missa, distraí-me de propósito, ou cheguei tarde ou saí mais cedo sem motivo?",
+       "Vivi o domingo como dia de descanso, de família e de culto, tanto quanto possível?",
+       "Fiz outros trabalhar sem necessidade ao domingo?"
+      ]
+     },
+     {
+      "heading": "Honrarás pai e mãe",
+      "refs": "CIC 2197–2257",
+      "paragraphs": [
+       "Mostrei respeito, gratidão e cuidado aos meus pais, sobretudo na velhice ou na doença?",
+       "Como pai ou mãe, cuidei do corpo e da alma dos meus filhos, ensinei-lhes a fé e dei-lhes bom exemplo?",
+       "Fui injusto ou duro com quem está ao meu cuidado, ou desrespeitoso com a autoridade legítima?",
+       "Descurei os meus deveres de cidadão ou o bem comum?"
+      ]
+     },
+     {
+      "heading": "Não matarás",
+      "refs": "CIC 2258–2330",
+      "paragraphs": [
+       "Fiz mal a alguém no corpo ou no espírito, ou desejei mal a alguém?",
+       "Alimentei ira, ódio ou a recusa em perdoar?",
+       "Participei, incentivei ou ajudei num aborto ou numa eutanásia (CIC 2270–2283)?",
+       "Prejudiquei a minha saúde com excessos de comida, álcool ou drogas, ou conduzi de forma perigosa?",
+       "Levei alguém ao pecado com as minhas palavras ou o meu exemplo (escândalo, CIC 2284–2287)?"
+      ]
+     },
+     {
+      "heading": "Não cometerás adultério",
+      "refs": "CIC 2331–2400",
+      "paragraphs": [
+       "Fui fiel ao meu marido ou à minha mulher em pensamentos, palavras e obras?",
+       "Vi pornografia ou consenti deliberadamente em pensamentos impuros?",
+       "Tive relações sexuais fora do matrimónio?",
+       "Tratei os outros como objetos e não como pessoas?",
+       "Fui modesto e casto na maneira de falar e de agir?"
+      ]
+     },
+     {
+      "heading": "Não furtarás",
+      "refs": "CIC 2401–2463",
+      "paragraphs": [
+       "Tirei ou fiquei com alguma coisa que não me pertence? Restituí-a?",
+       "Enganei um empregador, um empregado, um cliente ou o fisco?",
+       "Fiz um trabalho honesto por um salário honesto, e paguei aos outros com justiça e a tempo?",
+       "Desperdicei coisas ou descuidei o que pertence aos outros?",
+       "Partilhei o que tenho com os pobres (CIC 2443–2449)?"
+      ]
+     },
+     {
+      "heading": "Não levantarás falso testemunho",
+      "refs": "CIC 2464–2513",
+      "paragraphs": [
+       "Menti ou enganei alguém?",
+       "Prejudiquei o bom nome de alguém com mexericos, maledicência ou calúnia (CIC 2477–2479)?",
+       "Revelei segredos que devia ter guardado?",
+       "Bajulei, gabei-me ou tive duas caras?"
+      ]
+     },
+     {
+      "heading": "Não desejarás a mulher do teu próximo",
+      "refs": "CIC 2514–2533",
+      "paragraphs": [
+       "Desejei deliberadamente alguém que não é o meu marido ou a minha mulher?",
+       "Guardei os meus olhos, a minha imaginação e aquilo que escolho ver e ler?"
+      ]
+     },
+     {
+      "heading": "Não cobiçarás as coisas alheias",
+      "refs": "CIC 2534–2557",
+      "paragraphs": [
+       "Invejei o que os outros têm, ou ressenti-me da sua boa sorte?",
+       "Fui ganancioso, ou prendi demasiado o coração aos bens?",
+       "Vivi contente e grato pelo que Deus me deu?"
+      ]
+     },
+     {
+      "heading": "Os mandamentos da Igreja",
+      "refs": "CIC 2041–2043",
+      "paragraphs": [
+       "Participei na Missa aos domingos e dias santos de preceito?",
+       "Confessei os meus pecados pelo menos uma vez por ano?",
+       "Comunguei pelo menos no tempo pascal?",
+       "Guardei os dias de jejum e abstinência?",
+       "Ajudei a Igreja nas suas necessidades?"
+      ]
+     }
+    ],
+    "sources": [
+     "Catecismo da Igreja Católica 1385",
+     "Catecismo da Igreja Católica 1451, 1453, 1454, 1457",
+     "Catecismo da Igreja Católica 1857, 1859",
+     "Catecismo da Igreja Católica 2041, 2042, 2043",
+     "Catecismo da Igreja Católica 2084",
+     "Catecismo da Igreja Católica 2141",
+     "Catecismo da Igreja Católica 2142",
+     "Catecismo da Igreja Católica 2167",
+     "Catecismo da Igreja Católica 2168",
+     "Catecismo da Igreja Católica 2180, 2181",
+     "Catecismo da Igreja Católica 2195",
+     "Catecismo da Igreja Católica 2197",
+     "Catecismo da Igreja Católica 2257",
+     "Catecismo da Igreja Católica 2258",
+     "Catecismo da Igreja Católica 2270, 2283",
+     "Catecismo da Igreja Católica 2284, 2287",
+     "Catecismo da Igreja Católica 2330",
+     "Catecismo da Igreja Católica 2331",
+     "Catecismo da Igreja Católica 2400",
+     "Catecismo da Igreja Católica 2401",
+     "Catecismo da Igreja Católica 2443, 2449",
+     "Catecismo da Igreja Católica 2463",
+     "Catecismo da Igreja Católica 2464",
+     "Catecismo da Igreja Católica 2477, 2479",
+     "Catecismo da Igreja Católica 2513",
+     "Catecismo da Igreja Católica 2514",
+     "Catecismo da Igreja Católica 2533",
+     "Catecismo da Igreja Católica 2534",
+     "Catecismo da Igreja Católica 2557"
+    ]
+   },
+   "family-prayer": {
+    "title": "Rezar em família",
+    "intro": [
+     "O Catecismo apresenta a família como o primeiro lugar da educação para a oração (CIC 2685): a igreja doméstica, onde os filhos aprendem a rezar rezando com os pais."
+    ],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "Breve e regular",
+      "refs": "CIC 2685, 2205",
+      "paragraphs": [
+       "Para começar, basta uma oração antes das refeições e alguns minutos antes de dormir. A oração diária e a leitura da Palavra de Deus fortalecem a família na caridade (CIC 2205).",
+       "Que todos conduzam à vez; a roda de Família pode escolher quem conduz hoje."
+      ]
+     },
+     {
+      "heading": "Primeiro os pais",
+      "refs": "CIC 2223, 2226",
+      "paragraphs": [
+       "Os pais são os primeiros educadores dos filhos (CIC 2223), e a educação na fé começa desde a mais tenra idade (CIC 2226). Os filhos aprendem sobretudo ao ver os pais rezar."
+      ]
+     }
+    ],
+    "sources": [
+     "Catecismo da Igreja Católica 2205",
+     "Catecismo da Igreja Católica 2223, 2226",
+     "Catecismo da Igreja Católica 2685"
+    ]
+   },
+   "learn-candles": {
+    "title": "Porque é que os católicos acendem velas",
+    "intro": [],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "Um sinal de Cristo, a luz",
+      "refs": "John 8:12; CIC 1243",
+      "paragraphs": [
+       "Jesus disse: «Eu sou a luz do mundo.» Na Vigília pascal, o círio pascal é aceso e levado para a igreja às escuras, e no batismo entrega-se ao recém-batizado uma vela acesa no círio, como sinal de que Cristo o iluminou."
+      ]
+     },
+     {
+      "heading": "Velas votivas",
+      "refs": "CIC 1667–1679",
+      "paragraphs": [
+       "Acender uma vela diante do Santíssimo Sacramento, de uma imagem de Nossa Senhora ou de um santo é um costume antigo. A vela continua a arder depois de partirmos, sinal de uma oração que queremos prolongar. Estes costumes pertencem aos sacramentais e à piedade popular da Igreja, que nos dispõem para receber a graça e nos conduzem aos sacramentos."
+      ]
+     },
+     {
+      "heading": "A Festa das Candeias",
+      "refs": "",
+      "paragraphs": [
+       "A 2 de fevereiro, festa da Apresentação do Senhor, benzem-se tradicionalmente as velas, recordando as palavras de Simeão: o Menino Jesus é «luz para se revelar às nações» (Lucas 2,32)."
+      ]
+     },
+     {
+      "heading": "A vela no Prayer Life",
+      "refs": "",
+      "paragraphs": [
+       "A vela desta app é um lembrete para continuar a rezar por alguém. Não é benzida nem é um sacramental, e não substitui acender uma vela na igreja."
+      ]
+     }
+    ],
+    "sources": [
+     "Catecismo da Igreja Católica 1243",
+     "Catecismo da Igreja Católica 1667",
+     "Catecismo da Igreja Católica 1679"
+    ]
+   },
+   "learn-holy-days": {
+    "title": "Dias santos de preceito",
+    "intro": [],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "O que são",
+      "refs": "Código de Direito Canónico, cânones 1246–1248; CIC 2180",
+      "paragraphs": [
+       "O domingo é o primeiro dia santo: aos domingos e nos outros dias santos de preceito, os católicos devem participar na Missa e evitar os trabalhos que os impeçam de prestar culto a Deus e de descansar.",
+       "O preceito cumpre-se participando na Missa num rito católico no próprio dia ou na tarde do dia anterior."
+      ]
+     },
+     {
+      "heading": "Que dias",
+      "refs": "",
+      "paragraphs": [
+       "A lei universal da Igreja indica, além dos domingos: o Natal, a Epifania, a Ascensão, o Corpo e Sangue de Cristo, Santa Maria, Mãe de Deus (1 de janeiro), a Imaculada Conceição (8 de dezembro), a Assunção (15 de agosto), São José (19 de março), São Pedro e São Paulo (29 de junho) e Todos os Santos (1 de novembro).",
+       "As conferências episcopais podem, com a aprovação da Santa Sé, transferir alguns destes dias para o domingo ou suprimir o preceito. Por isso as regras variam de país para país, e por vezes dependem do dia da semana em que a festa calha. A sua paróquia ou a sua diocese dir-lhe-á que dias se aplicam onde vive."
+      ]
+     },
+     {
+      "heading": "Se não puder ir",
+      "refs": "CIC 2181",
+      "paragraphs": [
+       "Um motivo grave, como a doença ou o cuidado de um bebé, dispensa do preceito. Em caso de dúvida, pergunte a um sacerdote."
+      ]
+     },
+     {
+      "heading": "Jejum e abstinência",
+      "refs": "Código de Direito Canónico, cânones 1250–1253; CIC 2043",
+      "paragraphs": [
+       "A Quarta-feira de Cinzas e a Sexta-feira Santa são dias de jejum e abstinência. A lei do jejum obriga os maiores de idade, a partir dos 18 anos até ao início dos 60; a lei da abstinência de carne obriga a partir dos 14 anos (cânone 1252).",
+       "As sextas-feiras do ano são dias de penitência. As conferências episcopais determinam como se vivem; em alguns países, significa abster-se de carne."
+      ]
+     }
+    ],
+    "sources": [
+     "Catecismo da Igreja Católica 2043",
+     "Catecismo da Igreja Católica 2180, 2181"
+    ]
+   },
+   "learn-rosary": {
+    "title": "Sobre o Rosário",
+    "intro": [],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "O que é",
+      "refs": "CIC 971, 2678, 2708",
+      "paragraphs": [
+       "O Rosário é uma oração do coração e dos lábios ao mesmo tempo: enquanto rezamos a Ave-Maria, meditamos os acontecimentos da vida de Jesus e de Maria, chamados mistérios.",
+       "O Catecismo apresenta-o como uma oração nascida na Idade Média no Ocidente e, citando São Paulo VI, chama-lhe «compêndio de todo o Evangelho» (CIC 971, 2678)."
+      ]
+     },
+     {
+      "heading": "Como se reza",
+      "refs": "",
+      "paragraphs": [
+       "Começa-se com o sinal da cruz, o Credo dos Apóstolos, um Pai-Nosso, três Ave-Marias e um Glória.",
+       "Depois rezam-se cinco dezenas. Em cada dezena anuncia-se o mistério e reza-se um Pai-Nosso, dez Ave-Marias e um Glória.",
+       "Termina-se com a Salve-Rainha e o sinal da cruz."
+      ]
+     },
+     {
+      "heading": "Os mistérios",
+      "refs": "",
+      "paragraphs": [
+       "Mistérios gozosos, normalmente à segunda-feira e ao sábado: a Anunciação, a Visitação, o Nascimento, a Apresentação e o Encontro de Jesus no Templo.",
+       "Mistérios dolorosos, normalmente à terça e à sexta-feira: a Agonia no horto, a Flagelação, a Coroação de espinhos, Jesus a caminho do Calvário e a Crucifixão.",
+       "Mistérios gloriosos, normalmente à quarta-feira e ao domingo: a Ressurreição, a Ascensão, a Vinda do Espírito Santo, a Assunção e a Coroação de Maria.",
+       "Mistérios luminosos, normalmente à quinta-feira: o Batismo de Jesus, as bodas de Caná, o anúncio do Reino, a Transfiguração e a instituição da Eucaristia. São João Paulo II acrescentou-os em 2002 na carta Rosarium Virginis Mariae."
+      ]
+     },
+     {
+      "heading": "Quando rezá-lo",
+      "refs": "",
+      "paragraphs": [
+       "A qualquer momento, sozinho ou com outros. Outubro é o mês do Rosário, e a festa de Nossa Senhora do Rosário é a 7 de outubro.",
+       "Se um Rosário inteiro for demasiado, uma dezena bem rezada é um bom começo."
+      ]
+     }
+    ],
+    "sources": [
+     "Catecismo da Igreja Católica 971",
+     "Catecismo da Igreja Católica 2678",
+     "Catecismo da Igreja Católica 2708"
+    ]
+   },
+   "prepare-confession": {
+    "title": "Como se confessar",
+    "intro": [
+     "A confissão (o sacramento da penitência, ou da reconciliação) é o lugar onde Cristo perdoa os nossos pecados por meio do sacerdote. O Catecismo ensina que toda a sua eficácia está em nos restituir à graça de Deus e nos unir a ele numa amizade profunda (CIC 1468)."
+    ],
+    "closing": [
+     "O horário das confissões costuma estar no site ou na folha da paróquia. Se estiver nervoso, diga-o ao sacerdote; ele está ali para ajudar (CIC 1465)."
+    ],
+    "sections": [
+     {
+      "heading": "Antes de ir",
+      "refs": "CIC 1454, 1451–1453",
+      "paragraphs": [
+       "Passe alguns minutos em silêncio com o exame de consciência desta app. Peça luz ao Espírito Santo.",
+       "Arrependa-se dos seus pecados. A dor que nasce do amor de Deus é a melhor, mas a dor por medo de perder o céu também é um verdadeiro começo (CIC 1451–1453)."
+      ]
+     },
+     {
+      "heading": "No confessionário",
+      "refs": "CIC 1480, 1456",
+      "paragraphs": [
+       "O sacerdote cumprimenta-o; faz o sinal da cruz. Pode dizer há quanto tempo foi a sua última confissão.",
+       "Diga-lhe os seus pecados com simplicidade. Os pecados graves devem ser nomeados, com quantas vezes aproximadamente, tanto quanto se lembrar (CIC 1456). Também se podem confessar os pecados veniais, e a Igreja recomenda-o vivamente (CIC 1458).",
+       "Escute o seu conselho e aceite a penitência que lhe der: normalmente uma oração ou uma boa ação (CIC 1460).",
+       "Reze um ato de contrição. O ato de contrição tradicional está em Orações essenciais; quaisquer palavras de arrependimento sincero servem.",
+       "O sacerdote dá-lhe a absolvição. Responda «Ámen»."
+      ]
+     },
+     {
+      "heading": "Depois",
+      "refs": "CIC 1459, 1467",
+      "paragraphs": [
+       "Cumpra a penitência em breve e repare, na medida do possível, o mal que fez (CIC 1459). Dê graças a Deus; as orações do livro para depois da confissão estão em Confissão e Missa.",
+       "Tudo o que confessa está sob sigilo: o sacerdote nunca o pode revelar, sob penas muito graves (CIC 1467)."
+      ]
+     }
+    ],
+    "sources": [
+     "Catecismo da Igreja Católica 1451, 1453, 1454, 1456, 1458, 1459, 1460",
+     "Catecismo da Igreja Católica 1465, 1467",
+     "Catecismo da Igreja Católica 1468",
+     "Catecismo da Igreja Católica 1480",
+     "USCCB: The Sacrament of Penance"
+    ]
+   },
+   "prepare-mass": {
+    "title": "Antes da Missa",
+    "intro": [
+     "A Eucaristia é «fonte e cume de toda a vida cristã» (CIC 1324). Um pouco de preparação ajuda-nos a participar com o coração e a mente."
+    ],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "Na véspera ou a caminho",
+      "refs": "CIC 1385, 1415",
+      "paragraphs": [
+       "Leia as leituras do dia, se puder (em Hoje há uma ligação). Leve uma intenção para oferecer na Missa.",
+       "Olhe para a sua consciência. Quem tiver consciência de ter pecado gravemente deve confessar-se antes de comungar (CIC 1385, 1415)."
+      ]
+     },
+     {
+      "heading": "O jejum eucarístico",
+      "refs": "Código de Direito Canónico, can. 919; CIC 1387",
+      "paragraphs": [
+       "Não coma nem beba nada durante pelo menos uma hora antes da Comunhão; a água e os medicamentos são permitidos (can. 919 §1). Os idosos, os doentes e quem cuida deles estão dispensados (can. 919 §3).",
+       "Vista-se e comporte-se de modo a exprimir o respeito, a solenidade e a alegria deste momento em que Cristo se torna nosso hóspede (CIC 1387)."
+      ]
+     },
+     {
+      "heading": "Mesmo antes",
+      "refs": "CIC 1386",
+      "paragraphs": [
+       "Chegue alguns minutos antes e ajoelhe-se ou sente-se em silêncio. As orações do livro para antes da Missa estão em Confissão e Missa.",
+       "Antes da Comunhão dizemos com o centurião: «Senhor, eu não sou digno» (CIC 1386)."
+      ]
+     }
+    ],
+    "sources": [
+     "Catecismo da Igreja Católica 1324",
+     "Catecismo da Igreja Católica 1385, 1386, 1387",
+     "Catecismo da Igreja Católica 1415",
+     "Código de Direito Canónico, can. 919",
+     "USCCB: The Mass"
+    ]
+   },
+   "prepare-return": {
+    "title": "Voltar",
+    "intro": [
+     "Quer tenham passado alguns meses ou muitos anos desde a sua última confissão ou a sua última Missa, é bem-vindo. A Igreja descreve a conversão através da parábola de Jesus do filho pródigo, cujo centro é o pai misericordioso (CIC 1439).",
+     "O Papa Francisco escreveu: «sempre que alguém dá um passo para Jesus, descobre que Ele já aguardava de braços abertos a sua chegada» (Evangelii Gaudium 3)."
+    ],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "Um primeiro passo",
+      "refs": "CIC 1847, 1465",
+      "paragraphs": [
+       "Deus dá o primeiro passo, mas espera pelo nosso. O Catecismo cita Santo Agostinho: «Deus criou-nos sem nós, mas não quis salvar-nos sem nós» (CIC 1847).",
+       "Na confissão, o sacerdote age como o pai que espera o filho pródigo e o acolhe no seu regresso (CIC 1465)."
+      ]
+     },
+     {
+      "heading": "Confessar-se depois de muito tempo",
+      "refs": "CIC 1456, 1484",
+      "paragraphs": [
+       "Não precisa de se lembrar de tudo. Diga ao sacerdote que já passou muito tempo e que gostaria da sua ajuda. Ele vai guiá-lo.",
+       "Diga os pecados graves de que se lembra, o melhor que puder (CIC 1456). Os pecados que esqueceu sinceramente são perdoados com os outros.",
+       "Se preferir, peça uma hora marcada na sua paróquia em vez de esperar no horário habitual."
+      ]
+     },
+     {
+      "heading": "Voltar à Missa",
+      "refs": "CIC 2181, 1415",
+      "paragraphs": [
+       "Venha à Missa mesmo antes de se ter confessado; é bem-vindo. Se tiver consciência de um pecado grave, espere até se confessar para comungar (CIC 1415); entretanto pode fazer uma comunhão espiritual (a oração está em Orações essenciais).",
+       "Se a sua situação for complicada (por exemplo, um casamento fora da Igreja), fale com um sacerdote. Normalmente há um caminho."
+      ]
+     }
+    ],
+    "sources": [
+     "Catecismo da Igreja Católica 1415",
+     "Catecismo da Igreja Católica 1439",
+     "Catecismo da Igreja Católica 1456",
+     "Catecismo da Igreja Católica 1465",
+     "Catecismo da Igreja Católica 1484",
+     "Catecismo da Igreja Católica 1847",
+     "Catecismo da Igreja Católica 2181",
+     "Pope Francis, Evangelii Gaudium (2013), 3",
+     "USCCB: The Sacrament of Penance"
+    ]
+   },
+   "remember-teaching": {
+    "title": "Rezar pelos falecidos",
+    "intro": [
+     "Desde os primeiros tempos, a Igreja honrou a memória dos defuntos e ofereceu sufrágios por eles (CIC 1032). O nosso amor e a nossa oração ainda os podem ajudar."
+    ],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "Porque rezamos pelos falecidos",
+      "refs": "CIC 958, 1030–1032",
+      "paragraphs": [
+       "Os que morrem na amizade de Deus mas ainda não estão completamente purificados têm o céu garantido; a Igreja chama purgatório a esta purificação final (CIC 1030–1031). As nossas orações, as boas obras e sobretudo a Missa ajudam-nos (CIC 1032).",
+       "Continuamos a ser uma só família em Cristo com os que morreram (CIC 958)."
+      ]
+     },
+     {
+      "heading": "Coisas práticas que pode fazer",
+      "refs": "CIC 1371, 1689",
+      "paragraphs": [
+       "Peça à sua paróquia que celebre uma Missa pela pessoa: o sacrifício eucarístico é oferecido pelos fiéis defuntos (CIC 1371, 1689).",
+       "Reze por eles no aniversário da morte, no dia de anos, no dia de Fiéis Defuntos (2 de novembro) e ao longo de novembro. Visite a sepultura, se puder.",
+       "Guarde-os em Os falecidos para que a app lho lembre."
+      ]
+     },
+     {
+      "heading": "Funerais, sepultura e cinzas",
+      "refs": "CIC 2300–2301; Ad resurgendum cum Christo (2016)",
+      "paragraphs": [
+       "Os corpos dos defuntos devem ser tratados com respeito e caridade, na fé e na esperança da ressurreição (CIC 2300).",
+       "A Igreja permite a cremação, desde que não exprima uma negação da fé na ressurreição (CIC 2301). As cinzas devem ser conservadas num lugar sagrado, como um cemitério; não devem ser espalhadas, divididas nem guardadas em casa (Ad resurgendum cum Christo, 5–7). A sua paróquia ajudá-lo-á com o funeral."
+      ]
+     }
+    ],
+    "sources": [
+     "Catecismo da Igreja Católica 958",
+     "Catecismo da Igreja Católica 1030, 1031, 1032",
+     "Catecismo da Igreja Católica 1371",
+     "Catecismo da Igreja Católica 1689",
+     "Catecismo da Igreja Católica 2300, 2301",
+     "Congregation for the Doctrine of the Faith, Ad resurgendum cum Christo (2016)"
+    ]
+   },
+   "remember-what-to-say": {
+    "title": "O que dizer a quem está de luto",
+    "intro": [
+     "Consolar os tristes e rezar pelos vivos e pelos defuntos são obras de misericórdia (CIC 2447). Não precisa de palavras perfeitas; o que mais importa é estar presente."
+    ],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "O que ajuda",
+      "refs": "CIC 2447, 1687",
+      "paragraphs": [
+       "Diga o nome da pessoa e partilhe uma recordação, se tiver.",
+       "«Lamento muito. Estou a rezar por ti e por N.» Depois cumpra a promessa: junte-os às suas intenções.",
+       "Ofereça algo concreto: uma refeição, uma boleia, ajuda com as crianças, um telefonema na próxima semana.",
+       "Num funeral, a Igreja acolhe os que choram com uma palavra de consolação na esperança da ressurreição (CIC 1687). Um simples «Descanse em paz» ou a oração do Eterno descanso exprimem-no bem."
+      ]
+     },
+     {
+      "heading": "O que evitar",
+      "refs": "",
+      "paragraphs": [
+       "Evite explicar a perda ou apressar o luto. Ouça mais do que fala.",
+       "Lembre-se deles mais tarde: os aniversários e o primeiro Natal costumam ser os mais difíceis."
+      ]
+     }
+    ],
+    "sources": [
+     "Catecismo da Igreja Católica 1687",
+     "Catecismo da Igreja Católica 2447"
+    ]
+   }
+  },
+  "it": {
+   "after-mass": {
+    "title": "Dopo la Messa",
+    "intro": [
+     "La Messa si conclude inviandoci: la parola stessa «Messa» viene dall’invio dei fedeli, perché compiano la volontà di Dio nella loro vita quotidiana (CCC 1332)."
+    ],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "Qualche minuto di ringraziamento",
+      "refs": "CCC 1391, 1394",
+      "paragraphs": [
+       "Se puoi, fermati un momento dopo la Comunione o alla fine della Messa. Il frutto principale della Comunione è «l’unione intima con Cristo Gesù» (CCC 1391).",
+       "Ringrazialo con semplicità, con parole tue, oppure usa una delle preghiere del libro per dopo la Messa e la Comunione, in Confessione e Messa."
+      ]
+     },
+     {
+      "heading": "Portarla nella settimana",
+      "refs": "CCC 1394, 1396",
+      "paragraphs": [
+       "La Comunione rafforza la carità, che la vita di ogni giorno tende a indebolire (CCC 1394). Pensa a una persona che puoi servire questa settimana.",
+       "L’Eucaristia ci fa un solo Corpo con tutti quelli che la ricevono (CCC 1396): ricordati delle persone con cui hai pregato."
+      ]
+     }
+    ],
+    "sources": [
+     "Catechismo della Chiesa Cattolica 1332",
+     "Catechismo della Chiesa Cattolica 1391, 1394, 1396",
+     "USCCB: The Mass"
+    ]
+   },
+   "examination": {
+    "title": "Esame di coscienza",
+    "intro": [
+     "L’esame di coscienza è uno sguardo sereno sulla propria vita alla luce della parola di Dio, di solito prima della confessione. La Chiesa ci chiede di prepararci così al sacramento (CCC 1454).",
+     "Comincia chiedendo luce allo Spirito Santo. Procedi con calma; non serve rispondere a tutte le domande. Poi fai un atto di dolore e, se puoi, vai a confessarti.",
+     "Il peccato grave (mortale) richiede tre condizioni insieme: materia grave, piena consapevolezza e deliberato consenso (CCC 1857–1859). Se hai dei dubbi, chiedi a un sacerdote. I cattolici sono tenuti a confessare i peccati gravi almeno una volta all’anno (CCC 1457, 2042).",
+     "Questa guida è scritta per Prayer Life e segue i dieci comandamenti come li presenta il Catechismo della Chiesa Cattolica. Non proviene dal libro su cui si basa l’app."
+    ],
+    "closing": [
+     "Quando hai finito, di’ a Dio che ti penti. Il dolore che nasce dall’amore di Dio si chiama contrizione perfetta; quello che nasce da altri motivi, come il timore del castigo, è imperfetto, ed entrambi sono un buon punto di partenza (CCC 1451–1453).",
+     "In confessione, di’ al sacerdote i tuoi peccati, soprattutto quelli gravi con il loro numero, per quanto ricordi. Ti aiuterà se non sai bene che cosa dire."
+    ],
+    "sections": [
+     {
+      "heading": "Io sono il Signore Dio tuo: non avrai altro Dio fuori di me",
+      "refs": "CCC 2084–2141",
+      "paragraphs": [
+       "Ho dedicato tempo a Dio nella preghiera, o ho lasciato passare giorni senza rivolgermi a lui?",
+       "Ho dubitato della mia fede o l’ho rinnegata deliberatamente, o mi sono messo in pericolo di perderla?",
+       "Mi sono affidato a oroscopi, cartomanzia, amuleti o all’occulto?",
+       "Ho lasciato che il denaro, il successo, il piacere o un’altra persona prendessero nella mia vita il posto di Dio?",
+       "Ho ricevuto la Comunione consapevole di un peccato grave non confessato (CCC 1385)?",
+       "Mi sono vergognato di essere riconosciuto come cristiano?"
+      ]
+     },
+     {
+      "heading": "Non nominare il nome di Dio invano",
+      "refs": "CCC 2142–2167",
+      "paragraphs": [
+       "Ho usato il nome di Dio, di Gesù, di Maria o dei santi con leggerezza o nell’ira?",
+       "Ho giurato il falso o mancato a una promessa fatta a Dio?",
+       "Ho deriso le cose sante o le persone consacrate a Dio?"
+      ]
+     },
+     {
+      "heading": "Ricordati di santificare le feste",
+      "refs": "CCC 2168–2195",
+      "paragraphs": [
+       "Ho mancato alla Messa la domenica o in una festa di precetto senza un motivo grave (CCC 2180–2181)?",
+       "Durante la Messa mi sono distratto volutamente, o sono arrivato tardi o andato via prima senza motivo?",
+       "Ho vissuto la domenica come giorno di riposo, di famiglia e di culto, per quanto possibile?",
+       "Ho fatto lavorare altri senza necessità la domenica?"
+      ]
+     },
+     {
+      "heading": "Onora il padre e la madre",
+      "refs": "CCC 2197–2257",
+      "paragraphs": [
+       "Ho mostrato rispetto, gratitudine e cura verso i miei genitori, soprattutto nella vecchiaia o nella malattia?",
+       "Come genitore, mi sono preso cura del corpo e dell’anima dei miei figli, ho trasmesso loro la fede e dato il buon esempio?",
+       "Sono stato ingiusto o duro con chi mi è affidato, o irrispettoso verso l’autorità legittima?",
+       "Ho trascurato i miei doveri di cittadino o il bene comune?"
+      ]
+     },
+     {
+      "heading": "Non uccidere",
+      "refs": "CCC 2258–2330",
+      "paragraphs": [
+       "Ho fatto del male a qualcuno nel corpo o nell’animo, o ho augurato del male a qualcuno?",
+       "Ho coltivato ira, odio o il rifiuto di perdonare?",
+       "Ho partecipato, incoraggiato o aiutato un aborto o un’eutanasia (CCC 2270–2283)?",
+       "Ho danneggiato la mia salute con eccessi di cibo, alcol o droghe, o ho guidato in modo pericoloso?",
+       "Ho indotto qualcuno al peccato con le mie parole o il mio esempio (scandalo, CCC 2284–2287)?"
+      ]
+     },
+     {
+      "heading": "Non commettere atti impuri",
+      "refs": "CCC 2331–2400",
+      "paragraphs": [
+       "Sono stato fedele a mio marito o a mia moglie nei pensieri, nelle parole e nelle opere?",
+       "Ho guardato pornografia o accolto volontariamente pensieri impuri?",
+       "Ho avuto rapporti sessuali fuori dal matrimonio?",
+       "Ho trattato gli altri come oggetti anziché come persone?",
+       "Sono stato pudico e casto nel modo di parlare e di agire?"
+      ]
+     },
+     {
+      "heading": "Non rubare",
+      "refs": "CCC 2401–2463",
+      "paragraphs": [
+       "Ho preso o trattenuto qualcosa che non mi appartiene? Ho restituito?",
+       "Ho imbrogliato un datore di lavoro, un dipendente, un cliente o il fisco?",
+       "Ho svolto un lavoro onesto per una paga onesta, e ho pagato gli altri con giustizia e puntualità?",
+       "Ho sprecato o trascurato ciò che appartiene ad altri?",
+       "Ho condiviso ciò che ho con i poveri (CCC 2443–2449)?"
+      ]
+     },
+     {
+      "heading": "Non dire falsa testimonianza",
+      "refs": "CCC 2464–2513",
+      "paragraphs": [
+       "Ho mentito o ingannato qualcuno?",
+       "Ho rovinato il buon nome di qualcuno con pettegolezzi, maldicenza o calunnia (CCC 2477–2479)?",
+       "Ho rivelato segreti che avrei dovuto custodire?",
+       "Ho adulato, mi sono vantato o sono stato falso?"
+      ]
+     },
+     {
+      "heading": "Non desiderare la donna d’altri",
+      "refs": "CCC 2514–2533",
+      "paragraphs": [
+       "Ho desiderato deliberatamente una persona che non è mio marito o mia moglie?",
+       "Ho custodito i miei occhi, la mia immaginazione e ciò che scelgo di guardare e leggere?"
+      ]
+     },
+     {
+      "heading": "Non desiderare la roba d’altri",
+      "refs": "CCC 2534–2557",
+      "paragraphs": [
+       "Ho invidiato ciò che hanno gli altri, o mi è dispiaciuta la loro fortuna?",
+       "Sono stato avido, o ho attaccato troppo il cuore ai beni?",
+       "Sono stato contento e grato per ciò che Dio mi ha dato?"
+      ]
+     },
+     {
+      "heading": "I precetti della Chiesa",
+      "refs": "CCC 2041–2043",
+      "paragraphs": [
+       "Ho partecipato alla Messa la domenica e nelle feste di precetto?",
+       "Ho confessato i miei peccati almeno una volta all’anno?",
+       "Ho ricevuto la Comunione almeno a Pasqua?",
+       "Ho osservato i giorni di digiuno e di astinenza?",
+       "Ho aiutato la Chiesa nelle sue necessità?"
+      ]
+     }
+    ],
+    "sources": [
+     "Catechismo della Chiesa Cattolica 1385",
+     "Catechismo della Chiesa Cattolica 1451, 1453, 1454, 1457",
+     "Catechismo della Chiesa Cattolica 1857, 1859",
+     "Catechismo della Chiesa Cattolica 2041, 2042, 2043",
+     "Catechismo della Chiesa Cattolica 2084",
+     "Catechismo della Chiesa Cattolica 2141",
+     "Catechismo della Chiesa Cattolica 2142",
+     "Catechismo della Chiesa Cattolica 2167",
+     "Catechismo della Chiesa Cattolica 2168",
+     "Catechismo della Chiesa Cattolica 2180, 2181",
+     "Catechismo della Chiesa Cattolica 2195",
+     "Catechismo della Chiesa Cattolica 2197",
+     "Catechismo della Chiesa Cattolica 2257",
+     "Catechismo della Chiesa Cattolica 2258",
+     "Catechismo della Chiesa Cattolica 2270, 2283",
+     "Catechismo della Chiesa Cattolica 2284, 2287",
+     "Catechismo della Chiesa Cattolica 2330",
+     "Catechismo della Chiesa Cattolica 2331",
+     "Catechismo della Chiesa Cattolica 2400",
+     "Catechismo della Chiesa Cattolica 2401",
+     "Catechismo della Chiesa Cattolica 2443, 2449",
+     "Catechismo della Chiesa Cattolica 2463",
+     "Catechismo della Chiesa Cattolica 2464",
+     "Catechismo della Chiesa Cattolica 2477, 2479",
+     "Catechismo della Chiesa Cattolica 2513",
+     "Catechismo della Chiesa Cattolica 2514",
+     "Catechismo della Chiesa Cattolica 2533",
+     "Catechismo della Chiesa Cattolica 2534",
+     "Catechismo della Chiesa Cattolica 2557"
+    ]
+   },
+   "family-prayer": {
+    "title": "Pregare in famiglia",
+    "intro": [
+     "Il Catechismo presenta la famiglia come il primo luogo dell’educazione alla preghiera (CCC 2685): la Chiesa domestica, dove i figli imparano a pregare pregando con i genitori."
+    ],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "Breve e regolare",
+      "refs": "CCC 2685, 2205",
+      "paragraphs": [
+       "Per cominciare bastano una preghiera prima dei pasti e qualche minuto prima di dormire. La preghiera quotidiana e la lettura della Parola di Dio rafforzano la famiglia nella carità (CCC 2205).",
+       "Lasciate che tutti guidino a turno; la ruota di Famiglia può scegliere chi guida stasera."
+      ]
+     },
+     {
+      "heading": "Prima i genitori",
+      "refs": "CCC 2223, 2226",
+      "paragraphs": [
+       "I genitori sono i primi educatori dei figli (CCC 2223), e l’educazione alla fede comincia fin dalla più tenera età (CCC 2226). I figli imparano soprattutto vedendo pregare i genitori."
+      ]
+     }
+    ],
+    "sources": [
+     "Catechismo della Chiesa Cattolica 2205",
+     "Catechismo della Chiesa Cattolica 2223, 2226",
+     "Catechismo della Chiesa Cattolica 2685"
+    ]
+   },
+   "learn-candles": {
+    "title": "Perché i cattolici accendono le candele",
+    "intro": [],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "Un segno di Cristo, la luce",
+      "refs": "John 8:12; CCC 1243",
+      "paragraphs": [
+       "Gesù ha detto: «Io sono la luce del mondo». Nella Veglia pasquale il cero pasquale viene acceso e portato nella chiesa al buio, e nel battesimo si consegna al neobattezzato una candela accesa dal cero, segno che Cristo lo ha illuminato."
+      ]
+     },
+     {
+      "heading": "Le candele votive",
+      "refs": "CCC 1667–1679",
+      "paragraphs": [
+       "Accendere una candela davanti al Santissimo Sacramento, a un’immagine della Madonna o di un santo è un’antica usanza. La candela continua ad ardere quando ce ne andiamo, segno di una preghiera che vogliamo prolungare. Queste usanze appartengono ai sacramentali e alla pietà popolare della Chiesa, che ci dispongono a ricevere la grazia e ci conducono ai sacramenti."
+      ]
+     },
+     {
+      "heading": "La Candelora",
+      "refs": "",
+      "paragraphs": [
+       "Il 2 febbraio, festa della Presentazione del Signore, si benedicono tradizionalmente le candele, ricordando le parole di Simeone: il bambino Gesù è «luce per rivelarti alle genti» (Luca 2,32)."
+      ]
+     },
+     {
+      "heading": "La candela in Prayer Life",
+      "refs": "",
+      "paragraphs": [
+       "La candela di questa app è un promemoria per continuare a pregare per qualcuno. Non è benedetta, non è un sacramentale e non sostituisce una candela accesa in chiesa."
+      ]
+     }
+    ],
+    "sources": [
+     "Catechismo della Chiesa Cattolica 1243",
+     "Catechismo della Chiesa Cattolica 1667",
+     "Catechismo della Chiesa Cattolica 1679"
+    ]
+   },
+   "learn-holy-days": {
+    "title": "Feste di precetto",
+    "intro": [],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "Che cosa sono",
+      "refs": "Codice di Diritto Canonico, canoni 1246–1248; CCC 2180",
+      "paragraphs": [
+       "La domenica è la prima festa: la domenica e nelle altre feste di precetto i cattolici sono tenuti a partecipare alla Messa e ad astenersi dai lavori che impediscono il culto e il riposo.",
+       "Il precetto si soddisfa partecipando alla Messa celebrata in un rito cattolico il giorno stesso o la sera del giorno precedente."
+      ]
+     },
+     {
+      "heading": "Quali giorni",
+      "refs": "",
+      "paragraphs": [
+       "La legge universale della Chiesa elenca, oltre alle domeniche: il Natale, l’Epifania, l’Ascensione, il Corpo e Sangue di Cristo, Maria Santissima Madre di Dio (1° gennaio), l’Immacolata Concezione (8 dicembre), l’Assunzione (15 agosto), san Giuseppe (19 marzo), i santi Pietro e Paolo (29 giugno) e Tutti i Santi (1° novembre).",
+       "Le conferenze episcopali possono, con l’approvazione della Santa Sede, spostare alcune di queste feste alla domenica o sopprimerne il precetto. Le norme quindi cambiano da un Paese all’altro e talvolta dipendono dal giorno della settimana in cui cade la festa. La tua parrocchia o la tua diocesi ti diranno quali giorni valgono dove vivi."
+      ]
+     },
+     {
+      "heading": "Se non puoi andare",
+      "refs": "CCC 2181",
+      "paragraphs": [
+       "Un motivo grave, come la malattia o la cura di un neonato, dispensa dal precetto. Se hai dubbi, chiedi a un sacerdote."
+      ]
+     },
+     {
+      "heading": "Digiuno e astinenza",
+      "refs": "Codice di Diritto Canonico, canoni 1250–1253; CCC 2043",
+      "paragraphs": [
+       "Il Mercoledì delle Ceneri e il Venerdì santo sono giorni di digiuno e di astinenza. La legge del digiuno obbliga i maggiorenni dai 18 anni fino all’inizio del sessantesimo anno; la legge dell’astinenza dalle carni obbliga dai 14 anni (canone 1252).",
+       "I venerdì dell’anno sono giorni di penitenza. Le conferenze episcopali stabiliscono come osservarli; in alcuni Paesi significa astenersi dalla carne."
+      ]
+     }
+    ],
+    "sources": [
+     "Catechismo della Chiesa Cattolica 2043",
+     "Catechismo della Chiesa Cattolica 2180, 2181"
+    ]
+   },
+   "learn-rosary": {
+    "title": "Il Rosario",
+    "intro": [],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "Che cos’è",
+      "refs": "CCC 971, 2678, 2708",
+      "paragraphs": [
+       "Il Rosario è una preghiera del cuore e delle labbra insieme: mentre diciamo l’Ave Maria, meditiamo gli eventi della vita di Gesù e di Maria, chiamati misteri.",
+       "Il Catechismo lo presenta come una preghiera nata nel Medioevo in Occidente e, citando san Paolo VI, lo chiama «compendio di tutto quanto il Vangelo» (CCC 971, 2678)."
+      ]
+     },
+     {
+      "heading": "Come si prega",
+      "refs": "",
+      "paragraphs": [
+       "Si comincia con il segno della croce, il Credo degli Apostoli, un Padre nostro, tre Ave Maria e un Gloria.",
+       "Poi si pregano cinque decine. Per ogni decina si annuncia il mistero e si dicono un Padre nostro, dieci Ave Maria e un Gloria.",
+       "Si conclude con la Salve Regina e il segno della croce."
+      ]
+     },
+     {
+      "heading": "I misteri",
+      "refs": "",
+      "paragraphs": [
+       "Misteri gaudiosi, di solito il lunedì e il sabato: l’Annunciazione, la Visitazione, la Nascita di Gesù, la Presentazione al Tempio e il Ritrovamento di Gesù nel Tempio.",
+       "Misteri dolorosi, di solito il martedì e il venerdì: l’Agonia nell’orto, la Flagellazione, la Coronazione di spine, la Salita al Calvario e la Crocifissione.",
+       "Misteri gloriosi, di solito il mercoledì e la domenica: la Risurrezione, l’Ascensione, la Discesa dello Spirito Santo, l’Assunzione e l’Incoronazione di Maria.",
+       "Misteri luminosi, di solito il giovedì: il Battesimo di Gesù, le nozze di Cana, l’annuncio del Regno, la Trasfigurazione e l’istituzione dell’Eucaristia. San Giovanni Paolo II li ha aggiunti nel 2002 con la lettera Rosarium Virginis Mariae."
+      ]
+     },
+     {
+      "heading": "Quando pregarlo",
+      "refs": "",
+      "paragraphs": [
+       "In qualsiasi momento, da soli o con altri. Ottobre è il mese del Rosario, e la festa della Beata Vergine del Rosario è il 7 ottobre.",
+       "Se un Rosario intero è troppo, una decina pregata bene è un buon inizio."
+      ]
+     }
+    ],
+    "sources": [
+     "Catechismo della Chiesa Cattolica 971",
+     "Catechismo della Chiesa Cattolica 2678",
+     "Catechismo della Chiesa Cattolica 2708"
+    ]
+   },
+   "prepare-confession": {
+    "title": "Come confessarsi",
+    "intro": [
+     "La confessione (il sacramento della penitenza, o della riconciliazione) è il luogo in cui Cristo perdona i nostri peccati attraverso il sacerdote. Il Catechismo insegna che tutta la sua forza sta nel restituirci la grazia di Dio e unirci a lui in un’intima amicizia (CCC 1468)."
+    ],
+    "closing": [
+     "Gli orari delle confessioni sono di solito sul sito o sul foglio della parrocchia. Se sei agitato, dillo al sacerdote; è lì per aiutarti (CCC 1465)."
+    ],
+    "sections": [
+     {
+      "heading": "Prima di andare",
+      "refs": "CCC 1454, 1451–1453",
+      "paragraphs": [
+       "Dedica qualche minuto di silenzio all’esame di coscienza di questa app. Chiedi luce allo Spirito Santo.",
+       "Pentiti dei tuoi peccati. Il dolore che nasce dall’amore di Dio è il migliore, ma anche il dolore per il timore di perdere il paradiso è un vero inizio (CCC 1451–1453)."
+      ]
+     },
+     {
+      "heading": "Nel confessionale",
+      "refs": "CCC 1480, 1456",
+      "paragraphs": [
+       "Il sacerdote ti accoglie; fai il segno della croce. Puoi dire quanto tempo è passato dall’ultima confessione.",
+       "Digli i tuoi peccati con semplicità. I peccati gravi vanno nominati, con quante volte all’incirca, per quanto ricordi (CCC 1456). Si possono confessare anche i peccati veniali, e la Chiesa lo raccomanda vivamente (CCC 1458).",
+       "Ascolta il suo consiglio e accetta la penitenza che ti dà: di solito una preghiera o un’opera buona (CCC 1460).",
+       "Recita un atto di dolore. L’atto di dolore tradizionale è nelle Preghiere essenziali; vanno bene anche altre parole di sincero pentimento.",
+       "Il sacerdote ti dà l’assoluzione. Rispondi «Amen»."
+      ]
+     },
+     {
+      "heading": "Dopo",
+      "refs": "CCC 1459, 1467",
+      "paragraphs": [
+       "Fai presto la penitenza e ripara, per quanto puoi, il male che hai fatto (CCC 1459). Ringrazia Dio; le preghiere del libro per dopo la confessione sono in Confessione e Messa.",
+       "Tutto ciò che confessi è coperto dal sigillo: il sacerdote non può mai rivelarlo, sotto pene severissime (CCC 1467)."
+      ]
+     }
+    ],
+    "sources": [
+     "Catechismo della Chiesa Cattolica 1451, 1453, 1454, 1456, 1458, 1459, 1460",
+     "Catechismo della Chiesa Cattolica 1465, 1467",
+     "Catechismo della Chiesa Cattolica 1468",
+     "Catechismo della Chiesa Cattolica 1480",
+     "USCCB: The Sacrament of Penance"
+    ]
+   },
+   "prepare-mass": {
+    "title": "Prima della Messa",
+    "intro": [
+     "L’Eucaristia è «fonte e apice di tutta la vita cristiana» (CCC 1324). Un po’ di preparazione ci aiuta a parteciparvi con il cuore e con la mente."
+    ],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "Il giorno prima o per strada",
+      "refs": "CCC 1385, 1415",
+      "paragraphs": [
+       "Leggi le letture del giorno, se puoi (in Oggi c’è un link). Porta un’intenzione da offrire alla Messa.",
+       "Guarda la tua coscienza. Chi è consapevole di aver peccato gravemente deve confessarsi prima di ricevere la Comunione (CCC 1385, 1415)."
+      ]
+     },
+     {
+      "heading": "Il digiuno eucaristico",
+      "refs": "Codice di Diritto Canonico, can. 919; CCC 1387",
+      "paragraphs": [
+       "Non mangiare né bere nulla almeno un’ora prima della Comunione; l’acqua e le medicine sono permesse (can. 919 §1). Gli anziani, i malati e chi li assiste ne sono dispensati (can. 919 §3).",
+       "Vestiti e comportati in modo da esprimere il rispetto, la solennità e la gioia di questo momento in cui Cristo diventa nostro ospite (CCC 1387)."
+      ]
+     },
+     {
+      "heading": "Subito prima",
+      "refs": "CCC 1386",
+      "paragraphs": [
+       "Arriva qualche minuto prima e inginocchiati o siediti in silenzio. Le preghiere del libro per prima della Messa sono in Confessione e Messa.",
+       "Prima della Comunione diciamo con il centurione: «O Signore, non sono degno» (CCC 1386)."
+      ]
+     }
+    ],
+    "sources": [
+     "Catechismo della Chiesa Cattolica 1324",
+     "Catechismo della Chiesa Cattolica 1385, 1386, 1387",
+     "Catechismo della Chiesa Cattolica 1415",
+     "Codice di Diritto Canonico, can. 919",
+     "USCCB: The Mass"
+    ]
+   },
+   "prepare-return": {
+    "title": "Tornare",
+    "intro": [
+     "Che siano passati pochi mesi o molti anni dalla tua ultima confessione o dall’ultima Messa, sei il benvenuto. La Chiesa descrive la conversione con la parabola di Gesù del figlio prodigo, il cui centro è il padre misericordioso (CCC 1439).",
+     "Papa Francesco ha scritto: «ogni volta che uno fa un passo verso Gesù, si rende conto che Lui già aspettava il suo arrivo a braccia aperte» (Evangelii Gaudium 3)."
+    ],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "Un primo passo",
+      "refs": "CCC 1847, 1465",
+      "paragraphs": [
+       "Dio fa il primo passo, ma aspetta il nostro. Il Catechismo cita sant’Agostino: «Dio ci ha creati senza di noi: ma non ha voluto salvarci senza di noi» (CCC 1847).",
+       "Nella confessione il sacerdote agisce come il padre che attende il figlio prodigo e lo accoglie al suo ritorno (CCC 1465)."
+      ]
+     },
+     {
+      "heading": "Confessarsi dopo tanto tempo",
+      "refs": "CCC 1456, 1484",
+      "paragraphs": [
+       "Non devi ricordare tutto. Di’ al sacerdote che è passato tanto tempo e che vorresti il suo aiuto. Ti guiderà lui.",
+       "Nomina i peccati gravi che ricordi, come meglio puoi (CCC 1456). I peccati dimenticati in buona fede sono perdonati insieme agli altri.",
+       "Se preferisci, chiedi un appuntamento in parrocchia invece di fare la fila negli orari consueti."
+      ]
+     },
+     {
+      "heading": "Tornare a Messa",
+      "refs": "CCC 2181, 1415",
+      "paragraphs": [
+       "Vieni a Messa anche prima di esserti confessato; sei il benvenuto. Se sei consapevole di un peccato grave, aspetta di esserti confessato prima di fare la Comunione (CCC 1415); intanto puoi fare la comunione spirituale (la preghiera è nelle Preghiere essenziali).",
+       "Se la tua situazione è complicata (per esempio un matrimonio fuori dalla Chiesa), parla con un sacerdote. Di solito c’è una strada."
+      ]
+     }
+    ],
+    "sources": [
+     "Catechismo della Chiesa Cattolica 1415",
+     "Catechismo della Chiesa Cattolica 1439",
+     "Catechismo della Chiesa Cattolica 1456",
+     "Catechismo della Chiesa Cattolica 1465",
+     "Catechismo della Chiesa Cattolica 1484",
+     "Catechismo della Chiesa Cattolica 1847",
+     "Catechismo della Chiesa Cattolica 2181",
+     "Pope Francis, Evangelii Gaudium (2013), 3",
+     "USCCB: The Sacrament of Penance"
+    ]
+   },
+   "remember-teaching": {
+    "title": "Pregare per i defunti",
+    "intro": [
+     "Fin dai primi tempi la Chiesa ha onorato la memoria dei defunti e ha offerto suffragi per loro (CCC 1032). Il nostro amore e la nostra preghiera possono ancora aiutarli."
+    ],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "Perché preghiamo per i defunti",
+      "refs": "CCC 958, 1030–1032",
+      "paragraphs": [
+       "Chi muore nell’amicizia di Dio ma non è ancora del tutto purificato è sicuro del paradiso; la Chiesa chiama purgatorio questa purificazione finale (CCC 1030–1031). Le nostre preghiere, le opere buone e soprattutto la Messa li aiutano (CCC 1032).",
+       "Restiamo una sola famiglia in Cristo con quelli che sono morti (CCC 958)."
+      ]
+     },
+     {
+      "heading": "Cose pratiche che puoi fare",
+      "refs": "CCC 1371, 1689",
+      "paragraphs": [
+       "Chiedi alla tua parrocchia di celebrare una Messa per quella persona: il sacrificio eucaristico è offerto per i fedeli defunti (CCC 1371, 1689).",
+       "Prega per loro nell’anniversario della morte, nel giorno del compleanno, nella Commemorazione dei defunti (2 novembre) e per tutto novembre. Visita la tomba, se puoi.",
+       "Salvali in I defunti, così l’app te lo ricorderà."
+      ]
+     },
+     {
+      "heading": "Funerali, sepoltura e ceneri",
+      "refs": "CCC 2300–2301; Ad resurgendum cum Christo (2016)",
+      "paragraphs": [
+       "I corpi dei defunti devono essere trattati con rispetto e carità, nella fede e nella speranza della risurrezione (CCC 2300).",
+       "La Chiesa permette la cremazione, purché non esprima una negazione della fede nella risurrezione (CCC 2301). Le ceneri vanno conservate in un luogo sacro, come un cimitero; non vanno disperse, divise né tenute in casa (Ad resurgendum cum Christo, 5–7). La tua parrocchia ti aiuterà per il funerale."
+      ]
+     }
+    ],
+    "sources": [
+     "Catechismo della Chiesa Cattolica 958",
+     "Catechismo della Chiesa Cattolica 1030, 1031, 1032",
+     "Catechismo della Chiesa Cattolica 1371",
+     "Catechismo della Chiesa Cattolica 1689",
+     "Catechismo della Chiesa Cattolica 2300, 2301",
+     "Congregation for the Doctrine of the Faith, Ad resurgendum cum Christo (2016)"
+    ]
+   },
+   "remember-what-to-say": {
+    "title": "Che cosa dire a chi è nel lutto",
+    "intro": [
+     "Consolare gli afflitti e pregare per i vivi e per i morti sono opere di misericordia (CCC 2447). Non servono parole perfette; conta soprattutto esserci."
+    ],
+    "closing": [],
+    "sections": [
+     {
+      "heading": "Ciò che aiuta",
+      "refs": "CCC 2447, 1687",
+      "paragraphs": [
+       "Di’ il nome della persona e condividi un ricordo, se ne hai uno.",
+       "«Mi dispiace tanto. Prego per te e per N.» Poi mantieni la promessa: aggiungili alle tue intenzioni.",
+       "Offri qualcosa di concreto: un pasto, un passaggio in macchina, un aiuto con i bambini, una telefonata la settimana prossima.",
+       "Al funerale la Chiesa accoglie chi piange con una parola di consolazione nella speranza della risurrezione (CCC 1687). Un semplice «Riposi in pace» o la preghiera dell’Eterno riposo lo dicono bene."
+      ]
+     },
+     {
+      "heading": "Ciò che è meglio evitare",
+      "refs": "",
+      "paragraphs": [
+       "Evita di spiegare la loro perdita o di mettere fretta al loro dolore. Ascolta più di quanto parli.",
+       "Ricordati di loro più avanti: gli anniversari e il primo Natale sono spesso i momenti più duri."
+      ]
+     }
+    ],
+    "sources": [
+     "Catechismo della Chiesa Cattolica 1687",
+     "Catechismo della Chiesa Cattolica 2447"
+    ]
+   }
+  }
+ },
+ "devotions": {
+  "es": {},
+  "fr": {},
+  "pt": {},
+  "it": {}
+ }
+}

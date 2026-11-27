@@ -13,6 +13,7 @@ import '../widgets/empty_state_block.dart';
 import '../widgets/eyebrow_label.dart';
 import '../widgets/need_row.dart';
 import '../widgets/season_ribbon.dart';
+import '../data/content_l10n.dart';
 import 'prayer_detail_screen.dart';
 
 /// Seasonal Advent and Christmas prayers from the book library.
@@ -118,7 +119,7 @@ class AdventChristmasScreen extends StatelessWidget {
     return List<Widget>.generate(section.needs.length, (int i) {
       final Need need = section.needs[i];
       return NeedRow(
-        name: need.name,
+        name: ContentL10n.needName(need.name),
         description: PrayerL10n.needDescription(need),
         count: need.prayerCount,
         onTap: () => Navigator.of(context, rootNavigator: true).push(

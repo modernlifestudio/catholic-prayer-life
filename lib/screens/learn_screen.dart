@@ -74,7 +74,7 @@ class LearnPageScreen extends StatelessWidget {
             Text(page.title, style: AppTextStyles.title),
             const SizedBox(height: AppSpacing.gap6),
             Text(S12.t('learnNotFromBook'), style: meta),
-            if (UiCopy.code != 'en')
+            if (UiCopy.code != 'en' && !page.isTranslated)
               Text(S12.t('shownInEnglishShort'), style: meta),
             const SizedBox(height: AppSpacing.gap16),
             for (final String x in page.intro) ...<Widget>[
@@ -124,7 +124,7 @@ class LearnPageScreen extends StatelessWidget {
                 ),
               const SizedBox(height: AppSpacing.gap8),
               Text(
-                'Our own words, from these sources. Short quotations are attributed.',
+                V12.t('learnOwnWords'),
                 style: meta,
               ),
             ],
