@@ -49,7 +49,8 @@ class AdventChristmas {
   /// On the four Sundays of Advent and on Christmas Day the prayer of the
   /// day comes from the book's Advent and Christmas prayers, in book order:
   /// Advent Sundays 1-3 take the three Advent prayers, the fourth Sunday
-  /// the first again; Christmas Day takes the first Christmas prayer.
+  /// the Rorate caeli prayer again; Christmas Day takes the first Christmas
+  /// prayer.
   /// Returns null on every other day.
   static String? prayerOfDayBookId(DateTime date) {
     final DateTime day = DateTime(date.year, date.month, date.day);
@@ -64,7 +65,10 @@ class AdventChristmas {
             .inDays ~/
         7;
     if (week > 3) return null;
-    return adventBookIds[week % adventBookIds.length];
+    // The fourth Sunday takes the Rorate caeli prayer (that Sunday's
+    // entrance antiphon), not the collect titled for the First Sunday.
+    if (week == 3) return adventBookIds[1];
+    return adventBookIds[week];
   }
 
   static bool isInSeason(DateTime date) {

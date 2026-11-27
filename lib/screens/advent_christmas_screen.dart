@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import '../data/prayer_l10n.dart';
+
 import '../core/app_colors.dart';
 import '../core/app_strings.dart';
 import '../core/app_text_styles.dart';
@@ -117,7 +119,7 @@ class AdventChristmasScreen extends StatelessWidget {
       final Need need = section.needs[i];
       return NeedRow(
         name: need.name,
-        description: need.description,
+        description: PrayerL10n.needDescription(need),
         count: need.prayerCount,
         onTap: () => Navigator.of(context, rootNavigator: true).push(
           MaterialPageRoute<void>(

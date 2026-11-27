@@ -34,25 +34,9 @@ class NewsScreen extends StatelessWidget {
                   const SizedBox(height: 12),
                   Text(UiCopy.t('newsIntro'), style: AppTextStyles.body),
                   const SizedBox(height: 12),
-                  for (final String item in items)
-                    SettingsRow(
-                      item,
-                      onTap: () {
-                        showDialog<void>(
-                          context: context,
-                          builder: (BuildContext context) => AlertDialog(
-                            title: Text(item),
-                            content: Text(UiCopy.t('notYet')),
-                            actions: <Widget>[
-                              TextButton(
-                                onPressed: () => Navigator.of(context).pop(),
-                                child: Text(UiCopy.t('close')),
-                              ),
-                            ],
-                          ),
-                        );
-                      },
-                    ),
+                  // Plans only: plain rows, not buttons that open a
+                  // "not in this version" box (the intro already says so).
+                  for (final String item in items) SettingsRow(item),
                 ],
               ),
             ),

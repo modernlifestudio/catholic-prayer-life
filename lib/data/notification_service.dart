@@ -14,6 +14,7 @@ import '../core/app_strings.dart';
 import '../core/s12.dart';
 import 'app_storage.dart';
 import 'church_calendar.dart';
+import 'prayer_l10n.dart';
 import '../models/prayer.dart';
 import 'prayer_repository.dart';
 import '../v12/strings.dart';
@@ -304,7 +305,7 @@ class NotificationService {
     await _plugin.zonedSchedule(
       id: id,
       title: AppStrings.notifOneOffTitle,
-      body: prayer.title,
+      body: PrayerL10n.title(prayer),
       scheduledDate: at,
       notificationDetails: _details(),
       payload: PrayerRepository.payloadFor(prayer),

@@ -8,6 +8,7 @@ import '../models/need.dart';
 import '../models/prayer.dart';
 import '../models/section.dart';
 import '../v12/extras.dart';
+import '../v12/strings.dart';
 
 /// Vernacular forms of the Essential prayers (es, fr, pt, it).
 ///
@@ -106,6 +107,19 @@ class PrayerL10n {
     final String s = UiCopy.tr('ch:$english', english);
     if (s != english) return sentenceCaseTitle(s);
     return Scripture.chapterKey(english);
+  }
+
+  /// "N prayers from the book" in the UI language (the book corpus builds
+  /// the English line); any other description is shown as written.
+  static String needDescription(Need need) {
+    if (UiCopy.code == 'en') return need.description;
+    final RegExpMatch? m =
+        RegExp(r'^(\d+) prayers? from the book$').firstMatch(need.description);
+    if (m == null) return need.description;
+    final int n = int.parse(m.group(1)!);
+    return n == 1
+        ? V12.t('onePrayerBook')
+        : V12.t('nPrayersBook', <Object>[n]);
   }
 
   static String sectionSubtitle(Section section, {required bool essential}) {

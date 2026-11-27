@@ -269,15 +269,10 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
         );
         return evening.isAfter(now)
             ? evening
-            : evening.add(const Duration(days: 1));
+            : DateTime(now.year, now.month, now.day + 1, _eveningHour);
       case ReminderChoice.tomorrowMorning:
-        final DateTime tomorrow = now.add(const Duration(days: 1));
-        return DateTime(
-          tomorrow.year,
-          tomorrow.month,
-          tomorrow.day,
-          _morningHour,
-        );
+        // Calendar day + 1 (adding 24 hours is a day off on a clock change).
+        return DateTime(now.year, now.month, now.day + 1, _morningHour);
       case ReminderChoice.pick:
         return now;
     }

@@ -83,7 +83,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
           actions: <Widget>[
             TextButton(
               onPressed: () => Navigator.of(context).pop(),
-              child: const Text('OK'),
+              child: Text(MaterialLocalizations.of(context).okButtonLabel),
             ),
           ],
         ),
@@ -283,19 +283,9 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       AppStrings.rowReminder,
                       enabled: _dailyPrayerOn,
                       onTap: _pickReminderTime,
-                      trailing: Row(
-                        mainAxisSize: MainAxisSize.min,
-                        children: <Widget>[
-                          Text(
-                            AppStrings.timeLabel(
-                              _reminderTime.hour,
-                              _reminderTime.minute,
-                            ),
-                            style: AppTextStyles.settingsValue,
-                          ),
-                          const SizedBox(width: AppSpacing.gap8),
-                          const SettingsChevron(),
-                        ],
+                      trailing: SettingsValue(
+                        AppStrings.timeLabel( _reminderTime.hour, _reminderTime.minute, ),
+                        chevron: true,
                       ),
                     ),
                     SettingsRow(
@@ -312,19 +302,9 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       key: const Key('evening-time-row'),
                       enabled: _eveningOn,
                       onTap: _pickEveningTime,
-                      trailing: Row(
-                        mainAxisSize: MainAxisSize.min,
-                        children: <Widget>[
-                          Text(
-                            AppStrings.timeLabel(
-                              _eveningTime.hour,
-                              _eveningTime.minute,
-                            ),
-                            style: AppTextStyles.settingsValue,
-                          ),
-                          const SizedBox(width: AppSpacing.gap8),
-                          const SettingsChevron(),
-                        ],
+                      trailing: SettingsValue(
+                        AppStrings.timeLabel( _eveningTime.hour, _eveningTime.minute, ),
+                        chevron: true,
                       ),
                     ),
                     SettingsRow(
@@ -342,16 +322,9 @@ class _SettingsScreenState extends State<SettingsScreen> {
                         S12.t('calendarRegion'),
                         key: const Key('calendar-row'),
                         onTap: _pickCalendar,
-                        trailing: Row(
-                          mainAxisSize: MainAxisSize.min,
-                          children: <Widget>[
-                            Text(
-                              ChurchCalendar.regionLabel(ChurchCalendar.region),
-                              style: AppTextStyles.settingsValue,
-                            ),
-                            const SizedBox(width: AppSpacing.gap8),
-                            const SettingsChevron(),
-                          ],
+                        trailing: SettingsValue(
+                          ChurchCalendar.regionLabel(ChurchCalendar.region),
+                          chevron: true,
                         ),
                       ),
                     const SizedBox(height: AppSpacing.gap32),
@@ -359,26 +332,17 @@ class _SettingsScreenState extends State<SettingsScreen> {
                     const SizedBox(height: AppSpacing.gap4),
                     SettingsRow(
                       UiCopy.t('appearance'),
-                      trailing: Text(
-                        _appearanceLabel(),
-                        style: AppTextStyles.settingsValue,
-                      ),
+                      trailing: SettingsValue(_appearanceLabel()),
                       onTap: _pickAppearance,
                     ),
                     SettingsRow(
                       UiCopy.t('language'),
-                      trailing: Text(
-                        AppStorage.uiLanguage ?? UiCopy.t('languageSystem'),
-                        style: AppTextStyles.settingsValue,
-                      ),
+                      trailing: SettingsValue(_languageLabel()),
                       onTap: _pickLanguage,
                     ),
                     SettingsRow(
                       UiCopy.t('voice'),
-                      trailing: Text(
-                        _paceLabel(),
-                        style: AppTextStyles.settingsValue,
-                      ),
+                      trailing: SettingsValue(_paceLabel()),
                       onTap: _pickPace,
                     ),
                     SettingsRow(
@@ -416,20 +380,14 @@ class _SettingsScreenState extends State<SettingsScreen> {
                         ),
                       ),
                     ),
-                    SettingsRow(
-                      UiCopy.t('community'),
-                      trailing: const SettingsChevron(),
-                      onTap: () => Navigator.of(context).push(
-                        MaterialPageRoute<void>(
-                          builder: (_) => const CommunityScreen(),
-                        ),
-                      ),
-                    ),
+                    // No Community prayers row: the feature is off in 1.2.0
+                    // and a row that only says "not available" is a
+                    // placeholder (CommunityScreen is kept, unreachable).
                     const SizedBox(height: AppSpacing.gap32),
                     EyebrowLabel(AppStrings.groupAbout),
                     const SizedBox(height: AppSpacing.gap4),
                     SettingsRow(
-                      AppStrings.privacyPageTitle,
+                      V12.t('privacyTitle'),
                       trailing: const SettingsChevron(),
                       onTap: () => _openPrivacyPolicy(),
                     ),
@@ -512,14 +470,24 @@ class _SettingsScreenState extends State<SettingsScreen> {
     setState(() {});
   }
 
+  static const Map<String, String> _languageNames = <String, String>{
+    'en': 'English',
+    'es': 'Español',
+    'fr': 'Français',
+    'pt': 'Português',
+    'it': 'Italiano',
+  };
+
+  /// The chosen language by its own name ("Español"), not its code.
+  String _languageLabel() {
+    final String? code = AppStorage.uiLanguage;
+    return _languageNames[code] ?? UiCopy.t('languageSystem');
+  }
+
   Future<void> _pickLanguage() async {
     final String? choice = await _sheet(<String, String>{
       '': UiCopy.t('languageSystem'),
-      'en': 'English',
-      'es': 'Español',
-      'fr': 'Français',
-      'pt': 'Português',
-      'it': 'Italiano',
+      ..._languageNames,
     });
     if (choice == null) return;
     AppStorage.setUiLanguage(choice.isEmpty ? null : choice);

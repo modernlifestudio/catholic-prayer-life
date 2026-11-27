@@ -1,4 +1,5 @@
 import 's12.dart';
+import '../v12/strings.dart';
 import 'day_math.dart';
 import 'ui_copy.dart';
 
@@ -152,7 +153,8 @@ class AppStrings {
   static const String sectionEyebrow = 'Section ';
   static const String needsMetaFormat = '{needs} needs · {prayers} prayers';
 
-  static String sectionEyebrowFor(String numeral) => '$sectionEyebrow$numeral';
+  static String sectionEyebrowFor(String numeral) =>
+      V12.t('sectionN', <Object>[numeral]);
 
   static String needsMeta(int needs, int prayers) => UiCopy.tr('needsMetaFormat', needsMetaFormat)
       .replaceFirst('{needs}', '$needs')
@@ -293,7 +295,7 @@ class AppStrings {
   static String privacyPageTitle = "Privacy Policy";
   static String privacyPolicyText = "Privacy Policy – Catholic Prayer Life";
   static String effective = "Effective date:";
-  static String date = " October 15, 2026";
+  static String date = " December 1, 2026";
   static String personalInformation =
       "Catholic Prayer Life (the App) is published by Modern Life (we, us, our). This policy explains how the App handles your information. In short: we do not collect your personal information.";
 
@@ -346,7 +348,7 @@ class AppStrings {
 
   static String thirdParty = "Third-party services";
   static String thirdPartyText =
-      "The App does not include third-party advertising, analytics, or tracking services, and does not connect to our servers.";
+      "The App does not include third-party advertising, analytics, or tracking services, and does not connect to our servers. To tell you when a new version is available, the App asks the Apple App Store for the latest version number, at most once a day; no personal information is sent.";
 
   static String childrenPrivacy = "Children's privacy";
   static String childrenPrivacyText =
@@ -375,7 +377,7 @@ class AppStrings {
   static String canHelp = "How we can help";
   static String catholicApps = "Catholic apps";
   static String catholicAppText =
-      "Questions about our App Store apps — Ave, Liturgia, Still, and Catholic Prayer Life — including features, support, and feedback.";
+      "Questions about Catholic Prayer Life and our other apps, including features, support, and feedback.";
 
   static String churchServices = "Church IT services";
   static String churchServicesText =

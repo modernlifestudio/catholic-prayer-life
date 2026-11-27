@@ -104,7 +104,7 @@ class _SectionDetailScreenState extends State<SectionDetailScreen> {
       final Need need = section.needs[i];
       return NeedRow(
         name: need.name,
-        description: need.description,
+        description: PrayerL10n.needDescription(need),
         count: need.prayerCount,
         onTap: () => Navigator.of(context, rootNavigator: true).push(
           MaterialPageRoute<void>(

@@ -138,12 +138,24 @@ void main() {
   });
 
   group('Pope\'s intention and book link', () {
-    test('2026 has twelve summaries; 2027 falls back to the link', () {
-      for (int m = 1; m <= 12; m++) {
-        expect(PopeIntention.forMonth(DateTime(2026, m)), isNotNull);
+    test('2026 and 2027 have twelve summaries; 2028 falls back to the link', () {
+      for (final int y in <int>[2026, 2027]) {
+        for (int m = 1; m <= 12; m++) {
+          expect(PopeIntention.forMonth(DateTime(y, m)), isNotNull, reason: '$y-$m');
+        }
       }
       expect(PopeIntention.forMonth(DateTime(2026, 11))!.title, 'For the proper use of wealth');
-      expect(PopeIntention.forMonth(DateTime(2027, 1)), isNull);
+      expect(PopeIntention.forMonth(DateTime(2027, 6))!.title, 'For the good use of artificial intelligence');
+      expect(PopeIntention.forMonth(DateTime(2028, 1)), isNull);
+      // Translated from December 2026 (the first month of 1.2.0) on.
+      for (final String code in <String>['es', 'fr', 'pt', 'it']) {
+        final Map<int, Map<int, List<String>>> l = PopeIntention.debugL10n[code]!;
+        expect(l[2026]![12], hasLength(2));
+        for (int m = 1; m <= 12; m++) {
+          expect(l[2027]![m], hasLength(2), reason: '$code 2027-$m');
+          expect(l[2027]![m]!.every((String s) => s.trim().isNotEmpty), isTrue);
+        }
+      }
       expect(PopeIntention.url, startsWith('https://www.popesprayer.va/'));
     });
 

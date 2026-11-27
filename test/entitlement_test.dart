@@ -296,7 +296,9 @@ void main() {
         DateTime(2026, 11, 29): 'cpl-0688',
         DateTime(2026, 12, 6): 'cpl-0689',
         DateTime(2026, 12, 13): 'cpl-0690',
-        DateTime(2026, 12, 20): 'cpl-0688',
+        // Fourth Sunday: the Rorate caeli prayer, not the collect titled
+        // for the First Sunday.
+        DateTime(2026, 12, 20): 'cpl-0689',
         DateTime(2026, 12, 25): 'cpl-0691',
       };
       expected.forEach((DateTime day, String id) {

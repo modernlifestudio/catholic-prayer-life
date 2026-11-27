@@ -1,6 +1,7 @@
 import 'dart:convert';
 import 'dart:ui' show PlatformDispatcher;
 
+import 'package:flutter/foundation.dart' show visibleForTesting;
 import 'package:flutter/services.dart';
 
 import '../core/day_math.dart';
@@ -113,13 +114,115 @@ class PopeIntention {
       11: <String>['For the proper use of wealth', 'That wealth serves the common good and those who have less.'],
       12: <String>['For single-parent families', 'For families missing a mother or father: support and strength.'],
     },
+    // 2027 intentions of Pope Leo XIV (published by the Pope's Worldwide
+    // Prayer Network and Vatican News, 30 January 2026). Summaries are ours.
+    2027: <int, List<String>>{
+      1: <String>['That the power of prayer might be discovered', 'That we may find in prayer a real meeting with the Lord that changes us.'],
+      2: <String>['For those who care for others', 'For carers, doctors and nurses: the support they need to keep giving hope.'],
+      3: <String>['For respect for the dignity of human life', 'That we see the worth of every person, not only what they produce.'],
+      4: <String>['For art as a gift that humanizes', 'That art may lift our spirits and show us the beauty of God’s creation.'],
+      5: <String>['For job opportunities for everyone', 'That new technology brings dignified work, and that young and old build the future together.'],
+      6: <String>['For the good use of artificial intelligence', 'That artificial intelligence serves human dignity and is used wisely.'],
+      7: <String>['For grandparents and the elderly', 'That we value the faith and wisdom of older people and learn from them.'],
+      8: <String>['For the vocation of young people', 'That young people searching for their path find a companion in Jesus.'],
+      9: <String>['For integral ecological conversion', 'That we care for creation with justice and live more gratefully.'],
+      10: <String>['For Christian communities', 'That every parish and group reaches out and forms new disciples.'],
+      11: <String>['For the integration of migrants', 'That migrants and displaced people find communities that welcome them.'],
+      12: <String>['For the Christian vocation of the family', 'That Christian families may be homes of faith, hope and love.'],
+    },
+  };
+
+  /// The same intentions in the other app languages (titles follow the
+  /// Network's own wording where published; summaries are ours).
+  static const Map<String, Map<int, Map<int, List<String>>>> _l10n = <String, Map<int, Map<int, List<String>>>>{
+    'es': <int, Map<int, List<String>>>{
+      2026: <int, List<String>>{
+        12: <String>['Por las familias monoparentales', 'Por las familias a las que les falta una madre o un padre: apoyo y fortaleza.'],
+      },
+      2027: <int, List<String>>{
+        1: <String>['Para descubrir la fuerza de la oración', 'Que encontremos en la oración un encuentro real con el Señor que nos transforma.'],
+        2: <String>['Por quienes cuidan de los demás', 'Por los cuidadores, médicos y enfermeros: el apoyo que necesitan para seguir dando esperanza.'],
+        3: <String>['Por el respeto a la dignidad de la vida humana', 'Que veamos el valor de cada persona, no solo lo que produce.'],
+        4: <String>['Por el arte, un don que humaniza', 'Que el arte eleve nuestro espíritu y nos muestre la belleza de la creación de Dios.'],
+        5: <String>['Por oportunidades de trabajo para todos', 'Que la tecnología traiga un trabajo digno y que jóvenes y mayores construyan juntos el futuro.'],
+        6: <String>['Por el buen uso de la inteligencia artificial', 'Que la inteligencia artificial sirva a la dignidad humana y se use con sabiduría.'],
+        7: <String>['Por los abuelos y los mayores', 'Que valoremos la fe y la sabiduría de los mayores y aprendamos de ellos.'],
+        8: <String>['Por la vocación de los jóvenes', 'Que los jóvenes que buscan su camino encuentren en Jesús un compañero.'],
+        9: <String>['Por la conversión ecológica integral', 'Que cuidemos la creación con justicia y vivamos con más gratitud.'],
+        10: <String>['Por las comunidades cristianas', 'Que cada parroquia y grupo salga al encuentro y forme nuevos discípulos.'],
+        11: <String>['Por la integración de los migrantes', 'Que los migrantes y desplazados encuentren comunidades que los acojan.'],
+        12: <String>['Por la vocación cristiana de la familia', 'Que las familias cristianas sean hogares de fe, esperanza y amor.'],
+      },
+    },
+    'fr': <int, Map<int, List<String>>>{
+      2026: <int, List<String>>{
+        12: <String>['Pour les familles monoparentales', 'Pour les familles privées d’une mère ou d’un père : soutien et force.'],
+      },
+      2027: <int, List<String>>{
+        1: <String>['Pour la découverte de la force de la prière', 'Que nous trouvions dans la prière une vraie rencontre avec le Seigneur qui nous transforme.'],
+        2: <String>['Pour le soutien des personnes qui prennent soin des autres', 'Pour les aidants, médecins et soignants : le soutien dont ils ont besoin pour continuer à donner l’espérance.'],
+        3: <String>['Pour le respect de la dignité de la vie humaine', 'Que nous voyions la valeur de chaque personne, et pas seulement ce qu’elle produit.'],
+        4: <String>['Pour l’art, un don qui humanise', 'Que l’art élève notre esprit et nous montre la beauté de la création de Dieu.'],
+        5: <String>['Pour des opportunités de travail pour tous', 'Que la technologie ouvre à un travail digne et que jeunes et anciens bâtissent ensemble l’avenir.'],
+        6: <String>['Pour un bon usage de l’intelligence artificielle', 'Que l’intelligence artificielle serve la dignité humaine et soit utilisée avec sagesse.'],
+        7: <String>['Pour les grands-parents et les personnes âgées', 'Que nous sachions valoriser la foi et la sagesse des anciens et apprendre d’eux.'],
+        8: <String>['Pour la vocation des jeunes', 'Que les jeunes qui cherchent leur chemin trouvent en Jésus un compagnon.'],
+        9: <String>['Pour une conversion écologique intégrale', 'Que nous prenions soin de la création avec justice et vivions avec plus de gratitude.'],
+        10: <String>['Pour les communautés chrétiennes', 'Que chaque paroisse et chaque groupe rayonne et forme de nouveaux disciples.'],
+        11: <String>['Pour l’intégration des migrants', 'Que les migrants et les personnes déplacées trouvent des communautés qui les accueillent.'],
+        12: <String>['Pour la vocation chrétienne de la famille', 'Que les familles chrétiennes soient des foyers de foi, d’espérance et d’amour.'],
+      },
+    },
+    'pt': <int, Map<int, List<String>>>{
+      2026: <int, List<String>>{
+        12: <String>['Pelas famílias monoparentais', 'Pelas famílias a quem falta uma mãe ou um pai: apoio e força.'],
+      },
+      2027: <int, List<String>>{
+        1: <String>['Para que se descubra a força da oração', 'Que encontremos na oração um verdadeiro encontro com o Senhor que nos transforma.'],
+        2: <String>['Por quem cuida dos outros', 'Pelos cuidadores, médicos e enfermeiros: o apoio de que precisam para continuar a dar esperança.'],
+        3: <String>['Pelo respeito pela dignidade da vida humana', 'Que vejamos o valor de cada pessoa, e não apenas o que ela produz.'],
+        4: <String>['Pela arte, um dom que humaniza', 'Que a arte eleve o nosso espírito e nos mostre a beleza da criação de Deus.'],
+        5: <String>['Por oportunidades de trabalho para todos', 'Que a tecnologia traga trabalho digno e que jovens e idosos construam juntos o futuro.'],
+        6: <String>['Pelo bom uso da inteligência artificial', 'Que a inteligência artificial sirva a dignidade humana e seja usada com sabedoria.'],
+        7: <String>['Pelos avós e pelos idosos', 'Que valorizemos a fé e a sabedoria dos mais velhos e aprendamos com eles.'],
+        8: <String>['Pela vocação dos jovens', 'Que os jovens que procuram o seu caminho encontrem em Jesus um companheiro.'],
+        9: <String>['Pela conversão ecológica integral', 'Que cuidemos da criação com justiça e vivamos com mais gratidão.'],
+        10: <String>['Pelas comunidades cristãs', 'Que cada paróquia e grupo saia ao encontro dos outros e forme novos discípulos.'],
+        11: <String>['Pela integração dos migrantes', 'Que os migrantes e deslocados encontrem comunidades que os acolham.'],
+        12: <String>['Pela vocação cristã da família', 'Que as famílias cristãs sejam lares de fé, esperança e amor.'],
+      },
+    },
+    'it': <int, Map<int, List<String>>>{
+      2026: <int, List<String>>{
+        12: <String>['Per le famiglie monoparentali', 'Per le famiglie a cui manca una madre o un padre: sostegno e forza.'],
+      },
+      2027: <int, List<String>>{
+        1: <String>['Perché si scopra la forza della preghiera', 'Che troviamo nella preghiera un vero incontro con il Signore che ci trasforma.'],
+        2: <String>['Per chi si prende cura degli altri', 'Per chi assiste, medici e infermieri: il sostegno di cui hanno bisogno per continuare a donare speranza.'],
+        3: <String>['Per il rispetto della dignità della vita umana', 'Che vediamo il valore di ogni persona, non solo ciò che produce.'],
+        4: <String>['Per l’arte, un dono che umanizza', 'Che l’arte elevi il nostro spirito e ci mostri la bellezza della creazione di Dio.'],
+        5: <String>['Per opportunità di lavoro per tutti', 'Che la tecnologia porti un lavoro dignitoso e che giovani e anziani costruiscano insieme il futuro.'],
+        6: <String>['Per il buon uso dell’intelligenza artificiale', 'Che l’intelligenza artificiale serva la dignità umana e sia usata con saggezza.'],
+        7: <String>['Per i nonni e gli anziani', 'Che sappiamo apprezzare la fede e la saggezza degli anziani e imparare da loro.'],
+        8: <String>['Per la vocazione dei giovani', 'Che i giovani in cerca della loro strada trovino in Gesù un compagno.'],
+        9: <String>['Per la conversione ecologica integrale', 'Che custodiamo il creato con giustizia e viviamo con più gratitudine.'],
+        10: <String>['Per le comunità cristiane', 'Che ogni parrocchia e gruppo esca incontro agli altri e formi nuovi discepoli.'],
+        11: <String>['Per l’integrazione dei migranti', 'Che i migranti e gli sfollati trovino comunità che li accolgano.'],
+        12: <String>['Per la vocazione cristiana della famiglia', 'Che le famiglie cristiane siano case di fede, speranza e amore.'],
+      },
+    },
   };
 
   static ({String title, String summary})? forMonth(DateTime d) {
     final List<String>? m = _byYear[d.year]?[d.month];
     if (m == null) return null;
+    final List<String>? t = _l10n[UiCopy.code]?[d.year]?[d.month];
+    if (t != null) return (title: t[0], summary: t[1]);
     return (title: m[0], summary: m[1]);
   }
+
+  @visibleForTesting
+  static Map<String, Map<int, Map<int, List<String>>>> get debugL10n => _l10n;
 }
 
 /// The book on Amazon (Kindle ASIN B0HDJ2TZW7), on the store for the
