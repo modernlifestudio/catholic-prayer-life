@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 
 import '../core/app_colors.dart';
@@ -28,6 +30,7 @@ import 'settings_screen.dart';
 import '../data/app_storage.dart';
 import '../data/review_prompt.dart';
 import '../data/app_update.dart';
+import '../data/intentions_feed.dart';
 import '../widgets/paywall_sheet.dart';
 import '../core/s12.dart';
 import '../data/church_calendar.dart';
@@ -105,6 +108,14 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
   void didPopNext() {
     maybeAskOnHome(DateTime.now());
     AppUpdate.maybePrompt(context);
+    _refreshIntentions();
+  }
+
+  /// At most once a day, after onboarding: fetch newly published Pope's
+  /// intentions. Silent on failure; the bundled and cached ones stay.
+  Future<void> _refreshIntentions() async {
+    final bool changed = await IntentionsFeed.maybeRefresh();
+    if (changed && mounted) setState(() {});
   }
 
   @override
@@ -173,7 +184,10 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
       final Entitlement entitlement = Entitlement.instance;
       if (!await entitlement.shouldShowLegacyNote() || !mounted) {
         final bool readyForUpdate = await _maybeShowOnboarding();
-        if (readyForUpdate && mounted) await AppUpdate.maybePrompt(context);
+        if (readyForUpdate && mounted) {
+          unawaited(_refreshIntentions());
+          await AppUpdate.maybePrompt(context);
+        }
         return;
       }
       AppStorage.setOnboardSeen();
@@ -192,7 +206,10 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
           ],
         ),
       );
-      if (mounted) await AppUpdate.maybePrompt(context);
+      if (mounted) {
+        unawaited(_refreshIntentions());
+        await AppUpdate.maybePrompt(context);
+      }
     } finally {
       _checkingNote = false;
     }

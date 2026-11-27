@@ -8,6 +8,7 @@ import 'data/notification_service.dart';
 import 'data/prayer_l10n.dart';
 import 'data/content_l10n.dart';
 import 'data/devotions.dart';
+import 'data/intentions_feed.dart';
 import 'data/learn_pages.dart';
 import 'data/prayer_repository.dart';
 import 'v12/extras.dart';
@@ -21,6 +22,8 @@ class AppBootstrap {
   /// reaches runApp, falling back to defaults if a step fails.
   static Future<void> prepare() async {
     await _guard(AppStorage.init);
+    // The Pope's intentions feed cached on the device (no network here).
+    IntentionsFeed.loadCached();
     await _guard(NotificationService.instance.init);
     await _guard(installManuscript, timeout: const Duration(seconds: 20));
     await _guard(Entitlement.instance.init);

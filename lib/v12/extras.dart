@@ -8,6 +8,7 @@ import '../core/day_math.dart';
 import '../core/ui_copy.dart';
 import '../data/app_storage.dart';
 import '../data/church_calendar.dart';
+import '../data/intentions_feed.dart';
 
 /// 1.2.0 additions (Tom, 25 Nov 2026, 13:46): daily Scripture, the saint or
 /// feast of the day with a prayer, the Pope's monthly intention, the book
@@ -141,6 +142,7 @@ class PopeIntention {
   static const Map<String, Map<int, Map<int, List<String>>>> _l10n = <String, Map<int, Map<int, List<String>>>>{
     'es': <int, Map<int, List<String>>>{
       2026: <int, List<String>>{
+        11: <String>['Por el buen uso de la riqueza', 'Que la riqueza sirva al bien común y a los que tienen menos.'],
         12: <String>['Por las familias monoparentales', 'Por las familias a las que les falta una madre o un padre: apoyo y fortaleza.'],
       },
       2027: <int, List<String>>{
@@ -160,6 +162,7 @@ class PopeIntention {
     },
     'fr': <int, Map<int, List<String>>>{
       2026: <int, List<String>>{
+        11: <String>['Pour le bon usage de la richesse', 'Que la richesse serve le bien commun et les plus démunis.'],
         12: <String>['Pour les familles monoparentales', 'Pour les familles privées d’une mère ou d’un père : soutien et force.'],
       },
       2027: <int, List<String>>{
@@ -179,6 +182,7 @@ class PopeIntention {
     },
     'pt': <int, Map<int, List<String>>>{
       2026: <int, List<String>>{
+        11: <String>['Pelo bom uso da riqueza', 'Que a riqueza sirva o bem comum e os que têm menos.'],
         12: <String>['Pelas famílias monoparentais', 'Pelas famílias a quem falta uma mãe ou um pai: apoio e força.'],
       },
       2027: <int, List<String>>{
@@ -198,6 +202,7 @@ class PopeIntention {
     },
     'it': <int, Map<int, List<String>>>{
       2026: <int, List<String>>{
+        11: <String>['Per il buon uso della ricchezza', 'Che la ricchezza serva il bene comune e chi ha di meno.'],
         12: <String>['Per le famiglie monoparentali', 'Per le famiglie a cui manca una madre o un padre: sostegno e forza.'],
       },
       2027: <int, List<String>>{
@@ -217,7 +222,11 @@ class PopeIntention {
     },
   };
 
+  /// The intention for [d]'s month: the downloaded feed first (see
+  /// [IntentionsFeed]), then the bundled list, else null (no card is shown).
   static ({String title, String summary})? forMonth(DateTime d) {
+    final FeedIntention? f = IntentionsFeed.entry(d.year, d.month, UiCopy.code);
+    if (f != null) return (title: f.title, summary: f.summary);
     final List<String>? m = _byYear[d.year]?[d.month];
     if (m == null) return null;
     final List<String>? t = _l10n[UiCopy.code]?[d.year]?[d.month];
@@ -227,6 +236,9 @@ class PopeIntention {
 
   @visibleForTesting
   static Map<String, Map<int, Map<int, List<String>>>> get debugL10n => _l10n;
+
+  @visibleForTesting
+  static Map<int, Map<int, List<String>>> get debugBundled => _byYear;
 }
 
 /// The book on Amazon (Kindle ASIN B0HDJ2TZW7), on the store for the

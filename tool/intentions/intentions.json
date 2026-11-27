@@ -1,0 +1,400 @@
+{
+ "schema": "prayerlife.intentions",
+ "version": 1,
+ "publisher": "Official titles: the Pope's Worldwide Prayer Network (popesprayer.va). Summaries: Catholic Prayer Life.",
+ "source": "https://www.popesprayer.va/",
+ "months": [
+  {
+   "month": "2026-11",
+   "en": {
+    "title": "For the proper use of wealth",
+    "summary": "That wealth serves the common good and those who have less.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2025/06/ING-PRAYER-INTENTIONS-OF-THE-HOLY-FATHER-2026.pdf"
+   },
+   "es": {
+    "title": "Por el buen uso de la riqueza",
+    "summary": "Que la riqueza sirva al bien común y a los que tienen menos.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2025/06/ESP-INTENCIONES-DE-ORACION-DEL-SANTO-PADRE-2026-1.pdf"
+   },
+   "fr": {
+    "title": "Pour le bon usage de la richesse",
+    "summary": "Que la richesse serve le bien commun et les plus démunis.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2025/06/FRA-INTENTIONS-DE-PRIERE-DU-SAINT-PERE-2026.pdf"
+   },
+   "pt": {
+    "title": "Pelo bom uso da riqueza",
+    "summary": "Que a riqueza sirva o bem comum e os que têm menos.",
+    "source": "https://www.popesprayer.va/the-popes-prayer-intentions-for-2026/"
+   },
+   "it": {
+    "title": "Per il buon uso della ricchezza",
+    "summary": "Che la ricchezza serva il bene comune e chi ha di meno.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2025/06/ITA-INTENZIONI-DI-PREGHIERA-DEL-SANTO-PADRE-2026-1.pdf"
+   }
+  },
+  {
+   "month": "2026-12",
+   "en": {
+    "title": "For single-parent families",
+    "summary": "For families missing a mother or father: support and strength.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2025/06/ING-PRAYER-INTENTIONS-OF-THE-HOLY-FATHER-2026.pdf"
+   },
+   "es": {
+    "title": "Por las familias monoparentales",
+    "summary": "Por las familias a las que les falta una madre o un padre: apoyo y fortaleza.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2025/06/ESP-INTENCIONES-DE-ORACION-DEL-SANTO-PADRE-2026-1.pdf"
+   },
+   "fr": {
+    "title": "Pour les familles monoparentales",
+    "summary": "Pour les familles privées d’une mère ou d’un père : soutien et force.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2025/06/FRA-INTENTIONS-DE-PRIERE-DU-SAINT-PERE-2026.pdf"
+   },
+   "pt": {
+    "title": "Pelas famílias monoparentais",
+    "summary": "Pelas famílias a quem falta uma mãe ou um pai: apoio e força.",
+    "source": "https://www.popesprayer.va/the-popes-prayer-intentions-for-2026/"
+   },
+   "it": {
+    "title": "Per le famiglie monoparentali",
+    "summary": "Per le famiglie a cui manca una madre o un padre: sostegno e forza.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2025/06/ITA-INTENZIONI-DI-PREGHIERA-DEL-SANTO-PADRE-2026-1.pdf"
+   }
+  },
+  {
+   "month": "2027-01",
+   "en": {
+    "title": "That the power of prayer might be discovered",
+    "summary": "That we may find in prayer a real meeting with the Lord that changes us.",
+    "source": "https://www.popesprayer.va/the-popes-prayer-intentions-for-2027/"
+   },
+   "es": {
+    "title": "Por el descubrimiento de la fuerza de la oración",
+    "summary": "Que encontremos en la oración un encuentro real con el Señor que nos transforma.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/ESP-INTENCIONES-PAPA-LEON-XIV-1.pdf"
+   },
+   "fr": {
+    "title": "Pour la découverte de la force de la prière",
+    "summary": "Que nous trouvions dans la prière une vraie rencontre avec le Seigneur qui nous transforme.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/FR-INTENTIONS-2027-PAPE-LEON-XIV-P.-Fabre.pdf"
+   },
+   "pt": {
+    "title": "Pela descoberta da força da oração",
+    "summary": "Que encontremos na oração um verdadeiro encontro com o Senhor que nos transforma.",
+    "source": "https://www.popesprayer.va/the-popes-prayer-intentions-for-2027/"
+   },
+   "it": {
+    "title": "Per la scoperta della forza della preghiera",
+    "summary": "Che troviamo nella preghiera un vero incontro con il Signore che ci trasforma.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/ITA-INTENZIONI-PAPA-LEON-XIV.pdf"
+   }
+  },
+  {
+   "month": "2027-02",
+   "en": {
+    "title": "That those who care for others might receive care",
+    "summary": "For carers, doctors and nurses: the support they need to keep giving hope.",
+    "source": "https://www.popesprayer.va/the-popes-prayer-intentions-for-2027/"
+   },
+   "es": {
+    "title": "Por el cuidado de quienes cuidan",
+    "summary": "Por los cuidadores, médicos y enfermeros: el apoyo que necesitan para seguir dando esperanza.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/ESP-INTENCIONES-PAPA-LEON-XIV-1.pdf"
+   },
+   "fr": {
+    "title": "Pour le soutien des personnes qui prennent soin des autres",
+    "summary": "Pour les aidants, médecins et soignants : le soutien dont ils ont besoin pour continuer à donner l’espérance.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/FR-INTENTIONS-2027-PAPE-LEON-XIV-P.-Fabre.pdf"
+   },
+   "pt": {
+    "title": "Pelo cuidado dos que cuidam da saúde integral dos outros",
+    "summary": "Pelos cuidadores, médicos e enfermeiros: o apoio de que precisam para continuar a dar esperança.",
+    "source": "https://www.popesprayer.va/the-popes-prayer-intentions-for-2027/"
+   },
+   "it": {
+    "title": "Per la cura di chi si prende cura degli altri",
+    "summary": "Per chi assiste, medici e infermieri: il sostegno di cui hanno bisogno per continuare a donare speranza.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/ITA-INTENZIONI-PAPA-LEON-XIV.pdf"
+   }
+  },
+  {
+   "month": "2027-03",
+   "en": {
+    "title": "That the dignity of human life might be respected",
+    "summary": "That we see the worth of every person, not only what they produce.",
+    "source": "https://www.popesprayer.va/the-popes-prayer-intentions-for-2027/"
+   },
+   "es": {
+    "title": "Por el respeto de la dignidad de la vida humana",
+    "summary": "Que veamos el valor de cada persona, no solo lo que produce.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/ESP-INTENCIONES-PAPA-LEON-XIV-1.pdf"
+   },
+   "fr": {
+    "title": "Pour le respect de la dignité de la vie humaine",
+    "summary": "Que nous voyions la valeur de chaque personne, et pas seulement ce qu’elle produit.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/FR-INTENTIONS-2027-PAPE-LEON-XIV-P.-Fabre.pdf"
+   },
+   "pt": {
+    "title": "Pelo respeito pela dignidade da vida humana",
+    "summary": "Que vejamos o valor de cada pessoa, e não apenas o que ela produz.",
+    "source": "https://www.popesprayer.va/the-popes-prayer-intentions-for-2027/"
+   },
+   "it": {
+    "title": "Per il rispetto della dignità della vita umana",
+    "summary": "Che vediamo il valore di ogni persona, non solo ciò che produce.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/ITA-INTENZIONI-PAPA-LEON-XIV.pdf"
+   }
+  },
+  {
+   "month": "2027-04",
+   "en": {
+    "title": "That art might be a gift that humanizes",
+    "summary": "That art may lift our spirits and show us the beauty of God’s creation.",
+    "source": "https://www.popesprayer.va/the-popes-prayer-intentions-for-2027/"
+   },
+   "es": {
+    "title": "Por el arte como don que humaniza",
+    "summary": "Que el arte eleve nuestro espíritu y nos muestre la belleza de la creación de Dios.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/ESP-INTENCIONES-PAPA-LEON-XIV-1.pdf"
+   },
+   "fr": {
+    "title": "Pour l’art, un don qui humanise",
+    "summary": "Que l’art élève notre esprit et nous montre la beauté de la création de Dieu.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/FR-INTENTIONS-2027-PAPE-LEON-XIV-P.-Fabre.pdf"
+   },
+   "pt": {
+    "title": "Pela arte como dom que humaniza",
+    "summary": "Que a arte eleve o nosso espírito e nos mostre a beleza da criação de Deus.",
+    "source": "https://www.popesprayer.va/the-popes-prayer-intentions-for-2027/"
+   },
+   "it": {
+    "title": "Per l’arte, dono che umanizza",
+    "summary": "Che l’arte elevi il nostro spirito e ci mostri la bellezza della creazione di Dio.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/ITA-INTENZIONI-PAPA-LEON-XIV.pdf"
+   }
+  },
+  {
+   "month": "2027-05",
+   "en": {
+    "title": "That there be job opportunities for everyone",
+    "summary": "That new technology brings dignified work, and that young and old build the future together.",
+    "source": "https://www.popesprayer.va/the-popes-prayer-intentions-for-2027/"
+   },
+   "es": {
+    "title": "Por las oportunidades laborales para todos",
+    "summary": "Que la tecnología traiga un trabajo digno y que jóvenes y mayores construyan juntos el futuro.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/ESP-INTENCIONES-PAPA-LEON-XIV-1.pdf"
+   },
+   "fr": {
+    "title": "Pour des opportunités de travail pour tous",
+    "summary": "Que la technologie ouvre à un travail digne et que jeunes et anciens bâtissent ensemble l’avenir.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/FR-INTENTIONS-2027-PAPE-LEON-XIV-P.-Fabre.pdf"
+   },
+   "pt": {
+    "title": "Por oportunidades de trabalho para todos",
+    "summary": "Que a tecnologia traga trabalho digno e que jovens e idosos construam juntos o futuro.",
+    "source": "https://www.popesprayer.va/the-popes-prayer-intentions-for-2027/"
+   },
+   "it": {
+    "title": "Per le opportunità lavorative per tutti",
+    "summary": "Che la tecnologia porti un lavoro dignitoso e che giovani e anziani costruiscano insieme il futuro.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/ITA-INTENZIONI-PAPA-LEON-XIV.pdf"
+   }
+  },
+  {
+   "month": "2027-06",
+   "en": {
+    "title": "For the good use of artificial intelligence",
+    "summary": "That artificial intelligence serves human dignity and is used wisely.",
+    "source": "https://www.popesprayer.va/the-popes-prayer-intentions-for-2027/"
+   },
+   "es": {
+    "title": "Por un buen uso de la inteligencia artificial",
+    "summary": "Que la inteligencia artificial sirva a la dignidad humana y se use con sabiduría.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/ESP-INTENCIONES-PAPA-LEON-XIV-1.pdf"
+   },
+   "fr": {
+    "title": "Pour un bon usage de l’intelligence artificielle",
+    "summary": "Que l’intelligence artificielle serve la dignité humaine et soit utilisée avec sagesse.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/FR-INTENTIONS-2027-PAPE-LEON-XIV-P.-Fabre.pdf"
+   },
+   "pt": {
+    "title": "Pelo bom uso da inteligência artificial",
+    "summary": "Que a inteligência artificial sirva a dignidade humana e seja usada com sabedoria.",
+    "source": "https://www.popesprayer.va/the-popes-prayer-intentions-for-2027/"
+   },
+   "it": {
+    "title": "Per un buon uso dell’intelligenza artificiale",
+    "summary": "Che l’intelligenza artificiale serva la dignità umana e sia usata con saggezza.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/ITA-INTENZIONI-PAPA-LEON-XIV.pdf"
+   }
+  },
+  {
+   "month": "2027-07",
+   "en": {
+    "title": "For grandparents and the elderly",
+    "summary": "That we value the faith and wisdom of older people and learn from them.",
+    "source": "https://www.popesprayer.va/the-popes-prayer-intentions-for-2027/"
+   },
+   "es": {
+    "title": "Por los abuelos y ancianos",
+    "summary": "Que valoremos la fe y la sabiduría de los mayores y aprendamos de ellos.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/ESP-INTENCIONES-PAPA-LEON-XIV-1.pdf"
+   },
+   "fr": {
+    "title": "Pour les grands-parents et les personnes âgées",
+    "summary": "Que nous sachions valoriser la foi et la sagesse des anciens et apprendre d’eux.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/FR-INTENTIONS-2027-PAPE-LEON-XIV-P.-Fabre.pdf"
+   },
+   "pt": {
+    "title": "Pelos avós e idosos",
+    "summary": "Que valorizemos a fé e a sabedoria dos mais velhos e aprendamos com eles.",
+    "source": "https://www.popesprayer.va/the-popes-prayer-intentions-for-2027/"
+   },
+   "it": {
+    "title": "Per i nonni e gli anziani",
+    "summary": "Che sappiamo apprezzare la fede e la saggezza degli anziani e imparare da loro.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/ITA-INTENZIONI-PAPA-LEON-XIV.pdf"
+   }
+  },
+  {
+   "month": "2027-08",
+   "en": {
+    "title": "For the vocation of young people",
+    "summary": "That young people searching for their path find a companion in Jesus.",
+    "source": "https://www.popesprayer.va/the-popes-prayer-intentions-for-2027/"
+   },
+   "es": {
+    "title": "Por la vocación de los jóvenes",
+    "summary": "Que los jóvenes que buscan su camino encuentren en Jesús un compañero.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/ESP-INTENCIONES-PAPA-LEON-XIV-1.pdf"
+   },
+   "fr": {
+    "title": "Pour la vocation des jeunes",
+    "summary": "Que les jeunes qui cherchent leur chemin trouvent en Jésus un compagnon.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/FR-INTENTIONS-2027-PAPE-LEON-XIV-P.-Fabre.pdf"
+   },
+   "pt": {
+    "title": "Pela vocação dos jovens",
+    "summary": "Que os jovens que procuram o seu caminho encontrem em Jesus um companheiro.",
+    "source": "https://www.popesprayer.va/the-popes-prayer-intentions-for-2027/"
+   },
+   "it": {
+    "title": "Per la vocazione dei giovani",
+    "summary": "Che i giovani in cerca della loro strada trovino in Gesù un compagno.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/ITA-INTENZIONI-PAPA-LEON-XIV.pdf"
+   }
+  },
+  {
+   "month": "2027-09",
+   "en": {
+    "title": "For integral ecological conversion",
+    "summary": "That we care for creation with justice and live more gratefully.",
+    "source": "https://www.popesprayer.va/the-popes-prayer-intentions-for-2027/"
+   },
+   "es": {
+    "title": "Por la conversión ecológica integral",
+    "summary": "Que cuidemos la creación con justicia y vivamos con más gratitud.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/ESP-INTENCIONES-PAPA-LEON-XIV-1.pdf"
+   },
+   "fr": {
+    "title": "Pour une conversion écologique intégrale",
+    "summary": "Que nous prenions soin de la création avec justice et vivions avec plus de gratitude.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/FR-INTENTIONS-2027-PAPE-LEON-XIV-P.-Fabre.pdf"
+   },
+   "pt": {
+    "title": "Por uma conversão ecológica integral",
+    "summary": "Que cuidemos da criação com justiça e vivamos com mais gratidão.",
+    "source": "https://www.popesprayer.va/the-popes-prayer-intentions-for-2027/"
+   },
+   "it": {
+    "title": "Per una conversione ecologica integrale",
+    "summary": "Che custodiamo il creato con giustizia e viviamo con più gratitudine.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/ITA-INTENZIONI-PAPA-LEON-XIV.pdf"
+   }
+  },
+  {
+   "month": "2027-10",
+   "en": {
+    "title": "For Christian communities",
+    "summary": "That every parish and group reaches out and forms new disciples.",
+    "source": "https://www.popesprayer.va/the-popes-prayer-intentions-for-2027/"
+   },
+   "es": {
+    "title": "Por las comunidades cristianas",
+    "summary": "Que cada parroquia y grupo salga al encuentro y forme nuevos discípulos.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/ESP-INTENCIONES-PAPA-LEON-XIV-1.pdf"
+   },
+   "fr": {
+    "title": "Pour les communautés chrétiennes",
+    "summary": "Que chaque paroisse et chaque groupe rayonne et forme de nouveaux disciples.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/FR-INTENTIONS-2027-PAPE-LEON-XIV-P.-Fabre.pdf"
+   },
+   "pt": {
+    "title": "Pelas comunidades cristãs",
+    "summary": "Que cada paróquia e grupo saia ao encontro dos outros e forme novos discípulos.",
+    "source": "https://www.popesprayer.va/the-popes-prayer-intentions-for-2027/"
+   },
+   "it": {
+    "title": "Per le comunità cristiane",
+    "summary": "Che ogni parrocchia e gruppo esca incontro agli altri e formi nuovi discepoli.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/ITA-INTENZIONI-PAPA-LEON-XIV.pdf"
+   }
+  },
+  {
+   "month": "2027-11",
+   "en": {
+    "title": "For the integration of migrants",
+    "summary": "That migrants and displaced people find communities that welcome them.",
+    "source": "https://www.popesprayer.va/the-popes-prayer-intentions-for-2027/"
+   },
+   "es": {
+    "title": "Por la integración de los migrantes",
+    "summary": "Que los migrantes y desplazados encuentren comunidades que los acojan.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/ESP-INTENCIONES-PAPA-LEON-XIV-1.pdf"
+   },
+   "fr": {
+    "title": "Pour l’intégration des migrants",
+    "summary": "Que les migrants et les personnes déplacées trouvent des communautés qui les accueillent.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/FR-INTENTIONS-2027-PAPE-LEON-XIV-P.-Fabre.pdf"
+   },
+   "pt": {
+    "title": "Pela integração dos migrantes",
+    "summary": "Que os migrantes e deslocados encontrem comunidades que os acolham.",
+    "source": "https://www.popesprayer.va/the-popes-prayer-intentions-for-2027/"
+   },
+   "it": {
+    "title": "Per l’integrazione dei migranti",
+    "summary": "Che i migranti e gli sfollati trovino comunità che li accolgano.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/ITA-INTENZIONI-PAPA-LEON-XIV.pdf"
+   }
+  },
+  {
+   "month": "2027-12",
+   "en": {
+    "title": "For the Christian vocation of the family",
+    "summary": "That Christian families may be homes of faith, hope and love.",
+    "source": "https://www.popesprayer.va/the-popes-prayer-intentions-for-2027/"
+   },
+   "es": {
+    "title": "Por la vocación cristiana de la familia",
+    "summary": "Que las familias cristianas sean hogares de fe, esperanza y amor.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/ESP-INTENCIONES-PAPA-LEON-XIV-1.pdf"
+   },
+   "fr": {
+    "title": "Pour la vocation chrétienne de la famille",
+    "summary": "Que les familles chrétiennes soient des foyers de foi, d’espérance et d’amour.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/FR-INTENTIONS-2027-PAPE-LEON-XIV-P.-Fabre.pdf"
+   },
+   "pt": {
+    "title": "Pela vocação cristã da família",
+    "summary": "Que as famílias cristãs sejam lares de fé, esperança e amor.",
+    "source": "https://www.popesprayer.va/the-popes-prayer-intentions-for-2027/"
+   },
+   "it": {
+    "title": "Per la vocazione cristiana della famiglia",
+    "summary": "Che le famiglie cristiane siano case di fede, speranza e amore.",
+    "source": "https://www.popesprayer.va/wp-content/uploads/2026/01/ITA-INTENZIONI-PAPA-LEON-XIV.pdf"
+   }
+  }
+ ]
+}
