@@ -33,6 +33,9 @@ import 'package:catholic_prayer/screens/saved_screen.dart';
 import 'package:catholic_prayer/screens/settings_screen.dart';
 import 'package:catholic_prayer/screens/today_screen.dart';
 
+import 'package:catholic_prayer/v12/extras.dart';
+import 'package:catholic_prayer/v12/strings.dart';
+import 'package:catholic_prayer/v12/church_today_screen.dart';
 import 'entitlement_test.dart' show FakeStore, channel;
 
 void main() {
@@ -278,6 +281,27 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.byKey(const Key('routine-card')), findsOneWidget);
       expect(find.byKey(const Key('rosary-card')), findsOneWidget);
+    });
+    testWidgets('a month with no published Pope intention shows no intention', (WidgetTester tester) async {
+      await tall(tester);
+      ChurchCalendar.setRegion('general');
+      // 2028 intentions are not published yet (checked 27 Nov 2026).
+      final DateTime day = DateTime(2028, 3, 5, 9);
+      expect(PopeIntention.forMonth(day), isNull);
+      await tester.pumpWidget(MaterialApp(home: TodayScreen(now: day)));
+      await tester.pumpAndSettle();
+      expect(tester.takeException(), isNull);
+      expect(find.text(V12.t('churchTodaySub')), findsNothing);
+      await tester.pumpWidget(MaterialApp(home: ChurchTodayScreen(now: day)));
+      await tester.pumpAndSettle();
+      expect(tester.takeException(), isNull);
+      expect(find.byKey(const Key('pope-intention')), findsNothing);
+      expect(find.byKey(const Key('pope-link')), findsNothing);
+      expect(find.text(V12.t('popeIntention')), findsNothing);
+      // A published month still shows it.
+      await tester.pumpWidget(MaterialApp(home: ChurchTodayScreen(now: DateTime(2027, 6, 2, 9))));
+      await tester.pumpAndSettle();
+      expect(find.text('For the good use of artificial intelligence'), findsOneWidget);
     });
   });
 

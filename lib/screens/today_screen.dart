@@ -483,7 +483,10 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
                 const SizedBox(height: 2),
                 Text(focus.name, style: AppTextStyles.heading),
                 Text(
-                  V12.t('churchTodaySub'),
+                  // No published intention this month: don't promise one.
+                  V12.t(PopeIntention.forMonth(_now) == null
+                      ? 'churchTodaySubNoPope'
+                      : 'churchTodaySub'),
                   style: AppTextStyles.label.copyWith(
                     color: AppColors.greyWarm,
                   ),

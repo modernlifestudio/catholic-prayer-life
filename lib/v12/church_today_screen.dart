@@ -95,14 +95,15 @@ class ChurchTodayScreen extends StatelessWidget {
           const SizedBox(height: AppSpacing.gap4),
           linkRow(const Key('mass-readings'), V12.t('massReadings'), () => openLink(Scripture.massReadingsUrl)),
         ],
-        GroupLabel(V12.t('popeIntention')),
+        // Only an officially published intention is shown; a month without
+        // one shows nothing here (never a stale or invented intention).
         if (pope != null) ...<Widget>[
+          GroupLabel(V12.t('popeIntention')),
           Text(pope.title, key: const Key('pope-intention'), style: AppTextStyles.heading),
           const SizedBox(height: 2),
           Text(pope.summary, style: AppTextStyles.excerpt),
-        ] else
-          Text(V12.t('popeNoYear'), key: const Key('pope-intention'), style: AppTextStyles.excerpt),
-        linkRow(const Key('pope-link'), V12.t('popeIntentionLink'), () => openLink(PopeIntention.url)),
+          linkRow(const Key('pope-link'), V12.t('popeIntentionLink'), () => openLink(PopeIntention.url)),
+        ],
       ],
     );
   }
