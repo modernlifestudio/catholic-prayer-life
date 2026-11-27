@@ -1,0 +1,52 @@
+OPEN_H = 'Oração preparatória'
+OPEN = 'Meu Senhor Jesus Cristo, fizestes este caminho para morrer por mim com um amor indizível, e eu tantas vezes vos abandonei indignamente; mas agora amo-vos de todo o coração e, porque vos amo, arrependo-me sinceramente de alguma vez vos ter ofendido. Perdoai-me, meu Deus, e permiti que vos acompanhe neste caminho. Ides morrer por amor de mim; também eu quero, meu amado Redentor, morrer por amor de vós. Meu Jesus, quero viver e morrer sempre unido a vós.'
+STANZA = ['Amado Jesus, ides morrer', 'Por puro amor de mim:', 'Ah! deixai-me acompanhar-vos;', 'Quero morrer convosco.']
+VR = ['V. Nós vos adoramos, ó Cristo, e vos bendizemos.', 'R. Porque pela vossa santa cruz remistes o mundo.']
+PATER = 'Pai-Nosso. Ave-Maria. Glória ao Pai.'
+ST = [
+('Primeira estação · Jesus é condenado à morte',
+ 'Considera como Jesus, depois de ter sido flagelado e coroado de espinhos, foi injustamente condenado por Pilatos a morrer na cruz.',
+ 'Meu adorável Jesus, não foi Pilatos; não, foram os meus pecados que vos condenaram a morrer. Suplico-vos, pelos méritos deste doloroso caminho, que assistais a minha alma no seu caminho para a eternidade. Amo-vos, meu amado Jesus; amo-vos mais do que a mim mesmo; arrependo-me de todo o coração de vos ter ofendido. Não permitais que me separe de novo de vós. Fazei que vos ame sempre, e depois fazei de mim o que quiserdes.'),
+('Segunda estação · Jesus carrega a cruz',
+ 'Considera como Jesus, ao fazer este caminho com a cruz aos ombros, pensava em nós e oferecia por nós ao seu Pai a morte que ia sofrer.',
+ 'Meu amadíssimo Jesus, abraço todas as tribulações que me destinastes até à morte. Suplico-vos, pelos méritos da dor que sofrestes ao carregar a vossa cruz, que me deis a ajuda necessária para levar a minha com perfeita paciência e resignação. Amo-vos, Jesus, meu amor; arrependo-me de vos ter ofendido. Não permitais que me separe de novo de vós. Fazei que vos ame sempre, e depois fazei de mim o que quiserdes.'),
+('Terceira estação · Jesus cai pela primeira vez',
+ 'Considera esta primeira queda de Jesus sob a cruz. A sua carne estava rasgada pelos açoites, a cabeça coroada de espinhos, e tinha perdido muito sangue. Estava tão enfraquecido que mal podia andar, e mesmo assim tinha de levar aos ombros este grande peso. Os soldados batiam-lhe com dureza, e assim caiu várias vezes no caminho.',
+ 'Meu Jesus, não é o peso da cruz, mas o dos meus pecados, que vos fez sofrer tanta dor. Ah! pelos méritos desta primeira queda, livrai-me da desgraça de cair em pecado mortal. Amo-vos, ó meu Jesus, de todo o coração; arrependo-me de vos ter ofendido. Não permitais que vos ofenda de novo. Fazei que vos ame sempre, e depois fazei de mim o que quiserdes.'),
+('Quarta estação · Jesus encontra a sua Mãe aflita',
+ 'Considera o encontro do Filho e da Mãe neste caminho. Jesus e Maria olharam-se, e os seus olhares foram como outras tantas setas que feriam aqueles corações que tão ternamente se amavam.',
+ 'Meu amantíssimo Jesus, pela dor que sentistes neste encontro, concedei-me a graça de um amor verdadeiramente devoto à vossa santíssima Mãe. E vós, minha Rainha, acabrunhada de dor, alcançai-me pela vossa intercessão uma lembrança contínua e terna da paixão do vosso Filho. Amo-vos, Jesus, meu amor; arrependo-me de vos ter ofendido. Não permitais que vos ofenda de novo. Fazei que vos ame, e depois fazei de mim o que quiserdes.'),
+('Quinta estação · O Cireneu ajuda Jesus a levar a cruz',
+ 'Considera como os judeus, vendo que a cada passo Jesus estava prestes a expirar de fraqueza, e temendo que morresse no caminho, quando queriam que morresse da morte ignominiosa da cruz, obrigaram Simão de Cirene a levar a cruz atrás de nosso Senhor.',
+ 'Meu amadíssimo Jesus, não recusarei a cruz como o Cireneu; aceito-a, abraço-a. Aceito em particular a morte que me destinastes, com todas as dores que a acompanharem; uno-a à vossa morte, ofereço-vo-la. Morrestes por amor de mim; quero morrer por amor de vós e para vos agradar. Ajudai-me com a vossa graça. Amo-vos, Jesus, meu amor; arrependo-me de vos ter ofendido. Não permitais que vos ofenda de novo. Fazei que vos ame, e depois fazei de mim o que quiserdes.'),
+('Sexta estação · Verónica enxuga o rosto de Jesus',
+ 'Considera como a santa mulher chamada Verónica, vendo Jesus tão aflito e com o rosto banhado em suor e sangue, lhe ofereceu um pano, com o qual ele enxugou o seu adorável rosto, deixando nele impressa a imagem da sua santa face.',
+ 'Meu amadíssimo Jesus, o vosso rosto era belo, mas neste caminho perdeu toda a sua beleza, e as feridas e o sangue desfiguraram-no. Ai! também a minha alma foi bela quando recebeu a vossa graça no batismo; mas depois desfigurei-a com os meus pecados. Só vós, meu Redentor, lhe podeis restituir a beleza. Fazei-o pela vossa paixão, e depois fazei de mim o que quiserdes.'),
+('Sétima estação · Jesus cai pela segunda vez',
+ 'Considera a segunda queda de Jesus sob a cruz, queda que renova a dor de todas as feridas da cabeça e dos membros de nosso aflito Senhor.',
+ 'Meu dulcíssimo Jesus, quantas vezes me perdoastes, e quantas vezes voltei a cair e a ofender-vos! Oh! pelos méritos desta nova queda, dai-me os auxílios necessários para perseverar na vossa graça até à morte. Fazei que, em todas as tentações que me assaltarem, me encomende sempre a vós. Amo-vos, Jesus, meu amor, de todo o coração; arrependo-me de vos ter ofendido. Não permitais que vos ofenda de novo. Fazei que vos ame sempre, e depois fazei de mim o que quiserdes.'),
+('Oitava estação · Jesus fala às mulheres de Jerusalém',
+ 'Considera como aquelas mulheres choravam de compaixão ao ver Jesus em tão lastimoso estado, escorrendo sangue enquanto caminhava. Mas Jesus disse-lhes: Não choreis por mim, mas pelos vossos filhos.',
+ 'Meu Jesus, carregado de dores, choro as ofensas que cometi contra vós, pelas penas que mereceram, e mais ainda pelo desgosto que vos causaram, a vós que tanto me amastes. É o vosso amor, mais do que o temor do inferno, que me faz chorar os meus pecados. Meu Jesus, amo-vos mais do que a mim mesmo; arrependo-me de vos ter ofendido. Não permitais que vos ofenda de novo. Fazei que vos ame sempre, e depois fazei de mim o que quiserdes.'),
+('Nona estação · Jesus cai pela terceira vez',
+ 'Considera a terceira queda de Jesus Cristo. A sua fraqueza era extrema, e excessiva a crueldade dos seus algozes, que procuravam apressar-lhe os passos quando mal tinha forças para se mover.',
+ 'Ah, meu Jesus ultrajado, pelos méritos da fraqueza que sofrestes ao ir para o Calvário, dai-me força suficiente para vencer todo o respeito humano e todas as minhas más paixões, que me levaram a desprezar a vossa amizade. Amo-vos, Jesus, meu amor, de todo o coração; arrependo-me de vos ter ofendido. Não permitais que vos ofenda de novo. Fazei que vos ame sempre, e depois fazei de mim o que quiserdes.'),
+('Décima estação · Jesus é despojado das suas vestes',
+ 'Considera a violência com que os algozes despojaram Jesus. As vestes interiores estavam pegadas à sua carne rasgada, e arrancaram-lhas com tanta brutalidade que a pele veio com elas. Compadece-te do teu Salvador, tão cruelmente tratado, e diz-lhe:',
+ 'Meu inocente Jesus, pelos méritos do tormento que sentistes, ajudai-me a despojar-me de todo o afeto às coisas da terra, para que ponha todo o meu amor em vós, que sois tão digno de ser amado. Amo-vos, ó Jesus, de todo o coração; arrependo-me de vos ter ofendido. Não permitais que vos ofenda de novo. Fazei que vos ame sempre, e depois fazei de mim o que quiserdes.'),
+('Décima primeira estação · Jesus é pregado na cruz',
+ 'Considera como Jesus, estendido sobre a cruz, abriu as mãos e ofereceu ao seu Pai eterno o sacrifício da sua vida pela nossa salvação. Aqueles bárbaros pregaram-no com cravos e, erguendo a cruz, deixaram-no morrer em agonia naquele patíbulo infame.',
+ 'Meu Jesus, coberto de desprezo, pregai o meu coração aos vossos pés, para que ali fique sempre a amar-vos e nunca mais vos deixe. Amo-vos mais do que a mim mesmo; arrependo-me de vos ter ofendido. Não permitais que vos ofenda de novo. Fazei que vos ame sempre, e depois fazei de mim o que quiserdes.'),
+('Décima segunda estação · Jesus morre na cruz',
+ 'Considera como o teu Jesus, depois de três horas de agonia na cruz, consumido enfim pela angústia, se abandona ao peso do seu corpo, inclina a cabeça e morre.',
+ 'Ó meu Jesus agonizante, beijo devotamente a cruz em que morrestes por amor de mim. Mereci pelos meus pecados uma morte desgraçada, mas a vossa morte é a minha esperança. Ah! pelos méritos da vossa morte, dai-me a graça de morrer abraçado aos vossos pés e a arder de amor por vós. Entrego a minha alma nas vossas mãos. Amo-vos de todo o coração; arrependo-me de alguma vez vos ter ofendido. Não permitais que vos ofenda de novo. Fazei que vos ame sempre, e depois fazei de mim o que quiserdes.'),
+('Décima terceira estação · Jesus é descido da cruz',
+ 'Considera como, depois da morte de nosso Senhor, dois dos seus discípulos, José e Nicodemos, o desceram da cruz e o colocaram nos braços da sua aflita Mãe, que o recebeu com indizível ternura e o apertou ao peito.',
+ 'Ó Mãe dolorosa, pelo amor deste Filho, aceitai-me como vosso servo e rogai-lhe por mim. E vós, meu Redentor, já que morrestes por mim, permiti que vos ame; pois não quero senão a vós, e nada mais. Amo-vos, meu Jesus, e arrependo-me de alguma vez vos ter ofendido. Não permitais que vos ofenda de novo. Fazei que vos ame sempre, e depois fazei de mim o que quiserdes.'),
+('Décima quarta estação · Jesus é depositado no sepulcro',
+ 'Considera como os discípulos levaram o corpo de Jesus para o sepultar, acompanhados da sua santa Mãe, que o depôs no sepulcro com as suas próprias mãos. Depois fecharam o túmulo e todos se retiraram.',
+ 'Ah, meu Jesus sepultado, beijo a pedra que vos encerra. Mas ressuscitastes ao terceiro dia. Suplico-vos, pela vossa ressurreição, que me façais ressuscitar glorioso convosco no último dia, para estar sempre unido a vós no céu, a louvar-vos e a amar-vos para sempre. Amo-vos, e arrependo-me de alguma vez vos ter ofendido. Não permitais que vos ofenda de novo. Fazei que vos ame, e depois fazei de mim o que quiserdes.'),
+]
+TITLE = 'Via-Sacra (Santo Afonso Maria de Ligório)'
+NOTE = 'Composta por Santo Afonso Maria de Ligório (1787). Omitem-se a introdução da fonte e as notas sobre indulgências.'
+OMITTED = 'A introdução sobre a história e as indulgências desta devoção.'

@@ -1,0 +1,52 @@
+OPEN_H = 'Oración preparatoria'
+OPEN = 'Señor mío Jesucristo, tú hiciste este camino para morir por mí con un amor indecible, y yo tantas veces te he abandonado indignamente; pero ahora te amo con todo mi corazón y, porque te amo, me arrepiento sinceramente de haberte ofendido. Perdóname, Dios mío, y permíteme acompañarte en este camino. Tú vas a morir por amor a mí; también yo quiero, amado Redentor mío, morir por amor a ti. Jesús mío, quiero vivir y morir siempre unido a ti.'
+STANZA = ['Jesús amado, vas a morir', 'por puro amor a mí:', '¡Ah!, déjame acompañarte;', 'quiero morir contigo.']
+VR = ['V. Te adoramos, oh Cristo, y te bendecimos.', 'R. Que por tu santa cruz redimiste al mundo.']
+PATER = 'Padrenuestro. Avemaría. Gloria.'
+ST = [
+('Primera estación · Jesús es condenado a muerte',
+ 'Considera cómo Jesús, después de haber sido azotado y coronado de espinas, fue injustamente condenado por Pilato a morir en la cruz.',
+ 'Mi adorable Jesús, no fue Pilato; no, fueron mis pecados los que te condenaron a morir. Te suplico, por los méritos de este doloroso camino, que asistas a mi alma en su camino hacia la eternidad. Te amo, Jesús amado; te amo más que a mí mismo; me arrepiento de todo corazón de haberte ofendido. No permitas que vuelva a separarme de ti. Haz que te ame siempre, y luego haz de mí lo que quieras.'),
+('Segunda estación · Jesús carga con la cruz',
+ 'Considera cómo Jesús, al hacer este camino con la cruz a cuestas, pensaba en nosotros y ofrecía por nosotros a su Padre la muerte que iba a padecer.',
+ 'Mi amadísimo Jesús, abrazo todas las tribulaciones que me tienes destinadas hasta la muerte. Te suplico, por los méritos del dolor que sufriste al llevar tu cruz, que me des la ayuda necesaria para llevar la mía con perfecta paciencia y resignación. Te amo, Jesús, amor mío; me arrepiento de haberte ofendido. No permitas que vuelva a separarme de ti. Haz que te ame siempre, y luego haz de mí lo que quieras.'),
+('Tercera estación · Jesús cae por primera vez',
+ 'Considera esta primera caída de Jesús bajo la cruz. Su carne estaba desgarrada por los azotes, su cabeza coronada de espinas, y había perdido mucha sangre. Estaba tan debilitado que apenas podía andar, y aun así tenía que llevar sobre los hombros esta pesada carga. Los soldados lo golpeaban con dureza, y así cayó varias veces en el camino.',
+ 'Jesús mío, no es el peso de la cruz, sino el de mis pecados, lo que te ha hecho sufrir tanto. ¡Ah!, por los méritos de esta primera caída, líbrame de la desgracia de caer en pecado mortal. Te amo, oh Jesús mío, con todo mi corazón; me arrepiento de haberte ofendido. No permitas que vuelva a ofenderte. Haz que te ame siempre, y luego haz de mí lo que quieras.'),
+('Cuarta estación · Jesús encuentra a su afligida Madre',
+ 'Considera el encuentro del Hijo y de la Madre en este camino. Jesús y María se miraron, y sus miradas fueron como otras tantas flechas que herían aquellos corazones que tan tiernamente se amaban.',
+ 'Mi amantísimo Jesús, por el dolor que sentiste en este encuentro, concédeme la gracia de un amor verdaderamente devoto a tu santísima Madre. Y tú, Reina mía, abrumada de dolor, alcánzame por tu intercesión un recuerdo continuo y tierno de la pasión de tu Hijo. Te amo, Jesús, amor mío; me arrepiento de haberte ofendido. No permitas que vuelva a ofenderte. Haz que te ame, y luego haz de mí lo que quieras.'),
+('Quinta estación · El Cireneo ayuda a Jesús a llevar la cruz',
+ 'Considera cómo los judíos, viendo que a cada paso Jesús estaba a punto de expirar de debilidad, y temiendo que muriera en el camino, cuando querían que muriera con la muerte ignominiosa de la cruz, obligaron a Simón de Cirene a llevar la cruz detrás de nuestro Señor.',
+ 'Mi amadísimo Jesús, no rechazaré la cruz como el Cireneo; la acepto, la abrazo. Acepto en particular la muerte que me tienes destinada, con todos los dolores que la acompañen; la uno a tu muerte, te la ofrezco. Tú has muerto por amor a mí; yo quiero morir por amor a ti y para agradarte. Ayúdame con tu gracia. Te amo, Jesús, amor mío; me arrepiento de haberte ofendido. No permitas que vuelva a ofenderte. Haz que te ame, y luego haz de mí lo que quieras.'),
+('Sexta estación · La Verónica enjuga el rostro de Jesús',
+ 'Considera cómo la santa mujer llamada Verónica, viendo a Jesús tan afligido y con el rostro bañado en sudor y sangre, le ofreció un lienzo, con el que él enjugó su adorable rostro, dejando en él impresa la imagen de su santa faz.',
+ 'Mi amadísimo Jesús, tu rostro era hermoso, pero en este camino ha perdido toda su hermosura, y las heridas y la sangre lo han desfigurado. ¡Ay!, también mi alma fue hermosa cuando recibió tu gracia en el bautismo; pero después la he desfigurado con mis pecados. Solo tú, Redentor mío, puedes devolverle su hermosura. Hazlo por tu pasión, y luego haz de mí lo que quieras.'),
+('Séptima estación · Jesús cae por segunda vez',
+ 'Considera la segunda caída de Jesús bajo la cruz, caída que renueva el dolor de todas las heridas de la cabeza y de los miembros de nuestro afligido Señor.',
+ 'Mi dulcísimo Jesús, ¡cuántas veces me has perdonado, y cuántas he vuelto a caer y a ofenderte! ¡Oh!, por los méritos de esta nueva caída, dame las ayudas necesarias para perseverar en tu gracia hasta la muerte. Haz que en todas las tentaciones que me asalten me encomiende siempre a ti. Te amo, Jesús, amor mío, con todo mi corazón; me arrepiento de haberte ofendido. No permitas que vuelva a ofenderte. Haz que te ame siempre, y luego haz de mí lo que quieras.'),
+('Octava estación · Jesús habla a las mujeres de Jerusalén',
+ 'Considera cómo aquellas mujeres lloraban de compasión al ver a Jesús en tan lastimoso estado, chorreando sangre mientras caminaba. Pero Jesús les dijo: No lloréis por mí, sino por vuestros hijos.',
+ 'Jesús mío, cargado de dolores, lloro las ofensas que he cometido contra ti, por las penas que han merecido, y más aún por el disgusto que te han causado a ti, que tanto me has amado. Es tu amor, más que el temor del infierno, lo que me hace llorar mis pecados. Jesús mío, te amo más que a mí mismo; me arrepiento de haberte ofendido. No permitas que vuelva a ofenderte. Haz que te ame siempre, y luego haz de mí lo que quieras.'),
+('Novena estación · Jesús cae por tercera vez',
+ 'Considera la tercera caída de Jesucristo. Su debilidad era extrema, y excesiva la crueldad de sus verdugos, que intentaban apresurar sus pasos cuando apenas tenía fuerzas para moverse.',
+ '¡Ah, Jesús mío ultrajado!, por los méritos de la debilidad que sufriste al ir al Calvario, dame la fuerza suficiente para vencer todo respeto humano y todas mis malas pasiones, que me han llevado a despreciar tu amistad. Te amo, Jesús, amor mío, con todo mi corazón; me arrepiento de haberte ofendido. No permitas que vuelva a ofenderte. Haz que te ame siempre, y luego haz de mí lo que quieras.'),
+('Décima estación · Jesús es despojado de sus vestiduras',
+ 'Considera la violencia con que los verdugos despojaron a Jesús. Sus vestiduras interiores estaban pegadas a su carne desgarrada, y se las arrancaron con tanta brutalidad que con ellas se llevaron la piel. Compadécete de tu Salvador, tratado tan cruelmente, y dile:',
+ 'Mi inocente Jesús, por los méritos del tormento que sentiste, ayúdame a despojarme de todo afecto a las cosas de la tierra, para que ponga todo mi amor en ti, que tan digno eres de ser amado. Te amo, oh Jesús, con todo mi corazón; me arrepiento de haberte ofendido. No permitas que vuelva a ofenderte. Haz que te ame siempre, y luego haz de mí lo que quieras.'),
+('Undécima estación · Jesús es clavado en la cruz',
+ 'Considera cómo Jesús, tendido sobre la cruz, extendió las manos y ofreció a su Padre eterno el sacrificio de su vida por nuestra salvación. Aquellos bárbaros lo sujetaron con clavos y, levantando la cruz, lo dejaron morir con angustia en aquel patíbulo infame.',
+ '¡Jesús mío, colmado de desprecios!, clava mi corazón a tus pies, para que permanezca siempre allí, amándote, y no te deje nunca más. Te amo más que a mí mismo; me arrepiento de haberte ofendido. No permitas que vuelva a ofenderte. Haz que te ame siempre, y luego haz de mí lo que quieras.'),
+('Duodécima estación · Jesús muere en la cruz',
+ 'Considera cómo tu Jesús, después de tres horas de agonía en la cruz, consumido al fin por la angustia, se abandona al peso de su cuerpo, inclina la cabeza y muere.',
+ 'Oh Jesús mío agonizante, beso con devoción la cruz en la que moriste por amor a mí. Por mis pecados he merecido una muerte desdichada, pero tu muerte es mi esperanza. ¡Ah!, por los méritos de tu muerte, dame la gracia de morir abrazado a tus pies y ardiendo de amor por ti. En tus manos encomiendo mi alma. Te amo con todo mi corazón; me arrepiento de haberte ofendido. No permitas que vuelva a ofenderte. Haz que te ame siempre, y luego haz de mí lo que quieras.'),
+('Decimotercera estación · Jesús es bajado de la cruz',
+ 'Considera cómo, después de la muerte de nuestro Señor, dos de sus discípulos, José y Nicodemo, lo bajaron de la cruz y lo pusieron en brazos de su afligida Madre, que lo recibió con indecible ternura y lo estrechó contra su pecho.',
+ 'Oh Madre dolorosa, por el amor de este Hijo, acéptame por siervo tuyo y ruégale por mí. Y tú, Redentor mío, ya que has muerto por mí, permíteme amarte, pues no quiero más que a ti. Te amo, Jesús mío, y me arrepiento de haberte ofendido. No permitas que vuelva a ofenderte. Haz que te ame siempre, y luego haz de mí lo que quieras.'),
+('Decimocuarta estación · Jesús es puesto en el sepulcro',
+ 'Considera cómo los discípulos llevaron el cuerpo de Jesús para darle sepultura, acompañados de su santa Madre, que lo colocó en el sepulcro con sus propias manos. Después cerraron el sepulcro y todos se retiraron.',
+ '¡Ah, Jesús mío sepultado!, beso la piedra que te encierra. Pero tú resucitaste al tercer día. Te suplico por tu resurrección que me hagas resucitar glorioso contigo en el último día, para estar siempre unido a ti en el cielo, alabándote y amándote para siempre. Te amo y me arrepiento de haberte ofendido. No permitas que vuelva a ofenderte. Haz que te ame, y luego haz de mí lo que quieras.'),
+]
+TITLE = 'Vía crucis (san Alfonso María de Ligorio)'
+NOTE = 'Compuesto por san Alfonso María de Ligorio (1787). Se omiten la introducción y las notas sobre indulgencias de la fuente.'
+OMITTED = 'La introducción sobre la historia y las indulgencias de esta devoción.'

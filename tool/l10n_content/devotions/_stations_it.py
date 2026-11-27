@@ -1,0 +1,52 @@
+OPEN_H = 'Preghiera preparatoria'
+OPEN = 'Signore mio Gesù Cristo, tu hai fatto questo cammino per morire per me con amore indicibile, e io tante volte ti ho indegnamente abbandonato; ma ora ti amo con tutto il cuore e, perché ti amo, mi pento sinceramente di averti mai offeso. Perdonami, Dio mio, e permettimi di accompagnarti in questo cammino. Tu vai a morire per amor mio; anch’io voglio, mio amato Redentore, morire per amor tuo. Gesù mio, voglio vivere e morire sempre unito a te.'
+STANZA = ['Amato Gesù, tu vai a morire', 'Per puro amor mio:', 'Deh, lascia ch’io ti accompagni;', 'Voglio morire con te.']
+VR = ['V. Ti adoriamo, o Cristo, e ti benediciamo.', 'R. Perché con la tua santa croce hai redento il mondo.']
+PATER = 'Padre nostro. Ave Maria. Gloria al Padre.'
+ST = [
+('Prima stazione · Gesù è condannato a morte',
+ 'Considera come Gesù, dopo essere stato flagellato e coronato di spine, fu ingiustamente condannato da Pilato a morire in croce.',
+ 'Mio adorabile Gesù, non fu Pilato; no, furono i miei peccati a condannarti a morire. Ti supplico, per i meriti di questo doloroso cammino, di assistere l’anima mia nel suo cammino verso l’eternità. Ti amo, Gesù mio amato; ti amo più di me stesso; mi pento con tutto il cuore di averti offeso. Non permettere che io mi separi ancora da te. Fa’ che io ti ami sempre, e poi fa’ di me quello che vuoi.'),
+('Seconda stazione · Gesù è caricato della croce',
+ 'Considera come Gesù, facendo questo cammino con la croce sulle spalle, pensava a noi e offriva per noi al Padre suo la morte che stava per subire.',
+ 'Mio amatissimo Gesù, abbraccio tutte le tribolazioni che mi hai destinato fino alla morte. Ti supplico, per i meriti della pena che soffristi portando la tua croce, di darmi l’aiuto necessario per portare la mia con perfetta pazienza e rassegnazione. Ti amo, Gesù amor mio; mi pento di averti offeso. Non permettere che io mi separi ancora da te. Fa’ che io ti ami sempre, e poi fa’ di me quello che vuoi.'),
+('Terza stazione · Gesù cade la prima volta',
+ 'Considera questa prima caduta di Gesù sotto la croce. La sua carne era lacerata dai flagelli, il capo coronato di spine, e aveva perduto molto sangue. Era così indebolito che a stento poteva camminare, eppure doveva portare sulle spalle questo grande peso. I soldati lo percuotevano rudemente, e così cadde più volte lungo il cammino.',
+ 'Gesù mio, non è il peso della croce, ma quello dei miei peccati, che ti ha fatto soffrire tanto. Deh, per i meriti di questa prima caduta, liberami dalla sventura di cadere in peccato mortale. Ti amo, o Gesù mio, con tutto il cuore; mi pento di averti offeso. Non permettere che io ti offenda ancora. Fa’ che io ti ami sempre, e poi fa’ di me quello che vuoi.'),
+('Quarta stazione · Gesù incontra la sua Madre addolorata',
+ 'Considera l’incontro del Figlio e della Madre lungo questo cammino. Gesù e Maria si guardarono, e i loro sguardi furono come altrettante frecce che ferivano quei cuori che si amavano così teneramente.',
+ 'Mio amantissimo Gesù, per il dolore che provasti in questo incontro, concedimi la grazia di un amore veramente devoto alla tua santissima Madre. E tu, mia Regina, sopraffatta dal dolore, ottienimi con la tua intercessione un ricordo continuo e tenero della passione del tuo Figlio. Ti amo, Gesù amor mio; mi pento di averti offeso. Non permettere che io ti offenda ancora. Fa’ che io ti ami, e poi fa’ di me quello che vuoi.'),
+('Quinta stazione · Il Cireneo aiuta Gesù a portare la croce',
+ 'Considera come i Giudei, vedendo che a ogni passo Gesù stava per spirare di debolezza, e temendo che morisse per strada, mentre volevano che morisse della morte ignominiosa della croce, costrinsero Simone di Cirene a portare la croce dietro a nostro Signore.',
+ 'Mio amatissimo Gesù, non rifiuterò la croce come il Cireneo; l’accetto, l’abbraccio. Accetto in particolare la morte che mi hai destinato, con tutte le pene che l’accompagneranno; la unisco alla tua morte, te la offro. Tu sei morto per amor mio; io voglio morire per amor tuo e per piacerti. Aiutami con la tua grazia. Ti amo, Gesù amor mio; mi pento di averti offeso. Non permettere che io ti offenda ancora. Fa’ che io ti ami, e poi fa’ di me quello che vuoi.'),
+('Sesta stazione · La Veronica asciuga il volto di Gesù',
+ 'Considera come la santa donna chiamata Veronica, vedendo Gesù così afflitto e con il volto bagnato di sudore e di sangue, gli porse un panno, con il quale egli si asciugò l’adorabile volto, lasciandovi impressa l’immagine del suo santo viso.',
+ 'Mio amatissimo Gesù, il tuo volto era bello, ma in questo cammino ha perduto ogni bellezza, e le ferite e il sangue lo hanno sfigurato. Ahimè, anche l’anima mia era bella quando ricevette la tua grazia nel battesimo; ma poi l’ho sfigurata con i miei peccati. Tu solo, mio Redentore, puoi renderle la sua bellezza. Fallo per la tua passione, e poi fa’ di me quello che vuoi.'),
+('Settima stazione · Gesù cade la seconda volta',
+ 'Considera la seconda caduta di Gesù sotto la croce, caduta che rinnova il dolore di tutte le piaghe del capo e delle membra del nostro afflitto Signore.',
+ 'Mio dolcissimo Gesù, quante volte mi hai perdonato, e quante volte sono ricaduto e ho ricominciato a offenderti! Oh, per i meriti di questa nuova caduta, dammi gli aiuti necessari per perseverare nella tua grazia fino alla morte. Fa’ che in tutte le tentazioni che mi assalgono io mi raccomandi sempre a te. Ti amo, Gesù amor mio, con tutto il cuore; mi pento di averti offeso. Non permettere che io ti offenda ancora. Fa’ che io ti ami sempre, e poi fa’ di me quello che vuoi.'),
+('Ottava stazione · Gesù parla alle donne di Gerusalemme',
+ 'Considera come quelle donne piangevano di compassione vedendo Gesù in uno stato così pietoso, grondante di sangue mentre camminava. Ma Gesù disse loro: Non piangete su di me, ma sui vostri figli.',
+ 'Gesù mio, carico di dolori, piango le offese che ho commesso contro di te, per le pene che hanno meritato, e ancor più per il dispiacere che hanno dato a te, che mi hai tanto amato. È il tuo amore, più del timore dell’inferno, che mi fa piangere i miei peccati. Gesù mio, ti amo più di me stesso; mi pento di averti offeso. Non permettere che io ti offenda ancora. Fa’ che io ti ami sempre, e poi fa’ di me quello che vuoi.'),
+('Nona stazione · Gesù cade la terza volta',
+ 'Considera la terza caduta di Gesù Cristo. La sua debolezza era estrema, ed eccessiva la crudeltà dei carnefici, che cercavano di affrettargli il passo quando aveva appena la forza di muoversi.',
+ 'Ah, mio Gesù oltraggiato, per i meriti della debolezza che soffristi andando al Calvario, dammi forza sufficiente per vincere ogni rispetto umano e tutte le mie cattive passioni, che mi hanno portato a disprezzare la tua amicizia. Ti amo, Gesù amor mio, con tutto il cuore; mi pento di averti offeso. Non permettere che io ti offenda ancora. Fa’ che io ti ami sempre, e poi fa’ di me quello che vuoi.'),
+('Decima stazione · Gesù è spogliato delle vesti',
+ 'Considera la violenza con cui i carnefici spogliarono Gesù. Le vesti interiori erano attaccate alla sua carne lacerata, ed essi gliele strapparono così brutalmente che con esse venne via la pelle. Abbi compassione del tuo Salvatore così crudelmente trattato, e digli:',
+ 'Mio innocente Gesù, per i meriti del tormento che provasti, aiutami a spogliarmi di ogni affetto alle cose della terra, perché io metta tutto il mio amore in te, che sei così degno di essere amato. Ti amo, o Gesù, con tutto il cuore; mi pento di averti offeso. Non permettere che io ti offenda ancora. Fa’ che io ti ami sempre, e poi fa’ di me quello che vuoi.'),
+('Undicesima stazione · Gesù è inchiodato sulla croce',
+ 'Considera come Gesù, steso sulla croce, distese le mani e offrì al Padre eterno il sacrificio della sua vita per la nostra salvezza. Quei barbari lo trafissero con i chiodi e poi, innalzando la croce, lo lasciarono morire nell’angoscia su quell’infame patibolo.',
+ 'Gesù mio, coperto di disprezzo, inchioda il mio cuore ai tuoi piedi, perché vi resti sempre ad amarti e non ti lasci mai più. Ti amo più di me stesso; mi pento di averti offeso. Non permettere che io ti offenda ancora. Fa’ che io ti ami sempre, e poi fa’ di me quello che vuoi.'),
+('Dodicesima stazione · Gesù muore in croce',
+ 'Considera come il tuo Gesù, dopo tre ore di agonia sulla croce, consumato infine dall’angoscia, si abbandona al peso del suo corpo, china il capo e muore.',
+ 'O mio Gesù morente, bacio devotamente la croce su cui sei morto per amor mio. Con i miei peccati ho meritato una morte infelice, ma la tua morte è la mia speranza. Deh, per i meriti della tua morte, dammi la grazia di morire abbracciato ai tuoi piedi e ardendo d’amore per te. Nelle tue mani affido l’anima mia. Ti amo con tutto il cuore; mi pento di averti mai offeso. Non permettere che io ti offenda ancora. Fa’ che io ti ami sempre, e poi fa’ di me quello che vuoi.'),
+('Tredicesima stazione · Gesù è deposto dalla croce',
+ 'Considera come, dopo la morte di nostro Signore, due suoi discepoli, Giuseppe e Nicodemo, lo deposero dalla croce e lo posero tra le braccia della sua Madre addolorata, che lo ricevette con tenerezza indicibile e lo strinse al petto.',
+ 'O Madre addolorata, per amore di questo Figlio, accettami come tuo servo e prega lui per me. E tu, mio Redentore, poiché sei morto per me, permettimi di amarti; perché non voglio che te, e nient’altro. Ti amo, Gesù mio, e mi pento di averti mai offeso. Non permettere che io ti offenda ancora. Fa’ che io ti ami sempre, e poi fa’ di me quello che vuoi.'),
+('Quattordicesima stazione · Gesù è deposto nel sepolcro',
+ 'Considera come i discepoli portarono il corpo di Gesù a seppellire, accompagnati dalla sua santa Madre, che lo compose nel sepolcro con le sue stesse mani. Poi chiusero il sepolcro e tutti si ritirarono.',
+ 'Ah, mio Gesù sepolto, bacio la pietra che ti racchiude. Ma tu risorgesti il terzo giorno. Ti supplico per la tua risurrezione: fammi risorgere glorioso con te nell’ultimo giorno, per essere sempre unito a te in cielo, a lodarti e ad amarti per sempre. Ti amo, e mi pento di averti mai offeso. Non permettere che io ti offenda ancora. Fa’ che io ti ami, e poi fa’ di me quello che vuoi.'),
+]
+TITLE = 'Via Crucis (sant’Alfonso Maria de’ Liguori)'
+NOTE = 'Composta da sant’Alfonso Maria de’ Liguori (1787). Si omettono l’introduzione della fonte e le note sulle indulgenze.'
+OMITTED = 'L’introduzione sulla storia e sulle indulgenze di questa devozione.'
