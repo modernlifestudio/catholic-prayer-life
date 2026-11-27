@@ -56,9 +56,15 @@ class PrimaryButton extends StatelessWidget {
                 Icon(icon, size: 16, color: foreground),
                 const SizedBox(width: AppSpacing.gap8),
               ],
-              Text(
-                label,
-                style: AppTextStyles.labelStrong.copyWith(color: foreground),
+              // Flexible so a long translated label (for example
+              // "Restaurar compras" beside "Ahora no") wraps instead of
+              // overflowing a half-width button.
+              Flexible(
+                child: Text(
+                  label,
+                  textAlign: TextAlign.center,
+                  style: AppTextStyles.labelStrong.copyWith(color: foreground),
+                ),
               ),
             ],
           ),

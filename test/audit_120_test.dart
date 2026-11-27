@@ -15,6 +15,7 @@ import 'package:catholic_prayer/models/intention.dart';
 import 'package:catholic_prayer/models/need.dart';
 import 'package:catholic_prayer/screens/plans_screen.dart';
 import 'package:catholic_prayer/screens/settings_screen.dart';
+import 'package:catholic_prayer/widgets/paywall_sheet.dart';
 
 /// 1.2.0 menu and feature audit (27 Nov): regressions for what it fixed.
 void main() {
@@ -78,6 +79,26 @@ void main() {
     UiCopy.debugSystemCode = 'en';
     expect(AppStrings.sectionEyebrowFor('2'), 'Section 2');
     expect(PrayerL10n.needDescription(need), need.description);
+    UiCopy.debugSystemCode = null;
+  });
+
+  testWidgets('Paywall buttons fit a 320pt screen in every language', (
+    WidgetTester tester,
+  ) async {
+    tester.view.physicalSize = const Size(640, 1136);
+    tester.view.devicePixelRatio = 2;
+    addTearDown(tester.view.reset);
+    for (final String lang in <String>['en', 'es', 'fr', 'pt', 'it']) {
+      AppStorage.setUiLanguage(lang);
+      UiCopy.debugSystemCode = lang;
+      await tester.pumpWidget(const MaterialApp(
+        home: Scaffold(body: SingleChildScrollView(child: PaywallSheet())),
+      ));
+      await tester.pump(const Duration(milliseconds: 300));
+      expect(tester.takeException(), isNull, reason: lang);
+      expect(find.byKey(const Key('paywall-restore')), findsOneWidget);
+    }
+    AppStorage.setUiLanguage(null);
     UiCopy.debugSystemCode = null;
   });
 }
