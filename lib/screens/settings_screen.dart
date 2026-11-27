@@ -227,7 +227,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
     ).push(MaterialPageRoute<void>(builder: (_) => PrivacyScreen()));
   }
 
-   void _openContact() {
+  void _openContact() {
     Navigator.of(
       context,
     ).push(MaterialPageRoute<void>(builder: (_) => ContactScreen()));
@@ -284,7 +284,10 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       enabled: _dailyPrayerOn,
                       onTap: _pickReminderTime,
                       trailing: SettingsValue(
-                        AppStrings.timeLabel( _reminderTime.hour, _reminderTime.minute, ),
+                        AppStrings.timeLabel(
+                          _reminderTime.hour,
+                          _reminderTime.minute,
+                        ),
                         chevron: true,
                       ),
                     ),
@@ -303,7 +306,10 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       enabled: _eveningOn,
                       onTap: _pickEveningTime,
                       trailing: SettingsValue(
-                        AppStrings.timeLabel( _eveningTime.hour, _eveningTime.minute, ),
+                        AppStrings.timeLabel(
+                          _eveningTime.hour,
+                          _eveningTime.minute,
+                        ),
                         chevron: true,
                       ),
                     ),
@@ -349,7 +355,9 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       UiCopy.t('news'),
                       trailing: const SettingsChevron(),
                       onTap: () => Navigator.of(context).push(
-                        MaterialPageRoute<void>(builder: (_) => const NewsScreen()),
+                        MaterialPageRoute<void>(
+                          builder: (_) => const NewsScreen(),
+                        ),
                       ),
                     ),
                     SettingsRow(
@@ -411,24 +419,55 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       S12.t('ackTitle'),
                       key: const Key('settings-acknowledgements'),
                       trailing: const SettingsChevron(),
-                      onTap: () => _openInfo(
-                        S12.t('ackTitle'),
-                        <String>[...AppStrings.acknowledgements, V12.t('musicCredit')],
-                      ),
-                    ),
-                    SettingsRow(
-                      V12.t('bookLink'),
-                      key: const Key('settings-book-link'),
-                      trailing: const SettingsChevron(),
-                      onTap: () => launchUrl(
-                        BookLink.uri(),
-                        mode: LaunchMode.externalApplication,
-                      ),
+                      onTap: () => _openInfo(S12.t('ackTitle'), <String>[
+                        ...AppStrings.acknowledgements,
+                        V12.t('musicCredit'),
+                      ]),
                     ),
                     SettingsRow(
                       AppStrings.rowContact,
                       trailing: const SettingsChevron(),
-                      onTap: () => _openContact()
+                      onTap: () => _openContact(),
+                    ),
+                    const SizedBox(height: AppSpacing.gap32),
+                    EyebrowLabel(V12.t('moreFromTitle')),
+                    const SizedBox(height: AppSpacing.gap4),
+                    SettingsRow(
+                      V12.t('bookLink'),
+                      key: const Key('settings-book-link'),
+                      subtitle: V12.t('bookLinkSub'),
+                      trailing: const SettingsChevron(),
+                      onTap: () =>
+                          MoreFromModernLife.open(MoreFromModernLife.bookUri),
+                    ),
+                    SettingsRow(
+                      V12.t('studioLink'),
+                      key: const Key('settings-studio-link'),
+                      subtitle: V12.t('studioLinkSub'),
+                      trailing: const SettingsChevron(),
+                      onTap: () =>
+                          MoreFromModernLife.open(MoreFromModernLife.studioUri),
+                    ),
+                    if (MoreFromModernLife.showCatholicFamily)
+                      SettingsRow(
+                        V12.t('familyLink'),
+                        key: const Key('settings-family-link'),
+                        subtitle: V12.t('familyLinkSub'),
+                        trailing: const SettingsChevron(),
+                        onTap: () => MoreFromModernLife.open(
+                          MoreFromModernLife.catholicFamilyUri,
+                        ),
+                      ),
+                    Padding(
+                      padding: const EdgeInsets.only(
+                        top: AppSpacing.gap12,
+                        bottom: AppSpacing.gap8,
+                      ),
+                      child: Text(
+                        V12.t('moreFromFooter'),
+                        key: const Key('settings-more-from-footer'),
+                        style: AppTextStyles.secondary,
+                      ),
                     ),
                   ],
                 ),

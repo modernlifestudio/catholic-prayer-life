@@ -144,6 +144,15 @@ void main() {
             ),
           ));
           await tester.pump(const Duration(milliseconds: 300));
+          // Settings is long; scroll to the new More from Modern Life
+          // footer so overflow at the bottom is also caught.
+          if (e.key == 'settings') {
+            await tester.scrollUntilVisible(
+              find.byKey(const Key('settings-more-from-footer')),
+              300,
+            );
+            await tester.pump();
+          }
           for (int i = before; i < problems.length; i++) {
             problems[i] = '${e.key}: ${problems[i]}';
           }

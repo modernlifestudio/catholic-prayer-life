@@ -1,8 +1,8 @@
 import 'dart:convert';
-import 'dart:ui' show PlatformDispatcher;
 
 import 'package:flutter/foundation.dart' show visibleForTesting;
 import 'package:flutter/services.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 import '../core/day_math.dart';
 import '../core/ui_copy.dart';
@@ -11,8 +11,8 @@ import '../data/church_calendar.dart';
 import '../data/intentions_feed.dart';
 
 /// 1.2.0 additions (Tom, 25 Nov 2026, 13:46): daily Scripture, the saint or
-/// feast of the day with a prayer, the Pope's monthly intention, the book
-/// link, family prompts, breath prayers and novena day tracking.
+/// feast of the day with a prayer, the Pope's monthly intention, the studio
+/// book page, family prompts, breath prayers and novena day tracking.
 /// Everything here works offline; links are the only network use.
 
 class Passage {
@@ -241,27 +241,45 @@ class PopeIntention {
   static Map<int, Map<int, List<String>>> get debugBundled => _byYear;
 }
 
-/// The book on Amazon (Kindle ASIN B0HDJ2TZW7), on the store for the
-/// device's region.
-class BookLink {
-  const BookLink._();
+/// Links in Settings › More from Modern Life.
+///
+/// The book row opens the studio book page, not Amazon and not an
+/// Associates tag (the app is not an Approved Mobile Application).
+/// Paperback ASIN B0HDJ2TZW7 is the physical edition sold on that page;
+/// the Kindle ASIN is B0HDHP5QZ1.
+class MoreFromModernLife {
+  const MoreFromModernLife._();
 
-  static const String asin = 'B0HDJ2TZW7';
-  static const Map<String, String> _domains = <String, String>{
-    'GB': 'amazon.co.uk', 'IE': 'amazon.co.uk', 'US': 'amazon.com',
-    'CA': 'amazon.ca', 'AU': 'amazon.com.au', 'NZ': 'amazon.com.au',
-    'DE': 'amazon.de', 'AT': 'amazon.de', 'FR': 'amazon.fr', 'BE': 'amazon.fr',
-    'ES': 'amazon.es', 'IT': 'amazon.it', 'BR': 'amazon.com.br',
-    'MX': 'amazon.com.mx', 'IN': 'amazon.in', 'JP': 'amazon.co.jp',
-    'NL': 'amazon.nl',
-  };
+  /// Hidden until Catholic Family has a public App Store listing.
+  static const bool showCatholicFamily = false;
 
-  static Uri uri({String? country}) {
-    final String c = (country ??
-            PlatformDispatcher.instance.locale.countryCode ??
-            '')
-        .toUpperCase();
-    return Uri.https(_domains[c] ?? 'amazon.com', '/dp/$asin');
+  static const String bookUrl =
+      'https://modernlife.studio/catholic-prayers-book/?from=prayerlife_app';
+  static const String studioUrl =
+      'https://modernlife.studio/?from=prayerlife_app';
+  static const String catholicFamilyAppId = '6827214727';
+  static const String campaignToken = 'prayerlife-more';
+  static const String providerToken = '129238607';
+
+  static final Uri bookUri = Uri.parse(bookUrl);
+  static final Uri studioUri = Uri.parse(studioUrl);
+  static final Uri catholicFamilyUri = Uri.https(
+    'apps.apple.com',
+    '/app/id$catholicFamilyAppId',
+    <String, String>{'pt': providerToken, 'ct': campaignToken},
+  );
+
+  /// Test hook: when set, used instead of [launchUrl].
+  @visibleForTesting
+  static Future<bool> Function(Uri uri)? debugOpen;
+
+  static Future<void> open(Uri uri) async {
+    final Future<bool> Function(Uri uri)? hook = debugOpen;
+    if (hook != null) {
+      await hook(uri);
+      return;
+    }
+    await launchUrl(uri, mode: LaunchMode.externalApplication);
   }
 }
 

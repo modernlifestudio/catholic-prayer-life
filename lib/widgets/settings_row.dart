@@ -8,6 +8,7 @@ class SettingsRow extends StatelessWidget {
   const SettingsRow(
     this.label, {
     super.key,
+    this.subtitle,
     this.trailing,
     this.onTap,
     this.enabled = true,
@@ -15,12 +16,27 @@ class SettingsRow extends StatelessWidget {
   });
 
   final String label;
+  final String? subtitle;
   final Widget? trailing;
   final VoidCallback? onTap;
 
   final bool enabled;
 
   final bool tall;
+
+  Widget _title() {
+    if (subtitle == null || subtitle!.isEmpty) {
+      return Text(label, style: AppTextStyles.settingsLabel);
+    }
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: <Widget>[
+        Text(label, style: AppTextStyles.settingsLabel),
+        const SizedBox(height: AppSpacing.gap2),
+        Text(subtitle!, style: AppTextStyles.secondary),
+      ],
+    );
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -46,7 +62,7 @@ class SettingsRow extends StatelessWidget {
                 ? Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: <Widget>[
-                      Text(label, style: AppTextStyles.settingsLabel),
+                      _title(),
                       const SizedBox(height: AppSpacing.gap8),
                       FittedBox(
                         fit: BoxFit.scaleDown,
@@ -59,9 +75,7 @@ class SettingsRow extends StatelessWidget {
                     builder: (BuildContext context, BoxConstraints box) => Row(
                       crossAxisAlignment: CrossAxisAlignment.center,
                       children: <Widget>[
-                        Expanded(
-                          child: Text(label, style: AppTextStyles.settingsLabel),
-                        ),
+                        Expanded(child: _title()),
                         if (trailing != null) ...<Widget>[
                           const SizedBox(width: AppSpacing.gap12),
                           // A long value (a calendar name, a language) wraps

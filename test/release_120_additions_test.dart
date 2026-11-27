@@ -159,11 +159,11 @@ void main() {
       expect(PopeIntention.url, startsWith('https://www.popesprayer.va/'));
     });
 
-    test('Amazon store follows the region', () {
-      expect(BookLink.uri(country: 'GB').toString(), 'https://amazon.co.uk/dp/B0HDJ2TZW7');
-      expect(BookLink.uri(country: 'us').toString(), 'https://amazon.com/dp/B0HDJ2TZW7');
-      expect(BookLink.uri(country: 'BR').toString(), 'https://amazon.com.br/dp/B0HDJ2TZW7');
-      expect(BookLink.uri(country: 'ZZ').toString(), 'https://amazon.com/dp/B0HDJ2TZW7');
+    test('studio book page is used, not Amazon', () {
+      expect(MoreFromModernLife.bookUri.toString(),
+          'https://modernlife.studio/catholic-prayers-book/?from=prayerlife_app');
+      expect(MoreFromModernLife.bookUrl.contains('amazon'), isFalse);
+      expect(MoreFromModernLife.bookUrl.contains('tag='), isFalse);
     });
   });
 
