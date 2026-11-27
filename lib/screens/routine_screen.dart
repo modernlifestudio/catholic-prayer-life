@@ -238,26 +238,30 @@ class _RoutineScreenState extends State<RoutineScreen> {
   }
 
   Widget _controls() {
+    // Flexible, so long labels at large text sizes wrap instead of
+    // overflowing.
     return Row(
       children: <Widget>[
-        TextButton(
+        Flexible(
+          child: TextButton(
           key: const Key('routine-back'),
           onPressed: (_i < 0 && !_done) ? null : _back,
           child: Text(S12.t('back')),
-        ),
+        )),
+        const SizedBox(width: AppSpacing.gap8),
         const Spacer(),
         if (_done)
-          FilledButton(
+          Flexible(flex: 2, child: FilledButton(
             key: const Key('routine-close'),
             onPressed: () => Navigator.of(context).maybePop(),
             child: Text(UiCopy.t('close')),
-          )
+          ))
         else
-          FilledButton(
+          Flexible(flex: 2, child: FilledButton(
             key: const Key('routine-next'),
             onPressed: _steps.isEmpty ? null : _next,
             child: Text(S12.t(_i < 0 ? 'routineStart' : 'next')),
-          ),
+          )),
       ],
     );
   }

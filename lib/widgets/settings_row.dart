@@ -55,17 +55,26 @@ class SettingsRow extends StatelessWidget {
                       ),
                     ],
                   )
-                : Row(
-                    crossAxisAlignment: CrossAxisAlignment.center,
-                    children: <Widget>[
-                      Expanded(
-                        child: Text(label, style: AppTextStyles.settingsLabel),
-                      ),
-                      if (trailing != null) ...<Widget>[
-                        const SizedBox(width: AppSpacing.gap12),
-                        trailing!,
+                : LayoutBuilder(
+                    builder: (BuildContext context, BoxConstraints box) => Row(
+                      crossAxisAlignment: CrossAxisAlignment.center,
+                      children: <Widget>[
+                        Expanded(
+                          child: Text(label, style: AppTextStyles.settingsLabel),
+                        ),
+                        if (trailing != null) ...<Widget>[
+                          const SizedBox(width: AppSpacing.gap12),
+                          // A long value (a calendar name, a language) wraps
+                          // instead of pushing the row off the screen.
+                          ConstrainedBox(
+                            constraints: BoxConstraints(
+                              maxWidth: box.maxWidth * 0.6,
+                            ),
+                            child: trailing!,
+                          ),
+                        ],
                       ],
-                    ],
+                    ),
                   ),
           ),
         ),
@@ -91,5 +100,36 @@ class SettingsChevron extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Text(AppStrings.chevronGlyph, style: AppTextStyles.chevron);
+  }
+}
+
+/// A value shown at the end of a settings row, optionally with a chevron.
+/// Wraps onto a second line rather than overflowing.
+class SettingsValue extends StatelessWidget {
+  const SettingsValue(this.text, {super.key, this.chevron = false});
+
+  final String text;
+  final bool chevron;
+
+  @override
+  Widget build(BuildContext context) {
+    return Row(
+      mainAxisSize: MainAxisSize.min,
+      children: <Widget>[
+        Flexible(
+          child: Text(
+            text,
+            style: AppTextStyles.settingsValue,
+            textAlign: TextAlign.end,
+            maxLines: 2,
+            overflow: TextOverflow.ellipsis,
+          ),
+        ),
+        if (chevron) ...<Widget>[
+          const SizedBox(width: AppSpacing.gap8),
+          const SettingsChevron(),
+        ],
+      ],
+    );
   }
 }

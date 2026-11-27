@@ -177,26 +177,30 @@ class _RosaryScreenState extends State<RosaryScreen> {
   }
 
   Widget _controls() {
+    // Flexible, so long labels at large text sizes wrap instead of
+    // overflowing.
     return Row(
       children: <Widget>[
-        TextButton(
+        Flexible(
+          child: TextButton(
           key: const Key('rosary-back'),
           onPressed: (_i == 0 && !_done) ? null : _back,
           child: Text(S12.t('back')),
-        ),
+        )),
+        const SizedBox(width: AppSpacing.gap8),
         const Spacer(),
         if (_done)
-          FilledButton(
+          Flexible(flex: 2, child: FilledButton(
             key: const Key('rosary-close'),
             onPressed: () => Navigator.of(context).maybePop(),
             child: Text(UiCopy.t('close')),
-          )
+          ))
         else
-          FilledButton(
+          Flexible(flex: 2, child: FilledButton(
             key: const Key('rosary-next'),
             onPressed: _next,
             child: Text(S12.t('next')),
-          ),
+          )),
       ],
     );
   }

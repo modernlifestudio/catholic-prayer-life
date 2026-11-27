@@ -7,6 +7,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:catholic_prayer/core/entitlement.dart';
 import 'package:catholic_prayer/core/intentions_controller.dart';
 import 'package:catholic_prayer/core/ui_copy.dart';
+import 'package:catholic_prayer/data/advent_christmas.dart';
 import 'package:catholic_prayer/data/app_storage.dart';
 import 'package:catholic_prayer/data/book_corpus.dart';
 import 'package:catholic_prayer/data/church_calendar.dart';
@@ -16,7 +17,16 @@ import 'package:catholic_prayer/data/notification_service.dart';
 import 'package:catholic_prayer/data/prayer_l10n.dart';
 import 'package:catholic_prayer/data/prayer_repository.dart';
 import 'package:catholic_prayer/models/intention.dart';
+import 'package:catholic_prayer/screens/advent_christmas_screen.dart';
+import 'package:catholic_prayer/screens/candle_screen.dart';
+import 'package:catholic_prayer/screens/church_calendar_screen.dart';
 import 'package:catholic_prayer/screens/devotions_screen.dart';
+import 'package:catholic_prayer/screens/plans_screen.dart';
+import 'package:catholic_prayer/screens/pray_mode_screen.dart';
+import 'package:catholic_prayer/screens/rosary_screen.dart';
+import 'package:catholic_prayer/screens/routine_screen.dart';
+import 'package:catholic_prayer/screens/search_screen.dart';
+import 'package:catholic_prayer/screens/section_detail_screen.dart';
 import 'package:catholic_prayer/screens/find_screen.dart';
 import 'package:catholic_prayer/screens/learn_screen.dart';
 import 'package:catholic_prayer/screens/prayer_detail_screen.dart';
@@ -62,6 +72,18 @@ void main() {
     'saved': () => const SavedScreen(),
     'find': () => const FindScreen(),
     'settings': () => const SettingsScreen(),
+    'rosary': () => RosaryScreen(now: DateTime(2026, 11, 25, 9)),
+    'routine': () => RoutineScreen(now: DateTime(2026, 11, 25, 9)),
+    'church-calendar': () => ChurchCalendarScreen(now: DateTime(2026, 12, 6, 9)),
+    'advent-screen': () => AdventChristmasScreen(section: AdventChristmas.section()!),
+    'candle': () => const CandleScreen(name: 'Grandmother Elizabeth'),
+    'devotions': () => const DevotionsScreen(),
+    'learn-list': () => LearnScreen(pages: LearnPages.all),
+    'section': () => SectionDetailScreen(section: PrayerRepository.activeSections[2]),
+    'search': () => const SearchScreen(initialQuery: 'anxiety'),
+    'news': () => const NewsScreen(),
+    'suggest': () => const SuggestionScreen(),
+    'pray-mode': () => PrayModeScreen(prayer: bookPrayers(<String>['cpl-0005']).first),
     'prayer': () {
       final prayers = bookPrayers(<String>['cpl-0005', 'cpl-0727']);
       return PrayerDetailScreen(need: Need(name: 'Those who have died', description: '', prayers: prayers));
@@ -70,6 +92,8 @@ void main() {
 
   for (final String code in <String>['en', 'es', 'fr', 'pt', 'it']) {
     for (final ({Size size, double scale}) v in <({Size size, double scale})>[
+      (size: const Size(375, 667), scale: 1.0),
+      (size: const Size(375, 667), scale: 1.35),
       (size: const Size(375, 667), scale: 2.0),
       (size: const Size(440, 956), scale: 3.0),
     ]) {

@@ -85,11 +85,16 @@ class _ChurchCalendarScreenState extends State<ChurchCalendarScreen> {
               padding: const EdgeInsets.symmetric(vertical: AppSpacing.gap8),
               child: Row(
                 children: <Widget>[
-                  Text(S12.t('calendarRegion'), style: AppTextStyles.settingsLabel),
-                  const Spacer(),
-                  Text(
-                    ChurchCalendar.regionLabel(ChurchCalendar.region),
-                    style: AppTextStyles.settingsValue,
+                  Flexible(
+                    child: Text(S12.t('calendarRegion'), style: AppTextStyles.settingsLabel),
+                  ),
+                  const SizedBox(width: AppSpacing.gap12),
+                  Expanded(
+                    child: Text(
+                      ChurchCalendar.regionLabel(ChurchCalendar.region),
+                      style: AppTextStyles.settingsValue,
+                      textAlign: TextAlign.end,
+                    ),
                   ),
                 ],
               ),
