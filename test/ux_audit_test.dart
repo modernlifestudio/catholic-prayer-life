@@ -11,6 +11,7 @@ import 'package:catholic_prayer/data/advent_christmas.dart';
 import 'package:catholic_prayer/data/app_storage.dart';
 import 'package:catholic_prayer/data/book_corpus.dart';
 import 'package:catholic_prayer/data/church_calendar.dart';
+import 'package:catholic_prayer/data/content_l10n.dart';
 import 'package:catholic_prayer/data/devotions.dart';
 import 'package:catholic_prayer/data/learn_pages.dart';
 import 'package:catholic_prayer/data/notification_service.dart';
@@ -20,9 +21,11 @@ import 'package:catholic_prayer/models/intention.dart';
 import 'package:catholic_prayer/screens/advent_christmas_screen.dart';
 import 'package:catholic_prayer/screens/candle_screen.dart';
 import 'package:catholic_prayer/screens/church_calendar_screen.dart';
+import 'package:catholic_prayer/screens/contact_screen.dart';
 import 'package:catholic_prayer/screens/devotions_screen.dart';
 import 'package:catholic_prayer/screens/plans_screen.dart';
 import 'package:catholic_prayer/screens/pray_mode_screen.dart';
+import 'package:catholic_prayer/screens/privacy_screen.dart';
 import 'package:catholic_prayer/screens/rosary_screen.dart';
 import 'package:catholic_prayer/screens/routine_screen.dart';
 import 'package:catholic_prayer/screens/search_screen.dart';
@@ -53,6 +56,7 @@ void main() {
     Scripture.install(File('assets/data/scripture.json').readAsStringSync());
     LearnPages.install(File('assets/data/learn_pages.json').readAsStringSync());
     Devotions.install(File('assets/data/devotions.json').readAsStringSync());
+    ContentL10n.install(File('assets/data/content_l10n.json').readAsStringSync());
   });
   tearDownAll(PrayerRepository.resetInstalled);
 
@@ -69,6 +73,12 @@ void main() {
     'wheel': () => const FamilyWheelScreen(),
     'novena': () => DevotionDetailScreen(devotion: Devotions.all.firstWhere((Devotion d) => d.kind == DevotionKind.novena)),
     'learn': () => LearnPageScreen(page: LearnPages.byId('examination')!),
+    'learn-confession': () => LearnPageScreen(page: LearnPages.byId('prepare-confession')!),
+    'stations': () => DevotionDetailScreen(devotion: Devotions.byId('pd-stations')!),
+    'litany-saints': () => DevotionDetailScreen(devotion: Devotions.byId('pd-litany-saints')!),
+    'novena-xavier': () => DevotionDetailScreen(devotion: Devotions.byId('pd-novena-francis-xavier')!),
+    'privacy': () => const PrivacyScreen(),
+    'contact': () => const ContactScreen(),
     'saved': () => const SavedScreen(),
     'find': () => const FindScreen(),
     'settings': () => const SettingsScreen(),
