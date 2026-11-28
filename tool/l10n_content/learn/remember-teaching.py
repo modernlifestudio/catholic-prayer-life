@@ -7,7 +7,7 @@ T = {
  ('Cosas prácticas que puedes hacer', [
   'Pide a tu parroquia que ofrezca una misa por esa persona: el sacrificio eucarístico se ofrece por los fieles difuntos (CEC 1371, 1689).',
   'Reza por ellos en su aniversario, en su cumpleaños, el día de los Fieles Difuntos (2 de noviembre) y durante todo noviembre. Visita su tumba si puedes.',
-  'Guárdalos en Los difuntos para que la app te lo recuerde.',
+  'Guárdalos en “Acompañamiento en el duelo” para que la app te lo recuerde.',
  ]),
  ('Funerales, sepultura y cenizas', [
   'Los cuerpos de los difuntos deben ser tratados con respeto y caridad, en la fe y la esperanza de la resurrección (CEC 2300).',
@@ -22,7 +22,7 @@ T = {
  ('Ce que vous pouvez faire concrètement', [
   'Demandez à votre paroisse de célébrer une messe pour la personne : le sacrifice eucharistique est offert pour les fidèles défunts (CEC 1371, 1689).',
   'Priez pour eux le jour anniversaire de leur décès, de leur naissance, le jour des défunts (2 novembre) et pendant tout le mois de novembre. Allez sur leur tombe si vous le pouvez.',
-  'Enregistrez-les dans Les défunts pour que l’application vous le rappelle.',
+  'Enregistrez-les dans « Accompagnement du deuil » pour que l’application vous le rappelle.',
  ]),
  ('Obsèques, inhumation et cendres', [
   'Les corps des défunts doivent être traités avec respect et charité, dans la foi et l’espérance de la résurrection (CEC 2300).',
@@ -37,7 +37,7 @@ T = {
  ('Coisas práticas que pode fazer', [
   'Peça à sua paróquia que celebre uma Missa pela pessoa: o sacrifício eucarístico é oferecido pelos fiéis defuntos (CIC 1371, 1689).',
   'Reze por eles no aniversário da morte, no dia de anos, no dia de Fiéis Defuntos (2 de novembro) e ao longo de novembro. Visite a sepultura, se puder.',
-  'Guarde-os em Os falecidos para que a app lho lembre.',
+  'Guarde-os em “Apoio no luto” para que a app lho lembre.',
  ]),
  ('Funerais, sepultura e cinzas', [
   'Os corpos dos defuntos devem ser tratados com respeito e caridade, na fé e na esperança da ressurreição (CIC 2300).',
@@ -52,7 +52,7 @@ T = {
  ('Cose pratiche che puoi fare', [
   'Chiedi alla tua parrocchia di celebrare una Messa per quella persona: il sacrificio eucaristico è offerto per i fedeli defunti (CCC 1371, 1689).',
   'Prega per loro nell’anniversario della morte, nel giorno del compleanno, nella Commemorazione dei defunti (2 novembre) e per tutto novembre. Visita la tomba, se puoi.',
-  'Salvali in I defunti, così l’app te lo ricorderà.',
+  'Salvali in “Accompagnamento nel lutto”, così l’app te lo ricorderà.',
  ]),
  ('Funerali, sepoltura e ceneri', [
   'I corpi dei defunti devono essere trattati con rispetto e carità, nella fede e nella speranza della risurrezione (CCC 2300).',

@@ -6,7 +6,7 @@ T = {
 'hub_pray': ['Pray','Rezar','Prier','Rezar','Pregare'],
 'hub_prepare': ['Confession and Mass','Confesión y Misa','Confession et messe','Confissão e Missa','Confessione e Messa'],
 'hub_family': ['Family','Familia','Famille','Família','Famiglia'],
-'hub_remember': ['Those who have died','Los difuntos','Les défunts','Os falecidos','I defunti'],
+'hub_remember': ['Grief Guidance','Acompañamiento en el duelo','Accompagnement du deuil','Apoio no luto','Accompagnamento nel lutto'],
 'hubLine_pray': ['Rosary, daily routine, a moment with Jesus, novenas','Rosario, rutina diaria, un momento con Jesús, novenas','Chapelet, routine du jour, un moment avec Jésus, neuvaines','Terço, rotina diária, um momento com Jesus, novenas','Rosario, routine quotidiana, un momento con Gesù, novene'],
 'hubLine_prepare': ['Examination of conscience, coming back, before and after Mass','Examen de conciencia, volver, antes y después de Misa','Examen de conscience, revenir, avant et après la messe','Exame de consciência, voltar, antes e depois da Missa','Esame di coscienza, tornare, prima e dopo la Messa'],
 'hubLine_family': ['Who leads tonight, a breath prayer, prayers at home','Quién dirige hoy, oración de respiración, oraciones en casa','Qui guide ce soir, prière du souffle, prières à la maison','Quem conduz hoje, oração da respiração, orações em casa','Chi guida stasera, preghiera del respiro, preghiere in casa'],

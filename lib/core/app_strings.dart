@@ -184,7 +184,9 @@ class AppStrings {
 
   static String get speechUnavailable => UiCopy.tr('speechUnavailable', "Audio isn't available on this device.");
 
-  static const String shareFooter = 'From Catholic Prayer Life';
+  static const String appStoreLink = 'https://apps.apple.com/app/id6820480958';
+
+  static const String shareFooter = 'From Catholic Prayer Life: $appStoreLink';
 
   static String shareText(String title, String attribution, String body) =>
       '$title\n$attribution\n\n$body\n\n$shareFooter';
