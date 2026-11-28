@@ -15,6 +15,20 @@ class RankedVoice {
 
   String get language =>
       locale.toLowerCase().replaceAll('_', '-').split('-').first;
+
+  /// iOS also lists novelty voices (Zarvox, Bubbles, Bells...) and the
+  /// Eloquence robot voices as ordinary English voices. Never pick those.
+  bool get isNovelty {
+    final String key = '$id $name'.toLowerCase();
+    return key.contains('speech.synthesis.voice') ||
+        key.contains('eloquence');
+  }
+
+  /// 0 for en-US and en-GB, 1 for other regions.
+  int get localeRank {
+    final String code = locale.toLowerCase().replaceAll('_', '-');
+    return code == 'en-us' || code == 'en-gb' || !code.startsWith('en') ? 0 : 1;
+  }
 }
 
 int voiceQualityRank(String raw) {
@@ -63,11 +77,21 @@ RankedVoice? chooseDeviceVoice({
     }
   }
   RankedVoice? best(bool Function(RankedVoice voice) match) {
-    final List<RankedVoice> pool =
-        voices.where((RankedVoice v) => !v.network && match(v)).toList();
+    final List<RankedVoice> pool = voices
+        .where((RankedVoice v) => !v.network && !v.isNovelty && match(v))
+        .toList();
     if (pool.isEmpty) return null;
-    pool.sort((RankedVoice a, RankedVoice b) => b.qualityRank.compareTo(a.qualityRank));
-    return pool.first;
+    // Highest quality first, then the plain en-US/en-GB style voices, then
+    // the list order, so the choice is the same every time.
+    RankedVoice winner = pool.first;
+    for (final RankedVoice v in pool.skip(1)) {
+      if (v.qualityRank > winner.qualityRank ||
+          (v.qualityRank == winner.qualityRank &&
+              v.localeRank < winner.localeRank)) {
+        winner = v;
+      }
+    }
+    return winner;
   }
 
   return best((RankedVoice v) => wanted.any(v.language.startsWith)) ??
