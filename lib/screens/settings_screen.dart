@@ -352,6 +352,16 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       onTap: _pickPace,
                     ),
                     SettingsRow(
+                      V12.t('voiceNatural'),
+                      key: const Key('natural-voice-row'),
+                      subtitle: V12.t('voiceNaturalSub'),
+                      onTap: () => _setNaturalVoice(!AppStorage.naturalVoice),
+                      trailing: AppSwitch(
+                        value: AppStorage.naturalVoice,
+                        onChanged: _setNaturalVoice,
+                      ),
+                    ),
+                    SettingsRow(
                       UiCopy.t('news'),
                       trailing: const SettingsChevron(),
                       onTap: () => Navigator.of(context).push(
@@ -422,6 +432,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       onTap: () => _openInfo(S12.t('ackTitle'), <String>[
                         ...AppStrings.acknowledgements,
                         V12.t('musicCredit'),
+                        V12.t('voiceCredit'),
                       ]),
                     ),
                     SettingsRow(
@@ -531,6 +542,11 @@ class _SettingsScreenState extends State<SettingsScreen> {
     if (choice == null) return;
     AppStorage.setUiLanguage(choice.isEmpty ? null : choice);
     AppRefresh.bump();
+    setState(() {});
+  }
+
+  void _setNaturalVoice(bool on) {
+    AppStorage.setNaturalVoice(on);
     setState(() {});
   }
 

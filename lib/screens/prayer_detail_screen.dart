@@ -121,13 +121,7 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
       await _speech.stop();
       return;
     }
-    final Prayer shown = PrayerL10n.shown(_current);
-    if (await _speech.speak(
-      shown.spokenText,
-      contentLanguage: shown.contentLanguage,
-    )) {
-      return;
-    }
+    if (await _speech.speakPrayer(PrayerL10n.shown(_current))) return;
 
     if (mounted) showAppSnackBar(context, AppStrings.speechUnavailable);
   }

@@ -8,6 +8,7 @@ import 'data/notification_service.dart';
 import 'data/prayer_l10n.dart';
 import 'data/content_l10n.dart';
 import 'data/devotions.dart';
+import 'data/human_voice.dart';
 import 'data/intentions_feed.dart';
 import 'data/learn_pages.dart';
 import 'data/prayer_repository.dart';
@@ -48,6 +49,7 @@ class AppBootstrap {
       await Devotions.load();
       await LearnPages.load();
       await Scripture.load();
+      await HumanVoice.load();
       final book = await BookCorpus.load();
       if (book.isNotEmpty) PrayerRepository.install(book);
     } catch (_) {

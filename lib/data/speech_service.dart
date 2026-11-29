@@ -3,7 +3,9 @@ import 'package:flutter/services.dart'
     show MissingPluginException, PlatformException;
 import 'package:flutter_tts/flutter_tts.dart';
 
+import '../models/prayer.dart';
 import 'app_storage.dart';
+import 'human_voice.dart';
 import 'voice_rank.dart';
 
 /// The few text-to-speech calls the app needs. A thin seam over [FlutterTts]
@@ -159,6 +161,13 @@ class SpeechService {
 
   TtsEngine? _engine;
 
+  VoicePlayer? _voice;
+
+  /// True while a bundled natural-voice recording (not the device voice) is
+  /// playing. Recordings have no word timing, so nothing is highlighted.
+  bool _human = false;
+  bool get isHumanVoice => _human && speaking.value;
+
   bool _ready = false;
   bool get isReady => _ready;
 
@@ -173,6 +182,7 @@ class SpeechService {
   bool get isTracking => spokenOffset.value != _nowhere;
 
   void _silence() {
+    _human = false;
     speaking.value = false;
     spokenOffset.value = _nowhere;
   }
@@ -276,7 +286,47 @@ class SpeechService {
     }
   }
 
+  /// Listen on a prayer: the bundled natural voice when the prayer has a
+  /// recording (cleared English text, words unchanged) and the setting is
+  /// on; otherwise, or if the recording can't start, the device voice.
+  Future<bool> speakPrayer(Prayer shown) async {
+    final VoiceClip? clip = AppStorage.naturalVoice ? HumanVoice.clipFor(shown) : null;
+    if (clip != null && await _playRecording(clip)) return true;
+    return speak(shown.spokenText, contentLanguage: shown.contentLanguage);
+  }
+
+  Future<bool> _playRecording(VoiceClip clip) async {
+    if (_fakeAvailable != null && _voice == null) {
+      debugRecordings.add(clip.asset);
+      _human = true;
+      speaking.value = true;
+      spokenOffset.value = _nowhere;
+      return true;
+    }
+    await stop();
+    final VoicePlayer player = _voice ??= JustAudioVoicePlayer();
+    final bool started = await player.play(
+      clip.asset,
+      speed: AppStorage.speechFactor.clamp(0.5, 1.5).toDouble(),
+      onDone: _silence,
+    );
+    if (!started) return false;
+    debugRecordings.add(clip.asset);
+    _human = true;
+    spokenOffset.value = _nowhere;
+    speaking.value = true;
+    return true;
+  }
+
+  Future<void> _stopRecording() async {
+    if (!_human) return;
+    try {
+      await _voice?.stop();
+    } catch (_) {}
+  }
+
   Future<void> pause() async {
+    await _stopRecording();
     if (_fakeAvailable != null) {
       debugPauseCount++;
       _silence();
@@ -290,6 +340,7 @@ class SpeechService {
   }
 
   Future<void> stop() async {
+    await _stopRecording();
     if (_fakeAvailable != null) {
       debugStopCount++;
       _silence();
@@ -363,6 +414,13 @@ class SpeechService {
   @visibleForTesting
   final List<String> debugSpoken = <String>[];
 
+  /// Recording assets started (tests).
+  @visibleForTesting
+  final List<String> debugRecordings = <String>[];
+
+  @visibleForTesting
+  void debugUseVoicePlayer(VoicePlayer? player) => _voice = player;
+
   @visibleForTesting
   void debugSpeakTo(int offset) => spokenOffset.value = offset;
 
@@ -379,6 +437,7 @@ class SpeechService {
     speaking.value = false;
     spokenOffset.value = _nowhere;
     debugSpoken.clear();
+    debugRecordings.clear();
     debugStopCount = 0;
     debugPauseCount = 0;
   }
@@ -396,6 +455,9 @@ class SpeechService {
   void debugReset() {
     _fakeAvailable = null;
     _engine = null;
+    _voice = null;
+    _human = false;
+    debugRecordings.clear();
     _ready = false;
     speaking.value = false;
     spokenOffset.value = _nowhere;

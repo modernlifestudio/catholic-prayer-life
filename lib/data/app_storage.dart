@@ -191,6 +191,11 @@ class AppStorage {
     }
   }
 
+  /// Listen uses the bundled natural-voice recordings where one exists.
+  static bool get naturalVoice => getFlag('natural_voice', fallback: true);
+
+  static void setNaturalVoice(bool on) => setFlag('natural_voice', on);
+
   static double get speechFactor => _prefs?.getDouble(_speechFactorKey) ?? 1;
 
   static void setSpeechFactor(double factor) =>
