@@ -73,6 +73,7 @@ flutter:
     # Icon glyphs drawn in the UI. Kept apart from assets/icon/, which holds
     # launcher build input and deliberately never ships — see below.
     - assets/glyphs/
+    - assets/share/app_mark.png
     # Background music for A moment with Jesus; licence in the folder.
     - assets/audio/gymnopedie1.m4a
     - assets/audio/bach_prelude_c.m4a

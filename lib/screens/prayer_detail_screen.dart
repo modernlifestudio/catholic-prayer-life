@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:share_plus/share_plus.dart';
 
 import '../core/s12.dart';
 import '../core/app_assets.dart';
@@ -10,6 +9,7 @@ import '../widgets/paywall_sheet.dart';
 import '../widgets/primary_button.dart';
 import '../core/app_strings.dart';
 import '../data/prayer_l10n.dart';
+import '../data/prayer_share.dart';
 import '../data/review_prompt.dart';
 import '../widgets/praying_for_line.dart';
 import '../core/ui_copy.dart';
@@ -202,16 +202,9 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
   }
 
   Future<void> _share() async {
-    final Prayer prayer = PrayerL10n.shown(_current);
-    await SharePlus.instance.share(
-      ShareParams(
-        text: AppStrings.shareText(
-          prayer.title,
-          prayer.attribution,
-          prayer.spokenText,
-        ),
-        sharePositionOrigin: _anchorRect(_shareAnchor),
-      ),
+    await PrayerShare.share(
+      PrayerL10n.shown(_current),
+      origin: _anchorRect(_shareAnchor),
     );
   }
 
