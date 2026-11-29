@@ -4,6 +4,7 @@ import '../core/app_colors.dart';
 import '../core/app_strings.dart';
 import '../core/app_text_styles.dart';
 import '../core/entitlement.dart';
+import '../data/prayer_repository.dart';
 import 'app_snack_bar.dart';
 import 'primary_button.dart';
 
@@ -114,6 +115,10 @@ class _PaywallSheetState extends State<PaywallSheet> {
   @override
   Widget build(BuildContext context) {
     final String? price = _entitlement.displayPrice;
+    final int count = PrayerRepository.uniquePrayerCount;
+    final String buyLabel = price == null
+        ? AppStrings.unlockAll(count)
+        : AppStrings.unlockAllOnce(count, price);
     return SafeArea(
       top: false,
       child: SingleChildScrollView(
@@ -140,9 +145,9 @@ class _PaywallSheetState extends State<PaywallSheet> {
             ],
             Text(AppStrings.completeTitle, style: AppTextStyles.title),
             const SizedBox(height: AppSpacing.gap8),
-            Text(AppStrings.paywallHeadline, style: AppTextStyles.body),
+            Text(AppStrings.paywallHeadline(count), style: AppTextStyles.body),
             const SizedBox(height: AppSpacing.gap16),
-            for (final String bullet in AppStrings.paywallBullets)
+            for (final String bullet in AppStrings.paywallBullets(count))
               Padding(
                 padding: const EdgeInsets.only(bottom: AppSpacing.gap8),
                 child: Row(
@@ -150,11 +155,7 @@ class _PaywallSheetState extends State<PaywallSheet> {
                   children: <Widget>[
                     Padding(
                       padding: const EdgeInsets.only(top: 2),
-                      child: Icon(
-                        Icons.check,
-                        size: 18,
-                        color: AppColors.gilt,
-                      ),
+                      child: Icon(Icons.check, size: 18, color: AppColors.gilt),
                     ),
                     const SizedBox(width: AppSpacing.gap8),
                     Expanded(child: Text(bullet, style: AppTextStyles.body)),
@@ -165,38 +166,37 @@ class _PaywallSheetState extends State<PaywallSheet> {
             PrimaryButton(
               key: const Key('paywall-buy'),
               expand: true,
-              label: price == null
-                  ? AppStrings.paywallBuyLoading
-                  : AppStrings.paywallBuy(price),
+              large: true,
+              label: buyLabel,
               onPressed: _busy || price == null ? null : _buy,
             ),
             if (price == null && _entitlement.productUnavailable) ...<Widget>[
               const SizedBox(height: AppSpacing.gap8),
-              Text(AppStrings.paywallUnavailable, style: AppTextStyles.secondary),
+              Text(
+                AppStrings.paywallUnavailable,
+                style: AppTextStyles.secondary,
+              ),
             ],
             const SizedBox(height: AppSpacing.gap8),
-            Row(
-              children: <Widget>[
-                Expanded(
-                  child: PrimaryButton(
-                    key: const Key('paywall-restore'),
-                    quiet: true,
-                    expand: true,
-                    label: AppStrings.restorePurchases,
-                    onPressed: _busy ? null : _restore,
+            PrimaryButton(
+              key: const Key('paywall-restore'),
+              quiet: true,
+              expand: true,
+              label: AppStrings.restorePurchases,
+              onPressed: _busy ? null : _restore,
+            ),
+            const SizedBox(height: AppSpacing.gap4),
+            Center(
+              child: TextButton(
+                key: const Key('paywall-dismiss'),
+                onPressed: _busy ? null : () => Navigator.of(context).pop(),
+                child: Text(
+                  AppStrings.paywallDismiss,
+                  style: AppTextStyles.label.copyWith(
+                    color: AppColors.greyWarm,
                   ),
                 ),
-                const SizedBox(width: AppSpacing.gap8),
-                Expanded(
-                  child: PrimaryButton(
-                    key: const Key('paywall-dismiss'),
-                    quiet: true,
-                    expand: true,
-                    label: AppStrings.paywallDismiss,
-                    onPressed: () => Navigator.of(context).pop(),
-                  ),
-                ),
-              ],
+              ),
             ),
             if (_busy) ...<Widget>[
               const SizedBox(height: AppSpacing.gap12),

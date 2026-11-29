@@ -9,12 +9,14 @@ import '../core/entitlement.dart';
 import '../widgets/app_card.dart';
 import '../widgets/app_snack_bar.dart';
 import '../widgets/paywall_sheet.dart';
+import '../widgets/primary_button.dart';
 import '../core/app_refresh.dart';
 import '../core/app_strings.dart';
 import '../core/app_text_styles.dart';
 import '../core/text_scale_controller.dart';
 import '../core/ui_copy.dart';
 import '../data/app_storage.dart';
+import '../data/prayer_repository.dart';
 import '../data/notification_service.dart';
 import '../core/s12.dart';
 import '../data/church_calendar.dart';
@@ -108,17 +110,19 @@ class _SettingsScreenState extends State<SettingsScreen> {
       else
         AppCard(
           key: const Key('settings-complete-card'),
-          onTap: () => PaywallSheet.show(context),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: <Widget>[
-              Text(AppStrings.settingsCardTitle, style: AppTextStyles.heading),
-              const SizedBox(height: AppSpacing.gap6),
-              Text(
-                price == null
-                    ? AppStrings.settingsCardBodyNoPrice
-                    : AppStrings.settingsCardBody(price),
-                style: AppTextStyles.secondary,
+              Text(AppStrings.completeTitle, style: AppTextStyles.heading),
+              const SizedBox(height: AppSpacing.gap12),
+              PrimaryButton(
+                key: const Key('settings-unlock'),
+                expand: true,
+                label: AppStrings.unlockAllOnce(
+                  PrayerRepository.uniquePrayerCount,
+                  AppStrings.displayPriceOrFallback(price),
+                ),
+                onPressed: () => PaywallSheet.show(context),
               ),
             ],
           ),

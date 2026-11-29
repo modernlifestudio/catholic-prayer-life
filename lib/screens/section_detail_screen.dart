@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../core/app_colors.dart';
 import '../core/app_strings.dart';
+import '../core/entitlement.dart';
 import '../core/app_text_styles.dart';
 import '../models/need.dart';
 import '../models/section.dart';
@@ -9,7 +10,9 @@ import '../widgets/back_button_row.dart';
 import '../widgets/empty_state_block.dart';
 import '../widgets/eyebrow_label.dart';
 import '../widgets/need_row.dart';
+import '../widgets/paywall_sheet.dart';
 import '../widgets/season_ribbon.dart';
+import '../data/free_tier.dart';
 import '../data/prayer_l10n.dart';
 import 'prayer_detail_screen.dart';
 import '../v12/hubs.dart';
@@ -31,6 +34,30 @@ class SectionDetailScreen extends StatefulWidget {
 }
 
 class _SectionDetailScreenState extends State<SectionDetailScreen> {
+  @override
+  void initState() {
+    super.initState();
+    Entitlement.instance.addListener(_onEntitlement);
+  }
+
+  @override
+  void dispose() {
+    Entitlement.instance.removeListener(_onEntitlement);
+    super.dispose();
+  }
+
+  void _onEntitlement() {
+    if (mounted) setState(() {});
+  }
+
+  Future<void> _openUnlock({required String leadTitle, required int count}) {
+    return PaywallSheet.show(
+      context,
+      leadTitle: leadTitle,
+      leadBody: AppStrings.needPaywallBody(count),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final Section section = widget.section;
@@ -62,7 +89,10 @@ class _SectionDetailScreenState extends State<SectionDetailScreen> {
                           AppStrings.sectionEyebrowFor(section.numeral),
                         ),
                         const SizedBox(height: AppSpacing.gap8),
-                        Text(PrayerL10n.chapter(section.name), style: AppTextStyles.title),
+                        Text(
+                          PrayerL10n.chapter(section.name),
+                          style: AppTextStyles.title,
+                        ),
                         const SizedBox(height: AppSpacing.gap2),
                         Text(
                           AppStrings.needsMeta(
@@ -71,6 +101,23 @@ class _SectionDetailScreenState extends State<SectionDetailScreen> {
                           ),
                           style: AppTextStyles.meta,
                         ),
+                        if (!Entitlement.instance.isComplete &&
+                            FreeTier.sectionIsLocked(section)) ...<Widget>[
+                          const SizedBox(height: AppSpacing.gap12),
+                          GestureDetector(
+                            key: const Key('section-unlock'),
+                            onTap: () => _openUnlock(
+                              leadTitle: PrayerL10n.chapter(section.name),
+                              count: section.prayersInNeeds,
+                            ),
+                            child: Text(
+                              AppStrings.needUnlock,
+                              style: AppTextStyles.labelStrong.copyWith(
+                                color: AppColors.gilt,
+                              ),
+                            ),
+                          ),
+                        ],
                         const SizedBox(height: AppSpacing.gap16),
                         if (section.needs.isEmpty)
                           _emptyState()
@@ -109,8 +156,10 @@ class _SectionDetailScreenState extends State<SectionDetailScreen> {
         count: need.prayerCount,
         onTap: () => Navigator.of(context, rootNavigator: true).push(
           MaterialPageRoute<void>(
-            builder: (_) =>
-                PrayerDetailScreen(need: need, originLabel: PrayerL10n.chapter(section.name)),
+            builder: (_) => PrayerDetailScreen(
+              need: need,
+              originLabel: PrayerL10n.chapter(section.name),
+            ),
           ),
         ),
         showDivider: i != section.needs.length - 1,

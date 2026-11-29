@@ -55,6 +55,23 @@ class PrayerRepository {
     return out;
   }
 
+  /// Unique prayers in the active library. Book placements can repeat a
+  /// prayer under more than one need; this counts each book id once, so
+  /// paywall copy matches the corpus rather than a typed-in figure.
+  static int get uniquePrayerCount {
+    final Set<String> ids = <String>{};
+    int withoutId = 0;
+    for (final Prayer p in allPrayers) {
+      final String? id = p.bookId;
+      if (id == null || id.isEmpty) {
+        withoutId++;
+      } else {
+        ids.add(id);
+      }
+    }
+    return ids.length + withoutId;
+  }
+
   static Prayer? prayerForDay(DateTime day) {
     final List<Prayer> all = allPrayers;
     if (all.isEmpty) return null;

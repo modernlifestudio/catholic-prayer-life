@@ -53,70 +53,162 @@ class AppStrings {
   ];
 
   static String dateEyebrow(DateTime day, String season) {
-    final String weekday = UiCopy.weekday(day.weekday, weekdayNames[day.weekday - 1]);
+    final String weekday = UiCopy.weekday(
+      day.weekday,
+      weekdayNames[day.weekday - 1],
+    );
     final String month = UiCopy.month(day.month, monthNames[day.month - 1]);
     if (UiCopy.code == 'en') return '$weekday ${day.day} $month · $season';
     return '$weekday ${day.day} ${UiCopy.tr('dateOf', '')}$month · $season';
   }
 
   static String get seasonAdvent => UiCopy.tr('seasonAdvent', 'Advent');
-  static String get seasonChristmas => UiCopy.tr('seasonChristmas', 'Christmas');
+  static String get seasonChristmas =>
+      UiCopy.tr('seasonChristmas', 'Christmas');
   static String get seasonLent => UiCopy.tr('seasonLent', 'Lent');
   static String get seasonEaster => UiCopy.tr('seasonEaster', 'Easter');
-  static String get seasonPentecost => UiCopy.tr('seasonPentecost', 'Pentecost');
-  static String get seasonOrdinary => UiCopy.tr('seasonOrdinary', 'Ordinary Time');
+  static String get seasonPentecost =>
+      UiCopy.tr('seasonPentecost', 'Pentecost');
+  static String get seasonOrdinary =>
+      UiCopy.tr('seasonOrdinary', 'Ordinary Time');
 
-  static String get adventChristmasTitle => UiCopy.tr('adventChristmasTitle', 'Advent & Christmas');
-  static String get adventChristmasAction => UiCopy.tr('adventChristmasAction', 'Open');
+  static String get adventChristmasTitle =>
+      UiCopy.tr('adventChristmasTitle', 'Advent & Christmas');
+  static String get adventChristmasAction =>
+      UiCopy.tr('adventChristmasAction', 'Open');
   static String get fromTheBook => UiCopy.tr('fromTheBook', 'From the book');
-  static String get adventChristmasCardMeta => UiCopy.tr('adventChristmasCardMeta', 'Prayer for Advent · Prayer for Christmas');
+  static String get adventChristmasCardMeta => UiCopy.tr(
+    'adventChristmasCardMeta',
+    'Prayer for Advent · Prayer for Christmas',
+  );
 
-  static String get lentEasterTitle => UiCopy.tr('lentEasterTitle', 'Lent & Easter');
-  static String get lentEasterCardMeta => UiCopy.tr('lentEasterCardMeta', 'Lent · Holy Week · Easter, from the book');
+  static String get lentEasterTitle =>
+      UiCopy.tr('lentEasterTitle', 'Lent & Easter');
+  static String get lentEasterCardMeta => UiCopy.tr(
+    'lentEasterCardMeta',
+    'Lent · Holy Week · Easter, from the book',
+  );
 
   // Prayer Life Complete (paywall copy as approved, exact).
-  static String get completeTitle => UiCopy.tr('completeTitle', 'Prayer Life Complete');
-  static String get paywallHeadline => UiCopy.tr('paywallHeadline', 'Free to start. One purchase unlocks everything. No subscription, ever.');
-  static List<String> get paywallBullets => UiCopy.trList('paywallBullets', const <String>[
-    'Every prayer from the book, in every need',
-    'Unlimited intentions, candles and favourites',
-    'Everything we add later, at no extra cost',
-    'Shared with your family through Family Sharing',
+  static String get completeTitle =>
+      UiCopy.tr('completeTitle', 'Prayer Life Complete');
+  static String paywallHeadline(int count) => UiCopy.tr(
+    'paywallHeadline',
+    'All {0} prayers, for every need. One purchase, yours for good.',
+  ).replaceAll('{0}', '$count');
+  static List<String> paywallBullets(int count) {
+    final List<String> lines = UiCopy.trList('paywallBullets', const <String>[
+      'All {0} prayers from the book, in every need and season',
+      'Unlimited intentions, candles and favourites',
+      'Everything we add later, at no extra cost',
+      'Shared with your family through Family Sharing',
     ]);
+    return <String>[
+      for (final String line in lines) line.replaceAll('{0}', '$count'),
+    ];
+  }
+
   static String paywallBuy(String displayPrice) => UiCopy.tr(
     'paywallBuy',
     'Unlock everything for {0}',
   ).replaceAll('{0}', displayPrice);
-  static String get paywallBuyLoading => UiCopy.tr('paywallBuyLoading', 'Unlock everything');
-  static String get paywallUnavailable => UiCopy.tr('paywallUnavailable', 'The App Store is not available right now. Please try again later.');
-  static String get restorePurchases => UiCopy.tr('restorePurchases', 'Restore purchases');
+  static String get paywallBuyLoading =>
+      UiCopy.tr('paywallBuyLoading', 'Unlock everything');
+  static const String fallbackPrice = '£4.99';
+  static String displayPriceOrFallback(String? price) =>
+      (price == null || price.isEmpty) ? fallbackPrice : price;
+  static String unlockAllOnce(int count, String price) => UiCopy.tr(
+    'unlockAllOnce',
+    'Unlock all {0} prayers · {1} once',
+  ).replaceAll('{0}', '$count').replaceAll('{1}', price);
+  static String unlockAll(int count) => UiCopy.tr(
+    'unlockAll',
+    'Unlock all {0} prayers',
+  ).replaceAll('{0}', '$count');
+  static String get needUnlock => UiCopy.tr('needUnlock', 'Unlock');
+  static String needPaywallBody(int count) => UiCopy.tr(
+    'needPaywallBody',
+    'These {0} prayers, and every other need in the book, are in Prayer Life Complete.',
+  ).replaceAll('{0}', '$count');
+  static String get upgradePromptTitle => UiCopy.tr(
+    'upgradePromptTitle',
+    'The rest of the book is here when you are ready',
+  );
+  static String upgradePromptBody(int count) => UiCopy.tr(
+    'upgradePromptBody',
+    'Prayer Life Complete unlocks all {0} prayers, for every need, with one purchase. No subscription.',
+  ).replaceAll('{0}', '$count');
+  static String get paywallUnavailable => UiCopy.tr(
+    'paywallUnavailable',
+    'The App Store is not available right now. Please try again later.',
+  );
+  static String get restorePurchases =>
+      UiCopy.tr('restorePurchases', 'Restore purchases');
   static String get paywallDismiss => UiCopy.tr('paywallDismiss', 'Not now');
-  static String get paywallFooter => UiCopy.tr('paywallFooter', 'One-time purchase, charged to your Apple Account. No subscription and no renewal.');
-  static String get lockedSheetTitle => UiCopy.tr('lockedSheetTitle', 'This prayer is part of Prayer Life Complete');
-  static String get lockedSheetBody => UiCopy.tr('lockedSheetBody', "You can still pray today's prayer and the essential Catholic prayers for free.");
-  static String get secondIntentionPrompt => UiCopy.tr('secondIntentionPrompt', 'Keep more than one intention with Prayer Life Complete.');
-  static String get moreFavouritesPrompt => UiCopy.tr('moreFavouritesPrompt', 'Save favourites with Prayer Life Complete.');
-  static String get settingsCardTitle => UiCopy.tr('settingsCardTitle', 'Unlock everything, once');
+  static String get paywallFooter => UiCopy.tr(
+    'paywallFooter',
+    'One-time purchase, charged to your Apple Account. No subscription and no renewal.',
+  );
+  static String get lockedSheetTitle => UiCopy.tr(
+    'lockedSheetTitle',
+    'This prayer is part of Prayer Life Complete',
+  );
+  static String get lockedSheetBody => UiCopy.tr(
+    'lockedSheetBody',
+    "You can still pray today's prayer and the essential Catholic prayers for free.",
+  );
+  static String get secondIntentionPrompt => UiCopy.tr(
+    'secondIntentionPrompt',
+    'Keep more than one intention with Prayer Life Complete.',
+  );
+  static String get moreFavouritesPrompt => UiCopy.tr(
+    'moreFavouritesPrompt',
+    'Save favourites with Prayer Life Complete.',
+  );
+  static String get settingsCardTitle =>
+      UiCopy.tr('settingsCardTitle', 'Unlock everything, once');
   static String settingsCardBody(String displayPrice) => UiCopy.tr(
     'settingsCardBody',
     'Every prayer, unlimited intentions and candles. {0}, one time.',
   ).replaceAll('{0}', displayPrice);
-  static String get settingsCardBodyNoPrice => UiCopy.tr('settingsCardBodyNoPrice', 'Every prayer, unlimited intentions and candles. One time.');
-  static String get completeUnlocked => UiCopy.tr('completeUnlocked', 'Unlocked');
-  static String get legacyNote => UiCopy.tr('legacyNote', 'Thank you for supporting Catholic Prayer Life from the start. You have Prayer Life Complete, for good.');
-  static String get restoreSuccess => UiCopy.tr('restoreSuccess', 'Prayer Life Complete is unlocked on this iPhone.');
-  static String get restoreNothing => UiCopy.tr('restoreNothing', 'No purchase found for this Apple Account. If you bought the app before it was free, email hello@modernlife.studio and we will sort it.');
-  static String get purchasePending => UiCopy.tr('purchasePending', 'Your purchase is waiting for approval. It will unlock as soon as it is approved.');
-  static String get purchaseFailed => UiCopy.tr('purchaseFailed', 'The purchase did not go through. You have not been charged.');
-  static String get lockedLabel => UiCopy.tr('lockedLabel', 'Part of Prayer Life Complete');
-  static String get groupComplete => UiCopy.tr('groupComplete', 'Prayer Life Complete');
+  static String get settingsCardBodyNoPrice => UiCopy.tr(
+    'settingsCardBodyNoPrice',
+    'Every prayer, unlimited intentions and candles. One time.',
+  );
+  static String get completeUnlocked =>
+      UiCopy.tr('completeUnlocked', 'Unlocked');
+  static String get legacyNote => UiCopy.tr(
+    'legacyNote',
+    'Thank you for supporting Catholic Prayer Life from the start. You have Prayer Life Complete, for good.',
+  );
+  static String get restoreSuccess => UiCopy.tr(
+    'restoreSuccess',
+    'Prayer Life Complete is unlocked on this iPhone.',
+  );
+  static String get restoreNothing => UiCopy.tr(
+    'restoreNothing',
+    'No purchase found for this Apple Account. If you bought the app before it was free, email hello@modernlife.studio and we will sort it.',
+  );
+  static String get purchasePending => UiCopy.tr(
+    'purchasePending',
+    'Your purchase is waiting for approval. It will unlock as soon as it is approved.',
+  );
+  static String get purchaseFailed => UiCopy.tr(
+    'purchaseFailed',
+    'The purchase did not go through. You have not been charged.',
+  );
+  static String get lockedLabel =>
+      UiCopy.tr('lockedLabel', 'Part of Prayer Life Complete');
+  static String get groupComplete =>
+      UiCopy.tr('groupComplete', 'Prayer Life Complete');
 
   static String get secPotd => UiCopy.tr('secPotd', 'Prayer of the day');
   static String get potdAction => UiCopy.tr('potdAction', 'Pray now');
 
   static String potdDuration(int minutes) => '· $minutes min';
 
-  static String get secNeeds => UiCopy.tr('secNeeds', 'What do you need today?');
+  static String get secNeeds =>
+      UiCopy.tr('secNeeds', 'What do you need today?');
   static List<String> get needs => UiCopy.trList('needs', needsEn);
   static const List<String> needsEn = <String>[
     'Anxiety',
@@ -125,7 +217,7 @@ class AppStrings {
     'Guidance',
     'Gratitude',
     'Protection',
-    ];
+  ];
 
   static String get findTitle => UiCopy.tr('findTitle', 'Find a prayer');
   static String findMeta(int prayers, int sections) =>
@@ -141,13 +233,16 @@ class AppStrings {
       '$count ${UiCopy.tr('resultsMetaSuffix', _resultsMetaSuffix)}';
 
   static String get secPlainly => UiCopy.tr('secPlainly', 'Or tell it plainly');
-  static String get chipMoney => UiCopy.tr('chipMoney', "I'm worried about money");
+  static String get chipMoney =>
+      UiCopy.tr('chipMoney', "I'm worried about money");
   static String get chipIll => UiCopy.tr('chipIll', 'Someone is ill');
   static const String clearGlyph = '✕';
   static String get clearTooltip => UiCopy.tr('clearTooltip', 'Clear search');
 
-  static String get emptyLine => UiCopy.tr('emptyLine', 'No prayers found for that.');
-  static String get emptyPrompt => UiCopy.tr('emptyPrompt', 'Try a feeling, a saint, or a psalm number.');
+  static String get emptyLine =>
+      UiCopy.tr('emptyLine', 'No prayers found for that.');
+  static String get emptyPrompt =>
+      UiCopy.tr('emptyPrompt', 'Try a feeling, a saint, or a psalm number.');
 
   static String get backFind => UiCopy.tr('backFind', 'Find');
   static const String backGlyph = '‹';
@@ -157,9 +252,10 @@ class AppStrings {
   static String sectionEyebrowFor(String numeral) =>
       V12.t('sectionN', <Object>[numeral]);
 
-  static String needsMeta(int needs, int prayers) => UiCopy.tr('needsMetaFormat', needsMetaFormat)
-      .replaceFirst('{needs}', '$needs')
-      .replaceFirst('{prayers}', '$prayers');
+  static String needsMeta(int needs, int prayers) => UiCopy.tr(
+    'needsMetaFormat',
+    needsMetaFormat,
+  ).replaceFirst('{needs}', '$needs').replaceFirst('{prayers}', '$prayers');
 
   static String get actAwake => UiCopy.tr('actAwake', 'Screen stays awake');
   static String get actMaySleep => UiCopy.tr('actMaySleep', 'Screen may sleep');
@@ -182,7 +278,8 @@ class AppStrings {
   static String get actPray => UiCopy.tr('actPray', 'Pray');
   static String get saveTooltip => UiCopy.tr('saveTooltip', 'Save this prayer');
 
-  static String get speechUnavailable => UiCopy.tr('speechUnavailable', "Audio isn't available on this device.");
+  static String get speechUnavailable =>
+      UiCopy.tr('speechUnavailable', "Audio isn't available on this device.");
 
   static const String appStoreLink = 'https://apps.apple.com/app/id6820480958';
 
@@ -192,26 +289,45 @@ class AppStrings {
       '$title\n$attribution\n\n$body\n\n$shareFooter';
 
   static String get remindInAnHour => UiCopy.tr('remindInAnHour', 'In 1 hour');
-  static String get remindThisEvening => UiCopy.tr('remindThisEvening', 'This evening (7pm)');
-  static String get remindTomorrowMorning => UiCopy.tr('remindTomorrowMorning', 'Tomorrow morning (8am)');
-  static String get remindPickTime => UiCopy.tr('remindPickTime', 'Pick a time');
+  static String get remindThisEvening =>
+      UiCopy.tr('remindThisEvening', 'This evening (7pm)');
+  static String get remindTomorrowMorning =>
+      UiCopy.tr('remindTomorrowMorning', 'Tomorrow morning (8am)');
+  static String get remindPickTime =>
+      UiCopy.tr('remindPickTime', 'Pick a time');
 
-  static String reminderSetFor(String time) =>
-      UiCopy.tr('reminderSetFor', 'Reminder set for {0}').replaceAll('{0}', time);
+  static String reminderSetFor(String time) => UiCopy.tr(
+    'reminderSetFor',
+    'Reminder set for {0}',
+  ).replaceAll('{0}', time);
 
-  static String get reminderNeedsPermission => UiCopy.tr('reminderNeedsPermission', 'Reminders need notification permission.');
+  static String get reminderNeedsPermission => UiCopy.tr(
+    'reminderNeedsPermission',
+    'Reminders need notification permission.',
+  );
 
-  static String get reminderBlocked => UiCopy.tr('reminderBlocked', 'Notifications are off for this app. Turn them on in Settings.');
+  static String get reminderBlocked => UiCopy.tr(
+    'reminderBlocked',
+    'Notifications are off for this app. Turn them on in Settings.',
+  );
 
-  static String get reminderOpenSettings => UiCopy.tr('reminderOpenSettings', 'Settings');
+  static String get reminderOpenSettings =>
+      UiCopy.tr('reminderOpenSettings', 'Settings');
 
-  static String get reminderTimePassed => UiCopy.tr('reminderTimePassed', 'That time has already passed.');
-  static String get unmatchedReminderTitle => UiCopy.tr('unmatchedReminderTitle', 'Reminder');
-  static String get unmatchedReminderBody => UiCopy.tr('unmatchedReminderBody', 'This reminder could not be matched to a prayer. '
-      'A different prayer was not opened.');
-  static String get unmatchedReminderClose => UiCopy.tr('unmatchedReminderClose', 'Close');
+  static String get reminderTimePassed =>
+      UiCopy.tr('reminderTimePassed', 'That time has already passed.');
+  static String get unmatchedReminderTitle =>
+      UiCopy.tr('unmatchedReminderTitle', 'Reminder');
+  static String get unmatchedReminderBody => UiCopy.tr(
+    'unmatchedReminderBody',
+    'This reminder could not be matched to a prayer. '
+        'A different prayer was not opened.',
+  );
+  static String get unmatchedReminderClose =>
+      UiCopy.tr('unmatchedReminderClose', 'Close');
 
-  static String get reminderFailed => UiCopy.tr('reminderFailed', 'That reminder could not be set.');
+  static String get reminderFailed =>
+      UiCopy.tr('reminderFailed', 'That reminder could not be set.');
 
   static String prayerCounter(String need, int index, int total) {
     String label = need.trim();
@@ -230,14 +346,16 @@ class AppStrings {
   static String get groupReading => UiCopy.tr('groupReading', 'Reading');
   static String get groupAbout => UiCopy.tr('groupAbout', 'About');
   static String get rowTextSize => UiCopy.tr('rowTextSize', 'Text size');
-  static String get rowDailyPrayer => UiCopy.tr('rowDailyPrayer', 'Daily prayer');
+  static String get rowDailyPrayer =>
+      UiCopy.tr('rowDailyPrayer', 'Daily prayer');
   static String get rowReminder => UiCopy.tr('rowReminder', 'Reminder time');
   static String get rowAbout => UiCopy.tr('rowAbout', 'About this app');
   static String get rowSources => UiCopy.tr('rowSources', 'Sources & credits');
   static String get rowContact => UiCopy.tr('rowContact', 'Contact');
   static const String chevronGlyph = '\u203A';
   static const String stepperGlyph = 'A';
-  static String get stepperSmaller => UiCopy.tr('stepperSmaller', 'Smaller text');
+  static String get stepperSmaller =>
+      UiCopy.tr('stepperSmaller', 'Smaller text');
   static String get stepperLarger => UiCopy.tr('stepperLarger', 'Larger text');
   static const String timeAm = 'AM';
   static const String timePm = 'PM';
@@ -256,15 +374,26 @@ class AppStrings {
   static String get segIntentions => UiCopy.tr('segIntentions', 'Intentions');
   static String get swipeRemove => UiCopy.tr('swipeRemove', 'Remove');
 
-  static String get savedSwipeHint => UiCopy.tr('savedSwipeHint', 'Tap a row to swipe it open');
+  static String get savedSwipeHint =>
+      UiCopy.tr('savedSwipeHint', 'Tap a row to swipe it open');
 
-  static String get emptyPrayersLead => UiCopy.tr('emptyPrayersLead', 'Nothing saved yet.');
-  static String get emptyPrayersBody => UiCopy.tr('emptyPrayersBody', 'Prayers you save will be here, ready when you need them.');
-  static String get emptyPrayersLink => UiCopy.tr('emptyPrayersLink', 'Find a prayer');
+  static String get emptyPrayersLead =>
+      UiCopy.tr('emptyPrayersLead', 'Nothing saved yet.');
+  static String get emptyPrayersBody => UiCopy.tr(
+    'emptyPrayersBody',
+    'Prayers you save will be here, ready when you need them.',
+  );
+  static String get emptyPrayersLink =>
+      UiCopy.tr('emptyPrayersLink', 'Find a prayer');
 
-  static String get emptyIntentionsLead => UiCopy.tr('emptyIntentionsLead', 'No one on your list yet.');
-  static String get emptyIntentionsBody => UiCopy.tr('emptyIntentionsBody', 'Light a candle for someone and their name stays here.');
-  static String get emptyIntentionsLink => UiCopy.tr('emptyIntentionsLink', 'Add an intention');
+  static String get emptyIntentionsLead =>
+      UiCopy.tr('emptyIntentionsLead', 'No one on your list yet.');
+  static String get emptyIntentionsBody => UiCopy.tr(
+    'emptyIntentionsBody',
+    'Light a candle for someone and their name stays here.',
+  );
+  static String get emptyIntentionsLink =>
+      UiCopy.tr('emptyIntentionsLink', 'Add an intention');
 
   static String intentionMeta(int lit, String when) => lit == 0
       ? UiCopy.tr('notLitYet', 'not lit yet')
@@ -283,127 +412,225 @@ class AppStrings {
     return '${at.day} ${_months[at.month - 1]}';
   }
 
-  static String get addIntention => UiCopy.tr('addIntention', 'Add an intention');
-  static String get addIntentionTitle => UiCopy.tr('addIntentionTitle', 'Who are you praying for?');
-  static String get addIntentionHint => UiCopy.tr('addIntentionHint', 'A name or a cause');
-  static String get addIntentionConfirm => UiCopy.tr('addIntentionConfirm', 'Add');
-  static String get addIntentionCancel => UiCopy.tr('addIntentionCancel', 'Cancel');
+  static String get addIntention =>
+      UiCopy.tr('addIntention', 'Add an intention');
+  static String get addIntentionTitle =>
+      UiCopy.tr('addIntentionTitle', 'Who are you praying for?');
+  static String get addIntentionHint =>
+      UiCopy.tr('addIntentionHint', 'A name or a cause');
+  static String get addIntentionConfirm =>
+      UiCopy.tr('addIntentionConfirm', 'Add');
+  static String get addIntentionCancel =>
+      UiCopy.tr('addIntentionCancel', 'Cancel');
 
-  static String get lightSheetTitle => UiCopy.tr('lightSheetTitle', 'Light a candle for…');
+  static String get lightSheetTitle =>
+      UiCopy.tr('lightSheetTitle', 'Light a candle for…');
   static String get lightSheetNew => UiCopy.tr('lightSheetNew', 'Someone new');
   static const String lightSheetLight = 'Light';
-  static String candleLitFor(String name) =>
-      UiCopy.tr('candleLitFor', 'A candle is lit for {0}.').replaceAll('{0}', name);
+  static String candleLitFor(String name) => UiCopy.tr(
+    'candleLitFor',
+    'A candle is lit for {0}.',
+  ).replaceAll('{0}', name);
 
   /// The privacy policy and contact page in the app language (see
   /// legal_l10n.dart); English when a key has no translation.
   static String _legal(String key, String english) =>
       UiCopy.code == 'en' ? english : (legalL10n[UiCopy.code]?[key] ?? english);
 
-  static String get privacyPageTitle => _legal('privacyPageTitle', "Privacy Policy");
-  static String get privacyPolicyText => _legal('privacyPolicyText', "Privacy Policy – Catholic Prayer Life");
+  static String get privacyPageTitle =>
+      _legal('privacyPageTitle', "Privacy Policy");
+  static String get privacyPolicyText =>
+      _legal('privacyPolicyText', "Privacy Policy – Catholic Prayer Life");
   static String get effective => _legal('effective', "Effective date:");
   static String get date => _legal('date', " December 1, 2026");
-  static String get personalInformation => _legal('personalInformation', "Catholic Prayer Life (the App) is published by Modern Life (we, us, our). This policy explains how the App handles your information. In short: we do not collect your personal information.");
+  static String get personalInformation => _legal(
+    'personalInformation',
+    "Catholic Prayer Life (the App) is published by Modern Life (we, us, our). This policy explains how the App handles your information. In short: we do not collect your personal information.",
+  );
 
   static String get summary => _legal('summary', "Summary");
-  static String get summaryText => _legal('summaryText', "- The App does not require an account or sign-in.\n- We do not collect, store on our servers, sell, or share your personal information.\n- The App contains no advertising, analytics, or tracking.\n- Everything you create in the App stays on your device.");
+  static String get summaryText => _legal(
+    'summaryText',
+    "- The App does not require an account or sign-in.\n- We do not collect, store on our servers, sell, or share your personal information.\n- The App contains no advertising, analytics, or tracking.\n- Everything you create in the App stays on your device.",
+  );
 
-  static String get informationCollect => _legal('informationCollect', "Information we collect");
-  static String get informationText => _legal('informationText', "We do not collect any personal information through the App.");
+  static String get informationCollect =>
+      _legal('informationCollect', "Information we collect");
+  static String get informationText => _legal(
+    'informationText',
+    "We do not collect any personal information through the App.",
+  );
 
-  static String get informationStored => _legal('informationStored', "Information stored on your device");
-  static String get informationStoredText => _legal('informationStoredText', "To work as you would expect, the App stores the following only on your device:");
+  static String get informationStored =>
+      _legal('informationStored', "Information stored on your device");
+  static String get informationStoredText => _legal(
+    'informationStoredText',
+    "To work as you would expect, the App stores the following only on your device:",
+  );
 
   static String get savedPrayers => _legal('savedPrayers', "Saved prayers");
-  static String get choose => _legal('choose', "– the prayers you choose to save.");
+  static String get choose =>
+      _legal('choose', "– the prayers you choose to save.");
 
-  static String get prayerIntentions => _legal('prayerIntentions', "Prayer intentions");
-  static String get prayerIntentionsText => _legal('prayerIntentionsText', "– the intentions, people, and situations you add. You decide what to write.");
+  static String get prayerIntentions =>
+      _legal('prayerIntentions', "Prayer intentions");
+  static String get prayerIntentionsText => _legal(
+    'prayerIntentionsText',
+    "– the intentions, people, and situations you add. You decide what to write.",
+  );
 
   static String get candle => _legal('candle', "Candles");
-  static String get candleText => _legal('candleText', "– the candles you light and any dedication you add");
+  static String get candleText => _legal(
+    'candleText',
+    "– the candles you light and any dedication you add",
+  );
 
   static String get journalRow => _legal('journalRow', "Journal and lists");
-  static String get journalRowText => _legal('journalRowText', "– your journal notes, the names you add for those who have died and for the family wheel, and your novena progress");
+  static String get journalRowText => _legal(
+    'journalRowText',
+    "– your journal notes, the names you add for those who have died and for the family wheel, and your novena progress",
+  );
 
-  static String get settingText => _legal('settingText', "– such as your reminder time and preferences");
+  static String get settingText =>
+      _legal('settingText', "– such as your reminder time and preferences");
 
-  static String get thisInformation => _legal('thisInformation', "This information is never sent to us or to any third party. It remains on your device until you delete it within the App or delete the App. Depending on your device settings, it may be included in your own device backups (for example, iCloud or Google backup), which are controlled by you and by Apple or Google under their own terms.");
+  static String get thisInformation => _legal(
+    'thisInformation',
+    "This information is never sent to us or to any third party. It remains on your device until you delete it within the App or delete the App. Depending on your device settings, it may be included in your own device backups (for example, iCloud or Google backup), which are controlled by you and by Apple or Google under their own terms.",
+  );
 
-  static String get pleaseRemember => _legal('pleaseRemember', "Please remember that anything you enter, such as names or personal circumstances, is stored on your device, so you may wish to protect your device with a passcode.");
+  static String get pleaseRemember => _legal(
+    'pleaseRemember',
+    "Please remember that anything you enter, such as names or personal circumstances, is stored on your device, so you may wish to protect your device with a passcode.",
+  );
 
   static String get notification => _legal('notification', "Notifications");
-  static String get notificationText => _legal('notificationText', "If you choose to turn on prayer reminders, the App asks for permission to send notifications. Reminders are local notifications scheduled on your device. They do not use a push notification service, and no information about them is sent to us. You can turn notifications off at any time in your device settings.");
+  static String get notificationText => _legal(
+    'notificationText',
+    "If you choose to turn on prayer reminders, the App asks for permission to send notifications. Reminders are local notifications scheduled on your device. They do not use a push notification service, and no information about them is sent to us. You can turn notifications off at any time in your device settings.",
+  );
 
   static String get sharing => _legal('sharing', "Sharing");
-  static String get sharingText => _legal('sharingText', "If you choose to share a prayer using your device's share feature, the content you select is passed to the app or service you pick. This happens only when you start it, and what happens next is governed by that app's or service's own privacy policy.");
+  static String get sharingText => _legal(
+    'sharingText',
+    "If you choose to share a prayer using your device's share feature, the content you select is passed to the app or service you pick. This happens only when you start it, and what happens next is governed by that app's or service's own privacy policy.",
+  );
 
   static String get textSpeech => _legal('textSpeech', "Text-to-speech");
-  static String get textSpeechText => _legal('textSpeechText', "If the App offers to read a prayer aloud, it uses your device's built-in speech features. We do not receive any text or audio.");
+  static String get textSpeechText => _legal(
+    'textSpeechText',
+    "If the App offers to read a prayer aloud, it uses your device's built-in speech features. We do not receive any text or audio.",
+  );
 
   static String get purchases => _legal('purchases', "Purchases");
-  static String get purchasesText => _legal('purchasesText', "The App is sold through the Apple App Store (and, where available, other app stores). Payments are handled entirely by the store. We do not receive your name, address, or payment details. We may receive anonymous, aggregated sales and download reports from the store. The store's handling of your information is governed by its own privacy policy.");
+  static String get purchasesText => _legal(
+    'purchasesText',
+    "The App is sold through the Apple App Store (and, where available, other app stores). Payments are handled entirely by the store. We do not receive your name, address, or payment details. We may receive anonymous, aggregated sales and download reports from the store. The store's handling of your information is governed by its own privacy policy.",
+  );
 
   static String get thirdParty => _legal('thirdParty', "Third-party services");
-  static String get thirdPartyText => _legal('thirdPartyText', "The App does not include third-party advertising, analytics, or tracking services. On its own, it connects to the internet for only two small checks, each at most once a day: to tell you when a new version is available, it asks the Apple App Store for the latest version number; and to keep the Pope's monthly prayer intentions up to date, it downloads a public file (intentions.json) from our website, modernlife.studio. Like any web request, this download lets modernlife.studio see your device's IP address. No personal data is sent, and nothing you enter in the App leaves your device.");
+  static String get thirdPartyText => _legal(
+    'thirdPartyText',
+    "The App does not include third-party advertising, analytics, or tracking services. On its own, it connects to the internet for only two small checks, each at most once a day: to tell you when a new version is available, it asks the Apple App Store for the latest version number; and to keep the Pope's monthly prayer intentions up to date, it downloads a public file (intentions.json) from our website, modernlife.studio. Like any web request, this download lets modernlife.studio see your device's IP address. No personal data is sent, and nothing you enter in the App leaves your device.",
+  );
 
-  static String get childrenPrivacy => _legal('childrenPrivacy', "Children's privacy");
-  static String get childrenPrivacyText => _legal('childrenPrivacyText', "The App does not collect personal information from anyone, including children under 13 (or the applicable age in your country).");
+  static String get childrenPrivacy =>
+      _legal('childrenPrivacy', "Children's privacy");
+  static String get childrenPrivacyText => _legal(
+    'childrenPrivacyText',
+    "The App does not collect personal information from anyone, including children under 13 (or the applicable age in your country).",
+  );
 
   static String get yourRights => _legal('yourRights', "Your rights");
-  static String get yourRightsText => _legal('yourRightsText', "Because we do not collect or hold your personal information, there is no personal data on our side to access, correct, or delete. You can delete everything the App stores at any time by removing items within the App or by deleting the App from your device. If you have a privacy question or request, contact us using the details below.");
+  static String get yourRightsText => _legal(
+    'yourRightsText',
+    "Because we do not collect or hold your personal information, there is no personal data on our side to access, correct, or delete. You can delete everything the App stores at any time by removing items within the App or by deleting the App from your device. If you have a privacy question or request, contact us using the details below.",
+  );
 
-  static String get internationalUser => _legal('internationalUser', "International users");
-  static String get internationalUserText => _legal('internationalUserText', "The App works the same way worldwide. Because your information stays on your device, it is not transferred internationally by us.");
+  static String get internationalUser =>
+      _legal('internationalUser', "International users");
+  static String get internationalUserText => _legal(
+    'internationalUserText',
+    "The App works the same way worldwide. Because your information stays on your device, it is not transferred internationally by us.",
+  );
 
-  static String get changesPolicy => _legal('changesPolicy', "Changes to this policy");
-  static String get changesPolicyText => _legal('changesPolicyText', "We may update this policy from time to time, for example if the App's features change. The effective date above shows when it was last updated. Material changes will be reflected in the updated policy and, where appropriate, in the App.");
+  static String get changesPolicy =>
+      _legal('changesPolicy', "Changes to this policy");
+  static String get changesPolicyText => _legal(
+    'changesPolicyText',
+    "We may update this policy from time to time, for example if the App's features change. The effective date above shows when it was last updated. Material changes will be reflected in the updated policy and, where appropriate, in the App.",
+  );
 
   static String get contact => _legal('contact', "Contact");
-  static String get contactText => _legal('contactText', "Modern Life\n45 Palmer Road, Sandbach CW11 4EZ, United Kingdom\nEmail: hello@modernlife.studio\nWebsite: https://modernlife.studio ");
+  static String get contactText => _legal(
+    'contactText',
+    "Modern Life\n45 Palmer Road, Sandbach CW11 4EZ, United Kingdom\nEmail: hello@modernlife.studio\nWebsite: https://modernlife.studio ",
+  );
 
   static String get contactInfo => _legal('contactInfo', "Get in touch");
-  static String get aboutQuestion => _legal('aboutQuestion', "Have a question about Modern Life’s Catholic apps, church IT services, or books? We’d love to hear from you. Send an email and we’ll get back to you as soon as we can.");
+  static String get aboutQuestion => _legal(
+    'aboutQuestion',
+    "Have a question about Modern Life’s Catholic apps, church IT services, or books? We’d love to hear from you. Send an email and we’ll get back to you as soon as we can.",
+  );
 
   static String get canHelp => _legal('canHelp', "How we can help");
   static String get catholicApps => _legal('catholicApps', "Catholic apps");
-  static String get catholicAppText => _legal('catholicAppText', "Questions about Catholic Prayer Life and our other apps, including features, support, and feedback.");
+  static String get catholicAppText => _legal(
+    'catholicAppText',
+    "Questions about Catholic Prayer Life and our other apps, including features, support, and feedback.",
+  );
 
-  static String get churchServices => _legal('churchServices', "Church IT services");
-  static String get churchServicesText => _legal('churchServicesText', "Enquiries from parishes and dioceses about websites, livestreaming, digital giving, and parish tech audits.");
+  static String get churchServices =>
+      _legal('churchServices', "Church IT services");
+  static String get churchServicesText => _legal(
+    'churchServicesText',
+    "Enquiries from parishes and dioceses about websites, livestreaming, digital giving, and parish tech audits.",
+  );
 
   static String get books => _legal('books', "Books");
-  static String get booksText => _legal('booksText', "Questions about our books, availability, bulk orders, or press and review copies.");
+  static String get booksText => _legal(
+    'booksText',
+    "Questions about our books, availability, bulk orders, or press and review copies.",
+  );
 
-  static String get preferWrite => _legal('preferWrite', "Prefer to write directly?");
-  static String get preferWriteText => _legal('preferWriteText', "Email is the best way to reach us. We read every message and reply as promptly as we can.");
+  static String get preferWrite =>
+      _legal('preferWrite', "Prefer to write directly?");
+  static String get preferWriteText => _legal(
+    'preferWriteText',
+    "Email is the best way to reach us. We read every message and reply as promptly as we can.",
+  );
 
-  static String get aboutPageTitle => UiCopy.tr('aboutPageTitle', 'About this app');
-  static List<String> get aboutPageBody => UiCopy.trList('aboutPageBody', const <String>[
-    'A quiet place to pray, whatever the day has brought you.',
-    'Browse prayers by what you need, save the ones you return to, and '
-        'light a candle for the people on your heart.',
-    'Everything works offline, and nothing you do here leaves your phone.',
-    ]);
+  static String get aboutPageTitle =>
+      UiCopy.tr('aboutPageTitle', 'About this app');
+  static List<String> get aboutPageBody =>
+      UiCopy.trList('aboutPageBody', const <String>[
+        'A quiet place to pray, whatever the day has brought you.',
+        'Browse prayers by what you need, save the ones you return to, and '
+            'light a candle for the people on your heart.',
+        'Everything works offline, and nothing you do here leaves your phone.',
+      ]);
 
-  static String get sourcesTitle => UiCopy.tr('sourcesTitle', 'Sources & credits');
-  static List<String> get sourcesBody => UiCopy.trList('sourcesBody', const <String>[
-    'Each prayer names its author or tradition beneath its title. Texts are '
-        'traditional prayers of the Catholic Church and writings of the '
-        'saints. Where the printed wording belongs to another publisher, the '
-        'app shows a public-domain text or our own translation from the '
-        'original instead; see Acknowledgements.',
-    'Typeface: EB Garamond, used under the SIL Open Font License.',
-    ]);
+  static String get sourcesTitle =>
+      UiCopy.tr('sourcesTitle', 'Sources & credits');
+  static List<String> get sourcesBody => UiCopy.trList(
+    'sourcesBody',
+    const <String>[
+      'Each prayer names its author or tradition beneath its title. Texts are '
+          'traditional prayers of the Catholic Church and writings of the '
+          'saints. Where the printed wording belongs to another publisher, the '
+          'app shows a public-domain text or our own translation from the '
+          'original instead; see Acknowledgements.',
+      'Typeface: EB Garamond, used under the SIL Open Font License.',
+    ],
+  );
 
   /// Settings › Acknowledgements. The intro is translated; the credit lines
   /// stay in English as the rights holders word them.
   static List<String> get acknowledgements => <String>[
-        S12.t('ackIntro'),
-        S12.t('ackCreditsHead'),
-        ...ackCredits,
-      ];
+    S12.t('ackIntro'),
+    S12.t('ackCreditsHead'),
+    ...ackCredits,
+  ];
 
   static const List<String> ackCredits = <String>[
     'English translation of the Benedictus, Magnificat and Nunc dimittis '
@@ -429,25 +656,37 @@ class AppStrings {
 
   static const String contactTitle = 'Contact';
   static const String contactEmail = 'hello@modernlife.studio';
-  static List<String> get contactBody => UiCopy.trList('contactBody', const <String>[
-    'Questions, corrections or a prayer you would like to see here? '
-        'We would love to hear from you.',
-    ]);
+  static List<String> get contactBody =>
+      UiCopy.trList('contactBody', const <String>[
+        'Questions, corrections or a prayer you would like to see here? '
+            'We would love to hear from you.',
+      ]);
 
-  static String get emptySectionLine => UiCopy.tr('emptySectionLine', 'Prayers for this section are on their way.');
-  static String get emptySectionPrompt => UiCopy.tr('emptySectionPrompt', 'Until then, browse every need in Find.');
+  static String get emptySectionLine => UiCopy.tr(
+    'emptySectionLine',
+    'Prayers for this section are on their way.',
+  );
+  static String get emptySectionPrompt =>
+      UiCopy.tr('emptySectionPrompt', 'Until then, browse every need in Find.');
   static String get emptySectionLink => UiCopy.tr('emptySectionLink', 'Find');
 
-  static String get emptyNeedLine => UiCopy.tr('emptyNeedLine', 'Prayers for this need are on their way.');
-  static String get emptyNeedPrompt => UiCopy.tr('emptyNeedPrompt', 'Until then, browse every need in Find.');
+  static String get emptyNeedLine =>
+      UiCopy.tr('emptyNeedLine', 'Prayers for this need are on their way.');
+  static String get emptyNeedPrompt =>
+      UiCopy.tr('emptyNeedPrompt', 'Until then, browse every need in Find.');
   static String get emptyNeedLink => UiCopy.tr('emptyNeedLink', 'Find');
 
   static const String notifChannelId = 'prayers';
-  static String get notifChannelName => UiCopy.tr('notifChannelName', 'Prayers');
-  static String get notifChannelDescription => UiCopy.tr('notifChannelDescription', 'One prayer each morning, at the time you choose.');
+  static String get notifChannelName =>
+      UiCopy.tr('notifChannelName', 'Prayers');
+  static String get notifChannelDescription => UiCopy.tr(
+    'notifChannelDescription',
+    'One prayer each morning, at the time you choose.',
+  );
   static String get notifTitle => UiCopy.tr('notifTitle', 'Prayer of the day');
 
-  static String get notifOneOffTitle => UiCopy.tr('notifOneOffTitle', 'A prayer for you');
+  static String get notifOneOffTitle =>
+      UiCopy.tr('notifOneOffTitle', 'A prayer for you');
 
   static String notifBody(String title, String fragment) {
     const int limit = 100;
@@ -456,9 +695,13 @@ class AppStrings {
     return '${joined.substring(0, limit - 1).trimRight()}…';
   }
 
-  static String get prePromptTitle => UiCopy.tr('prePromptTitle', 'A prayer each morning?');
-  static String get prePromptBody => UiCopy.tr('prePromptBody', 'We can send one prayer a day, at a time you choose. '
-      'No other notifications, ever.');
+  static String get prePromptTitle =>
+      UiCopy.tr('prePromptTitle', 'A prayer each morning?');
+  static String get prePromptBody => UiCopy.tr(
+    'prePromptBody',
+    'We can send one prayer a day, at a time you choose. '
+        'No other notifications, ever.',
+  );
   static String get prePromptYes => UiCopy.tr('prePromptYes', 'Yes');
   static String get prePromptNo => UiCopy.tr('prePromptNo', 'Not now');
 
@@ -481,7 +724,8 @@ class AppStrings {
   static const String actionRetry = 'Try again';
   static const String actionDone = 'Done';
 
-  static String get searchHint => UiCopy.tr('searchHint', 'Search a need, saint or psalm');
+  static String get searchHint =>
+      UiCopy.tr('searchHint', 'Search a need, saint or psalm');
   static const String searchNoResultsTitle = 'No prayers found';
   static const String searchNoResultsBody =
       'Try a different word, or browse by need.';
@@ -508,16 +752,17 @@ class AppStrings {
   // 1.1.1
   static String get onboardTitle =>
       UiCopy.tr('onboardTitle', 'Welcome to Catholic Prayer Life');
-  static String get onboardBody => UiCopy.tr(
+  static String onboardBody(int count) => UiCopy.tr(
     'onboardBody',
     "Today's prayer, the essential Catholic prayers and one intention are free. "
-        'Prayer Life Complete unlocks every prayer in the book with one purchase. '
+        'Prayer Life Complete unlocks all {0} prayers in the book with one purchase. '
         'No subscription, ever.',
-  );
+  ).replaceAll('{0}', '$count');
   static String get onboardStart => UiCopy.tr('onboardStart', 'Start praying');
   static String get onboardSee =>
       UiCopy.tr('onboardSee', 'See Prayer Life Complete');
-  static String get rateRow => UiCopy.tr('rateRow', 'Rate Catholic Prayer Life');
+  static String get rateRow =>
+      UiCopy.tr('rateRow', 'Rate Catholic Prayer Life');
   static const String writeReviewUrl =
       'https://apps.apple.com/app/id6820480958?action=write-review';
   static String get sanctuary => UiCopy.tr('sanctuary', 'Sanctuary');
@@ -535,28 +780,39 @@ class AppStrings {
       UiCopy.tr('prayingFor', 'Praying for {0}').replaceAll('{0}', name);
   static String get intentionDateLabel =>
       UiCopy.tr('intentionDateLabel', 'Date (optional)');
-  static String get intentionDateClear => UiCopy.tr('intentionDateClear', 'No date');
+  static String get intentionDateClear =>
+      UiCopy.tr('intentionDateClear', 'No date');
   static String get letThemKnow =>
       UiCopy.tr('letThemKnow', 'Let them know you prayed');
   static String get prayedForYou =>
       UiCopy.tr('prayedForYou', "I've been praying for you.");
   static String get prayedShareText =>
       '$prayedForYou\nCatholic Prayer Life: https://apps.apple.com/app/id6820480958';
-  static String get markAnswered => UiCopy.tr('markAnswered', 'Mark as answered');
-  static String get unmarkAnswered => UiCopy.tr('unmarkAnswered', 'Unmark answered');
-  static String get answeredGroup => UiCopy.tr('answeredGroup', 'Answered prayers');
+  static String get markAnswered =>
+      UiCopy.tr('markAnswered', 'Mark as answered');
+  static String get unmarkAnswered =>
+      UiCopy.tr('unmarkAnswered', 'Unmark answered');
+  static String get answeredGroup =>
+      UiCopy.tr('answeredGroup', 'Answered prayers');
   static String answeredMeta(String added, String answered) => UiCopy.tr(
     'answeredMeta',
     'Added {0} · Answered {1}',
   ).replaceAll('{0}', added).replaceAll('{1}', answered);
   static String get welcomeBack =>
       UiCopy.tr('welcomeBack', "Welcome back. Today's prayer is ready.");
-  static String get dailyReminderBody =>
-      UiCopy.tr('dailyReminderBody', "Today's prayer is ready, whenever you are.");
-  static String get intentionOptions => UiCopy.tr('intentionOptions', 'Options');
+  static String get dailyReminderBody => UiCopy.tr(
+    'dailyReminderBody',
+    "Today's prayer is ready, whenever you are.",
+  );
+  static String get intentionOptions =>
+      UiCopy.tr('intentionOptions', 'Options');
+
   /// "Tuesday 8 December" (localised), for calendar rows.
   static String dayLabel(DateTime day) {
-    final String weekday = UiCopy.weekday(day.weekday, weekdayNames[day.weekday - 1]);
+    final String weekday = UiCopy.weekday(
+      day.weekday,
+      weekdayNames[day.weekday - 1],
+    );
     final String month = UiCopy.month(day.month, monthNames[day.month - 1]);
     if (UiCopy.code == 'en') return '$weekday ${day.day} $month';
     return '$weekday ${day.day} ${UiCopy.tr('dateOf', '')}$month';
@@ -564,11 +820,10 @@ class AppStrings {
 
   static String get updateAvailableTitle =>
       UiCopy.tr('updateAvailableTitle', 'A new version is available');
-  static String get updateAvailableBody =>
-      UiCopy.tr(
-        'updateAvailableBody',
-        'A newer version is ready on the App Store.',
-      );
+  static String get updateAvailableBody => UiCopy.tr(
+    'updateAvailableBody',
+    'A newer version is ready on the App Store.',
+  );
   static String get updateAvailableAction =>
       UiCopy.tr('updateAvailableAction', 'Update');
   static String get updateAvailableLater =>

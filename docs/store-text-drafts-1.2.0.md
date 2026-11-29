@@ -1,7 +1,7 @@
 # Catholic Prayer Life 1.2.0: store text drafts (NOT applied to App Store Connect)
 
 Status: drafts only. Version 1.2.0 must not be created in ASC until 1.1.1 (review submission 5a9afc46) is live.
-Every line below matches the 1.2.0 build on branch release/1.2 (updated 25 Nov 2026 for the 1.2.0 additions at commit cfb64d0, and earlier for the Apple Watch companion, the widget, the devotions, the replacement texts and 686 machine-translated prayers per language). Translations are in-house; native review: no.
+Every line below matches the 1.2.0 build on branch release/1.2 (updated 29 Nov 2026 for the upgrade-prompt additions, and earlier on 25 Nov 2026 for the 1.2.0 additions at commit cfb64d0, and earlier for the Apple Watch companion, the widget, the devotions, the replacement texts and 686 machine-translated prayers per language). Translations are in-house; native review: no.
 
 ## What's New
 
@@ -30,6 +30,7 @@ New in 1.2:
 • Grief Guidance: what the Church teaches, what to say, prayers, and your loved ones by name.
 • A nine-day novena companion with an optional evening reminder (with Prayer Life Complete), and Scripture for every need (with Prayer Life Complete).
 • Apple Watch also gets a lit candle, a short prayer timer and a daily reminder.
+• It's easier to unlock Prayer Life Complete: a clear button in Settings and on the welcome screen, Unlock on locked needs such as Healing, and a gentle reminder after a few prayers. Still one purchase, with no subscription.
 • Cleaner headings throughout.
 
 ### Spanish (es-ES / es-MX)
@@ -57,6 +58,7 @@ Novedades de la 1.2:
 • Acompañamiento en el duelo: lo que enseña la Iglesia, qué decir, oraciones y tus seres queridos por su nombre.
 • Acompañamiento de novenas de nueve días con recordatorio opcional por la tarde, y la Escritura para cada necesidad (con Prayer Life Complete).
 • En el Apple Watch: una vela encendida, un breve temporizador de oración y un recordatorio diario.
+• Es más fácil desbloquear Prayer Life Complete: un botón claro en Ajustes y en la pantalla de bienvenida, Desbloquear en necesidades bloqueadas como Sanación, y un recordatorio suave después de unas cuantas oraciones. Sigue siendo una sola compra, sin suscripción.
 • Títulos más limpios en toda la app.
 
 ### French (fr-FR)
@@ -84,6 +86,7 @@ Nouveautés de la 1.2 :
 • Accompagnement du deuil : ce que l'Église enseigne, que dire, des prières et vos proches par leur nom.
 • Un compagnon de neuvaine sur neuf jours avec rappel du soir facultatif, et l'Écriture pour chaque besoin (avec Prayer Life Complete).
 • Sur l'Apple Watch : une bougie allumée, un court minuteur de prière et un rappel quotidien.
+• Il est plus simple de débloquer Prayer Life Complete : un bouton clair dans Réglages et sur l'écran de bienvenue, Débloquer sur les besoins verrouillés tels que Guérison, et un rappel discret après quelques prières. Toujours un seul achat, sans abonnement.
 • Des titres plus clairs partout.
 
 ### Portuguese (pt-BR)
@@ -111,6 +114,7 @@ Novidades da 1.2:
 • Apoio no luto: o que a Igreja ensina, o que dizer, orações e seus entes queridos pelo nome.
 • Acompanhamento de novenas de nove dias com lembrete opcional à noite, e a Escritura para cada necessidade (com o Prayer Life Complete).
 • No Apple Watch: uma vela acesa, um breve cronômetro de oração e um lembrete diário.
+• Ficou mais fácil desbloquear o Prayer Life Complete: um botão claro em Ajustes e na tela de boas-vindas, Desbloquear nas necessidades bloqueadas como Cura, e um lembrete suave depois de algumas orações. Continua sendo uma única compra, sem assinatura.
 • Títulos mais limpos em todo o app.
 
 ### Italian (it)
@@ -138,6 +142,7 @@ Novità della 1.2:
 • Accompagnamento nel lutto: cosa insegna la Chiesa, cosa dire, preghiere e i tuoi cari per nome.
 • Un accompagnamento per novene di nove giorni con promemoria serale facoltativo, e la Scrittura per ogni necessità (con Prayer Life Complete).
 • Su Apple Watch: una candela accesa, un breve timer di preghiera e un promemoria quotidiano.
+• È più facile sbloccare Prayer Life Complete: un pulsante chiaro in Impostazioni e nella schermata di benvenuto, Sblocca sui bisogni bloccati come Guarigione, e un promemoria gentile dopo alcune preghiere. Resta un solo acquisto, senza abbonamento.
 • Titoli più puliti in tutta l'app.
 
 ## Description: paragraph to add (all locales, after the existing feature list)
@@ -147,6 +152,8 @@ EN: "Pray for as long as you have: a daily prayer of about 2, 5, 10 or 15 minute
 NOTE (29 Nov): Tom said nothing may be labelled as machine translated, in the app or the store text. Translation claim must stay exact: 686 non-Essential prayers per language are machine-translated (as of commit dfac233; all chapters done; 25 of the 729 book prayers stay in English: 19 with text garbled by PDF extraction or failing the checks, and 6 traditional-form or Latin items on the do-not-translate list) (log: /workspace/aso/localisation-review-log.md), plus the 18 Essential prayers in traditional forms. Do not say "fully translated" or "the whole book". Update the count if more batches are merged.
 
 Apple Watch: App Store Connect needs Apple Watch screenshots once the build contains a watch app; none exist yet (no Mac or watch available here). The watch app is untested on a real watch. The widget is also untested (never compiled in Xcode); widget screenshots are optional.
+
+1.2.0 upgrade prompts (29–30 Nov, AM-19): no change to the price, the free tier or entitlements. What's New now mentions the clearer unlock path (Settings, welcome, locked needs, a gentle reminder). Do not claim a new purchase, a subscription, a trial, or a change in what is free.
 
 1.2.0 media (29 Nov, AM-18): the natural voice is a synthetic voice (Kokoro, af_heart) recorded in advance for 664 cleared English prayers only; never call it a human or recorded human voice, and never claim it for Spanish, French, Portuguese or Italian. Share cards: the link on the image is not tappable; the tappable link travels in the text. Music: four tracks (Satie, Bach Prelude in C, Bach Goldberg Aria, Veni Sancte Spiritus chant); music and the Infinite timer are Prayer Life Complete.
 

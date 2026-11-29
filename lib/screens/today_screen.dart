@@ -32,6 +32,8 @@ import '../data/review_prompt.dart';
 import '../data/app_update.dart';
 import '../data/intentions_feed.dart';
 import '../widgets/paywall_sheet.dart';
+import '../widgets/primary_button.dart';
+import '../widgets/upgrade_prompt_dialog.dart';
 import '../core/s12.dart';
 import '../data/church_calendar.dart';
 import 'church_calendar_screen.dart';
@@ -90,8 +92,7 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
     final DateTime now = _now;
     if (_welcomeBackDecided == null) {
       final DateTime? last = AppStorage.lastOpen;
-      _welcomeBackDecided =
-          last != null && DayMath.daysBetween(last, now) >= 2;
+      _welcomeBackDecided = last != null && DayMath.daysBetween(last, now) >= 2;
       AppStorage.setLastOpen(now);
     }
     _welcomeBack = _welcomeBackDecided!;
@@ -106,7 +107,10 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
 
   @override
   void didPopNext() {
-    maybeAskOnHome(DateTime.now());
+    final DateTime now = DateTime.now();
+    if (!UpgradePromptDialog.maybeStartOnHome(context, now)) {
+      maybeAskOnHome(now);
+    }
     AppUpdate.maybePrompt(context);
     _refreshIntentions();
   }
@@ -150,21 +154,9 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
     AppStorage.setOnboardSeen();
     final bool? seeComplete = await showDialog<bool>(
       context: context,
-      builder: (BuildContext context) => AlertDialog(
-        key: const Key('onboarding'),
-        title: Text(AppStrings.onboardTitle),
-        content: Text(AppStrings.onboardBody),
-        actions: <Widget>[
-          TextButton(
-            onPressed: () => Navigator.of(context).pop(true),
-            child: Text(AppStrings.onboardSee),
-          ),
-          FilledButton(
-            key: const Key('onboarding-start'),
-            onPressed: () => Navigator.of(context).pop(false),
-            child: Text(AppStrings.onboardStart),
-          ),
-        ],
+      builder: (BuildContext context) => OnboardingDialog(
+        count: PrayerRepository.uniquePrayerCount,
+        price: AppStrings.displayPriceOrFallback(entitlement.displayPrice),
       ),
     );
     if (!mounted) return true;
@@ -501,9 +493,11 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
                 Text(focus.name, style: AppTextStyles.heading),
                 Text(
                   // No published intention this month: don't promise one.
-                  V12.t(PopeIntention.forMonth(_now) == null
-                      ? 'churchTodaySubNoPope'
-                      : 'churchTodaySub'),
+                  V12.t(
+                    PopeIntention.forMonth(_now) == null
+                        ? 'churchTodaySubNoPope'
+                        : 'churchTodaySub',
+                  ),
                   style: AppTextStyles.label.copyWith(
                     color: AppColors.greyWarm,
                   ),
@@ -532,11 +526,15 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
 
     return Semantics(
       button: true,
-      label: open > 0 ? '${V12.t('yourIntentions')}, $open' : V12.t('yourIntentions'),
+      label: open > 0
+          ? '${V12.t('yourIntentions')}, $open'
+          : V12.t('yourIntentions'),
       excludeSemantics: true,
       child: Material(
         key: const Key('today-intentions'),
-        color: AppColors.washWarm.withValues(alpha: AppColors.dark ? 0.16 : 0.12),
+        color: AppColors.washWarm.withValues(
+          alpha: AppColors.dark ? 0.16 : 0.12,
+        ),
         shape: RoundedRectangleBorder(
           borderRadius: radius,
           side: BorderSide(
@@ -560,7 +558,9 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
                   Icon(
                     Icons.local_fire_department_outlined,
                     size: 20,
-                    color: AppColors.dark ? AppColors.flameCore : AppColors.flameEdge,
+                    color: AppColors.dark
+                        ? AppColors.flameCore
+                        : AppColors.flameEdge,
                   ),
                   const SizedBox(width: AppSpacing.gap12),
                   Expanded(
@@ -574,11 +574,17 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
                     Text(
                       '$open',
                       key: const Key('today-intentions-count'),
-                      style: AppTextStyles.secondary.copyWith(color: AppColors.greyWarm),
+                      style: AppTextStyles.secondary.copyWith(
+                        color: AppColors.greyWarm,
+                      ),
                     ),
                   ],
                   const SizedBox(width: AppSpacing.gap4),
-                  Icon(Icons.chevron_right, size: 20, color: AppColors.greyWarm),
+                  Icon(
+                    Icons.chevron_right,
+                    size: 20,
+                    color: AppColors.greyWarm,
+                  ),
                 ],
               ),
             ),
@@ -698,6 +704,44 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
             AppStrings.needs[i],
             onTap: () => _openSearch(AppStrings.needsEn[i]),
           ),
+      ],
+    );
+  }
+}
+
+/// First-launch welcome. Start praying stays easy to choose; the unlock
+/// button carries the prayer count and the price.
+class OnboardingDialog extends StatelessWidget {
+  const OnboardingDialog({super.key, required this.count, required this.price});
+
+  final int count;
+  final String price;
+
+  @override
+  Widget build(BuildContext context) {
+    return AlertDialog(
+      key: const Key('onboarding'),
+      title: Text(AppStrings.onboardTitle),
+      content: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: <Widget>[
+          Text(AppStrings.onboardBody(count)),
+          const SizedBox(height: AppSpacing.gap16),
+          PrimaryButton(
+            key: const Key('onboarding-unlock'),
+            expand: true,
+            label: AppStrings.unlockAllOnce(count, price),
+            onPressed: () => Navigator.of(context).pop(true),
+          ),
+        ],
+      ),
+      actions: <Widget>[
+        TextButton(
+          key: const Key('onboarding-start'),
+          onPressed: () => Navigator.of(context).pop(false),
+          child: Text(AppStrings.onboardStart),
+        ),
       ],
     );
   }

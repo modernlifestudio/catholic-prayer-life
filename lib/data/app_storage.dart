@@ -61,6 +61,14 @@ class AppStorage {
     _prefs?.setBool(key, value);
   }
 
+  static int getInt(String key, {int fallback = 0}) =>
+      _prefs?.getInt(key) ?? _mem[key] as int? ?? fallback;
+
+  static void setInt(String key, int value) {
+    _mem[key] = value;
+    _prefs?.setInt(key, value);
+  }
+
   static DateTime? _ms(Object? v) =>
       v is int ? DateTime.fromMillisecondsSinceEpoch(v) : null;
 
@@ -70,7 +78,8 @@ class AppStorage {
   static bool get sanctuaryOn => _prefs?.getBool(_sanctuaryKey) ?? false;
   static void setSanctuaryOn(bool on) => _prefs?.setBool(_sanctuaryKey, on);
 
-  static bool get sanctuaryTipSeen => _prefs?.getBool(_sanctuaryTipKey) ?? false;
+  static bool get sanctuaryTipSeen =>
+      _prefs?.getBool(_sanctuaryTipKey) ?? false;
   static void setSanctuaryTipSeen() => _prefs?.setBool(_sanctuaryTipKey, true);
 
   static DateTime? get lastOpen => _ms(_prefs?.getInt(_lastOpenKey));

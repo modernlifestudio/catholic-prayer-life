@@ -60,13 +60,17 @@ class FakeStore {
   }
 }
 
-Map<String, Object?> tx(String build, DateTime date, {String env = 'Production', bool verified = true}) =>
-    <String, Object?>{
-      'verified': verified,
-      'originalAppVersion': build,
-      'originalPurchaseDateMs': date.millisecondsSinceEpoch.toDouble(),
-      'environment': env,
-    };
+Map<String, Object?> tx(
+  String build,
+  DateTime date, {
+  String env = 'Production',
+  bool verified = true,
+}) => <String, Object?>{
+  'verified': verified,
+  'originalAppVersion': build,
+  'originalPurchaseDateMs': date.millisecondsSinceEpoch.toDouble(),
+  'environment': env,
+};
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -96,16 +100,22 @@ void main() {
   });
 
   final DateTime before = DateTime.utc(2026, 11, 1);
-  final DateTime after = EntitlementRules.switchDate.add(const Duration(days: 1));
+  final DateTime after = EntitlementRules.switchDate.add(
+    const Duration(days: 1),
+  );
 
   group('A4.4 grandfathering rule (pure)', () {
-    bool legacy(String build, DateTime? date, {String env = 'Production', bool verified = true}) =>
-        EntitlementRules.isLegacyBuyer(
-          verified: verified,
-          originalAppVersion: build,
-          originalPurchaseDate: date,
-          environment: env,
-        );
+    bool legacy(
+      String build,
+      DateTime? date, {
+      String env = 'Production',
+      bool verified = true,
+    }) => EntitlementRules.isLegacyBuyer(
+      verified: verified,
+      originalAppVersion: build,
+      originalPurchaseDate: date,
+      environment: env,
+    );
 
     test('every paid build 1..8 is granted, whatever the date', () {
       for (int b = 1; b <= 8; b++) {
@@ -133,21 +143,52 @@ void main() {
     });
 
     test('a purchase grant stays until a verified revocation', () {
-      expect(EntitlementRules.purchaseGrant(cached: false, owns: true, verifiedRevocation: false), isTrue);
-      expect(EntitlementRules.purchaseGrant(cached: true, owns: false, verifiedRevocation: false), isTrue);
-      expect(EntitlementRules.purchaseGrant(cached: true, owns: false, verifiedRevocation: true), isFalse);
-      expect(EntitlementRules.purchaseGrant(cached: false, owns: false, verifiedRevocation: false), isFalse);
+      expect(
+        EntitlementRules.purchaseGrant(
+          cached: false,
+          owns: true,
+          verifiedRevocation: false,
+        ),
+        isTrue,
+      );
+      expect(
+        EntitlementRules.purchaseGrant(
+          cached: true,
+          owns: false,
+          verifiedRevocation: false,
+        ),
+        isTrue,
+      );
+      expect(
+        EntitlementRules.purchaseGrant(
+          cached: true,
+          owns: false,
+          verifiedRevocation: true,
+        ),
+        isFalse,
+      );
+      expect(
+        EntitlementRules.purchaseGrant(
+          cached: false,
+          owns: false,
+          verifiedRevocation: false,
+        ),
+        isFalse,
+      );
     });
   });
 
   group('A4.8 acceptance via the bridge', () {
-    test('1: fresh install after the switch, no purchase -> free tier', () async {
-      store.appTransaction = tx('9', after);
-      await Entitlement.instance.init();
-      await Entitlement.instance.refresh();
-      expect(Entitlement.instance.isComplete, isFalse);
-      expect(Entitlement.instance.displayPrice, '£4.99');
-    });
+    test(
+      '1: fresh install after the switch, no purchase -> free tier',
+      () async {
+        store.appTransaction = tx('9', after);
+        await Entitlement.instance.init();
+        await Entitlement.instance.refresh();
+        expect(Entitlement.instance.isComplete, isFalse);
+        expect(Entitlement.instance.displayPrice, '£4.99');
+      },
+    );
 
     test('2: originalAppVersion "8" -> Complete, cached in Keychain', () async {
       store.appTransaction = tx('8', after);
@@ -168,18 +209,21 @@ void main() {
       expect(Entitlement.instance.isComplete, isTrue);
     });
 
-    test('4: buying unlocks immediately and survives relaunch offline', () async {
-      store.appTransaction = tx('9', after);
-      await Entitlement.instance.init();
-      expect(await Entitlement.instance.buy(), PurchaseOutcome.success);
-      expect(Entitlement.instance.isComplete, isTrue);
-      // Relaunch offline: StoreKit cannot answer, cache still unlocks.
-      Entitlement.instance.debugReset();
-      store.appTransactionThrows = true;
-      store.owns = false;
-      await Entitlement.instance.init();
-      expect(Entitlement.instance.isComplete, isTrue);
-    });
+    test(
+      '4: buying unlocks immediately and survives relaunch offline',
+      () async {
+        store.appTransaction = tx('9', after);
+        await Entitlement.instance.init();
+        expect(await Entitlement.instance.buy(), PurchaseOutcome.success);
+        expect(Entitlement.instance.isComplete, isTrue);
+        // Relaunch offline: StoreKit cannot answer, cache still unlocks.
+        Entitlement.instance.debugReset();
+        store.appTransactionThrows = true;
+        store.owns = false;
+        await Entitlement.instance.init();
+        expect(Entitlement.instance.isComplete, isTrue);
+      },
+    );
 
     test('5: reinstall then Restore -> Complete restored', () async {
       store.appTransaction = tx('9', after);
@@ -196,22 +240,28 @@ void main() {
       expect(await Entitlement.instance.restore(), isFalse);
     });
 
-    test('6: Family Sharing member (entitlement present) -> Complete', () async {
-      store.appTransaction = tx('12', after);
-      store.owns = true;
-      await Entitlement.instance.init();
-      await Entitlement.instance.refresh();
-      expect(Entitlement.instance.isComplete, isTrue);
-    });
+    test(
+      '6: Family Sharing member (entitlement present) -> Complete',
+      () async {
+        store.appTransaction = tx('12', after);
+        store.owns = true;
+        await Entitlement.instance.init();
+        await Entitlement.instance.refresh();
+        expect(Entitlement.instance.isComplete, isTrue);
+      },
+    );
 
-    test('7: AppTransaction throws with a cached legacy grant -> stays unlocked', () async {
-      store.keychain['complete_legacy'] = true;
-      store.appTransactionThrows = true;
-      await Entitlement.instance.init();
-      await Entitlement.instance.refresh(forceAppTransaction: true);
-      expect(Entitlement.instance.isComplete, isTrue);
-      expect(store.keychain['complete_legacy'], isTrue);
-    });
+    test(
+      '7: AppTransaction throws with a cached legacy grant -> stays unlocked',
+      () async {
+        store.keychain['complete_legacy'] = true;
+        store.appTransactionThrows = true;
+        await Entitlement.instance.init();
+        await Entitlement.instance.refresh(forceAppTransaction: true);
+        expect(Entitlement.instance.isComplete, isTrue);
+        expect(store.keychain['complete_legacy'], isTrue);
+      },
+    );
 
     test('8: refund removes an IAP-only grant, never a legacy grant', () async {
       store.appTransaction = tx('9', after);
@@ -286,32 +336,50 @@ void main() {
     test('seasonal sections are no longer free in season (Complete)', () {
       final Prayer christmas = byId('cpl-0692');
       expect(FreeTier.isFree(christmas, now: DateTime(2026, 12, 1)), isFalse);
-      expect(FreeTier.isFree(byId('cpl-0698'), now: DateTime(2027, 2, 20)), isFalse);
+      expect(
+        FreeTier.isFree(byId('cpl-0698'), now: DateTime(2027, 2, 20)),
+        isFalse,
+      );
       expect(LentEaster.isInSeason(DateTime(2027, 2, 10)), isTrue);
       expect(LentEaster.isInSeason(DateTime(2027, 4, 5)), isFalse);
     });
 
-    test('Advent Sundays and Christmas Day: seasonal prayer of the day, free', () {
-      final Map<DateTime, String> expected = <DateTime, String>{
-        DateTime(2026, 11, 29): 'cpl-0688',
-        DateTime(2026, 12, 6): 'cpl-0689',
-        DateTime(2026, 12, 13): 'cpl-0690',
-        // Fourth Sunday: the Rorate caeli prayer, not the collect titled
-        // for the First Sunday.
-        DateTime(2026, 12, 20): 'cpl-0689',
-        DateTime(2026, 12, 25): 'cpl-0691',
-      };
-      expected.forEach((DateTime day, String id) {
-        final Prayer potd = PrayerRepository.prayerForDay(day)!;
-        expect(potd.bookId, id, reason: '$day');
-        expect(FreeTier.isFree(potd, now: day), isTrue);
-      });
-      // Other days keep the normal rotation.
-      expect(AdventChristmas.prayerOfDayBookId(DateTime(2026, 11, 30)), isNull);
-      expect(AdventChristmas.prayerOfDayBookId(DateTime(2026, 11, 22)), isNull);
-      expect(AdventChristmas.prayerOfDayBookId(DateTime(2026, 12, 27)), isNull);
-      expect(AdventChristmas.prayerOfDayBookId(DateTime(2027, 11, 28)), 'cpl-0688');
-    });
+    test(
+      'Advent Sundays and Christmas Day: seasonal prayer of the day, free',
+      () {
+        final Map<DateTime, String> expected = <DateTime, String>{
+          DateTime(2026, 11, 29): 'cpl-0688',
+          DateTime(2026, 12, 6): 'cpl-0689',
+          DateTime(2026, 12, 13): 'cpl-0690',
+          // Fourth Sunday: the Rorate caeli prayer, not the collect titled
+          // for the First Sunday.
+          DateTime(2026, 12, 20): 'cpl-0689',
+          DateTime(2026, 12, 25): 'cpl-0691',
+        };
+        expected.forEach((DateTime day, String id) {
+          final Prayer potd = PrayerRepository.prayerForDay(day)!;
+          expect(potd.bookId, id, reason: '$day');
+          expect(FreeTier.isFree(potd, now: day), isTrue);
+        });
+        // Other days keep the normal rotation.
+        expect(
+          AdventChristmas.prayerOfDayBookId(DateTime(2026, 11, 30)),
+          isNull,
+        );
+        expect(
+          AdventChristmas.prayerOfDayBookId(DateTime(2026, 11, 22)),
+          isNull,
+        );
+        expect(
+          AdventChristmas.prayerOfDayBookId(DateTime(2026, 12, 27)),
+          isNull,
+        );
+        expect(
+          AdventChristmas.prayerOfDayBookId(DateTime(2027, 11, 28)),
+          'cpl-0688',
+        );
+      },
+    );
 
     test('limits: one intention, favourites need Complete', () {
       expect(FreeTier.canAddIntention(current: 0, complete: false), isTrue);
@@ -354,34 +422,71 @@ void main() {
         'mary': 'Essential prayers',
       };
       expected.forEach((String slug, String chapter) {
-        expect(u('catholicprayerlife://need/$slug'), DeepLink(LinkKind.need, slug));
-        expect(DeepLinks.sectionFor(slug, library)?.name, chapter, reason: slug);
+        expect(
+          u('catholicprayerlife://need/$slug'),
+          DeepLink(LinkKind.need, slug),
+        );
+        expect(
+          DeepLinks.sectionFor(slug, library)?.name,
+          chapter,
+          reason: slug,
+        );
       });
     });
 
     test('all the plan routes parse, cold-start route strings too', () {
       expect(u('catholicprayerlife://advent'), const DeepLink(LinkKind.advent));
       expect(u('catholicprayerlife://lent'), const DeepLink(LinkKind.lent));
-      expect(u('catholicprayerlife://intentions'), const DeepLink(LinkKind.intentions));
+      expect(
+        u('catholicprayerlife://intentions'),
+        const DeepLink(LinkKind.intentions),
+      );
       expect(u('catholicprayerlife://saved'), const DeepLink(LinkKind.saved));
       expect(u('catholicprayerlife://today'), const DeepLink(LinkKind.today));
-      expect(u('catholicprayerlife://hub/prepare'), const DeepLink(LinkKind.page, 'prepare'));
-      expect(u('catholicprayerlife://church'), const DeepLink(LinkKind.page, 'church'));
-      expect(u('catholicprayerlife://moment'), const DeepLink(LinkKind.page, 'moment'));
+      expect(
+        u('catholicprayerlife://hub/prepare'),
+        const DeepLink(LinkKind.page, 'prepare'),
+      );
+      expect(
+        u('catholicprayerlife://church'),
+        const DeepLink(LinkKind.page, 'church'),
+      );
+      expect(
+        u('catholicprayerlife://moment'),
+        const DeepLink(LinkKind.page, 'moment'),
+      );
       expect(u('catholicprayerlife://hub/nowhere'), isNull);
-      expect(u('catholicprayerlife:///need/grief'), const DeepLink(LinkKind.need, 'grief'));
-      expect(u('https://modernlife.studio/advent'), const DeepLink(LinkKind.advent));
+      expect(
+        u('catholicprayerlife:///need/grief'),
+        const DeepLink(LinkKind.need, 'grief'),
+      );
+      expect(
+        u('https://modernlife.studio/advent'),
+        const DeepLink(LinkKind.advent),
+      );
       expect(DeepLinks.parseRoute('/advent'), const DeepLink(LinkKind.advent));
-      expect(DeepLinks.parseRoute('/need/healing'), const DeepLink(LinkKind.need, 'healing'));
-      expect(DeepLinks.parseRoute('catholicprayerlife://need/anxiety'), const DeepLink(LinkKind.need, 'anxiety'));
+      expect(
+        DeepLinks.parseRoute('/need/healing'),
+        const DeepLink(LinkKind.need, 'healing'),
+      );
+      expect(
+        DeepLinks.parseRoute('catholicprayerlife://need/anxiety'),
+        const DeepLink(LinkKind.need, 'anxiety'),
+      );
     });
 
     test('unknown paths open home (null), never throw', () {
       for (final String s in <String>[
-        '/', '', 'catholicprayerlife://', 'catholicprayerlife://need',
-        'catholicprayerlife://need/unknown', 'catholicprayerlife://settings',
-        'https://example.com/advent', 'https://modernlife.studio/privacy-policy',
-        'mailto:x@y.z', '%%%',
+        '/',
+        '',
+        'catholicprayerlife://',
+        'catholicprayerlife://need',
+        'catholicprayerlife://need/unknown',
+        'catholicprayerlife://settings',
+        'https://example.com/advent',
+        'https://modernlife.studio/privacy-policy',
+        'mailto:x@y.z',
+        '%%%',
       ]) {
         expect(DeepLinks.parseRoute(s), isNull, reason: s);
       }
@@ -393,34 +498,51 @@ void main() {
     Need healingNeed() => library
         .firstWhere((Section s) => s.name == 'HEALING PRAYERS')
         .needs
-        .firstWhere((Need n) => n.prayers.any((Prayer p) => !FreeTier.isFree(p)));
+        .firstWhere(
+          (Need n) => n.prayers.any((Prayer p) => !FreeTier.isFree(p)),
+        );
 
-    testWidgets('locked prayer shows the lock and the exact paywall', (WidgetTester tester) async {
+    testWidgets('locked prayer shows the lock and the exact paywall', (
+      WidgetTester tester,
+    ) async {
       store.appTransaction = tx('9', after);
       await Entitlement.instance.init();
       await tester.pumpAndSettle();
       final Need need = healingNeed();
-      final int lockedIndex = need.prayers.indexWhere((Prayer p) => !FreeTier.isFree(p));
+      final int lockedIndex = need.prayers.indexWhere(
+        (Prayer p) => !FreeTier.isFree(p),
+      );
       expect(lockedIndex, greaterThanOrEqualTo(0));
-      await tester.pumpWidget(MaterialApp(
-        home: PrayerDetailScreen(need: need, initialIndex: lockedIndex),
-      ));
+      await tester.pumpWidget(
+        MaterialApp(
+          home: PrayerDetailScreen(need: need, initialIndex: lockedIndex),
+        ),
+      );
       await tester.pumpAndSettle();
       expect(find.text(AppStrings.lockedSheetBody), findsOneWidget);
-      expect(find.text('Unlock everything for £4.99'), findsOneWidget);
+      expect(
+        find.text(
+          AppStrings.unlockAllOnce(PrayerRepository.uniquePrayerCount, '£4.99'),
+        ),
+        findsOneWidget,
+      );
       // No prayer text, listen or share for a locked prayer.
       expect(find.text(AppStrings.actListen), findsNothing);
       await tester.tap(find.byKey(const Key('locked-unlock')));
       await tester.pumpAndSettle();
       expect(find.byKey(const Key('paywall')), findsOneWidget);
       expect(
-        find.text('Free to start. One purchase unlocks everything. No subscription, ever.'),
+        find.text(
+          AppStrings.paywallHeadline(PrayerRepository.uniquePrayerCount),
+        ),
         findsOneWidget,
       );
       expect(find.text(AppStrings.restorePurchases), findsOneWidget);
       expect(find.text('Not now'), findsOneWidget);
       expect(
-        find.text('One-time purchase, charged to your Apple Account. No subscription and no renewal.'),
+        find.text(
+          'One-time purchase, charged to your Apple Account. No subscription and no renewal.',
+        ),
         findsOneWidget,
       );
       expect(Entitlement.instance.paywallSeenThisSession, isTrue);
@@ -432,34 +554,53 @@ void main() {
       expect(find.text(AppStrings.actListen), findsOneWidget);
     });
 
-    testWidgets('legacy buyer sees no lock anywhere', (WidgetTester tester) async {
+    testWidgets('legacy buyer sees no lock anywhere', (
+      WidgetTester tester,
+    ) async {
       store.appTransaction = tx('6', after);
       await Entitlement.instance.init();
       await Entitlement.instance.refresh();
       final Need need = healingNeed();
       for (int i = 0; i < need.prayers.length; i++) {
-        await tester.pumpWidget(MaterialApp(
-          home: PrayerDetailScreen(key: ValueKey<int>(i), need: need, initialIndex: i),
-        ));
+        await tester.pumpWidget(
+          MaterialApp(
+            home: PrayerDetailScreen(
+              key: ValueKey<int>(i),
+              need: need,
+              initialIndex: i,
+            ),
+          ),
+        );
         await tester.pumpAndSettle();
         expect(find.text(AppStrings.lockedSheetBody), findsNothing);
       }
     });
 
-    testWidgets('Settings shows the card and Restore; Complete shows Unlocked', (WidgetTester tester) async {
-      store.appTransaction = tx('9', after);
-      await Entitlement.instance.init();
-      await tester.pumpWidget(const MaterialApp(home: SettingsScreen()));
-      await tester.pumpAndSettle();
-      expect(find.text(AppStrings.settingsCardTitle), findsOneWidget);
-      expect(find.text('Every prayer, unlimited intentions and candles. £4.99, one time.'), findsOneWidget);
-      expect(find.text(AppStrings.restorePurchases), findsOneWidget);
+    testWidgets(
+      'Settings shows the card and Restore; Complete shows Unlocked',
+      (WidgetTester tester) async {
+        store.appTransaction = tx('9', after);
+        await Entitlement.instance.init();
+        await tester.pumpWidget(const MaterialApp(home: SettingsScreen()));
+        await tester.pumpAndSettle();
+        expect(find.byKey(const Key('settings-unlock')), findsOneWidget);
+        expect(
+          find.text(
+            AppStrings.unlockAllOnce(
+              PrayerRepository.uniquePrayerCount,
+              '£4.99',
+            ),
+          ),
+          findsOneWidget,
+        );
+        expect(find.text(AppStrings.restorePurchases), findsOneWidget);
 
-      store.owns = true;
-      await tester.tap(find.byKey(const Key('settings-restore')));
-      await tester.pumpAndSettle();
-      expect(find.text(AppStrings.completeUnlocked), findsOneWidget);
-      expect(find.text(AppStrings.settingsCardTitle), findsNothing);
-    });
+        store.owns = true;
+        await tester.tap(find.byKey(const Key('settings-restore')));
+        await tester.pumpAndSettle();
+        expect(find.text(AppStrings.completeUnlocked), findsOneWidget);
+        expect(find.byKey(const Key('settings-unlock')), findsNothing);
+      },
+    );
   });
 }

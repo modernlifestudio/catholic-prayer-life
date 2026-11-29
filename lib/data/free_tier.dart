@@ -48,8 +48,8 @@ class FreeTier {
   static Set<String> alwaysFreeIds(List<Section> sections) {
     final Set<String> out = <String>{};
     for (int s = 0; s < sections.length; s++) {
-      final bool essential = s == 0 ||
-          sections[s].name.toLowerCase().startsWith('essential');
+      final bool essential =
+          s == 0 || sections[s].name.toLowerCase().startsWith('essential');
       if (!essential) continue;
       for (final Need n in sections[s].needs) {
         for (final Prayer p in n.prayers) {
@@ -65,4 +65,24 @@ class FreeTier {
 
   static bool canAddFavourite({required int current, required bool complete}) =>
       complete || current < freeFavourites;
+
+  /// True when a free user would find at least one locked prayer in [need].
+  static bool needIsLocked(Need need, {DateTime? now, List<Section>? library}) {
+    for (final Prayer p in need.prayers) {
+      if (!isFree(p, now: now, library: library)) return true;
+    }
+    return false;
+  }
+
+  /// True when a free user would find at least one locked prayer in [section].
+  static bool sectionIsLocked(
+    Section section, {
+    DateTime? now,
+    List<Section>? library,
+  }) {
+    for (final Need need in section.needs) {
+      if (needIsLocked(need, now: now, library: library)) return true;
+    }
+    return false;
+  }
 }

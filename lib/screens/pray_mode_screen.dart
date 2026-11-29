@@ -12,6 +12,7 @@ import '../models/prayer.dart';
 import '../widgets/candle_flame.dart';
 import 'candle_screen.dart';
 import '../data/review_prompt.dart';
+import '../data/upgrade_prompt.dart';
 import '../data/speech_service.dart';
 import '../data/prayer_l10n.dart';
 import '../widgets/light_candle_sheet.dart';
@@ -64,7 +65,9 @@ class _PrayModeScreenState extends State<PrayModeScreen>
     super.initState();
     WidgetsBinding.instance.addObserver(this);
     if (AppStorage.sanctuaryOn) {
-      WidgetsBinding.instance.addPostFrameCallback((_) => _setSanctuary(true, tip: false));
+      WidgetsBinding.instance.addPostFrameCallback(
+        (_) => _setSanctuary(true, tip: false),
+      );
     }
     SystemChrome.setEnabledSystemUIMode(SystemUiMode.immersive);
     WakelockPlus.enable();
@@ -171,6 +174,7 @@ class _PrayModeScreenState extends State<PrayModeScreen>
       DateTime.now(),
       speaking: SpeechService.instance.isSpeaking,
     );
+    UpgradePrompt.recordPrayerRead(DateTime.now());
     if (!mounted) return;
     Navigator.of(context).pop();
   }
@@ -223,7 +227,9 @@ class _PrayModeScreenState extends State<PrayModeScreen>
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.center,
               children: <Widget>[
-                for (final String line in PrayerL10n.shown(widget.prayer).paragraphs)
+                for (final String line in PrayerL10n.shown(
+                  widget.prayer,
+                ).paragraphs)
                   Text(
                     line,
                     style: _sanctuary

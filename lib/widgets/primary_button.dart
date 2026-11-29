@@ -11,6 +11,7 @@ class PrimaryButton extends StatelessWidget {
     this.icon,
     this.quiet = false,
     this.expand = false,
+    this.large = false,
   });
 
   final String label;
@@ -18,6 +19,7 @@ class PrimaryButton extends StatelessWidget {
   final IconData? icon;
   final bool quiet;
   final bool expand;
+  final bool large;
 
   @override
   Widget build(BuildContext context) {
@@ -38,9 +40,9 @@ class PrimaryButton extends StatelessWidget {
         onTap: onPressed,
         borderRadius: radius,
         child: Container(
-          padding: const EdgeInsets.symmetric(
+          padding: EdgeInsets.symmetric(
             horizontal: AppSpacing.gap24,
-            vertical: AppSpacing.gap16,
+            vertical: large ? AppSpacing.gap24 : AppSpacing.gap16,
           ),
           decoration: BoxDecoration(
             borderRadius: radius,

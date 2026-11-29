@@ -11,6 +11,8 @@ import '../core/app_strings.dart';
 import '../data/prayer_l10n.dart';
 import '../data/prayer_share.dart';
 import '../data/review_prompt.dart';
+import '../data/upgrade_prompt.dart';
+import '../data/prayer_repository.dart';
 import '../widgets/praying_for_line.dart';
 import '../core/ui_copy.dart';
 import '../core/app_text_styles.dart';
@@ -103,6 +105,7 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
     _speech.speaking.addListener(_onSpeakingChanged);
     _speech.spokenOffset.addListener(_onSpokenOffsetChanged);
     _speech.init();
+    WidgetsBinding.instance.addPostFrameCallback((_) => _countLockedIfNeeded());
   }
 
   void _onSpeakingChanged() {
@@ -139,8 +142,8 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
     _speech.stop();
     await PaywallSheet.show(
       context,
-      leadTitle: AppStrings.lockedSheetTitle,
-      leadBody: AppStrings.lockedSheetBody,
+      leadTitle: ContentL10n.needName(widget.need.name),
+      leadBody: AppStrings.needPaywallBody(widget.need.prayerCount),
     );
   }
 
@@ -293,6 +296,18 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
   void _onPageChanged(int i) {
     _speech.stop();
     setState(() => _index = i);
+    _countLockedIfNeeded();
+  }
+
+  final Set<String> _lockedCounted = <String>{};
+
+  void _countLockedIfNeeded() {
+    if (_isEmpty) return;
+    final Prayer prayer = _current;
+    if (!_isLocked(prayer)) return;
+    final String key = prayer.bookId ?? prayer.title;
+    if (!_lockedCounted.add(key)) return;
+    UpgradePrompt.recordLockedTap(DateTime.now());
   }
 
   void _openPrayMode() {
@@ -564,8 +579,11 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
             key: const Key('locked-unlock'),
             expand: true,
             label: price == null
-                ? AppStrings.paywallBuyLoading
-                : AppStrings.paywallBuy(price),
+                ? AppStrings.unlockAll(PrayerRepository.uniquePrayerCount)
+                : AppStrings.unlockAllOnce(
+                    PrayerRepository.uniquePrayerCount,
+                    AppStrings.displayPriceOrFallback(price),
+                  ),
             onPressed: _unlock,
           ),
           const SizedBox(height: AppSpacing.gap24),
@@ -590,6 +608,7 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
       final String key = prayer.bookId ?? prayer.title;
       if (_completedHere.add(key)) {
         recordCompletion(DateTime.now(), speaking: _speaking);
+        UpgradePrompt.recordPrayerRead(DateTime.now());
       }
     }
     return false;
