@@ -28,6 +28,7 @@ import 'search_screen.dart';
 import '../data/prayer_l10n.dart';
 import 'settings_screen.dart';
 import '../data/app_storage.dart';
+import '../data/content_l10n.dart';
 import '../data/review_prompt.dart';
 import '../data/app_update.dart';
 import '../data/intentions_feed.dart';
@@ -404,7 +405,10 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: <Widget>[
           if (UiCopy.code == 'en') ...<Widget>[
-            EyebrowLabel(prayer.category, color: _seasonColor),
+            EyebrowLabel(
+              ContentL10n.needName(prayer.category),
+              color: _seasonColor,
+            ),
             const SizedBox(height: AppSpacing.gap6),
           ],
           Text(PrayerL10n.title(prayer), style: AppTextStyles.heading),
@@ -721,12 +725,16 @@ class OnboardingDialog extends StatelessWidget {
   Widget build(BuildContext context) {
     return AlertDialog(
       key: const Key('onboarding'),
-      title: Text(AppStrings.onboardTitle),
+      backgroundColor: AppColors.paper,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(AppSpacing.radiusCard),
+      ),
+      title: Text(AppStrings.onboardTitle, style: AppTextStyles.heading),
       content: Column(
         mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.start,
         children: <Widget>[
-          Text(AppStrings.onboardBody(count)),
+          Text(AppStrings.onboardBody(count), style: AppTextStyles.body),
           const SizedBox(height: AppSpacing.gap16),
           PrimaryButton(
             key: const Key('onboarding-unlock'),
@@ -734,15 +742,19 @@ class OnboardingDialog extends StatelessWidget {
             label: AppStrings.unlockAllOnce(count, price),
             onPressed: () => Navigator.of(context).pop(true),
           ),
+          const SizedBox(height: AppSpacing.gap8),
+          Center(
+            child: TextButton(
+              key: const Key('onboarding-start'),
+              onPressed: () => Navigator.of(context).pop(false),
+              child: Text(
+                AppStrings.onboardStart,
+                style: AppTextStyles.label.copyWith(color: AppColors.greyWarm),
+              ),
+            ),
+          ),
         ],
       ),
-      actions: <Widget>[
-        TextButton(
-          key: const Key('onboarding-start'),
-          onPressed: () => Navigator.of(context).pop(false),
-          child: Text(AppStrings.onboardStart),
-        ),
-      ],
     );
   }
 }

@@ -35,7 +35,8 @@ class ContentL10n {
   static Map<String, dynamic>? _area(String area) {
     final String code = UiCopy.code;
     if (code == 'en') return null;
-    return (_data[area] as Map<String, dynamic>?)?[code] as Map<String, dynamic>?;
+    return (_data[area] as Map<String, dynamic>?)?[code]
+        as Map<String, dynamic>?;
   }
 
   static final RegExp _number = RegExp(r'^(\d+\.\s+)(.*)$');
@@ -43,19 +44,17 @@ class ContentL10n {
   /// A chapter topic heading (a book "need") in the app language. The book
   /// numbers some headings ("1. Prayer for Strength"); the number is kept.
   static String needName(String english) {
+    // A heading the book repeats in another chapter is stored internally as
+    // "Chapter — Heading"; only the heading is ever shown.
+    const String keyDash = ' — ';
+    final int k = english.indexOf(keyDash);
+    if (k > 0) {
+      return needName(english.substring(k + keyDash.length));
+    }
     final Map<String, dynamic>? m = _area('needs');
     if (m == null) return english;
     final String? whole = m[english] as String?;
     if (whole != null) return whole;
-    // A heading the book repeats in another chapter is stored as
-    // "Chapter — Heading"; the chapter page already says which chapter.
-    const String dash = ' — ';
-    final int i = english.indexOf(dash);
-    if (i > 0) {
-      final String head = english.substring(i + dash.length);
-      final String shown = needName(head);
-      return shown == head ? english : shown;
-    }
     final RegExpMatch? n = _number.firstMatch(english);
     if (n != null) {
       final String? rest = m[n.group(2)!] as String?;

@@ -5,6 +5,7 @@ import '../core/app_strings.dart';
 import '../core/app_text_styles.dart';
 import '../core/ui_copy.dart';
 import '../data/prayer_repository.dart';
+import '../data/content_l10n.dart';
 import 'eyebrow_label.dart';
 
 class SearchResultRow extends StatelessWidget {
@@ -51,7 +52,7 @@ class SearchResultRow extends StatelessWidget {
                 // Book section names are English only, so they are not
                 // shown in other languages (1.2.0 UX audit).
                 if (UiCopy.code == 'en') ...<Widget>[
-                  EyebrowLabel(category),
+                  EyebrowLabel(ContentL10n.needName(category)),
                   const SizedBox(height: AppSpacing.gap4),
                 ],
                 Row(

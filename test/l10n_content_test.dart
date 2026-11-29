@@ -32,16 +32,23 @@ void main() {
   setUpAll(() {
     LearnPages.install(File('assets/data/learn_pages.json').readAsStringSync());
     Devotions.install(File('assets/data/devotions.json').readAsStringSync());
-    ContentL10n.install(File('assets/data/content_l10n.json').readAsStringSync());
-    final List<Section> sections =
-        BookCorpus.parse(File('assets/data/book_prayers.json').readAsStringSync());
+    ContentL10n.install(
+      File('assets/data/content_l10n.json').readAsStringSync(),
+    );
+    final List<Section> sections = BookCorpus.parse(
+      File('assets/data/book_prayers.json').readAsStringSync(),
+    );
     needNames = <String>[
       for (final Section s in sections)
         for (final Need n in s.needs) n.name,
     ];
     UiCopy.debugSystemCode = 'en';
-    englishPages = <String, LearnPage>{for (final LearnPage p in LearnPages.all) p.id: p};
-    englishDevotions = <String, Devotion>{for (final Devotion d in Devotions.all) d.id: d};
+    englishPages = <String, LearnPage>{
+      for (final LearnPage p in LearnPages.all) p.id: p,
+    };
+    englishDevotions = <String, Devotion>{
+      for (final Devotion d in Devotions.all) d.id: d,
+    };
     UiCopy.debugSystemCode = null;
   });
 
@@ -50,7 +57,10 @@ void main() {
   test('English is unchanged and is the fallback', () {
     UiCopy.debugSystemCode = 'en';
     for (final String n in needNames) {
-      expect(ContentL10n.needName(n), n);
+      // Internal keys for headings repeated from an earlier chapter are
+      // "CHAPTER — Heading"; only the heading is shown.
+      final int k = n.indexOf(' — ');
+      expect(ContentL10n.needName(n), k > 0 ? n.substring(k + 3) : n);
     }
     expect(LearnPages.byId('examination')!.isTranslated, isFalse);
     expect(Devotions.allTranslated, isFalse);
@@ -66,12 +76,14 @@ void main() {
       setUp(() => UiCopy.debugSystemCode = code);
 
       test('every chapter topic heading is translated', () {
-        // 480 topic entries in the book's 16 chapters (AM-18b: 477 before
-        // prayers were put back under their own book headings).
-        expect(needNames.length, 480);
+        // 244 book headings in 16 chapters (AM-20: prayers under one
+        // heading are no longer split into "N" and "CHAPTER — N").
+        expect(needNames.length, 244);
         final List<String> missing = <String>[
           for (final String n in needNames)
-            if (ContentL10n.needName(n) == n) n,
+            if (ContentL10n.needName(n) ==
+                (n.contains(' — ') ? n.substring(n.indexOf(' — ') + 3) : n))
+              n,
         ];
         expect(missing, isEmpty);
       });
@@ -95,8 +107,11 @@ void main() {
           expect(d.title, isNot(en.title), reason: d.id);
           expect(d.sections.length, en.sections.length, reason: d.id);
           for (int i = 0; i < d.sections.length; i++) {
-            expect(d.sections[i].paragraphs.length, en.sections[i].paragraphs.length,
-                reason: '${d.id} §$i');
+            expect(
+              d.sections[i].paragraphs.length,
+              en.sections[i].paragraphs.length,
+              reason: '${d.id} §$i',
+            );
           }
           expect(d.url, en.url, reason: 'the source link stays');
         }
@@ -109,8 +124,10 @@ void main() {
         expect(BreathPrayer.all.length, en.length);
         for (int i = 0; i < en.length; i++) {
           // "Jesus," is also Portuguese, so compare the whole prayer.
-          expect('${BreathPrayer.all[i].inhale} ${BreathPrayer.all[i].exhale}',
-              isNot('${en[i].inhale} ${en[i].exhale}'));
+          expect(
+            '${BreathPrayer.all[i].inhale} ${BreathPrayer.all[i].exhale}',
+            isNot('${en[i].inhale} ${en[i].exhale}'),
+          );
           expect(BreathPrayer.all[i].source, isNot(en[i].source));
         }
       });
@@ -124,19 +141,26 @@ void main() {
         expect(legalL10n[code]!['thirdPartyText'], contains('App Store'));
       });
 
-      testWidgets('a devotion says it is in the language, not English only',
-          (WidgetTester tester) async {
+      testWidgets('a devotion says it is in the language, not English only', (
+        WidgetTester tester,
+      ) async {
         Entitlement.instance.debugSet(complete: true);
         addTearDown(Entitlement.instance.debugReset);
-        await tester.pumpWidget(MaterialApp(
-          home: DevotionDetailScreen(devotion: Devotions.byId('pd-litany-loreto')!),
-        ));
+        await tester.pumpWidget(
+          MaterialApp(
+            home: DevotionDetailScreen(
+              devotion: Devotions.byId('pd-litany-loreto')!,
+            ),
+          ),
+        );
         expect(find.byKey(const Key('devotion-language')), findsOneWidget);
         await tester.pumpWidget(const MaterialApp(home: DevotionsScreen()));
         expect(find.byKey(const Key('devotions-english-only')), findsNothing);
-        await tester.pumpWidget(MaterialApp(
-          home: LearnPageScreen(page: LearnPages.byId('examination')!),
-        ));
+        await tester.pumpWidget(
+          MaterialApp(
+            home: LearnPageScreen(page: LearnPages.byId('examination')!),
+          ),
+        );
         expect(find.text(S12.t('shownInEnglishShort')), findsNothing);
         expect(find.text(LearnPages.byId('examination')!.title), findsWidgets);
       });
@@ -149,9 +173,14 @@ void main() {
       r'traduction automatique|tradu[cç][aã]o autom[aá]tica|traduzione automatica',
       caseSensitive: false,
     );
-    expect(label.hasMatch(File('assets/data/content_l10n.json').readAsStringSync()), isFalse);
+    expect(
+      label.hasMatch(File('assets/data/content_l10n.json').readAsStringSync()),
+      isFalse,
+    );
     expect(label.hasMatch(jsonEncode(legalL10n)), isFalse);
-    for (final File f in Directory('lib').listSync(recursive: true).whereType<File>()) {
+    for (final File f in Directory(
+      'lib',
+    ).listSync(recursive: true).whereType<File>()) {
       if (!f.path.endsWith('.dart')) continue;
       // Code comments may say that no such label is shown; shown text may not.
       final String code = f
@@ -162,14 +191,32 @@ void main() {
     }
   });
 
-  test('the widget gallery name and description exist in all five languages', () {
-    final String swift = File('ios/PrayerLifeWidget/WidgetTexts.swift').readAsStringSync();
-    final String widget = File('ios/PrayerLifeWidget/PrayerLifeWidget.swift').readAsStringSync();
-    for (final String code in <String>['en', ...langs]) {
-      expect(RegExp('"$code": \\(name: "[^"]+", description: "[^"]+"\\)').hasMatch(swift), isTrue,
-          reason: code);
-    }
-    expect(widget, contains('.configurationDisplayName(OfferingWidget.gallery.name)'));
-    expect(widget, contains('.description(OfferingWidget.gallery.description)'));
-  });
+  test(
+    'the widget gallery name and description exist in all five languages',
+    () {
+      final String swift = File(
+        'ios/PrayerLifeWidget/WidgetTexts.swift',
+      ).readAsStringSync();
+      final String widget = File(
+        'ios/PrayerLifeWidget/PrayerLifeWidget.swift',
+      ).readAsStringSync();
+      for (final String code in <String>['en', ...langs]) {
+        expect(
+          RegExp(
+            '"$code": \\(name: "[^"]+", description: "[^"]+"\\)',
+          ).hasMatch(swift),
+          isTrue,
+          reason: code,
+        );
+      }
+      expect(
+        widget,
+        contains('.configurationDisplayName(OfferingWidget.gallery.name)'),
+      );
+      expect(
+        widget,
+        contains('.description(OfferingWidget.gallery.description)'),
+      );
+    },
+  );
 }

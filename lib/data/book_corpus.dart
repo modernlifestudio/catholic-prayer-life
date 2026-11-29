@@ -22,7 +22,8 @@ class BookCorpus {
   }
 
   static List<Section> parse(String raw) {
-    final Map<String, dynamic> decoded = jsonDecode(raw) as Map<String, dynamic>;
+    final Map<String, dynamic> decoded =
+        jsonDecode(raw) as Map<String, dynamic>;
     final List<dynamic> prayers = decoded['prayers'] as List<dynamic>;
     final List<String> chapterOrder = <String>[];
     final Map<String, List<Map<String, dynamic>>> byChapter =
@@ -46,9 +47,14 @@ class BookCorpus {
       final List<String> needOrder = <String>[];
       for (final Map<String, dynamic> row in byChapter[chapter]!) {
         final String section = ((row['section'] as String?) ?? chapter).trim();
-        final String base = section.isEmpty || section == chapter ? chapter : section;
+        final String base = section.isEmpty || section == chapter
+            ? chapter
+            : section;
+        // A heading reused from an EARLIER chapter gets a unique internal
+        // key ("Chapter — Heading"); repeats inside one chapter belong to
+        // the same need. Display strips the key prefix (ContentL10n.needName).
         String name = base;
-        if (usedNeedNames.contains(name)) {
+        if (!needs.containsKey(base) && usedNeedNames.contains(base)) {
           name = '$chapter — $base';
         }
         if (!needs.containsKey(name)) {
@@ -80,7 +86,8 @@ class BookCorpus {
   }
 
   static Prayer _prayer(Map<String, dynamic> row, {required String category}) {
-    final String title = ((row['title'] as String?) ?? 'Untitled prayer').trim();
+    final String title = ((row['title'] as String?) ?? 'Untitled prayer')
+        .trim();
     final String text = LibraryText.stripLeadingTitleHeading(
       ((row['text'] as String?) ?? '').trim(),
       title,
@@ -96,13 +103,16 @@ class BookCorpus {
       if (rubric != null && rubric.isNotEmpty) rubric,
       if (about.isNotEmpty) about,
     ].join('\n\n');
-    final Map<String, dynamic>? replacement = row['replacement'] as Map<String, dynamic>?;
+    final Map<String, dynamic>? replacement =
+        row['replacement'] as Map<String, dynamic>?;
     final String? kind = replacement?['kind'] as String?;
-    final String? replacedSource =
-        (kind == 'OURS' || kind == 'PD') ? replacement!['source'] as String? : null;
+    final String? replacedSource = (kind == 'OURS' || kind == 'PD')
+        ? replacement!['source'] as String?
+        : null;
     return Prayer(
       title: title,
-      attribution: replacedSource ?? 'Catholic Prayers: A Prayer for Every Need',
+      attribution:
+          replacedSource ?? 'Catholic Prayers: A Prayer for Every Need',
       replacedSource: replacedSource,
       paragraphs: paragraphs.isEmpty ? <String>[text] : paragraphs,
       aboutText: aboutText,
