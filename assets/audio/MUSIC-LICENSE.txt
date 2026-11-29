@@ -1,3 +1,7 @@
+Music for "A moment with Jesus" (all bundled, looped, no download).
+Licence pages and Commons API metadata saved 29 Nov 2026 in docs/licences/music/.
+Rule: composition public domain AND recording public domain or CC0. No CC BY / CC BY-SA.
+
 gymnopedie1.m4a
 Music: Erik Satie (1866-1925), Gymnopedie No. 1 ("Lent et douloureux", 1888), solo piano.
 Composition: public domain (composer died 1925).
@@ -5,5 +9,29 @@ Recording: Robin Alciatore, released via Musopen (musopen.com); marked public do
 on Wikimedia Commons (category PD-author):
 https://commons.wikimedia.org/wiki/File:Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg
 Musopen asks for credit and that its recordings are not sold on their own. Here the
-recording is background music in an app feature, credited in Settings > About.
+recording is background music in an app feature, credited in Settings > Acknowledgements.
 Converted 25 Nov 2026: mono AAC 64 kbps, 2 s fade in, 5 s fade out, full length (3:04), looped.
+
+bach_prelude_c.m4a
+Music: Johann Sebastian Bach (1685-1750), Prelude No. 1 in C major, BWV 846 (Well-Tempered Clavier, Book 1).
+Composition: public domain. Recording: Kimiko Ishizaka (2015), CC0 1.0 Universal Public Domain Dedication.
+https://commons.wikimedia.org/wiki/File:Kimiko_Ishizaka_-_Bach_-_Well-Tempered_Clavier,_Book_1_-_01_Prelude_No._1_in_C_major,_BWV_846.ogg
+Source file SHA-1 520967d5e00d780e1e9ff6344dbbf0bf414530c1 (3,574,637 bytes). Project site: https://www.welltemperedclavier.org/
+Converted 29 Nov 2026: mono AAC 64 kbps 44.1 kHz, loudness -27 LUFS, 2 s fade in, 5 s fade out, full length (2:43), looped.
+
+goldberg_aria.m4a
+Music: J. S. Bach, Goldberg Variations BWV 988, Aria.
+Composition: public domain. Recording: Kimiko Ishizaka, The Open Goldberg Variations (2012), CC0 1.0.
+https://commons.wikimedia.org/wiki/File:Kimiko_Ishizaka_-_01_-_Aria.ogg
+Source file SHA-1 dc04bd23c1bcbac792f37e1fa5472146634a1fdb (5,690,264 bytes).
+Commons notes its licence review is pending; the project site states the recording is "free of
+copyright (all uses allowed)": https://www.opengoldbergvariations.org/ (saved copy in docs/licences/music/).
+Used in place of the Chopin Nocturne Op. 9 No. 2, whose Musopen source page returned 404 (28 Nov 2026).
+Converted 29 Nov 2026: mono AAC 64 kbps 44.1 kHz, loudness -27 LUFS, 2 s fade in, 5 s fade out, full length (5:00), looped.
+
+veni_sancte_spiritus.m4a
+Music: Veni Sancte Spiritus, Sequence of Pentecost, Gregorian chant (medieval; public domain).
+Recording: Membeth, "own work" (11 Aug 2010), released into the public domain by the copyright holder.
+https://commons.wikimedia.org/wiki/File:Veni.sancte.spiritus.ogg
+Source file SHA-1 56d9778c0c2d7f53460558f5f5349fd7fec977ee (2,418,909 bytes).
+Converted 29 Nov 2026: mono AAC 64 kbps 44.1 kHz, loudness -27 LUFS, 2 s fade in, 5 s fade out, full length (2:37), looped.

@@ -377,14 +377,46 @@ class LovedOnes extends StatelessWidget {
   }
 }
 
-/// Plays the bundled Satie recording through the native AudioBridge (iOS).
+/// One bundled, looped track for "A moment with Jesus". Every recording is
+/// public domain or CC0 (see assets/audio/MUSIC-LICENSE.txt).
+class MusicTrack {
+  const MusicTrack(this.id, this.asset, this.nameKey);
+  final String id;
+  final String asset;
+  final String nameKey;
+  String get name => V12.t(nameKey);
+}
+
+/// Plays a bundled track on a loop through the native AudioBridge (iOS).
 class GentleMusic {
   const GentleMusic._();
   static const MethodChannel _ch = MethodChannel('prayerlife/audio');
-  static const String asset = 'assets/audio/gymnopedie1.m4a';
-  static Future<void> play() async {
+  static const List<MusicTrack> tracks = <MusicTrack>[
+    MusicTrack('satie', 'assets/audio/gymnopedie1.m4a', 'trackSatie'),
+    MusicTrack('bach', 'assets/audio/bach_prelude_c.m4a', 'trackBach'),
+    MusicTrack('goldberg', 'assets/audio/goldberg_aria.m4a', 'trackGoldberg'),
+    MusicTrack('veni', 'assets/audio/veni_sancte_spiritus.m4a', 'trackVeni'),
+  ];
+  static const String _trackKey = 'moment_track';
+
+  /// The Satie recording, the only track before 1.2.0.
+  static String get asset => tracks.first.asset;
+
+  static MusicTrack get current {
+    final String? id = AppStorage.getStr(_trackKey);
+    return tracks.firstWhere((MusicTrack t) => t.id == id, orElse: () => tracks.first);
+  }
+
+  static void choose(MusicTrack track) => AppStorage.setStr(_trackKey, track.id);
+
+  @visibleForTesting
+  static final List<String> debugPlayed = <String>[];
+
+  static Future<void> play([MusicTrack? track]) async {
+    final String chosen = (track ?? current).asset;
+    debugPlayed.add(chosen);
     try {
-      await _ch.invokeMethod<bool>('play', <String, Object>{'asset': asset});
+      await _ch.invokeMethod<bool>('play', <String, Object>{'asset': chosen});
     } catch (_) {}
   }
 
@@ -402,7 +434,10 @@ class MomentScreen extends StatefulWidget {
 
   /// Starts at once (used by the debug screenshot hook to check the music).
   final bool autostart;
-  static const List<int> minutes = <int>[5, 10, 15, 30, 60];
+  static const List<int> minutes = <int>[5, 10, 15, 30, 60, infinite];
+
+  /// No end time: the clock counts up until the user taps End.
+  static const int infinite = 0;
   static const String _musicKey = 'moment_music';
 
   static Route<void> route() => MaterialPageRoute<void>(builder: (_) => const MomentScreen());
@@ -459,10 +494,35 @@ class _MomentScreenState extends State<MomentScreen> with SingleTickerProviderSt
     setState(() => _music = on);
   }
 
+  bool get _endless => _minutes == MomentScreen.infinite;
+
+  Future<void> _pickTrack() async {
+    final MusicTrack? chosen = await showModalBottomSheet<MusicTrack>(
+      context: context,
+      builder: (BuildContext context) => SafeArea(
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: <Widget>[
+            for (final MusicTrack t in GentleMusic.tracks)
+              ListTile(
+                key: Key('moment-track-${t.id}'),
+                title: Text(t.name),
+                trailing: t.id == GentleMusic.current.id ? const Icon(Icons.check, size: 18) : null,
+                onTap: () => Navigator.pop(context, t),
+              ),
+          ],
+        ),
+      ),
+    );
+    if (chosen == null || !mounted) return;
+    GentleMusic.choose(chosen);
+    setState(() {});
+  }
+
   void _start() {
     setState(() {
       _done = false;
-      _left = Duration(minutes: _minutes);
+      _left = _endless ? Duration.zero : Duration(minutes: _minutes);
       _timer = Timer.periodic(const Duration(seconds: 1), (_) => _tick());
     });
     if (_music && _complete) GentleMusic.play();
@@ -471,6 +531,10 @@ class _MomentScreenState extends State<MomentScreen> with SingleTickerProviderSt
   void _tick() {
     if (!mounted) return;
     setState(() {
+      if (_endless) {
+        _left += const Duration(seconds: 1);
+        return;
+      }
       _left -= const Duration(seconds: 1);
       if (_left <= Duration.zero) _finish(done: true);
     });
@@ -486,7 +550,9 @@ class _MomentScreenState extends State<MomentScreen> with SingleTickerProviderSt
 
   String get _clock {
     final int s = _left.inSeconds;
-    return '${s ~/ 60}:${(s % 60).toString().padLeft(2, '0')}';
+    final String ss = (s % 60).toString().padLeft(2, '0');
+    if (s >= 3600) return '${s ~/ 3600}:${(s % 3600 ~/ 60).toString().padLeft(2, '0')}:$ss';
+    return '${s ~/ 60}:$ss';
   }
 
   @override
@@ -553,7 +619,7 @@ class _MomentScreenState extends State<MomentScreen> with SingleTickerProviderSt
           for (final int m in MomentScreen.minutes)
             ChoiceChip(
               key: Key('moment-$m'),
-              label: Text(V12.t('minutes', <Object>[m])),
+              label: Text(m == MomentScreen.infinite ? V12.t('momentInfinite') : V12.t('minutes', <Object>[m])),
               selected: _minutes == m,
               showCheckmark: false,
               backgroundColor: AppColors.paper,
@@ -569,10 +635,28 @@ class _MomentScreenState extends State<MomentScreen> with SingleTickerProviderSt
         key: const Key('moment-music'),
         contentPadding: EdgeInsets.zero,
         title: Text(V12.t('momentMusic'), style: AppTextStyles.body),
-        subtitle: Text(V12.t('momentMusicCredit'), style: AppTextStyles.label.copyWith(color: AppColors.greyWarm)),
+        subtitle: _music && _complete
+            ? null
+            : Text(V12.t('momentMusicCredit'), style: AppTextStyles.label.copyWith(color: AppColors.greyWarm)),
         value: _music && _complete,
         onChanged: _toggleMusic,
       ),
+      if (_music && _complete)
+        InkWell(
+          key: const Key('moment-track'),
+          onTap: _pickTrack,
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(minHeight: 44),
+            child: Row(
+              children: <Widget>[
+                Icon(Icons.music_note_outlined, size: 18, color: AppColors.greyWarm),
+                const SizedBox(width: AppSpacing.gap8),
+                Expanded(child: Text(GentleMusic.current.name, style: AppTextStyles.label.copyWith(color: AppColors.ink))),
+                Icon(Icons.expand_more, size: 20, color: AppColors.greyWarm),
+              ],
+            ),
+          ),
+        ),
       const SizedBox(height: AppSpacing.gap8),
       SizedBox(
         width: double.infinity,
