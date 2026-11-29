@@ -2958,3 +2958,10 @@ Failures (kept in English):
 ## 1.2.0 public-domain devotions (English only)
 
 9 devotions (4 litanies, the Stations of the Cross, 4 novenas) were added in English only, as printed in their 1883–1899 sources. They are not translated. In other languages the app shows the notice "These devotions are in English only, as printed in their source." Sources: /workspace/aso/devotions-sources.md. The 8 new UI strings (devotions*) are machine translations, reviewed: no.
+
+## AM-18c (29 Nov 2026): cpl-0301 Angel of God
+Previously kept in English (back-translation recall low because the English is the rhymed Raccolta version). Now given in each language's standard traditional form of the Latin *Angele Dei* (medieval; vernacular forms traditional, no copyright holder), shown with the "traditional form" line (src T):
+- es: Ángel de Dios, que eres mi custodio, pues la bondad divina me ha encomendado a ti, ilumíname, guárdame, rígeme y gobiérname. Amén.
+- fr: Ange de Dieu, qui es mon gardien, et à qui j’ai été confié par la bonté divine, éclaire-moi, défends-moi, conduis-moi et dirige-moi. Amen.
+- pt: Santo Anjo do Senhor, meu zeloso guardador, se a ti me confiou a piedade divina, sempre me rege, me guarda, me governa e me ilumina. Amém.
+- it: Angelo di Dio, che sei il mio custode, illumina, custodisci, reggi e governa me, che ti fui affidato dalla pietà celeste. Amen. (as in the Catechism of Pius X, 1912)
