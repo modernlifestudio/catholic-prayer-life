@@ -66,8 +66,9 @@ void main() {
       setUp(() => UiCopy.debugSystemCode = code);
 
       test('every chapter topic heading is translated', () {
-        // 477 topic entries in the book's 16 chapters (234 distinct headings).
-        expect(needNames.length, 477);
+        // 480 topic entries in the book's 16 chapters (AM-18b: 477 before
+        // prayers were put back under their own book headings).
+        expect(needNames.length, 480);
         final List<String> missing = <String>[
           for (final String n in needNames)
             if (ContentL10n.needName(n) == n) n,

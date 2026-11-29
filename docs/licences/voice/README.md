@@ -36,4 +36,4 @@ a rights-flagged id (`lib/data/rights_flags.dart`).
 
 ## Spot-check
 
-Every rendered clip was transcribed on the box with faster-whisper base.en (float32) and compared with the prayer text (`asr-spot-check.csv`): 664 clips, mean word error 1.5%, highest 0.20, with differences only on proper names and "Saint". No render was garbled. Ten prayers were left out because the corpus text itself contains extraction debris (`voice-exclusions.csv`); they use the device voice.
+Every rendered clip was transcribed on the box with faster-whisper base.en (float32) and compared with the prayer text (`asr-spot-check.csv`): 664 clips, mean word error 1.5%, highest 0.20, with differences only on proper names and "Saint". No render was garbled. The ten prayers first left out because the corpus text contained extraction debris were corrected from the source PDF on 29 Nov 2026 (AM-18b), re-rendered and re-checked with every other prayer whose English text changed (64 clips); no prayer is excluded now (`voice-exclusions.csv` is empty).

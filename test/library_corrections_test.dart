@@ -23,9 +23,9 @@ void main() {
     expect(blob.contains('both shoulder,'), isFalse);
     expect(blob.contains('one’s forehead, torso and both shoulders'), isTrue);
     expect(blob.contains('1.The Apostles'), isFalse);
-    expect(blob.contains('1. The Apostles'), isTrue);
+    expect(blob.contains('"title": "The Apostles’ Creed"'), isTrue);
     expect(blob.contains('1.The Nicene'), isFalse);
-    expect(blob.contains('1. The Nicene'), isTrue);
+    expect(blob.contains('"title": "The Nicene Creed"'), isTrue);
     expect(blob.contains('detail into the rosary'), isFalse);
     expect(blob.contains('pray the rosary properly'), isFalse);
     expect(blob.contains('prayed to the Rosary'), isFalse);

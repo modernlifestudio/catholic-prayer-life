@@ -12,6 +12,7 @@ import 'package:catholic_prayer/data/prayer_l10n.dart';
 import 'package:catholic_prayer/data/prayer_repository.dart';
 import 'package:catholic_prayer/data/watch_sync.dart';
 import 'package:catholic_prayer/models/intention.dart';
+import 'package:catholic_prayer/models/need.dart';
 import 'package:catholic_prayer/models/prayer.dart';
 import 'package:catholic_prayer/models/section.dart';
 
@@ -100,7 +101,14 @@ void main() {
       final Section loss = library.firstWhere((Section s) => s.name.contains('LOSS'));
       final String lossSub = PrayerL10n.sectionSubtitle(loss, essential: false);
       expect(lossSub.toLowerCase(), isNot(contains('automátic')));
-      expect(lossSub, contains('inglés'));
+      // AM-18b: every LOSS prayer is translated now, so the line is fully Spanish.
+      expect(lossSub, 'Del libro.');
+      final Section partly = library.firstWhere((Section s) => s.needs
+          .expand((Need n) => n.prayers)
+          .any((Prayer q) => !PrayerL10n.isTranslated(q)));
+      final String partlySub = PrayerL10n.sectionSubtitle(partly, essential: false);
+      expect(partlySub.toLowerCase(), isNot(contains('automátic')));
+      expect(partlySub, contains('inglés'));
       final Section work = library.firstWhere((Section s) => s.name.contains('WORK'));
       expect(
         PrayerL10n.sectionSubtitle(work, essential: false).toLowerCase(),

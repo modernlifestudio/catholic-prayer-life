@@ -131,7 +131,12 @@ class PrayerL10n {
     final int total = all.length;
     final int done = all.where(isTranslated).length;
     if (done == 0) return UiCopy.tr('sectionInEnglish', section.subtitle);
-    if (done == total) return section.subtitle;
+    if (done == total) {
+      // Every prayer is translated: the book line in the reader's language.
+      return section.subtitle == 'From the book.'
+          ? '${UiCopy.tr('fromTheBook', 'From the book')}.'
+          : section.subtitle;
+    }
     return S12.t('sectionPartly', <Object>[done, total]);
   }
 

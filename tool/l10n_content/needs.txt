@@ -232,3 +232,9 @@ Prayer for Pentecost|Oración de Pentecostés|Prière pour la Pentecôte|Oraçã
 Prayer for Ordinary Time|Oración para el tiempo ordinario|Prière pour le temps ordinaire|Oração para o tempo comum|Preghiera per il tempo ordinario
 Prayer for All Saints’ Day|Oración para el día de Todos los Santos|Prière pour la Toussaint|Oração para o dia de Todos os Santos|Preghiera per la solennità di Tutti i Santi
 Prayer for All Souls’ Day|Oración para el día de los Fieles Difuntos|Prière pour le jour des défunts|Oração para o dia de Fiéis Defuntos|Preghiera per la Commemorazione dei defunti
+Prayer for Patience|Oración por la paciencia|Prière pour la patience|Oração pela paciência|Preghiera per la pazienza
+Prayer for Overthinking|Oración cuando se piensa demasiado|Prière quand on rumine trop|Oração quando se pensa demais|Preghiera quando si pensa troppo
+Prayer for Recovery|Oración por la recuperación|Prière pour la guérison|Oração pela recuperação|Preghiera per la guarigione
+Prayer for Repentance|Oración de arrepentimiento|Prière de repentir|Oração de arrependimento|Preghiera di pentimento
+Prayer After Adoration|Oración después de la adoración|Prière après l’adoration|Oração depois da adoração|Preghiera dopo l’adorazione
+Prayer for Catechists|Oración por los catequistas|Prière pour les catéchistes|Oração pelos catequistas|Preghiera per i catechisti

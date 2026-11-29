@@ -234,7 +234,13 @@
    "Prayer for Pentecost": "Oración de Pentecostés",
    "Prayer for Ordinary Time": "Oración para el tiempo ordinario",
    "Prayer for All Saints’ Day": "Oración para el día de Todos los Santos",
-   "Prayer for All Souls’ Day": "Oración para el día de los Fieles Difuntos"
+   "Prayer for All Souls’ Day": "Oración para el día de los Fieles Difuntos",
+   "Prayer for Patience": "Oración por la paciencia",
+   "Prayer for Overthinking": "Oración cuando se piensa demasiado",
+   "Prayer for Recovery": "Oración por la recuperación",
+   "Prayer for Repentance": "Oración de arrepentimiento",
+   "Prayer After Adoration": "Oración después de la adoración",
+   "Prayer for Catechists": "Oración por los catequistas"
   },
   "fr": {
    "The Sign of the Cross": "Le signe de la croix",
@@ -470,7 +476,13 @@
    "Prayer for Pentecost": "Prière pour la Pentecôte",
    "Prayer for Ordinary Time": "Prière pour le temps ordinaire",
    "Prayer for All Saints’ Day": "Prière pour la Toussaint",
-   "Prayer for All Souls’ Day": "Prière pour le jour des défunts"
+   "Prayer for All Souls’ Day": "Prière pour le jour des défunts",
+   "Prayer for Patience": "Prière pour la patience",
+   "Prayer for Overthinking": "Prière quand on rumine trop",
+   "Prayer for Recovery": "Prière pour la guérison",
+   "Prayer for Repentance": "Prière de repentir",
+   "Prayer After Adoration": "Prière après l’adoration",
+   "Prayer for Catechists": "Prière pour les catéchistes"
   },
   "pt": {
    "The Sign of the Cross": "O sinal da cruz",
@@ -706,7 +718,13 @@
    "Prayer for Pentecost": "Oração do Pentecostes",
    "Prayer for Ordinary Time": "Oração para o tempo comum",
    "Prayer for All Saints’ Day": "Oração para o dia de Todos os Santos",
-   "Prayer for All Souls’ Day": "Oração para o dia de Fiéis Defuntos"
+   "Prayer for All Souls’ Day": "Oração para o dia de Fiéis Defuntos",
+   "Prayer for Patience": "Oração pela paciência",
+   "Prayer for Overthinking": "Oração quando se pensa demais",
+   "Prayer for Recovery": "Oração pela recuperação",
+   "Prayer for Repentance": "Oração de arrependimento",
+   "Prayer After Adoration": "Oração depois da adoração",
+   "Prayer for Catechists": "Oração pelos catequistas"
   },
   "it": {
    "The Sign of the Cross": "Il segno della croce",
@@ -942,7 +960,13 @@
    "Prayer for Pentecost": "Preghiera per la Pentecoste",
    "Prayer for Ordinary Time": "Preghiera per il tempo ordinario",
    "Prayer for All Saints’ Day": "Preghiera per la solennità di Tutti i Santi",
-   "Prayer for All Souls’ Day": "Preghiera per la Commemorazione dei defunti"
+   "Prayer for All Souls’ Day": "Preghiera per la Commemorazione dei defunti",
+   "Prayer for Patience": "Preghiera per la pazienza",
+   "Prayer for Overthinking": "Preghiera quando si pensa troppo",
+   "Prayer for Recovery": "Preghiera per la guarigione",
+   "Prayer for Repentance": "Preghiera di pentimento",
+   "Prayer After Adoration": "Preghiera dopo l’adorazione",
+   "Prayer for Catechists": "Preghiera per i catechisti"
   }
  },
  "learn": {
@@ -3873,7 +3897,7 @@
       "paragraphs": [
        "[Se reza todos los días.]",
        "Oh Virgen purísima, concebida sin pecado y desde el primer instante toda hermosa y sin mancha; oh gloriosa María, llena de gracia y Madre de mi Dios, Reina de los ángeles y de los hombres: te venero humildemente como Madre de mi Salvador, pues él me ha enseñado, con la estima, el respeto y la sumisión que te tuvo, qué honores y qué homenajes debo rendirte. Dígnate, te suplico, aceptar esta novena que te consagro. Tú eres el refugio seguro de los pecadores arrepentidos, y por eso puedo con razón acudir a ti; tú eres la Madre de misericordia, y por eso no puedes dejar de enternecerte ante mis miserias; tú, después de Jesucristo, eres toda mi esperanza; no puede, pues, dejar de agradarte la tierna confianza que tengo en ti. Hazme digno de ser llamado hijo tuyo, para que pueda decirte con confianza: muestra que eres Madre.",
-       "Aquí se rezan nueve avemarías y un gloria, y después la siguiente"
+       "Aquí se rezan nueve avemarías y un gloria, y después la siguiente:"
       ]
      },
      {
@@ -3881,7 +3905,7 @@
       "paragraphs": [
        "El 29 de noviembre",
        "Mírame a tus santísimos pies, oh Virgen inmaculada. Me alegro muchísimo contigo de que desde toda la eternidad hayas sido elegida para ser Madre del Verbo eterno y preservada del pecado original. Doy gracias y bendigo a la Santísima Trinidad por haberte enriquecido con estos privilegios en tu concepción, y te suplico humildemente que me alcances la gracia de vencer los tristes efectos que el pecado original ha causado en mí. ¡Ah!, haz que los venza y que nunca más deje de amar a mi Dios.",
-       "Aquí se reza la letanía de la Santísima Virgen, o el siguiente"
+       "Aquí se reza la letanía de la Santísima Virgen, o el siguiente:"
       ]
      },
      {
@@ -4913,7 +4937,7 @@
       "paragraphs": [
        "[À dire chaque jour.]",
        "Ô Vierge très pure, conçue sans péché et, dès le premier instant, toute belle et sans tache ; ô glorieuse Marie, pleine de grâce et Mère de mon Dieu, Reine des anges et des hommes : je vous vénère humblement comme la Mère de mon Sauveur, car il m’a appris, par l’estime, le respect et la soumission qu’il vous a montrés, quels honneurs et quels hommages je dois vous rendre. Daignez, je vous en supplie, accepter cette neuvaine que je vous consacre. Vous êtes le refuge assuré des pécheurs repentants, et je puis donc à juste titre recourir à vous ; vous êtes la Mère de miséricorde, et vous ne pouvez donc rester insensible à mes misères ; vous êtes, après Jésus-Christ, toute mon espérance ; vous ne pouvez donc qu’agréer la tendre confiance que j’ai en vous. Rendez-moi digne d’être appelé votre enfant, afin que je puisse vous dire avec confiance : montrez-vous notre Mère.",
-       "On dit ici neuf Je vous salue, Marie et un Gloire au Père, puis la prière suivante"
+       "On dit ici neuf Je vous salue, Marie et un Gloire au Père, puis la prière suivante :"
       ]
      },
      {
@@ -4921,7 +4945,7 @@
       "paragraphs": [
        "Le 29 novembre",
        "Me voici à vos pieds très saints, ô Vierge immaculée. Je me réjouis grandement avec vous de ce que, de toute éternité, vous avez été choisie pour être la Mère du Verbe éternel et préservée du péché originel. Je remercie et bénis la très sainte Trinité de vous avoir enrichie de ces privilèges dans votre conception, et je vous supplie humblement de m’obtenir la grâce de vaincre les tristes effets que le péché originel a produits en moi. Ah ! rendez-moi capable de les vaincre et de ne jamais cesser d’aimer mon Dieu.",
-       "On dit ici les litanies de la Sainte Vierge, ou l’hymne suivante"
+       "On dit ici les litanies de la Sainte Vierge, ou l’hymne suivante :"
       ]
      },
      {
@@ -5953,7 +5977,7 @@
       "paragraphs": [
        "[Reza-se todos os dias.]",
        "Ó Virgem puríssima, concebida sem pecado e, desde o primeiro instante, toda bela e sem mancha; ó gloriosa Maria, cheia de graça e Mãe do meu Deus, Rainha dos anjos e dos homens: venero-vos humildemente como Mãe do meu Salvador, pois ele me ensinou, pela estima, pelo respeito e pela submissão que vos mostrou, que honras e que homenagens vos devo prestar. Dignai-vos, vos suplico, aceitar esta novena que vos consagro. Vós sois o refúgio seguro dos pecadores arrependidos, e por isso posso com razão recorrer a vós; sois a Mãe de misericórdia, e por isso não podeis deixar de vos enternecer com as minhas misérias; sois, depois de Jesus Cristo, toda a minha esperança; não podeis, pois, deixar de vos agradar da terna confiança que tenho em vós. Tornai-me digno de ser chamado vosso filho, para que vos possa dizer com confiança: mostrai que sois Mãe.",
-       "Rezam-se aqui nove Ave-Marias e um Glória ao Pai, e depois a seguinte"
+       "Rezam-se aqui nove Ave-Marias e um Glória ao Pai, e depois a seguinte:"
       ]
      },
      {
@@ -5961,7 +5985,7 @@
       "paragraphs": [
        "29 de novembro",
        "Eis-me aos vossos santíssimos pés, ó Virgem imaculada. Alegro-me imensamente convosco por terdes sido escolhida desde toda a eternidade para Mãe do Verbo eterno e preservada do pecado original. Dou graças e bendigo a Santíssima Trindade por vos ter enriquecido com estes privilégios na vossa conceição, e suplico-vos humildemente que me alcanceis a graça de vencer os tristes efeitos que o pecado original produziu em mim. Ah! fazei que os vença e que nunca mais deixe de amar o meu Deus.",
-       "Reza-se aqui a ladainha de Nossa Senhora, ou o seguinte"
+       "Reza-se aqui a ladainha de Nossa Senhora, ou o seguinte:"
       ]
      },
      {
@@ -6993,7 +7017,7 @@
       "paragraphs": [
        "[Da dirsi ogni giorno.]",
        "O Vergine purissima, concepita senza peccato e, fin dal primo istante, tutta bella e senza macchia; o gloriosa Maria, piena di grazia e Madre del mio Dio, Regina degli angeli e degli uomini: ti venero umilmente come Madre del mio Salvatore, poiché egli mi ha insegnato, con la stima, il rispetto e la sottomissione che ebbe verso di te, quali onori e quali omaggi io ti debba rendere. Degnati, ti supplico, di accettare questa novena che ti consacro. Tu sei il rifugio sicuro dei peccatori pentiti, e perciò posso a buon diritto ricorrere a te; tu sei la Madre di misericordia, e perciò non puoi non intenerirti per le mie miserie; tu, dopo Gesù Cristo, sei tutta la mia speranza; non puoi dunque non gradire la tenera fiducia che ho in te. Rendimi degno di essere chiamato tuo figlio, perché possa dirti con fiducia: mostrati Madre.",
-       "Si recitano qui nove Ave Maria e un Gloria al Padre, e poi la seguente"
+       "Si recitano qui nove Ave Maria e un Gloria al Padre, e poi la seguente:"
       ]
      },
      {
@@ -7001,7 +7025,7 @@
       "paragraphs": [
        "Il 29 novembre",
        "Eccomi ai tuoi santissimi piedi, o Vergine immacolata. Mi rallegro grandemente con te perché fin dall’eternità sei stata eletta a essere Madre del Verbo eterno e preservata dal peccato originale. Ringrazio e benedico la santissima Trinità per averti arricchita di questi privilegi nella tua concezione, e ti supplico umilmente di ottenermi la grazia di vincere i tristi effetti che il peccato originale ha prodotto in me. Deh, fa’ che io li vinca e che non cessi mai più di amare il mio Dio.",
-       "Si recitano qui le litanie della Beata Vergine, o il seguente"
+       "Si recitano qui le litanie della Beata Vergine, o il seguente:"
       ]
      },
      {

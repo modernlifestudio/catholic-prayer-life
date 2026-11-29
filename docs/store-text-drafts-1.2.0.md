@@ -23,7 +23,7 @@ New in 1.2:
 • Scripture for today from the Douay-Rheims Bible, with a link to the day's Mass readings. The saint or feast of the day with a traditional prayer, and the Pope's prayer intention for the month with a link.
 • Confession and Mass: an examination of conscience, how to go to Confession, coming back to the Church, and before and after Mass. Written in our own words from the Catechism, Vatican documents and bishops' conferences, with a link to each source.
 • A moment with Jesus: a lit candle and a quiet 5-minute timer (longer times and gentle music with Prayer Life Complete). A breath prayer for busy days.
-• Listen reads 654 English prayers in a natural-sounding voice built into the app, so it works offline; other prayers use your device's voice.
+• Listen reads 664 English prayers in a natural-sounding voice built into the app, so it works offline; other prayers use your device's voice.
 • Share a prayer as an image card with the app's name and App Store link, together with the text.
 • A moment with Jesus now has an Infinite timer and four pieces of gentle music to choose from: Satie, two by Bach and the chant Veni Sancte Spiritus (with Prayer Life Complete).
 • Family (with Prayer Life Complete): spin to choose who leads tonight, then gentle prompts. Names stay on your phone.
@@ -50,7 +50,7 @@ Novedades de la 1.2:
 • La Escritura del día (Biblia Douay-Rheims, en inglés), con enlace a las lecturas de la Misa. El santo o la fiesta del día con una oración tradicional, y la intención de oración del Papa para el mes, con enlace.
 • Confesión y Misa: examen de conciencia, cómo confesarse, volver a la Iglesia, y antes y después de Misa (en inglés). Con nuestras palabras, a partir del Catecismo, documentos del Vaticano y conferencias episcopales, con enlace a cada fuente.
 • Un momento con Jesús: una vela encendida y 5 minutos de silencio (más tiempo y música suave con Prayer Life Complete). Una oración de respiración para los días ajetreados.
-• Escuchar lee 654 oraciones en inglés con una voz natural incluida en la app, así que funciona sin conexión; las demás oraciones usan la voz de tu dispositivo.
+• Escuchar lee 664 oraciones en inglés con una voz natural incluida en la app, así que funciona sin conexión; las demás oraciones usan la voz de tu dispositivo.
 • Comparte una oración como imagen con el nombre de la app y su enlace de la App Store, junto con el texto.
 • Un momento con Jesús ahora tiene un temporizador infinito y cuatro músicas suaves para elegir: Satie, dos obras de Bach y el canto Veni Sancte Spiritus (con Prayer Life Complete).
 • Familia (con Prayer Life Complete): gira para elegir quién dirige hoy y recibe sugerencias. Los nombres se quedan en tu teléfono.
@@ -77,7 +77,7 @@ Nouveautés de la 1.2 :
 • L'Écriture du jour (Bible Douay-Rheims, en anglais), avec un lien vers les lectures de la messe. Le saint ou la fête du jour avec une prière traditionnelle, et l'intention de prière du Pape pour le mois, avec un lien.
 • Confession et messe : examen de conscience, comment se confesser, revenir à l'Église, avant et après la messe (en anglais). Rédigé avec nos mots à partir du Catéchisme, de documents du Vatican et de conférences épiscopales, avec un lien vers chaque source.
 • Un moment avec Jésus : une bougie allumée et 5 minutes de silence (durées plus longues et musique douce avec Prayer Life Complete). Une prière du souffle pour les journées chargées.
-• Écouter lit 654 prières en anglais avec une voix naturelle intégrée à l'app, donc sans connexion ; les autres prières utilisent la voix de votre appareil.
+• Écouter lit 664 prières en anglais avec une voix naturelle intégrée à l'app, donc sans connexion ; les autres prières utilisent la voix de votre appareil.
 • Partagez une prière sous forme d'image avec le nom de l'app et son lien App Store, accompagnée du texte.
 • Un moment avec Jésus propose désormais une durée infinie et quatre musiques douces au choix : Satie, deux pièces de Bach et le chant Veni Sancte Spiritus (avec Prayer Life Complete).
 • Famille (avec Prayer Life Complete) : tournez la roue pour choisir qui guide ce soir, puis quelques idées. Les prénoms restent sur votre téléphone.
@@ -104,7 +104,7 @@ Novidades da 1.2:
 • A Escritura do dia (Bíblia Douay-Rheims, em inglês), com link para as leituras da Missa. O santo ou a festa do dia com uma oração tradicional, e a intenção de oração do Papa para o mês, com link.
 • Confissão e Missa: exame de consciência, como se confessar, voltar à Igreja, e antes e depois da Missa (em inglês). Com nossas palavras, a partir do Catecismo, de documentos do Vaticano e de conferências episcopais, com link para cada fonte.
 • Um momento com Jesus: uma vela acesa e 5 minutos de silêncio (mais tempo e música suave com o Prayer Life Complete). Uma oração da respiração para dias corridos.
-• Ouvir lê 654 orações em inglês com uma voz natural incluída na app, por isso funciona sem internet; as outras orações usam a voz do seu dispositivo.
+• Ouvir lê 664 orações em inglês com uma voz natural incluída na app, por isso funciona sem internet; as outras orações usam a voz do seu dispositivo.
 • Partilhe uma oração como imagem com o nome da app e o link da App Store, junto com o texto.
 • Um momento com Jesus agora tem um temporizador infinito e quatro músicas suaves à escolha: Satie, duas obras de Bach e o canto Veni Sancte Spiritus (com o Prayer Life Complete).
 • Família (com o Prayer Life Complete): gire para escolher quem conduz hoje e receba sugestões. Os nomes ficam no seu telefone.
@@ -131,7 +131,7 @@ Novità della 1.2:
 • La Scrittura del giorno (Bibbia Douay-Rheims, in inglese), con un link alle letture della Messa. Il santo o la festa del giorno con una preghiera tradizionale, e l'intenzione di preghiera del Papa per il mese, con un link.
 • Confessione e Messa: esame di coscienza, come confessarsi, tornare alla Chiesa, prima e dopo la Messa (in inglese). Con parole nostre, dal Catechismo, da documenti vaticani e conferenze episcopali, con un link a ogni fonte.
 • Un momento con Gesù: una candela accesa e 5 minuti di silenzio (tempi più lunghi e musica dolce con Prayer Life Complete). Una preghiera del respiro per le giornate piene.
-• Ascolta legge 654 preghiere in inglese con una voce naturale inclusa nell'app, quindi funziona offline; le altre preghiere usano la voce del dispositivo.
+• Ascolta legge 664 preghiere in inglese con una voce naturale inclusa nell'app, quindi funziona offline; le altre preghiere usano la voce del dispositivo.
 • Condividi una preghiera come immagine con il nome dell'app e il link all'App Store, insieme al testo.
 • Un momento con Gesù ora ha un timer infinito e quattro musiche dolci tra cui scegliere: Satie, due brani di Bach e il canto Veni Sancte Spiritus (con Prayer Life Complete).
 • Famiglia (con Prayer Life Complete): gira la ruota per scegliere chi guida stasera, poi qualche spunto. I nomi restano sul telefono.
@@ -148,7 +148,7 @@ NOTE (29 Nov): Tom said nothing may be labelled as machine translated, in the ap
 
 Apple Watch: App Store Connect needs Apple Watch screenshots once the build contains a watch app; none exist yet (no Mac or watch available here). The watch app is untested on a real watch. The widget is also untested (never compiled in Xcode); widget screenshots are optional.
 
-1.2.0 media (29 Nov, AM-18): the natural voice is a synthetic voice (Kokoro, af_heart) recorded in advance for 654 cleared English prayers only; never call it a human or recorded human voice, and never claim it for Spanish, French, Portuguese or Italian. Share cards: the link on the image is not tappable; the tappable link travels in the text. Music: four tracks (Satie, Bach Prelude in C, Bach Goldberg Aria, Veni Sancte Spiritus chant); music and the Infinite timer are Prayer Life Complete.
+1.2.0 media (29 Nov, AM-18): the natural voice is a synthetic voice (Kokoro, af_heart) recorded in advance for 664 cleared English prayers only; never call it a human or recorded human voice, and never claim it for Spanish, French, Portuguese or Italian. Share cards: the link on the image is not tappable; the tappable link travels in the text. Music: four tracks (Satie, Bach Prelude in C, Bach Goldberg Aria, Veni Sancte Spiritus chant); music and the Infinite timer are Prayer Life Complete.
 
 ## Keywords (proposal only; needs search-term evidence before use)
 Candidates to test in the 100-character field once 1.2.0 is live: rosary, saint of the day, liturgical calendar, daily prayer, evening prayer. No search-volume data has been gathered for these yet (Apple Search Ads keyword volume needs an account with a campaign; not used: no spending).
