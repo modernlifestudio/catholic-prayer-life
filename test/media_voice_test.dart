@@ -193,8 +193,21 @@ void main() {
         expect(V12.t(k), isNot(k), reason: '$code $k');
         expect(V12.t(k).toLowerCase(), isNot(contains('machine')));
       }
-      expect(V12.t('voiceCredit'), contains('Kokoro'));
-      expect(V12.t('voiceCredit'), contains('Apache'));
+      final String credit = V12.t('voiceCredit');
+      expect(credit, contains('Kokoro'));
+      expect(credit, contains('Apache'));
+      expect(credit, contains('hexgrad'));
+      expect(credit, contains('af_heart'));
+      // Neutral licence credit: no AI, synthetic or text-to-speech wording.
+      expect(
+        credit.toLowerCase(),
+        isNot(contains(RegExp(
+          r'synthetic|text-to-speech|texto a voz|texto para fala|'
+          r'synthèse vocale|sintesi vocale|sintética|sintetica|'
+          r'voix de synthèse|neural|machine|\bai\b|'
+          r'artificial intelligence',
+        ))),
+      );
     }
     expect(File('docs/licences/voice/apache-2.0.txt').readAsStringSync(), contains('Apache License'));
     expect(File('docs/licences/voice/kokoro-82m-README.md').readAsStringSync(), contains('license: apache-2.0'));

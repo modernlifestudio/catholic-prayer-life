@@ -19,9 +19,7 @@ Settings: voice `af_heart`, speed 0.92, lang `en-us` (as the Video Maker pipelin
 low shelf 200 Hz +1.5 dB) and loudness −16 LUFS; no echo, no tempo change.
 
 ## Credit shown in the app
-Settings › Acknowledgements (5 languages), English: "Natural voice for English prayers: made with the Kokoro
-text-to-speech model (hexgrad/Kokoro-82M, voice af_heart), Apache License 2.0. It is a synthetic voice, recorded
-in advance and built into the app."
+Settings › Acknowledgements (5 languages), English: "Natural voice for English prayers: Kokoro-82M by hexgrad, voice af_heart, used under the Apache License 2.0."
 
 ## Which texts were voiced
 Allowlist logic (`/workspace/aso/am18-voice/allowlist.csv`, rendered by `render.py`): every English prayer in
