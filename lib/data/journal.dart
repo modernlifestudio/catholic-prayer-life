@@ -89,6 +89,12 @@ class Journal extends ChangeNotifier {
       _write(entries.where((JournalEntry e) => !identical(e, entry) &&
           !(e.at == entry.at && e.text == entry.text)).toList());
 
+  /// Read again from the device after an iCloud merge.
+  void reload() {
+    _cache = null;
+    notifyListeners();
+  }
+
   @visibleForTesting
   void debugReset() => _cache = null;
 }

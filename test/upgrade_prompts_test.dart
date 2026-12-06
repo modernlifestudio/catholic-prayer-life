@@ -7,6 +7,7 @@ import 'package:catholic_prayer/core/app_strings.dart';
 import 'package:catholic_prayer/core/app_strings_l10n.dart';
 import 'package:catholic_prayer/core/entitlement.dart';
 import 'package:catholic_prayer/core/ui_copy.dart';
+import 'package:catholic_prayer/core/unlock_copy.dart';
 import 'package:catholic_prayer/data/book_corpus.dart';
 import 'package:catholic_prayer/data/free_tier.dart';
 import 'package:catholic_prayer/data/prayer_l10n.dart';
@@ -127,7 +128,7 @@ void main() {
       );
     });
 
-    test('at most once a calendar day, then again the next day', () {
+    test('at most once a calendar day; 1.2.1 cap waits until day 3', () {
       expect(
         UpgradePrompt.shouldShow(
           isComplete: false,
@@ -146,6 +147,17 @@ void main() {
           prayersRead: 0,
           lastShownDay: UpgradePrompt.dayKey(day1),
           today: UpgradePrompt.dayKey(day2),
+          paywallSeenThisSession: false,
+        ),
+        isFalse,
+      );
+      expect(
+        UpgradePrompt.shouldShow(
+          isComplete: false,
+          lockedTaps: 3,
+          prayersRead: 0,
+          lastShownDay: UpgradePrompt.dayKey(day1),
+          today: UpgradePrompt.dayKey(day1.add(const Duration(days: 2))),
           paywallSeenThisSession: false,
         ),
         isTrue,
@@ -208,7 +220,67 @@ void main() {
       expect(UpgradePrompt.lastShownDay, UpgradePrompt.dayKey(day1));
       Entitlement.instance.paywallSeenThisSession = false;
       expect(UpgradePrompt.prepareToShow(day1), isFalse);
-      expect(UpgradePrompt.prepareToShow(day2), isTrue);
+      // 1.2.1 cap: not on day 2, yes on day 3.
+      expect(UpgradePrompt.prepareToShow(day2), isFalse);
+      Entitlement.instance.paywallSeenThisSession = false;
+      expect(
+        UpgradePrompt.prepareToShow(day1.add(const Duration(days: 2))),
+        isTrue,
+      );
+    });
+
+    test('1.2.1 cap: days 1, 3 and 7, then weekly', () {
+      for (int i = 0; i < 3; i++) {
+        UpgradePrompt.recordLockedTap(day1);
+      }
+      final List<int> shownOn = <int>[];
+      for (int d = 0; d < 40; d++) {
+        Entitlement.instance.paywallSeenThisSession = false;
+        final DateTime now = day1.add(Duration(days: d));
+        UpgradePrompt.recordPrayerRead(now);
+        if (UpgradePrompt.prepareToShow(now)) shownOn.add(d + 1);
+      }
+      expect(shownOn, <int>[1, 3, 7, 14, 21, 28, 35]);
+      expect(UpgradePrompt.shownCount, 7);
+      expect(UpgradePrompt.firstShownDay, UpgradePrompt.dayKey(day1));
+    });
+
+    test('1.2.1 cap: a prompt shown under 1.2.0 counts as day 1', () {
+      bool allows(int day) => UpgradePrompt.capAllows(
+        firstShownDay: null,
+        lastShownDay: '2026-12-02',
+        shownCount: 0,
+        today: UpgradePrompt.dayKey(DateTime(2026, 12, 1 + day)),
+      );
+      expect(allows(2), isFalse); // 3 Dec = day 2
+      expect(allows(3), isTrue); // 4 Dec = day 3
+      expect(
+        UpgradePrompt.capAllows(
+          firstShownDay: '2026-12-02',
+          lastShownDay: '2026-12-04',
+          shownCount: 2,
+          today: '2026-12-07',
+        ),
+        isFalse, // day 6
+      );
+      expect(
+        UpgradePrompt.capAllows(
+          firstShownDay: '2026-12-02',
+          lastShownDay: '2026-12-04',
+          shownCount: 2,
+          today: '2026-12-08',
+        ),
+        isTrue, // day 7
+      );
+      expect(
+        UpgradePrompt.capAllows(
+          firstShownDay: '2026-12-02',
+          lastShownDay: '2026-12-08',
+          shownCount: 3,
+          today: '2026-12-14',
+        ),
+        isFalse, // 6 days after the last
+      );
     });
   });
 
@@ -240,7 +312,7 @@ void main() {
       expect(find.byKey(const Key('paywall')), findsOneWidget);
       expect(find.text(PrayerL10n.chapter(section.name)), findsWidgets);
       expect(
-        find.text(AppStrings.needPaywallBody(section.prayersInNeeds)),
+        find.text(AppStrings.needPaywallBody(FreeTier.lockedInSection(section))),
         findsOneWidget,
       );
     });
@@ -261,7 +333,7 @@ void main() {
       expect(find.byKey(const Key('paywall')), findsOneWidget);
       expect(find.text(ContentL10n.needName(need.name)), findsWidgets);
       expect(
-        find.text(AppStrings.needPaywallBody(need.prayerCount)),
+        find.text(AppStrings.needPaywallBody(FreeTier.lockedCount(need))),
         findsOneWidget,
       );
       expect(UpgradePrompt.lockedTaps, 1);
@@ -456,24 +528,16 @@ void main() {
       'new upgrade strings exist in all five languages with the same placeholders',
       () {
         const List<String> keys = <String>[
-          'unlockAllOnce',
-          'unlockAll',
           'needUnlock',
-          'needPaywallBody',
           'upgradePromptTitle',
           'upgradePromptBody',
-          'paywallHeadline',
           'onboardBody',
         ];
         final RegExp ph = RegExp(r'\{\d\}');
         final Map<String, Set<String>> english = <String, Set<String>>{
-          'unlockAllOnce': <String>{'{0}', '{1}'},
-          'unlockAll': <String>{'{0}'},
           'needUnlock': <String>{},
-          'needPaywallBody': <String>{'{0}'},
           'upgradePromptTitle': <String>{},
           'upgradePromptBody': <String>{'{0}'},
-          'paywallHeadline': <String>{'{0}'},
           'onboardBody': <String>{'{0}'},
         };
         // English source (via the public API, language en).
@@ -492,12 +556,23 @@ void main() {
               reason: '$code $key',
             );
           }
-          // First paywall bullet carries the count; none of the copy is
-          // labelled as machine translated.
-          expect(table['paywallBullets']!, contains('{0}'));
+          // 1.2.1: the unlock wording lives in UnlockCopy, same placeholders
+          // as English, translated (not English), never labelled machine.
+          for (final String key in UnlockCopy.keys) {
+            final String en = UnlockCopy.raw(key, 'en');
+            final String t = UnlockCopy.raw(key, code);
+            expect(t.trim(), isNotEmpty, reason: '$code $key');
+            expect(t, isNot(en), reason: '$code $key');
+            expect(
+              ph.allMatches(t).map((Match m) => m[0]!).toSet(),
+              ph.allMatches(en).map((Match m) => m[0]!).toSet(),
+              reason: '$code $key',
+            );
+            expect(t.toLowerCase(), isNot(contains('machine')));
+          }
           expect(
-            table['paywallBullets']!.toLowerCase(),
-            isNot(contains('machine')),
+            UnlockCopy.raw('bullets', code).split('\n\n').length,
+            UnlockCopy.raw('bullets', 'en').split('\n\n').length,
           );
           expect(
             table['upgradePromptBody']!.toLowerCase(),

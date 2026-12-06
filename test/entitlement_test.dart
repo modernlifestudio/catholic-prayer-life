@@ -316,21 +316,32 @@ void main() {
       }
     });
 
-    test('1.1.1: only the Essential prayers chapter is always free (21)', () {
+    test('1.2.1: Essential prayers chapter (21) plus the first prayer in every need', () {
+      expect(FreeTier.essentialIds(library).length, 21);
+      final Set<String> firsts = FreeTier.firstInNeedIds(library);
+      int needs = 0;
+      for (final Section s in library) {
+        needs += s.needs.where((Need n) => n.prayers.isNotEmpty).length;
+      }
+      expect(firsts.length, needs);
       final Set<String> free = FreeTier.alwaysFreeIds(library);
-      expect(free.length, 21);
-      expect(free, isNot(contains('cpl-0022')));
-      expect(free, isNot(contains('cpl-0139')));
-      expect(free, isNot(contains('cpl-0613')));
+      expect(free, containsAll(firsts));
+      expect(free, contains('cpl-0022')); // first in Strength
+      expect(free, contains('cpl-0139')); // first in Physical Healing
+      expect(free, isNot(contains('cpl-0023')));
+      expect(free, isNot(contains('cpl-0140')));
+      expect(free, contains('cpl-0613')); // first in Death of a Loved One
+      expect(free, isNot(contains('cpl-0614')));
     });
 
     test('locked outside the free set; prayer of the day always free', () {
-      final Prayer healing1 = byId('cpl-0139');
+      final Prayer healing2 = byId('cpl-0140');
       final Prayer potd = PrayerRepository.prayerForDay(ordinary)!;
       expect(FreeTier.isFree(potd, now: ordinary), isTrue);
-      if (potd.bookId != 'cpl-0139') {
-        expect(FreeTier.isFree(healing1, now: ordinary), isFalse);
+      if (potd.bookId != 'cpl-0140') {
+        expect(FreeTier.isFree(healing2, now: ordinary), isFalse);
       }
+      expect(FreeTier.isFree(byId('cpl-0139'), now: ordinary), isTrue);
     });
 
     test('seasonal sections are no longer free in season (Complete)', () {

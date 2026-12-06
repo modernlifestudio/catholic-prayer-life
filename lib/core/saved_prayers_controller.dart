@@ -51,6 +51,14 @@ class SavedPrayersController extends ChangeNotifier {
     notifyListeners();
   }
 
+  /// Replaces the list after an iCloud merge (already stored).
+  void replaceAll(List<SavedPrayer> saved) {
+    _saved
+      ..clear()
+      ..addAll(saved);
+    super.notifyListeners();
+  }
+
   /// Removes one list row. A manuscript save with the same title is left alone.
   void removeSaved(SavedPrayer row) {
     final int index = _saved.indexWhere((SavedPrayer s) => identical(s, row));

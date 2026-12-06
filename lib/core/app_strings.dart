@@ -3,6 +3,7 @@ import '../v12/strings.dart';
 import 'day_math.dart';
 import 'legal_l10n.dart';
 import 'ui_copy.dart';
+import 'unlock_copy.dart';
 
 class AppStrings {
   const AppStrings._();
@@ -89,24 +90,14 @@ class AppStrings {
     'Lent · Holy Week · Easter, from the book',
   );
 
-  // Prayer Life Complete (paywall copy as approved, exact).
+  // Prayer Life Complete. 1.2.1: the unlock wording lives in
+  // lib/core/unlock_copy.dart so it can be swapped in one place.
   static String get completeTitle =>
       UiCopy.tr('completeTitle', 'Prayer Life Complete');
-  static String paywallHeadline(int count) => UiCopy.tr(
-    'paywallHeadline',
-    'All {0} prayers, for every need. One purchase, yours for good.',
-  ).replaceAll('{0}', '$count');
-  static List<String> paywallBullets(int count) {
-    final List<String> lines = UiCopy.trList('paywallBullets', const <String>[
-      'All {0} prayers from the book, in every need and season',
-      'Unlimited intentions, candles and favourites',
-      'Everything we add later, at no extra cost',
-      'Shared with your family through Family Sharing',
-    ]);
-    return <String>[
-      for (final String line in lines) line.replaceAll('{0}', '$count'),
-    ];
-  }
+  static String paywallHeadline(int count) => UnlockCopy.headline(count);
+  static List<String> paywallBullets(int count) => <String>[
+    for (final String line in UnlockCopy.bullets) line.replaceAll('{0}', '$count'),
+  ];
 
   static String paywallBuy(String displayPrice) => UiCopy.tr(
     'paywallBuy',
@@ -117,19 +108,13 @@ class AppStrings {
   static const String fallbackPrice = '£4.99';
   static String displayPriceOrFallback(String? price) =>
       (price == null || price.isEmpty) ? fallbackPrice : price;
-  static String unlockAllOnce(int count, String price) => UiCopy.tr(
-    'unlockAllOnce',
-    'Unlock all {0} prayers · {1} once',
-  ).replaceAll('{0}', '$count').replaceAll('{1}', price);
-  static String unlockAll(int count) => UiCopy.tr(
-    'unlockAll',
-    'Unlock all {0} prayers',
-  ).replaceAll('{0}', '$count');
+  static String unlockAllOnce(int count, String price) =>
+      UnlockCopy.buttonOnce(count, price);
+  static String unlockAll(int count) => UnlockCopy.button(count);
   static String get needUnlock => UiCopy.tr('needUnlock', 'Unlock');
-  static String needPaywallBody(int count) => UiCopy.tr(
-    'needPaywallBody',
-    'These {0} prayers, and every other need in the book, are in Prayer Life Complete.',
-  ).replaceAll('{0}', '$count');
+  /// Lead line on the sheet opened from a need or chapter; [locked] counts
+  /// only the prayers there that are locked.
+  static String needPaywallBody(int locked) => UnlockCopy.needLead(locked);
   static String get upgradePromptTitle => UiCopy.tr(
     'upgradePromptTitle',
     'The rest of the book is here when you are ready',
@@ -149,14 +134,8 @@ class AppStrings {
     'paywallFooter',
     'One-time purchase, charged to your Apple Account. No subscription and no renewal.',
   );
-  static String get lockedSheetTitle => UiCopy.tr(
-    'lockedSheetTitle',
-    'This prayer is part of Prayer Life Complete',
-  );
-  static String get lockedSheetBody => UiCopy.tr(
-    'lockedSheetBody',
-    "You can still pray today's prayer and the essential Catholic prayers for free.",
-  );
+  static String get lockedSheetTitle => UnlockCopy.lockFallback;
+  static String get lockedSheetBody => UnlockCopy.lockBody;
   static String get secondIntentionPrompt => UiCopy.tr(
     'secondIntentionPrompt',
     'Keep more than one intention with Prayer Life Complete.',
@@ -442,7 +421,7 @@ class AppStrings {
   static String get privacyPolicyText =>
       _legal('privacyPolicyText', "Privacy Policy – Catholic Prayer Life");
   static String get effective => _legal('effective', "Effective date:");
-  static String get date => _legal('date', " December 1, 2026");
+  static String get date => _legal('date', " December 6, 2026");
   static String get personalInformation => _legal(
     'personalInformation',
     "Catholic Prayer Life (the App) is published by Modern Life (we, us, our). This policy explains how the App handles your information. In short: we do not collect your personal information.",
@@ -451,7 +430,7 @@ class AppStrings {
   static String get summary => _legal('summary', "Summary");
   static String get summaryText => _legal(
     'summaryText',
-    "- The App does not require an account or sign-in.\n- We do not collect, store on our servers, sell, or share your personal information.\n- The App contains no advertising, analytics, or tracking.\n- Everything you create in the App stays on your device.",
+    "- The App does not require an account or sign-in.\n- We do not collect, store on our servers, sell, or share your personal information.\n- The App contains no advertising, analytics, or tracking.\n- Everything you create in the App stays on your device and, if Sync with iCloud is on, in your own iCloud account.",
   );
 
   static String get informationCollect =>
@@ -465,7 +444,7 @@ class AppStrings {
       _legal('informationStored', "Information stored on your device");
   static String get informationStoredText => _legal(
     'informationStoredText',
-    "To work as you would expect, the App stores the following only on your device:",
+    "To work as you would expect, the App stores the following on your device and, if Sync with iCloud is on, in your own iCloud account:",
   );
 
   static String get savedPrayers => _legal('savedPrayers', "Saved prayers");
@@ -496,7 +475,7 @@ class AppStrings {
 
   static String get thisInformation => _legal(
     'thisInformation',
-    "This information is never sent to us or to any third party. It remains on your device until you delete it within the App or delete the App. Depending on your device settings, it may be included in your own device backups (for example, iCloud or Google backup), which are controlled by you and by Apple or Google under their own terms.",
+    "This information is never sent to us or to any third party. If Sync with iCloud is on (it is on unless you turn it off in Settings), your saved prayers, intentions, candles, notes, family names and journal are also kept in your own iCloud account using Apple's iCloud key-value storage, so they come back on a new iPhone or after you reinstall the App. We cannot see or access that copy; Apple holds it under its own terms. Turn Sync with iCloud off to stop syncing. Otherwise the information remains on your device until you delete it within the App or delete the App. Depending on your device settings, it may also be included in your own device backups (for example, iCloud or Google backup), which are controlled by you and by Apple or Google under their own terms.",
   );
 
   static String get pleaseRemember => _legal(

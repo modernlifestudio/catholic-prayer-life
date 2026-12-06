@@ -108,7 +108,7 @@ class _SectionDetailScreenState extends State<SectionDetailScreen> {
                             key: const Key('section-unlock'),
                             onTap: () => _openUnlock(
                               leadTitle: PrayerL10n.chapter(section.name),
-                              count: section.prayersInNeeds,
+                              count: FreeTier.lockedInSection(section),
                             ),
                             child: Text(
                               AppStrings.needUnlock,

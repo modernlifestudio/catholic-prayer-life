@@ -8,6 +8,7 @@ import '../data/free_tier.dart';
 import '../widgets/paywall_sheet.dart';
 import '../widgets/primary_button.dart';
 import '../core/app_strings.dart';
+import '../core/unlock_copy.dart';
 import '../data/prayer_l10n.dart';
 import '../data/prayer_share.dart';
 import '../data/review_prompt.dart';
@@ -138,12 +139,25 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
 
   bool get _currentLocked => !_isEmpty && _isLocked(_current);
 
+  /// 1.2.1: "The other N prayers in “need” are in Prayer Life Complete"
+  /// when opened from one of the book's needs (N counts only the locked
+  /// prayers there); the general line for lists the app put together.
+  String get _lockTitle {
+    final Need? need = FreeTier.bookNeed(widget.need);
+    if (need == null) return UnlockCopy.lockFallback;
+    return UnlockCopy.lockTitle(
+      needName: ContentL10n.needName(need.name)
+          .replaceFirst(RegExp(r'^\d+\.\s+'), ''),
+      locked: FreeTier.lockedCount(need),
+    );
+  }
+
   Future<void> _unlock() async {
     _speech.stop();
     await PaywallSheet.show(
       context,
       leadTitle: ContentL10n.needName(widget.need.name),
-      leadBody: AppStrings.needPaywallBody(widget.need.prayerCount),
+      leadBody: AppStrings.needPaywallBody(FreeTier.lockedCount(widget.need)),
     );
   }
 
@@ -566,7 +580,8 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
               const SizedBox(width: AppSpacing.gap8),
               Expanded(
                 child: Text(
-                  AppStrings.lockedSheetTitle,
+                  _lockTitle,
+                  key: const Key('locked-title'),
                   style: AppTextStyles.heading,
                 ),
               ),

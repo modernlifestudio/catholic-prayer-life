@@ -5,10 +5,14 @@ import '../v12/extras.dart';
 import 'prayer_repository.dart';
 
 /// What stays free without Prayer Life Complete (1.1.1; 1.2.0 adds the
-/// prayer offered with Today in the Church).
+/// prayer offered with Today in the Church; 1.2.1 adds the first prayer in
+/// every need).
 ///
-/// Free, always: the prayer of the day and the whole Essential prayers
-/// chapter. One intention (so one candle). Search, browsing and titles stay
+/// Free, always: the prayer of the day, the whole Essential prayers
+/// chapter, and the first prayer listed in every need of the book. Freedom
+/// is decided per prayer (book id), so a prayer is free or locked the same
+/// way wherever it appears; being first in one need never opens the other
+/// prayers of any need. One intention (so one candle). Search, browsing and titles stay
 /// free; locked rows show a lock. Favourites need Complete; favourites saved
 /// under 1.1.0 stay visible and are never deleted.
 /// Accessibility (read-aloud, text size, dark mode, Sanctuary), reminders,
@@ -44,8 +48,27 @@ class FreeTier {
     return _cached;
   }
 
+  /// The Essential prayers chapter (the first chapter), in full, plus the
+  /// first prayer listed in every need (1.2.1).
+  static Set<String> alwaysFreeIds(List<Section> sections) =>
+      <String>{...essentialIds(sections), ...firstInNeedIds(sections)};
+
+  /// 1.2.1: the first prayer listed in each need of the book. Only the first
+  /// placement counts; the rest of the need stays locked.
+  static Set<String> firstInNeedIds(List<Section> sections) {
+    final Set<String> out = <String>{};
+    for (final Section s in sections) {
+      for (final Need n in s.needs) {
+        if (n.prayers.isEmpty) continue;
+        final String? id = n.prayers.first.bookId;
+        if (id != null && id.isNotEmpty) out.add(id);
+      }
+    }
+    return out;
+  }
+
   /// The Essential prayers chapter (the first chapter), in full.
-  static Set<String> alwaysFreeIds(List<Section> sections) {
+  static Set<String> essentialIds(List<Section> sections) {
     final Set<String> out = <String>{};
     for (int s = 0; s < sections.length; s++) {
       final bool essential =
@@ -65,6 +88,50 @@ class FreeTier {
 
   static bool canAddFavourite({required int current, required bool complete}) =>
       complete || current < freeFavourites;
+
+  /// How many prayers in [need] a free user would find locked.
+  static int lockedCount(Need need, {DateTime? now, List<Section>? library}) {
+    int n = 0;
+    for (final Prayer p in need.prayers) {
+      if (!isFree(p, now: now, library: library)) n++;
+    }
+    return n;
+  }
+
+  /// How many prayers in [section] a free user would find locked.
+  static int lockedInSection(
+    Section section, {
+    DateTime? now,
+    List<Section>? library,
+  }) {
+    int n = 0;
+    for (final Need need in section.needs) {
+      n += lockedCount(need, now: now, library: library);
+    }
+    return n;
+  }
+
+  /// The book's own need with this name and these prayers, or null when
+  /// [need] is a list the app put together (search, hubs, seasons).
+  static Need? bookNeed(Need need, {List<Section>? library}) {
+    for (final Section s in library ?? PrayerRepository.activeSections) {
+      for (final Need n in s.needs) {
+        if (n.name != need.name || n.prayers.length != need.prayers.length) {
+          continue;
+        }
+        bool same = true;
+        for (int i = 0; i < n.prayers.length; i++) {
+          if (n.prayers[i].bookId != need.prayers[i].bookId ||
+              n.prayers[i].title != need.prayers[i].title) {
+            same = false;
+            break;
+          }
+        }
+        if (same) return n;
+      }
+    }
+    return null;
+  }
 
   /// True when a free user would find at least one locked prayer in [need].
   static bool needIsLocked(Need need, {DateTime? now, List<Section>? library}) {

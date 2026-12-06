@@ -19,6 +19,8 @@ import 'models/section.dart';
 import 'screens/saved_screen.dart';
 import 'screens/section_detail_screen.dart';
 import 'data/app_storage.dart';
+import 'data/cloud_sync.dart';
+import 'data/journal.dart';
 import 'data/notification_service.dart';
 import 'data/prayer_repository.dart';
 import 'data/watch_sync.dart';
@@ -82,6 +84,7 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
     });
     _intentions.addListener(_pushWatch);
     Entitlement.instance.addListener(_pushWatch);
+    CloudSync.instance.onApplied = _onCloudMerge;
     AppRefresh.tick.addListener(_onRefresh);
     DayClock.instance.date.addListener(_onNewDay);
     DayClock.instance.start();
@@ -116,6 +119,17 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
   /// the watch labels in the new language.
   void _onRefresh() => _rebuildAll();
 
+  /// Another device changed something in iCloud: show the merged data.
+  void _onCloudMerge(Set<String> changed) {
+    if (!mounted) return;
+    if (changed.contains('saved')) _saved.replaceAll(AppStorage.loadSaved());
+    if (changed.contains('intentions')) {
+      _intentions.replaceAll(AppStorage.loadIntentions());
+    }
+    if (changed.contains('journal')) Journal.instance.reload();
+    if (changed.contains('kv') || changed.contains('intentions')) _rebuildAll();
+  }
+
   /// Keeps the Apple Watch companion current (phone → watch only, on-device).
   void _pushWatch() {
     WatchSync.push(
@@ -134,6 +148,9 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
 
   @override
   void dispose() {
+    if (CloudSync.instance.onApplied == _onCloudMerge) {
+      CloudSync.instance.onApplied = null;
+    }
     AppRefresh.tick.removeListener(_onRefresh);
     DayClock.instance.date.removeListener(_onNewDay);
     DayClock.instance.stop();

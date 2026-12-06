@@ -74,6 +74,14 @@ class IntentionsController extends ChangeNotifier {
     return o[index % o.length];
   }
 
+  /// Replaces the list after an iCloud merge (already stored).
+  void replaceAll(List<Intention> items) {
+    _items
+      ..clear()
+      ..addAll(items);
+    super.notifyListeners();
+  }
+
   void remove(String name) {
     final int before = _items.length;
     _items.removeWhere((Intention i) => i.name == name);

@@ -45,6 +45,17 @@ class AppStorage {
       _prefs?.getString(key) ?? _mem[key] as String?;
 
   static void setStr(String key, String? value) {
+    setStrQuiet(key, value);
+    _notify(key);
+  }
+
+  /// 1.2.1: told about every write of user content (iCloud sync listens).
+  static void Function(String key)? onWrite;
+
+  static void _notify(String key) => onWrite?.call(key);
+
+  /// Writes without telling [onWrite] (used when applying an iCloud merge).
+  static void setStrQuiet(String key, String? value) {
     _mem[key] = value;
     if (value == null) {
       _prefs?.remove(key);
@@ -52,6 +63,25 @@ class AppStorage {
       _prefs?.setString(key, value);
     }
   }
+
+  /// Keys currently holding a string value that start with [prefix].
+  static Set<String> keysWithPrefix(String prefix) {
+    final Set<String> out = <String>{};
+    final SharedPreferences? prefs = _prefs;
+    if (prefs != null) {
+      for (final String k in prefs.getKeys()) {
+        if (k.startsWith(prefix) && prefs.get(k) is String) out.add(k);
+      }
+    }
+    _mem.forEach((String k, Object? v) {
+      if (k.startsWith(prefix) && v is String) out.add(k);
+      if (k.startsWith(prefix) && v == null) out.remove(k);
+    });
+    return out;
+  }
+
+  static const String savedKey = _savedKey;
+  static const String intentionsKey = _intentionsKey;
 
   static bool getFlag(String key, {bool fallback = false}) =>
       _prefs?.getBool(key) ?? _mem[key] as bool? ?? fallback;
@@ -124,7 +154,11 @@ class AppStorage {
         for (final SavedPrayer p in prayers) p.toJson(),
       ]),
     );
+    _notify(_savedKey);
   }
+
+  /// The stored JSON of [key] straight from the device store.
+  static String? rawPref(String key) => _prefs?.getString(key);
 
   static List<Intention> loadIntentions() {
     final String? raw = _prefs?.getString(_intentionsKey);
@@ -164,6 +198,7 @@ class AppStorage {
           },
       ]),
     );
+    _notify(_intentionsKey);
   }
 
   /// Null until the user has flipped the switch at least once.

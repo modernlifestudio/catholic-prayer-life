@@ -4,6 +4,7 @@ import 'core/entitlement.dart';
 import 'data/app_storage.dart';
 import 'data/book_corpus.dart';
 import 'data/church_calendar.dart';
+import 'data/cloud_sync.dart';
 import 'data/notification_service.dart';
 import 'data/prayer_l10n.dart';
 import 'data/content_l10n.dart';
@@ -23,6 +24,9 @@ class AppBootstrap {
   /// reaches runApp, falling back to defaults if a step fails.
   static Future<void> prepare() async {
     await _guard(AppStorage.init);
+    // 1.2.1: merge with the user's own iCloud before anything is shown, so
+    // a reinstalled app opens with its saved prayers and intentions.
+    await _guard(CloudSync.instance.start, timeout: const Duration(seconds: 3));
     // The Pope's intentions feed cached on the device (no network here).
     IntentionsFeed.loadCached();
     await _guard(NotificationService.instance.init);

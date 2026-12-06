@@ -155,7 +155,16 @@ void main() {
         await tester.pumpAndSettle();
         expect(
           find.text(
-            "You can still pray today's prayer and the essential Catholic prayers for free.",
+            "The first prayer in every need is free, along with today's prayer and the essential Catholic prayers. Unlock the rest once, with no subscription.",
+          ),
+          findsOneWidget,
+        );
+        // 1.2.1: the need's first prayer is free, so the title counts the rest.
+        expect(FreeTier.isFree(healing.prayers.first), isTrue);
+        expect(i, greaterThan(0));
+        expect(
+          find.text(
+            'The other ${FreeTier.lockedCount(healing)} prayers in “Prayer for Physical Healing” are in Prayer Life Complete',
           ),
           findsOneWidget,
         );
@@ -356,7 +365,7 @@ void main() {
         );
         expect(
           AppStrings.paywallBullets(PrayerRepository.uniquePrayerCount).length,
-          4,
+          5,
         );
         expect(AppStrings.needs.length, AppStrings.needsEn.length);
         expect(

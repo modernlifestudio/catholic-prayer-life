@@ -17,8 +17,6 @@ appStringsL10n = <String, Map<String, String>>{
     'lentEasterTitle': 'Cuaresma y Pascua',
     'lentEasterCardMeta': 'Cuaresma · Semana Santa · Pascua, del libro',
     'completeTitle': 'Prayer Life Complete',
-    'paywallHeadline':
-        'Todas las {0} oraciones, para cada necesidad. Una sola compra, para siempre.',
     'paywallBuyLoading': 'Desbloquearlo todo',
     'paywallBuy': 'Desbloquearlo todo por {0}',
     'paywallUnavailable':
@@ -27,9 +25,6 @@ appStringsL10n = <String, Map<String, String>>{
     'paywallDismiss': 'Ahora no',
     'paywallFooter':
         'Compra única, cargada a tu cuenta de Apple. Sin suscripción y sin renovación.',
-    'lockedSheetTitle': 'Esta oración forma parte de Prayer Life Complete',
-    'lockedSheetBody':
-        'Puedes seguir rezando gratis la oración del día y las oraciones católicas esenciales.',
     'secondIntentionPrompt':
         'Guarda más de una intención con Prayer Life Complete.',
     'moreFavouritesPrompt': 'Guarda favoritas con Prayer Life Complete.',
@@ -38,11 +33,7 @@ appStringsL10n = <String, Map<String, String>>{
         'Todas las oraciones, intenciones y velas ilimitadas. {0}, una sola vez.',
     'settingsCardBodyNoPrice':
         'Todas las oraciones, intenciones y velas ilimitadas. Una sola vez.',
-    'unlockAllOnce': 'Desbloquear las {0} oraciones · {1}, una sola vez',
-    'unlockAll': 'Desbloquear las {0} oraciones',
     'needUnlock': 'Desbloquear',
-    'needPaywallBody':
-        'Estas {0} oraciones, y todas las demás necesidades del libro, forman parte de Prayer Life Complete.',
     'upgradePromptTitle': 'El resto del libro está aquí cuando quieras',
     'upgradePromptBody':
         'Prayer Life Complete desbloquea las {0} oraciones, para cada necesidad, con una sola compra. Sin suscripción.',
@@ -180,8 +171,6 @@ appStringsL10n = <String, Map<String, String>>{
     'weekdays': 'Lunes,Martes,Miércoles,Jueves,Viernes,Sábado,Domingo',
     'months':
         'enero,febrero,marzo,abril,mayo,junio,julio,agosto,septiembre,octubre,noviembre,diciembre',
-    'paywallBullets':
-        'Todas las {0} oraciones del libro, para cada necesidad y tiempo litúrgico\n\nIntenciones, velas y favoritas ilimitadas\n\nTodo lo que añadamos después, sin coste adicional\n\nCompartido con tu familia mediante En familia',
     'needs':
         'Ansiedad\n\nDuelo\n\nSanación\n\nDiscernimiento\n\nGratitud\n\nProtección',
     'aboutPageBody':
@@ -257,8 +246,6 @@ appStringsL10n = <String, Map<String, String>>{
     'lentEasterTitle': 'Carême et Pâques',
     'lentEasterCardMeta': 'Carême · Semaine sainte · Pâques, du livre',
     'completeTitle': 'Prayer Life Complete',
-    'paywallHeadline':
-        'Toutes les {0} prières, pour chaque besoin. Un seul achat, pour de bon.',
     'paywallBuyLoading': 'Tout débloquer',
     'paywallBuy': 'Tout débloquer pour {0}',
     'paywallUnavailable':
@@ -267,9 +254,6 @@ appStringsL10n = <String, Map<String, String>>{
     'paywallDismiss': 'Plus tard',
     'paywallFooter':
         'Achat unique, facturé sur votre compte Apple. Aucun abonnement, aucun renouvellement.',
-    'lockedSheetTitle': 'Cette prière fait partie de Prayer Life Complete',
-    'lockedSheetBody':
-        'Vous pouvez toujours prier gratuitement la prière du jour et les prières catholiques essentielles.',
     'secondIntentionPrompt':
         'Gardez plus d’une intention avec Prayer Life Complete.',
     'moreFavouritesPrompt':
@@ -279,11 +263,7 @@ appStringsL10n = <String, Map<String, String>>{
         'Toutes les prières, intentions et bougies illimitées. {0}, une seule fois.',
     'settingsCardBodyNoPrice':
         'Toutes les prières, intentions et bougies illimitées. Une seule fois.',
-    'unlockAllOnce': 'Débloquer les {0} prières · {1}, une seule fois',
-    'unlockAll': 'Débloquer les {0} prières',
     'needUnlock': 'Débloquer',
-    'needPaywallBody':
-        'Ces {0} prières, et tous les autres besoins du livre, font partie de Prayer Life Complete.',
     'upgradePromptTitle':
         'Le reste du livre est là, pour quand vous le voudrez',
     'upgradePromptBody':
@@ -422,8 +402,6 @@ appStringsL10n = <String, Map<String, String>>{
     'weekdays': 'Lundi,Mardi,Mercredi,Jeudi,Vendredi,Samedi,Dimanche',
     'months':
         'janvier,février,mars,avril,mai,juin,juillet,août,septembre,octobre,novembre,décembre',
-    'paywallBullets':
-        'Toutes les {0} prières du livre, pour chaque besoin et chaque temps liturgique\n\nIntentions, bougies et favoris illimités\n\nTout ce que nous ajouterons plus tard, sans frais supplémentaires\n\nPartagé avec votre famille grâce au Partage familial',
     'needs':
         'Anxiété\n\nDeuil\n\nGuérison\n\nDiscernement\n\nGratitude\n\nProtection',
     'aboutPageBody':
@@ -501,8 +479,6 @@ appStringsL10n = <String, Map<String, String>>{
     'lentEasterTitle': 'Quaresma e Páscoa',
     'lentEasterCardMeta': 'Quaresma · Semana Santa · Páscoa, do livro',
     'completeTitle': 'Prayer Life Complete',
-    'paywallHeadline':
-        'Todas as {0} orações, para cada necessidade. Uma única compra, para sempre.',
     'paywallBuyLoading': 'Desbloquear tudo',
     'paywallBuy': 'Desbloquear tudo por {0}',
     'paywallUnavailable':
@@ -511,9 +487,6 @@ appStringsL10n = <String, Map<String, String>>{
     'paywallDismiss': 'Agora não',
     'paywallFooter':
         'Compra única, cobrada na sua conta Apple. Sem assinatura e sem renovação.',
-    'lockedSheetTitle': 'Esta oração faz parte do Prayer Life Complete',
-    'lockedSheetBody':
-        'Você ainda pode rezar gratuitamente a oração do dia e as orações católicas essenciais.',
     'secondIntentionPrompt':
         'Guarde mais de uma intenção com o Prayer Life Complete.',
     'moreFavouritesPrompt': 'Salve favoritas com o Prayer Life Complete.',
@@ -522,11 +495,7 @@ appStringsL10n = <String, Map<String, String>>{
         'Todas as orações, intenções e velas ilimitadas. {0}, uma única vez.',
     'settingsCardBodyNoPrice':
         'Todas as orações, intenções e velas ilimitadas. Uma única vez.',
-    'unlockAllOnce': 'Desbloquear as {0} orações · {1}, uma única vez',
-    'unlockAll': 'Desbloquear as {0} orações',
     'needUnlock': 'Desbloquear',
-    'needPaywallBody':
-        'Estas {0} orações, e todas as outras necessidades do livro, fazem parte do Prayer Life Complete.',
     'upgradePromptTitle': 'O resto do livro está aqui, para quando você quiser',
     'upgradePromptBody':
         'O Prayer Life Complete desbloqueia as {0} orações, para cada necessidade, com uma única compra. Sem assinatura.',
@@ -665,8 +634,6 @@ appStringsL10n = <String, Map<String, String>>{
         'Segunda-feira,Terça-feira,Quarta-feira,Quinta-feira,Sexta-feira,Sábado,Domingo',
     'months':
         'janeiro,fevereiro,março,abril,maio,junho,julho,agosto,setembro,outubro,novembro,dezembro',
-    'paywallBullets':
-        'Todas as {0} orações do livro, para cada necessidade e tempo litúrgico\n\nIntenções, velas e favoritas ilimitadas\n\nTudo o que adicionarmos depois, sem custo extra\n\nCompartilhado com sua família pelo Compartilhamento Familiar',
     'needs':
         'Ansiedade\n\nLuto\n\nCura\n\nDiscernimento\n\nGratidão\n\nProteção',
     'aboutPageBody':
@@ -743,8 +710,6 @@ appStringsL10n = <String, Map<String, String>>{
     'lentEasterTitle': 'Quaresima e Pasqua',
     'lentEasterCardMeta': 'Quaresima · Settimana Santa · Pasqua, dal libro',
     'completeTitle': 'Prayer Life Complete',
-    'paywallHeadline':
-        'Tutte le {0} preghiere, per ogni bisogno. Un solo acquisto, per sempre.',
     'paywallBuyLoading': 'Sblocca tutto',
     'paywallBuy': 'Sblocca tutto a {0}',
     'paywallUnavailable':
@@ -753,9 +718,6 @@ appStringsL10n = <String, Map<String, String>>{
     'paywallDismiss': 'Non ora',
     'paywallFooter':
         'Acquisto unico, addebitato sul tuo account Apple. Nessun abbonamento e nessun rinnovo.',
-    'lockedSheetTitle': 'Questa preghiera fa parte di Prayer Life Complete',
-    'lockedSheetBody':
-        'Puoi sempre pregare gratis la preghiera del giorno e le preghiere cattoliche essenziali.',
     'secondIntentionPrompt':
         'Tieni più di un’intenzione con Prayer Life Complete.',
     'moreFavouritesPrompt': 'Salva i preferiti con Prayer Life Complete.',
@@ -764,11 +726,7 @@ appStringsL10n = <String, Map<String, String>>{
         'Tutte le preghiere, intenzioni e candele illimitate. {0}, una volta sola.',
     'settingsCardBodyNoPrice':
         'Tutte le preghiere, intenzioni e candele illimitate. Una volta sola.',
-    'unlockAllOnce': 'Sblocca le {0} preghiere · {1}, una volta sola',
-    'unlockAll': 'Sblocca le {0} preghiere',
     'needUnlock': 'Sblocca',
-    'needPaywallBody':
-        'Queste {0} preghiere, e ogni altro bisogno del libro, fanno parte di Prayer Life Complete.',
     'upgradePromptTitle': 'Il resto del libro è qui, quando vorrai',
     'upgradePromptBody':
         'Prayer Life Complete sblocca le {0} preghiere, per ogni bisogno, con un solo acquisto. Nessun abbonamento.',
@@ -906,8 +864,6 @@ appStringsL10n = <String, Map<String, String>>{
     'weekdays': 'Lunedì,Martedì,Mercoledì,Giovedì,Venerdì,Sabato,Domenica',
     'months':
         'gennaio,febbraio,marzo,aprile,maggio,giugno,luglio,agosto,settembre,ottobre,novembre,dicembre',
-    'paywallBullets':
-        'Tutte le {0} preghiere del libro, per ogni bisogno e tempo liturgico\n\nIntenzioni, candele e preferiti illimitati\n\nTutto ciò che aggiungeremo in futuro, senza costi extra\n\nCondiviso con la tua famiglia tramite In famiglia',
     'needs':
         'Ansia\n\nLutto\n\nGuarigione\n\nDiscernimento\n\nGratitudine\n\nProtezione',
     'aboutPageBody':

@@ -15,6 +15,8 @@ import '../core/app_strings.dart';
 import '../core/app_text_styles.dart';
 import '../core/text_scale_controller.dart';
 import '../core/ui_copy.dart';
+import '../core/icloud_copy.dart';
+import '../data/cloud_sync.dart';
 import '../data/app_storage.dart';
 import '../data/prayer_repository.dart';
 import '../data/notification_service.dart';
@@ -363,6 +365,23 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       trailing: AppSwitch(
                         value: AppStorage.naturalVoice,
                         onChanged: _setNaturalVoice,
+                      ),
+                    ),
+                    ListenableBuilder(
+                      listenable: CloudSync.instance,
+                      builder: (BuildContext context, _) => SettingsRow(
+                        ICloudCopy.row,
+                        key: const Key('icloud-row'),
+                        subtitle: CloudSync.instance.tooLarge.isEmpty
+                            ? ICloudCopy.sub
+                            : '${ICloudCopy.sub}\n${ICloudCopy.tooLarge}',
+                        onTap: () =>
+                            CloudSync.instance.setEnabled(!CloudSync.enabled),
+                        trailing: AppSwitch(
+                          key: const Key('icloud-switch'),
+                          value: CloudSync.enabled,
+                          onChanged: CloudSync.instance.setEnabled,
+                        ),
                       ),
                     ),
                     SettingsRow(

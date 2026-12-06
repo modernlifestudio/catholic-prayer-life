@@ -10,6 +10,7 @@ import WatchConnectivity
   private var entitlementBridge: EntitlementBridge?
   private var watchBridge: WatchBridge?
   private var audioBridge: AudioBridge?
+  private var cloudBridge: CloudKeyValueBridge?
 
   override func application(
     _ application: UIApplication,
@@ -33,6 +34,9 @@ import WatchConnectivity
     }
     if let registrar = engineBridge.pluginRegistry.registrar(forPlugin: "PrayerLifeAudioBridge") {
       audioBridge = AudioBridge(registrar: registrar)
+    }
+    if let registrar = engineBridge.pluginRegistry.registrar(forPlugin: "PrayerLifeCloudBridge") {
+      cloudBridge = CloudKeyValueBridge(messenger: registrar.messenger())
     }
   }
 }
@@ -404,6 +408,77 @@ final class AudioBridge: NSObject {
     } catch {
       NSLog("PrayerLifeAudio play error %@", String(describing: error))
       return false
+    }
+  }
+}
+
+/// iCloud key-value storage for the user's own prayer life (channel
+/// "prayerlife/icloud", 1.2.1). The merge rules live in Dart
+/// (lib/data/cloud_sync.dart, unit-tested); this side only reads and writes
+/// NSUbiquitousKeyValueStore and reports changes made on other devices.
+/// Only keys starting with "pl.sync." are touched.
+final class CloudKeyValueBridge: NSObject {
+  private static let prefix = "pl.sync."
+  private let channel: FlutterMethodChannel
+  private let store = NSUbiquitousKeyValueStore.default
+
+  init(messenger: FlutterBinaryMessenger) {
+    channel = FlutterMethodChannel(name: "prayerlife/icloud", binaryMessenger: messenger)
+    super.init()
+    channel.setMethodCallHandler { [weak self] call, result in
+      guard let bridge = self else {
+        result(FlutterMethodNotImplemented)
+        return
+      }
+      bridge.handle(call, result: result)
+    }
+    NotificationCenter.default.addObserver(
+      self,
+      selector: #selector(externalChange(_:)),
+      name: NSUbiquitousKeyValueStore.didChangeExternallyNotification,
+      object: store
+    )
+    // Ask iCloud for anything newer; changes arrive via the notification.
+    store.synchronize()
+  }
+
+  deinit {
+    NotificationCenter.default.removeObserver(self)
+  }
+
+  private func handle(_ call: FlutterMethodCall, result: @escaping FlutterResult) {
+    let args = call.arguments as? [String: Any]
+    switch call.method {
+    case "getAll":
+      let keys = (args?["keys"] as? [String] ?? []).filter { $0.hasPrefix(Self.prefix) }
+      var out: [String: String] = [:]
+      for key in keys {
+        if let value = store.string(forKey: key) { out[key] = value }
+      }
+      result(out)
+    case "setAll":
+      let values = args?["values"] as? [String: String] ?? [:]
+      for (key, value) in values where key.hasPrefix(Self.prefix) {
+        store.set(value, forKey: key)
+      }
+      result(store.synchronize())
+    default:
+      result(FlutterMethodNotImplemented)
+    }
+  }
+
+  @objc private func externalChange(_ note: Notification) {
+    let reason = note.userInfo?[NSUbiquitousKeyValueStoreChangeReasonKey] as? Int ?? -1
+    let keys = note.userInfo?[NSUbiquitousKeyValueStoreChangedKeysKey] as? [String] ?? []
+    let label: String
+    switch reason {
+    case NSUbiquitousKeyValueStoreQuotaViolationChange: label = "quota"
+    case NSUbiquitousKeyValueStoreAccountChange: label = "account"
+    case NSUbiquitousKeyValueStoreInitialSyncChange: label = "initial"
+    default: label = "server"
+    }
+    DispatchQueue.main.async { [weak self] in
+      self?.channel.invokeMethod("changed", arguments: ["reason": label, "keys": keys])
     }
   }
 }
