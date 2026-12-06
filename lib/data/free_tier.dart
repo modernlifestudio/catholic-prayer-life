@@ -5,14 +5,14 @@ import '../v12/extras.dart';
 import 'prayer_repository.dart';
 
 /// What stays free without Prayer Life Complete (1.1.1; 1.2.0 adds the
-/// prayer offered with Today in the Church; 1.2.1 adds the first prayer in
-/// every need).
+/// prayer offered with Today in the Church; 1.2.1-chapters adds the first
+/// prayer listed in every chapter).
 ///
 /// Free, always: the prayer of the day, the whole Essential prayers
-/// chapter, and the first prayer listed in every need of the book. Freedom
+/// chapter, and the first prayer listed in every chapter of the book. Freedom
 /// is decided per prayer (book id), so a prayer is free or locked the same
-/// way wherever it appears; being first in one need never opens the other
-/// prayers of any need. One intention (so one candle). Search, browsing and titles stay
+/// way wherever it appears; being first in one chapter never opens the other
+/// prayers of that chapter. One intention (so one candle). Search, browsing and titles stay
 /// free; locked rows show a lock. Favourites need Complete; favourites saved
 /// under 1.1.0 stay visible and are never deleted.
 /// Accessibility (read-aloud, text size, dark mode, Sanctuary), reminders,
@@ -49,19 +49,22 @@ class FreeTier {
   }
 
   /// The Essential prayers chapter (the first chapter), in full, plus the
-  /// first prayer listed in every need (1.2.1).
+  /// first prayer listed in every chapter (1.2.1-chapters).
   static Set<String> alwaysFreeIds(List<Section> sections) =>
-      <String>{...essentialIds(sections), ...firstInNeedIds(sections)};
+      <String>{...essentialIds(sections), ...firstInChapterIds(sections)};
 
-  /// 1.2.1: the first prayer listed in each need of the book. Only the first
-  /// placement counts; the rest of the need stays locked.
-  static Set<String> firstInNeedIds(List<Section> sections) {
+  /// 1.2.1-chapters: the first prayer listed in each chapter of the book.
+  /// Only that first placement counts; the rest of the chapter stays locked.
+  static Set<String> firstInChapterIds(List<Section> sections) {
     final Set<String> out = <String>{};
     for (final Section s in sections) {
       for (final Need n in s.needs) {
         if (n.prayers.isEmpty) continue;
         final String? id = n.prayers.first.bookId;
-        if (id != null && id.isNotEmpty) out.add(id);
+        if (id != null && id.isNotEmpty) {
+          out.add(id);
+          break;
+        }
       }
     }
     return out;

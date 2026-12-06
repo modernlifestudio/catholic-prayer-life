@@ -316,21 +316,21 @@ void main() {
       }
     });
 
-    test('1.2.1: Essential prayers chapter (21) plus the first prayer in every need', () {
+    test('1.2.1-chapters: Essential prayers chapter (21) plus the first prayer in every chapter', () {
       expect(FreeTier.essentialIds(library).length, 21);
-      final Set<String> firsts = FreeTier.firstInNeedIds(library);
-      int needs = 0;
-      for (final Section s in library) {
-        needs += s.needs.where((Need n) => n.prayers.isNotEmpty).length;
-      }
-      expect(firsts.length, needs);
+      final Set<String> firsts = FreeTier.firstInChapterIds(library);
+      expect(firsts.length, library.length);
+      expect(firsts, hasLength(16));
       final Set<String> free = FreeTier.alwaysFreeIds(library);
+      expect(free, hasLength(36));
       expect(free, containsAll(firsts));
+      expect(free, contains('cpl-0001')); // first in Essential prayers
       expect(free, contains('cpl-0022')); // first in Strength
-      expect(free, contains('cpl-0139')); // first in Physical Healing
+      expect(free, contains('cpl-0139')); // first in Physical Healing / Healing chapter
       expect(free, isNot(contains('cpl-0023')));
       expect(free, isNot(contains('cpl-0140')));
-      expect(free, contains('cpl-0613')); // first in Death of a Loved One
+      expect(free, isNot(contains('cpl-0142'))); // first of a later Healing need
+      expect(free, contains('cpl-0613')); // first in the Times of Loss chapter
       expect(free, isNot(contains('cpl-0614')));
     });
 

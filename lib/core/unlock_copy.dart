@@ -28,11 +28,11 @@ class UnlockCopy {
       'lockNeedOne': 'The other prayer in “{1}” is in Prayer Life Complete',
       'lockFallback': 'This prayer is part of Prayer Life Complete',
       'lockBody':
-          "The first prayer in every need is free, along with today's prayer and the essential Catholic prayers. Unlock the rest once, with no subscription.",
+          "The first prayer in every chapter is free, along with today's prayer and the essential Catholic prayers. Unlock the rest once, with no subscription.",
       'needLeadMany':
-          'The first prayer in every need is free. The other {0} prayers here, and every other need in the book, are in Prayer Life Complete.',
+          'The first prayer in every chapter is free. {0} prayers here, and the rest of the book, are in Prayer Life Complete.',
       'needLeadOne':
-          'The first prayer in every need is free. The other prayer here, and every other need in the book, are in Prayer Life Complete.',
+          'The first prayer in every chapter is free. The prayer here, and the rest of the book, are in Prayer Life Complete.',
     },
     'es': <String, String>{
       'headline':
@@ -50,11 +50,11 @@ class UnlockCopy {
       'lockNeedOne': 'La otra oración de «{1}» está en Prayer Life Complete',
       'lockFallback': 'Esta oración forma parte de Prayer Life Complete',
       'lockBody':
-          'La primera oración de cada necesidad es gratuita, igual que la oración del día y las oraciones católicas esenciales. Desbloquea el resto una sola vez, sin suscripción.',
+          'La primera oración de cada capítulo es gratuita, igual que la oración del día y las oraciones católicas esenciales. Desbloquea el resto una sola vez, sin suscripción.',
       'needLeadMany':
-          'La primera oración de cada necesidad es gratuita. Las otras {0} oraciones de aquí, y todas las demás necesidades del libro, están en Prayer Life Complete.',
+          'La primera oración de cada capítulo es gratuita. {0} oraciones de aquí, y el resto del libro, están en Prayer Life Complete.',
       'needLeadOne':
-          'La primera oración de cada necesidad es gratuita. La otra oración de aquí, y todas las demás necesidades del libro, están en Prayer Life Complete.',
+          'La primera oración de cada capítulo es gratuita. La oración de aquí, y el resto del libro, están en Prayer Life Complete.',
     },
     'fr': <String, String>{
       'headline':
@@ -72,11 +72,11 @@ class UnlockCopy {
       'lockNeedOne': 'L’autre prière de « {1} » est dans Prayer Life Complete',
       'lockFallback': 'Cette prière fait partie de Prayer Life Complete',
       'lockBody':
-          'La première prière de chaque besoin est gratuite, tout comme la prière du jour et les prières catholiques essentielles. Débloquez le reste une seule fois, sans abonnement.',
+          'La première prière de chaque chapitre est gratuite, tout comme la prière du jour et les prières catholiques essentielles. Débloquez le reste une seule fois, sans abonnement.',
       'needLeadMany':
-          'La première prière de chaque besoin est gratuite. Les {0} autres prières d’ici, et tous les autres besoins du livre, sont dans Prayer Life Complete.',
+          'La première prière de chaque chapitre est gratuite. {0} prières d’ici, et le reste du livre, sont dans Prayer Life Complete.',
       'needLeadOne':
-          'La première prière de chaque besoin est gratuite. L’autre prière d’ici, et tous les autres besoins du livre, sont dans Prayer Life Complete.',
+          'La première prière de chaque chapitre est gratuite. La prière d’ici, et le reste du livre, sont dans Prayer Life Complete.',
     },
     'pt': <String, String>{
       'headline':
@@ -94,11 +94,11 @@ class UnlockCopy {
       'lockNeedOne': 'A outra oração de “{1}” está no Prayer Life Complete',
       'lockFallback': 'Esta oração faz parte do Prayer Life Complete',
       'lockBody':
-          'A primeira oração de cada necessidade é gratuita, assim como a oração do dia e as orações católicas essenciais. Desbloqueie o resto uma única vez, sem assinatura.',
+          'A primeira oração de cada capítulo é gratuita, assim como a oração do dia e as orações católicas essenciais. Desbloqueie o resto uma única vez, sem assinatura.',
       'needLeadMany':
-          'A primeira oração de cada necessidade é gratuita. As outras {0} orações daqui, e todas as outras necessidades do livro, estão no Prayer Life Complete.',
+          'A primeira oração de cada capítulo é gratuita. {0} orações daqui, e o resto do livro, estão no Prayer Life Complete.',
       'needLeadOne':
-          'A primeira oração de cada necessidade é gratuita. A outra oração daqui, e todas as outras necessidades do livro, estão no Prayer Life Complete.',
+          'A primeira oração de cada capítulo é gratuita. A oração daqui, e o resto do livro, estão no Prayer Life Complete.',
     },
     'it': <String, String>{
       'headline':
@@ -116,11 +116,11 @@ class UnlockCopy {
       'lockNeedOne': 'L’altra preghiera di «{1}» è in Prayer Life Complete',
       'lockFallback': 'Questa preghiera fa parte di Prayer Life Complete',
       'lockBody':
-          'La prima preghiera di ogni bisogno è gratuita, come la preghiera del giorno e le preghiere cattoliche essenziali. Sblocca il resto una volta sola, senza abbonamento.',
+          'La prima preghiera di ogni capitolo è gratuita, come la preghiera del giorno e le preghiere cattoliche essenziali. Sblocca il resto una volta sola, senza abbonamento.',
       'needLeadMany':
-          'La prima preghiera di ogni bisogno è gratuita. Le altre {0} preghiere di qui, e ogni altro bisogno del libro, sono in Prayer Life Complete.',
+          'La prima preghiera di ogni capitolo è gratuita. {0} preghiere di qui, e il resto del libro, sono in Prayer Life Complete.',
       'needLeadOne':
-          'La prima preghiera di ogni bisogno è gratuita. L’altra preghiera di qui, e ogni altro bisogno del libro, sono in Prayer Life Complete.',
+          'La prima preghiera di ogni capitolo è gratuita. La preghiera di qui, e il resto del libro, sono in Prayer Life Complete.',
     },
   };
 

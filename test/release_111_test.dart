@@ -155,11 +155,11 @@ void main() {
         await tester.pumpAndSettle();
         expect(
           find.text(
-            "The first prayer in every need is free, along with today's prayer and the essential Catholic prayers. Unlock the rest once, with no subscription.",
+            "The first prayer in every chapter is free, along with today's prayer and the essential Catholic prayers. Unlock the rest once, with no subscription.",
           ),
           findsOneWidget,
         );
-        // 1.2.1: the need's first prayer is free, so the title counts the rest.
+        // 1.2.1-chapters: this chapter's first prayer is free, so the title counts the rest.
         expect(FreeTier.isFree(healing.prayers.first), isTrue);
         expect(i, greaterThan(0));
         expect(

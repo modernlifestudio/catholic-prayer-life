@@ -366,7 +366,7 @@ void main() {
     });
   });
 
-  group('1.2.1 free tier: the first prayer in every need', () {
+  group('1.2.1 free tier: the first prayer in every chapter', () {
     late List<Section> library;
     setUpAll(() {
       library = BookCorpus.parse(
@@ -376,21 +376,34 @@ void main() {
     });
     tearDownAll(PrayerRepository.resetInstalled);
 
-    test('first listed prayer is free; the rest stay locked', () {
+    test('first listed prayer in each chapter is free; the rest stay locked', () {
       final DateTime day = DateTime(2026, 12, 9);
       final Prayer? potd = PrayerRepository.prayerForDay(day);
+      final Set<String> firsts = FreeTier.firstInChapterIds(library);
+      expect(firsts, hasLength(16));
+      expect(FreeTier.essentialIds(library), hasLength(21));
+      expect(FreeTier.alwaysFreeIds(library), hasLength(36));
       for (final Section s in library.skip(1)) {
+        final Need firstNeed = s.needs.firstWhere((Need n) => n.prayers.isNotEmpty);
+        expect(
+          FreeTier.isFree(firstNeed.prayers.first, now: day),
+          isTrue,
+          reason: s.name,
+        );
+        bool seenFirstNeed = false;
         for (final Need n in s.needs) {
-          expect(
-            FreeTier.isFree(n.prayers.first, now: day),
-            isTrue,
-            reason: n.name,
-          );
-          for (final Prayer p in n.prayers.skip(1)) {
-            final bool firstElsewhere = FreeTier.firstInNeedIds(
-              library,
-            ).contains(p.bookId);
-            if (p.bookId == potd?.bookId || firstElsewhere) continue;
+          if (n.prayers.isEmpty) continue;
+          final bool isChapterFirst = !seenFirstNeed;
+          seenFirstNeed = true;
+          if (isChapterFirst) {
+            expect(
+              FreeTier.isFree(n.prayers.first, now: day),
+              isTrue,
+              reason: n.name,
+            );
+          }
+          for (final Prayer p in isChapterFirst ? n.prayers.skip(1) : n.prayers) {
+            if (p.bookId == potd?.bookId || firsts.contains(p.bookId)) continue;
             expect(
               FreeTier.isFree(p, now: day),
               isFalse,
@@ -538,11 +551,11 @@ void main() {
       );
       expect(
         AppStrings.lockedSheetBody,
-        "The first prayer in every need is free, along with today's prayer and the essential Catholic prayers. Unlock the rest once, with no subscription.",
+        "The first prayer in every chapter is free, along with today's prayer and the essential Catholic prayers. Unlock the rest once, with no subscription.",
       );
       expect(
         AppStrings.needPaywallBody(2),
-        'The first prayer in every need is free. The other 2 prayers here, and every other need in the book, are in Prayer Life Complete.',
+        'The first prayer in every chapter is free. 2 prayers here, and the rest of the book, are in Prayer Life Complete.',
       );
       UiCopy.debugSystemCode = null;
     });

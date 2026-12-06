@@ -133,9 +133,10 @@ void main() {
       final DateTime day = DateTime(2026, 11, 25);
       final prayer = bookPrayers(<String>[ChurchDayPrayer.allSaints]).single;
       expect(FreeTier.isFree(prayer, now: day), isTrue);
-      // 1.2.1: it is also the first prayer in All Saints' Day, so it is
-      // free every day now.
-      expect(FreeTier.isFree(prayer, now: DateTime(2026, 12, 25)), isTrue);
+      // 1.2.1-chapters: All Saints is not the first prayer of its chapter,
+      // so it is free on a saint's day (via Today in the Church) but not
+      // on Christmas, when that day's prayer is the Glory Be.
+      expect(FreeTier.isFree(prayer, now: DateTime(2026, 12, 25)), isFalse);
     });
   });
 
