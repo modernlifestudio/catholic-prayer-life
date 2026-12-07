@@ -5,21 +5,30 @@ import 'app_storage.dart';
 
 /// A native review prompt is only appropriate after real use.
 /// It is never decided at launch, and not while speech is playing.
+///
+/// [warmMoment] is true for a lit candle or the last day of a novena: a
+/// natural good moment, so 2 completions (the moment counts as one) on 2
+/// different days are enough instead of 3. Every other rule is unchanged.
 bool reviewShouldAsk({
   required int completedPrayers,
   required int distinctDays,
   required bool speaking,
   required DateTime? lastAsked,
   required DateTime now,
+  bool warmMoment = false,
 }) {
   if (speaking) return false;
-  if (completedPrayers < 3 || distinctDays < 2) return false;
+  if (completedPrayers < (warmMoment ? 2 : 3) || distinctDays < 2) return false;
   if (lastAsked != null && now.difference(lastAsked).inDays < 120) return false;
   return true;
 }
 
 /// Records one finished prayer and returns whether to show the native prompt.
-bool recordPrayerFinished(DateTime now, {required bool speaking}) {
+bool recordPrayerFinished(
+  DateTime now, {
+  required bool speaking,
+  bool warmMoment = false,
+}) {
   final String day =
       '${now.year.toString().padLeft(4, '0')}-${now.month.toString().padLeft(2, '0')}-${now.day.toString().padLeft(2, '0')}';
   final List<String> days = <String>[...AppStorage.reviewDays];
@@ -35,21 +44,35 @@ bool recordPrayerFinished(DateTime now, {required bool speaking}) {
     speaking: speaking,
     lastAsked: AppStorage.reviewAskedAt,
     now: now,
+    warmMoment: warmMoment,
   );
 }
 
-/// Set when a completed prayer (or a lit candle) qualifies for the native
+/// Set when a completed prayer, a lit candle or a prayed novena day qualifies for the native
 /// prompt. The prompt itself only fires on the return to the home screen,
 /// never mid-prayer ([maybeAskOnHome]).
 bool reviewPending = false;
 
 /// Pray mode "Amen" or the end of a prayer's detail view.
-void recordCompletion(DateTime now, {required bool speaking}) {
-  if (recordPrayerFinished(now, speaking: speaking)) reviewPending = true;
+void recordCompletion(
+  DateTime now, {
+  required bool speaking,
+  bool warmMoment = false,
+}) {
+  if (recordPrayerFinished(now, speaking: speaking, warmMoment: warmMoment)) {
+    reviewPending = true;
+  }
 }
 
-/// Lighting a candle for an intention also counts as using the app.
-void recordCandleLit(DateTime now) => recordCompletion(now, speaking: false);
+/// Lighting a candle for an intention also counts as using the app, and is a
+/// warm moment (2 completions on 2 days are enough).
+void recordCandleLit(DateTime now) =>
+    recordCompletion(now, speaking: false, warmMoment: true);
+
+/// "I prayed today's novena" (days 1 to 9). It counts as one completion.
+/// Day 9, the novena finished, is a warm moment like a lit candle.
+void recordNovenaDayPrayed(DateTime now, {required int day}) =>
+    recordCompletion(now, speaking: false, warmMoment: day >= 9);
 
 /// Called when the home screen becomes visible again.
 Future<void> maybeAskOnHome(DateTime now) async {

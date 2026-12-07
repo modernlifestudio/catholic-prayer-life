@@ -740,8 +740,7 @@ class AppStrings {
   static String get onboardStart => UiCopy.tr('onboardStart', 'Start praying');
   static String get onboardSee =>
       UiCopy.tr('onboardSee', 'See Prayer Life Complete');
-  static String get rateRow =>
-      UiCopy.tr('rateRow', 'Rate Catholic Prayer Life');
+  static String get rateRow => UiCopy.tr('rateRow', 'Rate Prayer Life');
   static const String writeReviewUrl =
       'https://apps.apple.com/app/id6820480958?action=write-review';
   static String get sanctuary => UiCopy.tr('sanctuary', 'Sanctuary');

@@ -184,7 +184,7 @@ appStringsL10n = <String, Map<String, String>>{
         'La oración del día, las oraciones católicas esenciales y una intención son gratis. Prayer Life Complete desbloquea las {0} oraciones del libro con una sola compra. Sin suscripción, nunca.',
     'onboardStart': 'Empezar a rezar',
     'onboardSee': 'Ver Prayer Life Complete',
-    'rateRow': 'Valorar Catholic Prayer Life',
+    'rateRow': 'Valorar Prayer Life',
     'sanctuary': 'Santuario',
     'sanctuaryTip':
         'Para silenciar tu iPhone, activa No molestar o un modo de concentración en el Centro de control.',
@@ -415,7 +415,7 @@ appStringsL10n = <String, Map<String, String>>{
         'La prière du jour, les prières catholiques essentielles et une intention sont gratuites. Prayer Life Complete débloque les {0} prières du livre en un seul achat. Aucun abonnement, jamais.',
     'onboardStart': 'Commencer à prier',
     'onboardSee': 'Voir Prayer Life Complete',
-    'rateRow': 'Noter Catholic Prayer Life',
+    'rateRow': 'Noter Prayer Life',
     'sanctuary': 'Sanctuaire',
     'sanctuaryTip':
         'Pour rendre votre iPhone silencieux, activez Ne pas déranger ou un mode de concentration dans le Centre de contrôle.',
@@ -647,7 +647,7 @@ appStringsL10n = <String, Map<String, String>>{
         'A oração do dia, as orações católicas essenciais e uma intenção são grátis. O Prayer Life Complete desbloqueia as {0} orações do livro com uma única compra. Sem assinatura, nunca.',
     'onboardStart': 'Começar a rezar',
     'onboardSee': 'Ver o Prayer Life Complete',
-    'rateRow': 'Avaliar o Catholic Prayer Life',
+    'rateRow': 'Avaliar o Prayer Life',
     'sanctuary': 'Santuário',
     'sanctuaryTip':
         'Para silenciar o iPhone, ative o Não Perturbe ou um Foco na Central de Controle.',
@@ -877,7 +877,7 @@ appStringsL10n = <String, Map<String, String>>{
         'La preghiera del giorno, le preghiere cattoliche essenziali e un’intenzione sono gratuite. Prayer Life Complete sblocca le {0} preghiere del libro con un solo acquisto. Nessun abbonamento, mai.',
     'onboardStart': 'Inizia a pregare',
     'onboardSee': 'Scopri Prayer Life Complete',
-    'rateRow': 'Valuta Catholic Prayer Life',
+    'rateRow': 'Valuta Prayer Life',
     'sanctuary': 'Santuario',
     'sanctuaryTip':
         'Per silenziare l’iPhone, attiva Non disturbare o una Full immersion dal Centro di Controllo.',

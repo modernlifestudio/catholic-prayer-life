@@ -204,7 +204,7 @@ void main() {
       await tester.pumpWidget(const MaterialApp(home: SettingsScreen()));
       await tester.pumpAndSettle();
       await tester.scrollUntilVisible(find.byKey(const Key('rate-row')), 200);
-      expect(find.text('Rate Catholic Prayer Life'), findsOneWidget);
+      expect(find.text('Rate Prayer Life'), findsOneWidget);
       expect(
         AppStrings.writeReviewUrl,
         'https://apps.apple.com/app/id6820480958?action=write-review',

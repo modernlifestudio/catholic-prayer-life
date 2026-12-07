@@ -454,10 +454,37 @@ class NovenaProgress {
     return s == null ? null : DateTime.tryParse(s);
   }
 
-  static void start(String id, DateTime today) => AppStorage.setStr(
-      _key(id), DateTime(today.year, today.month, today.day).toIso8601String());
+  static void start(String id, DateTime today) {
+    AppStorage.setStr(_prayedKey(id), null);
+    AppStorage.setStr(
+        _key(id), DateTime(today.year, today.month, today.day).toIso8601String());
+  }
 
-  static void stop(String id) => AppStorage.setStr(_key(id), null);
+  static void stop(String id) {
+    AppStorage.setStr(_prayedKey(id), null);
+    AppStorage.setStr(_key(id), null);
+  }
+
+  static String _prayedKey(String id) => 'novena_prayed:$id';
+
+  /// Days (1 to 9) the person marked as prayed. Kept on this device only.
+  static Set<int> prayedDays(String id) =>
+      (AppStorage.getStr(_prayedKey(id)) ?? '')
+          .split(',')
+          .map(int.tryParse)
+          .whereType<int>()
+          .toSet();
+
+  /// Marks [day] (1 to 9) as prayed. Returns false when it was out of range or
+  /// already marked, so one tap counts once per day.
+  static bool markPrayed(String id, int day) {
+    if (day < 1 || day > 9) return false;
+    final Set<int> days = prayedDays(id);
+    if (!days.add(day)) return false;
+    final List<int> sorted = days.toList()..sort();
+    AppStorage.setStr(_prayedKey(id), sorted.join(','));
+    return true;
+  }
 
   /// 1 to 9 while the novena is running, 10 when it is finished, null if
   /// it has not been started.

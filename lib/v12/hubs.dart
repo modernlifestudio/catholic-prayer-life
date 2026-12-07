@@ -16,6 +16,7 @@ import '../data/intention_extras.dart';
 import '../data/learn_pages.dart';
 import '../data/notification_service.dart';
 import '../data/prayer_repository.dart';
+import '../data/review_prompt.dart';
 import '../models/intention.dart';
 import '../models/need.dart';
 import '../models/prayer.dart';
@@ -992,6 +993,14 @@ class _NovenaCompanionState extends State<NovenaCompanion> {
     if (mounted) setState(() {});
   }
 
+  /// "I prayed today's novena": one tap per day, kept on this device. It only
+  /// counts a completion; the review prompt itself waits for the home screen.
+  void _prayed(int day) {
+    if (!NovenaProgress.markPrayed(widget.id, day)) return;
+    recordNovenaDayPrayed(_now, day: day);
+    setState(() {});
+  }
+
   Future<void> _stop() async {
     NovenaProgress.stop(widget.id);
     if (AppStorage.getStr(NovenaCompanion.remindKey) == widget.id) {
@@ -1043,6 +1052,19 @@ class _NovenaCompanionState extends State<NovenaCompanion> {
                     color: AppColors.gilt,
                     backgroundColor: AppColors.hairline,
                   ),
+                  const SizedBox(height: AppSpacing.gap12),
+                  if (NovenaProgress.prayedDays(widget.id).contains(day))
+                    Text(
+                      V12.t('novenaPrayedDone'),
+                      key: const Key('novena-prayed-done'),
+                      style: AppTextStyles.secondary,
+                    )
+                  else
+                    InkWell(
+                      key: const Key('novena-prayed'),
+                      onTap: () => _prayed(day),
+                      child: Text(V12.t('novenaPrayed'), style: link),
+                    ),
                   SwitchListTile(
                     key: const Key('novena-remind'),
                     contentPadding: EdgeInsets.zero,

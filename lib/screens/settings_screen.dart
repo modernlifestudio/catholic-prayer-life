@@ -385,24 +385,6 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       ),
                     ),
                     SettingsRow(
-                      UiCopy.t('news'),
-                      trailing: const SettingsChevron(),
-                      onTap: () => Navigator.of(context).push(
-                        MaterialPageRoute<void>(
-                          builder: (_) => const NewsScreen(),
-                        ),
-                      ),
-                    ),
-                    SettingsRow(
-                      UiCopy.t('suggest'),
-                      trailing: const SettingsChevron(),
-                      onTap: () => Navigator.of(context).push(
-                        MaterialPageRoute<void>(
-                          builder: (_) => const SuggestionScreen(),
-                        ),
-                      ),
-                    ),
-                    SettingsRow(
                       AppStrings.rateRow,
                       key: const Key('rate-row'),
                       onTap: () => launchUrl(
@@ -418,6 +400,24 @@ class _SettingsScreenState extends State<SettingsScreen> {
                           text: S12.t('shareAppText', <Object>[
                             'https://apps.apple.com/app/id6820480958',
                           ]),
+                        ),
+                      ),
+                    ),
+                    SettingsRow(
+                      UiCopy.t('news'),
+                      trailing: const SettingsChevron(),
+                      onTap: () => Navigator.of(context).push(
+                        MaterialPageRoute<void>(
+                          builder: (_) => const NewsScreen(),
+                        ),
+                      ),
+                    ),
+                    SettingsRow(
+                      UiCopy.t('suggest'),
+                      trailing: const SettingsChevron(),
+                      onTap: () => Navigator.of(context).push(
+                        MaterialPageRoute<void>(
+                          builder: (_) => const SuggestionScreen(),
                         ),
                       ),
                     ),
