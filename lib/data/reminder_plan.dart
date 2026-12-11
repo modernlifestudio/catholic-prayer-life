@@ -9,6 +9,8 @@ import '../models/intention.dart';
 import '../v12/strings.dart';
 import 'app_storage.dart';
 import 'church_calendar.dart';
+import 'personal_dates.dart';
+import '../core/strings_125.dart';
 import 'prayer_repository.dart';
 
 /// What a reminder is for. The order is the priority used when a day or the
@@ -16,6 +18,7 @@ import 'prayer_repository.dart';
 enum ReminderKind {
   oneOff,
   novena,
+  personal,
   feast,
   morning,
   evening,
@@ -49,6 +52,9 @@ class ReminderIds {
   static const int intention = 8000;
   static const int gentle = 8500;
 
+  /// 1.2.5 notes of thanks on personal spiritual dates.
+  static const int personal = 8800;
+
   /// Used only by the debug "fire a test reminder" helper.
   static const int test = 9999;
 
@@ -65,6 +71,7 @@ class ReminderIds {
     ReminderKind.meal => meal,
     ReminderKind.intention => intention,
     ReminderKind.gentle => gentle,
+    ReminderKind.personal => personal,
   };
 
   static bool isLegacyOneOff(int id) =>
@@ -197,6 +204,7 @@ class ReminderSettings {
     this.quiet,
     this.novena,
     this.oneOffs = const <OneOffReminder>[],
+    this.personal = const <PersonalDate>[],
   });
 
   final int? morningMinute;
@@ -216,6 +224,9 @@ class ReminderSettings {
   final QuietHours? quiet;
   final NovenaReminder? novena;
   final List<OneOffReminder> oneOffs;
+
+  /// Personal spiritual dates (only those with a note on are scheduled).
+  final List<PersonalDate> personal;
 
   static const int lunchMinute = 12 * 60 + 30;
   static const int dinnerMinute = 18 * 60;
@@ -257,6 +268,7 @@ class ReminderSettings {
     feastsOn,
     gentleOn,
     novena != null,
+    personal.any((PersonalDate d) => d.remind),
   ].where((bool b) => b).length;
 }
 
@@ -513,6 +525,18 @@ class ReminderPlanner {
               : ReminderPayloads.novena(n.id!),
         );
       }
+    }
+    for (final ({DateTime when, String body}) p in PersonalDates.plan(
+      s.personal,
+      now,
+    )) {
+      add(
+        ReminderKind.personal,
+        p.when,
+        S125.t('pdNotifTitle'),
+        p.body,
+        ReminderPayloads.today,
+      );
     }
     if (s.gentleOn) {
       // One note a week ahead; every launch pushes it back, so it only
@@ -783,6 +807,7 @@ class ReminderStore {
           : null,
       novena: novena,
       oneOffs: oneOffs,
+      personal: PersonalDates.load(),
     );
   }
 
@@ -799,5 +824,6 @@ class ReminderStore {
     }
     setNovena(null);
     setOneOffs(<OneOffReminder>[]);
+    PersonalDates.allRemindersOff();
   }
 }

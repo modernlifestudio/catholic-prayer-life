@@ -15,10 +15,13 @@ import '../v12/hubs.dart';
 
 /// List of the public-domain devotions, grouped by kind.
 class DevotionsScreen extends StatelessWidget {
-  const DevotionsScreen({super.key});
+  const DevotionsScreen({super.key, this.kind});
 
-  static Route<void> route() =>
-      MaterialPageRoute<void>(builder: (_) => const DevotionsScreen());
+  /// When set, only this kind is listed (the Saints and Novenas rows).
+  final DevotionKind? kind;
+
+  static Route<void> route({DevotionKind? kind}) =>
+      MaterialPageRoute<void>(builder: (_) => DevotionsScreen(kind: kind));
 
   static String kindLabel(DevotionKind k) => switch (k) {
     DevotionKind.litany => S12.t('devotionsLitanies'),
@@ -66,7 +69,10 @@ class DevotionsScreen extends StatelessWidget {
         backgroundColor: AppColors.paper,
         foregroundColor: AppColors.ink,
         elevation: 0,
-        title: Text(S12.t('devotionsTitle'), style: AppTextStyles.heading),
+        title: Text(
+          kind == null ? S12.t('devotionsTitle') : kindLabel(kind!),
+          style: AppTextStyles.heading,
+        ),
       ),
       body: SafeArea(
         child: ListView(
@@ -82,8 +88,9 @@ class DevotionsScreen extends StatelessWidget {
               const SizedBox(height: AppSpacing.gap12),
             ],
             for (final DevotionKind k in DevotionKind.values)
-              if (Devotions.ofKind(k).isNotEmpty) ...<Widget>[
-                EyebrowLabel(kindLabel(k)),
+              if ((kind == null || kind == k) &&
+                  Devotions.ofKind(k).isNotEmpty) ...<Widget>[
+                if (kind == null) EyebrowLabel(kindLabel(k)),
                 const SizedBox(height: AppSpacing.gap6),
                 for (final Devotion d in Devotions.ofKind(k))
                   ListTile(

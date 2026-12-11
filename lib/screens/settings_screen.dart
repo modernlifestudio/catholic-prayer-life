@@ -23,6 +23,8 @@ import '../data/prayer_repository.dart';
 import '../core/s12.dart';
 import '../core/strings_123.dart';
 import 'reminders_screen.dart';
+import 'my_dates_screen.dart';
+import '../core/strings_125.dart';
 import 'info_screen.dart';
 import 'plans_screen.dart';
 import '../widgets/app_switch.dart';
@@ -208,6 +210,13 @@ class _SettingsScreenState extends State<SettingsScreen> {
                         _remindersSummary ?? '',
                         chevron: true,
                       ),
+                    ),
+                    SettingsRow(
+                      S125.t('myDates'),
+                      key: const Key('my-dates-row'),
+                      subtitle: S125.t('myDatesSub'),
+                      onTap: () => Navigator.of(context).push(MyDatesScreen.route()),
+                      trailing: const SettingsValue('', chevron: true),
                     ),
                     const SizedBox(height: AppSpacing.gap32),
                     EyebrowLabel(UiCopy.t('groupPlans')),

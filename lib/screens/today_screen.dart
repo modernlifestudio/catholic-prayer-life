@@ -1,5 +1,7 @@
 import 'dart:async';
 
+import '../core/strings_125.dart';
+import 'candle_sanctuary_screen.dart';
 import 'package:flutter/material.dart';
 
 import '../core/app_colors.dart';
@@ -320,6 +322,15 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
                               rootNavigator: true,
                             ).push(HubScreen.route(h, now: widget.now)),
                           ),
+                        HubRow(
+                          key: const Key('today-sanctuary'),
+                          title: S125.t('sanctuaryTitle'),
+                          subtitle: S125.t('sanctuaryRowSub'),
+                          onTap: () => Navigator.of(
+                            context,
+                            rootNavigator: true,
+                          ).push(CandleSanctuaryScreen.route(now: widget.now)),
+                        ),
                         const SizedBox(height: AppSpacing.gap24),
                       ],
                     ),

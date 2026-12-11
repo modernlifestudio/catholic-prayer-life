@@ -17,6 +17,8 @@ import '../widgets/home_indicator.dart';
 import '../widgets/settings_row.dart';
 import '../widgets/soft_prompt_dialog.dart';
 import 'church_calendar_screen.dart' show pickCalendarRegion;
+import 'my_dates_screen.dart';
+import '../core/strings_125.dart';
 
 /// Every reminder in one place (1.2.3). One row per reminder, switch on the
 /// right; a reminder's options appear only while it is on. Local
@@ -441,6 +443,16 @@ class _RemindersScreenState extends State<RemindersScreen> {
                           if (!on) _stopNovena();
                         },
                       ),
+                    SettingsRow(
+                      S125.t('myDates'),
+                      key: const Key('reminders-my-dates-row'),
+                      subtitle: S125.t('myDatesSub'),
+                      onTap: () async {
+                        await Navigator.of(context).push(MyDatesScreen.route());
+                        if (mounted) setState(() {});
+                      },
+                      trailing: const SettingsValue('', chevron: true),
+                    ),
                     const SizedBox(height: AppSpacing.gap32),
                     EyebrowLabel(S123.t('remGroupOptions')),
                     const SizedBox(height: AppSpacing.gap4),

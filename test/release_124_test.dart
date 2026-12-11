@@ -242,12 +242,12 @@ void main() {
         joseph.sections.expand((DevotionSection s) => s.paragraphs).join(' '),
         contains('To thee, O blessed Joseph'),
       );
-      expect(Devotions.ofKind(DevotionKind.novena).length, 5);
+      expect(Devotions.ofKind(DevotionKind.novena).length, greaterThanOrEqualTo(5));
       final List<Devotion> saints = Devotions.ofKind(DevotionKind.saint);
-      expect(saints.map((Devotion d) => d.id), <String>[
-        'saint-nicholas',
-        'saint-carlo-acutis',
-      ]);
+      expect(
+        saints.map((Devotion d) => d.id),
+        containsAll(<String>['saint-nicholas', 'saint-carlo-acutis']),
+      );
       expect(Devotions.byId('saint-nicholas')!.note, contains('6 December'));
       expect(
         Devotions.byId('saint-carlo-acutis')!.note,

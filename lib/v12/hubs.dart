@@ -9,6 +9,8 @@ import '../core/app_colors.dart';
 import '../core/app_strings.dart';
 import '../core/app_text_styles.dart';
 import '../core/entitlement.dart';
+import '../core/strings_125.dart';
+import '../data/devotions.dart';
 import '../core/intentions_controller.dart';
 import '../data/app_storage.dart';
 import '../data/free_tier.dart';
@@ -262,6 +264,20 @@ class HubScreen extends StatelessWidget {
       subtitle: V12.t('rowDevotionsSub'),
       locked: DevotionsScreen.locked,
       onTap: () => _push(context, DevotionsScreen.route()),
+    ),
+    HubRow(
+      key: const Key('saints-row'),
+      title: S125.t('rowSaints'),
+      subtitle: S125.t('rowSaintsSub'),
+      locked: DevotionsScreen.locked,
+      onTap: () => _push(context, DevotionsScreen.route(kind: DevotionKind.saint)),
+    ),
+    HubRow(
+      key: const Key('novenas-row'),
+      title: S125.t('rowNovenas'),
+      subtitle: S125.t('rowNovenasSub'),
+      locked: DevotionsScreen.locked,
+      onTap: () => _push(context, DevotionsScreen.route(kind: DevotionKind.novena)),
     ),
     GroupLabel(V12.t('aboutPrayer')),
     for (final LearnPage p in LearnPages.inHub('pray'))

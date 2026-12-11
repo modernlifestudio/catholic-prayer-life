@@ -31,11 +31,14 @@ void main() {
       final List<Devotion> original = Devotions.all
           .where(
             (Devotion d) =>
-                d.kind != DevotionKind.saint && d.id != 'pd-novena-st-joseph',
+                d.kind != DevotionKind.saint &&
+                d.id != 'pd-novena-st-joseph' &&
+                !<String>{'pd-novena-st-andrew','pd-novena-passion'}.contains(d.id),
           )
           .toList();
       expect(original.length, 9);
-      expect(Devotions.all.length, 12);
+      // 1.2.5 adds seven saints and two novenas (checked in release_125_test).
+      expect(Devotions.all.length, 21);
       for (final Devotion d in original) {
         expect(d.url, startsWith('https://en.wikisource.org/'), reason: d.id);
         expect(d.year, lessThanOrEqualTo(1899), reason: d.id);
@@ -54,8 +57,8 @@ void main() {
       }
       expect(Devotions.ofKind(DevotionKind.litany).length, 4);
       expect(Devotions.ofKind(DevotionKind.stations).length, 1);
-      expect(Devotions.ofKind(DevotionKind.novena).length, 5);
-      expect(Devotions.ofKind(DevotionKind.saint).length, 2);
+      expect(Devotions.ofKind(DevotionKind.novena).length, 7);
+      expect(Devotions.ofKind(DevotionKind.saint).length, 9);
     });
 
     test('no extraction debris: footnote marks, page links, drop caps', () {

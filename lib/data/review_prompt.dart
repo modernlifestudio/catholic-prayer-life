@@ -2,6 +2,7 @@ import 'package:in_app_review/in_app_review.dart';
 
 import '../core/entitlement.dart';
 import 'app_storage.dart';
+import 'spiritual_days.dart';
 
 /// A native review prompt is only appropriate after real use.
 /// It is never decided at launch, and not while speech is playing.
@@ -59,6 +60,8 @@ void recordCompletion(
   required bool speaking,
   bool warmMoment = false,
 }) {
+  // A quiet light in the Candle Sanctuary for the day (no count is shown).
+  SpiritualDays.record(now);
   if (recordPrayerFinished(now, speaking: speaking, warmMoment: warmMoment)) {
     reviewPending = true;
   }

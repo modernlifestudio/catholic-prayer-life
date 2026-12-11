@@ -1,4 +1,6 @@
 import 'dart:async';
+import 'personal_dates.dart';
+import 'spiritual_days.dart';
 import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
@@ -369,6 +371,14 @@ class CloudSync extends ChangeNotifier {
     }),
     _JsonListCollection('saved', AppStorage.savedKey, _savedId, newFirst: true),
     _kv,
+    _JsonListCollection('mydates', PersonalDates.key, (Map<String, dynamic> d) {
+      final Object? id = d['id'];
+      return id is String && id.isNotEmpty ? id : null;
+    }),
+    _JsonListCollection('candledays', SpiritualDays.key, (Map<String, dynamic> d) {
+      final Object? day = d['day'];
+      return day is String ? day : null;
+    }),
     _JsonListCollection('journal', 'journal_v1', (Map<String, dynamic> e) {
       final Object? at = e['at'];
       final Object? text = e['text'];
@@ -403,6 +413,8 @@ class CloudSync extends ChangeNotifier {
       key == AppStorage.savedKey ||
       key == AppStorage.intentionsKey ||
       key == 'journal_v1' ||
+      key == PersonalDates.key ||
+      key == SpiritualDays.key ||
       _kv.owns(key);
 
   CloudStore? _store;

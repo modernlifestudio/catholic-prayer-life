@@ -1155,6 +1155,356 @@
    ]
   },
   {
+   "id": "pd-novena-st-andrew",
+   "kind": "novena",
+   "title": "Christmas Anticipation Novena (St Andrew)",
+   "source": {
+    "book": "Traditional prayer, printed with the imprimatur of Archbishop Michael A. Corrigan of New York",
+    "year": 1897,
+    "url": "https://www.newadvent.org/cathen/01471a.htm"
+   },
+   "note": "Traditionally prayed fifteen times a day from the feast of St Andrew (30 November) until Christmas. You can also keep it for nine days before Christmas.",
+   "excerpt": false,
+   "omitted": null,
+   "sections": [
+    {
+     "heading": "Every day",
+     "paragraphs": [
+      "Bring your intention to God, then pray the prayer below slowly, as many times as you are able."
+     ]
+    },
+    {
+     "heading": "The prayer",
+     "paragraphs": [
+      "Hail and blessed be the hour and moment in which the Son of God was born of the most pure Virgin Mary, at midnight, in Bethlehem, in piercing cold. In that hour vouchsafe, O my God, to hear my prayer and grant my desires, through the merits of our Saviour Jesus Christ, and of His blessed Mother. Amen.",
+      "A traditional prayer, printed in New York in 1897 with the approval of Archbishop Michael Corrigan."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pd-novena-passion",
+   "kind": "novena",
+   "title": "Novena of the Passion (for Lent)",
+   "source": {
+    "book": "Anima Christi (14th century), as in the Catholic Encyclopedia (1907); daily readings from the Gospels",
+    "year": 1907,
+    "url": "https://www.newadvent.org/cathen/01515a.htm"
+   },
+   "note": "For any nine days of Lent, and especially the nine days before Good Friday.",
+   "excerpt": false,
+   "omitted": null,
+   "sections": [
+    {
+     "heading": "Every day",
+     "paragraphs": [
+      "Read the Gospel passage for the day, stay a while with Jesus in his Passion, then pray the Anima Christi."
+     ]
+    },
+    {
+     "heading": "The nine days",
+     "paragraphs": [
+      "Day 1: Luke 22:39–46, Jesus prays in the garden.",
+      "Day 2: John 18:1–11, Jesus is arrested.",
+      "Day 3: Luke 22:54–62, Peter denies him.",
+      "Day 4: John 18:28–40, Jesus before Pilate.",
+      "Day 5: John 19:1–5, the scourging and the crown of thorns.",
+      "Day 6: Luke 23:26–32, Jesus carries his cross.",
+      "Day 7: Luke 23:33–43, Jesus is crucified.",
+      "Day 8: John 19:25–27, Mary at the cross.",
+      "Day 9: John 19:28–30, Jesus dies."
+     ]
+    },
+    {
+     "heading": "Anima Christi",
+     "paragraphs": [
+      "Soul of Christ, sanctify me. Body of Christ, save me. Blood of Christ, inebriate me. Water from the side of Christ, wash me. Passion of Christ, strengthen me. O good Jesus, hear me. Within Thy wounds hide me. Suffer me not to be separated from Thee. From the malicious enemy defend me. In the hour of my death call me, and bid me come unto Thee, that with Thy saints I may praise Thee for ever and ever. Amen.",
+      "A prayer of the fourteenth century, much loved by St Ignatius of Loyola."
+     ]
+    },
+    {
+     "heading": "To close",
+     "paragraphs": [
+      "Our Father, Hail Mary, Glory Be."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saint-joseph",
+   "kind": "saint",
+   "title": "St Joseph",
+   "source": {
+    "book": "life in our own words, after the Catholic Encyclopedia (1910); prayers of Leo XIII (1889) and the Memorare to St Joseph",
+    "year": 1910,
+    "url": "https://www.newadvent.org/cathen/08504a.htm"
+   },
+   "note": "Feast days: 19 March and 1 May (St Joseph the Worker). Patron of the universal Church, of fathers, workers and a happy death.",
+   "excerpt": false,
+   "omitted": null,
+   "sections": [
+    {
+     "heading": "His life",
+     "paragraphs": [
+      "Joseph, a carpenter of Nazareth of the house of David, was the husband of the Virgin Mary and the foster father of Jesus. The Gospels call him a just man: he took Mary into his home, protected the Child in the flight into Egypt and raised him at Nazareth (Matthew 1–2; Luke 2). He is last mentioned when Jesus was twelve, and is believed to have died in the arms of Jesus and Mary. Blessed Pius IX named him patron of the universal Church in 1870."
+     ]
+    },
+    {
+     "heading": "Prayer to St Joseph",
+     "paragraphs": [
+      "To thee, O blessed Joseph, we have recourse in our affliction, and having implored the help of thy thrice holy Spouse, we now, with hearts filled with confidence, earnestly beg thee also to take us under thy protection.",
+      "By that charity wherewith thou wert united to the Immaculate Virgin Mother of God, and by that fatherly love with which thou didst cherish the Child Jesus, we beseech thee and we humbly pray that thou wilt look down with gracious eye upon that inheritance which Jesus Christ purchased by His blood, and wilt succor us in our need by thy power and strength.",
+      "Defend, O most watchful guardian of the Holy Family, the chosen off-spring of Jesus Christ. Keep from us, O most loving Father, all blight of error and corruption. Aid us from on high, most valiant defender, in this conflict with the powers of darkness. And even as of old thou didst rescue the Child Jesus from the peril of His life, so now defend God's Holy Church from the snares of the enemy and from all adversity.",
+      "Shield us ever under thy patronage, that, following thine example and strengthened by thy help, we may live a holy life, die a happy death, and attain to everlasting bliss in Heaven. Amen.",
+      "Leo XIII, encyclical Quamquam pluries (1889). He asked that this prayer be said after the Rosary in October; it has been prayed ever since."
+     ]
+    },
+    {
+     "heading": "Memorare to St Joseph",
+     "paragraphs": [
+      "Remember, O most chaste spouse of the Virgin Mary, that never was it known that anyone who implored thy help and sought thy intercession was left unassisted. Full of confidence in thy power, I fly unto thee and beg thy protection. Despise not, O foster father of the Redeemer, my humble supplication, but in thy bounty hear and answer me. Amen.",
+      "A traditional prayer modelled on the Memorare to Our Lady, found in nineteenth-century Catholic prayer books."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saint-michael-archangel",
+   "kind": "saint",
+   "title": "St Michael the Archangel",
+   "source": {
+    "book": "Scripture; prayer of Pope Leo XIII (1886); collect of the Roman Missal (1570)",
+    "year": 1886,
+    "url": "https://www.newadvent.org/cathen/10275b.htm"
+   },
+   "note": "Feast day: 29 September, with Sts Gabriel and Raphael. Protector of the Church.",
+   "excerpt": false,
+   "omitted": null,
+   "sections": [
+    {
+     "heading": "Who he is",
+     "paragraphs": [
+      "Michael, whose name means “Who is like God?”, is one of the archangels named in Scripture. Daniel calls him the great prince who stands for God’s people (Daniel 10:13; 12:1); the Letter of Jude calls him the archangel (Jude 9); and in Revelation he and his angels cast down the dragon (Revelation 12:7–9). The Church has long asked his protection, above all at the hour of death."
+     ]
+    },
+    {
+     "heading": "Prayer to St Michael",
+     "paragraphs": [
+      "Saint Michael the Archangel, defend us in battle; be our protection against the wickedness and snares of the devil. May God rebuke him, we humbly pray; and do thou, O Prince of the heavenly host, by the power of God, thrust into hell Satan and all the evil spirits who prowl about the world seeking the ruin of souls. Amen.",
+      "Composed by Pope Leo XIII, who in 1886 added it to the prayers said after Low Mass throughout the Church."
+     ]
+    },
+    {
+     "heading": "Collect of his feast",
+     "paragraphs": [
+      "O God, who in a wonderful order dost appoint the ministries of angels and of men: mercifully grant that our life on earth may be protected by those who ever stand before Thee ministering in heaven. Through our Lord Jesus Christ. Amen.",
+      "Traditional: the collect of 29 September in the Roman Missal of 1570, translated from the Latin."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saint-francis-of-assisi",
+   "kind": "saint",
+   "title": "St Francis of Assisi",
+   "source": {
+    "book": "life in our own words, after the Catholic Encyclopedia (1909); his own prayers, translated from the Latin and Umbrian; the Peace Prayer (1912)",
+    "year": 1909,
+    "url": "https://www.newadvent.org/cathen/06221a.htm"
+   },
+   "note": "Feast day: 4 October. Patron of Italy and of ecology.",
+   "excerpt": false,
+   "omitted": null,
+   "sections": [
+    {
+     "heading": "His life",
+     "paragraphs": [
+      "Francis was born in Assisi around 1181, the son of a rich cloth merchant. After illness and captivity in war he turned to God; praying before the crucifix of San Damiano he heard the call to “rebuild my house”. He embraced poverty, served lepers and gathered brothers who became the Friars Minor, whose rule Pope Innocent III approved around 1209. In 1224 on La Verna he received the stigmata. He died on 3 October 1226 and was canonised two years later."
+     ]
+    },
+    {
+     "heading": "Prayer before the crucifix",
+     "paragraphs": [
+      "Most high, glorious God, enlighten the darkness of my heart, and give me right faith, certain hope and perfect charity, understanding and knowledge, O Lord, that I may carry out Your holy and true command. Amen.",
+      "His own prayer, from the time of his conversion at San Damiano (about 1205); translated from the Latin."
+     ]
+    },
+    {
+     "heading": "From the Canticle of the Creatures",
+     "paragraphs": [
+      "Most high, all-powerful, good Lord, Yours are the praises, the glory and the honour and all blessing. Praised be You, my Lord, with all Your creatures, especially Sir Brother Sun, who brings the day, and by whom You give us light. Praised be You, my Lord, through Sister Moon and the stars. Praise and bless my Lord, and give Him thanks, and serve Him with great humility.",
+      "Written by St Francis in his Umbrian dialect in 1225, near the end of his life; an excerpt, translated here."
+     ]
+    },
+    {
+     "heading": "The Peace Prayer",
+     "paragraphs": [
+      "Lord, make me an instrument of your peace: where there is hatred, let me sow love; where there is injury, pardon; where there is doubt, faith; where there is despair, hope; where there is darkness, light; where there is sadness, joy. O divine Master, grant that I may not so much seek to be consoled as to console, to be understood as to understand, to be loved as to love. For it is in giving that we receive, it is in pardoning that we are pardoned, and it is in dying that we are born to eternal life. Amen.",
+      "Not written by St Francis: first printed anonymously in French in 1912, it became linked with him later because it so well reflects his spirit."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saint-anthony-of-padua",
+   "kind": "saint",
+   "title": "St Anthony of Padua",
+   "source": {
+    "book": "life in our own words, after the Catholic Encyclopedia (1907); Responsory of Julian of Speyer (c. 1235); collect of the Roman Missal (1570)",
+    "year": 1907,
+    "url": "https://www.newadvent.org/cathen/01556a.htm"
+   },
+   "note": "Feast day: 13 June. Doctor of the Church; patron of the poor and of lost things.",
+   "excerpt": false,
+   "omitted": null,
+   "sections": [
+    {
+     "heading": "His life",
+     "paragraphs": [
+      "Fernando was born in Lisbon around 1195 and became an Augustinian canon. Moved by the Franciscan martyrs of Morocco, he joined the friars in 1220, taking the name Anthony. His gift for preaching was discovered almost by chance, and he preached across Italy and France with great learning and simplicity. He died near Padua on 13 June 1231, aged about thirty-six, and was canonised within a year. Pius XII named him a Doctor of the Church in 1946."
+     ]
+    },
+    {
+     "heading": "Collect of his feast",
+     "paragraphs": [
+      "May the votive feast of blessed Anthony, Thy Confessor, gladden Thy Church, O God, that she may ever be strengthened by spiritual help and be worthy to enjoy everlasting joys. Through our Lord Jesus Christ. Amen.",
+      "Traditional: the collect of 13 June in the Roman Missal of 1570, translated from the Latin."
+     ]
+    },
+    {
+     "heading": "Responsory of St Anthony",
+     "paragraphs": [
+      "If you seek miracles: death, error, disaster, the devil and leprosy flee; the sick rise up healed. The sea obeys, chains are broken; young and old ask for and find again lost limbs and goods. Dangers vanish, needs are met: let those who have known it say so, let the people of Padua tell it. Glory be to the Father, and to the Son, and to the Holy Spirit. Pray for us, blessed Anthony, that we may be made worthy of the promises of Christ.",
+      "The “Si quaeris miracula”, written by Julian of Speyer for the Office of St Anthony around 1235; translated here from the Latin."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saint-therese-of-lisieux",
+   "kind": "saint",
+   "title": "St Thérèse of Lisieux",
+   "source": {
+    "book": "life in our own words; her Act of Oblation (1895), translated from the French; collect of the Roman Missal (1925 onwards)",
+    "year": 1897,
+    "url": "https://www.vatican.va/content/john-paul-ii/en/apost_letters/1997/documents/hf_jp-ii_apl_19101997_divini-amoris.html"
+   },
+   "note": "Feast day: 1 October. Doctor of the Church; patron of missions.",
+   "excerpt": false,
+   "omitted": null,
+   "sections": [
+    {
+     "heading": "Her life",
+     "paragraphs": [
+      "Thérèse Martin was born in Alençon, France, on 2 January 1873, the youngest daughter of Sts Louis and Zélie Martin. She entered the Carmel of Lisieux at fifteen and lived there a hidden life of prayer, finding her “little way” of trust and love in small things. She died of tuberculosis on 30 September 1897, aged twenty-four. Her autobiography, Story of a Soul, spread across the world. She was canonised in 1925 and named a Doctor of the Church in 1997."
+     ]
+    },
+    {
+     "heading": "In her own words",
+     "paragraphs": [
+      "“In the heart of the Church, my Mother, I will be love.” — St Thérèse, Story of a Soul (1896)"
+     ]
+    },
+    {
+     "heading": "From her Act of Oblation",
+     "paragraphs": [
+      "O my God, most Blessed Trinity, I desire to love You and to make You loved, to work for the glory of Holy Church by saving souls on earth and freeing those who suffer in purgatory. I desire to do Your will perfectly and to reach the glory You have prepared for me in Your Kingdom. In a word, I desire to be a saint, but I feel my helplessness, and I ask You, O my God, to be Yourself my holiness.",
+      "The opening of the offering she wrote on 9 June 1895, translated from her French; an excerpt."
+     ]
+    },
+    {
+     "heading": "Collect of her feast",
+     "paragraphs": [
+      "O Lord, who hast said: Unless you become as little children, you shall not enter into the kingdom of heaven: grant us, we beseech Thee, so to follow the holy virgin Thérèse in humility and simplicity of heart, that we may obtain everlasting rewards. Through our Lord Jesus Christ. Amen.",
+      "Traditional: the collect of her feast in the Roman Missal after her canonisation in 1925, translated from the Latin."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saint-jude",
+   "kind": "saint",
+   "title": "St Jude, Apostle",
+   "source": {
+    "book": "life in our own words, after the Catholic Encyclopedia (1910); Epistle of Jude (Douay-Rheims); collect of the Roman Missal (1570)",
+    "year": 1910,
+    "url": "https://www.newadvent.org/cathen/08542b.htm"
+   },
+   "note": "Feast day: 28 October, with St Simon. Patron of desperate causes.",
+   "excerpt": false,
+   "omitted": null,
+   "sections": [
+    {
+     "heading": "His life",
+     "paragraphs": [
+      "Jude, also called Thaddeus, was one of the Twelve (Luke 6:16; Matthew 10:3). At the Last Supper he asked Jesus why he would show himself to the disciples and not to the world (John 14:22). Tradition holds that he preached the Gospel in the East and was martyred with St Simon. The short Letter of Jude in the New Testament bears his name. Because few prayed to him, so the story goes, he became the friend of those who feel all hope is gone."
+     ]
+    },
+    {
+     "heading": "A prayer from his letter",
+     "paragraphs": [
+      "Now to him who is able to preserve you without sin, and to present you spotless before the presence of his glory with exceeding joy, in the coming of our Lord Jesus Christ, to the only God our Saviour through Jesus Christ our Lord, be glory and magnificence, empire and power, before all ages, and now, and for all ages of ages. Amen.",
+      "Scripture: the closing words of the Letter of Jude (verses 24–25), Douay-Rheims translation."
+     ]
+    },
+    {
+     "heading": "Collect of his feast",
+     "paragraphs": [
+      "O God, who through Thy blessed Apostles Simon and Jude hast brought us to the knowledge of Thy name: grant us both to celebrate their everlasting glory by growing in virtue, and to grow in virtue by celebrating it. Through our Lord Jesus Christ. Amen.",
+      "Traditional: the collect of 28 October in the Roman Missal of 1570, translated from the Latin."
+     ]
+    },
+    {
+     "heading": "A suggested prayer",
+     "paragraphs": [
+      "Saint Jude, faithful apostle and friend of Jesus, you know what it is to wait on God. Pray for me in this need that weighs on my heart, that I may not lose hope, and that I may receive the help of heaven and give thanks to God with you. Amen.",
+      "A suggested prayer asking his intercession; not an official prayer of the Church."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saint-padre-pio",
+   "kind": "saint",
+   "title": "St Padre Pio of Pietrelcina",
+   "source": {
+    "book": "life in our own words, after the Holy See’s biography (2002); a traditional novena prayer he prayed daily",
+    "year": 2002,
+    "url": "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20020616_padre-pio_en.html"
+   },
+   "note": "Feast day: 23 September. Canonised on 16 June 2002.",
+   "excerpt": false,
+   "omitted": null,
+   "sections": [
+    {
+     "heading": "His life",
+     "paragraphs": [
+      "Francesco Forgione was born in Pietrelcina, southern Italy, on 25 May 1887. He entered the Capuchins in 1903, taking the name Pio, and was ordained a priest in 1910. From 1916 he lived at San Giovanni Rotondo, where in 1918 he received the stigmata. For fifty years he heard confessions for long hours each day and drew countless people to prayer; he founded a hospital, the Home for the Relief of Suffering. He died on 23 September 1968 and was canonised by St John Paul II in 2002."
+     ]
+    },
+    {
+     "heading": "In his own words",
+     "paragraphs": [
+      "“Pray, hope, and don’t worry.” — St Padre Pio"
+     ]
+    },
+    {
+     "heading": "The novena prayer to the Sacred Heart he prayed each day",
+     "paragraphs": [
+      "O my Jesus, You have said: “Truly I say to you, ask and it will be given you; seek and you will find; knock and it will be opened to you.” Behold, I knock, I seek and I ask for this grace. Our Father, Hail Mary, Glory Be. Sacred Heart of Jesus, I place all my trust in You.",
+      "A traditional prayer, older than Padre Pio, built on the words of Jesus in Matthew 7:7; he prayed it every day for all who asked his prayers. Its full form repeats this pattern with John 16:23 and Matthew 24:35."
+     ]
+    },
+    {
+     "heading": "A suggested prayer",
+     "paragraphs": [
+      "Saint Pio, you loved Jesus crucified and spent your life bringing people back to God. Pray for me, that I may pray with trust, hope without fear, and leave my worries in the Heart of Jesus. Amen.",
+      "A suggested prayer asking his intercession; not an official prayer of the Church."
+     ]
+    }
+   ]
+  },
+  {
    "id": "saint-nicholas",
    "kind": "saint",
    "title": "St Nicholas of Myra",
@@ -1179,6 +1529,13 @@
      "paragraphs": [
       "O God, who didst adorn the blessed Bishop Nicholas with countless miracles: grant, we beseech Thee, that by his merits and prayers we may be delivered from the fires of hell. Through our Lord Jesus Christ. Amen.",
       "Traditional: the collect of 6 December in the Roman Missal of 1570, translated from the Latin: “Deus, qui beatum Nicolaum Pontificem innumeris decorasti miraculis: tribue, quaesumus; ut ejus meritis et precibus a gehennae incendiis liberemur.”"
+     ]
+    },
+    {
+     "heading": "A suggested prayer",
+     "paragraphs": [
+      "Saint Nicholas, generous shepherd, you gave in secret and cared for children and the poor. Pray for us, that we may give with glad and hidden hearts, and welcome Christ in all who are in need. Amen.",
+      "A suggested prayer asking his intercession; not an official prayer of the Church."
      ]
     }
    ]
@@ -1214,6 +1571,13 @@
      "paragraphs": [
       "Lord Jesus, you gave Saint Carlo a great love for you in the Eucharist and a joy that drew others to you. Through his prayers, help me to find you each day in prayer and at Mass, to use my gifts and my time for good, and to care for those in need. Saint Carlo Acutis, pray for us. Amen.",
       "A suggested prayer asking his intercession; not an official prayer of the Church."
+     ]
+    },
+    {
+     "heading": "Before the Blessed Sacrament",
+     "paragraphs": [
+      "O Sacrament most holy, O Sacrament divine, all praise and all thanksgiving be every moment Thine.",
+      "A traditional act of adoration, found in nineteenth-century prayer books; it suits Carlo’s love of Eucharistic adoration."
      ]
     }
    ]
