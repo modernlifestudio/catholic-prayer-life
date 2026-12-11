@@ -107,12 +107,35 @@ final class WatchStore: NSObject, ObservableObject, WCSessionDelegate {
 
   // MARK: WatchConnectivity
 
+  /// Keeps the newest copy only (sentAt is an ISO-8601 UTC string).
   private func apply(_ context: [String: Any]) {
     guard !context.isEmpty else { return }
-    if let data = try? PropertyListSerialization.data(fromPropertyList: context, format: .binary, options: 0) {
-      UserDefaults.standard.set(data, forKey: Self.storageKey)
+    DispatchQueue.main.async {
+      let incoming = context["sentAt"] as? String ?? ""
+      let current = self.payload["sentAt"] as? String ?? ""
+      if !current.isEmpty, !incoming.isEmpty, incoming < current { return }
+      if let data = try? PropertyListSerialization.data(fromPropertyList: context, format: .binary, options: 0) {
+        UserDefaults.standard.set(data, forKey: Self.storageKey)
+      }
+      self.payload = context
     }
-    DispatchQueue.main.async { self.payload = context }
+  }
+
+  /// 1.2.6: ask the iPhone for the latest copy when the saved one is
+  /// missing, has run out of days, or is over a day old. The iPhone app
+  /// answers in the background (it does not need to be opened).
+  func refreshIfNeeded(_ now: Date = Date()) {
+    guard WCSession.isSupported() else { return }
+    let session = WCSession.default
+    guard session.activationState == .activated, session.isReachable else { return }
+    var stale = !hasData || prayerForToday(now) == nil
+    if let sent = payload["sentAt"] as? String,
+      let date = ISO8601DateFormatter.lenient(sent)
+    {
+      stale = stale || now.timeIntervalSince(date) > 24 * 3600
+    }
+    guard stale else { return }
+    session.sendMessage(["request": "payload"], replyHandler: { _ in }, errorHandler: { _ in })
   }
 
   func session(
@@ -120,9 +143,30 @@ final class WatchStore: NSObject, ObservableObject, WCSessionDelegate {
     error: Error?
   ) {
     apply(session.receivedApplicationContext)
+    DispatchQueue.main.async { self.refreshIfNeeded() }
   }
 
   func session(_ session: WCSession, didReceiveApplicationContext applicationContext: [String: Any]) {
     apply(applicationContext)
+  }
+
+  /// Fallback delivery from the iPhone (transferUserInfo).
+  func session(_ session: WCSession, didReceiveUserInfo userInfo: [String: Any]) {
+    apply(userInfo)
+  }
+
+  func sessionReachabilityDidChange(_ session: WCSession) {
+    DispatchQueue.main.async { self.refreshIfNeeded() }
+  }
+}
+
+extension ISO8601DateFormatter {
+  /// Parses Dart's toIso8601String() (with or without fractional seconds).
+  static func lenient(_ s: String) -> Date? {
+    let f = ISO8601DateFormatter()
+    f.formatOptions = [.withInternetDateTime, .withFractionalSeconds]
+    if let d = f.date(from: s) { return d }
+    f.formatOptions = [.withInternetDateTime]
+    return f.date(from: s)
   }
 }

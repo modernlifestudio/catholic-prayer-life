@@ -25,6 +25,8 @@ import '../core/strings_123.dart';
 import 'reminders_screen.dart';
 import 'my_dates_screen.dart';
 import '../core/strings_125.dart';
+import '../core/strings_126.dart';
+import '../data/widget_sync.dart';
 import 'info_screen.dart';
 import 'plans_screen.dart';
 import '../widgets/app_switch.dart';
@@ -230,6 +232,14 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       UiCopy.t('language'),
                       trailing: SettingsValue(_languageLabel()),
                       onTap: _pickLanguage,
+                    ),
+                    SettingsRow(
+                      S126.t('widgetRow'),
+                      key: const Key('widget-prayer-row'),
+                      trailing: SettingsValue(
+                        WidgetSync.choiceLabel(WidgetSync.choice),
+                      ),
+                      onTap: _pickWidgetPrayer,
                     ),
                     SettingsRow(
                       UiCopy.t('voice'),
@@ -474,6 +484,21 @@ class _SettingsScreenState extends State<SettingsScreen> {
     AppStorage.setUiLanguage(choice.isEmpty ? null : choice);
     AppRefresh.bump();
     setState(() {});
+  }
+
+  /// 1.2.6: which prayer the iOS home-screen widget shows.
+  Future<void> _pickWidgetPrayer() async {
+    final String? choice = await _sheet(<String, String>{
+      WidgetSync.auto: S126.t('widgetAuto'),
+      for (final String key in WidgetSync.choices.keys)
+        key: WidgetSync.choiceLabel(key),
+    });
+    if (choice == null) return;
+    await WidgetSync.setChoice(
+      choice,
+      complete: Entitlement.instance.isComplete,
+    );
+    if (mounted) setState(() {});
   }
 
   void _setNaturalVoice(bool on) {

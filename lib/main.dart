@@ -24,6 +24,7 @@ import 'data/journal.dart';
 import 'data/notification_service.dart';
 import 'data/prayer_repository.dart';
 import 'data/watch_sync.dart';
+import 'data/widget_sync.dart';
 import 'models/need.dart';
 import 'screens/advent_christmas_screen.dart';
 import 'screens/prayer_detail_screen.dart';
@@ -140,6 +141,8 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
       intentions: _intentions.items,
       complete: Entitlement.instance.isComplete,
     );
+    // 1.2.6: the home-screen widget follows the app language and Complete.
+    WidgetSync.push(complete: Entitlement.instance.isComplete);
   }
 
   @override

@@ -4,6 +4,7 @@ import Security
 import StoreKit
 import UIKit
 import WatchConnectivity
+import WidgetKit
 
 @main
 @objc class AppDelegate: FlutterAppDelegate, FlutterImplicitEngineDelegate {
@@ -11,6 +12,7 @@ import WatchConnectivity
   private var watchBridge: WatchBridge?
   private var audioBridge: AudioBridge?
   private var cloudBridge: CloudKeyValueBridge?
+  private var widgetBridge: WidgetBridge?
 
   override func application(
     _ application: UIApplication,
@@ -21,6 +23,10 @@ import WatchConnectivity
     // Flutter engine and its plugins are set up in
     // didInitializeImplicitFlutterEngine instead of here.
     UNUserNotificationCenter.current().delegate = self as UNUserNotificationCenterDelegate
+    // 1.2.6: activate WatchConnectivity at launch (also a background launch
+    // when the watch asks for data), so the watch gets the last payload
+    // without the phone app being opened.
+    WatchSyncHub.shared.activate()
     return super.application(application, didFinishLaunchingWithOptions: launchOptions)
   }
 
@@ -37,6 +43,9 @@ import WatchConnectivity
     }
     if let registrar = engineBridge.pluginRegistry.registrar(forPlugin: "PrayerLifeCloudBridge") {
       cloudBridge = CloudKeyValueBridge(messenger: registrar.messenger())
+    }
+    if let registrar = engineBridge.pluginRegistry.registrar(forPlugin: "PrayerLifeWidgetBridge") {
+      widgetBridge = WidgetBridge(messenger: registrar.messenger())
     }
   }
 }
@@ -280,30 +289,84 @@ enum EntitlementKeychain {
 }
 
 /// Phone side of the Apple Watch companion (channel "prayerlife/watch").
-/// Dart (lib/data/watch_sync.dart) builds the payload; this passes it to the
-/// paired watch with updateApplicationContext, which only keeps the latest
-/// copy and delivers it when the watch app next runs. Device to device only;
-/// nothing is sent to a server. UNTESTED on a real watch.
-final class WatchBridge: NSObject, WCSessionDelegate {
+/// Dart (lib/data/watch_sync.dart) builds the payload; [WatchSyncHub] passes
+/// it to the paired watch. Device to device only; nothing is sent to a
+/// server. UNTESTED on a real watch.
+final class WatchBridge: NSObject {
   private let channel: FlutterMethodChannel
-  private var pending: [String: Any]?
 
   init(messenger: FlutterBinaryMessenger) {
     channel = FlutterMethodChannel(name: "prayerlife/watch", binaryMessenger: messenger)
     super.init()
-    if WCSession.isSupported() {
-      WCSession.default.delegate = self
-      WCSession.default.activate()
-    }
-    channel.setMethodCallHandler { [weak self] call, result in
-      guard let bridge = self, call.method == "update" else {
+    WatchSyncHub.shared.activate()
+    channel.setMethodCallHandler { call, result in
+      guard call.method == "update" else {
         result(FlutterMethodNotImplemented)
         return
       }
-      if let payload = call.arguments as? [String: Any] {
-        bridge.send(WatchBridge.plistSafe(payload) as? [String: Any] ?? [:])
+      if let payload = call.arguments as? [String: Any],
+        let safe = WatchSyncHub.plistSafe(payload) as? [String: Any]
+      {
+        WatchSyncHub.shared.update(safe)
       }
       result(nil)
+    }
+  }
+}
+
+/// 1.2.6: one WCSession delegate for the app's whole life. Keeps the last
+/// payload on the phone, sends it with updateApplicationContext (only the
+/// latest copy is kept and the watch gets it in the background), falls back
+/// to transferUserInfo, and resends it when the watch asks or is (re)paired,
+/// even if Flutter is not running (background launch).
+final class WatchSyncHub: NSObject, WCSessionDelegate {
+  static let shared = WatchSyncHub()
+  private static let storageKey = "prayerlife.watch.lastPayload.v1"
+  private let queue = DispatchQueue(label: "prayerlife.watch.sync")
+
+  func activate() {
+    guard WCSession.isSupported() else { return }
+    let session = WCSession.default
+    if session.delegate !== self { session.delegate = self }
+    if session.activationState != .activated { session.activate() }
+  }
+
+  func update(_ payload: [String: Any]) {
+    guard !payload.isEmpty else { return }
+    queue.async {
+      if let data = try? PropertyListSerialization.data(
+        fromPropertyList: payload, format: .binary, options: 0)
+      {
+        UserDefaults.standard.set(data, forKey: Self.storageKey)
+      }
+      self.sendSaved(force: false)
+    }
+  }
+
+  private func saved() -> [String: Any]? {
+    guard let data = UserDefaults.standard.data(forKey: Self.storageKey) else { return nil }
+    return (try? PropertyListSerialization.propertyList(from: data, options: [], format: nil))
+      as? [String: Any]
+  }
+
+  /// Must run on [queue].
+  private func sendSaved(force: Bool) {
+    guard WCSession.isSupported() else { return }
+    let session = WCSession.default
+    guard session.activationState == .activated else {
+      activate()  // activationDidComplete sends it
+      return
+    }
+    guard session.isPaired, session.isWatchAppInstalled, let payload = saved() else { return }
+    if !force, (session.applicationContext as NSDictionary).isEqual(to: payload) { return }
+    do {
+      try session.updateApplicationContext(payload)
+    } catch {
+      // Fallback: queued delivery. Only the newest copy is kept queued.
+      for transfer in session.outstandingUserInfoTransfers where transfer.userInfo["schema"] != nil {
+        transfer.cancel()
+      }
+      session.transferUserInfo(payload)
     }
   }
 
@@ -325,28 +388,31 @@ final class WatchBridge: NSObject, WCSessionDelegate {
     }
   }
 
-  private func send(_ payload: [String: Any]) {
-    guard WCSession.isSupported(), !payload.isEmpty else { return }
-    let session = WCSession.default
-    guard session.activationState == .activated else {
-      pending = payload
-      return
-    }
-    guard session.isPaired, session.isWatchAppInstalled else { return }
-    do {
-      try session.updateApplicationContext(payload)
-    } catch {
-      // Too large or session unavailable; the next sync tries again.
-    }
-  }
-
   func session(
     _ session: WCSession, activationDidCompleteWith activationState: WCSessionActivationState,
     error: Error?
   ) {
-    guard activationState == .activated, let payload = pending else { return }
-    pending = nil
-    DispatchQueue.main.async { self.send(payload) }
+    guard activationState == .activated else { return }
+    queue.async { self.sendSaved(force: false) }
+  }
+
+  func sessionWatchStateDidChange(_ session: WCSession) {
+    queue.async { self.sendSaved(force: false) }
+  }
+
+  /// The watch asks for the latest copy (watch app opened, or stale data).
+  func session(
+    _ session: WCSession, didReceiveMessage message: [String: Any],
+    replyHandler: @escaping ([String: Any]) -> Void
+  ) {
+    queue.async {
+      self.sendSaved(force: true)
+      replyHandler(["ok": true])
+    }
+  }
+
+  func session(_ session: WCSession, didReceiveMessage message: [String: Any]) {
+    queue.async { self.sendSaved(force: true) }
   }
 
   func sessionDidBecomeInactive(_ session: WCSession) {}
@@ -354,6 +420,59 @@ final class WatchBridge: NSObject, WCSessionDelegate {
   func sessionDidDeactivate(_ session: WCSession) {
     // The user switched watches; activate again for the new one.
     WCSession.default.activate()
+  }
+}
+
+/// 1.2.6: the home-screen widget's prayer (channel "prayerlife/widget").
+/// Dart (lib/data/widget_sync.dart) builds a small JSON; it is kept in a
+/// Keychain item in the team's shared access group, which the widget reads,
+/// and WidgetKit is asked to reload. No App Group is needed.
+final class WidgetBridge: NSObject {
+  static let accessGroup = "S9T6GF59C6.com.modernlife.catholicPrayer.shared"
+  static let service = "com.modernlife.catholicPrayer.widget"
+  static let account = "payload.v1"
+  private let channel: FlutterMethodChannel
+
+  init(messenger: FlutterBinaryMessenger) {
+    channel = FlutterMethodChannel(name: "prayerlife/widget", binaryMessenger: messenger)
+    super.init()
+    channel.setMethodCallHandler { call, result in
+      guard call.method == "update", let json = call.arguments as? String else {
+        result(FlutterMethodNotImplemented)
+        return
+      }
+      if WidgetBridge.write(Data(json.utf8)) {
+        WidgetCenter.shared.reloadAllTimelines()
+      }
+      result(nil)
+    }
+  }
+
+  private static func baseQuery() -> [String: Any] {
+    return [
+      kSecClass as String: kSecClassGenericPassword,
+      kSecAttrService as String: service,
+      kSecAttrAccount as String: account,
+      kSecAttrAccessGroup as String: accessGroup,
+    ]
+  }
+
+  /// True when the stored value changed.
+  static func write(_ data: Data) -> Bool {
+    var read = baseQuery()
+    read[kSecReturnData as String] = true
+    read[kSecMatchLimit as String] = kSecMatchLimitOne
+    var item: CFTypeRef?
+    if SecItemCopyMatching(read as CFDictionary, &item) == errSecSuccess,
+      let old = item as? Data, old == data
+    {
+      return false
+    }
+    SecItemDelete(baseQuery() as CFDictionary)
+    var add = baseQuery()
+    add[kSecValueData as String] = data
+    add[kSecAttrAccessible as String] = kSecAttrAccessibleAfterFirstUnlock
+    return SecItemAdd(add as CFDictionary, nil) == errSecSuccess
   }
 }
 

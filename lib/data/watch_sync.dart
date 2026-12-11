@@ -28,8 +28,8 @@ class WatchSync {
   static const MethodChannel _channel = MethodChannel('prayerlife/watch');
 
   /// Days of prayer of the day sent ahead, so the watch stays right for a
-  /// week without the phone app being opened.
-  static const int daysAhead = 7;
+  /// fortnight without the phone app being opened (1.2.6: was 7).
+  static const int daysAhead = 14;
 
   static const int schema = 1;
 

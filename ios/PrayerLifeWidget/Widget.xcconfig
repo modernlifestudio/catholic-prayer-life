@@ -2,3 +2,5 @@
 // settings, so the extension always matches the iPhone app (App Store
 // requirement). No CocoaPods: the widget has no pods.
 #include? "../Flutter/Generated.xcconfig"
+// 1.2.6: shared keychain group with the app (the widget's prayer choice).
+CODE_SIGN_ENTITLEMENTS = PrayerLifeWidget/PrayerLifeWidget.entitlements
