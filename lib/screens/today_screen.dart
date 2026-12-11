@@ -25,6 +25,7 @@ import 'main_shell.dart';
 import 'prayer_detail_screen.dart';
 import 'saved_screen.dart';
 import 'search_screen.dart';
+import 'find_screen.dart';
 import '../data/prayer_l10n.dart';
 import 'settings_screen.dart';
 import '../data/app_storage.dart';
@@ -35,6 +36,7 @@ import '../data/intentions_feed.dart';
 import '../widgets/paywall_sheet.dart';
 import 'onboarding_screen.dart';
 import '../core/strings_123.dart';
+import '../core/strings_124.dart';
 import '../widgets/upgrade_prompt_dialog.dart';
 import '../core/s12.dart';
 import '../data/church_calendar.dart';
@@ -340,23 +342,43 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: <Widget>[
-              Row(
-                children: <Widget>[
-                  Container(
-                    width: AppSpacing.seasonDotSize,
-                    height: AppSpacing.seasonDotSize,
-                    decoration: BoxDecoration(
-                      color: _seasonColor,
-                      shape: BoxShape.circle,
+              // 1.2.4: the date opens the Catholic calendar. A small
+              // chevron is the only visual cue; the label says where it goes.
+              Semantics(
+                button: true,
+                label:
+                    '${AppStrings.dateEyebrow(_now, _season.label)}. ${S124.t('todayDateHint')}',
+                excludeSemantics: true,
+                child: InkWell(
+                  key: const Key('today-date'),
+                  onTap: _openCalendar,
+                  child: ConstrainedBox(
+                    constraints: const BoxConstraints(minHeight: 32),
+                    child: Row(
+                      children: <Widget>[
+                        Container(
+                          width: AppSpacing.seasonDotSize,
+                          height: AppSpacing.seasonDotSize,
+                          decoration: BoxDecoration(
+                            color: _seasonColor,
+                            shape: BoxShape.circle,
+                          ),
+                        ),
+                        const SizedBox(width: AppSpacing.gap6),
+                        Flexible(
+                          child: EyebrowLabel(
+                            AppStrings.dateEyebrow(_now, _season.label),
+                          ),
+                        ),
+                        Icon(
+                          Icons.chevron_right,
+                          size: 14,
+                          color: AppColors.greyWarm,
+                        ),
+                      ],
                     ),
                   ),
-                  const SizedBox(width: AppSpacing.gap6),
-                  Flexible(
-                    child: EyebrowLabel(
-                      AppStrings.dateEyebrow(_now, _season.label),
-                    ),
-                  ),
-                ],
+                ),
               ),
               const SizedBox(height: AppSpacing.gap8),
               Text(
@@ -742,17 +764,69 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
   }
 
   Widget _needs() {
-    return Wrap(
-      spacing: AppSpacing.gap8,
-      runSpacing: AppSpacing.gap8,
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
       children: <Widget>[
-        for (int i = 0; i < AppStrings.needsEn.length; i++)
-          NeedChip(
-            AppStrings.needs[i],
-            onTap: () => _openSearch(AppStrings.needsEn[i]),
+        Wrap(
+          spacing: AppSpacing.gap8,
+          runSpacing: AppSpacing.gap8,
+          children: <Widget>[
+            for (int i = 0; i < AppStrings.needsEn.length; i++)
+              NeedChip(
+                AppStrings.needs[i],
+                onTap: () => _openSearch(AppStrings.needsEn[i]),
+              ),
+          ],
+        ),
+        // 1.2.4: one quiet link to Find when a need isn't listed.
+        Semantics(
+          button: true,
+          label: S124.t('todayMoreHint'),
+          excludeSemantics: true,
+          child: TextButton(
+            key: const Key('today-needs-more'),
+            onPressed: _openFind,
+            style: TextButton.styleFrom(
+              minimumSize: const Size(48, 44),
+              padding: const EdgeInsets.symmetric(horizontal: AppSpacing.gap6),
+            ),
+            child: Row(
+              mainAxisSize: MainAxisSize.min,
+              children: <Widget>[
+                Text(
+                  S124.t('todayMore'),
+                  style: AppTextStyles.label.copyWith(color: AppColors.gilt),
+                ),
+                Icon(Icons.chevron_right, size: 16, color: AppColors.gilt),
+              ],
+            ),
           ),
+        ),
       ],
     );
+  }
+
+  /// "More" under the needs: the Find tab (or Find on its own outside the
+  /// tab shell).
+  void _openFind() {
+    final ShellScope? shell = ShellScope.maybeOf(context);
+    if (shell != null) {
+      shell.selectTab(MainShell.findTab);
+      return;
+    }
+    Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        settings: const RouteSettings(name: '/find'),
+        builder: (_) => const Scaffold(body: SafeArea(child: FindScreen())),
+      ),
+    );
+  }
+
+  void _openCalendar() {
+    Navigator.of(
+      context,
+      rootNavigator: true,
+    ).push(ChurchCalendarScreen.route(now: widget.now));
   }
 }
 

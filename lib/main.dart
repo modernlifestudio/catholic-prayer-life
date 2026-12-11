@@ -235,7 +235,9 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
           'prepare' => HubScreen.route(Hub.prepare),
           'family' => HubScreen.route(Hub.family),
           'remember' => HubScreen.route(Hub.remember),
-          'church' => MaterialPageRoute<void>(builder: (_) => const ChurchTodayScreen()),
+          'church' => MaterialPageRoute<void>(
+            builder: (_) => const ChurchTodayScreen(),
+          ),
           'moment' => MomentScreen.route(),
           'routine' => RoutineScreen.route(),
           'calendar' => ChurchCalendarScreen.route(),
@@ -245,6 +247,16 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
         final Devotion? d = Devotions.byId(link.slug ?? '');
         if (d == null) return null;
         return DevotionDetailScreen.route(d);
+      case LinkKind.prayer:
+        final ({Need need, int index})? target = PrayerRepository.locate(
+          DeepLinks.prayerPayload(link.slug ?? ''),
+        );
+        if (target == null) return null;
+        return MaterialPageRoute<void>(
+          settings: RouteSettings(name: '/prayer/${link.slug}'),
+          builder: (_) =>
+              PrayerDetailScreen(need: target.need, initialIndex: target.index),
+        );
       case LinkKind.intentions:
       case LinkKind.saved:
       case LinkKind.today:
@@ -272,6 +284,7 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
       case LinkKind.need:
       case LinkKind.page:
       case LinkKind.novena:
+      case LinkKind.prayer:
         break;
     }
   }
@@ -322,7 +335,8 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
         final String mode = AppStorage.appearance;
         final Brightness platform =
             WidgetsBinding.instance.platformDispatcher.platformBrightness;
-        AppColors.dark = AppColors.sanctuary ||
+        AppColors.dark =
+            AppColors.sanctuary ||
             mode == 'dark' ||
             (mode != 'light' && platform == Brightness.dark);
         final String? language = AppStorage.uiLanguage;

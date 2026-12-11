@@ -99,7 +99,7 @@ void main() {
       });
 
       test('all 9 devotions are translated with the same shape', () {
-        expect(Devotions.all.length, 9);
+        expect(Devotions.all.length, 12);
         expect(Devotions.allTranslated, isTrue);
         for (final Devotion d in Devotions.all) {
           final Devotion en = englishDevotions[d.id]!;

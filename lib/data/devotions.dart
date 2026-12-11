@@ -11,7 +11,9 @@ import 'content_l10n.dart';
 ///
 /// Built by tool/devotions/build.py; sources are logged in
 /// /workspace/aso/devotions-sources.md.
-enum DevotionKind { litany, stations, novena }
+/// 1.2.4: [saint] pages hold a short life in our own words and prayers
+/// with their origin marked.
+enum DevotionKind { litany, stations, novena, saint }
 
 class DevotionSection {
   const DevotionSection(this.heading, this.paragraphs);
@@ -69,9 +71,14 @@ class Devotion {
       sections: <DevotionSection>[
         for (int i = 0; i < sections.length; i++)
           DevotionSection(
-            ((ts[i] as Map<String, dynamic>)['heading'] as String?) ?? sections[i].heading,
+            ((ts[i] as Map<String, dynamic>)['heading'] as String?) ??
+                sections[i].heading,
             ts[i].containsKey('paragraphs')
-                ? <String>[for (final dynamic p in ts[i]['paragraphs'] as List<dynamic>) '$p']
+                ? <String>[
+                    for (final dynamic p
+                        in ts[i]['paragraphs'] as List<dynamic>)
+                      '$p',
+                  ]
                 : sections[i].paragraphs,
           ),
       ],
@@ -94,7 +101,9 @@ class Devotion {
         for (final dynamic s in j['sections'] as List<dynamic>)
           DevotionSection(
             (s as Map<String, dynamic>)['heading'] as String,
-            <String>[for (final dynamic p in s['paragraphs'] as List<dynamic>) '$p'],
+            <String>[
+              for (final dynamic p in s['paragraphs'] as List<dynamic>) '$p',
+            ],
           ),
       ],
     );
@@ -112,8 +121,9 @@ class Devotions {
   static const bool requiresComplete = true;
 
   static List<Devotion> _all = <Devotion>[];
-  static List<Devotion> get all =>
-      <Devotion>[for (final Devotion d in _all) d.shown()];
+  static List<Devotion> get all => <Devotion>[
+    for (final Devotion d in _all) d.shown(),
+  ];
 
   /// True when every devotion is shown in the app language.
   static bool get allTranslated => all.every((Devotion d) => d.translated);

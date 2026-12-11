@@ -1117,6 +1117,106 @@
      ]
     }
    ]
+  },
+  {
+   "id": "pd-novena-st-joseph",
+   "kind": "novena",
+   "title": "Novena to St Joseph (prayer of Pope Leo XIII)",
+   "source": {
+    "book": "Pope Leo XIII, encyclical Quamquam pluries",
+    "year": 1889,
+    "url": "https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_15081889_quamquam-pluries.html"
+   },
+   "note": "Traditionally prayed 10–18 March, ending on the eve of the Solemnity of St Joseph (19 March), or at any time of need.",
+   "excerpt": false,
+   "omitted": null,
+   "sections": [
+    {
+     "heading": "Every day",
+     "paragraphs": [
+      "On each of the nine days, bring your intention to St Joseph and pray the prayer below."
+     ]
+    },
+    {
+     "heading": "Prayer to St Joseph",
+     "paragraphs": [
+      "To thee, O blessed Joseph, we have recourse in our affliction, and having implored the help of thy thrice holy Spouse, we now, with hearts filled with confidence, earnestly beg thee also to take us under thy protection.",
+      "By that charity wherewith thou wert united to the Immaculate Virgin Mother of God, and by that fatherly love with which thou didst cherish the Child Jesus, we beseech thee and we humbly pray that thou wilt look down with gracious eye upon that inheritance which Jesus Christ purchased by His blood, and wilt succor us in our need by thy power and strength.",
+      "Defend, O most watchful guardian of the Holy Family, the chosen off-spring of Jesus Christ. Keep from us, O most loving Father, all blight of error and corruption. Aid us from on high, most valiant defender, in this conflict with the powers of darkness. And even as of old thou didst rescue the Child Jesus from the peril of His life, so now defend God's Holy Church from the snares of the enemy and from all adversity.",
+      "Shield us ever under thy patronage, that, following thine example and strengthened by thy help, we may live a holy life, die a happy death, and attain to everlasting bliss in Heaven. Amen."
+     ]
+    },
+    {
+     "heading": "To close",
+     "paragraphs": [
+      "Our Father, Hail Mary, Glory Be."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saint-nicholas",
+   "kind": "saint",
+   "title": "St Nicholas of Myra",
+   "source": {
+    "book": "life in our own words, after the Catholic Encyclopedia (1911); collect of the Roman Missal (1570)",
+    "year": 1911,
+    "url": "https://www.newadvent.org/cathen/11063b.htm"
+   },
+   "note": "Feast day: 6 December.",
+   "excerpt": false,
+   "omitted": null,
+   "sections": [
+    {
+     "heading": "His life",
+     "paragraphs": [
+      "Nicholas was bishop of Myra, in Lycia (in present-day Turkey), in the fourth century. He died around the year 343.",
+      "Much-loved stories, uncertain in their details, tell of his hidden gifts of money so that three poor young women could marry, and of his care for children, sailors and the hungry. In 1087 his relics were brought to Bari, in Italy, where they are venerated today. He is a patron of children and sailors, and the custom of Christmas gifts from Santa Claus grew from his memory."
+     ]
+    },
+    {
+     "heading": "Collect of his feast",
+     "paragraphs": [
+      "O God, who didst adorn the blessed Bishop Nicholas with countless miracles: grant, we beseech Thee, that by his merits and prayers we may be delivered from the fires of hell. Through our Lord Jesus Christ. Amen.",
+      "Traditional: the collect of 6 December in the Roman Missal of 1570, translated from the Latin: “Deus, qui beatum Nicolaum Pontificem innumeris decorasti miraculis: tribue, quaesumus; ut ejus meritis et precibus a gehennae incendiis liberemur.”"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saint-carlo-acutis",
+   "kind": "saint",
+   "title": "St Carlo Acutis",
+   "source": {
+    "book": "life in our own words; Carlo Acutis Association",
+    "year": 2025,
+    "url": "https://www.carloacutis.com/en/association"
+   },
+   "note": "Feast day: 12 October. Canonised on 7 September 2025.",
+   "excerpt": false,
+   "omitted": null,
+   "sections": [
+    {
+     "heading": "His life",
+     "paragraphs": [
+      "Carlo Acutis was born in London on 3 May 1991 to an Italian family and grew up in Milan. After his First Communion he went to Mass every day he could, prayed the Rosary and spent time before the Blessed Sacrament.",
+      "He was gifted with computers and used that gift for the faith, building a website and exhibition on the Eucharistic miracles of the world. He died of leukaemia in Monza on 12 October 2006, aged fifteen, offering his suffering for the Pope and the Church. He is buried in Assisi, where he was beatified in 2020, and was canonised in 2025."
+     ]
+    },
+    {
+     "heading": "In his own words",
+     "paragraphs": [
+      "“The Eucharist is my highway to heaven.” — Carlo Acutis"
+     ]
+    },
+    {
+     "heading": "A suggested prayer",
+     "paragraphs": [
+      "Lord Jesus, you gave Saint Carlo a great love for you in the Eucharist and a joy that drew others to you. Through his prayers, help me to find you each day in prayer and at Mass, to use my gifts and my time for good, and to care for those in need. Saint Carlo Acutis, pray for us. Amen.",
+      "A suggested prayer asking his intercession; not an official prayer of the Church."
+     ]
+    }
+   ]
   }
  ]
 }

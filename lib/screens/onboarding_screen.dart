@@ -3,7 +3,10 @@ import 'package:flutter/material.dart';
 import '../core/app_colors.dart';
 import '../core/app_strings.dart';
 import '../core/app_text_styles.dart';
+import '../core/app_refresh.dart';
 import '../core/strings_123.dart';
+import '../core/strings_124.dart';
+import '../core/ui_copy.dart';
 import '../data/app_storage.dart';
 import '../data/notification_service.dart';
 import '../widgets/primary_button.dart';
@@ -129,12 +132,22 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
     );
   }
 
+  /// 1.2.4: the app language, chosen on the first screen. Saved the same
+  /// way as Settings > Language, and the whole app switches at once.
+  void _chooseLanguage(String code) {
+    if (UiCopy.code == code && AppStorage.uiLanguage == code) return;
+    AppStorage.setUiLanguage(code);
+    AppRefresh.bump();
+    setState(() {});
+  }
+
   Widget _page1() => _Page(
     key: const Key('onboarding-page-1'),
     icon: Icons.wb_sunny_outlined,
     title: S123.t('ob1Title'),
     body: AppStrings.onboardBody(widget.count),
     bodyKey: const Key('onboarding-free'),
+    extra: _LanguagePicker(selected: UiCopy.code, onSelected: _chooseLanguage),
     actions: <Widget>[
       PrimaryButton(
         key: const Key('onboarding-start'),
@@ -300,6 +313,70 @@ class _Page extends StatelessWidget {
               ),
             ),
           ),
+    );
+  }
+}
+
+/// Five quiet text choices in each language's own name. The chosen one is
+/// gilt and underlined; nothing else changes on the screen.
+class _LanguagePicker extends StatelessWidget {
+  const _LanguagePicker({required this.selected, required this.onSelected});
+
+  final String selected;
+  final ValueChanged<String> onSelected;
+
+  @override
+  Widget build(BuildContext context) {
+    return Semantics(
+      container: true,
+      label: S124.t('obLanguageHint'),
+      child: Column(
+        key: const Key('onboarding-language'),
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: <Widget>[
+          Text(
+            S124.t('obLanguage').toUpperCase(),
+            style: AppTextStyles.label.copyWith(color: AppColors.greyWarm),
+          ),
+          const SizedBox(height: AppSpacing.gap4),
+          Wrap(
+            spacing: AppSpacing.gap4,
+            children: <Widget>[
+              for (final MapEntry<String, String> l
+                  in S124.languageNames.entries)
+                Semantics(
+                  button: true,
+                  selected: l.key == selected,
+                  child: TextButton(
+                    key: Key('onboarding-lang-${l.key}'),
+                    onPressed: () => onSelected(l.key),
+                    style: TextButton.styleFrom(
+                      minimumSize: const Size(44, 44),
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: AppSpacing.gap8,
+                      ),
+                    ),
+                    child: Text(
+                      l.value,
+                      style: AppTextStyles.label.copyWith(
+                        color: l.key == selected
+                            ? AppColors.gilt
+                            : AppColors.inkSoft,
+                        fontWeight: l.key == selected
+                            ? FontWeight.w600
+                            : FontWeight.w400,
+                        decoration: l.key == selected
+                            ? TextDecoration.underline
+                            : TextDecoration.none,
+                        decorationColor: AppColors.gilt,
+                      ),
+                    ),
+                  ),
+                ),
+            ],
+          ),
+        ],
+      ),
     );
   }
 }

@@ -1,7 +1,17 @@
 import '../models/section.dart';
 import 'prayer_repository.dart';
 
-enum LinkKind { advent, lent, need, intentions, saved, today, page, novena }
+enum LinkKind {
+  advent,
+  lent,
+  need,
+  intentions,
+  saved,
+  today,
+  page,
+  novena,
+  prayer,
+}
 
 /// A parsed app link, e.g. catholicprayerlife://need/healing.
 class DeepLink {
@@ -11,6 +21,7 @@ class DeepLink {
 
   /// For [LinkKind.need]: one of [DeepLinks.needSlugs]. For
   /// [LinkKind.novena]: the devotion id. For [LinkKind.page]: the page.
+  /// For [LinkKind.prayer]: the book prayer id (e.g. cpl-0077).
   final String? slug;
 
   @override
@@ -57,6 +68,13 @@ class DeepLinks {
     // 1.2.3, for reminders: the daily routine and the Church calendar.
     'routine', 'calendar',
   };
+
+  /// Book prayer ids as used in reminders and the widget.
+  static final RegExp prayerId = RegExp(r'^cpl-\d{4}$');
+
+  /// The reminder-style payload for a prayer link (`cpl:book:<id>`).
+  static String prayerPayload(String id) =>
+      '${PrayerRepository.bookPayloadPrefix}$id';
 
   static DeepLink? parseUri(Uri uri) {
     final String s = uri.scheme.toLowerCase();
@@ -133,6 +151,13 @@ class DeepLinks {
       // 1.2.3: a novena reminder opens that novena (devotion id).
       case 'novena':
         if (seg.length >= 2) return DeepLink(LinkKind.novena, seg[1]);
+        return null;
+      // 1.2.4: a widget tap opens the exact prayer it shows,
+      // catholicprayerlife://prayer/cpl-0077.
+      case 'prayer':
+        if (seg.length >= 2 && prayerId.hasMatch(seg[1])) {
+          return DeepLink(LinkKind.prayer, seg[1]);
+        }
         return null;
       case 'need':
         if (seg.length >= 2 && needSlugs.containsKey(seg[1])) {

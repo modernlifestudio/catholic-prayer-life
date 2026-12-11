@@ -5,6 +5,7 @@ import '../core/app_strings.dart';
 import '../core/entitlement.dart';
 import '../core/app_text_styles.dart';
 import '../core/s12.dart';
+import '../core/strings_124.dart';
 import '../v12/strings.dart';
 import '../core/ui_copy.dart';
 import '../data/devotions.dart';
@@ -23,6 +24,7 @@ class DevotionsScreen extends StatelessWidget {
     DevotionKind.litany => S12.t('devotionsLitanies'),
     DevotionKind.stations => S12.t('devotionsStations'),
     DevotionKind.novena => S12.t('devotionsNovenas'),
+    DevotionKind.saint => S124.t('devotionsSaints'),
   };
 
   /// Devotions are part of Prayer Life Complete (Tom's free tier: Essential
@@ -30,6 +32,12 @@ class DevotionsScreen extends StatelessWidget {
   /// features; devotions are not among them).
   static bool get locked =>
       Devotions.requiresComplete && !Entitlement.instance.isComplete;
+
+  /// Devotions name their public-domain book; saints pages name where the
+  /// life and prayers come from.
+  static String sourceLine(Devotion d) => d.kind == DevotionKind.saint
+      ? S124.t('saintSource', <Object>[d.book])
+      : S12.t('devotionsSource', <Object>[d.book, d.year]);
 
   static Future<void> open(BuildContext context, Devotion d) async {
     if (locked) {
@@ -83,12 +91,18 @@ class DevotionsScreen extends StatelessWidget {
                     contentPadding: EdgeInsets.zero,
                     title: Text(d.title, style: AppTextStyles.body),
                     subtitle: Text(
-                      S12.t('devotionsSource', <Object>[d.book, d.year]),
-                      style: AppTextStyles.label.copyWith(color: AppColors.greyWarm),
+                      DevotionsScreen.sourceLine(d),
+                      style: AppTextStyles.label.copyWith(
+                        color: AppColors.greyWarm,
+                      ),
                     ),
                     trailing: locked
-                        ? Icon(Icons.lock_outline, size: 18, color: AppColors.gilt,
-                            key: Key('devotion-lock-${d.id}'))
+                        ? Icon(
+                            Icons.lock_outline,
+                            size: 18,
+                            color: AppColors.gilt,
+                            key: Key('devotion-lock-${d.id}'),
+                          )
                         : null,
                     onTap: () => open(context, d),
                   ),
@@ -114,14 +128,19 @@ class DevotionDetailScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final Devotion d = devotion;
-    final TextStyle meta = AppTextStyles.label.copyWith(color: AppColors.greyWarm);
+    final TextStyle meta = AppTextStyles.label.copyWith(
+      color: AppColors.greyWarm,
+    );
     return Scaffold(
       backgroundColor: AppColors.paper,
       appBar: AppBar(
         backgroundColor: AppColors.paper,
         foregroundColor: AppColors.ink,
         elevation: 0,
-        title: Text(DevotionsScreen.kindLabel(d.kind), style: AppTextStyles.heading),
+        title: Text(
+          DevotionsScreen.kindLabel(d.kind),
+          style: AppTextStyles.heading,
+        ),
       ),
       body: SafeArea(
         child: SelectionArea(
@@ -132,7 +151,7 @@ class DevotionDetailScreen extends StatelessWidget {
               Text(d.title, style: AppTextStyles.title),
               const SizedBox(height: AppSpacing.gap6),
               Text(
-                S12.t('devotionsSource', <Object>[d.book, d.year]),
+                DevotionsScreen.sourceLine(d),
                 key: const Key('devotion-source'),
                 style: meta,
               ),
@@ -142,12 +161,18 @@ class DevotionDetailScreen extends StatelessWidget {
               ],
               if (d.excerpt) ...<Widget>[
                 const SizedBox(height: AppSpacing.gap6),
-                Text(S12.t('devotionsExcerpt'), key: const Key('devotion-excerpt'), style: meta),
+                Text(
+                  S12.t('devotionsExcerpt'),
+                  key: const Key('devotion-excerpt'),
+                  style: meta,
+                ),
               ],
               if (UiCopy.code != 'en') ...<Widget>[
                 const SizedBox(height: AppSpacing.gap6),
                 Text(
-                  d.translated ? V12.t('devotionInLanguage') : S12.t('shownInEnglishShort'),
+                  d.translated
+                      ? V12.t('devotionInLanguage')
+                      : S12.t('shownInEnglishShort'),
                   key: const Key('devotion-language'),
                   style: meta,
                 ),

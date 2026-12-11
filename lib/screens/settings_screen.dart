@@ -16,6 +16,7 @@ import '../core/app_text_styles.dart';
 import '../core/text_scale_controller.dart';
 import '../core/ui_copy.dart';
 import '../core/icloud_copy.dart';
+import '../core/strings_124.dart';
 import '../data/cloud_sync.dart';
 import '../data/app_storage.dart';
 import '../data/prayer_repository.dart';
@@ -251,6 +252,35 @@ class _SettingsScreenState extends State<SettingsScreen> {
                           value: CloudSync.enabled,
                           onChanged: CloudSync.instance.setEnabled,
                         ),
+                      ),
+                    ),
+                    // 1.2.4: what happens on delete or a new iPhone.
+                    Padding(
+                      key: const Key('icloud-backup-note'),
+                      padding: const EdgeInsets.fromLTRB(
+                        AppSpacing.gap16,
+                        AppSpacing.gap4,
+                        AppSpacing.gap16,
+                        AppSpacing.gap12,
+                      ),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: <Widget>[
+                          Text(
+                            S124.t('icloudBackupTitle'),
+                            style: AppTextStyles.label.copyWith(
+                              color: AppColors.inkSoft,
+                              fontWeight: FontWeight.w600,
+                            ),
+                          ),
+                          const SizedBox(height: AppSpacing.gap4),
+                          Text(
+                            S124.t('icloudBackupNote'),
+                            style: AppTextStyles.label.copyWith(
+                              color: AppColors.greyWarm,
+                            ),
+                          ),
+                        ],
                       ),
                     ),
                     SettingsRow(
