@@ -1,6 +1,8 @@
 import 'dart:async';
 import 'personal_dates.dart';
 import 'spiritual_days.dart';
+import 'pray_with_me.dart';
+import 'referral.dart';
 import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
@@ -358,7 +360,7 @@ class CloudSync extends ChangeNotifier {
   static const _KeyValueCollection _kv = _KeyValueCollection(
     'kv',
     <String>['note:', 'icat:', 'irefl:'],
-    <String>['family_names'],
+    <String>['family_names', Referral.codeKey, Referral.invitedKey],
   );
 
   /// In upload priority: if iCloud space runs short, later ones stay local.
@@ -378,6 +380,10 @@ class CloudSync extends ChangeNotifier {
     _JsonListCollection('candledays', SpiritualDays.key, (Map<String, dynamic> d) {
       final Object? day = d['day'];
       return day is String ? day : null;
+    }),
+    _JsonListCollection('praywithme', PrayWithMe.key, (Map<String, dynamic> d) {
+      final Object? id = d['id'];
+      return id is String && id.isNotEmpty ? id : null;
     }),
     _JsonListCollection('journal', 'journal_v1', (Map<String, dynamic> e) {
       final Object? at = e['at'];
@@ -415,6 +421,7 @@ class CloudSync extends ChangeNotifier {
       key == 'journal_v1' ||
       key == PersonalDates.key ||
       key == SpiritualDays.key ||
+      key == PrayWithMe.key ||
       _kv.owns(key);
 
   CloudStore? _store;

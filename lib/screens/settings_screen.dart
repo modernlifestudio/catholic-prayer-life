@@ -1,7 +1,6 @@
 import 'package:catholic_prayer/screens/contact_screen.dart';
 import 'package:catholic_prayer/screens/privacy_screen.dart';
 import 'package:flutter/material.dart';
-import 'package:share_plus/share_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../core/app_colors.dart';
@@ -26,6 +25,8 @@ import 'reminders_screen.dart';
 import 'my_dates_screen.dart';
 import '../core/strings_125.dart';
 import '../core/strings_126.dart';
+import '../core/strings_127.dart';
+import 'invite_screen.dart';
 import '../data/widget_sync.dart';
 import 'info_screen.dart';
 import 'plans_screen.dart';
@@ -311,15 +312,11 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       ),
                     ),
                     SettingsRow(
-                      S12.t('rowShareApp'),
+                      S127.t('inviteRow'),
                       key: const Key('share-app-row'),
-                      onTap: () => SharePlus.instance.share(
-                        ShareParams(
-                          text: S12.t('shareAppText', <Object>[
-                            'https://apps.apple.com/app/id6820480958',
-                          ]),
-                        ),
-                      ),
+                      subtitle: S127.t('inviteSub'),
+                      trailing: const SettingsChevron(),
+                      onTap: () => Navigator.of(context).push(InviteScreen.route()),
                     ),
                     SettingsRow(
                       UiCopy.t('news'),

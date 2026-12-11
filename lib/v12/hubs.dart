@@ -10,6 +10,8 @@ import '../core/app_strings.dart';
 import '../core/app_text_styles.dart';
 import '../core/entitlement.dart';
 import '../core/strings_125.dart';
+import '../core/strings_127.dart';
+import '../screens/pray_with_me_screen.dart';
 import '../data/devotions.dart';
 import '../core/intentions_controller.dart';
 import '../data/app_storage.dart';
@@ -234,6 +236,12 @@ class HubScreen extends StatelessWidget {
   }
 
   List<Widget> _pray(BuildContext context) => <Widget>[
+    HubRow(
+      key: const Key('pray-with-me-row'),
+      title: S127.t('pwmTitle'),
+      subtitle: S127.t('pwmRowSub'),
+      onTap: () => _push(context, PrayWithMeScreen.route(now: now)),
+    ),
     HubRow(
       key: const Key('routine-card'),
       title: V12.t('rowRoutine'),
