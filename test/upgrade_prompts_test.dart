@@ -20,7 +20,7 @@ import 'package:catholic_prayer/data/content_l10n.dart';
 import 'package:catholic_prayer/screens/prayer_detail_screen.dart';
 import 'package:catholic_prayer/screens/section_detail_screen.dart';
 import 'package:catholic_prayer/screens/settings_screen.dart';
-import 'package:catholic_prayer/screens/today_screen.dart';
+import 'package:catholic_prayer/screens/onboarding_screen.dart';
 import 'package:catholic_prayer/widgets/paywall_sheet.dart';
 import 'package:catholic_prayer/widgets/upgrade_prompt_dialog.dart';
 
@@ -414,45 +414,30 @@ void main() {
     });
 
     testWidgets(
-      'welcome screen has a clear unlock button and is easy to dismiss',
+      'welcome leads with Start praying; the unlock is a quiet link, no price',
       (WidgetTester tester) async {
         final int count = PrayerRepository.uniquePrayerCount;
         await tester.pumpWidget(
-          MaterialApp(
-            home: Builder(
-              builder: (BuildContext context) {
-                return TextButton(
-                  onPressed: () {
-                    showDialog<void>(
-                      context: context,
-                      builder: (_) =>
-                          OnboardingDialog(count: count, price: '£4.99'),
-                    );
-                  },
-                  child: const Text('open'),
-                );
-              },
-            ),
-          ),
+          MaterialApp(home: OnboardingFlow(count: count)),
         );
-        await tester.tap(find.text('open'));
         await tester.pumpAndSettle();
         expect(find.byKey(const Key('onboarding')), findsOneWidget);
         expect(find.text(AppStrings.onboardBody(count)), findsOneWidget);
-        expect(find.byKey(const Key('onboarding-unlock')), findsOneWidget);
+        expect(find.byKey(const Key('onboarding-start')), findsOneWidget);
         expect(
-          find.text(AppStrings.unlockAllOnce(count, '£4.99')),
+          find.descendant(
+            of: find.byKey(const Key('onboarding-start')),
+            matching: find.text(AppStrings.onboardStart),
+          ),
           findsOneWidget,
         );
-        expect(find.byKey(const Key('onboarding-start')), findsOneWidget);
-        final Rect unlock = tester.getRect(
-          find.byKey(const Key('onboarding-unlock')),
+        // No payment on the first screen.
+        expect(find.textContaining('£'), findsNothing);
+        expect(
+          find.text(AppStrings.unlockAllOnce(count, '£4.99')),
+          findsNothing,
         );
-        final Rect start = tester.getRect(
-          find.byKey(const Key('onboarding-start')),
-        );
-        expect(unlock.top, lessThan(start.top));
-        expect(unlock.width, greaterThan(start.width));
+        expect(find.byKey(const Key('onboarding-skip')), findsOneWidget);
       },
     );
 

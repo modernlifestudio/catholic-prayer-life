@@ -5,6 +5,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:catholic_prayer/core/app_colors.dart';
+import 'package:catholic_prayer/core/app_strings.dart';
 import 'package:catholic_prayer/core/entitlement.dart';
 import 'package:catholic_prayer/core/intentions_controller.dart';
 import 'package:catholic_prayer/core/s12.dart';
@@ -494,6 +495,9 @@ void main() {
       ChurchCalendar.setRegion('general');
       await tester.pumpWidget(const MaterialApp(home: SettingsScreen()));
       await tester.pumpAndSettle();
+      // 1.2.3: every reminder lives on the one Reminders page.
+      await tester.tap(find.byKey(const Key('reminders-row')));
+      await tester.pumpAndSettle();
 
       await tester.scrollUntilVisible(find.byKey(const Key('evening-row')), 200,
           scrollable: find.byType(Scrollable).first);
@@ -517,6 +521,8 @@ void main() {
       expect(NotificationService.eveningOn, isFalse);
       expect(NotificationService.instance.debugEvening, isEmpty);
       expect(find.byKey(const Key('calendar-row')), findsOneWidget);
+      await tester.tap(find.text(AppStrings.settingsTitle).first);
+      await tester.pumpAndSettle();
       expect(find.byKey(const Key('share-app-row')), findsOneWidget);
     });
   });
