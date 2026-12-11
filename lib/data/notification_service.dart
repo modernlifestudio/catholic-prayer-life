@@ -11,14 +11,22 @@ import 'package:timezone/data/latest_all.dart' as tzdata;
 import 'package:timezone/timezone.dart' as tz;
 
 import '../core/app_strings.dart';
-import '../core/s12.dart';
+import '../v12/extras.dart' show NovenaProgress;
 import 'app_storage.dart';
-import 'church_calendar.dart';
+import 'deep_links.dart';
+import 'devotions.dart';
 import 'prayer_l10n.dart';
 import '../models/prayer.dart';
 import 'prayer_repository.dart';
-import '../v12/strings.dart';
+import 'reminder_plan.dart';
 
+/// Local reminders only: everything is scheduled on the device, nothing is
+/// sent to a server and there is no push service.
+///
+/// 1.2.3: every reminder type goes through one rolling plan
+/// ([ReminderPlanner]) so the pending count always stays under the iOS
+/// limit of 64. The plan is rebuilt on launch, on a new day, after a time
+/// zone change and whenever a reminder setting changes.
 class NotificationService {
   NotificationService._();
 
@@ -26,19 +34,16 @@ class NotificationService {
 
   static const TimeOfDay defaultReminderTime = TimeOfDay(hour: 7, minute: 0);
 
-  static const int scheduledDays = 30;
-
-  static const int _baseId = 1000;
-
-  static const int _oneOffBaseId = 2000;
-  static const int _oneOffCapacity = 100;
-  int _oneOffCount = 0;
+  /// Days ahead each repeating reminder is scheduled (rolling window).
+  static const int scheduledDays = ReminderPlanner.windowDays;
 
   final FlutterLocalNotificationsPlugin _plugin =
       FlutterLocalNotificationsPlugin();
 
   bool _ready = false;
   bool get isReady => _ready;
+
+  String? _zoneId;
 
   bool _declinedThisSession = false;
 
@@ -64,6 +69,7 @@ class NotificationService {
       tzdata.initializeTimeZones();
       final TimezoneInfo zone = await FlutterTimezone.getLocalTimezone();
       tz.setLocalLocation(tz.getLocation(zone.identifier));
+      _zoneId = zone.identifier;
 
       const InitializationSettings settings = InitializationSettings(
         android: AndroidInitializationSettings('ic_notification'),
@@ -105,6 +111,21 @@ class NotificationService {
     }
   }
 
+  /// True when the device's time zone changed since the last check (the
+  /// schedule must then be rebuilt so reminders keep their wall-clock time).
+  Future<bool> refreshTimeZone() async {
+    if (!_ready) return false;
+    try {
+      final TimezoneInfo zone = await FlutterTimezone.getLocalTimezone();
+      if (zone.identifier == _zoneId) return false;
+      tz.setLocalLocation(tz.getLocation(zone.identifier));
+      _zoneId = zone.identifier;
+      return true;
+    } catch (_) {
+      return false;
+    }
+  }
+
   Future<void> _createAndroidChannel() async {
     final AndroidFlutterLocalNotificationsPlugin? android = _plugin
         .resolvePlatformSpecificImplementation<
@@ -136,32 +157,45 @@ class NotificationService {
   final List<({Prayer prayer, DateTime when})> debugOneOffs =
       <({Prayer prayer, DateTime when})>[];
 
+  /// What a fake platform currently holds as pending, by id.
+  @visibleForTesting
+  final Map<int, PlannedReminder> debugPending = <int, PlannedReminder>{};
+
+  /// The clock the fake platform plans from (tests).
+  @visibleForTesting
+  DateTime? debugNow;
+
   @visibleForTesting
   void debugFakePlatform({required bool granted, bool blocked = false}) {
     _fakeGranted = granted;
     _fakeBlocked = blocked;
-    debugScheduled.clear();
-    debugOneOffs.clear();
-    debugEvening.clear();
-    debugFeasts.clear();
-    debugNovena.clear();
-    debugCancelCount = 0;
-    debugOpenedSettings = 0;
-    _declinedThisSession = false;
+    _clearDebug();
   }
 
   @visibleForTesting
   void debugReset() {
     _fakeGranted = null;
     _fakeBlocked = null;
+    _clearDebug();
+  }
+
+  void _clearDebug() {
     debugScheduled.clear();
     debugOneOffs.clear();
     debugEvening.clear();
     debugFeasts.clear();
+    debugNovena.clear();
+    debugPending.clear();
+    debugNow = null;
     debugCancelCount = 0;
     debugOpenedSettings = 0;
     _declinedThisSession = false;
+    // Each widget test runs in its own zone; a chain left over from an earlier
+    // test would never resume, so start a fresh one.
+    _chain = Future<void>.value();
   }
+
+  bool get _fake => _fakeGranted != null;
 
   Future<bool> isPermissionGranted() async {
     if (_fakeGranted != null) return _fakeGranted!;
@@ -237,8 +271,8 @@ class NotificationService {
     } on MissingPluginException {}
   }
 
-  /// The same wall-clock time [days] calendar days after [t]. Adding
-  /// `Duration(days: n)` would drift an hour after a clock change.
+  /// The same wall-clock time [days] calendar days after [t]. Adding a
+  /// [Duration] of n days would drift an hour after a clock change.
   @visibleForTesting
   static tz.TZDateTime nextDay(tz.TZDateTime t, int days) => tz.TZDateTime(
     t.location,
@@ -249,79 +283,176 @@ class NotificationService {
     t.minute,
   );
 
-  Future<void> scheduleDaily(TimeOfDay time) async {
-    await cancelDaily();
-    if (_fakeGranted != null) {
-      if (_fakeGranted!) debugScheduled.add(time);
-      return;
+  // ---- The one schedule --------------------------------------------------
+
+  /// Every reminder choice, read from the device.
+  static ReminderSettings currentSettings() {
+    ReminderSettings load() {
+      final TimeOfDay morning = AppStorage.reminderTime ?? defaultReminderTime;
+      final TimeOfDay evening = eveningTime;
+      return ReminderStore.load(
+        morningOn: AppStorage.dailyOn ?? true,
+        morningMinute: morning.hour * 60 + morning.minute,
+        eveningOn: eveningOn,
+        eveningMinute: evening.hour * 60 + evening.minute,
+        feastsOn: feastsOn,
+      );
     }
-    if (!_ready) return;
-    if (!await isPermissionGranted()) return;
 
-    final tz.TZDateTime now = tz.TZDateTime.now(tz.local);
-    tz.TZDateTime first = tz.TZDateTime(
-      tz.local,
-      now.year,
-      now.month,
-      now.day,
-      time.hour,
-      time.minute,
+    final ReminderSettings s = load();
+    if (s.novena != null) return s;
+    // 1.2.2 kept only the novena's id; rebuild its reminder from that.
+    final NovenaReminder? legacy = _legacyNovena();
+    if (legacy == null) return s;
+    ReminderStore.setNovena(legacy);
+    return load();
+  }
+
+  /// The key NovenaCompanion keeps the reminding novena's id under.
+  static const String novenaCompanionKey = 'novena_remind';
+
+  static NovenaReminder? _legacyNovena() {
+    final String? id = AppStorage.getStr(novenaCompanionKey);
+    if (id == null) return null;
+    final DateTime? started = NovenaProgress.started(id);
+    if (started == null) return null;
+    String title = id;
+    try {
+      title = Devotions.byId(id)?.title ?? id;
+    } catch (_) {}
+    return NovenaReminder(title: title, started: started, id: id);
+  }
+
+  Future<void> _chain = Future<void>.value();
+
+  /// Rebuilds the whole schedule from the current choices and returns how
+  /// many reminders are now pending. Calls are queued, never interleaved.
+  Future<int> reschedule({DateTime? now}) {
+    final Completer<int> done = Completer<int>();
+    _chain = _chain.then((_) async {
+      try {
+        done.complete(await _reschedule(now ?? debugNow ?? DateTime.now()));
+      } catch (_) {
+        done.complete(0);
+      }
+    });
+    return done.future;
+  }
+
+  Future<int> _reschedule(DateTime now) async {
+    if (_fake) {
+      final List<PlannedReminder> plan = ReminderPlanner.build(
+        currentSettings(),
+        now,
+      );
+      debugPending.clear();
+      if (_fakeGranted!) {
+        for (final PlannedReminder r in plan) {
+          debugPending[r.id] = r;
+        }
+      }
+      return debugPending.length;
+    }
+    if (!_ready) return 0;
+    if (!await isPermissionGranted()) return 0;
+
+    List<PendingNotificationRequest> pending = <PendingNotificationRequest>[];
+    try {
+      pending = await _plugin.pendingNotificationRequests();
+    } on PlatformException {
+      pending = <PendingNotificationRequest>[];
+    }
+    // One-offs set by an older version keep their own time; leave them to
+    // fire, and leave room for them in the budget.
+    final int legacy = pending
+        .where(
+          (PendingNotificationRequest p) => ReminderIds.isLegacyOneOff(p.id),
+        )
+        .length;
+    final List<PlannedReminder> plan = ReminderPlanner.build(
+      currentSettings(),
+      now,
+      budget: ReminderPlanner.maxPending - legacy,
     );
-    if (!first.isAfter(now)) first = nextDay(first, 1);
-
-    for (int day = 0; day < scheduledDays; day++) {
-      final tz.TZDateTime when = nextDay(first, day);
-      final Prayer? prayer = PrayerRepository.prayerForDay(when);
-      if (prayer == null) return;
-
+    final Set<int> keep = <int>{for (final PlannedReminder r in plan) r.id};
+    for (final PendingNotificationRequest p in pending) {
+      if (keep.contains(p.id) ||
+          p.id == ReminderIds.test ||
+          ReminderIds.isLegacyOneOff(p.id)) {
+        continue;
+      }
+      await _plugin.cancel(id: p.id);
+    }
+    for (final PlannedReminder r in plan) {
       await _plugin.zonedSchedule(
-        id: _baseId + day,
-        title: AppStrings.notifTitle,
-        // Grace, not guilt: the same gentle line every day, missed or not.
-        body: AppStrings.dailyReminderBody,
-        scheduledDate: when,
+        id: r.id,
+        title: r.title,
+        body: r.body,
+        // Wall-clock time in the device zone, so a clock change never
+        // moves a reminder by an hour.
+        scheduledDate: tz.TZDateTime(
+          tz.local,
+          r.when.year,
+          r.when.month,
+          r.when.day,
+          r.when.hour,
+          r.when.minute,
+        ),
         notificationDetails: _details(),
-        payload: PrayerRepository.payloadFor(prayer),
+        payload: r.payload,
         androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
       );
     }
+    return plan.length;
+  }
+
+  // ---- Morning prayer (the daily reminder) -------------------------------
+
+  Future<void> scheduleDaily(TimeOfDay time) async {
+    AppStorage.setReminderTime(time);
+    debugCancelCount++;
+    if (_fake && _fakeGranted!) debugScheduled.add(time);
+    await reschedule();
+  }
+
+  Future<void> cancelDaily() async {
+    debugCancelCount++;
+    await reschedule();
   }
 
   Future<bool> scheduleOneOff(Prayer prayer, DateTime when) async {
-    if (_fakeGranted != null) {
+    if (_fake) {
       if (!_fakeGranted!) return false;
-      if (!when.isAfter(DateTime.now())) return false;
-      debugOneOffs.add((prayer: prayer, when: when));
-      return true;
+    } else {
+      if (!_ready) return false;
+      if (!await isPermissionGranted()) return false;
     }
-    if (!_ready) return false;
-    if (!await isPermissionGranted()) return false;
-
-    final tz.TZDateTime at = tz.TZDateTime.from(when, tz.local);
-    if (!at.isAfter(tz.TZDateTime.now(tz.local))) return false;
-
-    final int id = _oneOffBaseId + (_oneOffCount++ % _oneOffCapacity);
-
-    await _plugin.zonedSchedule(
-      id: id,
-      title: AppStrings.notifOneOffTitle,
-      body: PrayerL10n.title(prayer),
-      scheduledDate: at,
-      notificationDetails: _details(),
-      payload: PrayerRepository.payloadFor(prayer),
-      androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
+    final DateTime now = debugNow ?? DateTime.now();
+    if (!when.isAfter(now)) return false;
+    final List<OneOffReminder> kept = <OneOffReminder>[
+      for (final OneOffReminder o in ReminderStore.oneOffs)
+        if (o.when.isAfter(now)) o,
+    ];
+    if (kept.length >= ReminderPlanner.maxOneOffs) return false;
+    kept.add(
+      OneOffReminder(
+        payload: PrayerRepository.payloadFor(prayer),
+        title: PrayerL10n.title(prayer),
+        when: when,
+      ),
     );
+    ReminderStore.setOneOffs(kept);
+    if (_fake) debugOneOffs.add((prayer: prayer, when: when));
+    await reschedule();
     return true;
   }
 
   // ---- 1.2.0: evening prayer and great-feast reminders -------------------
 
   /// Payload that opens the Today tab.
-  static const String todayPayload = 'open:today';
+  static const String todayPayload = ReminderPayloads.today;
 
-  static const int _eveningBaseId = 3000;
-  static const int _feastBaseId = 4000;
-  static const int feastCapacity = 20;
+  static const int feastCapacity = ReminderPlanner.feastCapacity;
   static const TimeOfDay defaultEveningTime = TimeOfDay(hour: 21, minute: 0);
 
   static const String _eveningOnKey = 'evening_on';
@@ -332,22 +463,20 @@ class NotificationService {
   static bool get feastsOn => AppStorage.getFlag(_feastOnKey);
 
   static TimeOfDay get eveningTime {
-    final String? raw = AppStorage.getStr(_eveningTimeKey);
-    final List<String> parts = (raw ?? '').split(':');
-    if (parts.length == 2) {
-      final int? h = int.tryParse(parts[0]);
-      final int? m = int.tryParse(parts[1]);
-      if (h != null && m != null && h >= 0 && h < 24 && m >= 0 && m < 60) {
-        return TimeOfDay(hour: h, minute: m);
-      }
-    }
-    return defaultEveningTime;
+    final int? m = ReminderStore.parseMinute(
+      AppStorage.getStr(_eveningTimeKey),
+    );
+    if (m == null) return defaultEveningTime;
+    return TimeOfDay(hour: m ~/ 60, minute: m % 60);
   }
 
   static void saveEvening({required bool on, TimeOfDay? time}) {
     AppStorage.setFlag(_eveningOnKey, on);
     if (time != null) {
-      AppStorage.setStr(_eveningTimeKey, '${time.hour}:${time.minute}');
+      AppStorage.setStr(
+        _eveningTimeKey,
+        ReminderStore.formatMinute(time.hour * 60 + time.minute),
+      );
     }
   }
 
@@ -361,100 +490,38 @@ class NotificationService {
       <({DateTime when, String body})>[];
 
   Future<void> scheduleEvening(TimeOfDay time) async {
-    await cancelEvening();
-    if (_fakeGranted != null) {
-      if (_fakeGranted!) debugEvening.add(time);
-      return;
-    }
-    if (!_ready) return;
-    if (!await isPermissionGranted()) return;
-    final tz.TZDateTime now = tz.TZDateTime.now(tz.local);
-    tz.TZDateTime first = tz.TZDateTime(
-      tz.local, now.year, now.month, now.day, time.hour, time.minute,
-    );
-    if (!first.isAfter(now)) first = nextDay(first, 1);
-    for (int day = 0; day < scheduledDays; day++) {
-      await _plugin.zonedSchedule(
-        id: _eveningBaseId + day,
-        title: S12.t('eveningTitle'),
-        body: S12.t('eveningBody'),
-        scheduledDate: nextDay(first, day),
-        notificationDetails: _details(),
-        payload: todayPayload,
-        androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
-      );
-    }
+    debugEvening.clear();
+    if (_fake && _fakeGranted!) debugEvening.add(time);
+    await reschedule();
   }
 
   Future<void> cancelEvening() async {
-    if (_fakeGranted != null) {
-      debugEvening.clear();
-      return;
-    }
-    if (!_ready) return;
-    for (int day = 0; day < scheduledDays; day++) {
-      await _plugin.cancel(id: _eveningBaseId + day);
-    }
+    debugEvening.clear();
+    await reschedule();
   }
 
   /// Reminders for the universal holy days (canon 1246) that fall on a
   /// weekday in the next 120 days of the chosen calendar: two days before,
   /// at 6pm, and only when that moment is still ahead.
-  static List<({DateTime when, String body})> feastPlan(DateTime now) {
-    return <({DateTime when, String body})>[
-      for (final ({DateTime date, Celebration celebration}) e
-          in ChurchCalendar.weekdayHolyDays(now, days: 120))
-        if (DateTime(e.date.year, e.date.month, e.date.day - 2, 18)
-            case final DateTime at
-            when at.isAfter(now))
-          (
-            when: at,
-            body: S12.t('feastNotifBody', <Object>[
-              AppStrings.dayLabel(e.date),
-              e.celebration.name,
-            ]),
-          ),
-    ].take(feastCapacity).toList();
-  }
+  static List<({DateTime when, String body})> feastPlan(DateTime now) =>
+      ReminderPlanner.feastPlan(now);
 
   Future<void> scheduleFeasts({DateTime? now}) async {
-    await cancelFeasts();
-    final List<({DateTime when, String body})> plan =
-        feastPlan(now ?? DateTime.now());
-    if (_fakeGranted != null) {
-      if (_fakeGranted!) debugFeasts.addAll(plan);
-      return;
+    debugFeasts.clear();
+    if (_fake && _fakeGranted!) {
+      debugFeasts.addAll(feastPlan(now ?? DateTime.now()));
     }
-    if (!_ready) return;
-    if (!await isPermissionGranted()) return;
-    for (int i = 0; i < plan.length; i++) {
-      await _plugin.zonedSchedule(
-        id: _feastBaseId + i,
-        title: S12.t('feastNotifTitle'),
-        body: plan[i].body,
-        scheduledDate: tz.TZDateTime.from(plan[i].when, tz.local),
-        notificationDetails: _details(),
-        payload: todayPayload,
-        androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
-      );
-    }
+    await reschedule(now: now);
   }
 
   Future<void> cancelFeasts() async {
-    if (_fakeGranted != null) {
-      debugFeasts.clear();
-      return;
-    }
-    if (!_ready) return;
-    for (int i = 0; i < feastCapacity; i++) {
-      await _plugin.cancel(id: _feastBaseId + i);
-    }
+    debugFeasts.clear();
+    await reschedule();
   }
 
   // ---- 1.2.0: novena companion ---------------------------------------
 
-  static const int _novenaBaseId = 5000;
-  static const int novenaDays = 9;
+  static const int novenaDays = ReminderPlanner.novenaDays;
 
   @visibleForTesting
   final List<({DateTime when, String body})> debugNovena =
@@ -466,59 +533,44 @@ class NotificationService {
     String title,
     DateTime started,
     DateTime now,
-  ) {
-    return <({DateTime when, String body})>[
-      for (int d = 0; d < novenaDays; d++)
-        if (DateTime(started.year, started.month, started.day + d, 19)
-            case final DateTime at
-            when at.isAfter(now))
-          (when: at, body: V12.t('novenaNotifBody', <Object>[d + 1, title])),
-    ];
-  }
+  ) => ReminderPlanner.novenaPlan(title, started, now);
 
-  Future<void> scheduleNovena(String title, DateTime started, {DateTime? now}) async {
-    await cancelNovena();
-    final List<({DateTime when, String body})> plan =
-        novenaPlan(title, started, now ?? DateTime.now());
-    if (_fakeGranted != null) {
-      if (_fakeGranted!) debugNovena.addAll(plan);
-      return;
+  Future<void> scheduleNovena(
+    String title,
+    DateTime started, {
+    DateTime? now,
+    String? id,
+  }) async {
+    ReminderStore.setNovena(
+      NovenaReminder(title: title, started: started, id: id),
+    );
+    debugNovena.clear();
+    if (_fake && _fakeGranted!) {
+      debugNovena.addAll(novenaPlan(title, started, now ?? DateTime.now()));
     }
-    if (!_ready) return;
-    if (!await isPermissionGranted()) return;
-    for (int i = 0; i < plan.length; i++) {
-      await _plugin.zonedSchedule(
-        id: _novenaBaseId + i,
-        title: V12.t('novenaNotifTitle'),
-        body: plan[i].body,
-        scheduledDate: tz.TZDateTime.from(plan[i].when, tz.local),
-        notificationDetails: _details(),
-        payload: todayPayload,
-        androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
-      );
-    }
+    await reschedule(now: now);
   }
 
   Future<void> cancelNovena() async {
-    if (_fakeGranted != null) {
-      debugNovena.clear();
-      return;
-    }
-    if (!_ready) return;
-    for (int i = 0; i < novenaDays; i++) {
-      await _plugin.cancel(id: _novenaBaseId + i);
-    }
+    ReminderStore.setNovena(null);
+    debugNovena.clear();
+    await reschedule();
   }
 
-  Future<void> cancelDaily() async {
-    if (_fakeGranted != null) {
-      debugCancelCount++;
-      return;
-    }
-    if (!_ready) return;
-    for (int day = 0; day < scheduledDays; day++) {
-      await _plugin.cancel(id: _baseId + day);
-    }
+  // ---- 1.2.3: one place to stop everything -----------------------------
+
+  /// "Turn all reminders off": every switch off and nothing left pending.
+  Future<void> turnAllOff() async {
+    ReminderStore.allOff();
+    AppStorage.setDailyOn(false);
+    saveEvening(on: false);
+    saveFeasts(false);
+    AppStorage.setStr(novenaCompanionKey, null);
+    debugScheduled.clear();
+    debugEvening.clear();
+    debugFeasts.clear();
+    debugNovena.clear();
+    await cancelAll();
   }
 
   Timer debugFireTest(
@@ -528,7 +580,7 @@ class NotificationService {
     return Timer(delay, () async {
       if (!_ready) return;
       await _plugin.show(
-        id: _testId,
+        id: ReminderIds.test,
         title: AppStrings.notifOneOffTitle,
         body: prayer.title,
         notificationDetails: _details(),
@@ -537,15 +589,23 @@ class NotificationService {
     });
   }
 
-  static const int _testId = 9999;
-
   Future<void> cancelAll() async {
-    if (_fakeGranted != null) {
+    if (_fake) {
       debugCancelCount++;
+      debugPending.clear();
       return;
     }
     if (!_ready) return;
     await _plugin.cancelAll();
+  }
+
+  /// Where a tapped reminder should open. Unknown "open:" payloads fall
+  /// back to Today; prayer payloads (cpl:book:...) return null and are
+  /// opened as a prayer, which shows the locked page when it is locked.
+  static DeepLink? linkForPayload(String payload) {
+    if (!payload.startsWith('open:')) return null;
+    final String rest = payload.substring('open:'.length);
+    return DeepLinks.parseRoute('/$rest') ?? const DeepLink(LinkKind.today);
   }
 
   NotificationDetails _details() => NotificationDetails(
@@ -557,16 +617,4 @@ class NotificationService {
     ),
     iOS: DarwinNotificationDetails(),
   );
-
-  // Kept for one-off reminders and tests; the daily line no longer names the prayer.
-  // ignore: unused_element
-  String _fragment(Prayer prayer) {
-    if (prayer.paragraphs.isEmpty) return '';
-    final String opening = prayer.paragraphs.first.trim();
-    for (final String stop in <String>[';', ',', '.']) {
-      final int at = opening.indexOf(stop);
-      if (at > 0 && at < 80) return opening.substring(0, at);
-    }
-    return opening;
-  }
 }

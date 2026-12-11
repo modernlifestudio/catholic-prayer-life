@@ -1,0 +1,803 @@
+import 'dart:convert';
+
+import 'package:flutter/foundation.dart';
+
+import '../core/app_strings.dart';
+import '../core/s12.dart';
+import '../core/strings_123.dart';
+import '../models/intention.dart';
+import '../v12/strings.dart';
+import 'app_storage.dart';
+import 'church_calendar.dart';
+import 'prayer_repository.dart';
+
+/// What a reminder is for. The order is the priority used when a day or the
+/// whole schedule is full: earlier kinds are kept first.
+enum ReminderKind {
+  oneOff,
+  novena,
+  feast,
+  morning,
+  evening,
+  midday,
+  meal,
+  intention,
+  gentle,
+}
+
+/// How often the optional reminders (midday, meals, intentions) come.
+enum ReminderFrequency { daily, weekdays, sundays }
+
+/// What happens to a reminder whose time falls inside quiet hours.
+enum QuietMode { skip, move }
+
+/// Notification id ranges, one per kind (1.2.0 ranges kept as they were).
+class ReminderIds {
+  const ReminderIds._();
+
+  static const int morning = 1000;
+
+  /// 1.2.3 one-offs. 2000 to 2099 held one-offs scheduled by 1.2.2 and
+  /// earlier; those are left to fire and counted against the budget.
+  static const int oneOff = 2100;
+  static const int legacyOneOffStart = 2000;
+  static const int evening = 3000;
+  static const int feast = 4000;
+  static const int novena = 5000;
+  static const int midday = 6000;
+  static const int meal = 7000;
+  static const int intention = 8000;
+  static const int gentle = 8500;
+
+  /// Used only by the debug "fire a test reminder" helper.
+  static const int test = 9999;
+
+  /// Size of every id range.
+  static const int rangeSize = 100;
+
+  static int baseFor(ReminderKind kind) => switch (kind) {
+    ReminderKind.morning => morning,
+    ReminderKind.oneOff => oneOff,
+    ReminderKind.evening => evening,
+    ReminderKind.feast => feast,
+    ReminderKind.novena => novena,
+    ReminderKind.midday => midday,
+    ReminderKind.meal => meal,
+    ReminderKind.intention => intention,
+    ReminderKind.gentle => gentle,
+  };
+
+  static bool isLegacyOneOff(int id) =>
+      id >= legacyOneOffStart && id < legacyOneOffStart + rangeSize;
+
+  /// The kind an id belongs to, or null for ids the app does not manage.
+  static ReminderKind? kindOf(int id) {
+    for (final ReminderKind k in ReminderKind.values) {
+      final int base = baseFor(k);
+      if (id >= base && id < base + rangeSize) return k;
+    }
+    return null;
+  }
+}
+
+/// Payloads a reminder carries; they open the right place when tapped.
+class ReminderPayloads {
+  const ReminderPayloads._();
+
+  static const String today = 'open:today';
+  static const String intentions = 'open:intentions';
+  static const String routine = 'open:routine';
+  static const String moment = 'open:moment';
+  static const String calendar = 'open:calendar';
+  static const String family = 'open:hub/family';
+  static String novena(String id) => 'open:novena/$id';
+}
+
+/// Quiet hours, as minutes after midnight. [startMinute] after
+/// [endMinute] means the quiet time runs across midnight (21:30 to 07:00).
+@immutable
+class QuietHours {
+  const QuietHours({
+    required this.startMinute,
+    required this.endMinute,
+    this.mode = QuietMode.skip,
+  });
+
+  final int startMinute;
+  final int endMinute;
+  final QuietMode mode;
+
+  static const int defaultStart = 21 * 60 + 30;
+  static const int defaultEnd = 7 * 60;
+
+  bool contains(int minuteOfDay) {
+    if (startMinute == endMinute) return false;
+    if (startMinute < endMinute) {
+      return minuteOfDay >= startMinute && minuteOfDay < endMinute;
+    }
+    return minuteOfDay >= startMinute || minuteOfDay < endMinute;
+  }
+
+  /// [when] itself when outside quiet hours; otherwise null (skip) or the
+  /// moment quiet hours end (move).
+  DateTime? adjust(DateTime when) {
+    final int m = when.hour * 60 + when.minute;
+    if (!contains(m)) return when;
+    if (mode == QuietMode.skip) return null;
+    final int addDays = (startMinute > endMinute && m >= startMinute) ? 1 : 0;
+    return DateTime(
+      when.year,
+      when.month,
+      when.day + addDays,
+      endMinute ~/ 60,
+      endMinute % 60,
+    );
+  }
+}
+
+/// A one-off reminder for a single prayer, chosen on the prayer's page.
+@immutable
+class OneOffReminder {
+  const OneOffReminder({
+    required this.payload,
+    required this.title,
+    required this.when,
+  });
+
+  final String payload;
+  final String title;
+  final DateTime when;
+
+  Map<String, Object> toJson() => <String, Object>{
+    'p': payload,
+    't': title,
+    'w': when.millisecondsSinceEpoch,
+  };
+
+  static OneOffReminder? fromJson(Object? o) {
+    if (o is! Map) return null;
+    final Object? p = o['p'];
+    final Object? t = o['t'];
+    final Object? w = o['w'];
+    if (p is! String || t is! String || w is! int) return null;
+    return OneOffReminder(
+      payload: p,
+      title: t,
+      when: DateTime.fromMillisecondsSinceEpoch(w),
+    );
+  }
+}
+
+/// The novena being prayed with reminders on.
+@immutable
+class NovenaReminder {
+  const NovenaReminder({required this.title, required this.started, this.id});
+
+  final String title;
+  final DateTime started;
+  final String? id;
+}
+
+/// Everything the person chose on the Reminders page. Times are minutes
+/// after midnight; null means that reminder is off.
+@immutable
+class ReminderSettings {
+  const ReminderSettings({
+    this.morningMinute,
+    this.middayMinute,
+    this.mealLunch = false,
+    this.mealDinner = false,
+    this.eveningMinute,
+    this.intentionOn = false,
+    this.intentionText,
+    this.hasIntention = false,
+    this.feastsOn = false,
+    this.gentleOn = false,
+    this.frequency = ReminderFrequency.daily,
+    this.quiet,
+    this.novena,
+    this.oneOffs = const <OneOffReminder>[],
+  });
+
+  final int? morningMinute;
+  final int? middayMinute;
+  final bool mealLunch;
+  final bool mealDinner;
+  final int? eveningMinute;
+  final bool intentionOn;
+
+  /// The intention to name in the reminder, only when the person chose to
+  /// show it (lock screens are visible to others).
+  final String? intentionText;
+  final bool hasIntention;
+  final bool feastsOn;
+  final bool gentleOn;
+  final ReminderFrequency frequency;
+  final QuietHours? quiet;
+  final NovenaReminder? novena;
+  final List<OneOffReminder> oneOffs;
+
+  static const int lunchMinute = 12 * 60 + 30;
+  static const int dinnerMinute = 18 * 60;
+
+  /// The time of the single "after time away" note.
+  static const int gentleMinute = 10 * 60;
+
+  /// Every switchable reminder on at once: the worst case for the budget.
+  static ReminderSettings everything({
+    DateTime? novenaStart,
+    List<OneOffReminder> oneOffs = const <OneOffReminder>[],
+    QuietHours? quiet,
+    ReminderFrequency frequency = ReminderFrequency.daily,
+  }) => ReminderSettings(
+    morningMinute: 7 * 60,
+    middayMinute: 12 * 60,
+    mealLunch: true,
+    mealDinner: true,
+    eveningMinute: 21 * 60,
+    intentionOn: true,
+    hasIntention: true,
+    feastsOn: true,
+    gentleOn: true,
+    frequency: frequency,
+    quiet: quiet,
+    novena: novenaStart == null
+        ? null
+        : NovenaReminder(title: 'Novena', started: novenaStart, id: 'n'),
+    oneOffs: oneOffs,
+  );
+
+  /// How many reminder types are on (for the Settings summary).
+  int get activeCount => <bool>[
+    morningMinute != null,
+    middayMinute != null,
+    mealLunch || mealDinner,
+    eveningMinute != null,
+    intentionOn,
+    feastsOn,
+    gentleOn,
+    novena != null,
+  ].where((bool b) => b).length;
+}
+
+/// One notification to schedule.
+@immutable
+class PlannedReminder {
+  const PlannedReminder({
+    required this.id,
+    required this.kind,
+    required this.when,
+    required this.title,
+    required this.body,
+    required this.payload,
+  });
+
+  final int id;
+  final ReminderKind kind;
+  final DateTime when;
+  final String title;
+  final String body;
+  final String payload;
+
+  PlannedReminder copyWith({int? id, DateTime? when}) => PlannedReminder(
+    id: id ?? this.id,
+    kind: kind,
+    when: when ?? this.when,
+    title: title,
+    body: body,
+    payload: payload,
+  );
+
+  @override
+  String toString() => 'PlannedReminder($id, $kind, $when, $payload)';
+}
+
+/// Builds the rolling reminder schedule.
+///
+/// iOS keeps at most 64 pending local notifications per app and silently
+/// drops the rest. The plan never holds more than [maxPending]: repeating
+/// reminders cover a rolling [windowDays] window that is topped up on every
+/// launch, new day and settings change, no day carries more than
+/// [maxPerDay], and when the budget is tight the soonest reminders win.
+class ReminderPlanner {
+  const ReminderPlanner._();
+
+  /// The iOS ceiling on pending local notifications per app.
+  static const int iosPendingLimit = 64;
+
+  /// Our own ceiling: 4 below iOS, so the debug test reminder and any
+  /// system rounding never push us over.
+  static const int maxPending = 60;
+
+  /// Days ahead that repeating reminders are scheduled.
+  static const int windowDays = 14;
+
+  /// At most this many reminders on any one day, however many are on.
+  static const int maxPerDay = 6;
+
+  /// One-off prayer reminders kept at once.
+  static const int maxOneOffs = 12;
+
+  static const int feastCapacity = 20;
+  static const int novenaDays = 9;
+
+  static bool frequencyAllows(ReminderFrequency f, DateTime day) => switch (f) {
+    ReminderFrequency.daily => true,
+    ReminderFrequency.weekdays => day.weekday <= DateTime.friday,
+    ReminderFrequency.sundays => day.weekday == DateTime.sunday,
+  };
+
+  /// Days since 1 Jan 2000 for [day]: a stable seed for rotating copy.
+  static int daySeed(DateTime day) => DateTime.utc(
+    day.year,
+    day.month,
+    day.day,
+  ).difference(DateTime.utc(2000)).inDays;
+
+  /// Great-feast reminders: universal holy days on weekdays in the next 120
+  /// days, two days before at 6pm, only while that moment is still ahead.
+  static List<({DateTime when, String body})> feastPlan(DateTime now) {
+    return <({DateTime when, String body})>[
+      for (final ({DateTime date, Celebration celebration}) e
+          in ChurchCalendar.weekdayHolyDays(now, days: 120))
+        if (DateTime(e.date.year, e.date.month, e.date.day - 2, 18)
+            case final DateTime at when at.isAfter(now))
+          (
+            when: at,
+            body: S12.t('feastNotifBody', <Object>[
+              AppStrings.dayLabel(e.date),
+              e.celebration.name,
+            ]),
+          ),
+    ].take(feastCapacity).toList();
+  }
+
+  /// One gentle reminder a day, at 7pm, for the novena days still to come.
+  static List<({DateTime when, String body})> novenaPlan(
+    String title,
+    DateTime started,
+    DateTime now,
+  ) {
+    return <({DateTime when, String body})>[
+      for (int d = 0; d < novenaDays; d++)
+        if (DateTime(started.year, started.month, started.day + d, 19)
+            case final DateTime at when at.isAfter(now))
+          (when: at, body: V12.t('novenaNotifBody', <Object>[d + 1, title])),
+    ];
+  }
+
+  static String _morningPayload(DateTime when) {
+    try {
+      final prayer = PrayerRepository.prayerForDay(when);
+      if (prayer != null) return PrayerRepository.payloadFor(prayer);
+    } catch (_) {
+      // The library may not be loaded yet; Today is always a safe place.
+    }
+    return ReminderPayloads.today;
+  }
+
+  /// Every reminder the settings ask for, before quiet hours and budgets.
+  @visibleForTesting
+  static List<PlannedReminder> candidates(ReminderSettings s, DateTime now) {
+    final List<PlannedReminder> out = <PlannedReminder>[];
+    void add(
+      ReminderKind kind,
+      DateTime when,
+      String title,
+      String body,
+      String payload,
+    ) {
+      if (!when.isAfter(now)) return;
+      out.add(
+        PlannedReminder(
+          id: -1,
+          kind: kind,
+          when: when,
+          title: title,
+          body: body,
+          payload: payload,
+        ),
+      );
+    }
+
+    DateTime at(DateTime day, int minute) =>
+        DateTime(day.year, day.month, day.day, minute ~/ 60, minute % 60);
+
+    // Repeating reminders: [windowDays] days from now, no further.
+    final DateTime windowEnd = DateTime(
+      now.year,
+      now.month,
+      now.day + windowDays,
+      now.hour,
+      now.minute,
+    );
+    for (int d = 0; d <= windowDays; d++) {
+      final DateTime day = DateTime(now.year, now.month, now.day + d);
+      final int seed = daySeed(day);
+      void addIn(
+        ReminderKind kind,
+        int minute,
+        String title,
+        String body,
+        String payload,
+      ) {
+        final DateTime when = at(day, minute);
+        if (when.isAfter(windowEnd)) return;
+        add(kind, when, title, body, payload);
+      }
+
+      if (s.morningMinute case final int m) {
+        addIn(
+          ReminderKind.morning,
+          m,
+          AppStrings.notifTitle,
+          S123.rotate('nMorning', seed),
+          _morningPayload(at(day, m)),
+        );
+      }
+      if (s.eveningMinute case final int m) {
+        addIn(
+          ReminderKind.evening,
+          m,
+          S12.t('eveningTitle'),
+          S123.rotate('nEvening', seed),
+          ReminderPayloads.routine,
+        );
+      }
+      if (!frequencyAllows(s.frequency, day)) continue;
+      if (s.middayMinute case final int m) {
+        addIn(
+          ReminderKind.midday,
+          m,
+          S123.t('remMidday'),
+          S123.rotate('nMidday', seed),
+          ReminderPayloads.moment,
+        );
+      }
+      if (s.mealLunch) {
+        addIn(
+          ReminderKind.meal,
+          ReminderSettings.lunchMinute,
+          S123.t('remMeal'),
+          S123.rotate('nMeal', seed),
+          ReminderPayloads.family,
+        );
+      }
+      if (s.mealDinner) {
+        addIn(
+          ReminderKind.meal,
+          ReminderSettings.dinnerMinute,
+          S123.t('remMeal'),
+          S123.rotate('nMeal', seed + 1),
+          ReminderPayloads.family,
+        );
+      }
+      if (s.intentionOn && s.hasIntention) {
+        final String? text = s.intentionText?.trim();
+        addIn(
+          ReminderKind.intention,
+          s.middayMinute == null ? 12 * 60 : 15 * 60,
+          S123.t('nIntentionTitle'),
+          (text != null && text.isNotEmpty)
+              ? S123.t('nIntentionNamed', <Object>[text])
+              : S123.rotate('nIntention', seed),
+          ReminderPayloads.intentions,
+        );
+      }
+    }
+
+    if (s.feastsOn) {
+      for (final ({DateTime when, String body}) f in feastPlan(now)) {
+        add(
+          ReminderKind.feast,
+          f.when,
+          S12.t('feastNotifTitle'),
+          f.body,
+          ReminderPayloads.calendar,
+        );
+      }
+    }
+    if (s.novena case final NovenaReminder n) {
+      for (final ({DateTime when, String body}) e in novenaPlan(
+        n.title,
+        n.started,
+        now,
+      )) {
+        add(
+          ReminderKind.novena,
+          e.when,
+          V12.t('novenaNotifTitle'),
+          e.body,
+          n.id == null
+              ? ReminderPayloads.today
+              : ReminderPayloads.novena(n.id!),
+        );
+      }
+    }
+    if (s.gentleOn) {
+      // One note a week ahead; every launch pushes it back, so it only
+      // arrives after a week away, and only once.
+      final DateTime day = DateTime(now.year, now.month, now.day + 7);
+      add(
+        ReminderKind.gentle,
+        at(day, ReminderSettings.gentleMinute),
+        AppStrings.appName,
+        S123.t('nGentle'),
+        ReminderPayloads.today,
+      );
+    }
+    final List<OneOffReminder> oneOffs = <OneOffReminder>[
+      for (final OneOffReminder o in s.oneOffs)
+        if (o.when.isAfter(now)) o,
+    ]..sort((OneOffReminder a, OneOffReminder b) => a.when.compareTo(b.when));
+    for (final OneOffReminder o in oneOffs.take(maxOneOffs)) {
+      add(
+        ReminderKind.oneOff,
+        o.when,
+        AppStrings.notifOneOffTitle,
+        o.title,
+        o.payload,
+      );
+    }
+    return out;
+  }
+
+  static int _byTimeThenPriority(PlannedReminder a, PlannedReminder b) {
+    final int t = a.when.compareTo(b.when);
+    return t != 0 ? t : a.kind.index.compareTo(b.kind.index);
+  }
+
+  /// The schedule to hand to the system: at most [maxPending] reminders,
+  /// sorted by time, each with an id in its kind's range.
+  static List<PlannedReminder> build(
+    ReminderSettings s,
+    DateTime now, {
+    int budget = maxPending,
+  }) {
+    // 1. Quiet hours (never for one-offs: the person picked that exact time).
+    final List<PlannedReminder> adjusted = <PlannedReminder>[];
+    for (final PlannedReminder r in candidates(s, now)) {
+      final QuietHours? q = s.quiet;
+      if (q == null || r.kind == ReminderKind.oneOff) {
+        adjusted.add(r);
+        continue;
+      }
+      final DateTime? when = q.adjust(r.when);
+      if (when == null || !when.isAfter(now)) continue;
+      adjusted.add(r.copyWith(when: when));
+    }
+
+    // 2. No more than [maxPerDay] on any day; the most personal kinds win.
+    // One-offs are exempt: the person asked for each of them.
+    final Map<DateTime, List<PlannedReminder>> byDay =
+        <DateTime, List<PlannedReminder>>{};
+    final List<PlannedReminder> capped = <PlannedReminder>[
+      for (final PlannedReminder r in adjusted)
+        if (r.kind == ReminderKind.oneOff) r,
+    ];
+    for (final PlannedReminder r in adjusted) {
+      if (r.kind == ReminderKind.oneOff) continue;
+      byDay
+          .putIfAbsent(
+            DateTime(r.when.year, r.when.month, r.when.day),
+            () => <PlannedReminder>[],
+          )
+          .add(r);
+    }
+    for (final List<PlannedReminder> day in byDay.values) {
+      day.sort((PlannedReminder a, PlannedReminder b) {
+        final int p = a.kind.index.compareTo(b.kind.index);
+        return p != 0 ? p : a.when.compareTo(b.when);
+      });
+      capped.addAll(day.take(maxPerDay));
+    }
+
+    // 3. The overall budget. One-offs and the single "time away" note are
+    // kept first; the rest fill what is left, soonest first. Anything later
+    // is scheduled by a later top-up.
+    bool reservedKind(PlannedReminder r) =>
+        r.kind == ReminderKind.oneOff || r.kind == ReminderKind.gentle;
+    final List<PlannedReminder> reserved = capped.where(reservedKind).toList();
+    final List<PlannedReminder> rest =
+        capped.where((PlannedReminder r) => !reservedKind(r)).toList()
+          ..sort(_byTimeThenPriority);
+    final int room = budget.clamp(0, maxPending);
+    final List<PlannedReminder> chosen = <PlannedReminder>[
+      ...reserved.take(room),
+      ...rest.take((room - reserved.length).clamp(0, room)),
+    ]..sort(_byTimeThenPriority);
+
+    // 4. Ids: each kind counts up from the start of its own range.
+    final Map<ReminderKind, int> next = <ReminderKind, int>{};
+    final List<PlannedReminder> out = <PlannedReminder>[];
+    for (final PlannedReminder r in chosen) {
+      final int n = next[r.kind] ?? 0;
+      next[r.kind] = n + 1;
+      out.add(r.copyWith(id: ReminderIds.baseFor(r.kind) + n));
+    }
+    return out;
+  }
+}
+
+/// Reads and writes the reminder choices. Everything stays on this device
+/// (never synced): times as "h:m", switches as flags.
+class ReminderStore {
+  const ReminderStore._();
+
+  static const String middayOnKey = 'midday_on';
+  static const String middayTimeKey = 'midday_time';
+  static const String mealLunchKey = 'meal_lunch_on';
+  static const String mealDinnerKey = 'meal_dinner_on';
+  static const String intentionOnKey = 'intention_rem_on';
+  static const String intentionShowKey = 'intention_rem_show';
+  static const String gentleOnKey = 'gentle_on';
+  static const String frequencyKey = 'rem_frequency';
+  static const String quietOnKey = 'quiet_on';
+  static const String quietStartKey = 'quiet_start';
+  static const String quietEndKey = 'quiet_end';
+  static const String quietMoveKey = 'quiet_move';
+  static const String novenaKey = 'novena_rem';
+  static const String oneOffsKey = 'oneoff_reminders';
+
+  static const int defaultMiddayMinute = 12 * 60;
+
+  static int? parseMinute(String? raw) {
+    final List<String> parts = (raw ?? '').split(':');
+    if (parts.length != 2) return null;
+    final int? h = int.tryParse(parts[0]);
+    final int? m = int.tryParse(parts[1]);
+    if (h == null || m == null || h < 0 || h > 23 || m < 0 || m > 59) {
+      return null;
+    }
+    return h * 60 + m;
+  }
+
+  static String formatMinute(int minute) {
+    final int h = minute ~/ 60;
+    final int m = minute % 60;
+    return '$h:$m';
+  }
+
+  static int minuteOr(String key, int fallback) =>
+      parseMinute(AppStorage.getStr(key)) ?? fallback;
+
+  static void setMinute(String key, int minute) =>
+      AppStorage.setStrQuiet(key, formatMinute(minute));
+
+  static bool get middayOn => AppStorage.getFlag(middayOnKey);
+  static int get middayMinute => minuteOr(middayTimeKey, defaultMiddayMinute);
+  static bool get mealLunch => AppStorage.getFlag(mealLunchKey);
+  static bool get mealDinner => AppStorage.getFlag(mealDinnerKey);
+  static bool get intentionOn => AppStorage.getFlag(intentionOnKey);
+  static bool get intentionShow => AppStorage.getFlag(intentionShowKey);
+  static bool get gentleOn => AppStorage.getFlag(gentleOnKey);
+  static bool get quietOn => AppStorage.getFlag(quietOnKey);
+  static int get quietStart => minuteOr(quietStartKey, QuietHours.defaultStart);
+  static int get quietEnd => minuteOr(quietEndKey, QuietHours.defaultEnd);
+  static QuietMode get quietMode =>
+      AppStorage.getFlag(quietMoveKey) ? QuietMode.move : QuietMode.skip;
+
+  static ReminderFrequency get frequency {
+    final String? raw = AppStorage.getStr(frequencyKey);
+    for (final ReminderFrequency f in ReminderFrequency.values) {
+      if (f.name == raw) return f;
+    }
+    return ReminderFrequency.daily;
+  }
+
+  static void setFrequency(ReminderFrequency f) =>
+      AppStorage.setStrQuiet(frequencyKey, f.name);
+
+  static NovenaReminder? get novena {
+    final String? raw = AppStorage.getStr(novenaKey);
+    if (raw == null) return null;
+    try {
+      final Object? o = jsonDecode(raw);
+      if (o is! Map) return null;
+      final Object? title = o['title'];
+      final Object? start = o['start'];
+      final Object? id = o['id'];
+      if (title is! String || start is! int) return null;
+      return NovenaReminder(
+        title: title,
+        started: DateTime.fromMillisecondsSinceEpoch(start),
+        id: id is String ? id : null,
+      );
+    } catch (_) {
+      return null;
+    }
+  }
+
+  static void setNovena(NovenaReminder? n) => AppStorage.setStrQuiet(
+    novenaKey,
+    n == null
+        ? null
+        : jsonEncode(<String, Object?>{
+            'title': n.title,
+            'start': n.started.millisecondsSinceEpoch,
+            'id': n.id,
+          }),
+  );
+
+  static List<OneOffReminder> get oneOffs {
+    final String? raw = AppStorage.getStr(oneOffsKey);
+    if (raw == null) return <OneOffReminder>[];
+    try {
+      final Object? list = jsonDecode(raw);
+      if (list is! List) return <OneOffReminder>[];
+      return <OneOffReminder>[
+        for (final Object? o in list)
+          if (OneOffReminder.fromJson(o) case final OneOffReminder r) r,
+      ];
+    } catch (_) {
+      return <OneOffReminder>[];
+    }
+  }
+
+  static void setOneOffs(List<OneOffReminder> items) => AppStorage.setStrQuiet(
+    oneOffsKey,
+    items.isEmpty
+        ? null
+        : jsonEncode(<Object>[
+            for (final OneOffReminder r in items) r.toJson(),
+          ]),
+  );
+
+  /// The first intention still being prayed for, if any.
+  static Intention? _firstOpenIntention() {
+    try {
+      for (final Intention i in AppStorage.loadIntentions()) {
+        if (i.answeredAt == null && i.name.trim().isNotEmpty) return i;
+      }
+    } catch (_) {}
+    return null;
+  }
+
+  /// The current choices, as the planner needs them.
+  static ReminderSettings load({
+    required bool morningOn,
+    required int morningMinute,
+    required bool eveningOn,
+    required int eveningMinute,
+    required bool feastsOn,
+  }) {
+    final Intention? first = _firstOpenIntention();
+    return ReminderSettings(
+      morningMinute: morningOn ? morningMinute : null,
+      middayMinute: middayOn ? middayMinute : null,
+      mealLunch: mealLunch,
+      mealDinner: mealDinner,
+      eveningMinute: eveningOn ? eveningMinute : null,
+      intentionOn: intentionOn,
+      hasIntention: first != null,
+      intentionText: intentionShow ? first?.name : null,
+      feastsOn: feastsOn,
+      gentleOn: gentleOn,
+      frequency: frequency,
+      quiet: quietOn
+          ? QuietHours(
+              startMinute: quietStart,
+              endMinute: quietEnd,
+              mode: quietMode,
+            )
+          : null,
+      novena: novena,
+      oneOffs: oneOffs,
+    );
+  }
+
+  /// Turns the switches kept here off (the "Turn all reminders off" row).
+  static void allOff() {
+    for (final String k in <String>[
+      middayOnKey,
+      mealLunchKey,
+      mealDinnerKey,
+      intentionOnKey,
+      gentleOnKey,
+    ]) {
+      AppStorage.setFlag(k, false);
+    }
+    setNovena(null);
+    setOneOffs(<OneOffReminder>[]);
+  }
+}

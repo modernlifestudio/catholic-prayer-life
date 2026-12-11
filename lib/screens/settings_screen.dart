@@ -19,10 +19,9 @@ import '../core/icloud_copy.dart';
 import '../data/cloud_sync.dart';
 import '../data/app_storage.dart';
 import '../data/prayer_repository.dart';
-import '../data/notification_service.dart';
 import '../core/s12.dart';
-import '../data/church_calendar.dart';
-import 'church_calendar_screen.dart' show pickCalendarRegion;
+import '../core/strings_123.dart';
+import 'reminders_screen.dart';
 import 'info_screen.dart';
 import 'plans_screen.dart';
 import '../widgets/app_switch.dart';
@@ -30,7 +29,6 @@ import '../widgets/back_button_row.dart';
 import '../widgets/eyebrow_label.dart';
 import '../widgets/home_indicator.dart';
 import '../widgets/settings_row.dart';
-import '../widgets/soft_prompt_dialog.dart';
 import '../widgets/text_size_stepper.dart';
 import '../v12/extras.dart';
 import '../v12/strings.dart';
@@ -43,20 +41,24 @@ class SettingsScreen extends StatefulWidget {
 }
 
 class _SettingsScreenState extends State<SettingsScreen> {
-  final NotificationService _notifications = NotificationService.instance;
-
-  bool _dailyPrayerOn = false;
-  bool _eveningOn = NotificationService.eveningOn;
-  TimeOfDay _eveningTime = NotificationService.eveningTime;
-  bool _feastsOn = NotificationService.feastsOn;
-  TimeOfDay _reminderTime =
-      AppStorage.reminderTime ?? NotificationService.defaultReminderTime;
+  /// "2 on" or "Off" beside the Reminders row.
+  String? _remindersSummary;
 
   @override
   void initState() {
     super.initState();
-    _readPermission();
+    _readReminders();
     Entitlement.instance.addListener(_onEntitlement);
+  }
+
+  Future<void> _readReminders() async {
+    final String summary = await RemindersScreen.summary();
+    if (mounted) setState(() => _remindersSummary = summary);
+  }
+
+  Future<void> _openReminders() async {
+    await Navigator.of(context).push(RemindersScreen.route());
+    await _readReminders();
   }
 
   @override
@@ -139,86 +141,6 @@ class _SettingsScreenState extends State<SettingsScreen> {
     ];
   }
 
-  Future<void> _readPermission() async {
-    final bool granted = await _notifications.isPermissionGranted();
-    final bool on = granted && (AppStorage.dailyOn ?? true);
-    if (mounted) setState(() => _dailyPrayerOn = on);
-  }
-
-  Future<void> _setDailyPrayer(bool on) async {
-    if (!on) {
-      setState(() => _dailyPrayerOn = false);
-      AppStorage.setDailyOn(false);
-      await _notifications.cancelDaily();
-      return;
-    }
-
-    final bool granted = await SoftPromptDialog.ensurePermission(context);
-    if (!mounted) return;
-
-    setState(() => _dailyPrayerOn = granted);
-    AppStorage.setDailyOn(granted);
-    if (granted) await _notifications.scheduleDaily(_reminderTime);
-  }
-
-  Future<void> _pickReminderTime() async {
-    final TimeOfDay? picked = await showTimePicker(
-      context: context,
-      initialTime: _reminderTime,
-    );
-    if (picked == null || !mounted) return;
-
-    setState(() => _reminderTime = picked);
-    AppStorage.setReminderTime(picked);
-    if (_dailyPrayerOn) await _notifications.scheduleDaily(picked);
-  }
-
-  Future<void> _setEvening(bool on) async {
-    if (!on) {
-      setState(() => _eveningOn = false);
-      NotificationService.saveEvening(on: false);
-      await _notifications.cancelEvening();
-      return;
-    }
-    final bool granted = await SoftPromptDialog.ensurePermission(context);
-    if (!mounted) return;
-    setState(() => _eveningOn = granted);
-    NotificationService.saveEvening(on: granted);
-    if (granted) await _notifications.scheduleEvening(_eveningTime);
-  }
-
-  Future<void> _pickEveningTime() async {
-    final TimeOfDay? picked = await showTimePicker(
-      context: context,
-      initialTime: _eveningTime,
-    );
-    if (picked == null || !mounted) return;
-    setState(() => _eveningTime = picked);
-    NotificationService.saveEvening(on: _eveningOn, time: picked);
-    if (_eveningOn) await _notifications.scheduleEvening(picked);
-  }
-
-  Future<void> _setFeasts(bool on) async {
-    if (!on) {
-      setState(() => _feastsOn = false);
-      NotificationService.saveFeasts(false);
-      await _notifications.cancelFeasts();
-      return;
-    }
-    final bool granted = await SoftPromptDialog.ensurePermission(context);
-    if (!mounted) return;
-    setState(() => _feastsOn = granted);
-    NotificationService.saveFeasts(granted);
-    if (granted) await _notifications.scheduleFeasts();
-  }
-
-  Future<void> _pickCalendar() async {
-    final String? r = await pickCalendarRegion(context);
-    if (r == null || !mounted) return;
-    setState(() => ChurchCalendar.setRegion(r));
-    if (_feastsOn) await _notifications.scheduleFeasts();
-  }
-
   void _openInfo(String title, List<String> paragraphs) {
     Navigator.of(context).push(
       MaterialPageRoute<void>(
@@ -278,67 +200,14 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       ),
                     ),
                     SettingsRow(
-                      AppStrings.rowDailyPrayer,
-                      onTap: () => _setDailyPrayer(!_dailyPrayerOn),
-                      trailing: AppSwitch(
-                        value: _dailyPrayerOn,
-                        onChanged: _setDailyPrayer,
-                      ),
-                    ),
-                    SettingsRow(
-                      AppStrings.rowReminder,
-                      enabled: _dailyPrayerOn,
-                      onTap: _pickReminderTime,
+                      S123.t('remindersTitle'),
+                      key: const Key('reminders-row'),
+                      onTap: _openReminders,
                       trailing: SettingsValue(
-                        AppStrings.timeLabel(
-                          _reminderTime.hour,
-                          _reminderTime.minute,
-                        ),
+                        _remindersSummary ?? '',
                         chevron: true,
                       ),
                     ),
-                    SettingsRow(
-                      S12.t('rowEvening'),
-                      key: const Key('evening-row'),
-                      onTap: () => _setEvening(!_eveningOn),
-                      trailing: AppSwitch(
-                        value: _eveningOn,
-                        onChanged: _setEvening,
-                      ),
-                    ),
-                    SettingsRow(
-                      AppStrings.rowReminder,
-                      key: const Key('evening-time-row'),
-                      enabled: _eveningOn,
-                      onTap: _pickEveningTime,
-                      trailing: SettingsValue(
-                        AppStrings.timeLabel(
-                          _eveningTime.hour,
-                          _eveningTime.minute,
-                        ),
-                        chevron: true,
-                      ),
-                    ),
-                    SettingsRow(
-                      S12.t('rowFeast'),
-                      key: const Key('feast-row'),
-                      onTap: () => _setFeasts(!_feastsOn),
-                      trailing: AppSwitch(
-                        value: _feastsOn,
-                        onChanged: _setFeasts,
-                      ),
-                    ),
-                    Text(S12.t('rowFeastMeta'), style: AppTextStyles.secondary),
-                    if (ChurchCalendar.isLoaded)
-                      SettingsRow(
-                        S12.t('calendarRegion'),
-                        key: const Key('calendar-row'),
-                        onTap: _pickCalendar,
-                        trailing: SettingsValue(
-                          ChurchCalendar.regionLabel(ChurchCalendar.region),
-                          chevron: true,
-                        ),
-                      ),
                     const SizedBox(height: AppSpacing.gap32),
                     EyebrowLabel(UiCopy.t('groupPlans')),
                     const SizedBox(height: AppSpacing.gap4),

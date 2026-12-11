@@ -445,7 +445,15 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
                     ),
                     const SizedBox(width: AppSpacing.gap8),
                     if (!_currentLocked)
-                      SaveHeartButton(isSaved: _isSaved, onTap: _toggleSaved),
+                      SaveHeartButton(
+                        isSaved: _isSaved,
+                        onTap: _toggleSaved,
+                        locked: !_isSaved &&
+                            !FreeTier.canAddFavourite(
+                              current: _savedStore.saved.length,
+                              complete: Entitlement.instance.isComplete,
+                            ),
+                      ),
                   ],
                 ),
               ),
@@ -574,15 +582,26 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
             ),
           ],
           const SizedBox(height: AppSpacing.gap24),
+          // QA TC-05: the lock sits on the right, as on every list row.
           Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
             children: <Widget>[
-              Icon(Icons.lock_outline, size: 18, color: AppColors.gilt),
-              const SizedBox(width: AppSpacing.gap8),
               Expanded(
                 child: Text(
                   _lockTitle,
                   key: const Key('locked-title'),
                   style: AppTextStyles.heading,
+                ),
+              ),
+              const SizedBox(width: AppSpacing.gap8),
+              Padding(
+                padding: const EdgeInsets.only(top: 2),
+                child: Icon(
+                  Icons.lock_outline,
+                  key: const Key('locked-lock'),
+                  size: 16,
+                  color: AppColors.greyWarm,
+                  semanticLabel: AppStrings.lockedLabel,
                 ),
               ),
             ],

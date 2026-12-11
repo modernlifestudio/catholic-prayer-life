@@ -17,7 +17,12 @@ class SoftPromptDialog extends StatelessWidget {
     return yes ?? false;
   }
 
-  static Future<bool> ensurePermission(BuildContext context) async {
+  /// [explained]: the screen already explains the reminder (onboarding),
+  /// so iOS is asked without a second explanation dialog.
+  static Future<bool> ensurePermission(
+    BuildContext context, {
+    bool explained = false,
+  }) async {
     final NotificationService notifications = NotificationService.instance;
     if (await notifications.isPermissionGranted()) return true;
 
@@ -36,7 +41,7 @@ class SoftPromptDialog extends StatelessWidget {
     if (!await notifications.shouldAsk()) return false;
     if (!context.mounted) return false;
 
-    if (!await show(context)) {
+    if (!explained && !await show(context)) {
       notifications.declineForSession();
       return false;
     }

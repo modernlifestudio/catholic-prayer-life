@@ -660,7 +660,7 @@ class AppStrings {
       UiCopy.tr('notifChannelName', 'Prayers');
   static String get notifChannelDescription => UiCopy.tr(
     'notifChannelDescription',
-    'One prayer each morning, at the time you choose.',
+    'Gentle prayer reminders, at the times you choose.',
   );
   static String get notifTitle => UiCopy.tr('notifTitle', 'Prayer of the day');
 
@@ -675,11 +675,11 @@ class AppStrings {
   }
 
   static String get prePromptTitle =>
-      UiCopy.tr('prePromptTitle', 'A prayer each morning?');
+      UiCopy.tr('prePromptTitle', 'Gentle prayer reminders?');
   static String get prePromptBody => UiCopy.tr(
     'prePromptBody',
-    'We can send one prayer a day, at a time you choose. '
-        'No other notifications, ever.',
+    'Only the reminders you turn on, at the times you choose. '
+        'You can change or stop them any time in Settings.',
   );
   static String get prePromptYes => UiCopy.tr('prePromptYes', 'Yes');
   static String get prePromptNo => UiCopy.tr('prePromptNo', 'Not now');
@@ -733,9 +733,10 @@ class AppStrings {
       UiCopy.tr('onboardTitle', 'Welcome to Catholic Prayer Life');
   static String onboardBody(int count) => UiCopy.tr(
     'onboardBody',
-    "Today's prayer, the essential Catholic prayers and one intention are free. "
-        'Prayer Life Complete unlocks all {0} prayers in the book with one purchase. '
-        'No subscription, ever.',
+    "Always free: today's prayer, the essential Catholic prayers, the first "
+        'prayer in every chapter and in each of the six topics on Today, plus one '
+        'intention and candle. Prayer Life Complete unlocks all {0} prayers in the '
+        'book with one purchase. No subscription, ever.',
   ).replaceAll('{0}', '$count');
   static String get onboardStart => UiCopy.tr('onboardStart', 'Start praying');
   static String get onboardSee =>

@@ -202,18 +202,27 @@ class AppStorage {
   }
 
   /// Null until the user has flipped the switch at least once.
-  static bool? get dailyOn => _prefs?.getBool(_dailyOnKey);
+  /// Mirrored in memory (1.2.3) so the Reminders page works before [init].
+  static bool? get dailyOn =>
+      _prefs?.getBool(_dailyOnKey) ?? _mem[_dailyOnKey] as bool?;
 
-  static void setDailyOn(bool on) => _prefs?.setBool(_dailyOnKey, on);
+  static void setDailyOn(bool on) {
+    _mem[_dailyOnKey] = on;
+    _prefs?.setBool(_dailyOnKey, on);
+  }
 
   static TimeOfDay? get reminderTime {
-    final int? hour = _prefs?.getInt(_reminderHourKey);
-    final int? minute = _prefs?.getInt(_reminderMinuteKey);
+    final int? hour =
+        _prefs?.getInt(_reminderHourKey) ?? _mem[_reminderHourKey] as int?;
+    final int? minute =
+        _prefs?.getInt(_reminderMinuteKey) ?? _mem[_reminderMinuteKey] as int?;
     if (hour == null || minute == null) return null;
     return TimeOfDay(hour: hour, minute: minute);
   }
 
   static void setReminderTime(TimeOfDay time) {
+    _mem[_reminderHourKey] = time.hour;
+    _mem[_reminderMinuteKey] = time.minute;
     _prefs?.setInt(_reminderHourKey, time.hour);
     _prefs?.setInt(_reminderMinuteKey, time.minute);
   }

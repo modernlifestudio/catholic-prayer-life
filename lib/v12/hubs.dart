@@ -959,7 +959,7 @@ class NovenaCompanion extends StatefulWidget {
   final String id;
   final String title;
   final DateTime? now;
-  static const String remindKey = 'novena_remind';
+  static const String remindKey = NotificationService.novenaCompanionKey;
 
   @override
   State<NovenaCompanion> createState() => _NovenaCompanionState();
@@ -977,7 +977,12 @@ class _NovenaCompanionState extends State<NovenaCompanion> {
   Future<void> _schedule() async {
     final DateTime? s = NovenaProgress.started(widget.id);
     if (s == null) return;
-    await NotificationService.instance.scheduleNovena(widget.title, s, now: _now);
+    await NotificationService.instance.scheduleNovena(
+      widget.title,
+      s,
+      now: _now,
+      id: widget.id,
+    );
   }
 
   Future<void> _remind(bool on) async {

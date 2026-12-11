@@ -33,7 +33,8 @@ import '../data/review_prompt.dart';
 import '../data/app_update.dart';
 import '../data/intentions_feed.dart';
 import '../widgets/paywall_sheet.dart';
-import '../widgets/primary_button.dart';
+import 'onboarding_screen.dart';
+import '../core/strings_123.dart';
 import '../widgets/upgrade_prompt_dialog.dart';
 import '../core/s12.dart';
 import '../data/church_calendar.dart';
@@ -131,8 +132,10 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
     super.dispose();
   }
 
-  /// One welcome screen on first launch: what is free and what Complete
-  /// unlocks. No price, no timer, skippable. Complete owners never see it.
+  /// The first-run welcome (three short, skippable screens): what is free,
+  /// what the app offers, and an optional gentle morning reminder. No price
+  /// and no timer; "Start praying" is the main action. Complete owners
+  /// never see it.
   ///
   /// Returns true when onboarding has already been seen, or has just
   /// finished (or been skipped). False if we must wait (no device store,
@@ -153,18 +156,20 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
       return true;
     }
     AppStorage.setOnboardSeen();
-    final bool? seeComplete = await showDialog<bool>(
-      context: context,
-      builder: (BuildContext context) => OnboardingDialog(
-        count: PrayerRepository.uniquePrayerCount,
-        price: AppStrings.displayPriceOrFallback(entitlement.displayPrice),
-      ),
+    final OnboardingResult result = await OnboardingFlow.show(
+      context,
+      count: PrayerRepository.uniquePrayerCount,
     );
+    FirstSteps.start(_now);
     if (!mounted) return true;
-    if (seeComplete == true) {
-      await PaywallSheet.show(context);
-    } else if (seeComplete == false) {
-      _openPrayerOfTheDay();
+    setState(() {});
+    switch (result) {
+      case OnboardingResult.seeComplete:
+        await PaywallSheet.show(context);
+      case OnboardingResult.startPraying:
+        _openPrayerOfTheDay();
+      case OnboardingResult.skipped:
+        break;
     }
     return true;
   }
@@ -238,6 +243,12 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: <Widget>[
                         _header(),
+                        if (!_welcomeBack &&
+                            _prayerOfDay != null &&
+                            FirstSteps.showOn(_now)) ...<Widget>[
+                          const SizedBox(height: AppSpacing.gap16),
+                          _firstStepsHint(),
+                        ],
                         if (_welcomeBack && _prayerOfDay != null) ...<Widget>[
                           const SizedBox(height: AppSpacing.gap16),
                           InkWell(
@@ -698,6 +709,38 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
     );
   }
 
+  /// One quiet line on the first day after the welcome: where to begin.
+  /// No popup; it goes away when dismissed, and the next day on its own.
+  Widget _firstStepsHint() {
+    return Row(
+      key: const Key('first-steps-hint'),
+      crossAxisAlignment: CrossAxisAlignment.center,
+      children: <Widget>[
+        Expanded(
+          child: InkWell(
+            onTap: _openPrayerOfTheDay,
+            child: Padding(
+              padding: const EdgeInsets.symmetric(vertical: AppSpacing.gap8),
+              child: Text(
+                S123.t('firstStepsHint'),
+                style: AppTextStyles.body.copyWith(color: AppColors.gilt),
+              ),
+            ),
+          ),
+        ),
+        IconButton(
+          key: const Key('first-steps-dismiss'),
+          tooltip: S123.t('firstStepsDismiss'),
+          icon: Icon(Icons.close, size: 18, color: AppColors.greyWarm),
+          onPressed: () {
+            FirstSteps.dismiss();
+            setState(() {});
+          },
+        ),
+      ],
+    );
+  }
+
   Widget _needs() {
     return Wrap(
       spacing: AppSpacing.gap8,
@@ -713,48 +756,17 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
   }
 }
 
-/// First-launch welcome. Start praying stays easy to choose; the unlock
-/// button carries the prayer count and the price.
-class OnboardingDialog extends StatelessWidget {
-  const OnboardingDialog({super.key, required this.count, required this.price});
+/// The quiet "where to begin" line on Today, for the first day only.
+class FirstSteps {
+  const FirstSteps._();
 
-  final int count;
-  final String price;
+  static const String _dayKey = 'first_steps_day';
 
-  @override
-  Widget build(BuildContext context) {
-    return AlertDialog(
-      key: const Key('onboarding'),
-      backgroundColor: AppColors.paper,
-      shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(AppSpacing.radiusCard),
-      ),
-      title: Text(AppStrings.onboardTitle, style: AppTextStyles.heading),
-      content: Column(
-        mainAxisSize: MainAxisSize.min,
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: <Widget>[
-          Text(AppStrings.onboardBody(count), style: AppTextStyles.body),
-          const SizedBox(height: AppSpacing.gap16),
-          PrimaryButton(
-            key: const Key('onboarding-unlock'),
-            expand: true,
-            label: AppStrings.unlockAllOnce(count, price),
-            onPressed: () => Navigator.of(context).pop(true),
-          ),
-          const SizedBox(height: AppSpacing.gap8),
-          Center(
-            child: TextButton(
-              key: const Key('onboarding-start'),
-              onPressed: () => Navigator.of(context).pop(false),
-              child: Text(
-                AppStrings.onboardStart,
-                style: AppTextStyles.label.copyWith(color: AppColors.greyWarm),
-              ),
-            ),
-          ),
-        ],
-      ),
-    );
-  }
+  static String _day(DateTime d) => '${d.year}-${d.month}-${d.day}';
+
+  static void start(DateTime now) => AppStorage.setStrQuiet(_dayKey, _day(now));
+
+  static bool showOn(DateTime now) => AppStorage.getStr(_dayKey) == _day(now);
+
+  static void dismiss() => AppStorage.setStrQuiet(_dayKey, null);
 }

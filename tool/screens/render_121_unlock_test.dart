@@ -1,3 +1,4 @@
+// ignore_for_file: invalid_use_of_visible_for_testing_member
 // Local render of the 1.2.1 unlock screens (locked prayer page, the unlock
 // sheet opened from it, Settings with "Sync with iCloud") at the 6.9-inch
 // size, en and es. Not part of the app or the test suite.

@@ -5,6 +5,7 @@ import '../core/app_colors.dart';
 import '../core/app_text_styles.dart';
 import '../core/entitlement.dart';
 import '../core/s12.dart';
+import '../core/strings_123.dart';
 import '../data/prayer_l10n.dart';
 import '../data/prayer_notes.dart';
 import '../models/need.dart';
@@ -85,7 +86,17 @@ class _PrayerToolsState extends State<PrayerTools> {
                 lockedBody: S12.t('notesLocked'),
                 open: _editNote,
               ),
-              icon: Icon(Icons.edit_note, size: 20, color: AppColors.gilt),
+              // 1.2.3: private notes are part of Complete; a small lock in
+              // place of the pencil says so before the tap (QA TC-11).
+              icon: Entitlement.instance.isComplete
+                  ? Icon(Icons.edit_note, size: 20, color: AppColors.gilt)
+                  : Icon(
+                      Icons.lock_outline,
+                      key: const Key('note-lock'),
+                      size: 18,
+                      color: AppColors.gilt,
+                      semanticLabel: S123.t('paidOnly'),
+                    ),
               label: Text(S12.t(note == null ? 'addNote' : 'editNote'), style: link),
             ),
           ],

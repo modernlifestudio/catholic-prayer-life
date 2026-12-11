@@ -29,6 +29,10 @@ import 'screens/advent_christmas_screen.dart';
 import 'screens/prayer_detail_screen.dart';
 import 'screens/main_shell.dart';
 import 'screens/unmatched_reminder_screen.dart';
+import 'screens/routine_screen.dart';
+import 'screens/church_calendar_screen.dart';
+import 'screens/devotions_screen.dart';
+import 'data/devotions.dart';
 import 'v12/church_today_screen.dart';
 import 'v12/hubs.dart';
 import 'v12/screenshot_hook.dart';
@@ -143,6 +147,14 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
     if (state == AppLifecycleState.resumed) {
       // A date change rebuilds everything (and pushes the watch) itself.
       if (!DayClock.instance.check()) _pushWatch();
+      _onResumeReminders();
+    }
+  }
+
+  /// After travel, reminders keep their local wall-clock times.
+  Future<void> _onResumeReminders() async {
+    if (await NotificationService.instance.refreshTimeZone()) {
+      await _topUpSchedule();
     }
   }
 
@@ -225,8 +237,14 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
           'remember' => HubScreen.route(Hub.remember),
           'church' => MaterialPageRoute<void>(builder: (_) => const ChurchTodayScreen()),
           'moment' => MomentScreen.route(),
+          'routine' => RoutineScreen.route(),
+          'calendar' => ChurchCalendarScreen.route(),
           _ => null,
         };
+      case LinkKind.novena:
+        final Devotion? d = Devotions.byId(link.slug ?? '');
+        if (d == null) return null;
+        return DevotionDetailScreen.route(d);
       case LinkKind.intentions:
       case LinkKind.saved:
       case LinkKind.today:
@@ -253,22 +271,15 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
       case LinkKind.lent:
       case LinkKind.need:
       case LinkKind.page:
+      case LinkKind.novena:
         break;
     }
   }
 
+  /// Rebuilds the rolling reminder plan (launch, new day, time zone
+  /// change). It never holds more than the iOS limit allows.
   Future<void> _topUpSchedule() async {
-    final NotificationService notifications = NotificationService.instance;
-    if (!await notifications.isPermissionGranted()) return;
-    if (AppStorage.dailyOn ?? true) {
-      await notifications.scheduleDaily(
-        AppStorage.reminderTime ?? NotificationService.defaultReminderTime,
-      );
-    }
-    if (NotificationService.eveningOn) {
-      await notifications.scheduleEvening(NotificationService.eveningTime);
-    }
-    if (NotificationService.feastsOn) await notifications.scheduleFeasts();
+    await NotificationService.instance.reschedule();
   }
 
   void _openPrayer(String payload) {
@@ -277,6 +288,12 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
     if (payload == NotificationService.todayPayload) {
       navigator.popUntil((Route<dynamic> r) => r.isFirst);
       MainShell.tabRequest.value = MainShell.todayTab;
+      return;
+    }
+    // 1.2.3 reminders: open:moment, open:intentions, open:novena/<id> ...
+    final DeepLink? link = NotificationService.linkForPayload(payload);
+    if (link != null) {
+      _openLink(link);
       return;
     }
     final ({Need need, int index})? target = PrayerRepository.locate(payload);

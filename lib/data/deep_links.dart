@@ -1,7 +1,7 @@
 import '../models/section.dart';
 import 'prayer_repository.dart';
 
-enum LinkKind { advent, lent, need, intentions, saved, today, page }
+enum LinkKind { advent, lent, need, intentions, saved, today, page, novena }
 
 /// A parsed app link, e.g. catholicprayerlife://need/healing.
 class DeepLink {
@@ -9,7 +9,8 @@ class DeepLink {
 
   final LinkKind kind;
 
-  /// For [LinkKind.need]: one of [DeepLinks.needSlugs].
+  /// For [LinkKind.need]: one of [DeepLinks.needSlugs]. For
+  /// [LinkKind.novena]: the devotion id. For [LinkKind.page]: the page.
   final String? slug;
 
   @override
@@ -53,6 +54,8 @@ class DeepLinks {
   /// Pages for [LinkKind.page].
   static const Set<String> pageSlugs = <String>{
     'pray', 'prepare', 'family', 'remember', 'church', 'moment',
+    // 1.2.3, for reminders: the daily routine and the Church calendar.
+    'routine', 'calendar',
   };
 
   static DeepLink? parseUri(Uri uri) {
@@ -124,7 +127,13 @@ class DeepLinks {
         return null;
       case 'church':
       case 'moment':
+      case 'routine':
+      case 'calendar':
         return DeepLink(LinkKind.page, head);
+      // 1.2.3: a novena reminder opens that novena (devotion id).
+      case 'novena':
+        if (seg.length >= 2) return DeepLink(LinkKind.novena, seg[1]);
+        return null;
       case 'need':
         if (seg.length >= 2 && needSlugs.containsKey(seg[1])) {
           return DeepLink(LinkKind.need, seg[1]);

@@ -1,0 +1,337 @@
+import 'package:flutter/material.dart';
+
+import '../core/app_colors.dart';
+import '../core/app_strings.dart';
+import '../core/app_text_styles.dart';
+import '../core/strings_123.dart';
+import '../data/app_storage.dart';
+import '../data/notification_service.dart';
+import '../widgets/primary_button.dart';
+import '../widgets/settings_row.dart';
+import '../widgets/soft_prompt_dialog.dart';
+
+/// How the first-run welcome ended.
+enum OnboardingResult { startPraying, seeComplete, skipped }
+
+/// The first-run welcome (1.2.3): three short screens, each skippable.
+///
+/// 1. A prayer for every moment, with exactly what is free. The main
+///    button is "Start praying"; nothing here asks for money.
+/// 2. A prayer for every need. "See Prayer Life Complete" is a quiet link.
+/// 3. Everyday prayer: a gentle morning reminder, explained before iOS asks
+///    for permission, at a time the person can change. "Not now" leaves
+///    every reminder off.
+class OnboardingFlow extends StatefulWidget {
+  const OnboardingFlow({super.key, required this.count});
+
+  /// Every prayer in the book (for the free-tier line).
+  final int count;
+
+  static const int pageCount = 3;
+
+  /// Shown as a full-screen page; system back counts as Skip.
+  static Future<OnboardingResult> show(
+    BuildContext context, {
+    required int count,
+  }) async {
+    final OnboardingResult? r = await Navigator.of(context).push(
+      MaterialPageRoute<OnboardingResult>(
+        fullscreenDialog: true,
+        settings: const RouteSettings(name: '/onboarding'),
+        builder: (_) => OnboardingFlow(count: count),
+      ),
+    );
+    return r ?? OnboardingResult.skipped;
+  }
+
+  @override
+  State<OnboardingFlow> createState() => _OnboardingFlowState();
+}
+
+class _OnboardingFlowState extends State<OnboardingFlow> {
+  final PageController _pages = PageController();
+  int _page = 0;
+  TimeOfDay _time =
+      AppStorage.reminderTime ?? NotificationService.defaultReminderTime;
+  bool _busy = false;
+
+  @override
+  void dispose() {
+    _pages.dispose();
+    super.dispose();
+  }
+
+  void _finish(OnboardingResult r) {
+    // Nothing is switched on by default: only "Remind me" turns on the
+    // morning reminder.
+    if (AppStorage.dailyOn == null) AppStorage.setDailyOn(false);
+    Navigator.of(context).pop(r);
+  }
+
+  void _next() {
+    if (MediaQuery.of(context).disableAnimations) {
+      _pages.jumpToPage(_page + 1);
+      return;
+    }
+    _pages.nextPage(
+      duration: const Duration(milliseconds: 280),
+      curve: Curves.easeOut,
+    );
+  }
+
+  Future<void> _pickTime() async {
+    final TimeOfDay? t = await showTimePicker(
+      context: context,
+      initialTime: _time,
+    );
+    if (t != null && mounted) setState(() => _time = t);
+  }
+
+  Future<void> _remind() async {
+    if (_busy) return;
+    setState(() => _busy = true);
+    // The screen itself is the explanation, so iOS is asked straight away.
+    final bool granted = await SoftPromptDialog.ensurePermission(
+      context,
+      explained: true,
+    );
+    if (!mounted) return;
+    if (granted) {
+      AppStorage.setReminderTime(_time);
+      AppStorage.setDailyOn(true);
+      await NotificationService.instance.reschedule();
+    } else {
+      AppStorage.setDailyOn(false);
+    }
+    if (!mounted) return;
+    setState(() => _busy = false);
+    _finish(OnboardingResult.startPraying);
+  }
+
+  void _notNow() {
+    NotificationService.instance.declineForSession();
+    AppStorage.setDailyOn(false);
+    _finish(OnboardingResult.startPraying);
+  }
+
+  Widget _quiet(String label, VoidCallback onTap, {required Key key}) {
+    return Center(
+      child: TextButton(
+        key: key,
+        onPressed: onTap,
+        style: TextButton.styleFrom(minimumSize: const Size(48, 48)),
+        child: Text(
+          label,
+          textAlign: TextAlign.center,
+          style: AppTextStyles.label.copyWith(color: AppColors.greyWarm),
+        ),
+      ),
+    );
+  }
+
+  Widget _page1() => _Page(
+    key: const Key('onboarding-page-1'),
+    icon: Icons.wb_sunny_outlined,
+    title: S123.t('ob1Title'),
+    body: AppStrings.onboardBody(widget.count),
+    bodyKey: const Key('onboarding-free'),
+    actions: <Widget>[
+      PrimaryButton(
+        key: const Key('onboarding-start'),
+        expand: true,
+        label: AppStrings.onboardStart,
+        onPressed: () => _finish(OnboardingResult.startPraying),
+      ),
+      _quiet(S123.t('obNext'), _next, key: const Key('onboarding-next-1')),
+    ],
+  );
+
+  Widget _page2() => _Page(
+    key: const Key('onboarding-page-2'),
+    icon: Icons.menu_book_outlined,
+    title: S123.t('ob2Title'),
+    body: S123.t('ob2Body'),
+    actions: <Widget>[
+      PrimaryButton(
+        key: const Key('onboarding-next-2'),
+        expand: true,
+        label: S123.t('obNext'),
+        onPressed: _next,
+      ),
+      _quiet(
+        AppStrings.onboardSee,
+        () => _finish(OnboardingResult.seeComplete),
+        key: const Key('onboarding-see'),
+      ),
+    ],
+  );
+
+  Widget _page3() => _Page(
+    key: const Key('onboarding-page-3'),
+    icon: Icons.notifications_none,
+    title: S123.t('ob3Title'),
+    body: S123.t('ob3Body'),
+    bodyKey: const Key('onboarding-reminder-explainer'),
+    extra: SettingsRow(
+      AppStrings.rowReminder,
+      key: const Key('onboarding-time'),
+      onTap: _pickTime,
+      trailing: SettingsValue(
+        AppStrings.timeLabel(_time.hour, _time.minute),
+        chevron: true,
+      ),
+    ),
+    actions: <Widget>[
+      PrimaryButton(
+        key: const Key('onboarding-remind'),
+        expand: true,
+        label: S123.t('obRemindYes'),
+        onPressed: _busy ? null : _remind,
+      ),
+      _quiet(
+        AppStrings.prePromptNo,
+        _notNow,
+        key: const Key('onboarding-not-now'),
+      ),
+    ],
+  );
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      key: const Key('onboarding'),
+      backgroundColor: AppColors.paper,
+      body: SafeArea(
+        child: Column(
+          children: <Widget>[
+            Align(
+              alignment: Alignment.centerRight,
+              child: Padding(
+                padding: const EdgeInsets.symmetric(
+                  horizontal: AppSpacing.gap8,
+                ),
+                child: TextButton(
+                  key: const Key('onboarding-skip'),
+                  onPressed: () => _finish(OnboardingResult.skipped),
+                  style: TextButton.styleFrom(minimumSize: const Size(48, 48)),
+                  child: Text(
+                    S123.t('obSkip'),
+                    style: AppTextStyles.label.copyWith(
+                      color: AppColors.greyWarm,
+                    ),
+                  ),
+                ),
+              ),
+            ),
+            Expanded(
+              child: PageView(
+                controller: _pages,
+                onPageChanged: (int p) => setState(() => _page = p),
+                children: <Widget>[_page1(), _page2(), _page3()],
+              ),
+            ),
+            _Dots(index: _page, count: OnboardingFlow.pageCount),
+            const SizedBox(height: AppSpacing.gap16),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+class _Page extends StatelessWidget {
+  const _Page({
+    super.key,
+    required this.icon,
+    required this.title,
+    required this.body,
+    required this.actions,
+    this.bodyKey,
+    this.extra,
+  });
+
+  final IconData icon;
+  final String title;
+  final String body;
+  final Key? bodyKey;
+  final Widget? extra;
+  final List<Widget> actions;
+
+  @override
+  Widget build(BuildContext context) {
+    return LayoutBuilder(
+      builder: (BuildContext context, BoxConstraints box) =>
+          SingleChildScrollView(
+            padding: const EdgeInsets.symmetric(
+              horizontal: AppSpacing.pagePadding + AppSpacing.gap8,
+            ),
+            child: ConstrainedBox(
+              constraints: BoxConstraints(minHeight: box.maxHeight),
+              child: Column(
+                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: <Widget>[
+                  Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: <Widget>[
+                      const SizedBox(height: AppSpacing.gap24),
+                      Icon(icon, size: 32, color: AppColors.gilt),
+                      const SizedBox(height: AppSpacing.gap16),
+                      Text(title, style: AppTextStyles.title),
+                      const SizedBox(height: AppSpacing.gap12),
+                      Text(body, key: bodyKey, style: AppTextStyles.body),
+                      if (extra != null) ...<Widget>[
+                        const SizedBox(height: AppSpacing.gap16),
+                        extra!,
+                      ],
+                    ],
+                  ),
+                  Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: <Widget>[
+                      const SizedBox(height: AppSpacing.gap24),
+                      actions.first,
+                      const SizedBox(height: AppSpacing.gap8),
+                      ...actions.skip(1),
+                      const SizedBox(height: AppSpacing.gap8),
+                    ],
+                  ),
+                ],
+              ),
+            ),
+          ),
+    );
+  }
+}
+
+class _Dots extends StatelessWidget {
+  const _Dots({required this.index, required this.count});
+
+  final int index;
+  final int count;
+
+  @override
+  Widget build(BuildContext context) {
+    return Semantics(
+      label: S123.t('obPage', <Object>[index + 1, count]),
+      child: ExcludeSemantics(
+        child: Row(
+          key: const Key('onboarding-dots'),
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: <Widget>[
+            for (int i = 0; i < count; i++)
+              Container(
+                width: 6,
+                height: 6,
+                margin: const EdgeInsets.symmetric(horizontal: 4),
+                decoration: BoxDecoration(
+                  shape: BoxShape.circle,
+                  color: i == index ? AppColors.gilt : AppColors.hairline,
+                ),
+              ),
+          ],
+        ),
+      ),
+    );
+  }
+}
