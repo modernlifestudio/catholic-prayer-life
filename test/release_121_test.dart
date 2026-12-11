@@ -380,9 +380,11 @@ void main() {
       final DateTime day = DateTime(2026, 12, 9);
       final Prayer? potd = PrayerRepository.prayerForDay(day);
       final Set<String> firsts = FreeTier.firstInChapterIds(library);
+      final Set<String> topicFirsts = FreeTier.firstInTopicIds(library);
       expect(firsts, hasLength(16));
       expect(FreeTier.essentialIds(library), hasLength(21));
-      expect(FreeTier.alwaysFreeIds(library), hasLength(36));
+      // 1.2.2 (QA TC-04): + first prayer of Anxiety, Grief and Gratitude.
+      expect(FreeTier.alwaysFreeIds(library), hasLength(39));
       for (final Section s in library.skip(1)) {
         final Need firstNeed = s.needs.firstWhere((Need n) => n.prayers.isNotEmpty);
         expect(
@@ -403,7 +405,11 @@ void main() {
             );
           }
           for (final Prayer p in isChapterFirst ? n.prayers.skip(1) : n.prayers) {
-            if (p.bookId == potd?.bookId || firsts.contains(p.bookId)) continue;
+            if (p.bookId == potd?.bookId ||
+                firsts.contains(p.bookId) ||
+                topicFirsts.contains(p.bookId)) {
+              continue;
+            }
             expect(
               FreeTier.isFree(p, now: day),
               isFalse,

@@ -1,15 +1,19 @@
 import '../models/need.dart';
 import '../models/prayer.dart';
+import '../models/search_result.dart';
 import '../models/section.dart';
 import '../v12/extras.dart';
 import 'prayer_repository.dart';
 
 /// What stays free without Prayer Life Complete (1.1.1; 1.2.0 adds the
 /// prayer offered with Today in the Church; 1.2.1-chapters adds the first
-/// prayer listed in every chapter).
+/// prayer listed in every chapter; 1.2.2 adds the first prayer of each
+/// "What do you need today?" topic on Today).
 ///
 /// Free, always: the prayer of the day, the whole Essential prayers
-/// chapter, and the first prayer listed in every chapter of the book. Freedom
+/// chapter, the first prayer listed in every chapter of the book, and the
+/// first prayer of each of the six Today topics (QA TC-04: Anxiety and Grief
+/// are topics inside bigger chapters, so they had no free prayer). Freedom
 /// is decided per prayer (book id), so a prayer is free or locked the same
 /// way wherever it appears; being first in one chapter never opens the other
 /// prayers of that chapter. One intention (so one candle). Search, browsing and titles stay
@@ -22,6 +26,21 @@ class FreeTier {
 
   static const int freeIntentions = 1;
   static const int freeFavourites = 0;
+
+  /// 1.2.2 (QA TC-04): the six "What do you need today?" topics on Today
+  /// (AppStrings.needsEn), each mapped to the book's own need of that name.
+  /// Anxiety and Grief are needs inside the Mental and emotional wellbeing
+  /// chapter, not chapters, so the chapter rule never reached them. The first
+  /// prayer of each of these needs is free, and it is shown first when the
+  /// topic is opened (see [withTopicLead]).
+  static const Map<String, String> topicNeeds = <String, String>{
+    'Anxiety': 'Prayer for Anxiety',
+    'Grief': 'Prayer for Grief',
+    'Healing': 'Prayer for Physical Healing',
+    'Guidance': 'Prayer for Wisdom',
+    'Gratitude': 'Prayer of Gratitude',
+    'Protection': 'Prayer for Protection',
+  };
 
   /// Prayers never locked: the hand-authored fallback library has no book
   /// ids and is only used if the manuscript cannot load.
@@ -49,9 +68,85 @@ class FreeTier {
   }
 
   /// The Essential prayers chapter (the first chapter), in full, plus the
-  /// first prayer listed in every chapter (1.2.1-chapters).
-  static Set<String> alwaysFreeIds(List<Section> sections) =>
-      <String>{...essentialIds(sections), ...firstInChapterIds(sections)};
+  /// first prayer listed in every chapter (1.2.1-chapters) and the first
+  /// prayer of each Today topic (1.2.2).
+  static Set<String> alwaysFreeIds(List<Section> sections) => <String>{
+    ...essentialIds(sections),
+    ...firstInChapterIds(sections),
+    ...firstInTopicIds(sections),
+  };
+
+  /// 1.2.2: the first prayer of the book's need behind each Today topic.
+  static Set<String> firstInTopicIds(List<Section> sections) {
+    final Set<String> out = <String>{};
+    for (final String topic in topicNeeds.keys) {
+      final String? id = topicLeadId(topic, sections);
+      if (id != null) out.add(id);
+    }
+    return out;
+  }
+
+  /// The book id of the free first prayer of [topic] (a Today topic such as
+  /// "Anxiety"), or null when [topic] is not one or the need is missing.
+  static String? topicLeadId(String topic, [List<Section>? library]) =>
+      _topicLead(topic, library)?.prayer.bookId;
+
+  static ({Need need, Prayer prayer})? _topicLead(
+    String topic,
+    List<Section>? library,
+  ) {
+    final String? needName = topicNeeds[topic];
+    if (needName == null) return null;
+    for (final Section s in library ?? PrayerRepository.activeSections) {
+      for (final Need n in s.needs) {
+        if (n.name != needName || n.prayers.isEmpty) continue;
+        final String? id = n.prayers.first.bookId;
+        if (id != null && id.isNotEmpty) {
+          return (need: n, prayer: n.prayers.first);
+        }
+      }
+    }
+    return null;
+  }
+
+  /// Search results for [query] with the topic's free lead prayer first when
+  /// [query] is one of the Today topics, so the free prayer is the first thing
+  /// seen after tapping Anxiety, Grief and the rest (added at the top if the
+  /// search did not find it, as happens for Guidance). Any other query is
+  /// returned unchanged.
+  static List<SearchResult> withTopicLead(
+    List<SearchResult> results,
+    String query, {
+    List<Section>? library,
+  }) {
+    final String q = query.trim().toLowerCase();
+    for (final String topic in topicNeeds.keys) {
+      if (topic.toLowerCase() != q) continue;
+      final ({Need need, Prayer prayer})? lead = _topicLead(topic, library);
+      if (lead == null) return results;
+      final int at = results.indexWhere(
+        (SearchResult r) => r.prayer.bookId == lead.prayer.bookId,
+      );
+      if (at < 0) {
+        return <SearchResult>[
+          SearchResult(
+            category: lead.need.name,
+            title: lead.prayer.title,
+            description: lead.prayer.aboutText,
+            prayer: lead.prayer,
+          ),
+          ...results,
+        ];
+      }
+      if (at == 0) return results;
+      return <SearchResult>[
+        results[at],
+        ...results.take(at),
+        ...results.skip(at + 1),
+      ];
+    }
+    return results;
+  }
 
   /// 1.2.1-chapters: the first prayer listed in each chapter of the book.
   /// Only that first placement counts; the rest of the chapter stays locked.

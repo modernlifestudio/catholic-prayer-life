@@ -34,7 +34,10 @@ class _SearchScreenState extends State<SearchScreen> {
     text: widget.initialQuery ?? '',
   );
 
-  late List<SearchResult> _results = PrayerRepository.search(_controller.text);
+  late List<SearchResult> _results = _find(_controller.text);
+
+  static List<SearchResult> _find(String query) =>
+      FreeTier.withTopicLead(PrayerRepository.search(query), query);
 
   @override
   void dispose() {
@@ -43,7 +46,7 @@ class _SearchScreenState extends State<SearchScreen> {
   }
 
   void _runSearch(String query) {
-    setState(() => _results = PrayerRepository.search(query));
+    setState(() => _results = _find(query));
   }
 
   void _setQuery(String query) {
@@ -112,7 +115,8 @@ class _SearchScreenState extends State<SearchScreen> {
           title: PrayerL10n.title(r.prayer),
           description: r.description,
           query: _controller.text,
-          locked: !Entitlement.instance.isComplete && !FreeTier.isFree(r.prayer),
+          locked:
+              !Entitlement.instance.isComplete && !FreeTier.isFree(r.prayer),
           onTap: () => _openResult(r),
         ),
       ),

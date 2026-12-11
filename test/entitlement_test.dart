@@ -322,8 +322,13 @@ void main() {
       expect(firsts.length, library.length);
       expect(firsts, hasLength(16));
       final Set<String> free = FreeTier.alwaysFreeIds(library);
-      expect(free, hasLength(36));
+      // 1.2.2 (QA TC-04): plus the first prayer of Anxiety, Grief and
+      // Gratitude (the other Today topics are already chapter firsts): 39.
+      expect(free, hasLength(39));
       expect(free, containsAll(firsts));
+      expect(free, containsAll(<String>['cpl-0082', 'cpl-0106', 'cpl-0337']));
+      expect(free, isNot(contains('cpl-0083'))); // rest of Anxiety stays locked
+      expect(free, isNot(contains('cpl-0107'))); // rest of Grief stays locked
       expect(free, contains('cpl-0001')); // first in Essential prayers
       expect(free, contains('cpl-0022')); // first in Strength
       expect(free, contains('cpl-0139')); // first in Physical Healing / Healing chapter
