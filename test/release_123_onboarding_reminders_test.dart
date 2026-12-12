@@ -2,6 +2,7 @@ import 'dart:io';
 
 import 'package:catholic_prayer/core/app_strings.dart';
 import 'package:catholic_prayer/core/strings_123.dart';
+import 'package:catholic_prayer/core/strings_128.dart';
 import 'package:catholic_prayer/core/ui_copy.dart';
 import 'package:catholic_prayer/data/app_storage.dart';
 import 'package:catholic_prayer/data/book_corpus.dart';
@@ -69,6 +70,24 @@ void main() {
           await tester.pumpAndSettle();
 
           expect(find.byKey(const Key('onboarding-page-1')), findsOneWidget);
+          // 1.2.3: a prayer and the first candle lead; Complete waits.
+          expect(find.byKey(const Key('onboarding-light')), findsOneWidget);
+          expect(find.text(S128.t('obPrayer')), findsOneWidget);
+          expect(AppStrings.onboardBody(count), contains('$count'));
+          expect(find.textContaining('£'), findsNothing);
+          expect(find.byKey(const Key('onboarding-skip')), findsOneWidget);
+          expect(find.byKey(const Key('onboarding-dots')), findsOneWidget);
+
+          await tester.ensureVisible(find.byKey(const Key('onboarding-next-1')));
+
+          await tester.pumpAndSettle();
+
+          await tester.tap(find.byKey(const Key('onboarding-next-1')));
+          await tester.pumpAndSettle();
+          expect(find.byKey(const Key('onboarding-page-2')), findsOneWidget);
+          expect(find.text(S123.t('ob2Title')), findsOneWidget);
+          expect(find.byKey(const Key('onboarding-see')), findsOneWidget);
+          expect(find.text(AppStrings.onboardBody(count)), findsOneWidget);
           expect(
             find.descendant(
               of: find.byKey(const Key('onboarding-start')),
@@ -76,17 +95,6 @@ void main() {
             ),
             findsOneWidget,
           );
-          expect(find.text(AppStrings.onboardBody(count)), findsOneWidget);
-          expect(AppStrings.onboardBody(count), contains('$count'));
-          expect(find.textContaining('£'), findsNothing);
-          expect(find.byKey(const Key('onboarding-skip')), findsOneWidget);
-          expect(find.byKey(const Key('onboarding-dots')), findsOneWidget);
-
-          await tester.tap(find.byKey(const Key('onboarding-next-1')));
-          await tester.pumpAndSettle();
-          expect(find.byKey(const Key('onboarding-page-2')), findsOneWidget);
-          expect(find.text(S123.t('ob2Title')), findsOneWidget);
-          expect(find.byKey(const Key('onboarding-see')), findsOneWidget);
 
           await tester.tap(find.byKey(const Key('onboarding-next-2')));
           await tester.pumpAndSettle();
@@ -119,6 +127,8 @@ void main() {
           home: OnboardingFlow(count: PrayerRepository.uniquePrayerCount),
         ),
       );
+      await tester.pumpAndSettle();
+      await tester.ensureVisible(find.byKey(const Key('onboarding-next-1')));
       await tester.pumpAndSettle();
       await tester.tap(find.byKey(const Key('onboarding-next-1')));
       await tester.pumpAndSettle();

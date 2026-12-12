@@ -5,8 +5,8 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:catholic_prayer/core/app_refresh.dart';
-import 'package:catholic_prayer/core/app_strings.dart';
 import 'package:catholic_prayer/core/strings_123.dart';
+import 'package:catholic_prayer/core/strings_128.dart';
 import 'package:catholic_prayer/core/ui_copy.dart';
 import 'package:catholic_prayer/data/app_storage.dart';
 import 'package:catholic_prayer/data/book_corpus.dart';
@@ -84,7 +84,7 @@ void main() {
     await tester.pumpAndSettle();
     expect(_style(tester, 'fr')?.decoration, TextDecoration.underline);
     expect(_style(tester, 'en')?.decoration, TextDecoration.none);
-    expect(find.text(S123.t('ob1Title')), findsOneWidget);
+    expect(find.text(S128.t('obFirstTitle')), findsOneWidget);
     expect(AppStorage.uiLanguage, isNull);
   });
 
@@ -101,15 +101,19 @@ void main() {
       expect(AppStorage.uiLanguage, code);
       expect(UiCopy.code, code);
       expect(_style(tester, code)?.decoration, TextDecoration.underline);
-      expect(find.text(strings123[code]!['ob1Title']!), findsOneWidget);
+      expect(find.text(strings128[code]!['obFirstTitle']!), findsOneWidget);
       expect(
         find.descendant(
-          of: find.byKey(const Key('onboarding-start')),
-          matching: find.text(AppStrings.onboardStart),
+          of: find.byKey(const Key('onboarding-light')),
+          matching: find.text(strings128[code]!['obLight']!),
         ),
         findsOneWidget,
       );
       expect(find.text(strings123[code]!['obSkip']!), findsOneWidget);
+
+      await tester.ensureVisible(find.byKey(const Key('onboarding-next-1')));
+
+      await tester.pumpAndSettle();
 
       await tester.tap(find.byKey(const Key('onboarding-next-1')));
       await tester.pumpAndSettle();
@@ -136,6 +140,6 @@ void main() {
     await tester.pumpWidget(_app());
     await tester.pumpAndSettle();
     expect(_style(tester, 'pt')?.decoration, TextDecoration.underline);
-    expect(find.text(strings123['pt']!['ob1Title']!), findsOneWidget);
+    expect(find.text(strings128['pt']!['obFirstTitle']!), findsOneWidget);
   });
 }

@@ -422,6 +422,12 @@ void main() {
         );
         await tester.pumpAndSettle();
         expect(find.byKey(const Key('onboarding')), findsOneWidget);
+        // 1.2.3: screen 1 is a prayer and the first candle, no price.
+        expect(find.textContaining('£'), findsNothing);
+        await tester.ensureVisible(find.byKey(const Key('onboarding-next-1')));
+        await tester.pumpAndSettle();
+        await tester.tap(find.byKey(const Key('onboarding-next-1')));
+        await tester.pumpAndSettle();
         expect(find.text(AppStrings.onboardBody(count)), findsOneWidget);
         expect(find.byKey(const Key('onboarding-start')), findsOneWidget);
         expect(
