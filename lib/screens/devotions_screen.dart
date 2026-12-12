@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../data/unlock_moments.dart';
 
 import '../core/app_colors.dart';
 import '../core/app_strings.dart';
@@ -48,6 +49,11 @@ class DevotionsScreen extends StatelessWidget {
         context,
         leadTitle: AppStrings.lockedSheetTitle,
         leadBody: AppStrings.lockedSheetBody,
+        reason: d.kind == DevotionKind.saint
+            ? UnlockReason.saint
+            : d.kind == DevotionKind.novena
+            ? UnlockReason.novena
+            : UnlockReason.prayer,
       );
       if (!context.mounted || locked) return;
     }

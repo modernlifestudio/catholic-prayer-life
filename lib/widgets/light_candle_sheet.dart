@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../data/unlock_moments.dart';
 
 import '../data/review_prompt.dart';
 
@@ -39,7 +40,11 @@ class LightCandleSheet extends StatelessWidget {
       current: store.items.length,
       complete: Entitlement.instance.isComplete,
     )) {
-      await PaywallSheet.show(context, leadBody: AppStrings.secondIntentionPrompt);
+      await PaywallSheet.show(
+        context,
+        leadBody: AppStrings.secondIntentionPrompt,
+        reason: UnlockReason.intentions,
+      );
       if (!context.mounted || !Entitlement.instance.isComplete) return;
     }
     final String? typed = await AddIntentionDialog.show(context);

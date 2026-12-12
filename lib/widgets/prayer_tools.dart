@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../data/unlock_moments.dart';
 import 'package:flutter/services.dart';
 
 import '../core/app_colors.dart';
@@ -84,6 +85,7 @@ class _PrayerToolsState extends State<PrayerTools> {
               onPressed: () => openIfComplete(
                 context,
                 lockedBody: S12.t('notesLocked'),
+                reason: UnlockReason.notes,
                 open: _editNote,
               ),
               // 1.2.3: private notes are part of Complete; a small lock in

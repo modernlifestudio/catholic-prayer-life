@@ -1,4 +1,6 @@
 import 'package:catholic_prayer/screens/contact_screen.dart';
+import '../core/strings_128.dart';
+import 'complete_compare_screen.dart';
 import 'package:catholic_prayer/screens/privacy_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
@@ -137,6 +139,14 @@ class _SettingsScreenState extends State<SettingsScreen> {
             ],
           ),
         ),
+      SettingsRow(
+        S128.t('compareTitle'),
+        key: const Key('settings-compare'),
+        onTap: () => Navigator.of(
+          context,
+          rootNavigator: true,
+        ).push(CompleteCompareScreen.route()),
+      ),
       SettingsRow(
         AppStrings.restorePurchases,
         key: const Key('settings-restore'),

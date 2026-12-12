@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../data/unlock_moments.dart';
 
 import '../data/review_prompt.dart';
 import 'package:share_plus/share_plus.dart';
@@ -122,6 +123,7 @@ class _SavedScreenState extends State<SavedScreen> {
       await PaywallSheet.show(
         context,
         leadBody: AppStrings.secondIntentionPrompt,
+        reason: UnlockReason.intentions,
       );
       if (!mounted || !Entitlement.instance.isComplete) return;
     }

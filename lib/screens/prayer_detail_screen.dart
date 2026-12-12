@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import '../data/unlock_moments.dart';
+import '../widgets/complete_gate.dart';
 
 import '../core/s12.dart';
 import '../core/app_assets.dart';
@@ -158,6 +160,7 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
       context,
       leadTitle: ContentL10n.needName(widget.need.name),
       leadBody: AppStrings.needPaywallBody(FreeTier.lockedCount(widget.need)),
+      reason: UnlockReason.prayer,
     );
   }
 
@@ -189,10 +192,19 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
       await PaywallSheet.show(
         context,
         leadBody: AppStrings.moreFavouritesPrompt,
+        reason: UnlockReason.favourites,
       );
       if (!mounted || !Entitlement.instance.isComplete) return;
     }
+    final bool adding = !_isSaved;
     _savedStore.toggle(_current);
+    if (adding && mounted) {
+      await maybeOfferSavedMoment(
+        context,
+        UnlockReason.favourites,
+        _savedStore.saved.length,
+      );
+    }
   }
 
   SavedPrayersController get _savedStore => SavedPrayersScope.of(context);

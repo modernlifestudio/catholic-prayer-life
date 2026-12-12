@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../data/unlock_moments.dart';
 
 import '../core/app_colors.dart';
 import '../core/app_strings.dart';
@@ -86,7 +87,8 @@ class _JournalPanelState extends State<JournalPanel> {
           TextButton(
             key: const Key('journal-unlock'),
             style: TextButton.styleFrom(padding: EdgeInsets.zero),
-            onPressed: () => PaywallSheet.show(context, leadBody: S12.t('journalLocked')),
+            onPressed: () => PaywallSheet.show(context,
+                leadBody: S12.t('journalLocked'), reason: UnlockReason.journal),
             child: Text(
               AppStrings.settingsCardTitle,
               style: AppTextStyles.labelStrong.copyWith(color: AppColors.gilt),

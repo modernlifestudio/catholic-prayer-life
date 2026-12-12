@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../data/unlock_moments.dart';
 
 import '../core/app_colors.dart';
 import '../core/app_strings.dart';
@@ -55,6 +56,7 @@ class _SectionDetailScreenState extends State<SectionDetailScreen> {
       context,
       leadTitle: leadTitle,
       leadBody: AppStrings.needPaywallBody(count),
+      reason: UnlockReason.prayer,
     );
   }
 

@@ -4,14 +4,20 @@ import '../core/app_colors.dart';
 import '../core/app_strings.dart';
 import '../core/app_text_styles.dart';
 import '../core/entitlement.dart';
+import '../core/strings_128.dart';
 import '../data/prayer_repository.dart';
+import '../data/unlock_moments.dart';
+import '../screens/complete_compare_screen.dart';
 import 'app_snack_bar.dart';
 import 'primary_button.dart';
 
 /// The soft Prayer Life Complete sheet. Shown only when someone taps a locked
 /// prayer or goes past a free limit, or from Settings. Never at launch.
 class PaywallSheet extends StatefulWidget {
-  const PaywallSheet({super.key, this.leadTitle, this.leadBody});
+  const PaywallSheet({super.key, this.leadTitle, this.leadBody, this.reason});
+
+  /// 1.2.3: what was just tapped, so the sheet leads with that benefit.
+  final UnlockReason? reason;
 
   /// Optional context line, e.g. the locked-prayer title or the
   /// second-intention prompt.
@@ -23,6 +29,7 @@ class PaywallSheet extends StatefulWidget {
     BuildContext context, {
     String? leadTitle,
     String? leadBody,
+    UnlockReason? reason,
   }) async {
     final Entitlement entitlement = Entitlement.instance;
     entitlement.paywallSeenThisSession = true;
@@ -40,7 +47,11 @@ class PaywallSheet extends StatefulWidget {
           top: Radius.circular(AppSpacing.radiusSheet),
         ),
       ),
-      builder: (_) => PaywallSheet(leadTitle: leadTitle, leadBody: leadBody),
+      builder: (_) => PaywallSheet(
+        leadTitle: leadTitle,
+        leadBody: leadBody,
+        reason: reason,
+      ),
     );
     return entitlement.isComplete;
   }
@@ -133,6 +144,14 @@ class _PaywallSheetState extends State<PaywallSheet> {
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.start,
           children: <Widget>[
+            if (widget.reason != null) ...<Widget>[
+              Text(
+                UnlockMoments.benefit(widget.reason!),
+                key: const Key('paywall-benefit'),
+                style: AppTextStyles.labelStrong.copyWith(color: AppColors.gilt),
+              ),
+              const SizedBox(height: AppSpacing.gap6),
+            ],
             if (widget.leadTitle != null) ...<Widget>[
               Text(widget.leadTitle!, style: AppTextStyles.heading),
               const SizedBox(height: AppSpacing.gap6),
@@ -162,7 +181,13 @@ class _PaywallSheetState extends State<PaywallSheet> {
                   ],
                 ),
               ),
-            const SizedBox(height: AppSpacing.gap16),
+            const SizedBox(height: AppSpacing.gap8),
+            Text(
+              UnlockMoments.payOnceLine(price),
+              key: const Key('paywall-pay-once'),
+              style: AppTextStyles.labelStrong,
+            ),
+            const SizedBox(height: AppSpacing.gap12),
             PrimaryButton(
               key: const Key('paywall-buy'),
               expand: true,
@@ -185,7 +210,23 @@ class _PaywallSheetState extends State<PaywallSheet> {
               label: AppStrings.restorePurchases,
               onPressed: _busy ? null : _restore,
             ),
-            const SizedBox(height: AppSpacing.gap4),
+            Center(
+              child: TextButton(
+                key: const Key('paywall-compare'),
+                onPressed: _busy
+                    ? null
+                    : () {
+                        final NavigatorState nav = Navigator.of(context);
+                        nav.pop();
+                        nav.push(CompleteCompareScreen.route());
+                      },
+                child: Text(
+                  S128.t('compareTitle'),
+                  textAlign: TextAlign.center,
+                  style: AppTextStyles.label.copyWith(color: AppColors.gilt),
+                ),
+              ),
+            ),
             Center(
               child: TextButton(
                 key: const Key('paywall-dismiss'),

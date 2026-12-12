@@ -1,4 +1,6 @@
 import 'dart:async';
+import '../core/strings_128.dart';
+import 'complete_compare_screen.dart';
 
 import '../core/strings_125.dart';
 import 'candle_sanctuary_screen.dart';
@@ -82,8 +84,13 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
     super.initState();
     _decideWelcomeBack();
     Entitlement.instance.addListener(_maybeShowLegacyNote);
+    Entitlement.instance.addListener(_onEntitlement);
     DayClock.instance.tick.addListener(_onClockTick);
     WidgetsBinding.instance.addPostFrameCallback((_) => _maybeShowLegacyNote());
+  }
+
+  void _onEntitlement() {
+    if (mounted) setState(() {});
   }
 
   /// Midnight or a resume: re-read the clock so the prayer of the day, the
@@ -132,6 +139,7 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
   void dispose() {
     homeRouteObserver.unsubscribe(this);
     Entitlement.instance.removeListener(_maybeShowLegacyNote);
+    Entitlement.instance.removeListener(_onEntitlement);
     DayClock.instance.tick.removeListener(_onClockTick);
     super.dispose();
   }
@@ -331,6 +339,10 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
                             rootNavigator: true,
                           ).push(CandleSanctuaryScreen.route(now: widget.now)),
                         ),
+                        if (!Entitlement.instance.isComplete) ...<Widget>[
+                          const SizedBox(height: AppSpacing.gap16),
+                          _compareEntry(),
+                        ],
                         const SizedBox(height: AppSpacing.gap24),
                       ],
                     ),
@@ -339,6 +351,38 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
               ],
             ),
           ],
+        ),
+      ),
+    );
+  }
+
+  /// 1.2.3: a quiet way in to "What's in Prayer Life Complete". Hidden
+  /// once Complete is unlocked; no price and no badge on Home.
+  Widget _compareEntry() {
+    return Semantics(
+      button: true,
+      child: InkWell(
+        key: const Key('today-compare'),
+        onTap: () => Navigator.of(
+          context,
+          rootNavigator: true,
+        ).push(CompleteCompareScreen.route()),
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(minHeight: AppSpacing.hitTarget),
+          child: Padding(
+            padding: const EdgeInsets.symmetric(vertical: AppSpacing.gap8),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: <Widget>[
+                Text(
+                  S128.t('compareTitle'),
+                  style: AppTextStyles.label.copyWith(color: AppColors.greyWarm),
+                ),
+                const SizedBox(height: AppSpacing.gap2),
+                Text(S128.t('compareHomeSub'), style: AppTextStyles.meta),
+              ],
+            ),
+          ),
         ),
       ),
     );

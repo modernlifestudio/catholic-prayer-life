@@ -1,4 +1,5 @@
 import 'dart:async';
+import '../data/unlock_moments.dart';
 
 import 'package:flutter/material.dart';
 
@@ -37,7 +38,12 @@ class _PrayWithMeScreenState extends State<PrayWithMeScreen> {
       go();
       return;
     }
-    await openIfComplete(context, lockedBody: S127.t('pwmLocked'), open: go);
+    await openIfComplete(
+      context,
+      lockedBody: S127.t('pwmLocked'),
+      reason: UnlockReason.prayWithMe,
+      open: go,
+    );
   }
 
   @override

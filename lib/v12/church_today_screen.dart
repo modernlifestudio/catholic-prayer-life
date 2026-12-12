@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../data/unlock_moments.dart';
 
 import '../core/app_colors.dart';
 import '../core/app_text_styles.dart';
@@ -82,6 +83,7 @@ class ChurchTodayScreen extends StatelessWidget {
           linkRow(const Key('church-calendar'), S12.t('calendarOpen'), () => openIfComplete(
                 context,
                 lockedBody: S12.t('calendarLocked'),
+                reason: UnlockReason.calendar,
                 open: () => Navigator.of(context, rootNavigator: true)
                     .push(ChurchCalendarScreen.route(now: now)),
               )),

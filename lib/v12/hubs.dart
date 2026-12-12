@@ -1,4 +1,5 @@
 import 'dart:async';
+import '../data/unlock_moments.dart';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
@@ -175,7 +176,8 @@ class ScriptureBlock extends StatelessWidget {
             title: V12.t('scriptureForThis'),
             subtitle: V12.t('scriptureDra'),
             locked: true,
-            onTap: () => PaywallSheet.show(context, leadBody: V12.t('scriptureLocked')),
+            onTap: () => PaywallSheet.show(context,
+                leadBody: V12.t('scriptureLocked'), reason: UnlockReason.scripture),
           )
         else
           for (final Passage p in ps) ...<Widget>[
@@ -330,6 +332,7 @@ class HubScreen extends StatelessWidget {
       locked: !_complete,
       onTap: () => openIfComplete(context,
           lockedBody: V12.t('familyLocked'),
+          reason: UnlockReason.prayer,
           open: () => openPrayers(context, V12.t('prayersFor_family'), bookPrayers(HubPrayers.family))),
     ),
     _page(context, 'family-prayer'),
@@ -354,7 +357,8 @@ class LovedOnes extends StatelessWidget {
 
   Future<void> _add(BuildContext context, IntentionsController store) async {
     if (!FreeTier.canAddIntention(current: store.items.length, complete: _complete)) {
-      await PaywallSheet.show(context, leadBody: AppStrings.secondIntentionPrompt);
+      await PaywallSheet.show(context,
+          leadBody: AppStrings.secondIntentionPrompt, reason: UnlockReason.intentions);
       if (!context.mounted || !_complete) return;
     }
     final String? typed = await AddIntentionDialog.show(context);
@@ -504,7 +508,8 @@ class _MomentScreenState extends State<MomentScreen> with SingleTickerProviderSt
 
   Future<void> _pick(int m) async {
     if (m != 5 && !_complete) {
-      await openIfComplete(context, lockedBody: V12.t('momentLocked'), open: () {});
+      await openIfComplete(context,
+          lockedBody: V12.t('momentLocked'), reason: UnlockReason.music, open: () {});
       if (!mounted || !_complete) return;
     }
     setState(() => _minutes = m);
@@ -512,7 +517,8 @@ class _MomentScreenState extends State<MomentScreen> with SingleTickerProviderSt
 
   Future<void> _toggleMusic(bool on) async {
     if (on && !_complete) {
-      await openIfComplete(context, lockedBody: V12.t('momentLocked'), open: () {});
+      await openIfComplete(context,
+          lockedBody: V12.t('momentLocked'), reason: UnlockReason.music, open: () {});
       if (!mounted || !_complete) return;
     }
     AppStorage.setFlag(MomentScreen._musicKey, on);

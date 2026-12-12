@@ -6,9 +6,11 @@ import '../core/app_text_styles.dart';
 import '../core/app_refresh.dart';
 import '../core/strings_123.dart';
 import '../core/strings_124.dart';
+import '../core/strings_128.dart';
 import '../core/ui_copy.dart';
 import '../data/app_storage.dart';
 import '../data/notification_service.dart';
+import '../data/spiritual_days.dart';
 import '../widgets/primary_button.dart';
 import '../widgets/settings_row.dart';
 import '../widgets/soft_prompt_dialog.dart';
@@ -141,20 +143,78 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
     setState(() {});
   }
 
+  /// 1.2.3: the first screen is a short prayer and the first candle in
+  /// the Candle sanctuary, before Prayer Life Complete is ever mentioned.
+  bool _lit = false;
+
+  void _lightFirstCandle() {
+    if (_lit) return;
+    SpiritualDays.record(DateTime.now());
+    setState(() => _lit = true);
+  }
+
+  Widget _firstPrayer() => Column(
+    crossAxisAlignment: CrossAxisAlignment.start,
+    children: <Widget>[
+      _LanguagePicker(selected: UiCopy.code, onSelected: _chooseLanguage),
+      const SizedBox(height: AppSpacing.gap16),
+      Container(
+        key: const Key('onboarding-prayer'),
+        width: double.infinity,
+        padding: const EdgeInsets.all(AppSpacing.gap16),
+        decoration: BoxDecoration(
+          border: Border.all(color: AppColors.hairline),
+          borderRadius: BorderRadius.circular(AppSpacing.radiusCard),
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: <Widget>[
+            Text(
+              S128.t('obPrayerName').toUpperCase(),
+              style: AppTextStyles.label.copyWith(color: AppColors.gilt),
+            ),
+            const SizedBox(height: AppSpacing.gap8),
+            Text(S128.t('obPrayer'), style: AppTextStyles.prayerBody),
+          ],
+        ),
+      ),
+      if (_lit) ...<Widget>[
+        const SizedBox(height: AppSpacing.gap16),
+        Row(
+          key: const Key('onboarding-lit'),
+          children: <Widget>[
+            const _FirstCandle(),
+            const SizedBox(width: AppSpacing.gap12),
+            Expanded(
+              child: Text(S128.t('obLit'), style: AppTextStyles.body),
+            ),
+          ],
+        ),
+      ],
+    ],
+  );
+
   Widget _page1() => _Page(
     key: const Key('onboarding-page-1'),
     icon: Icons.wb_sunny_outlined,
-    title: S123.t('ob1Title'),
-    body: AppStrings.onboardBody(widget.count),
-    bodyKey: const Key('onboarding-free'),
-    extra: _LanguagePicker(selected: UiCopy.code, onSelected: _chooseLanguage),
+    title: S128.t('obFirstTitle'),
+    body: S128.t('obFirstBody'),
+    extra: _firstPrayer(),
     actions: <Widget>[
-      PrimaryButton(
-        key: const Key('onboarding-start'),
-        expand: true,
-        label: AppStrings.onboardStart,
-        onPressed: () => _finish(OnboardingResult.startPraying),
-      ),
+      if (!_lit)
+        PrimaryButton(
+          key: const Key('onboarding-light'),
+          expand: true,
+          label: S128.t('obLight'),
+          onPressed: _lightFirstCandle,
+        )
+      else
+        PrimaryButton(
+          key: const Key('onboarding-continue'),
+          expand: true,
+          label: S128.t('obContinue'),
+          onPressed: _next,
+        ),
       _quiet(S123.t('obNext'), _next, key: const Key('onboarding-next-1')),
     ],
   );
@@ -164,12 +224,22 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
     icon: Icons.menu_book_outlined,
     title: S123.t('ob2Title'),
     body: S123.t('ob2Body'),
+    extra: Text(
+      AppStrings.onboardBody(widget.count),
+      key: const Key('onboarding-free'),
+      style: AppTextStyles.secondary,
+    ),
     actions: <Widget>[
       PrimaryButton(
         key: const Key('onboarding-next-2'),
         expand: true,
         label: S123.t('obNext'),
         onPressed: _next,
+      ),
+      _quiet(
+        AppStrings.onboardStart,
+        () => _finish(OnboardingResult.startPraying),
+        key: const Key('onboarding-start'),
       ),
       _quiet(
         AppStrings.onboardSee,
@@ -408,6 +478,32 @@ class _Dots extends StatelessWidget {
               ),
           ],
         ),
+      ),
+    );
+  }
+}
+
+/// A small lit candle, drawn quietly in the app's colours.
+class _FirstCandle extends StatelessWidget {
+  const _FirstCandle();
+
+  @override
+  Widget build(BuildContext context) {
+    return ExcludeSemantics(
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: <Widget>[
+          Icon(Icons.local_fire_department, size: 22, color: AppColors.gilt),
+          Container(
+            width: 10,
+            height: 26,
+            decoration: BoxDecoration(
+              color: AppColors.paper,
+              border: Border.all(color: AppColors.hairline),
+              borderRadius: BorderRadius.circular(2),
+            ),
+          ),
+        ],
       ),
     );
   }
