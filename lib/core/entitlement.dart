@@ -87,6 +87,8 @@ class Entitlement extends ChangeNotifier {
       _channel.setMethodCallHandler((MethodCall call) async {
         if (call.method == 'entitlementsChanged') {
           unawaited(refresh());
+        } else if (call.method == 'promotedPurchase') {
+          await handlePromotedPurchase(call.arguments as String?);
         }
         return null;
       });
@@ -172,6 +174,26 @@ class Entitlement extends ChangeNotifier {
       case 'cancelled':
         return PurchaseOutcome.cancelled;
       default:
+        return PurchaseOutcome.failed;
+    }
+  }
+
+  /// 1.2.3: the outcome of a Promoted In-App Purchase started from the
+  /// App Store product page (StoreKit 2 PurchaseIntent, iOS 16.4+).
+  Future<PurchaseOutcome> handlePromotedPurchase(String? result) async {
+    paywallSeenThisSession = true;
+    switch (result) {
+      case 'success':
+        _purchased = true;
+        await _writeFlag(_cachePurchase, true);
+        notifyListeners();
+        return PurchaseOutcome.success;
+      case 'pending':
+        return PurchaseOutcome.pending;
+      case 'cancelled':
+        return PurchaseOutcome.cancelled;
+      default:
+        await _checkPurchase();
         return PurchaseOutcome.failed;
     }
   }

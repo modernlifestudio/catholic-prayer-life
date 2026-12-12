@@ -205,6 +205,8 @@ class _ChurchCalendarScreenState extends State<ChurchCalendarScreen> {
                 ButtonSegment<int>(value: 1, label: Text(S125.t('calTabHolyDays'), key: const Key('tab-holy-days'))),
               ],
               selected: <int>{_tab},
+              // 1.2.3: parchment and gilt, not the default Material tint.
+              style: calendarTabStyle(),
               onSelectionChanged: (Set<int> s) => setState(() => _tab = s.first),
             ),
           ),
@@ -526,3 +528,28 @@ class _ChurchCalendarScreenState extends State<ChurchCalendarScreen> {
     ];
   }
 }
+
+/// The Calendar / Holy Days switch in the app's palette: the selected tab
+/// is a soft gilt wash with ink text and a gilt edge; the other is plain
+/// parchment. Light and dark both come from [AppColors].
+ButtonStyle calendarTabStyle() => ButtonStyle(
+  backgroundColor: WidgetStateProperty.resolveWith<Color>(
+    (Set<WidgetState> s) => s.contains(WidgetState.selected)
+        ? AppColors.gilt.withValues(alpha: 0.16)
+        : AppColors.paper,
+  ),
+  foregroundColor: WidgetStateProperty.resolveWith<Color>(
+    (Set<WidgetState> s) =>
+        s.contains(WidgetState.selected) ? AppColors.ink : AppColors.inkSoft,
+  ),
+  overlayColor: WidgetStatePropertyAll<Color>(
+    AppColors.gilt.withValues(alpha: 0.08),
+  ),
+  side: WidgetStateProperty.resolveWith<BorderSide>(
+    (Set<WidgetState> s) => BorderSide(
+      color: s.contains(WidgetState.selected)
+          ? AppColors.gilt
+          : AppColors.hairlineDeep,
+    ),
+  ),
+);

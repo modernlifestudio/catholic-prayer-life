@@ -525,14 +525,24 @@ class _SettingsScreenState extends State<SettingsScreen> {
   }
 
   Future<String?> _sheet(Map<String, String> options) {
+    // 1.2.3: scrollable, so long lists (the widget prayer choice) never
+    // clip on small phones or with large text.
     return showModalBottomSheet<String>(
       context: context,
+      isScrollControlled: true,
+      backgroundColor: AppColors.paper,
+      constraints: BoxConstraints(
+        maxHeight: MediaQuery.of(context).size.height * 0.75,
+      ),
       builder: (BuildContext context) => SafeArea(
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
+        child: ListView(
+          key: const Key('settings-sheet-list'),
+          shrinkWrap: true,
+          padding: const EdgeInsets.symmetric(vertical: AppSpacing.gap8),
           children: <Widget>[
             for (final MapEntry<String, String> option in options.entries)
               ListTile(
+                key: Key('settings-sheet-${option.key}'),
                 title: Text(option.value),
                 onTap: () => Navigator.pop(context, option.key),
               ),

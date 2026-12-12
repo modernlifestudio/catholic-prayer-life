@@ -58,6 +58,7 @@ final class EntitlementBridge: NSObject {
 
   private let channel: FlutterMethodChannel
   private var updates: Task<Void, Never>?
+  private var intents: Task<Void, Never>?
 
   init(messenger: FlutterBinaryMessenger) {
     channel = FlutterMethodChannel(name: "prayerlife/entitlement", binaryMessenger: messenger)
@@ -80,10 +81,24 @@ final class EntitlementBridge: NSObject {
         channel.invokeMethod("entitlementsChanged", arguments: nil)
       }
     }
+    // 1.2.3: Promoted In-App Purchase. When someone taps Prayer Life
+    // Complete on the App Store product page, StoreKit hands the app a
+    // PurchaseIntent (iOS 16.4+); the app shows the normal purchase sheet.
+    if #available(iOS 16.4, *) {
+      intents = Task { @MainActor in
+        for await intent in PurchaseIntent.intents {
+          guard intent.product.id == EntitlementBridge.productID else { continue }
+          let outcome = await EntitlementBridge.purchase(product: intent.product)
+          channel.invokeMethod("promotedPurchase", arguments: outcome)
+          channel.invokeMethod("entitlementsChanged", arguments: nil)
+        }
+      }
+    }
   }
 
   deinit {
     updates?.cancel()
+    intents?.cancel()
   }
 
   private func handle(_ call: FlutterMethodCall, result: @escaping FlutterResult) {
@@ -218,6 +233,17 @@ final class EntitlementBridge: NSObject {
     do {
       let products = try await Product.products(for: [productID])
       guard let product = products.first else { return "failed" }
+      return await purchase(product: product)
+    } catch {
+      return "failed"
+    }
+  }
+
+  /// Buys [product] (from the app's own sheet or a Promoted In-App
+  /// Purchase) and reports "success", "pending", "cancelled" or "failed".
+  @MainActor
+  static func purchase(product: Product) async -> String {
+    do {
       var outcome: Product.PurchaseResult
       if #available(iOS 17.0, *) {
         if let scene = activeScene() {
