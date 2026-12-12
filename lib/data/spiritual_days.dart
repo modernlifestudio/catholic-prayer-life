@@ -10,9 +10,10 @@ class SpiritualDays {
 
   static const String key = 'candle_days_v1';
 
-  /// Older days are let go so the store stays small; the sanctuary shows at
-  /// most [SpiritualDays.keep] lights anyway.
-  static const int keep = 400;
+  /// About ten years of lit days (88 chapel bays of 42). Older days are let
+  /// go only after that, so the sanctuary practically never runs out of
+  /// space while the synced store stays small (about 18 bytes a day).
+  static const int keep = 3660;
 
   static String dayKey(DateTime d) =>
       '${d.year.toString().padLeft(4, '0')}-${d.month.toString().padLeft(2, '0')}-${d.day.toString().padLeft(2, '0')}';

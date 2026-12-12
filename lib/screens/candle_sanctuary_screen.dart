@@ -28,6 +28,9 @@ class CandleSanctuaryScreen extends StatefulWidget {
   static int bayCount(int days) => math.max(1, (days / candlesPerBay).ceil());
 
   /// How many candles are lit in [bay] (0-based) when [days] days are kept.
+  /// At most this many bay dots show at once.
+  static const int maxDots = 11;
+
   static int lightsInBay(int days, int bay) => (days - bay * candlesPerBay).clamp(0, candlesPerBay);
 
   static Route<void> route({DateTime? now}) => MaterialPageRoute<void>(
@@ -74,6 +77,10 @@ class _CandleSanctuaryScreenState extends State<CandleSanctuaryScreen> {
     }
   }
 
+  /// Smaller end dot when more bays lie beyond the visible window.
+  static bool _edgeDot(int b, int first, int count, int bays) =>
+      (b == first && first > 0) || (b == first + count - 1 && first + count < bays);
+
   @override
   Widget build(BuildContext context) {
     final int days = _days;
@@ -110,28 +117,37 @@ class _CandleSanctuaryScreenState extends State<CandleSanctuaryScreen> {
               ),
             ),
             if (bays > 1)
-              // Gentle dots, one per bay: no numbers.
+              // Gentle dots, one per bay: no numbers. Past [maxDots] bays a
+              // quiet window of dots follows the open bay, so the row never
+              // overflows however many years of light there are.
               ExcludeSemantics(
                 child: Padding(
                   key: const Key('sanctuary-bay-dots'),
                   padding: const EdgeInsets.only(top: 12),
-                  child: Row(
-                    mainAxisAlignment: MainAxisAlignment.center,
-                    children: <Widget>[
-                      for (int b = 0; b < bays; b++)
-                        AnimatedContainer(
-                          duration: const Duration(milliseconds: 250),
-                          margin: const EdgeInsets.symmetric(horizontal: 4),
-                          width: b == _page.clamp(0, bays - 1) ? 7 : 5,
-                          height: b == _page.clamp(0, bays - 1) ? 7 : 5,
-                          decoration: BoxDecoration(
-                            shape: BoxShape.circle,
-                            color: const Color(0xFFE8B866).withValues(
-                              alpha: b == _page.clamp(0, bays - 1) ? 0.85 : 0.28,
+                  child: Builder(
+                    builder: (BuildContext context) {
+                      final int page = _page.clamp(0, bays - 1);
+                      final int count = math.min(bays, CandleSanctuaryScreen.maxDots);
+                      final int first = (page - count ~/ 2).clamp(0, bays - count);
+                      return Row(
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        children: <Widget>[
+                          for (int b = first; b < first + count; b++)
+                            AnimatedContainer(
+                              duration: const Duration(milliseconds: 250),
+                              margin: const EdgeInsets.symmetric(horizontal: 4),
+                              width: b == page ? 7 : (_edgeDot(b, first, count, bays) ? 3 : 5),
+                              height: b == page ? 7 : (_edgeDot(b, first, count, bays) ? 3 : 5),
+                              decoration: BoxDecoration(
+                                shape: BoxShape.circle,
+                                color: const Color(0xFFE8B866).withValues(
+                                  alpha: b == page ? 0.85 : 0.28,
+                                ),
+                              ),
                             ),
-                          ),
-                        ),
-                    ],
+                        ],
+                      );
+                    },
                   ),
                 ),
               ),
