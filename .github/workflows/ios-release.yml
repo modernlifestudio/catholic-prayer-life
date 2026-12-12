@@ -1,0 +1,139 @@
+name: iOS release (App Store Connect)
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: ios-release
+  cancel-in-progress: false
+
+jobs:
+  ios:
+    runs-on: macos-latest
+    timeout-minutes: 80
+    env:
+      FLUTTER_VERSION: 3.47.9
+      TEAM_ID: S9T6GF59C6
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Xcode and SDKs
+        run: |
+          xcodebuild -version
+          xcodebuild -showsdks | grep -E 'iphoneos|watchos' || true
+
+      - name: Install Flutter (version 3f633ea was tested on)
+        run: |
+          set -euo pipefail
+          if [ "$(uname -m)" = "arm64" ]; then F=flutter_macos_arm64_${FLUTTER_VERSION}-stable.zip; else F=flutter_macos_${FLUTTER_VERSION}-stable.zip; fi
+          curl -sSfL -o /tmp/flutter.zip "https://storage.googleapis.com/flutter_infra_release/releases/stable/macos/$F"
+          mkdir -p "$HOME/flutter-sdk"
+          unzip -q /tmp/flutter.zip -d "$HOME/flutter-sdk"
+          rm /tmp/flutter.zip
+          echo "$HOME/flutter-sdk/flutter/bin" >> "$GITHUB_PATH"
+
+      - name: Flutter pub get and Xcode config (version from pubspec)
+        run: |
+          set -euo pipefail
+          flutter config --no-analytics >/dev/null
+          flutter --version
+          grep '^version:' pubspec.yaml
+          flutter pub get
+          flutter precache --ios
+          flutter build ios --release --no-codesign --config-only
+          grep -E 'FLUTTER_BUILD_(NAME|NUMBER)' ios/Flutter/Generated.xcconfig
+
+      - name: Install pods
+        working-directory: ios
+        run: pod install --repo-update
+
+      - name: Make sure a watchOS simulator runtime is installed (actool needs it)
+        run: |
+          set -euo pipefail
+          WSDK=$(xcodebuild -showsdks | sed -n 's/.*-sdk watchsimulator\([0-9][0-9]*\).*/\1/p' | head -1)
+          echo "watchsimulator SDK major: ${WSDK:-none}"
+          if xcrun simctl list runtimes | grep -qi "watchOS ${WSDK}"; then
+            echo "watchOS ${WSDK} runtime present"
+          else
+            echo "watchOS runtime missing; downloading"
+            xcodebuild -downloadPlatform watchOS
+          fi
+          xcrun simctl list runtimes | grep -i watchos || true
+
+      - name: Install signing certificate and App Store profiles
+        env:
+          DIST_P12_B64: ${{ secrets.DIST_P12_B64 }}
+          DIST_P12_PASSWORD: ${{ secrets.DIST_P12_PASSWORD }}
+          PROFILE_APP_B64: ${{ secrets.PROFILE_APP_B64 }}
+          PROFILE_WIDGET_B64: ${{ secrets.PROFILE_WIDGET_B64 }}
+          PROFILE_WATCH_B64: ${{ secrets.PROFILE_WATCH_B64 }}
+        run: |
+          set -euo pipefail
+          KC="$RUNNER_TEMP/signing.keychain-db"
+          KCPW=$(openssl rand -hex 24)
+          security create-keychain -p "$KCPW" "$KC"
+          security set-keychain-settings -lut 21600 "$KC"
+          security unlock-keychain -p "$KCPW" "$KC"
+          echo "$DIST_P12_B64" | base64 --decode > "$RUNNER_TEMP/dist.p12"
+          security import "$RUNNER_TEMP/dist.p12" -k "$KC" -P "$DIST_P12_PASSWORD" -T /usr/bin/codesign -T /usr/bin/security -f pkcs12
+          rm -f "$RUNNER_TEMP/dist.p12"
+          security set-key-partition-list -S apple-tool:,apple:,codesign: -s -k "$KCPW" "$KC" >/dev/null
+          security list-keychains -d user -s "$KC" $(security list-keychains -d user | tr -d '"')
+          security find-identity -v -p codesigning "$KC" | sed -E 's/[0-9A-F]{40}/<sha1>/'
+          for D in "$HOME/Library/MobileDevice/Provisioning Profiles" "$HOME/Library/Developer/Xcode/UserData/Provisioning Profiles"; do
+            mkdir -p "$D"
+            for P in APP WIDGET WATCH; do
+              V="PROFILE_${P}_B64"
+              echo "${!V}" | base64 --decode > "$RUNNER_TEMP/p.mobileprovision"
+              U=$(security cms -D -i "$RUNNER_TEMP/p.mobileprovision" | plutil -extract UUID raw -)
+              cp "$RUNNER_TEMP/p.mobileprovision" "$D/$U.mobileprovision"
+              echo "installed $P profile $U"
+            done
+          done
+          rm -f "$RUNNER_TEMP/p.mobileprovision"
+
+      - name: Manual App Store signing for Release (Runner, widget, watch)
+        run: ruby ci/set_release_signing.rb
+
+      - name: Archive
+        run: |
+          set -o pipefail
+          xcodebuild -workspace ios/Runner.xcworkspace -scheme Runner -configuration Release \
+            -destination 'generic/platform=iOS' -archivePath "$RUNNER_TEMP/Runner.xcarchive" \
+            archive 2>&1 | tee "$RUNNER_TEMP/archive.log" | grep -E "error:|warning: .*(sign|provision)|\*\* ARCHIVE" || true
+          if [ ! -d "$RUNNER_TEMP/Runner.xcarchive/Products/Applications/Runner.app" ]; then
+            echo "ARCHIVE FAILED"; grep -nE "error:|Command .* failed" "$RUNNER_TEMP/archive.log" | head -80; tail -60 "$RUNNER_TEMP/archive.log"; exit 1
+          fi
+
+      - name: Export App Store ipa
+        run: |
+          set -euo pipefail
+          xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/Runner.xcarchive" \
+            -exportOptionsPlist ios/ExportOptions.plist -exportPath "$RUNNER_TEMP/export"
+          ls -la "$RUNNER_TEMP/export"
+          IPA=$(ls "$RUNNER_TEMP"/export/*.ipa | head -1)
+          echo "IPA=$IPA" >> "$GITHUB_ENV"
+          unzip -o -q "$IPA" -d "$RUNNER_TEMP/ipa"
+          APP="$RUNNER_TEMP/ipa/Payload/Runner.app"
+          echo "version $(plutil -extract CFBundleShortVersionString raw "$APP/Info.plist") ($(plutil -extract CFBundleVersion raw "$APP/Info.plist")) encryption=$(plutil -extract ITSAppUsesNonExemptEncryption raw "$APP/Info.plist")"
+          ls "$APP/Watch/PrayerLifeWatch.app" >/dev/null && echo "watch app present"
+          ls "$APP/PlugIns/PrayerLifeWidget.appex" >/dev/null && echo "widget present"
+          codesign -d --entitlements :- "$APP" 2>/dev/null | grep -E "kvstore|application-identifier|keychain|get-task" -A1 | grep string || true
+
+      - name: Upload to App Store Connect
+        env:
+          ASC_KEY_P8_B64: ${{ secrets.ASC_KEY_P8_B64 }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$HOME/.appstoreconnect/private_keys"
+          echo "$ASC_KEY_P8_B64" | base64 --decode > "$HOME/.appstoreconnect/private_keys/AuthKey_${ASC_KEY_ID}.p8"
+          xcrun altool --upload-app --type ios -f "$IPA" --apiKey "$ASC_KEY_ID" --apiIssuer "$ASC_ISSUER_ID" --output-format normal
+          rm -f "$HOME/.appstoreconnect/private_keys/AuthKey_${ASC_KEY_ID}.p8"
+
+      - name: Clean up keychain
+        if: always()
+        run: |
+          security delete-keychain "$RUNNER_TEMP/signing.keychain-db" || true
+          rm -rf "$HOME/.appstoreconnect/private_keys" || true
