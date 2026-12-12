@@ -9,13 +9,26 @@ import '../data/spiritual_days.dart';
 
 /// A quiet chapel where a candle stays lit for each day the person prayed.
 /// Visual only: no numbers, no runs of days, nothing about days missed.
+///
+/// Each chapel bay holds [candlesPerBay] candles. As more days of prayer are
+/// kept, further bays open beside it, and the person can swipe gently between
+/// them, so the sanctuary never runs out of space.
 class CandleSanctuaryScreen extends StatefulWidget {
   const CandleSanctuaryScreen({super.key, this.now});
 
   final DateTime? now;
 
-  /// The most candles drawn, so the scene always stays calm and balanced.
-  static const int maxCandles = 42;
+  /// Candles drawn in one chapel bay, so each bay stays calm and balanced.
+  static const int candlesPerBay = 42;
+
+  /// Backwards-compatible alias for [candlesPerBay].
+  static const int maxCandles = candlesPerBay;
+
+  /// How many bays are needed to hold [days] lit days (always at least one).
+  static int bayCount(int days) => math.max(1, (days / candlesPerBay).ceil());
+
+  /// How many candles are lit in [bay] (0-based) when [days] days are kept.
+  static int lightsInBay(int days, int bay) => (days - bay * candlesPerBay).clamp(0, candlesPerBay);
 
   static Route<void> route({DateTime? now}) => MaterialPageRoute<void>(
     builder: (_) => CandleSanctuaryScreen(now: now),
@@ -26,16 +39,45 @@ class CandleSanctuaryScreen extends StatefulWidget {
 }
 
 class _CandleSanctuaryScreenState extends State<CandleSanctuaryScreen> {
+  late final PageController _pages;
+  int _page = 0;
+
   DateTime get _now => widget.now ?? DateTime.now();
 
+  int get _days => SpiritualDays.load().length;
+
+  @override
+  void initState() {
+    super.initState();
+    // Open on the newest bay, where today's light is.
+    _page = CandleSanctuaryScreen.bayCount(_days) - 1;
+    _pages = PageController(initialPage: _page);
+  }
+
+  @override
+  void dispose() {
+    _pages.dispose();
+    super.dispose();
+  }
+
   void _light() {
+    final int before = CandleSanctuaryScreen.bayCount(_days);
     SpiritualDays.record(_now);
+    final int after = CandleSanctuaryScreen.bayCount(_days);
     setState(() {});
+    if (after > before) {
+      // A new bay has opened: glide to it so the new light is seen.
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (!mounted || !_pages.hasClients) return;
+        _pages.animateToPage(after - 1, duration: const Duration(milliseconds: 600), curve: Curves.easeInOut);
+      });
+    }
   }
 
   @override
   Widget build(BuildContext context) {
-    final int lights = math.min(SpiritualDays.load().length, CandleSanctuaryScreen.maxCandles);
+    final int days = _days;
+    final int bays = CandleSanctuaryScreen.bayCount(days);
     final bool litToday = SpiritualDays.prayedOn(_now);
     return Scaffold(
       backgroundColor: const Color(0xFF221B17),
@@ -54,13 +96,45 @@ class _CandleSanctuaryScreenState extends State<CandleSanctuaryScreen> {
             Expanded(
               child: Semantics(
                 label: S125.t('sanctuaryLine'),
-                child: CustomPaint(
-                  key: const Key('sanctuary-scene'),
-                  painter: SanctuaryPainter(lights),
-                  size: Size.infinite,
+                child: PageView.builder(
+                  key: const Key('sanctuary-bays'),
+                  controller: _pages,
+                  itemCount: bays,
+                  onPageChanged: (int p) => setState(() => _page = p),
+                  itemBuilder: (BuildContext context, int bay) => CustomPaint(
+                    key: bay == 0 ? const Key('sanctuary-scene') : Key('sanctuary-scene-$bay'),
+                    painter: SanctuaryPainter(CandleSanctuaryScreen.lightsInBay(days, bay)),
+                    size: Size.infinite,
+                  ),
                 ),
               ),
             ),
+            if (bays > 1)
+              // Gentle dots, one per bay: no numbers.
+              ExcludeSemantics(
+                child: Padding(
+                  key: const Key('sanctuary-bay-dots'),
+                  padding: const EdgeInsets.only(top: 12),
+                  child: Row(
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    children: <Widget>[
+                      for (int b = 0; b < bays; b++)
+                        AnimatedContainer(
+                          duration: const Duration(milliseconds: 250),
+                          margin: const EdgeInsets.symmetric(horizontal: 4),
+                          width: b == _page.clamp(0, bays - 1) ? 7 : 5,
+                          height: b == _page.clamp(0, bays - 1) ? 7 : 5,
+                          decoration: BoxDecoration(
+                            shape: BoxShape.circle,
+                            color: const Color(0xFFE8B866).withValues(
+                              alpha: b == _page.clamp(0, bays - 1) ? 0.85 : 0.28,
+                            ),
+                          ),
+                        ),
+                    ],
+                  ),
+                ),
+              ),
             Padding(
               padding: const EdgeInsets.fromLTRB(32, 16, 32, 8),
               child: Text(
@@ -147,7 +221,7 @@ class SanctuaryPainter extends CustomPainter {
       ..arcToPoint(Offset(left + w, top + w / 2), radius: Radius.circular(w / 2))
       ..lineTo(left + w, bottom)
       ..close();
-    final double warmth = 0.10 + 0.25 * (lights / CandleSanctuaryScreen.maxCandles);
+    final double warmth = 0.10 + 0.25 * (lights / CandleSanctuaryScreen.candlesPerBay);
     canvas.drawPath(
       arch,
       Paint()
