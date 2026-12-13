@@ -67,8 +67,16 @@ jobs:
           PROFILE_APP_B64: ${{ secrets.PROFILE_APP_B64 }}
           PROFILE_WIDGET_B64: ${{ secrets.PROFILE_WIDGET_B64 }}
           PROFILE_WATCH_B64: ${{ secrets.PROFILE_WATCH_B64 }}
+          PROFILE_WATCH_WIDGET_B64: ${{ secrets.PROFILE_WATCH_WIDGET_B64 }}
         run: |
           set -euo pipefail
+          for P in APP WIDGET WATCH WATCH_WIDGET; do
+            V="PROFILE_${P}_B64"
+            if [ -z "${!V:-}" ]; then
+              echo "::error::Secret $V is missing. WATCH_WIDGET = App Store profile 'GHA Prayer Life Watch Complications AppStore' for com.modernlife.catholicPrayer.watchkitapp.complications (see docs/watch-complications.md)."
+              exit 1
+            fi
+          done
           KC="$RUNNER_TEMP/signing.keychain-db"
           KCPW=$(openssl rand -hex 24)
           security create-keychain -p "$KCPW" "$KC"
@@ -82,7 +90,7 @@ jobs:
           security find-identity -v -p codesigning "$KC" | sed -E 's/[0-9A-F]{40}/<sha1>/'
           for D in "$HOME/Library/MobileDevice/Provisioning Profiles" "$HOME/Library/Developer/Xcode/UserData/Provisioning Profiles"; do
             mkdir -p "$D"
-            for P in APP WIDGET WATCH; do
+            for P in APP WIDGET WATCH WATCH_WIDGET; do
               V="PROFILE_${P}_B64"
               echo "${!V}" | base64 --decode > "$RUNNER_TEMP/p.mobileprovision"
               U=$(security cms -D -i "$RUNNER_TEMP/p.mobileprovision" | plutil -extract UUID raw -)
@@ -92,7 +100,7 @@ jobs:
           done
           rm -f "$RUNNER_TEMP/p.mobileprovision"
 
-      - name: Manual App Store signing for Release (Runner, widget, watch)
+      - name: Manual App Store signing for Release (Runner, widget, watch, watch complications)
         run: ruby ci/set_release_signing.rb
 
       - name: Archive
@@ -118,6 +126,8 @@ jobs:
           echo "version $(plutil -extract CFBundleShortVersionString raw "$APP/Info.plist") ($(plutil -extract CFBundleVersion raw "$APP/Info.plist")) encryption=$(plutil -extract ITSAppUsesNonExemptEncryption raw "$APP/Info.plist")"
           ls "$APP/Watch/PrayerLifeWatch.app" >/dev/null && echo "watch app present"
           ls "$APP/PlugIns/PrayerLifeWidget.appex" >/dev/null && echo "widget present"
+          ls "$APP/Watch/PrayerLifeWatch.app/PlugIns/PrayerLifeComplications.appex" >/dev/null && echo "watch complications present"
+          echo "complications $(plutil -extract CFBundleShortVersionString raw "$APP/Watch/PrayerLifeWatch.app/PlugIns/PrayerLifeComplications.appex/Info.plist") ($(plutil -extract CFBundleVersion raw "$APP/Watch/PrayerLifeWatch.app/PlugIns/PrayerLifeComplications.appex/Info.plist"))"
           codesign -d --entitlements :- "$APP" 2>/dev/null | grep -E "kvstore|application-identifier|keychain|get-task" -A1 | grep string || true
 
       - name: Upload to App Store Connect

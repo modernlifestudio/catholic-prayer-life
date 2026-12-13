@@ -1,5 +1,6 @@
 import Foundation
 import WatchConnectivity
+import WidgetKit
 
 struct DayPrayer: Identifiable {
   let date: String
@@ -44,6 +45,8 @@ final class WatchStore: NSObject, ObservableObject, WCSessionDelegate {
         as? [String: Any]
     {
       payload = saved
+      // Watch face complications: share the saved copy (App Group, when present).
+      ComplicationShared.write(payload: saved)
     }
     if WCSession.isSupported() {
       WCSession.default.delegate = self
@@ -118,6 +121,9 @@ final class WatchStore: NSObject, ObservableObject, WCSessionDelegate {
         UserDefaults.standard.set(data, forKey: Self.storageKey)
       }
       self.payload = context
+      // Watch face complications pick up the new prayer of the day at once.
+      ComplicationShared.write(payload: context)
+      WidgetCenter.shared.reloadAllTimelines()
     }
   }
 

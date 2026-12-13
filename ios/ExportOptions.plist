@@ -20,6 +20,8 @@
 		<string>GHA Prayer Life Widget AppStore</string>
 		<key>com.modernlife.catholicPrayer.watchkitapp</key>
 		<string>GHA Prayer Life Watch AppStore</string>
+		<key>com.modernlife.catholicPrayer.watchkitapp.complications</key>
+		<string>GHA Prayer Life Watch Complications AppStore</string>
 	</dict>
 	<key>uploadSymbols</key>
 	<true/>

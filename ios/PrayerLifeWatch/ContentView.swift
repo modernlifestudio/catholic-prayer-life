@@ -22,6 +22,10 @@ struct ContentView: View {
       CandleTimerView().tag(3)
     }
     .tabViewStyle(.verticalPage)
+    // A tap on a watch face complication opens the app on Today.
+    .onOpenURL { url in
+      if url.scheme == "prayerlifewatch" { page = 0 }
+    }
   }
 }
 

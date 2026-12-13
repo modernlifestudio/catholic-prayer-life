@@ -1,0 +1,4 @@
+// Version and build number come from pubspec.yaml through Flutter's generated
+// settings, so the complication extension always matches the iPhone and Watch
+// apps (App Store requirement). No CocoaPods: the extension has no pods.
+#include? "../Flutter/Generated.xcconfig"

@@ -1,4 +1,5 @@
 import SwiftUI
+import WidgetKit
 
 /// Prayer Life on Apple Watch (1.2.0): the prayer of the day, the user's
 /// intentions, a Rosary bead counter, and a lit candle with a short prayer
@@ -15,7 +16,11 @@ struct PrayerLifeWatchApp: App {
       ContentView()
         .environmentObject(store)
         .onChange(of: scenePhase) { _, phase in
-          if phase == .active { store.refreshIfNeeded() }
+          if phase == .active {
+            store.refreshIfNeeded()
+            // Keep the watch face complications current (midnight, new day).
+            WidgetCenter.shared.reloadAllTimelines()
+          }
         }
     }
   }
