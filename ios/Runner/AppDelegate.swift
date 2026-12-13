@@ -55,6 +55,9 @@ import WidgetKit
 /// this side only reports what StoreKit says and keeps a small Keychain cache.
 final class EntitlementBridge: NSObject {
   static let productID = "com.modernlife.catholicPrayer.complete"
+  /// 1.2.5: the 7-day free trial, a non-consumable at Price Tier 0
+  /// (App Review Guideline 3.1.1). Created in App Store Connect.
+  static let trialProductID = "com.modernlife.catholicPrayer.trial7day"
 
   private let channel: FlutterMethodChannel
   private var updates: Task<Void, Never>?
@@ -112,6 +115,29 @@ final class EntitlementBridge: NSObject {
       let value = args?["value"] as? Bool ?? false
       EntitlementKeychain.set(key, value)
       result(nil)
+    case "cacheGetString":
+      let key = args?["key"] as? String ?? ""
+      result(EntitlementKeychain.getString(key))
+    case "cacheSetString":
+      let key = args?["key"] as? String ?? ""
+      let value = args?["value"] as? String ?? ""
+      EntitlementKeychain.setString(key, value)
+      result(nil)
+    case "trialOwnership":
+      Task { @MainActor in
+        let info = await EntitlementBridge.trialOwnership()
+        result(info)
+      }
+    case "trialProduct":
+      Task { @MainActor in
+        let info = await EntitlementBridge.trialProduct()
+        result(info)
+      }
+    case "trialPurchase":
+      Task { @MainActor in
+        let outcome = await EntitlementBridge.purchaseTrial()
+        result(outcome)
+      }
     case "appTransaction":
       let refresh = args?["refresh"] as? Bool ?? false
       Task { @MainActor in
@@ -218,6 +244,53 @@ final class EntitlementBridge: NSObject {
     return ["owns": owns, "revoked": revoked]
   }
 
+  /// 1.2.5: whether the free-trial purchase is owned, and the date it was
+  /// first bought (the trial counts 7 days from it, so a reinstall or a new
+  /// phone cannot restart it), and whether it was verifiably revoked.
+  static func trialOwnership() async -> [String: Any] {
+    var owns = false
+    var purchaseMs: Double?
+    for await entitlement in Transaction.currentEntitlements {
+      if case .verified(let transaction) = entitlement,
+        transaction.productID == trialProductID,
+        transaction.revocationDate == nil
+      {
+        owns = true
+        purchaseMs = transaction.originalPurchaseDate.timeIntervalSince1970 * 1000
+      }
+    }
+    var revoked = false
+    if let latest = await Transaction.latest(for: trialProductID) {
+      if case .verified(let transaction) = latest, transaction.revocationDate != nil {
+        revoked = true
+      }
+    }
+    var out: [String: Any] = ["owns": owns, "revoked": revoked]
+    if let ms = purchaseMs { out["purchaseDateMs"] = ms }
+    return out
+  }
+
+  static func trialProduct() async -> [String: Any]? {
+    do {
+      let products = try await Product.products(for: [trialProductID])
+      guard let product = products.first else { return nil }
+      return ["id": product.id, "displayPrice": product.displayPrice]
+    } catch {
+      return nil
+    }
+  }
+
+  @MainActor
+  static func purchaseTrial() async -> String {
+    do {
+      let products = try await Product.products(for: [trialProductID])
+      guard let product = products.first else { return "failed" }
+      return await purchase(product: product)
+    } catch {
+      return "failed"
+    }
+  }
+
   static func product() async -> [String: Any]? {
     do {
       let products = try await Product.products(for: [productID])
@@ -302,6 +375,27 @@ enum EntitlementKeychain {
     let status = SecItemCopyMatching(query as CFDictionary, &item)
     guard status == errSecSuccess, let data = item as? Data else { return false }
     return data.first == 1
+  }
+
+  /// 1.2.5: small string values (the free-trial dates), in the same
+  /// Keychain service, so a reinstall does not reset them.
+  static func getString(_ key: String) -> String? {
+    var query = baseQuery(key)
+    query[kSecReturnData as String] = true
+    query[kSecMatchLimit as String] = kSecMatchLimitOne
+    var item: CFTypeRef?
+    let status = SecItemCopyMatching(query as CFDictionary, &item)
+    guard status == errSecSuccess, let data = item as? Data else { return nil }
+    return String(data: data, encoding: .utf8)
+  }
+
+  static func setString(_ key: String, _ value: String) {
+    let query = baseQuery(key)
+    SecItemDelete(query as CFDictionary)
+    var add = query
+    add[kSecValueData as String] = Data(value.utf8)
+    add[kSecAttrAccessible as String] = kSecAttrAccessibleAfterFirstUnlock
+    SecItemAdd(add as CFDictionary, nil)
   }
 
   static func set(_ key: String, _ value: Bool) {

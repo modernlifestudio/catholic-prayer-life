@@ -3,6 +3,8 @@ import 'dart:async';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
+import 'trial.dart';
+
 /// Prayer Life Complete: who has it, and how to buy or restore it.
 ///
 /// Source of truth is StoreKit 2 on the device, reached through the native
@@ -39,8 +41,17 @@ class Entitlement extends ChangeNotifier {
   /// rating prompt never appears in the same session.
   bool paywallSeenThisSession = false;
 
-  /// True for a person who keeps everything: earlier paid buyer or purchaser.
-  bool get isComplete => _debugComplete ?? (_legacy || _purchased);
+  /// True while everything is open: an earlier paid buyer, a purchaser, or
+  /// someone inside the 7-day free trial (see [Trial]).
+  bool get isComplete =>
+      _debugComplete ?? (_legacy || _purchased || Trial.instance.isActive);
+
+  /// True for a person who keeps everything for good: earlier paid buyer or
+  /// purchaser. The free trial does not count.
+  bool get ownsForGood => _debugComplete ?? (_legacy || _purchased);
+
+  /// Inside the free trial and not an owner.
+  bool get inFreeTrial => !ownsForGood && Trial.instance.isActive;
 
   bool get isLegacyBuyer => _legacy;
 
@@ -72,6 +83,8 @@ class Entitlement extends ChangeNotifier {
     _legacy = false;
     _purchased = false;
     _displayPrice = null;
+    // ignore: invalid_use_of_visible_for_testing_member
+    Trial.instance.debugReset();
     _productUnavailable = false;
     _ready = false;
     paywallSeenThisSession = false;
@@ -97,6 +110,13 @@ class Entitlement extends ChangeNotifier {
       _legacy = await _readFlag(_cacheLegacy);
       _purchased = await _readFlag(_cachePurchase);
     } catch (_) {}
+    // 1.2.5: the 7-day free trial. Its changes reach every listener of
+    // Entitlement, since the trial opens everything.
+    Trial.instance.removeListener(notifyListeners);
+    Trial.instance.addListener(notifyListeners);
+    try {
+      await Trial.instance.init();
+    } catch (_) {}
     _ready = true;
     notifyListeners();
     unawaited(refresh());
@@ -107,6 +127,7 @@ class Entitlement extends ChangeNotifier {
   Future<void> refresh({bool forceAppTransaction = false}) async {
     await _checkLegacy(refresh: forceAppTransaction);
     await _checkPurchase();
+    await Trial.instance.refresh();
   }
 
   Future<void> _checkLegacy({required bool refresh}) async {
@@ -206,6 +227,7 @@ class Entitlement extends ChangeNotifier {
     } catch (_) {}
     await _checkLegacy(refresh: true);
     await _checkPurchase();
+    await Trial.instance.refresh();
     return isComplete;
   }
 

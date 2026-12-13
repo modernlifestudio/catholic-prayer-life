@@ -1,5 +1,7 @@
 import 'package:catholic_prayer/screens/contact_screen.dart';
 import '../core/strings_128.dart';
+import '../core/strings_trial.dart';
+import '../core/trial.dart';
 import 'complete_compare_screen.dart';
 import 'package:catholic_prayer/screens/privacy_screen.dart';
 import 'package:flutter/material.dart';
@@ -111,7 +113,36 @@ class _SettingsScreenState extends State<SettingsScreen> {
     return <Widget>[
       EyebrowLabel(AppStrings.groupComplete),
       const SizedBox(height: AppSpacing.gap8),
-      if (entitlement.isComplete)
+      if (entitlement.isComplete && !entitlement.ownsForGood)
+        // 1.2.5: inside the 7-day free trial; unlocking is still offered.
+        AppCard(
+          key: const Key('settings-trial-card'),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: <Widget>[
+              Text(AppStrings.completeTitle, style: AppTextStyles.heading),
+              const SizedBox(height: AppSpacing.gap6),
+              Text(
+                Trial.instance.daysLeft == 1
+                    ? STrial.t('left1')
+                    : STrial.t('left', <Object>[Trial.instance.daysLeft]),
+                key: const Key('settings-trial-left'),
+                style: AppTextStyles.labelStrong.copyWith(color: AppColors.gilt),
+              ),
+              const SizedBox(height: AppSpacing.gap12),
+              PrimaryButton(
+                key: const Key('settings-unlock'),
+                expand: true,
+                label: AppStrings.unlockAllOnce(
+                  PrayerRepository.uniquePrayerCount,
+                  AppStrings.displayPriceOrFallback(price),
+                ),
+                onPressed: () => PaywallSheet.show(context),
+              ),
+            ],
+          ),
+        )
+      else if (entitlement.isComplete)
         SettingsRow(
           AppStrings.completeTitle,
           trailing: Text(

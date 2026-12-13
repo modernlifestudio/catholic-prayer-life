@@ -166,6 +166,8 @@ void main() {
       'com.modernlife.catholicPrayer',
       'com.modernlife.catholicPrayer.RunnerTests',
       'com.modernlife.catholicPrayer.watchkitapp',
+      // 1.2.4: the watch face complications extension.
+      'com.modernlife.catholicPrayer.watchkitapp.complications',
       'com.modernlife.catholicPrayer.widget',
     });
     final String app = File('ios/Runner/AppDelegate.swift').readAsStringSync();

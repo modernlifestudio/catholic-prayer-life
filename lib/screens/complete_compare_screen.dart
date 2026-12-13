@@ -151,7 +151,7 @@ class _CompleteCompareScreenState extends State<CompleteCompareScreen> {
   Widget build(BuildContext context) {
     final int count = PrayerRepository.uniquePrayerCount;
     final String? price = _entitlement.displayPrice;
-    final bool owned = _entitlement.isComplete;
+    final bool owned = _entitlement.ownsForGood;
     return Scaffold(
       key: const Key('complete-compare'),
       backgroundColor: AppColors.paper,

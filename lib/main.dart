@@ -8,6 +8,7 @@ import 'core/day_clock.dart';
 import 'core/app_strings.dart';
 import 'core/app_text_styles.dart';
 import 'core/entitlement.dart';
+import 'core/trial.dart';
 import 'core/intentions_controller.dart';
 import 'screens/today_screen.dart';
 import 'core/saved_prayers_controller.dart';
@@ -89,6 +90,9 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
     });
     _intentions.addListener(_pushWatch);
     Entitlement.instance.addListener(_pushWatch);
+    _trialSignature =
+        '${Entitlement.instance.ownsForGood}|${Trial.instance.reminderAt}';
+    Entitlement.instance.addListener(_onTrialOrOwnership);
     CloudSync.instance.onApplied = _onCloudMerge;
     AppRefresh.tick.addListener(_onRefresh);
     DayClock.instance.date.addListener(_onNewDay);
@@ -100,6 +104,7 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
   /// in the Church and seasonal card move on; resend the watch's week and
   /// top up the reminder schedule.
   void _onNewDay() {
+    Trial.instance.checkClock();
     _rebuildAll();
     _topUpSchedule();
   }
@@ -135,6 +140,18 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
     if (changed.contains('kv') || changed.contains('intentions')) _rebuildAll();
   }
 
+  String? _trialSignature;
+
+  /// 1.2.5: the day-5 trial reminder follows the trial and the unlock: when
+  /// the trial starts, ends, or the unlock is bought, the schedule is rebuilt.
+  void _onTrialOrOwnership() {
+    final String sig =
+        '${Entitlement.instance.ownsForGood}|${Trial.instance.reminderAt}';
+    if (sig == _trialSignature) return;
+    _trialSignature = sig;
+    _topUpSchedule();
+  }
+
   /// Keeps the Apple Watch companion current (phone → watch only, on-device).
   void _pushWatch() {
     WatchSync.push(
@@ -148,6 +165,8 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
     if (state == AppLifecycleState.resumed) {
+      // 1.2.5: tells everything when the 7-day free trial has just ended.
+      Trial.instance.checkClock();
       // A date change rebuilds everything (and pushes the watch) itself.
       if (!DayClock.instance.check()) _pushWatch();
       _onResumeReminders();
@@ -171,6 +190,7 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
     DayClock.instance.stop();
     _intentions.removeListener(_pushWatch);
     Entitlement.instance.removeListener(_pushWatch);
+    Entitlement.instance.removeListener(_onTrialOrOwnership);
     WidgetsBinding.instance.removeObserver(this);
     super.dispose();
   }

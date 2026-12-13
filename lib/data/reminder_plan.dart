@@ -11,11 +11,17 @@ import 'app_storage.dart';
 import 'church_calendar.dart';
 import 'personal_dates.dart';
 import '../core/strings_125.dart';
+import '../core/strings_trial.dart';
+import '../core/entitlement.dart';
+import '../core/trial.dart';
+import '../core/ui_copy.dart';
 import 'prayer_repository.dart';
 
 /// What a reminder is for. The order is the priority used when a day or the
 /// whole schedule is full: earlier kinds are kept first.
 enum ReminderKind {
+  /// 1.2.5: the day-5 note before the 7-day free trial ends.
+  trial,
   oneOff,
   novena,
   personal,
@@ -55,6 +61,9 @@ class ReminderIds {
   /// 1.2.5 notes of thanks on personal spiritual dates.
   static const int personal = 8800;
 
+  /// 1.2.5 the day-5 note before the free trial ends (one at a time).
+  static const int trial = 8900;
+
   /// Used only by the debug "fire a test reminder" helper.
   static const int test = 9999;
 
@@ -72,6 +81,7 @@ class ReminderIds {
     ReminderKind.intention => intention,
     ReminderKind.gentle => gentle,
     ReminderKind.personal => personal,
+    ReminderKind.trial => trial,
   };
 
   static bool isLegacyOneOff(int id) =>
@@ -205,6 +215,7 @@ class ReminderSettings {
     this.novena,
     this.oneOffs = const <OneOffReminder>[],
     this.personal = const <PersonalDate>[],
+    this.trialReminder,
   });
 
   final int? morningMinute;
@@ -227,6 +238,9 @@ class ReminderSettings {
 
   /// Personal spiritual dates (only those with a note on are scheduled).
   final List<PersonalDate> personal;
+
+  /// 1.2.5: when to say the free trial ends in 2 days (null: no trial).
+  final DateTime? trialReminder;
 
   static const int lunchMinute = 12 * 60 + 30;
   static const int dinnerMinute = 18 * 60;
@@ -550,6 +564,16 @@ class ReminderPlanner {
         ReminderPayloads.today,
       );
     }
+    final DateTime? trialAt = s.trialReminder;
+    if (trialAt != null) {
+      add(
+        ReminderKind.trial,
+        trialAt,
+        STrial.inLanguage(UiCopy.code, 'notifTitle'),
+        STrial.inLanguage(UiCopy.code, 'notifBody'),
+        ReminderPayloads.today,
+      );
+    }
     final List<OneOffReminder> oneOffs = <OneOffReminder>[
       for (final OneOffReminder o in s.oneOffs)
         if (o.when.isAfter(now)) o,
@@ -565,6 +589,11 @@ class ReminderPlanner {
     }
     return out;
   }
+
+  /// One-offs and the trial note keep the exact time they were given: no
+  /// quiet-hours shift, no per-day cap.
+  static bool _exempt(ReminderKind k) =>
+      k == ReminderKind.oneOff || k == ReminderKind.trial;
 
   static int _byTimeThenPriority(PlannedReminder a, PlannedReminder b) {
     final int t = a.when.compareTo(b.when);
@@ -582,7 +611,7 @@ class ReminderPlanner {
     final List<PlannedReminder> adjusted = <PlannedReminder>[];
     for (final PlannedReminder r in candidates(s, now)) {
       final QuietHours? q = s.quiet;
-      if (q == null || r.kind == ReminderKind.oneOff) {
+      if (q == null || _exempt(r.kind)) {
         adjusted.add(r);
         continue;
       }
@@ -597,10 +626,10 @@ class ReminderPlanner {
         <DateTime, List<PlannedReminder>>{};
     final List<PlannedReminder> capped = <PlannedReminder>[
       for (final PlannedReminder r in adjusted)
-        if (r.kind == ReminderKind.oneOff) r,
+        if (_exempt(r.kind)) r,
     ];
     for (final PlannedReminder r in adjusted) {
-      if (r.kind == ReminderKind.oneOff) continue;
+      if (_exempt(r.kind)) continue;
       byDay
           .putIfAbsent(
             DateTime(r.when.year, r.when.month, r.when.day),
@@ -620,7 +649,7 @@ class ReminderPlanner {
     // kept first; the rest fill what is left, soonest first. Anything later
     // is scheduled by a later top-up.
     bool reservedKind(PlannedReminder r) =>
-        r.kind == ReminderKind.oneOff || r.kind == ReminderKind.gentle;
+        _exempt(r.kind) || r.kind == ReminderKind.gentle;
     final List<PlannedReminder> reserved = capped.where(reservedKind).toList();
     final List<PlannedReminder> rest =
         capped.where((PlannedReminder r) => !reservedKind(r)).toList()
@@ -808,6 +837,9 @@ class ReminderStore {
       novena: novena,
       oneOffs: oneOffs,
       personal: PersonalDates.load(),
+      trialReminder: Entitlement.instance.ownsForGood
+          ? null
+          : Trial.instance.reminderAt,
     );
   }
 

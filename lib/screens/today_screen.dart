@@ -39,6 +39,8 @@ import '../data/app_update.dart';
 import '../data/intentions_feed.dart';
 import '../widgets/paywall_sheet.dart';
 import 'onboarding_screen.dart';
+import 'trial_ended_screen.dart';
+import 'trial_welcome_screen.dart';
 import '../core/strings_123.dart';
 import '../core/strings_124.dart';
 import '../widgets/upgrade_prompt_dialog.dart';
@@ -120,6 +122,7 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
 
   @override
   void didPopNext() {
+    unawaited(_maybeShowTrialEnded());
     final DateTime now = DateTime.now();
     if (!UpgradePromptDialog.maybeStartOnHome(context, now)) {
       maybeAskOnHome(now);
@@ -168,6 +171,12 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
       return true;
     }
     AppStorage.setOnboardSeen();
+    // 1.2.5: the 7-day free trial is offered once, before anything else.
+    if (await TrialWelcomeScreen.shouldOffer()) {
+      if (!mounted) return false;
+      await TrialWelcomeScreen.show(context);
+    }
+    if (!mounted) return false;
     final OnboardingResult result = await OnboardingFlow.show(
       context,
       count: PrayerRepository.uniquePrayerCount,
@@ -186,6 +195,15 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
     return true;
   }
 
+  /// 1.2.5: the unlock screen after the free trial, once, and only while
+  /// Today is the page in front (never in the middle of a prayer).
+  Future<void> _maybeShowTrialEnded() async {
+    if (!mounted || !TrialEndedScreen.due) return;
+    final ModalRoute<dynamic>? route = ModalRoute.of(context);
+    if (route != null && !route.isCurrent) return;
+    await TrialEndedScreen.maybeShow(context);
+  }
+
   /// The one-time thank-you for people who bought the app while it was paid.
   Future<void> _maybeShowLegacyNote() async {
     if (_checkingNote || !mounted) return;
@@ -194,6 +212,10 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
       final Entitlement entitlement = Entitlement.instance;
       if (!await entitlement.shouldShowLegacyNote() || !mounted) {
         final bool readyForUpdate = await _maybeShowOnboarding();
+        if (readyForUpdate && mounted) {
+          // 1.2.5: once, when the 7-day free trial has ended.
+          await _maybeShowTrialEnded();
+        }
         if (readyForUpdate && mounted) {
           unawaited(_refreshIntentions());
           await AppUpdate.maybePrompt(context);
