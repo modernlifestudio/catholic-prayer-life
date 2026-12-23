@@ -15,6 +15,7 @@ import '../widgets/back_button_row.dart';
 import '../widgets/contextual_notification_banner.dart';
 import '../widgets/eyebrow_label.dart';
 import '../widgets/primary_button.dart';
+import '../data/daily_use_l10n.dart';
 
 /// Central Daily Prayer experience (Phase 3): 2–5 minutes, free for all users.
 class DailyPrayerScreen extends StatefulWidget {
@@ -51,12 +52,12 @@ class _DailyPrayerScreenState extends State<DailyPrayerScreen> {
     });
     await NotificationService.instance.reschedule(now: _day);
     if (!mounted) return;
-    showAppSnackBar(context, 'Marked as prayed for today.');
+    showAppSnackBar(context, DailyUseL10n.t('Marked as prayed for today.'));
   }
 
   Future<void> _share(DailyPrayerEntry entry) async {
     final String text =
-        '${entry.title} (${entry.theme})\n\n${entry.prayerText}\n\n“${entry.scriptureText}” — ${entry.scriptureRef}\n\nShared from Catholic Prayer Life\n${ScriptureDailyService.appStoreUrl}';
+        '${DailyUseL10n.t(entry.title)} (${DailyUseL10n.t(entry.theme)})\n\n${DailyUseL10n.t(entry.prayerText)}\n\n“${DailyUseL10n.t(entry.scriptureText)}” — ${DailyUseL10n.ref(entry.scriptureRef)}\n\n${DailyUseL10n.t('Shared from Catholic Prayer Life')}\n${ScriptureDailyService.appStoreUrl}';
     try {
       await SharePlus.instance.share(ShareParams(text: text));
     } catch (_) {}
@@ -74,16 +75,21 @@ class _DailyPrayerScreenState extends State<DailyPrayerScreen> {
               children: <Widget>[
                 Expanded(
                   child: BackButtonRow(
-                    'Today',
+                    DailyUseL10n.t('Today'),
                     onTap: () => Navigator.of(context).pop(),
                   ),
                 ),
-                Padding(
-                  padding: const EdgeInsets.only(right: 12),
-                  child: TextButton(
-                    key: const Key('daily-prayer-share'),
-                    onPressed: () => _share(entry),
-                    child: Text('Share', style: AppTextStyles.label),
+                Flexible(
+                  child: Padding(
+                    padding: const EdgeInsets.only(right: 12),
+                    child: TextButton(
+                      key: const Key('daily-prayer-share'),
+                      onPressed: () => _share(entry),
+                      child: Text(
+                        DailyUseL10n.t('Share'),
+                        style: AppTextStyles.label,
+                      ),
+                    ),
                   ),
                 ),
               ],
@@ -92,17 +98,24 @@ class _DailyPrayerScreenState extends State<DailyPrayerScreen> {
               child: ListView(
                 padding: const EdgeInsets.fromLTRB(24, 8, 24, 32),
                 children: <Widget>[
-                  EyebrowLabel('DAILY PRAYER · ${entry.theme.toUpperCase()}'),
+                  EyebrowLabel(
+                    DailyUseL10n.f('DAILY PRAYER · {0}', <Object>[
+                      DailyUseL10n.t(entry.theme).toUpperCase(),
+                    ]),
+                  ),
                   const SizedBox(height: 6),
-                  Text(entry.title, style: AppTextStyles.title),
+                  Text(DailyUseL10n.t(entry.title), style: AppTextStyles.title),
                   const SizedBox(height: 16),
                   AppCard(
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: <Widget>[
-                        const EyebrowLabel('PRAYER OF THE DAY'),
+                        EyebrowLabel(DailyUseL10n.t('PRAYER OF THE DAY')),
                         const SizedBox(height: 8),
-                        Text(entry.prayerText, style: AppTextStyles.prayerBody),
+                        Text(
+                          DailyUseL10n.t(entry.prayerText),
+                          style: AppTextStyles.prayerBody,
+                        ),
                       ],
                     ),
                   ),
@@ -111,16 +124,19 @@ class _DailyPrayerScreenState extends State<DailyPrayerScreen> {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: <Widget>[
-                        const EyebrowLabel('SCRIPTURE'),
+                        EyebrowLabel(DailyUseL10n.t('SCRIPTURE')),
                         const SizedBox(height: 8),
                         Text(
-                          '“${entry.scriptureText}”',
+                          '“${DailyUseL10n.t(entry.scriptureText)}”',
                           style: AppTextStyles.prayerBody.copyWith(
                             fontStyle: FontStyle.italic,
                           ),
                         ),
                         const SizedBox(height: 6),
-                        Text(entry.scriptureRef, style: AppTextStyles.meta),
+                        Text(
+                          DailyUseL10n.ref(entry.scriptureRef),
+                          style: AppTextStyles.meta,
+                        ),
                       ],
                     ),
                   ),
@@ -129,9 +145,12 @@ class _DailyPrayerScreenState extends State<DailyPrayerScreen> {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: <Widget>[
-                        const EyebrowLabel('SHORT REFLECTION'),
+                        EyebrowLabel(DailyUseL10n.t('SHORT REFLECTION')),
                         const SizedBox(height: 8),
-                        Text(entry.reflection, style: AppTextStyles.body),
+                        Text(
+                          DailyUseL10n.t(entry.reflection),
+                          style: AppTextStyles.body,
+                        ),
                       ],
                     ),
                   ),
@@ -140,9 +159,12 @@ class _DailyPrayerScreenState extends State<DailyPrayerScreen> {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: <Widget>[
-                        const EyebrowLabel('DAILY INTENTION'),
+                        EyebrowLabel(DailyUseL10n.t('DAILY INTENTION')),
                         const SizedBox(height: 8),
-                        Text(entry.dailyIntention, style: AppTextStyles.body),
+                        Text(
+                          DailyUseL10n.t(entry.dailyIntention),
+                          style: AppTextStyles.body,
+                        ),
                       ],
                     ),
                   ),
@@ -151,17 +173,23 @@ class _DailyPrayerScreenState extends State<DailyPrayerScreen> {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: <Widget>[
-                        const EyebrowLabel('CLOSING PRAYER'),
+                        EyebrowLabel(DailyUseL10n.t('CLOSING PRAYER')),
                         const SizedBox(height: 8),
-                        Text(entry.closingPrayer, style: AppTextStyles.prayerBody),
+                        Text(
+                          DailyUseL10n.t(entry.closingPrayer),
+                          style: AppTextStyles.prayerBody,
+                        ),
                       ],
                     ),
                   ),
                   const SizedBox(height: 20),
                   PrimaryButton(
                     key: const Key('daily-prayer-mark-prayed'),
-                    label: _completed ? 'Prayed Today' : 'Mark as Prayed',
-                    onPressed: _completed ? null : _markPrayed, expand: true,
+                    label: _completed
+                        ? DailyUseL10n.t('Prayed Today')
+                        : DailyUseL10n.t('Mark as Prayed'),
+                    onPressed: _completed ? null : _markPrayed,
+                    expand: true,
                   ),
                   ContextualNotificationBanner(
                     placement: _justCompleted

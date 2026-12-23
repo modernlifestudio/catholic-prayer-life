@@ -20,6 +20,7 @@ import '../widgets/soft_prompt_dialog.dart';
 import 'church_calendar_screen.dart' show pickCalendarRegion;
 import 'my_dates_screen.dart';
 import '../core/strings_125.dart';
+import '../data/daily_use_l10n.dart';
 
 /// Every reminder in one place (1.2.3). One row per reminder, switch on the
 /// right; a reminder's options appear only while it is on. Local
@@ -121,10 +122,10 @@ class _RemindersScreenState extends State<RemindersScreen> {
     final DateTime? current = ReminderStore.pausedUntil;
     final bool isPaused = current != null && current.isAfter(DateTime.now());
     final String? choice = await _sheet(<String, String>{
-      'off': isPaused ? 'Resume notifications now' : 'Active (not paused)',
-      '1d': 'Pause for 1 day',
-      '3d': 'Pause for 3 days',
-      '7d': 'Pause for 7 days',
+      'off': isPaused ? DailyUseL10n.t('Resume notifications now') : DailyUseL10n.t('Active (not paused)'),
+      '1d': DailyUseL10n.t('Pause for 1 day'),
+      '3d': DailyUseL10n.t('Pause for 3 days'),
+      '7d': DailyUseL10n.t('Pause for 7 days'),
     }, selected: isPaused ? '1d' : 'off');
     if (choice == null || !mounted) return;
     final DateTime now = DateTime.now();
@@ -350,11 +351,11 @@ class _RemindersScreenState extends State<RemindersScreen> {
                     ),
                     const SizedBox(height: AppSpacing.gap24),
                     _switchRow(
-                      'All prayer notifications',
+                      DailyUseL10n.t('All prayer notifications'),
                       key: const Key('master-switch-row'),
                       subtitle: _masterOn
-                          ? 'Master switch on'
-                          : 'All notifications are disabled',
+                          ? DailyUseL10n.t('Master switch on')
+                          : DailyUseL10n.t('All notifications are disabled'),
                       value: _masterOn,
                       onChanged: (bool on) async {
                         ReminderStore.setMasterOn(on);
@@ -368,11 +369,11 @@ class _RemindersScreenState extends State<RemindersScreen> {
                       },
                     ),
                     _valueRow(
-                      'Pause notifications',
+                      DailyUseL10n.t('Pause notifications'),
                       (ReminderStore.pausedUntil != null &&
                               ReminderStore.pausedUntil!.isAfter(DateTime.now()))
-                          ? 'Paused'
-                          : 'Active',
+                          ? DailyUseL10n.t('Paused')
+                          : DailyUseL10n.t('Active'),
                       _pickPause,
                       key: const Key('pause-reminders-row'),
                     ),
@@ -380,9 +381,9 @@ class _RemindersScreenState extends State<RemindersScreen> {
                     EyebrowLabel(S123.t('remGroupDay')),
                     const SizedBox(height: AppSpacing.gap4),
                     _switchRow(
-                      'Daily Prayer',
+                      DailyUseL10n.t('Daily Prayer'),
                       key: const Key('daily-prayer-row'),
-                      subtitle: 'Daily prayer, Scripture and reflection',
+                      subtitle: DailyUseL10n.t('Daily prayer, Scripture and reflection'),
                       value: _dailyPrayerOn,
                       onChanged: (bool on) => _toggle(
                         on,
@@ -550,7 +551,7 @@ class _RemindersScreenState extends State<RemindersScreen> {
                       trailing: const SettingsValue('', chevron: true),
                     ),
                     _switchRow(
-                      'Scripture of the Day',
+                      DailyUseL10n.t('Scripture of the Day'),
                       key: const Key('scripture-row'),
                       value: _scriptureOn,
                       onChanged: (bool on) => _toggle(
@@ -570,7 +571,7 @@ class _RemindersScreenState extends State<RemindersScreen> {
                         key: const Key('scripture-time-row'),
                       ),
                     _switchRow(
-                      'Saint of the Day',
+                      DailyUseL10n.t('Saint of the Day'),
                       key: const Key('saint-row'),
                       value: _saintOn,
                       onChanged: (bool on) => _toggle(
@@ -590,7 +591,7 @@ class _RemindersScreenState extends State<RemindersScreen> {
                         key: const Key('saint-time-row'),
                       ),
                     _switchRow(
-                      'Guided prayer programmes',
+                      DailyUseL10n.t('Guided prayer programmes'),
                       key: const Key('programme-row'),
                       value: _programmeOn,
                       onChanged: (bool on) => _toggle(
@@ -610,7 +611,7 @@ class _RemindersScreenState extends State<RemindersScreen> {
                         key: const Key('programme-time-row'),
                       ),
                     _switchRow(
-                      'Sunday prayer reminders',
+                      DailyUseL10n.t('Sunday prayer reminders'),
                       key: const Key('sunday-row'),
                       value: _sundayOn,
                       onChanged: (bool on) => _toggle(
@@ -620,7 +621,7 @@ class _RemindersScreenState extends State<RemindersScreen> {
                       ),
                     ),
                     _switchRow(
-                      'Advent reminders',
+                      DailyUseL10n.t('Advent reminders'),
                       key: const Key('advent-row'),
                       value: _adventOn,
                       onChanged: (bool on) => _toggle(
@@ -630,7 +631,7 @@ class _RemindersScreenState extends State<RemindersScreen> {
                       ),
                     ),
                     _switchRow(
-                      'Lent reminders',
+                      DailyUseL10n.t('Lent reminders'),
                       key: const Key('lent-row'),
                       value: _lentOn,
                       onChanged: (bool on) => _toggle(
@@ -640,7 +641,7 @@ class _RemindersScreenState extends State<RemindersScreen> {
                       ),
                     ),
                     _switchRow(
-                      'Easter reminders',
+                      DailyUseL10n.t('Easter reminders'),
                       key: const Key('easter-row'),
                       value: _easterOn,
                       onChanged: (bool on) => _toggle(
@@ -650,7 +651,7 @@ class _RemindersScreenState extends State<RemindersScreen> {
                       ),
                     ),
                     _switchRow(
-                      'General devotional reminders',
+                      DailyUseL10n.t('General devotional reminders'),
                       key: const Key('devotional-row'),
                       value: _devotionalOn,
                       onChanged: (bool on) => _toggle(
@@ -718,9 +719,9 @@ class _RemindersScreenState extends State<RemindersScreen> {
                       ),
                     ),
                     _switchRow(
-                      'Inactivity re-engagement (3/7/14/30 days)',
+                      DailyUseL10n.t('Inactivity re-engagement (3/7/14/30 days)'),
                       key: const Key('reengage-row'),
-                      subtitle: 'Gentle welcome-back reminders if away',
+                      subtitle: DailyUseL10n.t('Gentle welcome-back reminders if away'),
                       value: _reengageOn,
                       onChanged: (bool on) => _toggle(
                         on,

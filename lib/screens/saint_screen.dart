@@ -15,6 +15,7 @@ import '../widgets/app_switch.dart';
 import '../widgets/back_button_row.dart';
 import '../widgets/eyebrow_label.dart';
 import '../widgets/settings_row.dart';
+import '../data/daily_use_l10n.dart';
 
 /// Saint of the Day screen (Phase 8).
 class SaintScreen extends StatefulWidget {
@@ -56,7 +57,9 @@ class _SaintScreenState extends State<SaintScreen> {
     setState(() {});
     showAppSnackBar(
       context,
-      saved ? 'Saved to favourite saints.' : 'Removed from favourite saints.',
+      saved
+          ? DailyUseL10n.t('Saved to favourite saints.')
+          : DailyUseL10n.t('Removed from favourite saints.'),
     );
   }
 
@@ -69,7 +72,7 @@ class _SaintScreenState extends State<SaintScreen> {
   Future<void> _share() async {
     final SaintEntry s = _saint;
     final String text =
-        '${s.name} (Feast: ${s.feastLabel})\n\n“${s.quotation}”\n— ${s.quotationAttribution}\n\n${s.relatedPrayerText}\n\nShared from Catholic Prayer Life\n${ScriptureDailyService.appStoreUrl}';
+        '${DailyUseL10n.t(s.name)} (${DailyUseL10n.f('Feast: {0}', <Object>[DailyUseL10n.t(s.feastLabel)])})\n\n“${DailyUseL10n.t(s.quotation)}”\n— ${DailyUseL10n.t(s.quotationAttribution)}\n\n${DailyUseL10n.t(s.relatedPrayerText)}\n\n${DailyUseL10n.t('Shared from Catholic Prayer Life')}\n${ScriptureDailyService.appStoreUrl}';
     try {
       await SharePlus.instance.share(ShareParams(text: text));
     } catch (_) {}
@@ -88,26 +91,33 @@ class _SaintScreenState extends State<SaintScreen> {
               children: <Widget>[
                 Expanded(
                   child: BackButtonRow(
-                    'Today',
+                    DailyUseL10n.t('Today'),
                     onTap: () => Navigator.of(context).pop(),
                   ),
                 ),
-                TextButton(
-                  key: const Key('saint-favourite-button'),
-                  onPressed: _toggleFavourite,
-                  child: Text(
-                    fav ? 'Saved' : 'Save',
-                    style: AppTextStyles.label.copyWith(
-                      color: fav ? AppColors.gilt : AppColors.ink,
+                Flexible(
+                  child: TextButton(
+                    key: const Key('saint-favourite-button'),
+                    onPressed: _toggleFavourite,
+                    child: Text(
+                      fav ? DailyUseL10n.t('Saved') : DailyUseL10n.t('Save'),
+                      style: AppTextStyles.label.copyWith(
+                        color: fav ? AppColors.gilt : AppColors.ink,
+                      ),
                     ),
                   ),
                 ),
-                Padding(
-                  padding: const EdgeInsets.only(right: 12),
-                  child: TextButton(
-                    key: const Key('saint-share-button'),
-                    onPressed: _share,
-                    child: Text('Share', style: AppTextStyles.label),
+                Flexible(
+                  child: Padding(
+                    padding: const EdgeInsets.only(right: 12),
+                    child: TextButton(
+                      key: const Key('saint-share-button'),
+                      onPressed: _share,
+                      child: Text(
+                        DailyUseL10n.t('Share'),
+                        style: AppTextStyles.label,
+                      ),
+                    ),
                   ),
                 ),
               ],
@@ -116,26 +126,38 @@ class _SaintScreenState extends State<SaintScreen> {
               child: ListView(
                 padding: const EdgeInsets.fromLTRB(24, 8, 24, 32),
                 children: <Widget>[
-                  EyebrowLabel('SAINT OF THE DAY · FEAST ${s.feastLabel.toUpperCase()}'),
+                  EyebrowLabel(
+                    DailyUseL10n.f('SAINT OF THE DAY · FEAST {0}', <Object>[
+                      DailyUseL10n.t(s.feastLabel).toUpperCase(),
+                    ]),
+                  ),
                   const SizedBox(height: 6),
-                  Text(s.name, style: AppTextStyles.title),
+                  Text(DailyUseL10n.t(s.name), style: AppTextStyles.title),
                   const SizedBox(height: 6),
-                  Text('Patronage: ${s.patronage}', style: AppTextStyles.meta),
+                  Text(
+                    DailyUseL10n.f('Patronage: {0}', <Object>[
+                      DailyUseL10n.t(s.patronage),
+                    ]),
+                    style: AppTextStyles.meta,
+                  ),
                   const SizedBox(height: 16),
                   AppCard(
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: <Widget>[
-                        const EyebrowLabel('QUOTATION'),
+                        EyebrowLabel(DailyUseL10n.t('QUOTATION')),
                         const SizedBox(height: 8),
                         Text(
-                          '“${s.quotation}”',
+                          '“${DailyUseL10n.t(s.quotation)}”',
                           style: AppTextStyles.prayerBody.copyWith(
                             fontStyle: FontStyle.italic,
                           ),
                         ),
                         const SizedBox(height: 6),
-                        Text('— ${s.quotationAttribution}', style: AppTextStyles.meta),
+                        Text(
+                          '— ${DailyUseL10n.t(s.quotationAttribution)}',
+                          style: AppTextStyles.meta,
+                        ),
                       ],
                     ),
                   ),
@@ -144,9 +166,12 @@ class _SaintScreenState extends State<SaintScreen> {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: <Widget>[
-                        const EyebrowLabel('BIOGRAPHY'),
+                        EyebrowLabel(DailyUseL10n.t('BIOGRAPHY')),
                         const SizedBox(height: 8),
-                        Text(s.biography, style: AppTextStyles.body),
+                        Text(
+                          DailyUseL10n.t(s.biography),
+                          style: AppTextStyles.body,
+                        ),
                       ],
                     ),
                   ),
@@ -155,9 +180,12 @@ class _SaintScreenState extends State<SaintScreen> {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: <Widget>[
-                        const EyebrowLabel('HISTORICAL CONTEXT'),
+                        EyebrowLabel(DailyUseL10n.t('HISTORICAL CONTEXT')),
                         const SizedBox(height: 8),
-                        Text(s.historicalContext, style: AppTextStyles.body),
+                        Text(
+                          DailyUseL10n.t(s.historicalContext),
+                          style: AppTextStyles.body,
+                        ),
                       ],
                     ),
                   ),
@@ -166,9 +194,12 @@ class _SaintScreenState extends State<SaintScreen> {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: <Widget>[
-                        const EyebrowLabel('TEACHINGS'),
+                        EyebrowLabel(DailyUseL10n.t('TEACHINGS')),
                         const SizedBox(height: 8),
-                        Text(s.teachings, style: AppTextStyles.body),
+                        Text(
+                          DailyUseL10n.t(s.teachings),
+                          style: AppTextStyles.body,
+                        ),
                       ],
                     ),
                   ),
@@ -177,16 +208,23 @@ class _SaintScreenState extends State<SaintScreen> {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: <Widget>[
-                        EyebrowLabel(s.relatedPrayerTitle.toUpperCase()),
+                        EyebrowLabel(
+                          DailyUseL10n.t(s.relatedPrayerTitle).toUpperCase(),
+                        ),
                         const SizedBox(height: 8),
-                        Text(s.relatedPrayerText, style: AppTextStyles.prayerBody),
+                        Text(
+                          DailyUseL10n.t(s.relatedPrayerText),
+                          style: AppTextStyles.prayerBody,
+                        ),
                       ],
                     ),
                   ),
                   const SizedBox(height: 16),
                   SettingsRow(
-                    'Saint of the Day reminder',
-                    subtitle: 'Daily gentle reminder at 9:30 AM',
+                    DailyUseL10n.t('Saint of the Day reminder'),
+                    subtitle: DailyUseL10n.t(
+                      'Daily gentle reminder at 9:30 AM',
+                    ),
                     trailing: AppSwitch(
                       key: const Key('saint-reminder-switch'),
                       value: ReminderStore.saintOn,

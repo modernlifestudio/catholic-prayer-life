@@ -14,6 +14,7 @@ import '../widgets/back_button_row.dart';
 import '../widgets/contextual_notification_banner.dart';
 import '../widgets/eyebrow_label.dart';
 import '../widgets/primary_button.dart';
+import '../data/daily_use_l10n.dart';
 
 /// Morning, Midday and Evening Prayer experiences (Phase 4).
 class TimeOfDayPrayerScreen extends StatefulWidget {
@@ -55,7 +56,7 @@ class _TimeOfDayPrayerScreenState extends State<TimeOfDayPrayerScreen> {
     if (!mounted) return;
     showAppSnackBar(
       context,
-      '${DailyPrayerService.forSlot(_slot, _day).title} marked as prayed.',
+      DailyUseL10n.f('{0} marked as prayed.', <Object>[DailyUseL10n.t(DailyPrayerService.forSlot(_slot, _day).title)]),
     );
   }
 
@@ -68,11 +69,11 @@ class _TimeOfDayPrayerScreenState extends State<TimeOfDayPrayerScreen> {
       body: SafeArea(
         child: Column(
           children: <Widget>[
-            BackButtonRow('Today', onTap: () => Navigator.of(context).pop()),
+            BackButtonRow(DailyUseL10n.t('Today'), onTap: () => Navigator.of(context).pop()),
             Padding(
               padding: const EdgeInsets.fromLTRB(24, 4, 24, 12),
               child: AppSegmentedControl(
-                labels: const <String>['Morning', 'Midday', 'Evening'],
+                labels: <String>[DailyUseL10n.t('Morning'), DailyUseL10n.t('Midday'), DailyUseL10n.t('Evening')],
                 selectedIndex: _slot.index,
                 onChanged: (int i) => setState(() {
                   _slot = PrayerTimeSlot.values[i];
@@ -84,21 +85,21 @@ class _TimeOfDayPrayerScreenState extends State<TimeOfDayPrayerScreen> {
               child: ListView(
                 padding: const EdgeInsets.fromLTRB(24, 4, 24, 32),
                 children: <Widget>[
-                  Text(prayer.title, style: AppTextStyles.title),
+                  Text(DailyUseL10n.t(prayer.title), style: AppTextStyles.title),
                   const SizedBox(height: 4),
-                  Text(prayer.subtitle, style: AppTextStyles.meta),
+                  Text(DailyUseL10n.t(prayer.subtitle), style: AppTextStyles.meta),
                   const SizedBox(height: 16),
                   for (final TimePrayerSection sec in prayer.sections) ...<Widget>[
                     AppCard(
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: <Widget>[
-                          EyebrowLabel(sec.heading.toUpperCase()),
+                          EyebrowLabel(DailyUseL10n.t(sec.heading).toUpperCase()),
                           const SizedBox(height: 8),
-                          Text(sec.body, style: AppTextStyles.prayerBody),
+                          Text(DailyUseL10n.t(sec.body), style: AppTextStyles.prayerBody),
                           if (sec.citation != null) ...<Widget>[
                             const SizedBox(height: 6),
-                            Text(sec.citation!, style: AppTextStyles.meta),
+                            Text(DailyUseL10n.ref(sec.citation!), style: AppTextStyles.meta),
                           ],
                         ],
                       ),
@@ -108,7 +109,7 @@ class _TimeOfDayPrayerScreenState extends State<TimeOfDayPrayerScreen> {
                   const SizedBox(height: 8),
                   PrimaryButton(
                     key: Key('slot-mark-prayed-${_slot.name}'),
-                    label: done ? 'Prayed Today' : 'Mark as Prayed',
+                    label: done ? DailyUseL10n.t('Prayed Today') : DailyUseL10n.t('Mark as Prayed'),
                     onPressed: done ? null : _markCompleted, expand: true,
                   ),
                   if (_justCompleted)

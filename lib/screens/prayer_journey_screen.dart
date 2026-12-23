@@ -21,14 +21,12 @@ import '../widgets/back_button_row.dart';
 import '../widgets/contextual_notification_banner.dart';
 import '../widgets/eyebrow_label.dart';
 import '../widgets/primary_button.dart';
+import '../data/daily_use_l10n.dart';
+import '../core/ui_copy.dart';
 
 /// Personal Prayer Journey Dashboard (Phase 5).
 class PrayerJourneyScreen extends StatefulWidget {
-  const PrayerJourneyScreen({
-    super.key,
-    this.focusIntention,
-    this.now,
-  });
+  const PrayerJourneyScreen({super.key, this.focusIntention, this.now});
 
   final String? focusIntention;
   final DateTime? now;
@@ -36,10 +34,8 @@ class PrayerJourneyScreen extends StatefulWidget {
   static Route<void> route({String? focusIntention, DateTime? now}) =>
       MaterialPageRoute<void>(
         settings: const RouteSettings(name: '/prayer-journey'),
-        builder: (_) => PrayerJourneyScreen(
-          focusIntention: focusIntention,
-          now: now,
-        ),
+        builder: (_) =>
+            PrayerJourneyScreen(focusIntention: focusIntention, now: now),
       );
 
   @override
@@ -52,12 +48,22 @@ class _PrayerJourneyScreenState extends State<PrayerJourneyScreen> {
   DateTime get _now => widget.now ?? DateTime.now();
 
   String _formatDate(DateTime? d) {
-    if (d == null) return 'Recorded earlier';
+    if (d == null) return DailyUseL10n.t('Recorded earlier');
     const List<String> m = <String>[
-      'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun',
-      'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec',
+      'Jan',
+      'Feb',
+      'Mar',
+      'Apr',
+      'May',
+      'Jun',
+      'Jul',
+      'Aug',
+      'Sep',
+      'Oct',
+      'Nov',
+      'Dec',
     ];
-    return '${d.day} ${m[d.month - 1]} ${d.year}';
+    return '${d.day} ${UiCopy.month(d.month, m[d.month - 1])} ${d.year}';
   }
 
   Future<void> _addIntention() async {
@@ -92,10 +98,16 @@ class _PrayerJourneyScreenState extends State<PrayerJourneyScreen> {
   void _toggleAnswered(IntentionsController ctrl, Intention i) {
     if (i.answered) {
       ctrl.setAnswered(i.name, false);
-      showAppSnackBar(context, 'Returned to ongoing intentions.');
+      showAppSnackBar(
+        context,
+        DailyUseL10n.t('Returned to ongoing intentions.'),
+      );
     } else {
       ctrl.setAnswered(i.name, true, at: _now);
-      showAppSnackBar(context, 'Recorded in answered prayers with gratitude.');
+      showAppSnackBar(
+        context,
+        DailyUseL10n.t('Recorded in answered prayers with gratitude.'),
+      );
     }
     setState(() {});
   }
@@ -104,8 +116,12 @@ class _PrayerJourneyScreenState extends State<PrayerJourneyScreen> {
   Widget build(BuildContext context) {
     final IntentionsController ctrl = IntentionsScope.of(context);
     final List<Intention> all = ctrl.items;
-    final List<Intention> ongoing = all.where((Intention i) => !i.answered).toList();
-    final List<Intention> answered = all.where((Intention i) => i.answered).toList();
+    final List<Intention> ongoing = all
+        .where((Intention i) => !i.answered)
+        .toList();
+    final List<Intention> answered = all
+        .where((Intention i) => i.answered)
+        .toList();
     final int daysPrayed = SpiritualDays.load().length;
     final int savedCount = SavedPrayersScope.of(context).saved.length;
     final List<PrayerCompletionRecord> history =
@@ -117,17 +133,25 @@ class _PrayerJourneyScreenState extends State<PrayerJourneyScreen> {
       body: SafeArea(
         child: Column(
           children: <Widget>[
-            BackButtonRow('Back', onTap: () => Navigator.of(context).pop()),
+            BackButtonRow(
+              DailyUseL10n.t('Back'),
+              onTap: () => Navigator.of(context).pop(),
+            ),
             Expanded(
               child: ListView(
                 padding: const EdgeInsets.fromLTRB(24, 8, 24, 32),
                 children: <Widget>[
-                  const EyebrowLabel('PERSONAL PRAYER JOURNEY'),
+                  EyebrowLabel(DailyUseL10n.t('PERSONAL PRAYER JOURNEY')),
                   const SizedBox(height: 6),
-                  Text('Your Prayer Life', style: AppTextStyles.title),
+                  Text(
+                    DailyUseL10n.t('Your Prayer Life'),
+                    style: AppTextStyles.title,
+                  ),
                   const SizedBox(height: 4),
                   Text(
-                    'Private on this device. Revisit your intentions, prayer history and quiet milestones.',
+                    DailyUseL10n.t(
+                      'Private on this device. Revisit your intentions, prayer history and quiet milestones.',
+                    ),
                     style: AppTextStyles.meta,
                   ),
                   const SizedBox(height: 16),
@@ -135,10 +159,30 @@ class _PrayerJourneyScreenState extends State<PrayerJourneyScreen> {
                     child: Row(
                       mainAxisAlignment: MainAxisAlignment.spaceAround,
                       children: <Widget>[
-                        _Stat(label: 'Days Prayed', value: '$daysPrayed'),
-                        _Stat(label: 'Ongoing', value: '${ongoing.length}'),
-                        _Stat(label: 'Answered', value: '${answered.length}'),
-                        _Stat(label: 'Saved', value: '$savedCount'),
+                        Flexible(
+                          child: _Stat(
+                            label: DailyUseL10n.t('Days Prayed'),
+                            value: '$daysPrayed',
+                          ),
+                        ),
+                        Flexible(
+                          child: _Stat(
+                            label: DailyUseL10n.t('Ongoing'),
+                            value: '${ongoing.length}',
+                          ),
+                        ),
+                        Flexible(
+                          child: _Stat(
+                            label: DailyUseL10n.t('Answered'),
+                            value: '${answered.length}',
+                          ),
+                        ),
+                        Flexible(
+                          child: _Stat(
+                            label: DailyUseL10n.t('Saved'),
+                            value: '$savedCount',
+                          ),
+                        ),
                       ],
                     ),
                   ),
@@ -148,15 +192,20 @@ class _PrayerJourneyScreenState extends State<PrayerJourneyScreen> {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: <Widget>[
-                          const EyebrowLabel('ACTIVE PROGRAMME'),
+                          EyebrowLabel(DailyUseL10n.t('ACTIVE PROGRAMME')),
                           const SizedBox(height: 4),
                           Text(
-                            activeProg.programme.title,
+                            DailyUseL10n.t(activeProg.programme.title),
                             style: AppTextStyles.heading,
                           ),
                           const SizedBox(height: 2),
                           Text(
-                            'Day ${activeProg.progress.nextDay(activeProg.programme.totalDays)} of ${activeProg.programme.totalDays}',
+                            DailyUseL10n.f('Day {0} of {1}', <Object>[
+                              activeProg.progress.nextDay(
+                                activeProg.programme.totalDays,
+                              ),
+                              activeProg.programme.totalDays,
+                            ]),
                             style: AppTextStyles.meta,
                           ),
                         ],
@@ -166,20 +215,27 @@ class _PrayerJourneyScreenState extends State<PrayerJourneyScreen> {
                   const SizedBox(height: 16),
                   PrimaryButton(
                     key: const Key('journey-add-intention'),
-                    label: 'Add Prayer Intention',
-                    onPressed: _addIntention, expand: true,
+                    label: DailyUseL10n.t('Add Prayer Intention'),
+                    onPressed: _addIntention,
+                    expand: true,
                   ),
                   if (_justAddedIntention)
                     const ContextualNotificationBanner(
                       placement: NotificationPromptPlacement.intentionCreated,
                     ),
                   const SizedBox(height: 20),
-                  EyebrowLabel('ONGOING INTENTIONS (${ongoing.length})'),
+                  EyebrowLabel(
+                    DailyUseL10n.f('ONGOING INTENTIONS ({0})', <Object>[
+                      ongoing.length,
+                    ]),
+                  ),
                   const SizedBox(height: 8),
                   if (ongoing.isEmpty)
                     AppCard(
                       child: Text(
-                        'No ongoing intentions yet. Add a person or situation you wish to hold in prayer.',
+                        DailyUseL10n.t(
+                          'No ongoing intentions yet. Add a person or situation you wish to hold in prayer.',
+                        ),
                         style: AppTextStyles.secondary,
                       ),
                     )
@@ -190,7 +246,8 @@ class _PrayerJourneyScreenState extends State<PrayerJourneyScreen> {
                         createdLabel: _formatDate(i.addedAt),
                         reflection: IntentionExtras.reflection(i.name),
                         reminderOn: IntentionReminders.isEnabled(i.name),
-                        highlighted: widget.focusIntention != null &&
+                        highlighted:
+                            widget.focusIntention != null &&
                             i.name.toLowerCase() ==
                                 widget.focusIntention!.toLowerCase(),
                         onReminderToggle: (bool v) =>
@@ -200,17 +257,25 @@ class _PrayerJourneyScreenState extends State<PrayerJourneyScreen> {
                       const SizedBox(height: 10),
                     ],
                   const SizedBox(height: 16),
-                  EyebrowLabel('ANSWERED PRAYERS (${answered.length})'),
+                  EyebrowLabel(
+                    DailyUseL10n.f('ANSWERED PRAYERS ({0})', <Object>[
+                      answered.length,
+                    ]),
+                  ),
                   const SizedBox(height: 4),
                   Text(
-                    'God hears every prayer in His wisdom, even when the answer comes in an unexpected form. Record moments of grace and gratitude here.',
+                    DailyUseL10n.t(
+                      'God hears every prayer in His wisdom, even when the answer comes in an unexpected form. Record moments of grace and gratitude here.',
+                    ),
                     style: AppTextStyles.meta,
                   ),
                   const SizedBox(height: 8),
                   if (answered.isEmpty)
                     AppCard(
                       child: Text(
-                        'Intentions you mark as answered will appear here as a quiet record of gratitude.',
+                        DailyUseL10n.t(
+                          'Intentions you mark as answered will appear here as a quiet record of gratitude.',
+                        ),
                         style: AppTextStyles.secondary,
                       ),
                     )
@@ -218,8 +283,13 @@ class _PrayerJourneyScreenState extends State<PrayerJourneyScreen> {
                     for (final Intention i in answered) ...<Widget>[
                       _IntentionJourneyCard(
                         intention: i,
-                        createdLabel:
-                            'Added ${_formatDate(i.addedAt)} · Noted ${_formatDate(i.answeredAt)}',
+                        createdLabel: DailyUseL10n.f(
+                          'Added {0} · Noted {1}',
+                          <Object>[
+                            _formatDate(i.addedAt),
+                            _formatDate(i.answeredAt),
+                          ],
+                        ),
                         reflection: IntentionExtras.reflection(i.name),
                         reminderOn: false,
                         highlighted: false,
@@ -229,17 +299,25 @@ class _PrayerJourneyScreenState extends State<PrayerJourneyScreen> {
                       const SizedBox(height: 10),
                     ],
                   const SizedBox(height: 16),
-                  EyebrowLabel('RECENT PRAYER HISTORY (${history.length})'),
+                  EyebrowLabel(
+                    DailyUseL10n.f('RECENT PRAYER HISTORY ({0})', <Object>[
+                      history.length,
+                    ]),
+                  ),
                   const SizedBox(height: 8),
                   if (history.isEmpty)
                     AppCard(
                       child: Text(
-                        'Completed Daily Prayers, Morning/Midday/Evening Prayers and Guided Programme sessions will appear here.',
+                        DailyUseL10n.t(
+                          'Completed Daily Prayers, Morning/Midday/Evening Prayers and Guided Programme sessions will appear here.',
+                        ),
                         style: AppTextStyles.secondary,
                       ),
                     )
                   else
-                    for (final PrayerCompletionRecord r in history.take(15)) ...<Widget>[
+                    for (final PrayerCompletionRecord r in history.take(
+                      15,
+                    )) ...<Widget>[
                       AppCard(
                         child: Row(
                           children: <Widget>[
@@ -247,7 +325,10 @@ class _PrayerJourneyScreenState extends State<PrayerJourneyScreen> {
                               child: Column(
                                 crossAxisAlignment: CrossAxisAlignment.start,
                                 children: <Widget>[
-                                  Text(r.title, style: AppTextStyles.body),
+                                  Text(
+                                    DailyUseL10n.historyTitle(r.title),
+                                    style: AppTextStyles.body,
+                                  ),
                                   Text(
                                     _formatDate(r.at),
                                     style: AppTextStyles.meta,
@@ -256,7 +337,7 @@ class _PrayerJourneyScreenState extends State<PrayerJourneyScreen> {
                               ),
                             ),
                             Text(
-                              r.kind.toUpperCase(),
+                              DailyUseL10n.t(r.kind).toUpperCase(),
                               style: AppTextStyles.meta.copyWith(
                                 color: AppColors.gilt,
                               ),
@@ -287,7 +368,7 @@ class _Stat extends StatelessWidget {
       children: <Widget>[
         Text(value, style: AppTextStyles.title),
         const SizedBox(height: 2),
-        Text(label, style: AppTextStyles.meta),
+        Text(label, style: AppTextStyles.meta, textAlign: TextAlign.center),
       ],
     );
   }
@@ -329,12 +410,16 @@ class _IntentionJourneyCard extends StatelessWidget {
                 ),
               ),
               if (onToggleAnswered != null)
-                TextButton(
-                  key: Key('intention-answer-${intention.name}'),
-                  onPressed: onToggleAnswered,
-                  child: Text(
-                    intention.answered ? 'Reopen' : 'Note Answered',
-                    style: AppTextStyles.meta.copyWith(color: AppColors.gilt),
+                Flexible(
+                  child: TextButton(
+                    key: Key('intention-answer-${intention.name}'),
+                    onPressed: onToggleAnswered,
+                    child: Text(
+                      intention.answered
+                          ? DailyUseL10n.t('Reopen')
+                          : DailyUseL10n.t('Note Answered'),
+                      style: AppTextStyles.meta.copyWith(color: AppColors.gilt),
+                    ),
                   ),
                 ),
             ],
@@ -349,7 +434,12 @@ class _IntentionJourneyCard extends StatelessWidget {
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: <Widget>[
-                Text('Remind me about this intention', style: AppTextStyles.meta),
+                Expanded(
+                  child: Text(
+                    DailyUseL10n.t('Remind me about this intention'),
+                    style: AppTextStyles.meta,
+                  ),
+                ),
                 AppSwitch(
                   key: Key('intention-rem-${intention.name}'),
                   value: reminderOn,

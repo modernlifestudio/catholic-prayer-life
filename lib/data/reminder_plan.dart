@@ -22,6 +22,7 @@ import 'liturgical_calendar.dart';
 import 'notification_messages.dart';
 import 'prayer_repository.dart';
 import 'reengagement.dart';
+import 'daily_use_l10n.dart';
 
 /// What a reminder is for. The order is the priority used when a day or the
 /// whole schedule is full: earlier kinds are kept first.
@@ -582,8 +583,8 @@ class ReminderPlanner {
           addIn(
             ReminderKind.dailyPrayer,
             m,
-            'Daily Prayer',
-            NotificationMessages.pick(NotificationMessages.dailyPrayer, day),
+            DailyUseL10n.t('Daily Prayer'),
+            DailyUseL10n.t(NotificationMessages.pick(NotificationMessages.dailyPrayer, day)),
             ReminderPayloads.daily,
           );
         }
@@ -592,8 +593,8 @@ class ReminderPlanner {
         addIn(
           ReminderKind.scripture,
           m,
-          'Scripture of the Day',
-          NotificationMessages.pick(NotificationMessages.scripture, day),
+          DailyUseL10n.t('Scripture of the Day'),
+          DailyUseL10n.t(NotificationMessages.pick(NotificationMessages.scripture, day)),
           ReminderPayloads.scripture,
         );
       }
@@ -601,8 +602,8 @@ class ReminderPlanner {
         addIn(
           ReminderKind.saint,
           m,
-          'Saint of the Day',
-          NotificationMessages.pick(NotificationMessages.saint, day),
+          DailyUseL10n.t('Saint of the Day'),
+          DailyUseL10n.t(NotificationMessages.pick(NotificationMessages.saint, day)),
           ReminderPayloads.saint,
         );
       }
@@ -612,8 +613,8 @@ class ReminderPlanner {
           addIn(
             ReminderKind.programme,
             m,
-            s.activeProgrammeTitle ?? 'Guided Prayer Programme',
-            NotificationMessages.pick(NotificationMessages.programmes, day),
+            DailyUseL10n.t(s.activeProgrammeTitle ?? 'Guided Prayer Programme'),
+            DailyUseL10n.t(NotificationMessages.pick(NotificationMessages.programmes, day)),
             ReminderPayloads.programme(pid),
           );
         }
@@ -623,8 +624,8 @@ class ReminderPlanner {
           addIn(
             ReminderKind.sunday,
             m,
-            'Sunday Prayer',
-            NotificationMessages.pick(NotificationMessages.sunday, day),
+            DailyUseL10n.t('Sunday Prayer'),
+            DailyUseL10n.t(NotificationMessages.pick(NotificationMessages.sunday, day)),
             ReminderPayloads.daily,
           );
         }
@@ -635,8 +636,8 @@ class ReminderPlanner {
           addIn(
             ReminderKind.advent,
             m,
-            'Advent Prayer',
-            NotificationMessages.pick(NotificationMessages.advent, day),
+            DailyUseL10n.t('Advent Prayer'),
+            DailyUseL10n.t(NotificationMessages.pick(NotificationMessages.advent, day)),
             ReminderPayloads.daily,
           );
         }
@@ -646,8 +647,8 @@ class ReminderPlanner {
           addIn(
             ReminderKind.lent,
             m,
-            'Lent Prayer',
-            NotificationMessages.pick(NotificationMessages.lent, day),
+            DailyUseL10n.t('Lent Prayer'),
+            DailyUseL10n.t(NotificationMessages.pick(NotificationMessages.lent, day)),
             ReminderPayloads.daily,
           );
         }
@@ -657,8 +658,8 @@ class ReminderPlanner {
           addIn(
             ReminderKind.easter,
             m,
-            'Easter Prayer',
-            NotificationMessages.pick(NotificationMessages.easter, day),
+            DailyUseL10n.t('Easter Prayer'),
+            DailyUseL10n.t(NotificationMessages.pick(NotificationMessages.easter, day)),
             ReminderPayloads.daily,
           );
         }
@@ -668,8 +669,8 @@ class ReminderPlanner {
           addIn(
             ReminderKind.devotional,
             m,
-            'Catholic Devotion',
-            NotificationMessages.pick(NotificationMessages.devotional, day),
+            DailyUseL10n.t('Catholic Devotion'),
+            DailyUseL10n.t(NotificationMessages.pick(NotificationMessages.devotional, day)),
             ReminderPayloads.today,
           );
         }
@@ -678,8 +679,8 @@ class ReminderPlanner {
         addIn(
           ReminderKind.intentionSpecific,
           ir.minuteOfDay,
-          'Prayer Intention',
-          'Take a moment to pray for ${ir.name}.',
+          DailyUseL10n.t('Prayer Intention'),
+          DailyUseL10n.f('Take a moment to pray for {0}.', <Object>[ir.name]),
           ReminderPayloads.intention(ir.name),
         );
       }

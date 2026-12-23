@@ -5,6 +5,7 @@ import '../core/app_text_styles.dart';
 import '../data/notification_prompts.dart';
 import '../data/notification_service.dart';
 import 'app_card.dart';
+import '../data/daily_use_l10n.dart';
 
 /// Small, unobtrusive contextual notification invitation (Phase 2.2).
 ///
@@ -100,8 +101,8 @@ class _ContextualNotificationBannerState
       widget.placement,
     );
     final String buttonLabel = _blocked
-        ? 'Enable in Settings'
-        : copy.actionLabel;
+        ? DailyUseL10n.t('Enable in Settings')
+        : DailyUseL10n.t(copy.actionLabel);
     return Padding(
       padding: const EdgeInsets.only(top: AppSpacing.gap12),
       child: AppCard(
@@ -109,11 +110,11 @@ class _ContextualNotificationBannerState
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: <Widget>[
-            Text(copy.message, style: AppTextStyles.body),
+            Text(DailyUseL10n.t(copy.message), style: AppTextStyles.body),
             if (_blocked) ...<Widget>[
               const SizedBox(height: AppSpacing.gap4),
               Text(
-                'Notifications are currently turned off in iPhone Settings.',
+                DailyUseL10n.t('Notifications are currently turned off in iPhone Settings.'),
                 style: AppTextStyles.meta,
               ),
             ],
@@ -140,7 +141,7 @@ class _ContextualNotificationBannerState
                   key: Key('contextual-notif-dismiss-${widget.placement.name}'),
                   onPressed: _dismiss,
                   child: Text(
-                    'Not now',
+                    DailyUseL10n.t('Not now'),
                     style: AppTextStyles.meta,
                   ),
                 ),

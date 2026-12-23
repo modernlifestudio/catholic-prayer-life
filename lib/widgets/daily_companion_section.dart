@@ -15,6 +15,7 @@ import '../screens/scripture_screen.dart';
 import '../screens/time_of_day_prayer_screen.dart';
 import 'app_card.dart';
 import 'eyebrow_label.dart';
+import '../data/daily_use_l10n.dart';
 
 /// Clean, uncluttered Daily Companion section for the Home (Today) screen
 /// (Phases 3, 4, 5, 6, 8, 9, 10, 12). Designed to stay overflow-free even at
@@ -54,9 +55,9 @@ class _DailyCompanionSectionState extends State<DailyCompanionSection> {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: <Widget>[
-                Text(welcome.title, style: AppTextStyles.heading),
+                Text(DailyUseL10n.t(welcome.title), style: AppTextStyles.heading),
                 const SizedBox(height: 4),
-                Text(welcome.body, style: AppTextStyles.secondary),
+                Text(DailyUseL10n.t(welcome.body), style: AppTextStyles.secondary),
                 const SizedBox(height: 8),
                 Wrap(
                   spacing: 8,
@@ -72,7 +73,7 @@ class _DailyCompanionSectionState extends State<DailyCompanionSection> {
                         }
                       },
                       child: Text(
-                        welcome.actionLabel,
+                        DailyUseL10n.t(welcome.actionLabel),
                         style: AppTextStyles.label.copyWith(
                           color: AppColors.gilt,
                         ),
@@ -83,7 +84,7 @@ class _DailyCompanionSectionState extends State<DailyCompanionSection> {
                         ReengagementService.dismissBanner(day);
                         setState(() {});
                       },
-                      child: Text('Dismiss', style: AppTextStyles.meta),
+                      child: Text(DailyUseL10n.t('Dismiss'), style: AppTextStyles.meta),
                     ),
                   ],
                 ),
@@ -94,7 +95,7 @@ class _DailyCompanionSectionState extends State<DailyCompanionSection> {
         ],
 
         // 1. Today's Daily Prayer (2–5 min complete devotion, free)
-        const EyebrowLabel('TODAY’S DAILY PRAYER'),
+        EyebrowLabel(DailyUseL10n.t('TODAY’S DAILY PRAYER')),
         const SizedBox(height: AppSpacing.gap8),
         InkWell(
           key: const Key('today-daily-prayer-card'),
@@ -108,15 +109,15 @@ class _DailyCompanionSectionState extends State<DailyCompanionSection> {
                 children: <Widget>[
                   Text(
                     dailyDone
-                        ? '${daily.theme} · Prayed today'
-                        : '${daily.theme} · 2–5 min',
+                        ? DailyUseL10n.f('{0} · Prayed today', <Object>[DailyUseL10n.t(daily.theme)])
+                        : DailyUseL10n.f('{0} · 2–5 min', <Object>[DailyUseL10n.t(daily.theme)]),
                     style: AppTextStyles.meta.copyWith(color: AppColors.gilt),
                   ),
                   const SizedBox(height: 4),
-                  Text(daily.title, style: AppTextStyles.heading),
+                  Text(DailyUseL10n.t(daily.title), style: AppTextStyles.heading),
                   const SizedBox(height: 4),
                   Text(
-                    daily.dailyIntention,
+                    DailyUseL10n.t(daily.dailyIntention),
                     style: AppTextStyles.secondary,
                     maxLines: 2,
                     overflow: TextOverflow.ellipsis,
@@ -129,7 +130,7 @@ class _DailyCompanionSectionState extends State<DailyCompanionSection> {
         const SizedBox(height: AppSpacing.gap16),
 
         // 2. Morning, Midday & Evening Prayer quick access
-        const EyebrowLabel('PRAY THROUGH THE DAY'),
+        EyebrowLabel(DailyUseL10n.t('PRAY THROUGH THE DAY')),
         const SizedBox(height: AppSpacing.gap8),
         Wrap(
           spacing: 8,
@@ -147,7 +148,7 @@ class _DailyCompanionSectionState extends State<DailyCompanionSection> {
         const SizedBox(height: AppSpacing.gap16),
 
         // 3. Daily Scripture
-        const EyebrowLabel('SCRIPTURE OF THE DAY'),
+        EyebrowLabel(DailyUseL10n.t('SCRIPTURE OF THE DAY')),
         const SizedBox(height: AppSpacing.gap8),
         InkWell(
           key: const Key('today-scripture-card'),
@@ -160,12 +161,12 @@ class _DailyCompanionSectionState extends State<DailyCompanionSection> {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: <Widget>[
                   Text(
-                    scripture.ref,
+                    DailyUseL10n.ref(scripture.ref),
                     style: AppTextStyles.meta.copyWith(color: AppColors.gilt),
                   ),
                   const SizedBox(height: 4),
                   Text(
-                    '“${scripture.text}”',
+                    '“${DailyUseL10n.t(scripture.text)}”',
                     style: AppTextStyles.excerpt,
                     maxLines: 3,
                     overflow: TextOverflow.ellipsis,
@@ -178,7 +179,7 @@ class _DailyCompanionSectionState extends State<DailyCompanionSection> {
         const SizedBox(height: AppSpacing.gap16),
 
         // 4. Current Guided Prayer Journey
-        const EyebrowLabel('GUIDED PRAYER JOURNEY'),
+        EyebrowLabel(DailyUseL10n.t('GUIDED PRAYER JOURNEY')),
         const SizedBox(height: AppSpacing.gap8),
         InkWell(
           key: const Key('today-programme-card'),
@@ -196,22 +197,22 @@ class _DailyCompanionSectionState extends State<DailyCompanionSection> {
                 children: <Widget>[
                   Text(
                     activeProg != null
-                        ? 'Day ${activeProg.progress.nextDay(activeProg.programme.totalDays)} of ${activeProg.programme.totalDays}'
-                        : '15 guided Catholic journeys',
+                        ? DailyUseL10n.f('Day {0} of {1}', <Object>[activeProg.progress.nextDay(activeProg.programme.totalDays), activeProg.programme.totalDays])
+                        : DailyUseL10n.t('15 guided Catholic journeys'),
                     style: AppTextStyles.meta.copyWith(color: AppColors.gilt),
                   ),
                   const SizedBox(height: 4),
                   Text(
                     activeProg != null
-                        ? activeProg.programme.title
-                        : 'Start a Guided Prayer Programme',
+                        ? DailyUseL10n.t(activeProg.programme.title)
+                        : DailyUseL10n.t('Start a Guided Prayer Programme'),
                     style: AppTextStyles.heading,
                   ),
                   const SizedBox(height: 4),
                   Text(
                     activeProg != null
-                        ? activeProg.programme.subtitle
-                        : 'Seven Days with Jesus, Seven Days with Mary, Nine Days of Hope and more.',
+                        ? DailyUseL10n.t(activeProg.programme.subtitle)
+                        : DailyUseL10n.t('Seven Days with Jesus, Seven Days with Mary, Nine Days of Hope and more.'),
                     style: AppTextStyles.secondary,
                   ),
                 ],
@@ -222,7 +223,7 @@ class _DailyCompanionSectionState extends State<DailyCompanionSection> {
         const SizedBox(height: AppSpacing.gap16),
 
         // 5. Saint of the Day
-        const EyebrowLabel('SAINT OF THE DAY'),
+        EyebrowLabel(DailyUseL10n.t('SAINT OF THE DAY')),
         const SizedBox(height: AppSpacing.gap8),
         InkWell(
           key: const Key('today-saint-card'),
@@ -235,14 +236,14 @@ class _DailyCompanionSectionState extends State<DailyCompanionSection> {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: <Widget>[
                   Text(
-                    'Feast: ${saint.feastLabel}',
+                    DailyUseL10n.f('Feast: {0}', <Object>[DailyUseL10n.t(saint.feastLabel)]),
                     style: AppTextStyles.meta.copyWith(color: AppColors.gilt),
                   ),
                   const SizedBox(height: 4),
-                  Text(saint.name, style: AppTextStyles.heading),
+                  Text(DailyUseL10n.t(saint.name), style: AppTextStyles.heading),
                   const SizedBox(height: 4),
                   Text(
-                    saint.patronage,
+                    DailyUseL10n.t(saint.patronage),
                     style: AppTextStyles.secondary,
                     maxLines: 2,
                     overflow: TextOverflow.ellipsis,
@@ -265,10 +266,10 @@ class _DailyCompanionSectionState extends State<DailyCompanionSection> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: <Widget>[
-                  Text('Personal Prayer Journey', style: AppTextStyles.heading),
+                  Text(DailyUseL10n.t('Personal Prayer Journey'), style: AppTextStyles.heading),
                   const SizedBox(height: 2),
                   Text(
-                    'Ongoing intentions, answered prayers and prayer history',
+                    DailyUseL10n.t('Ongoing intentions, answered prayers and prayer history'),
                     style: AppTextStyles.secondary,
                   ),
                 ],
@@ -295,9 +296,9 @@ class _SlotChip extends StatelessWidget {
   final VoidCallback onTap;
 
   String get _label => switch (slot) {
-    PrayerTimeSlot.morning => completed ? 'Morning ✓' : 'Morning',
-    PrayerTimeSlot.midday => completed ? 'Midday ✓' : 'Midday',
-    PrayerTimeSlot.evening => completed ? 'Evening ✓' : 'Evening',
+    PrayerTimeSlot.morning => completed ? '${DailyUseL10n.t('Morning')} ✓' : DailyUseL10n.t('Morning'),
+    PrayerTimeSlot.midday => completed ? '${DailyUseL10n.t('Midday')} ✓' : DailyUseL10n.t('Midday'),
+    PrayerTimeSlot.evening => completed ? '${DailyUseL10n.t('Evening')} ✓' : DailyUseL10n.t('Evening'),
   };
 
   @override

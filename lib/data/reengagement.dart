@@ -1,6 +1,7 @@
 import 'package:flutter/foundation.dart';
 
 import 'app_storage.dart';
+import 'daily_use_l10n.dart';
 
 /// Activity-based inactivity tier (Phase 12).
 enum ReengagementTier {
@@ -79,41 +80,41 @@ class ReengagementService {
     ReengagementTier.day3 => ReengagementMessage(
       tier: tier,
       daysAway: daysAway,
-      title: 'A quiet moment awaits',
-      body: 'We’re here whenever you need a calm moment of prayer today.',
-      actionLabel: 'Open Daily Prayer',
+      title: DailyUseL10n.t('A quiet moment awaits'),
+      body: DailyUseL10n.t('We’re here whenever you need a calm moment of prayer today.'),
+      actionLabel: DailyUseL10n.t('Open Daily Prayer'),
       payload: 'open:daily',
     ),
     ReengagementTier.day7 => ReengagementMessage(
       tier: tier,
       daysAway: daysAway,
-      title: 'A prayer for today',
-      body: 'Take two peaceful minutes to reconnect with God through today’s prayer and Scripture.',
-      actionLabel: 'Pray Today’s Prayer',
+      title: DailyUseL10n.t('A prayer for today'),
+      body: DailyUseL10n.t('Take two peaceful minutes to reconnect with God through today’s prayer and Scripture.'),
+      actionLabel: DailyUseL10n.t('Pray Today’s Prayer'),
       payload: 'open:daily',
     ),
     ReengagementTier.day14 => ReengagementMessage(
       tier: tier,
       daysAway: daysAway,
-      title: 'Begin a gentle guided journey',
-      body: 'Whenever you are ready, a short seven-day guided prayer programme can help you ease back into daily prayer.',
-      actionLabel: 'Explore Programmes',
+      title: DailyUseL10n.t('Begin a gentle guided journey'),
+      body: DailyUseL10n.t('Whenever you are ready, a short seven-day guided prayer programme can help you ease back into daily prayer.'),
+      actionLabel: DailyUseL10n.t('Explore Programmes'),
       payload: 'open:programmes',
     ),
     ReengagementTier.day30 => ReengagementMessage(
       tier: tier,
       daysAway: daysAway,
-      title: 'Welcome back',
-      body: 'It is always a good day to return to prayer. Begin calmly wherever you are today.',
-      actionLabel: 'Open Daily Prayer',
+      title: DailyUseL10n.t('Welcome back'),
+      body: DailyUseL10n.t('It is always a good day to return to prayer. Begin calmly wherever you are today.'),
+      actionLabel: DailyUseL10n.t('Open Daily Prayer'),
       payload: 'open:daily',
     ),
-    ReengagementTier.none => const ReengagementMessage(
+    ReengagementTier.none => ReengagementMessage(
       tier: ReengagementTier.none,
       daysAway: 0,
-      title: '',
-      body: '',
-      actionLabel: '',
+      title: DailyUseL10n.t(''),
+      body: DailyUseL10n.t(''),
+      actionLabel: DailyUseL10n.t(''),
       payload: 'open:today',
     ),
   };

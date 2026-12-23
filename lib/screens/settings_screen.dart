@@ -42,6 +42,7 @@ import '../widgets/settings_row.dart';
 import '../widgets/text_size_stepper.dart';
 import '../v12/extras.dart';
 import '../v12/strings.dart';
+import '../data/notification_service.dart';
 
 class SettingsScreen extends StatefulWidget {
   const SettingsScreen({super.key});
@@ -519,7 +520,14 @@ class _SettingsScreenState extends State<SettingsScreen> {
       ..._languageNames,
     });
     if (choice == null) return;
+    final String before = UiCopy.code;
     AppStorage.setUiLanguage(choice.isEmpty ? null : choice);
+    // Daily-use notifications are written in the language current when they
+    // are scheduled, so rebuild the plan when the language really changed.
+    if (UiCopy.code != before) {
+      await NotificationService.instance.reschedule();
+      if (!mounted) return;
+    }
     AppRefresh.bump();
     setState(() {});
   }

@@ -17,6 +17,7 @@ import '../widgets/eyebrow_label.dart';
 import '../widgets/paywall_sheet.dart';
 import '../widgets/primary_button.dart';
 import '../widgets/settings_row.dart';
+import '../data/daily_use_l10n.dart';
 
 /// Directory of all Guided Prayer Programmes (Phase 6).
 class ProgrammesScreen extends StatefulWidget {
@@ -46,17 +47,17 @@ class _ProgrammesScreenState extends State<ProgrammesScreen> {
       body: SafeArea(
         child: Column(
           children: <Widget>[
-            BackButtonRow('Today', onTap: () => Navigator.of(context).pop()),
+            BackButtonRow(DailyUseL10n.t('Today'), onTap: () => Navigator.of(context).pop()),
             Expanded(
               child: ListView(
                 padding: const EdgeInsets.fromLTRB(24, 8, 24, 32),
                 children: <Widget>[
-                  const EyebrowLabel('GUIDED PRAYER PROGRAMMES'),
+                  EyebrowLabel(DailyUseL10n.t('GUIDED PRAYER PROGRAMMES')),
                   const SizedBox(height: 6),
-                  Text('Daily Prayer Journeys', style: AppTextStyles.title),
+                  Text(DailyUseL10n.t('Daily Prayer Journeys'), style: AppTextStyles.title),
                   const SizedBox(height: 6),
                   Text(
-                    'Structured multi-day Catholic journeys with Scripture, reflection, prayer and optional reminders.',
+                    DailyUseL10n.t('Structured multi-day Catholic journeys with Scripture, reflection, prayer and optional reminders.'),
                     style: AppTextStyles.meta,
                   ),
                   const SizedBox(height: 16),
@@ -102,18 +103,18 @@ class _ProgrammeRowCard extends StatelessWidget {
     final String status;
     if (progress != null) {
       if (progress!.isFinished(programme.totalDays)) {
-        status = 'Completed';
+        status = DailyUseL10n.t('Completed');
       } else if (progress!.paused) {
         status =
-            'Paused · ${progress!.completedDays.length}/${programme.totalDays} days';
+            DailyUseL10n.f('Paused · {0}/{1} days', <Object>[progress!.completedDays.length, programme.totalDays]);
       } else {
         status =
-            'Day ${progress!.nextDay(programme.totalDays)} of ${programme.totalDays}';
+            DailyUseL10n.f('Day {0} of {1}', <Object>[progress!.nextDay(programme.totalDays), programme.totalDays]);
       }
     } else {
       status = unlocked
-          ? '${programme.totalDays} days · Free'
-          : '${programme.totalDays} days · Day 1 free';
+          ? DailyUseL10n.f('{0} days · Free', <Object>[programme.totalDays])
+          : DailyUseL10n.f('{0} days · Day 1 free', <Object>[programme.totalDays]);
     }
 
     return InkWell(
@@ -127,16 +128,20 @@ class _ProgrammeRowCard extends StatelessWidget {
             Row(
               children: <Widget>[
                 Expanded(
-                  child: Text(programme.title, style: AppTextStyles.heading),
+                  child: Text(DailyUseL10n.t(programme.title), style: AppTextStyles.heading),
                 ),
-                Text(
-                  status,
-                  style: AppTextStyles.meta.copyWith(color: AppColors.gilt),
+                const SizedBox(width: 8),
+                Flexible(
+                  child: Text(
+                    status,
+                    textAlign: TextAlign.end,
+                    style: AppTextStyles.meta.copyWith(color: AppColors.gilt),
+                  ),
                 ),
               ],
             ),
             const SizedBox(height: 4),
-            Text(programme.subtitle, style: AppTextStyles.secondary),
+            Text(DailyUseL10n.t(programme.subtitle), style: AppTextStyles.secondary),
           ],
         ),
       ),
@@ -213,7 +218,7 @@ class _ProgrammeDetailScreenState extends State<ProgrammeDetailScreen> {
       return Scaffold(
         backgroundColor: AppColors.paper,
         body: SafeArea(
-          child: BackButtonRow('Back', onTap: () => Navigator.of(context).pop()),
+          child: BackButtonRow(DailyUseL10n.t('Back'), onTap: () => Navigator.of(context).pop()),
         ),
       );
     }
@@ -226,26 +231,26 @@ class _ProgrammeDetailScreenState extends State<ProgrammeDetailScreen> {
       body: SafeArea(
         child: Column(
           children: <Widget>[
-            BackButtonRow('Programmes', onTap: () => Navigator.of(context).pop()),
+            BackButtonRow(DailyUseL10n.t('Programmes'), onTap: () => Navigator.of(context).pop()),
             Expanded(
               child: ListView(
                 padding: const EdgeInsets.fromLTRB(24, 8, 24, 32),
                 children: <Widget>[
-                  EyebrowLabel('${p.category.toUpperCase()} · ${p.totalDays} DAYS'),
+                  EyebrowLabel(DailyUseL10n.f('{0} · {1} DAYS', <Object>[DailyUseL10n.t(p.category).toUpperCase(), p.totalDays])),
                   const SizedBox(height: 6),
-                  Text(p.title, style: AppTextStyles.title),
+                  Text(DailyUseL10n.t(p.title), style: AppTextStyles.title),
                   const SizedBox(height: 10),
-                  Text(p.introduction, style: AppTextStyles.body),
+                  Text(DailyUseL10n.t(p.introduction), style: AppTextStyles.body),
                   const SizedBox(height: 16),
                   PrimaryButton(
                     key: const Key('programme-primary-cta'),
                     label: pr == null
-                        ? 'Begin Day 1'
+                        ? DailyUseL10n.t('Begin Day 1')
                         : finished
-                        ? 'Review Day ${p.totalDays}'
+                        ? DailyUseL10n.f('Review Day {0}', <Object>[p.totalDays])
                         : pr.paused
-                        ? 'Resume Day $nextDay'
-                        : 'Continue Day $nextDay',
+                        ? DailyUseL10n.f('Resume Day {0}', <Object>[nextDay])
+                        : DailyUseL10n.f('Continue Day {0}', <Object>[nextDay]),
                     onPressed: () => _openDay(p, nextDay), expand: true,
                   ),
                   if (_justEnrolled || pr != null)
@@ -259,7 +264,7 @@ class _ProgrammeDetailScreenState extends State<ProgrammeDetailScreen> {
                   if (pr != null) ...<Widget>[
                     const SizedBox(height: 16),
                     SettingsRow(
-                      'Daily programme reminder',
+                      DailyUseL10n.t('Daily programme reminder'),
                       trailing: AppSwitch(
                         key: const Key('programme-reminder-switch'),
                         value: pr.reminderEnabled,
@@ -267,26 +272,26 @@ class _ProgrammeDetailScreenState extends State<ProgrammeDetailScreen> {
                       ),
                     ),
                     SettingsRow(
-                      pr.paused ? 'Resume programme' : 'Pause programme',
+                      pr.paused ? DailyUseL10n.t('Resume programme') : DailyUseL10n.t('Pause programme'),
                       key: const Key('programme-pause-row'),
                       subtitle: pr.paused
-                          ? 'Reminders are paused until you resume'
-                          : 'Take a break without losing your progress',
+                          ? DailyUseL10n.t('Reminders are paused until you resume')
+                          : DailyUseL10n.t('Take a break without losing your progress'),
                       onTap: () => _togglePause(pr),
                     ),
                   ],
                   const SizedBox(height: 16),
-                  const EyebrowLabel('SESSIONS'),
+                  EyebrowLabel(DailyUseL10n.t('SESSIONS')),
                   const SizedBox(height: 8),
                   for (final ProgrammeDay d in p.days) ...<Widget>[
                     SettingsRow(
-                      'Day ${d.dayNumber}: ${d.title}',
+                      DailyUseL10n.f('Day {0}: {1}', <Object>[d.dayNumber, DailyUseL10n.t(d.title)]),
                       key: Key('programme-day-${d.dayNumber}'),
                       subtitle: (pr?.completedDays.contains(d.dayNumber) ?? false)
-                          ? 'Completed'
+                          ? DailyUseL10n.t('Completed')
                           : (p.isFree || Entitlement.instance.isComplete || d.dayNumber == 1)
-                          ? d.scriptureRef
-                          : 'Complete unlock',
+                          ? DailyUseL10n.ref(d.scriptureRef)
+                          : DailyUseL10n.t('Complete unlock'),
                       onTap: () => _openDay(p, d.dayNumber),
                     ),
                   ],
@@ -342,7 +347,7 @@ class _ProgrammeSessionScreenState extends State<ProgrammeSessionScreen> {
     await NotificationService.instance.reschedule(now: _now);
     if (!mounted) return;
     setState(() {});
-    showAppSnackBar(context, 'Day ${widget.dayNumber} completed.');
+    showAppSnackBar(context, DailyUseL10n.f('Day {0} completed.', <Object>[widget.dayNumber]));
   }
 
   @override
@@ -352,7 +357,7 @@ class _ProgrammeSessionScreenState extends State<ProgrammeSessionScreen> {
       return Scaffold(
         backgroundColor: AppColors.paper,
         body: SafeArea(
-          child: BackButtonRow('Back', onTap: () => Navigator.of(context).pop()),
+          child: BackButtonRow(DailyUseL10n.t('Back'), onTap: () => Navigator.of(context).pop()),
         ),
       );
     }
@@ -366,29 +371,29 @@ class _ProgrammeSessionScreenState extends State<ProgrammeSessionScreen> {
       body: SafeArea(
         child: Column(
           children: <Widget>[
-            BackButtonRow(p.title, onTap: () => Navigator.of(context).pop()),
+            BackButtonRow(DailyUseL10n.t(p.title), onTap: () => Navigator.of(context).pop()),
             Expanded(
               child: ListView(
                 padding: const EdgeInsets.fromLTRB(24, 8, 24, 32),
                 children: <Widget>[
-                  EyebrowLabel('DAY ${day.dayNumber} OF ${p.totalDays}'),
+                  EyebrowLabel(DailyUseL10n.f('DAY {0} OF {1}', <Object>[day.dayNumber, p.totalDays])),
                   const SizedBox(height: 6),
-                  Text(day.title, style: AppTextStyles.title),
+                  Text(DailyUseL10n.t(day.title), style: AppTextStyles.title),
                   const SizedBox(height: 16),
                   AppCard(
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: <Widget>[
-                        const EyebrowLabel('SCRIPTURE'),
+                        EyebrowLabel(DailyUseL10n.t('SCRIPTURE')),
                         const SizedBox(height: 8),
                         Text(
-                          '“${day.scriptureText}”',
+                          '“${DailyUseL10n.t(day.scriptureText)}”',
                           style: AppTextStyles.prayerBody.copyWith(
                             fontStyle: FontStyle.italic,
                           ),
                         ),
                         const SizedBox(height: 6),
-                        Text(day.scriptureRef, style: AppTextStyles.meta),
+                        Text(DailyUseL10n.ref(day.scriptureRef), style: AppTextStyles.meta),
                       ],
                     ),
                   ),
@@ -397,9 +402,9 @@ class _ProgrammeSessionScreenState extends State<ProgrammeSessionScreen> {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: <Widget>[
-                        const EyebrowLabel('REFLECTION'),
+                        EyebrowLabel(DailyUseL10n.t('REFLECTION')),
                         const SizedBox(height: 8),
-                        Text(day.reflection, style: AppTextStyles.body),
+                        Text(DailyUseL10n.t(day.reflection), style: AppTextStyles.body),
                       ],
                     ),
                   ),
@@ -408,9 +413,9 @@ class _ProgrammeSessionScreenState extends State<ProgrammeSessionScreen> {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: <Widget>[
-                        const EyebrowLabel('DAILY PRAYER'),
+                        EyebrowLabel(DailyUseL10n.t('DAILY PRAYER')),
                         const SizedBox(height: 8),
-                        Text(day.prayer, style: AppTextStyles.prayerBody),
+                        Text(DailyUseL10n.t(day.prayer), style: AppTextStyles.prayerBody),
                       ],
                     ),
                   ),
@@ -420,9 +425,9 @@ class _ProgrammeSessionScreenState extends State<ProgrammeSessionScreen> {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: <Widget>[
-                          const EyebrowLabel('SUGGESTED ACTION'),
+                          EyebrowLabel(DailyUseL10n.t('SUGGESTED ACTION')),
                           const SizedBox(height: 8),
-                          Text(day.suggestedAction!, style: AppTextStyles.body),
+                          Text(DailyUseL10n.t(day.suggestedAction!), style: AppTextStyles.body),
                         ],
                       ),
                     ),
@@ -431,8 +436,8 @@ class _ProgrammeSessionScreenState extends State<ProgrammeSessionScreen> {
                   PrimaryButton(
                     key: const Key('programme-session-complete'),
                     label: done
-                        ? 'Day ${day.dayNumber} Completed'
-                        : 'Mark Day ${day.dayNumber} Complete',
+                        ? DailyUseL10n.f('Day {0} Completed', <Object>[day.dayNumber])
+                        : DailyUseL10n.f('Mark Day {0} Complete', <Object>[day.dayNumber]),
                     onPressed: done ? null : _complete, expand: true,
                   ),
                 ],

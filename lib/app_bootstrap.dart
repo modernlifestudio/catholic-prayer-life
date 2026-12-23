@@ -8,6 +8,7 @@ import 'data/cloud_sync.dart';
 import 'data/notification_service.dart';
 import 'data/prayer_l10n.dart';
 import 'data/content_l10n.dart';
+import 'data/daily_use_l10n.dart';
 import 'data/devotions.dart';
 import 'data/human_voice.dart';
 import 'data/intentions_feed.dart';
@@ -50,6 +51,7 @@ class AppBootstrap {
       await PrayerL10n.load();
       await ChurchCalendar.load();
       await ContentL10n.load();
+      await DailyUseL10n.load();
       await Devotions.load();
       await LearnPages.load();
       await Scripture.load();
