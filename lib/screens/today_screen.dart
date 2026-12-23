@@ -20,6 +20,7 @@ import '../models/need.dart';
 import '../models/prayer.dart';
 import '../models/section.dart';
 import '../widgets/app_card.dart';
+import '../widgets/daily_companion_section.dart';
 import '../widgets/eyebrow_label.dart';
 import '../widgets/need_chip.dart';
 import '../widgets/season_ribbon.dart';
@@ -314,6 +315,8 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
                         const SizedBox(height: AppSpacing.gap12),
                         _intentionsBox(),
                         const SizedBox(height: AppSpacing.gap32),
+                        DailyCompanionSection(now: _now),
+                        const SizedBox(height: AppSpacing.gap24),
                         if (_prayerOfDay case final Prayer prayer) ...<Widget>[
                           EyebrowLabel(AppStrings.secPotd),
                           const SizedBox(height: AppSpacing.gap8),

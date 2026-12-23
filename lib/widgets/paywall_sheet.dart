@@ -4,6 +4,7 @@ import '../core/app_colors.dart';
 import '../core/app_strings.dart';
 import '../core/app_text_styles.dart';
 import '../core/entitlement.dart';
+import '../data/app_analytics.dart';
 import '../core/strings_128.dart';
 import '../data/prayer_repository.dart';
 import '../data/unlock_moments.dart';
@@ -32,6 +33,7 @@ class PaywallSheet extends StatefulWidget {
     UnlockReason? reason,
   }) async {
     final Entitlement entitlement = Entitlement.instance;
+    AppAnalytics.track('paywall_viewed', AnalyticsCategory.revenue);
     entitlement.paywallSeenThisSession = true;
     if (entitlement.displayPrice == null) {
       // Try again in case the product could not load at launch.
@@ -82,6 +84,7 @@ class _PaywallSheetState extends State<PaywallSheet> {
   }
 
   Future<void> _buy() async {
+    AppAnalytics.track('purchase_started', AnalyticsCategory.revenue);
     setState(() {
       _busy = true;
       _message = null;
@@ -91,6 +94,7 @@ class _PaywallSheetState extends State<PaywallSheet> {
     setState(() => _busy = false);
     switch (outcome) {
       case PurchaseOutcome.success:
+        AppAnalytics.track('purchase_completed', AnalyticsCategory.revenue);
         _closeWith(AppStrings.restoreSuccess);
       case PurchaseOutcome.pending:
         setState(() => _message = AppStrings.purchasePending);
@@ -107,6 +111,7 @@ class _PaywallSheetState extends State<PaywallSheet> {
       _message = null;
     });
     final bool ok = await _entitlement.restore();
+    if (ok) AppAnalytics.track('purchase_restored', AnalyticsCategory.revenue);
     if (!mounted) return;
     setState(() => _busy = false);
     if (ok) {

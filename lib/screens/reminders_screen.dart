@@ -7,6 +7,7 @@ import '../core/s12.dart';
 import '../core/strings_123.dart';
 import '../data/app_storage.dart';
 import '../data/church_calendar.dart';
+import '../data/app_analytics.dart';
 import '../data/notification_service.dart';
 import '../data/reminder_plan.dart';
 import '../widgets/app_snack_bar.dart';
@@ -70,6 +71,17 @@ class _RemindersScreenState extends State<RemindersScreen> {
   bool get _intentionOn => _granted && ReminderStore.intentionOn;
   bool get _feastsOn => _granted && NotificationService.feastsOn;
   bool get _gentleOn => _granted && ReminderStore.gentleOn;
+  bool get _masterOn => ReminderStore.masterOn;
+  bool get _dailyPrayerOn => _granted && ReminderStore.dailyPrayerOn;
+  bool get _scriptureOn => _granted && ReminderStore.scriptureOn;
+  bool get _saintOn => _granted && ReminderStore.saintOn;
+  bool get _programmeOn => _granted && ReminderStore.programmeOn;
+  bool get _sundayOn => _granted && ReminderStore.sundayOn;
+  bool get _adventOn => _granted && ReminderStore.adventOn;
+  bool get _lentOn => _granted && ReminderStore.lentOn;
+  bool get _easterOn => _granted && ReminderStore.easterOn;
+  bool get _devotionalOn => _granted && ReminderStore.devotionalOn;
+  bool get _reengageOn => _granted && ReminderStore.reengageOn;
   NovenaReminder? get _novena => _granted ? ReminderStore.novena : null;
 
   TimeOfDay get _morningTime =>
@@ -90,8 +102,40 @@ class _RemindersScreenState extends State<RemindersScreen> {
   }
 
   Future<void> _apply() async {
+    AppAnalytics.track(
+      'notification_settings_changed',
+      AnalyticsCategory.notifications,
+    );
     await _n.reschedule();
     if (mounted) setState(() {});
+  }
+
+  Future<void> _pickStoredTime(String key, int currentMinute) async {
+    final TimeOfDay? t = await _pick(_time(currentMinute));
+    if (t == null || !mounted) return;
+    ReminderStore.setMinute(key, t.hour * 60 + t.minute);
+    await _apply();
+  }
+
+  Future<void> _pickPause() async {
+    final DateTime? current = ReminderStore.pausedUntil;
+    final bool isPaused = current != null && current.isAfter(DateTime.now());
+    final String? choice = await _sheet(<String, String>{
+      'off': isPaused ? 'Resume notifications now' : 'Active (not paused)',
+      '1d': 'Pause for 1 day',
+      '3d': 'Pause for 3 days',
+      '7d': 'Pause for 7 days',
+    }, selected: isPaused ? '1d' : 'off');
+    if (choice == null || !mounted) return;
+    final DateTime now = DateTime.now();
+    final DateTime? until = switch (choice) {
+      '1d' => now.add(const Duration(days: 1)),
+      '3d' => now.add(const Duration(days: 3)),
+      '7d' => now.add(const Duration(days: 7)),
+      _ => null,
+    };
+    ReminderStore.setPausedUntil(until);
+    await _apply();
   }
 
   Future<void> _toggle(
@@ -305,7 +349,59 @@ class _RemindersScreenState extends State<RemindersScreen> {
                       style: AppTextStyles.secondary,
                     ),
                     const SizedBox(height: AppSpacing.gap24),
+                    _switchRow(
+                      'All prayer notifications',
+                      key: const Key('master-switch-row'),
+                      subtitle: _masterOn
+                          ? 'Master switch on'
+                          : 'All notifications are disabled',
+                      value: _masterOn,
+                      onChanged: (bool on) async {
+                        ReminderStore.setMasterOn(on);
+                        if (!on) {
+                          AppAnalytics.track(
+                            'notification_opted_out',
+                            AnalyticsCategory.notifications,
+                          );
+                        }
+                        await _apply();
+                      },
+                    ),
+                    _valueRow(
+                      'Pause notifications',
+                      (ReminderStore.pausedUntil != null &&
+                              ReminderStore.pausedUntil!.isAfter(DateTime.now()))
+                          ? 'Paused'
+                          : 'Active',
+                      _pickPause,
+                      key: const Key('pause-reminders-row'),
+                    ),
+                    const SizedBox(height: AppSpacing.gap16),
                     EyebrowLabel(S123.t('remGroupDay')),
+                    const SizedBox(height: AppSpacing.gap4),
+                    _switchRow(
+                      'Daily Prayer',
+                      key: const Key('daily-prayer-row'),
+                      subtitle: 'Daily prayer, Scripture and reflection',
+                      value: _dailyPrayerOn,
+                      onChanged: (bool on) => _toggle(
+                        on,
+                        (bool v) => AppStorage.setFlag(
+                          ReminderStore.dailyPrayerOnKey,
+                          v,
+                        ),
+                      ),
+                    ),
+                    if (_dailyPrayerOn)
+                      _valueRow(
+                        AppStrings.rowReminder,
+                        _label(_time(ReminderStore.dailyPrayerMinute)),
+                        () => _pickStoredTime(
+                          ReminderStore.dailyPrayerTimeKey,
+                          ReminderStore.dailyPrayerMinute,
+                        ),
+                        key: const Key('daily-prayer-time-row'),
+                      ),
                     const SizedBox(height: AppSpacing.gap4),
                     _switchRow(
                       S123.t('remMorning'),
@@ -453,6 +549,118 @@ class _RemindersScreenState extends State<RemindersScreen> {
                       },
                       trailing: const SettingsValue('', chevron: true),
                     ),
+                    _switchRow(
+                      'Scripture of the Day',
+                      key: const Key('scripture-row'),
+                      value: _scriptureOn,
+                      onChanged: (bool on) => _toggle(
+                        on,
+                        (bool v) =>
+                            AppStorage.setFlag(ReminderStore.scriptureOnKey, v),
+                      ),
+                    ),
+                    if (_scriptureOn)
+                      _valueRow(
+                        AppStrings.rowReminder,
+                        _label(_time(ReminderStore.scriptureMinute)),
+                        () => _pickStoredTime(
+                          ReminderStore.scriptureTimeKey,
+                          ReminderStore.scriptureMinute,
+                        ),
+                        key: const Key('scripture-time-row'),
+                      ),
+                    _switchRow(
+                      'Saint of the Day',
+                      key: const Key('saint-row'),
+                      value: _saintOn,
+                      onChanged: (bool on) => _toggle(
+                        on,
+                        (bool v) =>
+                            AppStorage.setFlag(ReminderStore.saintOnKey, v),
+                      ),
+                    ),
+                    if (_saintOn)
+                      _valueRow(
+                        AppStrings.rowReminder,
+                        _label(_time(ReminderStore.saintMinute)),
+                        () => _pickStoredTime(
+                          ReminderStore.saintTimeKey,
+                          ReminderStore.saintMinute,
+                        ),
+                        key: const Key('saint-time-row'),
+                      ),
+                    _switchRow(
+                      'Guided prayer programmes',
+                      key: const Key('programme-row'),
+                      value: _programmeOn,
+                      onChanged: (bool on) => _toggle(
+                        on,
+                        (bool v) =>
+                            AppStorage.setFlag(ReminderStore.programmeOnKey, v),
+                      ),
+                    ),
+                    if (_programmeOn)
+                      _valueRow(
+                        AppStrings.rowReminder,
+                        _label(_time(ReminderStore.programmeMinute)),
+                        () => _pickStoredTime(
+                          ReminderStore.programmeTimeKey,
+                          ReminderStore.programmeMinute,
+                        ),
+                        key: const Key('programme-time-row'),
+                      ),
+                    _switchRow(
+                      'Sunday prayer reminders',
+                      key: const Key('sunday-row'),
+                      value: _sundayOn,
+                      onChanged: (bool on) => _toggle(
+                        on,
+                        (bool v) =>
+                            AppStorage.setFlag(ReminderStore.sundayOnKey, v),
+                      ),
+                    ),
+                    _switchRow(
+                      'Advent reminders',
+                      key: const Key('advent-row'),
+                      value: _adventOn,
+                      onChanged: (bool on) => _toggle(
+                        on,
+                        (bool v) =>
+                            AppStorage.setFlag(ReminderStore.adventOnKey, v),
+                      ),
+                    ),
+                    _switchRow(
+                      'Lent reminders',
+                      key: const Key('lent-row'),
+                      value: _lentOn,
+                      onChanged: (bool on) => _toggle(
+                        on,
+                        (bool v) =>
+                            AppStorage.setFlag(ReminderStore.lentOnKey, v),
+                      ),
+                    ),
+                    _switchRow(
+                      'Easter reminders',
+                      key: const Key('easter-row'),
+                      value: _easterOn,
+                      onChanged: (bool on) => _toggle(
+                        on,
+                        (bool v) =>
+                            AppStorage.setFlag(ReminderStore.easterOnKey, v),
+                      ),
+                    ),
+                    _switchRow(
+                      'General devotional reminders',
+                      key: const Key('devotional-row'),
+                      value: _devotionalOn,
+                      onChanged: (bool on) => _toggle(
+                        on,
+                        (bool v) => AppStorage.setFlag(
+                          ReminderStore.devotionalOnKey,
+                          v,
+                        ),
+                      ),
+                    ),
                     const SizedBox(height: AppSpacing.gap32),
                     EyebrowLabel(S123.t('remGroupOptions')),
                     const SizedBox(height: AppSpacing.gap4),
@@ -507,6 +715,17 @@ class _RemindersScreenState extends State<RemindersScreen> {
                         on,
                         (bool v) =>
                             AppStorage.setFlag(ReminderStore.gentleOnKey, v),
+                      ),
+                    ),
+                    _switchRow(
+                      'Inactivity re-engagement (3/7/14/30 days)',
+                      key: const Key('reengage-row'),
+                      subtitle: 'Gentle welcome-back reminders if away',
+                      value: _reengageOn,
+                      onChanged: (bool on) => _toggle(
+                        on,
+                        (bool v) =>
+                            AppStorage.setFlag(ReminderStore.reengageOnKey, v),
                       ),
                     ),
                     const SizedBox(height: AppSpacing.gap16),

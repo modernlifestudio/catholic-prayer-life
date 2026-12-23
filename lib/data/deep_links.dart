@@ -11,6 +11,8 @@ enum LinkKind {
   page,
   novena,
   prayer,
+  programme,
+  intention,
 }
 
 /// A parsed app link, e.g. catholicprayerlife://need/healing.
@@ -67,6 +69,9 @@ class DeepLinks {
     'pray', 'prepare', 'family', 'remember', 'church', 'moment',
     // 1.2.3, for reminders: the daily routine and the Church calendar.
     'routine', 'calendar',
+    // Daily-use companion screens.
+    'daily', 'morning', 'midday', 'evening', 'scripture', 'saint',
+    'programmes', 'journey',
   };
 
   /// Book prayer ids as used in reminders and the widget.
@@ -147,7 +152,23 @@ class DeepLinks {
       case 'moment':
       case 'routine':
       case 'calendar':
+      case 'daily':
+      case 'morning':
+      case 'midday':
+      case 'evening':
+      case 'scripture':
+      case 'saint':
+      case 'programmes':
+      case 'journey':
         return DeepLink(LinkKind.page, head);
+      case 'programme':
+        if (seg.length >= 2) return DeepLink(LinkKind.programme, seg[1]);
+        return const DeepLink(LinkKind.page, 'programmes');
+      case 'intention':
+        if (seg.length >= 2) {
+          return DeepLink(LinkKind.intention, Uri.decodeComponent(seg.sublist(1).join('/')));
+        }
+        return const DeepLink(LinkKind.intentions);
       // 1.2.3: a novena reminder opens that novena (devotion id).
       case 'novena':
         if (seg.length >= 2) return DeepLink(LinkKind.novena, seg[1]);

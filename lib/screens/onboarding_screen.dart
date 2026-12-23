@@ -9,6 +9,8 @@ import '../core/strings_124.dart';
 import '../core/strings_128.dart';
 import '../core/ui_copy.dart';
 import '../data/app_storage.dart';
+import '../data/app_analytics.dart';
+import '../data/notification_prompts.dart';
 import '../data/notification_service.dart';
 import '../data/spiritual_days.dart';
 import '../widgets/primary_button.dart';
@@ -70,6 +72,11 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
     // Nothing is switched on by default: only "Remind me" turns on the
     // morning reminder.
     if (AppStorage.dailyOn == null) AppStorage.setDailyOn(false);
+    AppAnalytics.trackOnce(
+      'onboarding_completed',
+      AnalyticsCategory.acquisition,
+      properties: <String, Object>{'result': r.name},
+    );
     Navigator.of(context).pop(r);
   }
 
@@ -96,9 +103,19 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
     if (_busy) return;
     setState(() => _busy = true);
     // The screen itself is the explanation, so iOS is asked straight away.
+    NotificationPrompts.recordRequestShown(
+      NotificationPromptPlacement.firstLaunch,
+    );
     final bool granted = await SoftPromptDialog.ensurePermission(
       context,
       explained: true,
+    );
+    NotificationPrompts.recordOutcome(
+      placement: NotificationPromptPlacement.firstLaunch,
+      accepted: granted,
+      state: granted
+          ? NotificationPermissionState.authorized
+          : NotificationPermissionState.denied,
     );
     if (!mounted) return;
     if (granted) {
@@ -115,6 +132,11 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
 
   void _notNow() {
     NotificationService.instance.declineForSession();
+    NotificationPrompts.recordOutcome(
+      placement: NotificationPromptPlacement.firstLaunch,
+      accepted: false,
+      state: NotificationPermissionState.notDetermined,
+    );
     AppStorage.setDailyOn(false);
     _finish(OnboardingResult.startPraying);
   }

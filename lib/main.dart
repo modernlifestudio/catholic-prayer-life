@@ -14,7 +14,10 @@ import 'screens/today_screen.dart';
 import 'core/saved_prayers_controller.dart';
 import 'core/text_scale_controller.dart';
 import 'data/advent_christmas.dart';
+import 'data/app_analytics.dart';
+import 'data/daily_prayer.dart';
 import 'data/deep_links.dart';
+import 'data/reengagement.dart';
 import 'data/lent_easter.dart';
 import 'models/section.dart';
 import 'screens/saved_screen.dart';
@@ -33,6 +36,12 @@ import 'screens/main_shell.dart';
 import 'screens/unmatched_reminder_screen.dart';
 import 'screens/routine_screen.dart';
 import 'screens/church_calendar_screen.dart';
+import 'screens/daily_prayer_screen.dart';
+import 'screens/prayer_journey_screen.dart';
+import 'screens/programmes_screen.dart';
+import 'screens/saint_screen.dart';
+import 'screens/scripture_screen.dart';
+import 'screens/time_of_day_prayer_screen.dart';
 import 'screens/devotions_screen.dart';
 import 'data/devotions.dart';
 import 'v12/church_today_screen.dart';
@@ -79,6 +88,9 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
     super.initState();
     WidgetsBinding.instance.addObserver(this);
 
+    final DateTime launchNow = DateTime.now();
+    AppAnalytics.recordSession(launchNow);
+    ReengagementService.recordActivity(launchNow);
     NotificationService.instance.onSelect = _openPrayer;
 
     WidgetsBinding.instance.addPostFrameCallback((_) {
@@ -264,6 +276,14 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
           'moment' => MomentScreen.route(),
           'routine' => RoutineScreen.route(),
           'calendar' => ChurchCalendarScreen.route(),
+          'daily' => DailyPrayerScreen.route(),
+          'morning' => TimeOfDayPrayerScreen.route(PrayerTimeSlot.morning),
+          'midday' => TimeOfDayPrayerScreen.route(PrayerTimeSlot.midday),
+          'evening' => TimeOfDayPrayerScreen.route(PrayerTimeSlot.evening),
+          'scripture' => ScriptureScreen.route(),
+          'saint' => SaintScreen.route(),
+          'programmes' => ProgrammesScreen.route(),
+          'journey' => PrayerJourneyScreen.route(),
           _ => null,
         };
       case LinkKind.novena:
@@ -280,6 +300,12 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
           builder: (_) =>
               PrayerDetailScreen(need: target.need, initialIndex: target.index),
         );
+      case LinkKind.programme:
+        final String? pid = link.slug;
+        if (pid == null || pid.isEmpty) return ProgrammesScreen.route();
+        return ProgrammeDetailScreen.route(pid);
+      case LinkKind.intention:
+        return PrayerJourneyScreen.route(focusIntention: link.slug);
       case LinkKind.intentions:
       case LinkKind.saved:
       case LinkKind.today:
@@ -308,6 +334,8 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
       case LinkKind.page:
       case LinkKind.novena:
       case LinkKind.prayer:
+      case LinkKind.programme:
+      case LinkKind.intention:
         break;
     }
   }
@@ -319,6 +347,11 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
   }
 
   void _openPrayer(String payload) {
+    AppAnalytics.track(
+      'notification_opened',
+      AnalyticsCategory.notifications,
+      properties: <String, Object>{'payload': payload},
+    );
     final NavigatorState? navigator = navigatorKey.currentState;
     if (navigator == null) return;
     if (payload == NotificationService.todayPayload) {

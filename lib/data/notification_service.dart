@@ -13,6 +13,7 @@ import 'package:timezone/timezone.dart' as tz;
 import '../core/app_strings.dart';
 import '../v12/extras.dart' show NovenaProgress;
 import 'app_storage.dart';
+import 'app_analytics.dart';
 import 'deep_links.dart';
 import 'devotions.dart';
 import 'prayer_l10n.dart';
@@ -286,7 +287,7 @@ class NotificationService {
   // ---- The one schedule --------------------------------------------------
 
   /// Every reminder choice, read from the device.
-  static ReminderSettings currentSettings() {
+  static ReminderSettings currentSettings({DateTime? now}) {
     ReminderSettings load() {
       final TimeOfDay morning = AppStorage.reminderTime ?? defaultReminderTime;
       final TimeOfDay evening = eveningTime;
@@ -296,6 +297,7 @@ class NotificationService {
         eveningOn: eveningOn,
         eveningMinute: evening.hour * 60 + evening.minute,
         feastsOn: feastsOn,
+        now: now,
       );
     }
 
@@ -342,7 +344,7 @@ class NotificationService {
   Future<int> _reschedule(DateTime now) async {
     if (_fake) {
       final List<PlannedReminder> plan = ReminderPlanner.build(
-        currentSettings(),
+        currentSettings(now: now),
         now,
       );
       debugPending.clear();
@@ -370,7 +372,7 @@ class NotificationService {
         )
         .length;
     final List<PlannedReminder> plan = ReminderPlanner.build(
-      currentSettings(),
+      currentSettings(now: now),
       now,
       budget: ReminderPlanner.maxPending - legacy,
     );
@@ -403,6 +405,12 @@ class NotificationService {
         androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
       );
     }
+    AppAnalytics.track(
+      'notification_scheduled',
+      AnalyticsCategory.notifications,
+      properties: <String, Object>{'count': plan.length},
+      now: now,
+    );
     return plan.length;
   }
 
