@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-WX7/7wGY1VPtGHrRILOy8+SX+htFsDS8DF0OMfBiKC8='; style-src 'sha256-veNCx/EFVN34fKklQL10WSkE3ongCYoK0TZkTo/WxlE='; img-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f7f5ee">
+<title>A candle for you | Catholic Prayer Life</title>
+<meta name="description" content="A candle and a short prayer for you.">
+<meta property="og:title" content="A candle for you">
+<meta property="og:description" content="A candle and a short prayer for you from Catholic Prayer Life.">
+<style>
+*{box-sizing:border-box}
+html{background:#f7f5ee}
+body{margin:0;min-height:100vh;color:#302c25;background:#f7f5ee;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;display:flex;align-items:center;justify-content:center;padding:32px 24px}
+main{width:100%;max-width:460px;text-align:center}
+.candle{display:block;width:120px;height:150px;margin:0 auto 28px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(28px,7vw,38px);line-height:1.2;font-weight:400;margin:0 0 32px;overflow-wrap:anywhere}
+h2{font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#75613f;margin:0 0 14px}
+.prayer{font-family:Georgia,"Times New Roman",serif;font-size:21px;line-height:1.6;margin:0 0 40px}
+.store{display:inline-block;background:#302c25;color:#fff;text-decoration:none;padding:15px 26px;border-radius:10px;font-size:16px;font-weight:600}
+.open{display:block;margin-top:20px;color:#554b3b;font-size:15px;text-underline-offset:3px}
+.open[hidden]{display:none}
+a:focus-visible{outline:3px solid #a88755;outline-offset:4px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<svg class="candle" viewBox="0 0 80 100" role="img" aria-label="A lit candle">
+<defs><radialGradient id="glow"><stop offset="0" stop-color="#f3c76b" stop-opacity=".45"/><stop offset="1" stop-color="#f3c76b" stop-opacity="0"/></radialGradient></defs>
+<circle cx="40" cy="32" r="32" fill="url(#glow)"/>
+<path d="M40 8C44 21 52 25 51 34C50 46 30 46 29 34C28 26 37 20 40 8Z" fill="#e6a83c"/>
+<ellipse cx="40" cy="34.5" rx="5" ry="7.5" fill="#ffe9a8"/>
+<path d="M40 41V49" stroke="#5c4a35" stroke-width="2"/>
+<rect x="28" y="48" width="24" height="45" rx="3" fill="#f2e6cb" stroke="#b99d72" stroke-width="1.2"/>
+<rect x="21" y="93" width="38" height="5" rx="2.5" fill="#a88755"/>
+</svg>
+<h1 id="heading">Someone sent you a candle</h1>
+<h2 id="label">For an intention</h2>
+<p class="prayer" id="prayer">Heavenly Father, I place this intention in your hands. Guide me by your Holy Spirit, and give me the grace to trust in your loving will. Amen.</p>
+<a class="store" href="https://apps.apple.com/app/id6820480958" rel="noreferrer">Get Catholic Prayer Life</a>
+<a class="open" id="open-app" hidden rel="noreferrer">Open in the app</a>
+</main>
+<script>
+(function () {
+  "use strict";
+  var prayers = {"1":["For the sick","Lord Jesus, be close to those who are unwell. Give them comfort, strength and healing, and surround those caring for them with your love. Amen."],"2":["For the departed","Merciful Father, welcome those who have died into your loving presence. Grant them eternal rest, and comfort all who mourn with the hope of the resurrection. Amen."],"3":["Thanksgiving","Loving God, thank you for the blessings of this day and for every kindness I have received. Keep my heart grateful and help me to share your goodness with others. Amen."],"4":["For an intention","Heavenly Father, I place this intention in your hands. Guide me by your Holy Spirit, and give me the grace to trust in your loving will. Amen."],"5":["For peace","Prince of peace, calm every troubled heart. Quiet our worries, heal our divisions and fill our homes with your peace. Amen."],"6":["For family","Holy Family of Nazareth, watch over our families. Teach us to be patient with one another, and help us to grow in love each day. Amen."],"7":["For strength","Lord, when I am weary, renew my strength. Walk beside me through every difficulty and remind me that you are always near. Amen."],"8":["For forgiveness","God of mercy, forgive my sins and help me to forgive others. Heal what has been broken, and lead us into a new beginning through your grace. Amen."]};
+  var blocked = ["fuck","fucking","shit","bitch","cunt","nigger","nigga","faggot","whore","porn","pornography","hitler","cock","dickhead","asshole","bastard","retard","suicide","rape","www","http","https","admin","administrator"];
+
+  function escapeHtml(value) {
+    return String(value).replace(/[&<>"']/g, function (ch) {
+      return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch];
+    });
+  }
+
+  function decode(search, hash) {
+    if (search.length === 0 && !hash) return {id:"4", name:"", code:"4"};
+    if (hash || search.charAt(0) !== "?") return null;
+    var query = search.slice(1);
+    if (query.length > 256) return null;
+    var match = /^c=([1-8])(?:\.((?:[A-Za-z0-9_.~-]|%[0-9A-Fa-f]{2})+))?$/.exec(query);
+    if (!match) return null;
+    var name = "";
+    if (match[2] !== undefined) {
+      try { name = decodeURIComponent(match[2]); } catch (e) { return null; }
+      var pattern = /^\p{L}\p{M}{0,2}(?:\p{L}\p{M}{0,2}|['’-]\p{L}\p{M}{0,2})*$/u;
+      if (!name || Array.from(name).length > 20 || !pattern.test(name)) return null;
+      var simple = name.toLowerCase().replace(/\p{M}/gu, "").replace(/['’-]/g, "");
+      if (blocked.indexOf(simple) !== -1) return null;
+    }
+    return {id:match[1], name:name, code:query.slice(2)};
+  }
+
+  var gift = decode(window.location.search, window.location.hash);
+  var heading = document.getElementById("heading");
+  var label = document.getElementById("label");
+  var prayer = document.getElementById("prayer");
+  var open = document.getElementById("open-app");
+
+  function setEscaped(element, value) {
+    element.innerHTML = escapeHtml(value);
+  }
+
+  if (!gift) {
+    setEscaped(heading, "This candle link could not be read");
+    setEscaped(label, "");
+    setEscaped(prayer, "You can find more prayers in the Catholic Prayer Life app.");
+    return;
+  }
+
+  setEscaped(heading, gift.name ? gift.name + " sent you a candle" : "Someone sent you a candle");
+  setEscaped(label, prayers[gift.id][0]);
+  setEscaped(prayer, prayers[gift.id][1]);
+
+  var ua = navigator.userAgent || "";
+  if (/iPhone|iPad|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1)) {
+    open.setAttribute("href", "catholicprayerlife://candle/?c=" + gift.code);
+    open.hidden = false;
+  }
+})();
+</script>
+</body>
+</html>

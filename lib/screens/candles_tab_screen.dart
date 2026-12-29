@@ -9,6 +9,7 @@ import '../core/entitlement.dart';
 import '../widgets/candle_sanctuary_hero.dart';
 import 'main_shell.dart';
 import 'saved_screen.dart';
+import 'send_candle_screen.dart';
 import '../widgets/email_updates.dart';
 import '../v12/hubs.dart';
 import '../v12/strings.dart';
@@ -60,6 +61,15 @@ class _CandlesScreenState extends State<CandlesScreen> {
           CandleSanctuaryHero(now: _now),
           const SizedBox(height: AppSpacing.gap12),
           _intentionsBox(),
+          const SizedBox(height: AppSpacing.gap12),
+          HubRow(
+            key: const Key('candles-send-a-candle'),
+            title: 'Send a Candle',
+            onTap: () => Navigator.of(
+              context,
+              rootNavigator: true,
+            ).push(SendCandleScreen.route()),
+          ),
           const SizedBox(height: AppSpacing.gap24),
         ],
       ),
