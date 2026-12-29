@@ -849,6 +849,27 @@ class _CustomRoutinePlayerState extends State<CustomRoutinePlayer> {
     if (_scroll.hasClients) _scroll.jumpTo(0);
   }
 
+  final Map<String, String> _intentions = <String, String>{};
+
+  bool _needsIntention(CustomPart p) {
+    final JourneyDefinition? d = Journeys.byId(p.journeyId);
+    if (d == null || !d.needsOption || p.journeyDay == null) return false;
+    final JourneyProgress? existing = Journeys.progress(d.id);
+    return existing == null ||
+        (existing.isComplete(d) &&
+            !existing.prayedOn(_now) &&
+            !d.calendarBased);
+  }
+
+  String _intentionFor(JourneyDefinition d) {
+    final String? chosen = _intentions[d.id];
+    if (chosen != null) return chosen;
+    for (final JourneyOption o in d.options) {
+      if (o.id == 'guidance') return o.id;
+    }
+    return d.options.first.id;
+  }
+
   void _next() {
     if (!_loaded || _index >= _parts.length || !PracticeCommon.complete) {
       return;
@@ -868,7 +889,7 @@ class _CustomRoutinePlayerState extends State<CustomRoutinePlayer> {
           Journeys.start(
             id,
             now: now,
-            optionId: d.options.isNotEmpty ? d.options.first.id : null,
+            optionId: d.options.isNotEmpty ? _intentionFor(d) : null,
             remindersOn: false,
           );
         } else {
@@ -993,6 +1014,32 @@ class _CustomRoutinePlayerState extends State<CustomRoutinePlayer> {
           key: const Key('custom-part-text'),
           style: AppTextStyles.prayerBody,
         ),
+        if (_needsIntention(p)) ...<Widget>[
+          const SizedBox(height: 20),
+          Text(
+            JourneyText.resolve(
+                  Journeys.byId(p.journeyId)!.optionPrompt,
+                ).isEmpty
+                ? S150.t('yourIntentions')
+                : JourneyText.resolve(Journeys.byId(p.journeyId)!.optionPrompt),
+            style: AppTextStyles.labelStrong,
+          ),
+          const SizedBox(height: 8),
+          Wrap(
+            spacing: 8,
+            runSpacing: 4,
+            children: <Widget>[
+              for (final JourneyOption o in Journeys.byId(p.journeyId)!.options)
+                ChoiceChip(
+                  key: Key('custom-intention-${o.id}'),
+                  label: Text(JourneyText.resolve(o.label)),
+                  selected: _intentionFor(Journeys.byId(p.journeyId)!) == o.id,
+                  onSelected: (_) =>
+                      setState(() => _intentions[p.journeyId!] = o.id),
+                ),
+            ],
+          ),
+        ],
         if (p.quote.isNotEmpty) ...<Widget>[
           const SizedBox(height: 24),
           Text(
