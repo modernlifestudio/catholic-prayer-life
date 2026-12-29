@@ -49,6 +49,7 @@ dependencies:
   package_info_plus: ^10.2.1
   just_audio: ^0.10.6
   audio_session: ^0.2.4
+  games_services: ^5.4.2
 
 dev_dependencies:
   flutter_test:

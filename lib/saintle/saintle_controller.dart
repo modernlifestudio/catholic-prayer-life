@@ -11,6 +11,7 @@ import '../core/day_clock.dart';
 import '../data/app_storage.dart';
 import 'saintle_game.dart';
 import 'saintle_play.dart';
+import 'saintle_leaderboard.dart';
 
 class SaintleController extends ChangeNotifier {
   SaintleController();
@@ -91,6 +92,7 @@ class SaintleController extends ChangeNotifier {
     );
     notifyListeners();
     if (g.finished) {
+      unawaited(SaintleLeaderboard.sync());
       if (SaintleReminders.enabled) {
         unawaited(NotificationService.instance.reschedule());
       }

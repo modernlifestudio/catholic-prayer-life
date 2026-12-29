@@ -12,6 +12,7 @@ import '../core/ui_copy.dart';
 import '../widgets/app_card.dart';
 import 'saintle_controller.dart';
 import 'saintle_game.dart';
+import 'saintle_leaderboard.dart';
 import 'saintle_play.dart';
 import 'saintle_reminders.dart';
 import 'saintle_text.dart';
@@ -62,6 +63,7 @@ class _SaintleScreenState extends State<SaintleScreen>
         _failed = false;
       });
       _schedule();
+      unawaited(SaintleLeaderboard.sync());
     } catch (_) {
       if (mounted) setState(() => _failed = true);
     }
@@ -314,6 +316,8 @@ class _SaintleScreenState extends State<SaintleScreen>
                 style: const TextStyle(fontSize: 24),
               ),
               const SizedBox(height: 12),
+              const SaintleLeaderboardButton(),
+              const SizedBox(height: 8),
               Builder(
                 builder: (BuildContext buttonContext) => FilledButton.icon(
                   key: const Key('saintle-share'),
