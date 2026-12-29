@@ -1,4 +1,8 @@
+import 'dart:async';
 import 'dart:convert';
+
+import '../data/notification_service.dart';
+import 'saintle_reminders.dart';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
@@ -86,7 +90,12 @@ class SaintleController extends ChangeNotifier {
       jsonEncode(<String, Object>{'game': g.toJson(), 'days': s.toJson()}),
     );
     notifyListeners();
-    if (g.finished) onFinished?.call();
+    if (g.finished) {
+      if (SaintleReminders.enabled) {
+        unawaited(NotificationService.instance.reschedule());
+      }
+      onFinished?.call();
+    }
     return move;
   }
 

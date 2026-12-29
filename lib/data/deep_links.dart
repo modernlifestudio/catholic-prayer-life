@@ -177,6 +177,7 @@ class DeepLinks {
       case 'morning':
       case 'midday':
       case 'evening':
+      case 'saintle':
       case 'scripture':
       case 'programmes':
       case 'journey':

@@ -21,6 +21,10 @@ import 'intention_reminders.dart';
 import 'journeys.dart';
 import '../novenas/novena_catalogue.dart';
 import '../core/day_math.dart';
+import '../saintle/saintle_controller.dart';
+import '../saintle/saintle_game.dart';
+import '../saintle/saintle_reminders.dart';
+import '../saintle/saintle_text.dart';
 import '../core/journey_text.dart';
 import 'liturgical_calendar.dart';
 import 'notification_messages.dart';
@@ -47,6 +51,7 @@ enum ReminderKind {
   dailyPrayer,
   scripture,
   saint,
+  saintle,
   programme,
   sunday,
   advent,
@@ -104,6 +109,9 @@ class ReminderIds {
   /// 1.3.0 journeys: 9900 to 9998, split between journeys.
   static const int journey = 9900;
 
+  /// Saintle: 12000 to 12099 reserved; at most 12000 to 12014 are used.
+  static const int saintle = 12000;
+
   /// Used only by the debug "fire a test reminder" helper.
   static const int test = 9999;
 
@@ -129,6 +137,7 @@ class ReminderIds {
     ReminderKind.dailyPrayer => dailyPrayer,
     ReminderKind.scripture => scripture,
     ReminderKind.saint => saint,
+    ReminderKind.saintle => saintle,
     ReminderKind.programme => programme,
     ReminderKind.sunday => sunday,
     ReminderKind.advent => advent,
@@ -178,6 +187,7 @@ class ReminderPayloads {
   static const String evening = 'open:evening';
   static const String scripture = 'open:scripture';
   static const String saint = 'open:saint';
+  static const String saintle = 'open:saintle';
   static const String programmes = 'open:programmes';
   static const String journey = 'open:journey';
   static String programme(String id) => 'open:programme/$id';
@@ -312,6 +322,8 @@ class ReminderSettings {
     this.eveningCompletedToday = false,
     this.journeys = const <JourneyReminder>[],
     this.novenaFeastStarts = const <String>{},
+    this.saintleMinute,
+    this.saintleCompletedDays = const <String>{},
   });
 
   final int? morningMinute;
@@ -354,6 +366,8 @@ class ReminderSettings {
   final bool reengagementOn;
   final List<JourneyReminder> journeys;
   final Set<String> novenaFeastStarts;
+  final int? saintleMinute;
+  final Set<String> saintleCompletedDays;
   final bool dailyCompletedToday;
   final bool morningCompletedToday;
   final bool middayCompletedToday;
@@ -415,6 +429,7 @@ class ReminderSettings {
           intentionReminders.isNotEmpty,
           journeys.isNotEmpty,
           novenaFeastStarts.isNotEmpty,
+          saintleMinute != null,
         ].where((bool b) => b).length;
 }
 
@@ -604,6 +619,17 @@ class ReminderPlanner {
             S12.t('eveningTitle'),
             S123.rotate('nEvening', seed),
             ReminderPayloads.routine,
+          );
+        }
+      }
+      if (s.saintleMinute case final int m) {
+        if (!s.saintleCompletedDays.contains(SaintleDaily.dayKey(at(day, m)))) {
+          addIn(
+            ReminderKind.saintle,
+            m,
+            SaintleText.t('title'),
+            SaintleText.t('reminderBody'),
+            ReminderPayloads.saintle,
           );
         }
       }
@@ -1274,6 +1300,10 @@ class ReminderStore {
       masterOn: masterOn,
       journeys: Journeys.reminders(),
       novenaFeastStarts: NovenaCatalogue.selected,
+      saintleMinute: SaintleReminders.enabled ? SaintleReminders.minute : null,
+      saintleCompletedDays: SaintleReminders.enabled
+          ? SaintleController.instance.streak.toJson().toSet()
+          : const <String>{},
       pausedUntil: pausedUntil,
       dailyPrayerMinute: dailyPrayerOn ? dailyPrayerMinute : null,
       scriptureMinute: scriptureOn ? scriptureMinute : null,
@@ -1354,6 +1384,7 @@ class ReminderStore {
     setNovena(null);
     Journeys.allRemindersOff();
     NovenaCatalogue.clearReminders();
+    SaintleReminders.disable();
     setOneOffs(<OneOffReminder>[]);
     PersonalDates.allRemindersOff();
   }

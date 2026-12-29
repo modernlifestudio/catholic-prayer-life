@@ -40,6 +40,7 @@ import 'models/need.dart';
 import 'screens/advent_christmas_screen.dart';
 import 'screens/prayer_detail_screen.dart';
 import 'screens/main_shell.dart';
+import 'saintle/saintle_screen.dart';
 import 'screens/unmatched_reminder_screen.dart';
 import 'screens/routine_screen.dart';
 import 'screens/church_calendar_screen.dart';
@@ -302,6 +303,10 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
           'midday' => TimeOfDayPrayerScreen.route(PrayerTimeSlot.midday),
           'evening' => TimeOfDayPrayerScreen.route(PrayerTimeSlot.evening),
           'scripture' => ScriptureScreen.route(),
+          'saintle' => MaterialPageRoute<void>(
+            settings: const RouteSettings(name: '/saintle'),
+            builder: (_) => const SaintleScreen(),
+          ),
           'saint' => SaintScreen.route(),
           'programmes' => ProgrammesScreen.route(),
           'journey' => PrayerJourneyScreen.route(),

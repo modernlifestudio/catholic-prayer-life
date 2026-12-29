@@ -13,6 +13,7 @@ import '../widgets/app_card.dart';
 import 'saintle_controller.dart';
 import 'saintle_game.dart';
 import 'saintle_play.dart';
+import 'saintle_reminders.dart';
 import 'saintle_text.dart';
 
 part 'saintle_picker.dart';
@@ -333,6 +334,8 @@ class _SaintleScreenState extends State<SaintleScreen>
             Text(streakMessage, style: AppTextStyles.secondary),
             const SizedBox(height: 8),
             Text(SaintleText.t('reset'), style: AppTextStyles.meta),
+            const SizedBox(height: 20),
+            const SaintleReminderPanel(),
           ],
         ),
       ),
