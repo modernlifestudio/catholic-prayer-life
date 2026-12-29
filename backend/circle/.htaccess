@@ -1,0 +1,8 @@
+# Novena Circles: never serve the database or library directly.
+Options -Indexes
+<FilesMatch "\.(sqlite|sqlite3|db|db-wal|db-shm|db-journal|log)$">
+  Require all denied
+</FilesMatch>
+<Files "lib.php">
+  Require all denied
+</Files>
