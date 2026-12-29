@@ -1,0 +1,41 @@
+# Notification identifiers
+
+Reminder identifiers are defined in `lib/data/reminder_plan.dart` (`ReminderIds`). All reminders are local notifications.
+
+| Purpose | Notification IDs |
+| --- | --- |
+| Morning | 1000–1099 |
+| Legacy one-off reminders | 2000–2099 |
+| One-off reminders | 2100–2199 |
+| Evening | 3000–3099 |
+| Feasts | 4000–4099 |
+| Novenas | 5000–5099 |
+| Midday | 6000–6099 |
+| Meals | 7000–7099 |
+| General intention reminder | 8000–8099 |
+| Gentle reminders | 8500–8599 |
+| Personal spiritual dates | 8800–8899 |
+| Trial | 8900–8999 |
+| Daily prayer | 9000–9099 |
+| Scripture | 9100–9199 |
+| Saint | 9200–9299 |
+| Guided programmes | 9300–9399 |
+| Sunday | 9400–9499 |
+| Advent | 9500–9549 |
+| Lent (earlier seasonal reminder) | 9550–9599 |
+| Easter | 9600–9649 |
+| Devotional | 9650–9699 |
+| Individual intention reminders (Prayer Life Complete) | 9700–9799 |
+| Return reminders | 9800–9899 |
+| Original nine-day novena and first feast-start reminders | 9900–9919 |
+| Lent journey | 9920–9959 |
+| Other journeys | 9960–9998 |
+| Test reminder | 9999 |
+| Saintle | 12000–12099 |
+| Additional feast-start reminders | 13000–13099 |
+| Daily reminders for catalogue novenas | 13100–13199 |
+| Nightly Examen bedtime reminder (1.5.0) | **14000–14099** |
+
+The bedtime reminder is off until the user turns it on in Pray → Nightly Examen. The fourteen-day rolling planner uses 14000–14014. Finishing the Examen removes that day's bedtime reminder. Tapping the notification opens `open:examen`. The master reminder switch, pauses and the existing notification limits still apply. Because the user chooses this bedtime specifically, quiet hours do not move or skip it.
+
+Individual intention reminders stop when the intention is answered or deleted, and when Prayer Life Complete access ends. The saved choice is kept if access ends, so the reminder returns if access is restored.

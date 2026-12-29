@@ -59,6 +59,7 @@ import 'data/devotions.dart';
 import 'v12/church_today_screen.dart';
 import 'v12/hubs.dart';
 import 'v12/screenshot_hook.dart';
+import 'screens/examen_screen.dart';
 
 final GlobalKey<NavigatorState> navigatorKey = GlobalKey<NavigatorState>();
 
@@ -310,6 +311,7 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
           'saint' => SaintScreen.route(),
           'programmes' => ProgrammesScreen.route(),
           'journey' => PrayerJourneyScreen.route(),
+          'examen' => ExamenScreen.route(),
           _ => null,
         };
       case LinkKind.prayerJourney:

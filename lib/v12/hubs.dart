@@ -38,6 +38,8 @@ import '../widgets/eyebrow_label.dart';
 import '../widgets/paywall_sheet.dart';
 import 'extras.dart';
 import 'strings.dart';
+import '../core/strings_150.dart';
+import '../screens/examen_screen.dart';
 
 /// The four 1.2.0 hubs on Today. Each is one calm list: a few rows, grouped
 /// under sentence-case labels, nothing else.
@@ -249,6 +251,12 @@ class HubScreen extends StatelessWidget {
       title: V12.t('rowRoutine'),
       subtitle: V12.t('rowRoutineSub'),
       onTap: () => _push(context, RoutineScreen.route(now: now)),
+    ),
+    HubRow(
+      key: const Key('examen-card'),
+      title: S150.t('examen'),
+      subtitle: S150.t('examenSub'),
+      onTap: () => _push(context, ExamenScreen.route(now: now)),
     ),
     HubRow(
       key: const Key('rosary-card'),
