@@ -19,7 +19,7 @@ APP_GROUP = 'group.com.modernlife.catholicPrayer'
 
 proj = Xcodeproj::Project.open(File.join(__dir__, '..', 'ios', 'Runner.xcodeproj'))
 profiles = {
-  'Runner' => 'GHA Prayer Life AppStore',
+  'Runner' => 'GHA Prayer Life AppStore GameCenter',
   'PrayerLifeWidget' => 'GHA Prayer Life Widget AppStore',
   'PrayerLifeWatch' => 'GHA Prayer Life Watch AppStore',
   'PrayerLifeComplications' => 'GHA Prayer Life Watch Complications AppStore',

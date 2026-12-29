@@ -16,7 +16,7 @@ BUNDLE = "com.modernlife.catholicPrayer"
 # SHA-256 of the existing Apple Distribution certificate G928MYN9NG.
 CERT_SHA256 = "6c2926bdf7d1597f3fa93a0dc9d0805b46596c491bceab11511be3596bb11659"
 TARGETS = {
-    "Runner": (BUNDLE, "GHA Prayer Life AppStore", "2a6e5b41-8d67-4bd5-96ae-c2f6f215b69b", ""),
+    "Runner": (BUNDLE, "GHA Prayer Life AppStore GameCenter", "52784911-b410-4ecf-992c-fbe3d9246090", ""),
     "PrayerLifeWidget": (BUNDLE + ".widget", "GHA Prayer Life Widget AppStore", "54108a00-e6c3-4a79-9207-6ad2aab715e2", "PlugIns/PrayerLifeWidget.appex"),
     "PrayerLifeWatch": (BUNDLE + ".watchkitapp", "GHA Prayer Life Watch AppStore", "e671fa94-ff41-40ed-aab3-b2fe32df3596", "Watch/PrayerLifeWatch.app"),
     "PrayerLifeComplications": (BUNDLE + ".watchkitapp.complications", "GHA Prayer Life Watch Complications AppStore", "23690102-8668-445a-bb30-e50e26888659", "Watch/PrayerLifeWatch.app/PlugIns/PrayerLifeComplications.appex"),
