@@ -3,3 +3,7 @@ ab8d32186b3d24c433c88f0582410d0d4f65ed8d:lib/data/journeys.dart:generic-api-key:
 
 # Local preferences key name 'catalogue_novena_feast_reminders_v1'; not a credential.
 e07e4f78f0454c5726a3eaeb75ffcf31adfdfbec:lib/novenas/novena_catalogue.dart:generic-api-key:85
+
+# Local preferences key names 'saintle_reminder_on_v1' and 'saintle_reminder_minute_v1'; not credentials.
+3d104dcd90f3d5b68b5b2cb8b0346a46f5ed28b1:lib/saintle/saintle_reminders.dart:generic-api-key:12
+3d104dcd90f3d5b68b5b2cb8b0346a46f5ed28b1:lib/saintle/saintle_reminders.dart:generic-api-key:13
