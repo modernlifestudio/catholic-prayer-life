@@ -63,6 +63,49 @@ class S170 {
       'resumed': 'Continuing where you left off.',
       'finish': 'Finish',
       'chapletDone': 'The Divine Mercy Chaplet is complete. Amen.',
+      'holyHour': 'Holy Hour',
+      'holySub': 'One hour of prayer in five parts',
+      'holyLock': 'Pray a guided Holy Hour with Prayer Life Complete.',
+      'holyIntro':
+          'Spend an hour with Jesus, before the Blessed Sacrament if you can, or in a quiet place where you are. The parts move on by themselves; you can pause or go forward at any time.',
+      'minutes': '{0} min',
+      'beginHoly': 'Begin the Holy Hour',
+      'resumeHoly': 'Continue: {0}',
+      'pause': 'Pause',
+      'resume': 'Resume',
+      'holyTotal': 'Time remaining in the hour: {0}',
+      'nextStage': 'Next part',
+      'catechism': 'Catechism of the Catholic Church, {0}',
+      'holy_adoration': 'Adoration',
+      'holy_adorationBody':
+          'The Church adores Christ in the Eucharist both during Mass and outside it. Settle yourself in his presence and give him your love.',
+      'holy_scripture': 'Scripture',
+      'holy_scriptureBody':
+          'Let reading and prayer go together. As the Catechism puts it, “we speak to him when we pray; we listen to him when we read the divine oracles.”',
+      'holyScriptureRef': 'Luke 24:29; John 15:4–5',
+      'holyScriptureAsk':
+          'Which word or phrase stays with you? Bring it before the Lord.',
+      'holy_silence': 'Silence',
+      'holy_silenceBody':
+          'Contemplative prayer is a silence full of love. You need not find many words. When your mind wanders, gently turn back to Jesus.',
+      'holy_intercession': 'Intercession',
+      'holy_intercessionBody':
+          'In intercession you join Jesus, who always prays to the Father for everyone. Bring others before him, even those who have hurt you.',
+      'inter1': 'For the Church, the Pope, bishops, priests and all who serve.',
+      'inter2':
+          'For my family and friends, and for all who have asked for my prayers.',
+      'inter3':
+          'For the sick, the lonely and the dying, and for the faithful departed.',
+      'inter4':
+          'For peace, for leaders, and for those with whom I find it hard to be at peace.',
+      'myIntentions': 'My intentions',
+      'holy_closing': 'Closing prayers',
+      'holy_closingBody':
+          'Give thanks for this hour. The final Amen is our “yes” to all that we have asked. Close with these prayers, taking your time.',
+      'endHoly': 'End this Holy Hour',
+      'endHolyBody': 'Your progress in this hour will be cleared.',
+      'end': 'End',
+      'holyDone': 'Give thanks to God. Go in peace. Amen.',
     },
     'es': <String, String>{
       'unlock': 'Desbloquear con Complete',
@@ -117,6 +160,50 @@ class S170 {
       'finish': 'Terminar',
       'chapletDone':
           'La Coronilla de la Divina Misericordia ha terminado. Amén.',
+      'holyHour': 'Hora Santa',
+      'holySub': 'Una hora de oración en cinco partes',
+      'holyLock': 'Reza una Hora Santa guiada con Prayer Life Complete.',
+      'holyIntro':
+          'Dedica una hora a Jesús, ante el Santísimo Sacramento si puedes o en un lugar tranquilo donde estés. Las partes avanzan solas; puedes pausar o avanzar en cualquier momento.',
+      'minutes': '{0} min',
+      'beginHoly': 'Comenzar la Hora Santa',
+      'resumeHoly': 'Continuar: {0}',
+      'pause': 'Pausa',
+      'resume': 'Reanudar',
+      'holyTotal': 'Tiempo restante de la hora: {0}',
+      'nextStage': 'Siguiente parte',
+      'catechism': 'Catecismo de la Iglesia Católica, {0}',
+      'holy_adoration': 'Adoración',
+      'holy_adorationBody':
+          'La Iglesia adora a Cristo en la Eucaristía tanto durante la Misa como fuera de ella. Recógete en su presencia y entrégale tu amor.',
+      'holy_scripture': 'Escritura',
+      'holy_scriptureBody':
+          'Une la lectura y la oración: al leer la Escritura escuchas a Dios, y al rezar le hablas.',
+      'holyScriptureRef': 'Lucas 24:29; Juan 15:4–5',
+      'holyScriptureAsk':
+          '¿Qué palabra o frase permanece en ti? Preséntasela al Señor.',
+      'holy_silence': 'Silencio',
+      'holy_silenceBody':
+          'La oración contemplativa es un silencio lleno de amor. No necesitas buscar muchas palabras. Cuando tu mente se distraiga, vuelve con suavidad a Jesús.',
+      'holy_intercession': 'Intercesión',
+      'holy_intercessionBody':
+          'En la intercesión te unes a Jesús, que siempre intercede ante el Padre por todos. Preséntale a los demás, incluso a quienes te han hecho daño.',
+      'inter1':
+          'Por la Iglesia, el Papa, los obispos, los sacerdotes y todos los que sirven.',
+      'inter2':
+          'Por mi familia y mis amigos, y por todos los que me han pedido oración.',
+      'inter3':
+          'Por los enfermos, los que están solos, los moribundos y los fieles difuntos.',
+      'inter4':
+          'Por la paz, por los gobernantes y por aquellas personas con las que me cuesta estar en paz.',
+      'myIntentions': 'Mis intenciones',
+      'holy_closing': 'Oraciones finales',
+      'holy_closingBody':
+          'Da gracias por esta hora. El Amén final es nuestro «sí» a todo lo que hemos pedido. Termina con estas oraciones, sin prisa.',
+      'endHoly': 'Terminar esta Hora Santa',
+      'endHolyBody': 'Se borrará tu progreso en esta hora.',
+      'end': 'Terminar',
+      'holyDone': 'Da gracias a Dios. Ve en paz. Amén.',
     },
     'fr': <String, String>{
       'unlock': 'Débloquer avec Complete',
@@ -170,6 +257,50 @@ class S170 {
       'resumed': 'Vous reprenez là où vous en étiez.',
       'finish': 'Terminer',
       'chapletDone': 'Le chapelet de la Divine Miséricorde est terminé. Amen.',
+      'holyHour': 'Heure sainte',
+      'holySub': 'Une heure de prière en cinq parties',
+      'holyLock': 'Priez une heure sainte guidée avec Prayer Life Complete.',
+      'holyIntro':
+          'Passez une heure avec Jésus, devant le Saint-Sacrement si vous le pouvez, ou dans un endroit calme là où vous êtes. Les parties s’enchaînent d’elles-mêmes ; vous pouvez faire une pause ou avancer à tout moment.',
+      'minutes': '{0} min',
+      'beginHoly': 'Commencer l’heure sainte',
+      'resumeHoly': 'Continuer : {0}',
+      'pause': 'Pause',
+      'resume': 'Reprendre',
+      'holyTotal': 'Temps restant dans l’heure : {0}',
+      'nextStage': 'Partie suivante',
+      'catechism': 'Catéchisme de l’Église catholique, {0}',
+      'holy_adoration': 'Adoration',
+      'holy_adorationBody':
+          'L’Église adore le Christ dans l’Eucharistie pendant la messe comme en dehors d’elle. Recueillez-vous en sa présence et offrez-lui votre amour.',
+      'holy_scripture': 'Écriture',
+      'holy_scriptureBody':
+          'Unissez lecture et prière : en lisant l’Écriture vous écoutez Dieu, et en priant vous lui parlez.',
+      'holyScriptureRef': 'Luc 24, 29 ; Jean 15, 4–5',
+      'holyScriptureAsk':
+          'Quel mot ou quelle phrase demeure en vous ? Présentez-le au Seigneur.',
+      'holy_silence': 'Silence',
+      'holy_silenceBody':
+          'La prière contemplative est un silence plein d’amour. Vous n’avez pas besoin de chercher beaucoup de mots. Si votre esprit s’égare, revenez doucement à Jésus.',
+      'holy_intercession': 'Intercession',
+      'holy_intercessionBody':
+          'Dans l’intercession, vous vous unissez à Jésus, qui intercède toujours auprès du Père pour tous. Présentez-lui les autres, même ceux qui vous ont fait du mal.',
+      'inter1':
+          'Pour l’Église, le pape, les évêques, les prêtres et tous ceux qui servent.',
+      'inter2':
+          'Pour ma famille et mes amis, et pour tous ceux qui ont demandé mes prières.',
+      'inter3':
+          'Pour les malades, les personnes seules, les mourants et les fidèles défunts.',
+      'inter4':
+          'Pour la paix, pour les dirigeants et pour ceux avec qui j’ai du mal à vivre en paix.',
+      'myIntentions': 'Mes intentions',
+      'holy_closing': 'Prières de conclusion',
+      'holy_closingBody':
+          'Rendez grâce pour cette heure. L’Amen final est notre « oui » à tout ce que nous avons demandé. Terminez par ces prières, sans hâte.',
+      'endHoly': 'Arrêter cette heure sainte',
+      'endHolyBody': 'Votre progression dans cette heure sera effacée.',
+      'end': 'Arrêter',
+      'holyDone': 'Rendez grâce à Dieu. Allez en paix. Amen.',
     },
     'pt': <String, String>{
       'unlock': 'Desbloquear com Complete',
@@ -223,6 +354,50 @@ class S170 {
       'resumed': 'A continuar onde ficou.',
       'finish': 'Terminar',
       'chapletDone': 'O Terço da Divina Misericórdia terminou. Ámen.',
+      'holyHour': 'Hora Santa',
+      'holySub': 'Uma hora de oração em cinco partes',
+      'holyLock': 'Reze uma Hora Santa guiada com Prayer Life Complete.',
+      'holyIntro':
+          'Passe uma hora com Jesus, diante do Santíssimo Sacramento se puder, ou num lugar tranquilo onde estiver. As partes avançam automaticamente; pode pausar ou avançar a qualquer momento.',
+      'minutes': '{0} min',
+      'beginHoly': 'Começar a Hora Santa',
+      'resumeHoly': 'Continuar: {0}',
+      'pause': 'Pausa',
+      'resume': 'Retomar',
+      'holyTotal': 'Tempo restante da hora: {0}',
+      'nextStage': 'Parte seguinte',
+      'catechism': 'Catecismo da Igreja Católica, {0}',
+      'holy_adoration': 'Adoração',
+      'holy_adorationBody':
+          'A Igreja adora Cristo na Eucaristia, tanto durante a Missa como fora dela. Recolha-se na sua presença e ofereça-lhe o seu amor.',
+      'holy_scripture': 'Escritura',
+      'holy_scriptureBody':
+          'Una a leitura e a oração: ao ler a Escritura escuta Deus, e ao rezar fala com ele.',
+      'holyScriptureRef': 'Lucas 24, 29; João 15, 4–5',
+      'holyScriptureAsk':
+          'Que palavra ou frase permanece consigo? Apresente-a ao Senhor.',
+      'holy_silence': 'Silêncio',
+      'holy_silenceBody':
+          'A oração contemplativa é um silêncio cheio de amor. Não precisa de procurar muitas palavras. Quando a mente se distrair, volte suavemente a Jesus.',
+      'holy_intercession': 'Intercessão',
+      'holy_intercessionBody':
+          'Na intercessão une-se a Jesus, que intercede sempre junto do Pai por todos. Apresente-lhe os outros, mesmo aqueles que lhe fizeram mal.',
+      'inter1':
+          'Pela Igreja, pelo Papa, pelos bispos, pelos sacerdotes e por todos os que servem.',
+      'inter2':
+          'Pela minha família e pelos meus amigos, e por todos os que me pediram orações.',
+      'inter3':
+          'Pelos doentes, pelos que estão sós, pelos moribundos e pelos fiéis defuntos.',
+      'inter4':
+          'Pela paz, pelos governantes e por aqueles com quem me custa estar em paz.',
+      'myIntentions': 'As minhas intenções',
+      'holy_closing': 'Orações finais',
+      'holy_closingBody':
+          'Dê graças por esta hora. O Ámen final é o nosso «sim» a tudo o que pedimos. Termine com estas orações, sem pressa.',
+      'endHoly': 'Terminar esta Hora Santa',
+      'endHolyBody': 'O seu progresso nesta hora será apagado.',
+      'end': 'Terminar',
+      'holyDone': 'Dê graças a Deus. Vá em paz. Ámen.',
     },
     'it': <String, String>{
       'unlock': 'Sblocca con Complete',
@@ -276,6 +451,49 @@ class S170 {
       'resumed': 'Continui da dove avevi interrotto.',
       'finish': 'Termina',
       'chapletDone': 'La Coroncina della Divina Misericordia è conclusa. Amen.',
+      'holyHour': 'Ora santa',
+      'holySub': 'Un’ora di preghiera in cinque parti',
+      'holyLock': 'Prega con un’Ora santa guidata con Prayer Life Complete.',
+      'holyIntro':
+          'Trascorri un’ora con Gesù, davanti al Santissimo Sacramento se puoi, oppure in un luogo tranquillo dove ti trovi. Le parti avanzano da sole; puoi mettere in pausa o andare avanti in qualsiasi momento.',
+      'minutes': '{0} min',
+      'beginHoly': 'Inizia l’Ora santa',
+      'resumeHoly': 'Continua: {0}',
+      'pause': 'Pausa',
+      'resume': 'Riprendi',
+      'holyTotal': 'Tempo rimanente dell’ora: {0}',
+      'nextStage': 'Parte successiva',
+      'catechism': 'Catechismo della Chiesa Cattolica, {0}',
+      'holy_adoration': 'Adorazione',
+      'holy_adorationBody':
+          'La Chiesa adora Cristo nell’Eucaristia sia durante la Messa sia al di fuori di essa. Raccogliti alla sua presenza e offrigli il tuo amore.',
+      'holy_scripture': 'Scrittura',
+      'holy_scriptureBody':
+          'Unisci lettura e preghiera: leggendo la Scrittura ascolti Dio e, pregando, gli parli.',
+      'holyScriptureRef': 'Luca 24, 29; Giovanni 15, 4–5',
+      'holyScriptureAsk':
+          'Quale parola o frase rimane in te? Presentala al Signore.',
+      'holy_silence': 'Silenzio',
+      'holy_silenceBody':
+          'La preghiera contemplativa è un silenzio pieno d’amore. Non devi cercare molte parole. Quando la mente si distrae, torna dolcemente a Gesù.',
+      'holy_intercession': 'Intercessione',
+      'holy_intercessionBody':
+          'Nell’intercessione ti unisci a Gesù, che intercede sempre presso il Padre per tutti. Presentagli gli altri, anche chi ti ha fatto del male.',
+      'inter1':
+          'Per la Chiesa, il Papa, i vescovi, i sacerdoti e tutti coloro che servono.',
+      'inter2':
+          'Per la mia famiglia e i miei amici, e per tutti quelli che mi hanno chiesto di pregare.',
+      'inter3': 'Per i malati, le persone sole, i morenti e i fedeli defunti.',
+      'inter4':
+          'Per la pace, per i governanti e per coloro con cui faccio fatica a vivere in pace.',
+      'myIntentions': 'Le mie intenzioni',
+      'holy_closing': 'Preghiere conclusive',
+      'holy_closingBody':
+          'Ringrazia per quest’ora. L’Amen finale è il nostro «sì» a tutto ciò che abbiamo chiesto. Concludi con queste preghiere, con calma.',
+      'endHoly': 'Interrompere quest’Ora santa',
+      'endHolyBody': 'I progressi di quest’ora verranno cancellati.',
+      'end': 'Interrompi',
+      'holyDone': 'Rendi grazie a Dio. Va’ in pace. Amen.',
     },
   };
 }

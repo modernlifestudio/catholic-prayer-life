@@ -1,3 +1,4 @@
+import '../screens/holy_hour_screen.dart';
 import '../core/strings_170.dart';
 import '../screens/divine_mercy_screen.dart';
 import 'dart:async';
@@ -288,6 +289,13 @@ class HubScreen extends StatelessWidget {
       subtitle: S170.t('chapletSub'),
       locked: !Entitlement.instance.isComplete,
       onTap: () => _push(context, DivineMercyScreen.route(now: now)),
+    ),
+    HubRow(
+      key: const Key('holy-hour-card'),
+      title: S170.t('holyHour'),
+      subtitle: S170.t('holySub'),
+      locked: !Entitlement.instance.isComplete,
+      onTap: () => _push(context, HolyHourScreen.route()),
     ),
     HubRow(
       key: const Key('moment-row'),
