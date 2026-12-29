@@ -5,6 +5,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/intention.dart';
 import '../models/saved_prayer.dart';
+import 'synced_preferences.dart';
 
 /// Small on-device store for what the user chooses. Until [init] has run
 /// (as in widget tests) reads return defaults and writes are ignored.
@@ -46,13 +47,47 @@ class AppStorage {
 
   static void setStr(String key, String? value) {
     setStrQuiet(key, value);
-    _notify(key);
+    if (!SyncedPreferences.owns(key)) _notify(key);
   }
 
   /// 1.2.1: told about every write of user content (iCloud sync listens).
   static void Function(String key)? onWrite;
 
   static void _notify(String key) => onWrite?.call(key);
+
+  static bool _applyingCloud = false;
+
+  /// Applies merged values without starting another sync.
+  static void applyingCloud(void Function() apply) {
+    final bool before = _applyingCloud;
+    _applyingCloud = true;
+    try {
+      apply();
+    } finally {
+      _applyingCloud = before;
+    }
+  }
+
+  static Object? typedValue(String key) => _prefs?.get(key) ?? _mem[key];
+
+  static void _preferenceChanged(String key) {
+    if (!_applyingCloud && SyncedPreferences.owns(key)) _notify(key);
+  }
+
+  static void writeTypedQuiet(String key, Object? value) {
+    _mem[key] = value;
+    if (value == null) {
+      _prefs?.remove(key);
+    } else if (value is bool) {
+      _prefs?.setBool(key, value);
+    } else if (value is int) {
+      _prefs?.setInt(key, value);
+    } else if (value is double) {
+      _prefs?.setDouble(key, value);
+    } else if (value is String) {
+      _prefs?.setString(key, value);
+    }
+  }
 
   /// Writes without telling [onWrite] (used when applying an iCloud merge).
   static void setStrQuiet(String key, String? value) {
@@ -62,6 +97,7 @@ class AppStorage {
     } else {
       _prefs?.setString(key, value);
     }
+    _preferenceChanged(key);
   }
 
   /// Keys currently holding a string value that start with [prefix].
@@ -89,6 +125,7 @@ class AppStorage {
   static void setFlag(String key, bool value) {
     _mem[key] = value;
     _prefs?.setBool(key, value);
+    _preferenceChanged(key);
   }
 
   static int getInt(String key, {int fallback = 0}) =>
@@ -97,6 +134,7 @@ class AppStorage {
   static void setInt(String key, int value) {
     _mem[key] = value;
     _prefs?.setInt(key, value);
+    _preferenceChanged(key);
   }
 
   static DateTime? _ms(Object? v) =>
@@ -106,7 +144,7 @@ class AppStorage {
   static void setOnboardSeen() => _prefs?.setBool(_onboardSeenKey, true);
 
   static bool get sanctuaryOn => _prefs?.getBool(_sanctuaryKey) ?? false;
-  static void setSanctuaryOn(bool on) => _prefs?.setBool(_sanctuaryKey, on);
+  static void setSanctuaryOn(bool on) { _prefs?.setBool(_sanctuaryKey, on); _preferenceChanged(_sanctuaryKey); }
 
   static bool get sanctuaryTipSeen =>
       _prefs?.getBool(_sanctuaryTipKey) ?? false;
@@ -209,6 +247,7 @@ class AppStorage {
   static void setDailyOn(bool on) {
     _mem[_dailyOnKey] = on;
     _prefs?.setBool(_dailyOnKey, on);
+    _preferenceChanged(_dailyOnKey);
   }
 
   static TimeOfDay? get reminderTime {
@@ -225,23 +264,28 @@ class AppStorage {
     _mem[_reminderMinuteKey] = time.minute;
     _prefs?.setInt(_reminderHourKey, time.hour);
     _prefs?.setInt(_reminderMinuteKey, time.minute);
+    _preferenceChanged(_reminderMinuteKey);
   }
 
   /// system, light, or dark. New key. Does not replace reminder or saved data.
   static String get appearance => _prefs?.getString(_appearanceKey) ?? 'system';
 
-  static void setAppearance(String mode) =>
-      _prefs?.setString(_appearanceKey, mode);
+  static void setAppearance(String mode) {
+    _prefs?.setString(_appearanceKey, mode);
+    _preferenceChanged(_appearanceKey);
+  }
 
   /// Null follows the device. Prayer wording is not translated with this.
   static String? get uiLanguage => _prefs?.getString(_uiLanguageKey);
 
   static void setUiLanguage(String? code) {
+    _mem[_uiLanguageKey] = null;
     if (code == null || code.isEmpty) {
       _prefs?.remove(_uiLanguageKey);
     } else {
       _prefs?.setString(_uiLanguageKey, code);
     }
+    _preferenceChanged(_uiLanguageKey);
   }
 
   /// Listen uses the bundled natural-voice recordings where one exists.
@@ -251,8 +295,10 @@ class AppStorage {
 
   static double get speechFactor => _prefs?.getDouble(_speechFactorKey) ?? 1;
 
-  static void setSpeechFactor(double factor) =>
-      _prefs?.setDouble(_speechFactorKey, factor);
+  static void setSpeechFactor(double factor) {
+    _prefs?.setDouble(_speechFactorKey, factor);
+    _preferenceChanged(_speechFactorKey);
+  }
 
   static String? get voiceId => _prefs?.getString(_voiceIdKey);
 

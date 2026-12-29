@@ -359,7 +359,7 @@ class Journeys {
     Map<String, JourneyProgress> data, {
     bool reschedule = true,
   }) {
-    AppStorage.setStrQuiet(
+    AppStorage.setStr(
       storageKey,
       jsonEncode(<String, Object?>{
         for (final MapEntry<String, JourneyProgress> e in data.entries)

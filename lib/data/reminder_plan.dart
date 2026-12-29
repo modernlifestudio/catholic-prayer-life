@@ -1112,8 +1112,8 @@ class ReminderPlanner {
   }
 }
 
-/// Reads and writes the reminder choices. Everything stays on this device
-/// (never synced): times as "h:m", switches as flags.
+/// Reads and writes the reminder choices. Synced through the user's own
+/// iCloud since 1.5.0: times as "h:m", switches as flags.
 class ReminderStore {
   const ReminderStore._();
 

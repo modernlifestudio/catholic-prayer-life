@@ -261,7 +261,7 @@ class NovenaCatalogue {
   }
 
   static void _store(Set<String> s, {bool reschedule = true}) {
-    AppStorage.setStrQuiet(storageKey, s.isEmpty ? null : jsonEncode(s.toList()));
+    AppStorage.setStr(storageKey, s.isEmpty ? null : jsonEncode(s.toList()));
     Journeys.changes.value++;
     if (reschedule) unawaited(NotificationService.instance.reschedule());
   }

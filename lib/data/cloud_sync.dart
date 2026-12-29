@@ -9,6 +9,10 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
 import 'app_storage.dart';
+import 'synced_preferences.dart';
+import 'intention_reminders.dart';
+import 'saints_catalog.dart';
+import 'journeys.dart';
 
 /// 1.2.1: keeps the user's own prayer life in their own iCloud, through
 /// Apple's iCloud key-value store (NSUbiquitousKeyValueStore), so it comes
@@ -279,6 +283,78 @@ class _KeyValueCollection extends SyncCollection {
   }
 }
 
+class _PreferencesCollection extends SyncCollection {
+  const _PreferencesCollection(this.name, this.types);
+
+  @override
+  final String name;
+  final Map<String, String> types;
+
+  @override
+  Map<String, String> read() => SyncedPreferences.read(types);
+
+  @override
+  void write(Map<String, String> records, List<String> order) =>
+      SyncedPreferences.write(types, records);
+}
+
+class _FavouriteSaintsCollection extends SyncCollection {
+  const _FavouriteSaintsCollection();
+
+  @override
+  String get name => 'favouritesaints';
+
+  @override
+  Map<String, String> read() => <String, String>{
+    for (final String id in SaintsCatalog.favouriteIds()) id: '1',
+  };
+
+  @override
+  void write(Map<String, String> records, List<String> order) {
+    final List<String> ids = records.keys.toList()..sort();
+    AppStorage.setStrQuiet(
+      SaintsCatalog.favouritesKey,
+      ids.isEmpty ? null : jsonEncode(ids),
+    );
+  }
+}
+
+class _JourneysCollection extends SyncCollection {
+  const _JourneysCollection();
+
+  @override
+  String get name => 'journeys';
+
+  @override
+  Map<String, String> read() {
+    final String? raw = AppStorage.getStr(Journeys.storageKey);
+    if (raw == null) return <String, String>{};
+    try {
+      final Object? o = jsonDecode(raw);
+      if (o is! Map) return <String, String>{};
+      return <String, String>{
+        for (final MapEntry<dynamic, dynamic> e in o.entries)
+          if (e.key is String && e.value != null)
+            e.key as String: jsonEncode(e.value),
+      };
+    } catch (_) {
+      return <String, String>{};
+    }
+  }
+
+  @override
+  void write(Map<String, String> records, List<String> order) {
+    AppStorage.setStrQuiet(
+      Journeys.storageKey,
+      jsonEncode(<String, Object?>{
+        for (final MapEntry<String, String> e in records.entries)
+          e.key: jsonDecode(e.value),
+      }),
+    );
+    Journeys.changes.value++;
+  }
+}
+
 /// The native side (ios/Runner/AppDelegate.swift, "prayerlife/icloud").
 abstract class CloudStore {
   /// Values for [keys]; a missing key is absent. Throws if unavailable.
@@ -385,6 +461,16 @@ class CloudSync extends ChangeNotifier {
       final Object? id = d['id'];
       return id is String && id.isNotEmpty ? id : null;
     }),
+    _JsonListCollection('intentionreminders', IntentionReminders.storageKey, (
+      Map<String, dynamic> r,
+    ) {
+      final IntentionReminderItem? item = IntentionReminderItem.fromJson(r);
+      return item?.name.trim().toLowerCase();
+    }),
+    const _PreferencesCollection('settings', SyncedPreferences.settings),
+    const _PreferencesCollection('reminders', SyncedPreferences.reminders),
+    const _FavouriteSaintsCollection(),
+    const _JourneysCollection(),
     _JsonListCollection('journal', 'journal_v1', (Map<String, dynamic> e) {
       final Object? at = e['at'];
       final Object? text = e['text'];
@@ -422,6 +508,10 @@ class CloudSync extends ChangeNotifier {
       key == PersonalDates.key ||
       key == SpiritualDays.key ||
       key == PrayWithMe.key ||
+      key == IntentionReminders.storageKey ||
+      key == SaintsCatalog.favouritesKey ||
+      key == Journeys.storageKey ||
+      SyncedPreferences.owns(key) ||
       _kv.owns(key);
 
   CloudStore? _store;

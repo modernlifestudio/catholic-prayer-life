@@ -352,7 +352,7 @@ void main() {
       s.debugStop();
     });
 
-    test('sync keys only cover user content, not settings or purchases', () {
+    test('sync keys cover user content and settings, not purchases', () {
       expect(CloudSync.isSyncedKey('saved_prayers'), isTrue);
       expect(CloudSync.isSyncedKey('intentions'), isTrue);
       expect(CloudSync.isSyncedKey('journal_v1'), isTrue);
@@ -360,7 +360,8 @@ void main() {
       expect(CloudSync.isSyncedKey('icat:Mum'), isTrue);
       expect(CloudSync.isSyncedKey('irefl:Mum'), isTrue);
       expect(CloudSync.isSyncedKey('family_names'), isTrue);
-      expect(CloudSync.isSyncedKey('ui_language'), isFalse);
+      expect(CloudSync.isSyncedKey('ui_language'), isTrue);
+      expect(CloudSync.isSyncedKey('icloud_sync_on'), isFalse);
       expect(CloudSync.isSyncedKey('upgrade_shown_day'), isFalse);
       expect(CloudSync.isSyncedKey('complete_purchase'), isFalse);
     });

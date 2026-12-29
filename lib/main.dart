@@ -165,6 +165,27 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
     }
     if (changed.contains('journal')) Journal.instance.reload();
     if (changed.contains('kv') || changed.contains('intentions')) _rebuildAll();
+    const Set<String> preferenceChanges = <String>{
+      'settings',
+      'reminders',
+      'intentionreminders',
+      'candledays',
+      'favouritesaints',
+      'journeys',
+    };
+    if (changed.contains('settings')) {
+      AppRefresh.bump();
+    } else if (changed.any(preferenceChanges.contains)) {
+      _rebuildAll();
+    }
+    const Set<String> reminderChanges = <String>{
+      'settings',
+      'reminders',
+      'intentionreminders',
+      'intentions',
+      'journeys',
+    };
+    if (changed.any(reminderChanges.contains)) unawaited(_topUpSchedule());
   }
 
   String? _trialSignature;
@@ -199,6 +220,7 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
       // A date change rebuilds everything (and pushes the watch) itself.
       if (!DayClock.instance.check()) _pushWatch();
       _onResumeReminders();
+      unawaited(CloudSync.instance.syncNow());
     }
   }
 
