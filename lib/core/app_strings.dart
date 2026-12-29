@@ -1,3 +1,4 @@
+import 'email_strings.dart';
 import 's12.dart';
 import '../v12/strings.dart';
 import 'day_math.dart';
@@ -421,24 +422,26 @@ class AppStrings {
   static String get privacyPolicyText =>
       _legal('privacyPolicyText', "Privacy Policy – Catholic Prayer Life");
   static String get effective => _legal('effective', "Effective date:");
-  static String get date => _legal('date', " December 6, 2026");
-  static String get personalInformation => _legal(
-    'personalInformation',
-    "Catholic Prayer Life (the App) is published by Modern Life (we, us, our). This policy explains how the App handles your information. In short: we do not collect your personal information.",
-  );
+  static String get date => _legal('date', " December 29, 2026");
+  static String get personalInformation =>
+      EmailStrings.t('publisher');
 
   static String get summary => _legal('summary', "Summary");
-  static String get summaryText => _legal(
+  static String get _originalSummaryText => _legal(
     'summaryText',
     "- The App does not require an account or sign-in.\n- We do not collect, store on our servers, sell, or share your personal information.\n- The App contains no advertising, analytics, or tracking.\n- Everything you create in the App stays on your device and, if Sync with iCloud is on, in your own iCloud account.",
   );
 
+  static String get summaryText {
+    final List<String> lines = _originalSummaryText.split('\n');
+    if (lines.length > 1) lines[1] = '- ${EmailStrings.t('privacy')}';
+    return lines.join('\n');
+  }
+
   static String get informationCollect =>
       _legal('informationCollect', "Information we collect");
-  static String get informationText => _legal(
-    'informationText',
-    "We do not collect any personal information through the App.",
-  );
+  static String get informationText =>
+      '${EmailStrings.t('privacy')}\n\n${EmailStrings.t('privacyDetail')}';
 
   static String get informationStored =>
       _legal('informationStored', "Information stored on your device");
@@ -508,30 +511,25 @@ class AppStrings {
   );
 
   static String get thirdParty => _legal('thirdParty', "Third-party services");
-  static String get thirdPartyText => _legal(
+  static String get _originalThirdPartyText => _legal(
     'thirdPartyText',
-    "The App does not include third-party advertising, analytics, or tracking services. On its own, it connects to the internet for only two small checks, each at most once a day: to tell you when a new version is available, it asks the Apple App Store for the latest version number; and to keep the Pope's monthly prayer intentions up to date, it downloads a public file (intentions.json) from our website, modernlife.studio. Like any web request, this download lets modernlife.studio see your device's IP address. No personal data is sent, and nothing you enter in the App leaves your device.",
+    "The App does not include third-party advertising, analytics, or tracking services. On its own, it connects to the internet for only two small checks, each at most once a day: to tell you when a new version is available, it asks the Apple App Store for the latest version number; and to keep the Pope's monthly prayer intentions up to date, it downloads a public file (intentions.json) from our website, modernlife.studio. Like any web request, this download lets modernlife.studio see your device's IP address.",
   );
 
   static String get childrenPrivacy =>
       _legal('childrenPrivacy', "Children's privacy");
-  static String get childrenPrivacyText => _legal(
-    'childrenPrivacyText',
-    "The App does not collect personal information from anyone, including children under 13 (or the applicable age in your country).",
-  );
+  static String get thirdPartyText =>
+      '$_originalThirdPartyText ${EmailStrings.t('thirdParty')}';
+
+  static String get childrenPrivacyText => EmailStrings.t('children');
 
   static String get yourRights => _legal('yourRights', "Your rights");
-  static String get yourRightsText => _legal(
-    'yourRightsText',
-    "Because we do not collect or hold your personal information, there is no personal data on our side to access, correct, or delete. You can delete everything the App stores at any time by removing items within the App or by deleting the App from your device. If you have a privacy question or request, contact us using the details below.",
-  );
+  static String get yourRightsText =>
+      EmailStrings.t('rights');
 
   static String get internationalUser =>
       _legal('internationalUser', "International users");
-  static String get internationalUserText => _legal(
-    'internationalUserText',
-    "The App works the same way worldwide. Because your information stays on your device, it is not transferred internationally by us.",
-  );
+  static String get internationalUserText => EmailStrings.t('international');
 
   static String get changesPolicy =>
       _legal('changesPolicy', "Changes to this policy");

@@ -39,6 +39,9 @@ import '../widgets/back_button_row.dart';
 import '../widgets/eyebrow_label.dart';
 import '../widgets/home_indicator.dart';
 import '../widgets/settings_row.dart';
+import '../widgets/email_updates.dart';
+import '../core/email_strings.dart';
+import '../data/email_updates.dart';
 import '../widgets/text_size_stepper.dart';
 import '../v12/extras.dart';
 import '../v12/strings.dart';
@@ -343,6 +346,23 @@ class _SettingsScreenState extends State<SettingsScreen> {
                             ),
                           ),
                         ],
+                      ),
+                    ),
+                    ValueListenableBuilder<int>(
+                      valueListenable: EmailUpdates.changes,
+                      builder: (BuildContext context, int value, Widget? child) =>
+                          SettingsRow(
+                        EmailStrings.t('title'),
+                        key: const Key('email-updates-row'),
+                        subtitle: EmailUpdates.subscribed
+                            ? EmailStrings.t('subscribed')
+                            : null,
+                        trailing: const SettingsChevron(),
+                        onTap: () => Navigator.of(context).push(
+                          MaterialPageRoute<void>(
+                            builder: (_) => const EmailUpdatesScreen(),
+                          ),
+                        ),
                       ),
                     ),
                     SettingsRow(

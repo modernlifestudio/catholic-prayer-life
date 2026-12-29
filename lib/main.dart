@@ -123,6 +123,7 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
   /// top up the reminder schedule.
   void _onNewDay() {
     Trial.instance.checkClock();
+    AppAnalytics.recordSession(DayClock.instance.now());
     _rebuildAll();
     _topUpSchedule();
   }

@@ -217,6 +217,7 @@ class NotificationPrompts {
     }
     if (GrowthSession.notificationPromptShown) return false;
     if (GrowthSession.reviewPromptShown) return false;
+    if (GrowthSession.emailPromptShown) return false;
     if (automaticOffers >= maxAutomaticOffers) return false;
     return true;
   }

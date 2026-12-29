@@ -3,10 +3,10 @@
     "name": "Catholic Prayer Life",
     "slug": "catholic-prayer-life",
     "owner": "modernlifestudio",
-    "version": "1.2.8",
+    "version": "1.2.9",
     "ios": {
       "bundleIdentifier": "com.modernlife.catholicPrayer",
-      "buildNumber": "28",
+      "buildNumber": "29",
       "entitlements": {
         "com.apple.developer.ubiquity-kvstore-identifier": "$(TeamIdentifierPrefix)$(CFBundleIdentifier)"
       }

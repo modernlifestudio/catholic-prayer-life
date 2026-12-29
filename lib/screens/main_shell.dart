@@ -3,6 +3,7 @@ import 'package:flutter/services.dart' show SystemNavigator;
 
 import '../core/app_colors.dart';
 import '../widgets/app_tab_bar.dart';
+import '../data/email_updates.dart';
 import 'find_screen.dart';
 import 'saved_screen.dart';
 import 'search_screen.dart';
@@ -42,11 +43,21 @@ class MainShell extends StatefulWidget {
 }
 
 class _MainShellState extends State<MainShell> {
-  int _index = MainShell.todayTab;
+  int _selectedIndex = MainShell.todayTab;
+  int get _index => _selectedIndex;
+  set _index(int value) {
+    _selectedIndex = value;
+    final bool visible = value == MainShell.todayTab;
+    if (EmailUpdates.todayTabVisible != visible) {
+      EmailUpdates.todayTabVisible = visible;
+      EmailUpdates.changed();
+    }
+  }
 
   @override
   void initState() {
     super.initState();
+    EmailUpdates.todayTabVisible = true;
     MainShell.tabRequest.addListener(_onTabRequest);
     WidgetsBinding.instance.addPostFrameCallback((_) => _onTabRequest());
   }

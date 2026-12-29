@@ -35,6 +35,7 @@ import 'settings_screen.dart';
 import '../data/app_storage.dart';
 import '../data/content_l10n.dart';
 import '../data/review_prompt.dart';
+import '../widgets/email_updates.dart';
 import '../data/app_update.dart';
 import '../data/intentions_feed.dart';
 import '../widgets/paywall_sheet.dart';
@@ -322,6 +323,7 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
                         _needs(),
                         const SizedBox(height: AppSpacing.gap12),
                         _intentionsBox(),
+                        EmailUpdatesPrompt(now: widget.now),
                         const SizedBox(height: AppSpacing.gap32),
                         DailyCompanionSection(now: _now),
                         const SizedBox(height: AppSpacing.gap24),

@@ -4,6 +4,7 @@ import 'package:in_app_review/in_app_review.dart';
 
 import '../core/entitlement.dart';
 import 'app_analytics.dart';
+import 'email_updates.dart';
 import 'app_storage.dart';
 import 'growth_session.dart';
 import 'speech_service.dart';
@@ -44,7 +45,9 @@ List<DateTime> reviewRequests() {
 
 void _recordReviewRequest(DateTime now) {
   final List<DateTime> all = reviewRequests()..add(now);
-  final List<DateTime> kept = all.length > 12 ? all.sublist(all.length - 12) : all;
+  final List<DateTime> kept = all.length > 12
+      ? all.sublist(all.length - 12)
+      : all;
   AppStorage.setStr(
     reviewRequestsKey,
     jsonEncode(<int>[for (final DateTime d in kept) d.millisecondsSinceEpoch]),
@@ -75,8 +78,7 @@ bool reviewShouldAsk({
   if (firstSession || onboarding) return false;
   if (completedPrayers < (warmMoment ? 2 : 3)) return false;
   if (distinctDays < reviewMinDistinctDays) return false;
-  final List<DateTime> history = requests ??
-      <DateTime>[?lastAsked];
+  final List<DateTime> history = requests ?? <DateTime>[?lastAsked];
   DateTime? latest = lastAsked;
   for (final DateTime r in history) {
     if (latest == null || r.isAfter(latest)) latest = r;
@@ -106,7 +108,9 @@ bool recordPrayerFinished(
       '${now.year.toString().padLeft(4, '0')}-${now.month.toString().padLeft(2, '0')}-${now.day.toString().padLeft(2, '0')}';
   final List<String> days = <String>[...AppStorage.reviewDays];
   if (!days.contains(day)) days.add(day);
-  AppStorage.setReviewDays(days.length > 14 ? days.sublist(days.length - 14) : days);
+  AppStorage.setReviewDays(
+    days.length > 14 ? days.sublist(days.length - 14) : days,
+  );
   final int completed = AppStorage.reviewCompleted + 1;
   AppStorage.setReviewCompleted(completed);
   // Never in the same session as a paywall view or a purchase, in the first
@@ -151,7 +155,17 @@ void recordNovenaDayPrayed(DateTime now, {required int day}) =>
 
 /// Called when the home screen becomes visible again.
 Future<void> maybeAskOnHome(DateTime now) async {
+  GrowthSession.prepareReviewPriority(now);
+  if (GrowthSession.reviewHasPriority(now) &&
+      AppStorage.getStr(GrowthSession.reviewPriorityKey) ==
+          GrowthSession.dayKey(now)) {
+    reviewPending = true;
+  }
   if (!reviewPending) return;
+  if (GrowthSession.emailShownOn(now)) {
+    GrowthSession.deferReview(now);
+    return;
+  }
   // Only one prompt per session: if the reminder invitation was already
   // offered, keep the review for a later session.
   if (GrowthSession.promptShownThisSession) return;
@@ -174,8 +188,16 @@ Future<void> maybeAskOnHome(DateTime now) async {
 }
 
 Future<void> requestNativeReview(DateTime now) async {
+  if (GrowthSession.emailShownOn(now)) {
+    reviewPending = true;
+    GrowthSession.deferReview(now);
+    return;
+  }
+  AppStorage.setStrQuiet(GrowthSession.reviewDayKey, GrowthSession.dayKey(now));
+  GrowthSession.clearDeferredReview();
   _recordReviewRequest(now);
   GrowthSession.markReviewPromptShown();
+  EmailUpdates.changed();
   AppAnalytics.track(
     'review_prompt_requested',
     AnalyticsCategory.engagement,
