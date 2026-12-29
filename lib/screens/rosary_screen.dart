@@ -1,3 +1,5 @@
+import '../data/review_prompt.dart';
+import '../data/prayer_year.dart';
 import 'package:flutter/material.dart';
 
 import '../core/app_colors.dart';
@@ -27,12 +29,14 @@ class _RosaryScreenState extends State<RosaryScreen> {
   late List<RosaryStep> _steps = Rosary.steps(_set);
   int _i = 0;
   bool _done = false;
+  bool _recorded = false;
 
   void _choose(MysterySet set) => setState(() {
     _set = set;
     _steps = Rosary.steps(set);
     _i = 0;
     _done = false;
+    _recorded = false;
   });
 
   void _next() => setState(() {
@@ -40,6 +44,12 @@ class _RosaryScreenState extends State<RosaryScreen> {
       _i++;
     } else {
       _done = true;
+      if (!_recorded) {
+        _recorded = true;
+        final DateTime now = widget.now ?? DateTime.now();
+        PrayerYear.record(YearActivity.rosary, now);
+        recordCompletion(now, speaking: false);
+      }
     }
   });
 

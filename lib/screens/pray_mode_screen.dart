@@ -1,3 +1,4 @@
+import '../data/prayer_year.dart';
 import 'dart:async';
 
 import 'package:flutter/material.dart';
@@ -170,6 +171,11 @@ class _PrayModeScreenState extends State<PrayModeScreen>
     _tick = null;
     // Counts towards the native review prompt, which is only ever shown on
     // the return to the home screen, never here.
+    PrayerYear.record(
+      YearActivity.prayer,
+      DateTime.now(),
+      prayerId: PrayerYear.prayerId(widget.prayer),
+    );
     recordCompletion(
       DateTime.now(),
       speaking: SpeechService.instance.isSpeaking,

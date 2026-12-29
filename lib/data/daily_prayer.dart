@@ -1,3 +1,4 @@
+import 'prayer_year.dart';
 import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
@@ -518,10 +519,17 @@ class DailyPrayerService {
     DateTime? at,
   }) {
     final DateTime when = at ?? DateTime.now();
+    PrayerYear.ensureStarted(when);
     final List<PrayerCompletionRecord> list = completionHistory();
     list.insert(
       0,
       PrayerCompletionRecord(id: id, title: title, kind: kind, at: when),
+    );
+    PrayerYear.record(
+      kind == 'prayer' || kind == 'programme'
+          ? YearActivity.prayer
+          : YearActivity.daily,
+      when,
     );
     final List<PrayerCompletionRecord> trimmed =
         list.length > maxHistory ? list.sublist(0, maxHistory) : list;

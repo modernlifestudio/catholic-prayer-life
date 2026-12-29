@@ -1,3 +1,4 @@
+import '../data/prayer_year.dart';
 import 'package:flutter/material.dart';
 import '../data/unlock_moments.dart';
 import '../widgets/complete_gate.dart';
@@ -653,6 +654,11 @@ class _PrayerDetailScreenState extends State<PrayerDetailScreen>
         n.metrics.extentAfter < 48) {
       final String key = prayer.bookId ?? prayer.title;
       if (_completedHere.add(key)) {
+        PrayerYear.record(
+          YearActivity.prayer,
+          DateTime.now(),
+          prayerId: PrayerYear.prayerId(prayer),
+        );
         recordCompletion(DateTime.now(), speaking: _speaking);
         UpgradePrompt.recordPrayerRead(DateTime.now());
       }

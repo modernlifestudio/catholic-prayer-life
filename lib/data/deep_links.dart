@@ -185,6 +185,7 @@ class DeepLinks {
       case 'programmes':
       case 'examen':
       case 'learn-by-heart':
+      case 'prayer-year':
       case 'holy-hour':
       case 'divine-mercy':
       case 'collections':

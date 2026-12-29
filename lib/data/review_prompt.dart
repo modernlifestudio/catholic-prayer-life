@@ -1,3 +1,4 @@
+import 'prayer_year.dart';
 import 'dart:convert';
 
 import 'package:in_app_review/in_app_review.dart';
@@ -146,12 +147,16 @@ void recordCompletion(
 }
 
 /// Lighting a candle for an intention also counts as using the app.
-void recordCandleLit(DateTime now) =>
-    recordCompletion(now, speaking: false, warmMoment: true);
+void recordCandleLit(DateTime now) {
+  PrayerYear.record(YearActivity.candle, now);
+  recordCompletion(now, speaking: false, warmMoment: true);
+}
 
 /// "I prayed today's novena" (days 1 to 9). It counts as one completion.
-void recordNovenaDayPrayed(DateTime now, {required int day}) =>
-    recordCompletion(now, speaking: false, warmMoment: day >= 9);
+void recordNovenaDayPrayed(DateTime now, {required int day}) {
+  PrayerYear.record(YearActivity.novena, now);
+  recordCompletion(now, speaking: false, warmMoment: day >= 9);
+}
 
 /// Called when the home screen becomes visible again.
 Future<void> maybeAskOnHome(DateTime now) async {

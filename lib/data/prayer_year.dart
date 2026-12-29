@@ -1,3 +1,4 @@
+import '../models/prayer.dart';
 import 'dart:convert';
 
 import 'app_storage.dart';
@@ -79,6 +80,8 @@ class PrayerYear {
       _write(r.at, daily ? YearActivity.daily : YearActivity.prayer);
     }
   }
+
+  static String prayerId(Prayer p) => p.bookId ?? 'title:${p.title}';
 
   static void record(
     YearActivity activity,

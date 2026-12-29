@@ -1,3 +1,6 @@
+import '../widgets/practice_170.dart';
+import '../core/strings_170.dart';
+import 'prayer_year_screen.dart';
 import 'package:flutter/material.dart';
 
 import '../core/app_colors.dart';
@@ -218,6 +221,16 @@ class _PrayerJourneyScreenState extends State<PrayerJourneyScreen> {
                         ),
                       ],
                     ),
+                  ),
+                  const SizedBox(height: 12),
+                  Entry170(
+                    key: const Key('prayer-year-card'),
+                    title: S170.t('yearTitle'),
+                    subtitle: S170.t('yearSub'),
+                    onTap: () => Navigator.of(
+                      context,
+                      rootNavigator: true,
+                    ).push(PrayerYearScreen.route(now: widget.now)),
                   ),
                   const SizedBox(height: 12),
                   PrayerDaysCard(

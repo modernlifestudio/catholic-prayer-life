@@ -1,3 +1,4 @@
+import 'screens/prayer_year_screen.dart';
 import 'screens/holy_hour_screen.dart';
 import 'screens/divine_mercy_screen.dart';
 import 'screens/prayer_collections_screen.dart';
@@ -347,6 +348,7 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
           'journey' => PrayerJourneyScreen.route(),
           'examen' => ExamenScreen.route(),
           'learn-by-heart' => LearnPrayersScreen.route(),
+          'prayer-year' => PrayerYearScreen.route(),
           'holy-hour' => HolyHourScreen.route(),
           'divine-mercy' => DivineMercyScreen.route(),
           'collections' => PrayerCollectionsScreen.route(),
