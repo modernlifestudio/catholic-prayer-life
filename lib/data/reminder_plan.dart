@@ -19,6 +19,7 @@ import 'daily_prayer.dart';
 import 'guided_programmes.dart';
 import 'intention_reminders.dart';
 import 'journeys.dart';
+import '../novenas/novena_catalogue.dart';
 import '../core/day_math.dart';
 import '../core/journey_text.dart';
 import 'liturgical_calendar.dart';
@@ -35,6 +36,7 @@ enum ReminderKind {
   oneOff,
   novena,
   journey,
+  novenaStart,
   personal,
   feast,
   morning,
@@ -105,6 +107,10 @@ class ReminderIds {
   /// Used only by the debug "fire a test reminder" helper.
   static const int test = 9999;
 
+  /// Additional catalogue novena reminders. 12000 to 12099 is reserved for Saintle.
+  static const int novenaStartOverflow = 13000;
+  static const int catalogueNovena = NovenaCatalogue.dailyBase;
+
   /// Size of every id range.
   static const int rangeSize = 100;
 
@@ -132,6 +138,7 @@ class ReminderIds {
     ReminderKind.intentionSpecific => intentionSpecific,
     ReminderKind.reengage => reengage,
     ReminderKind.journey => journey,
+    ReminderKind.novenaStart => novenaStartOverflow,
   };
 
   static bool isLegacyOneOff(int id) =>
@@ -139,8 +146,15 @@ class ReminderIds {
 
   /// The kind an id belongs to, or null for ids the app does not manage.
   static ReminderKind? kindOf(int id) {
+    if (id >= novenaStartOverflow && id < novenaStartOverflow + rangeSize) {
+      return ReminderKind.novenaStart;
+    }
+    if (id >= catalogueNovena && id < catalogueNovena + rangeSize) {
+      return ReminderKind.journey;
+    }
     for (final ReminderKind k in ReminderKind.values) {
       if (k == ReminderKind.journey && id == test) continue;
+      if (k == ReminderKind.novenaStart) continue;
       final int base = baseFor(k);
       if (id >= base && id < base + rangeSize) return k;
     }
@@ -297,6 +311,7 @@ class ReminderSettings {
     this.middayCompletedToday = false,
     this.eveningCompletedToday = false,
     this.journeys = const <JourneyReminder>[],
+    this.novenaFeastStarts = const <String>{},
   });
 
   final int? morningMinute;
@@ -338,6 +353,7 @@ class ReminderSettings {
   final List<IntentionReminderItem> intentionReminders;
   final bool reengagementOn;
   final List<JourneyReminder> journeys;
+  final Set<String> novenaFeastStarts;
   final bool dailyCompletedToday;
   final bool morningCompletedToday;
   final bool middayCompletedToday;
@@ -398,6 +414,7 @@ class ReminderSettings {
           reengagementOn,
           intentionReminders.isNotEmpty,
           journeys.isNotEmpty,
+          novenaFeastStarts.isNotEmpty,
         ].where((bool b) => b).length;
 }
 
@@ -857,6 +874,15 @@ class ReminderPlanner {
         );
       }
     }
+    if (s.novenaFeastStarts.isNotEmpty) {
+      final List<NovenaStartReminder> starts = NovenaCatalogue.startReminders(
+        now: now,
+        chosen: s.novenaFeastStarts,
+      );
+      for (final NovenaStartReminder r in starts.take(12)) {
+        add(ReminderKind.novenaStart, r.when, r.title, r.body, r.payload);
+      }
+    }
     return out;
   }
 
@@ -907,6 +933,10 @@ class ReminderPlanner {
         }
         if (movedAway) continue;
       }
+      if (r.kind == ReminderKind.novenaStart &&
+          !DayMath.sameDay(when, r.when)) {
+        continue;
+      }
       final String dedup =
           '${r.kind.name}|${when.year}-${when.month}-${when.day}|${when.hour}:${when.minute}|${r.payload}';
       if (!seenKeys.add(dedup)) continue;
@@ -948,9 +978,24 @@ class ReminderPlanner {
         capped.where((PlannedReminder r) => !reservedKind(r)).toList()
           ..sort(_byTimeThenPriority);
     final int room = budget.clamp(0, maxPending);
+    // Keep the next few feast-start reminders even when daily reminders fill
+    // the rolling schedule.
+    final List<PlannedReminder> feastStarts = <PlannedReminder>[
+      for (final PlannedReminder r in rest)
+        if (r.kind == ReminderKind.novenaStart) r,
+    ];
+    final int feastRoom = (room - reserved.length).clamp(0, room);
+    final List<PlannedReminder> keptStarts = feastStarts
+        .take(feastRoom < 3 ? feastRoom : 3)
+        .toList();
+    rest.removeWhere(
+      (PlannedReminder r) =>
+          keptStarts.any((PlannedReminder k) => identical(k, r)),
+    );
     final List<PlannedReminder> chosen = <PlannedReminder>[
       ...reserved.take(room),
-      ...rest.take((room - reserved.length).clamp(0, room)),
+      ...keptStarts,
+      ...rest.take((room - reserved.length - keptStarts.length).clamp(0, room)),
     ]..sort(_byTimeThenPriority);
 
     // The journey reminder takes the place of the ordinary daily reminder
@@ -969,6 +1014,9 @@ class ReminderPlanner {
     final Map<String, int> journeyNext = <String, int>{};
     final List<PlannedReminder> out = <PlannedReminder>[];
     for (final PlannedReminder r in chosen) {
+      if (r.kind == ReminderKind.novenaStart) {
+        continue;
+      }
       if (r.kind == ReminderKind.journey) {
         JourneyDefinition? d;
         for (final JourneyReminder j in s.journeys) {
@@ -977,6 +1025,14 @@ class ReminderPlanner {
         if (d == null) continue;
         final int n = journeyNext[d.id] ?? 0;
         if (n >= d.reminderCapacity) continue;
+        if (NovenaCatalogue.forJourney(d.id) != null) {
+          final int shared = journeyNext['__catalogue__'] ?? 0;
+          if (shared >= NovenaCatalogue.dailyCapacity) continue;
+          journeyNext['__catalogue__'] = shared + 1;
+          journeyNext[d.id] = n + 1;
+          out.add(r.copyWith(id: NovenaCatalogue.dailyBase + shared));
+          continue;
+        }
         journeyNext[d.id] = n + 1;
         out.add(r.copyWith(id: d.reminderBase + n));
         continue;
@@ -985,6 +1041,22 @@ class ReminderPlanner {
       next[r.kind] = n + 1;
       out.add(r.copyWith(id: ReminderIds.baseFor(r.kind) + n));
     }
+    final Set<int> used = <int>{for (final PlannedReminder r in out) r.id};
+    final List<int> startIds = <int>[
+      for (int id = 9900; id <= 9919; id++)
+        if (!used.contains(id)) id,
+      for (int i = 0; i < ReminderIds.rangeSize; i++)
+        ReminderIds.novenaStartOverflow + i,
+    ];
+    int startIndex = 0;
+    bool addedStart = false;
+    for (final PlannedReminder r in chosen) {
+      if (r.kind != ReminderKind.novenaStart) continue;
+      if (startIndex >= startIds.length) break;
+      out.add(r.copyWith(id: startIds[startIndex++]));
+      addedStart = true;
+    }
+    if (addedStart) out.sort(_byTimeThenPriority);
     return out;
   }
 }
@@ -1201,6 +1273,7 @@ class ReminderStore {
     return ReminderSettings(
       masterOn: masterOn,
       journeys: Journeys.reminders(),
+      novenaFeastStarts: NovenaCatalogue.selected,
       pausedUntil: pausedUntil,
       dailyPrayerMinute: dailyPrayerOn ? dailyPrayerMinute : null,
       scriptureMinute: scriptureOn ? scriptureMinute : null,
@@ -1280,6 +1353,7 @@ class ReminderStore {
     }
     setNovena(null);
     Journeys.allRemindersOff();
+    NovenaCatalogue.clearReminders();
     setOneOffs(<OneOffReminder>[]);
     PersonalDates.allRemindersOff();
   }

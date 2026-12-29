@@ -7,6 +7,9 @@ import '../core/day_clock.dart';
 import '../core/journey_text.dart';
 import '../data/journeys.dart';
 import '../screens/journey_screen.dart';
+import '../screens/novena_catalogue_screen.dart';
+import '../novenas/novena_catalogue.dart';
+import '../novenas/novena_strings.dart';
 import 'app_card.dart';
 import 'eyebrow_label.dart';
 
@@ -65,6 +68,67 @@ class JourneysSection extends StatelessWidget {
             const SizedBox(height: AppSpacing.gap8),
             for (final JourneyDefinition d in Journeys.all)
               if (!d.isHidden(at)) _entry(context, d, at),
+            const SizedBox(height: AppSpacing.gap8),
+            for (final JourneyProgress p in Journeys.active)
+              if (NovenaCatalogue.forJourney(p.journeyId) != null)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: AppSpacing.gap8),
+                  child: AppCard(
+                    key: Key('pray-journey-${p.journeyId}'),
+                    onTap: () => JourneyScreen.open(context, p.journeyId),
+                    child: Row(
+                      children: <Widget>[
+                        Expanded(
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: <Widget>[
+                              Text(
+                                JourneyText.resolve(
+                                  Journeys.byId(p.journeyId)!.title,
+                                ),
+                                style: AppTextStyles.rowTitle,
+                              ),
+                              const SizedBox(height: AppSpacing.gap4),
+                              Text(
+                                journeyStatus(p, at),
+                                style: AppTextStyles.secondary,
+                              ),
+                            ],
+                          ),
+                        ),
+                        Icon(Icons.chevron_right, color: AppColors.inkSoft),
+                      ],
+                    ),
+                  ),
+                ),
+            AppCard(
+              key: const Key('pray-all-novenas'),
+              onTap: () => Navigator.of(
+                context,
+                rootNavigator: true,
+              ).push(NovenaCatalogueScreen.route()),
+              child: Row(
+                children: <Widget>[
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: <Widget>[
+                        Text(
+                          NovenaStrings.t('catalogue'),
+                          style: AppTextStyles.rowTitle,
+                        ),
+                        const SizedBox(height: AppSpacing.gap4),
+                        Text(
+                          NovenaStrings.t('subtitle'),
+                          style: AppTextStyles.secondary,
+                        ),
+                      ],
+                    ),
+                  ),
+                  Icon(Icons.chevron_right, color: AppColors.inkSoft),
+                ],
+              ),
+            ),
           ],
         );
       },

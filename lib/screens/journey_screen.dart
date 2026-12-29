@@ -20,6 +20,8 @@ import '../widgets/app_snack_bar.dart';
 import '../widgets/app_switch.dart';
 import '../widgets/primary_button.dart';
 import 'reminders_screen.dart';
+import '../novenas/novena_catalogue.dart';
+import 'novena_catalogue_screen.dart';
 
 /// Shared by every journey, so a new journey needs no new screen.
 class JourneyScreen extends StatefulWidget {
@@ -709,7 +711,11 @@ class _JourneyScreenState extends State<JourneyScreen> {
               padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: body,
+                children: <Widget>[
+                  ...body,
+                  if (NovenaCatalogue.forJourney(d.id) case final NovenaEntry n)
+                    NovenaFeastDetails(novena: n),
+                ],
               ),
             ),
           ),

@@ -1,4 +1,5 @@
 import '../models/section.dart';
+import '../novenas/novena_catalogue.dart';
 import 'prayer_repository.dart';
 
 enum LinkKind {
@@ -137,7 +138,11 @@ class DeepLinks {
       // 1.3.0: guided journeys. The single-segment 'journey' route is the
       // earlier prayer journey and stays as it was.
       case 'journeys':
-        if (seg.length == 2 && (seg[1] == 'novena' || seg[1] == 'lent')) {
+        if (seg.length == 2 &&
+            (seg[1] == 'novena' ||
+                seg[1] == 'lent' ||
+                seg[1] == NovenaCatalogue.routeId ||
+                NovenaCatalogue.forJourney(seg[1]) != null)) {
           return DeepLink(LinkKind.prayerJourney, seg[1]);
         }
         return null;

@@ -14,6 +14,7 @@ import 'notification_service.dart';
 import 'review_prompt.dart' as review;
 import 'spiritual_days.dart';
 import 'usage_counts.dart';
+import '../novenas/novena_catalogue.dart';
 
 /// Text by language code. English is required; any other language may be
 /// missing and then falls back to English.
@@ -318,10 +319,20 @@ class Journeys {
     LentJourney.lent,
   ];
 
+  static Iterable<JourneyDefinition> get registered => <JourneyDefinition>[
+    ...all,
+    ...NovenaCatalogue.journeys,
+  ];
+
+  static Iterable<JourneyDefinition> get _lookup sync* {
+    yield* all;
+    yield* NovenaCatalogue.journeys;
+  }
+
   static final ValueNotifier<int> changes = ValueNotifier<int>(0);
 
   static JourneyDefinition? byId(String? id) {
-    for (final JourneyDefinition d in all) {
+    for (final JourneyDefinition d in _lookup) {
       if (d.id == id) return d;
     }
     return null;
@@ -334,7 +345,7 @@ class Journeys {
     try {
       final Object? o = jsonDecode(raw);
       if (o is! Map) return out;
-      for (final JourneyDefinition d in all) {
+      for (final JourneyDefinition d in registered) {
         final JourneyProgress? p = JourneyProgress.fromJson(d, o[d.id]);
         if (p != null) out[d.id] = p;
       }
