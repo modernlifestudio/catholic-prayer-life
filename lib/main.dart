@@ -217,6 +217,7 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
     Entitlement.instance.removeListener(_pushWatch);
     Entitlement.instance.removeListener(_onTrialOrOwnership);
     WidgetsBinding.instance.removeObserver(this);
+    Entitlement.instance.cancelStoreTimeouts();
     super.dispose();
   }
 

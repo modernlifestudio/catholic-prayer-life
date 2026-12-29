@@ -411,16 +411,53 @@ class Entitlement extends ChangeNotifier {
     return null;
   }
 
+  final Set<Timer> _storeTimeouts = <Timer>{};
+
+  /// Stops store-call timeouts that are still waiting, so closing the app
+  /// (or a widget test ending) does not leave a pending timer.
+  void cancelStoreTimeouts() {
+    for (final Timer timer in _storeTimeouts) {
+      timer.cancel();
+    }
+    _storeTimeouts.clear();
+  }
+
   Future<Map<String, dynamic>?> _invokeMap(String method, Object? args) async {
     try {
-      final Map<Object?, Object?>? raw = await _channel
-          .invokeMethod<Map<Object?, Object?>>(method, args)
-          .timeout(const Duration(seconds: 20));
+      final Map<Object?, Object?>? raw = await _timeout(
+        _channel.invokeMethod<Map<Object?, Object?>>(method, args),
+      );
       if (raw == null) return null;
       return raw.map((Object? k, Object? v) => MapEntry(k.toString(), v));
     } catch (_) {
       return null;
     }
+  }
+
+  /// Like [Future.timeout], but the timer can be cancelled from outside.
+  Future<T> _timeout<T>(Future<T> future) {
+    final Completer<T> done = Completer<T>();
+    late final Timer timer;
+    timer = Timer(const Duration(seconds: 20), () {
+      _storeTimeouts.remove(timer);
+      if (!done.isCompleted) {
+        done.completeError(TimeoutException('store'));
+      }
+    });
+    _storeTimeouts.add(timer);
+    future.then(
+      (T value) {
+        timer.cancel();
+        _storeTimeouts.remove(timer);
+        if (!done.isCompleted) done.complete(value);
+      },
+      onError: (Object error, StackTrace stack) {
+        timer.cancel();
+        _storeTimeouts.remove(timer);
+        if (!done.isCompleted) done.completeError(error, stack);
+      },
+    );
+    return done.future;
   }
 
   Future<bool> _readFlag(String key) async {
