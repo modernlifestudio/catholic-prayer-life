@@ -26,6 +26,7 @@ import '../core/ui_copy.dart';
 import '../core/strings_150.dart';
 import '../core/entitlement.dart';
 import '../widgets/intention_actions.dart';
+import '../widgets/prayer_days_card.dart';
 
 /// Personal Prayer Journey Dashboard (Phase 5).
 class PrayerJourneyScreen extends StatefulWidget {
@@ -217,6 +218,13 @@ class _PrayerJourneyScreenState extends State<PrayerJourneyScreen> {
                         ),
                       ],
                     ),
+                  ),
+                  const SizedBox(height: 12),
+                  PrayerDaysCard(
+                    now: _now,
+                    onChanged: () {
+                      if (mounted) setState(() {});
+                    },
                   ),
                   if (activeProg != null) ...<Widget>[
                     const SizedBox(height: 12),
