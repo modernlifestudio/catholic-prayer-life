@@ -46,6 +46,23 @@ class S170 {
       'addToCollection': 'Add to collection',
       'unavailablePrayer':
           'This prayer is no longer in the library. It is still kept on this device.',
+      'chaplet': 'Divine Mercy Chaplet',
+      'chapletSub': 'A guided Chaplet, bead by bead',
+      'chapletLock':
+          'Pray the Divine Mercy Chaplet bead by bead with Prayer Life Complete.',
+      'chapletIntro':
+          'St Faustina recorded this Chaplet in her Diary. Begin with the opening prayers, then pray five decades and finish with the threefold invocation. Tap Next to move on. You may place your intentions before God before you begin.',
+      'chapletSource': 'Vatican News: Divine Mercy Chaplet',
+      'largeBead': 'Large bead',
+      'smallBead': 'Small bead {0} of 10',
+      'decadeOf': 'Decade {0} of 5',
+      'invocation': 'Three times {0} of 3',
+      'optionalClosing': 'Optional closing prayer',
+      'addOptionalClosing': 'Add the optional closing prayer',
+      'startAgain': 'Start again',
+      'resumed': 'Continuing where you left off.',
+      'finish': 'Finish',
+      'chapletDone': 'The Divine Mercy Chaplet is complete. Amen.',
     },
     'es': <String, String>{
       'unlock': 'Desbloquear con Complete',
@@ -82,6 +99,24 @@ class S170 {
       'addToCollection': 'Añadir a una colección',
       'unavailablePrayer':
           'Esta oración ya no está en la biblioteca. Sigue guardada en este dispositivo.',
+      'chaplet': 'Coronilla de la Divina Misericordia',
+      'chapletSub': 'Una coronilla guiada, cuenta a cuenta',
+      'chapletLock':
+          'Reza la Coronilla de la Divina Misericordia cuenta a cuenta con Prayer Life Complete.',
+      'chapletIntro':
+          'Santa Faustina anotó esta coronilla en su Diario. Comienza con las oraciones iniciales, reza cinco decenas y termina con la triple invocación. Toca Siguiente para avanzar. Puedes presentar tus intenciones a Dios antes de empezar.',
+      'chapletSource': 'Vatican News: Coronilla de la Divina Misericordia',
+      'largeBead': 'Cuenta grande',
+      'smallBead': 'Cuenta pequeña {0} de 10',
+      'decadeOf': 'Decena {0} de 5',
+      'invocation': 'Tres veces: {0} de 3',
+      'optionalClosing': 'Oración final opcional',
+      'addOptionalClosing': 'Añadir la oración final opcional',
+      'startAgain': 'Empezar de nuevo',
+      'resumed': 'Continúas donde lo dejaste.',
+      'finish': 'Terminar',
+      'chapletDone':
+          'La Coronilla de la Divina Misericordia ha terminado. Amén.',
     },
     'fr': <String, String>{
       'unlock': 'Débloquer avec Complete',
@@ -118,6 +153,23 @@ class S170 {
       'addToCollection': 'Ajouter à une collection',
       'unavailablePrayer':
           'Cette prière n’est plus dans la bibliothèque. Elle reste conservée sur cet appareil.',
+      'chaplet': 'Chapelet de la Divine Miséricorde',
+      'chapletSub': 'Un chapelet guidé, grain par grain',
+      'chapletLock':
+          'Priez le chapelet de la Divine Miséricorde grain par grain avec Prayer Life Complete.',
+      'chapletIntro':
+          'Sainte Faustine a consigné ce chapelet dans son Journal. Commencez par les prières d’ouverture, priez cinq dizaines et terminez par la triple invocation. Touchez Suivant pour avancer. Vous pouvez présenter vos intentions à Dieu avant de commencer.',
+      'chapletSource': 'Vatican News : Chapelet de la Divine Miséricorde',
+      'largeBead': 'Gros grain',
+      'smallBead': 'Petit grain {0} sur 10',
+      'decadeOf': 'Dizaine {0} sur 5',
+      'invocation': 'Trois fois : {0} sur 3',
+      'optionalClosing': 'Prière de conclusion facultative',
+      'addOptionalClosing': 'Ajouter la prière de conclusion facultative',
+      'startAgain': 'Recommencer',
+      'resumed': 'Vous reprenez là où vous en étiez.',
+      'finish': 'Terminer',
+      'chapletDone': 'Le chapelet de la Divine Miséricorde est terminé. Amen.',
     },
     'pt': <String, String>{
       'unlock': 'Desbloquear com Complete',
@@ -154,6 +206,23 @@ class S170 {
       'addToCollection': 'Adicionar a uma coleção',
       'unavailablePrayer':
           'Esta oração já não está na biblioteca. Continua guardada neste dispositivo.',
+      'chaplet': 'Terço da Divina Misericórdia',
+      'chapletSub': 'Um terço guiado, conta a conta',
+      'chapletLock':
+          'Reze o Terço da Divina Misericórdia conta a conta com Prayer Life Complete.',
+      'chapletIntro':
+          'Santa Faustina registou este terço no seu Diário. Comece com as orações iniciais, reze cinco dezenas e termine com a tríplice invocação. Toque em Seguinte para avançar. Pode apresentar as suas intenções a Deus antes de começar.',
+      'chapletSource': 'Vatican News: Terço da Divina Misericórdia',
+      'largeBead': 'Conta grande',
+      'smallBead': 'Conta pequena {0} de 10',
+      'decadeOf': 'Dezena {0} de 5',
+      'invocation': 'Três vezes: {0} de 3',
+      'optionalClosing': 'Oração final opcional',
+      'addOptionalClosing': 'Adicionar a oração final opcional',
+      'startAgain': 'Recomeçar',
+      'resumed': 'A continuar onde ficou.',
+      'finish': 'Terminar',
+      'chapletDone': 'O Terço da Divina Misericórdia terminou. Ámen.',
     },
     'it': <String, String>{
       'unlock': 'Sblocca con Complete',
@@ -190,6 +259,23 @@ class S170 {
       'addToCollection': 'Aggiungi a una raccolta',
       'unavailablePrayer':
           'Questa preghiera non è più nella libreria. Resta conservata su questo dispositivo.',
+      'chaplet': 'Coroncina della Divina Misericordia',
+      'chapletSub': 'Una coroncina guidata, grano per grano',
+      'chapletLock':
+          'Prega la Coroncina della Divina Misericordia grano per grano con Prayer Life Complete.',
+      'chapletIntro':
+          'Santa Faustina annotò questa coroncina nel suo Diario. Inizia con le preghiere iniziali, prega cinque decine e termina con la triplice invocazione. Tocca Avanti per proseguire. Puoi presentare a Dio le tue intenzioni prima di cominciare.',
+      'chapletSource': 'Vatican News: Coroncina della Divina Misericordia',
+      'largeBead': 'Grano grande',
+      'smallBead': 'Grano piccolo {0} di 10',
+      'decadeOf': 'Decina {0} di 5',
+      'invocation': 'Tre volte: {0} di 3',
+      'optionalClosing': 'Preghiera conclusiva facoltativa',
+      'addOptionalClosing': 'Aggiungi la preghiera conclusiva facoltativa',
+      'startAgain': 'Ricomincia',
+      'resumed': 'Continui da dove avevi interrotto.',
+      'finish': 'Termina',
+      'chapletDone': 'La Coroncina della Divina Misericordia è conclusa. Amen.',
     },
   };
 }

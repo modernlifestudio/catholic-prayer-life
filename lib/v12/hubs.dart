@@ -1,3 +1,5 @@
+import '../core/strings_170.dart';
+import '../screens/divine_mercy_screen.dart';
 import 'dart:async';
 import '../data/unlock_moments.dart';
 import 'dart:math' as math;
@@ -279,6 +281,13 @@ class HubScreen extends StatelessWidget {
       title: V12.t('rowRosary'),
       subtitle: V12.t('rowRosarySub'),
       onTap: () => _push(context, RosaryScreen.route(now: now)),
+    ),
+    HubRow(
+      key: const Key('divine-mercy-card'),
+      title: S170.t('chaplet'),
+      subtitle: S170.t('chapletSub'),
+      locked: !Entitlement.instance.isComplete,
+      onTap: () => _push(context, DivineMercyScreen.route(now: now)),
     ),
     HubRow(
       key: const Key('moment-row'),
