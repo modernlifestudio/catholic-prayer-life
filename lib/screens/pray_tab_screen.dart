@@ -1,3 +1,4 @@
+import '../saintle/saintle_entries.dart';
 import '../widgets/journeys_section.dart';
 import '../widgets/app_search_field.dart';
 import '../core/strings_128.dart';
@@ -94,6 +95,7 @@ class _PrayScreenState extends State<PrayScreen> {
                   const SizedBox(height: AppSpacing.gap24),
                   JourneysSection(now: _injectedNow),
                   const SizedBox(height: AppSpacing.gap24),
+                  const SaintleEntry(),
                   EyebrowLabel(AppStrings.secNeeds),
                   const SizedBox(height: AppSpacing.gap8),
                   _needs(),

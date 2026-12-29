@@ -1,4 +1,5 @@
 import '../widgets/lent_offer_card.dart';
+import '../saintle/saintle_entries.dart';
 import '../widgets/continue_journey_card.dart';
 import 'dart:async';
 import '../core/strings_130.dart';
@@ -269,6 +270,7 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
                           ),
                         ContinueJourneyCard(now: widget.now),
                         LentOfferCard(now: widget.now),
+                        const SaintleEntry.today(),
                         if (!_welcomeBack &&
                             FirstSteps.showOn(_now)) ...<Widget>[
                           const SizedBox(height: AppSpacing.gap12),
