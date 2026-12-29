@@ -5,6 +5,8 @@ import '../core/app_colors.dart';
 import '../widgets/app_tab_bar.dart';
 import '../data/email_updates.dart';
 import 'saved_find_screen.dart';
+import 'candles_tab_screen.dart';
+import 'pray_tab_screen.dart';
 import 'search_screen.dart';
 import 'today_screen.dart';
 

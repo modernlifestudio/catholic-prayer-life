@@ -1,15 +1,10 @@
-import '../core/email_strings.dart';
-import '../data/email_updates.dart';
-import '../widgets/app_search_field.dart';
 
 import 'dart:async';
-import '../core/strings_128.dart';
 import '../core/strings_130.dart';
 import '../data/daily_prayer.dart';
 import '../data/spiritual_days.dart';
 import '../widgets/prayer_chain_slot.dart';
 import '../widgets/primary_button.dart';
-import 'complete_compare_screen.dart';
 
 import 'package:flutter/material.dart';
 
@@ -19,32 +14,20 @@ import '../core/app_text_styles.dart';
 import '../core/day_clock.dart';
 import '../core/day_math.dart';
 import '../core/entitlement.dart';
-import '../data/advent_christmas.dart';
-import '../data/lent_easter.dart';
 import '../data/liturgical_calendar.dart';
 import '../data/prayer_repository.dart';
 import '../models/need.dart';
 import '../models/prayer.dart';
-import '../models/section.dart';
 import '../widgets/app_card.dart';
-import '../widgets/candle_sanctuary_hero.dart';
-import '../widgets/daily_companion_section.dart';
 import '../widgets/eyebrow_label.dart';
-import '../widgets/need_chip.dart';
 import '../widgets/season_ribbon.dart';
 import '../core/ui_copy.dart';
-import 'advent_christmas_screen.dart';
 import 'main_shell.dart';
 import 'prayer_detail_screen.dart';
-import 'saved_screen.dart';
-import 'search_screen.dart';
-import 'find_screen.dart';
 import '../data/prayer_l10n.dart';
 import 'settings_screen.dart';
 import '../data/app_storage.dart';
-import '../data/content_l10n.dart';
 import '../data/review_prompt.dart';
-import '../widgets/email_updates.dart';
 import '../data/app_update.dart';
 import '../data/intentions_feed.dart';
 import 'onboarding_screen.dart';
@@ -53,368 +36,10 @@ import 'trial_welcome_screen.dart';
 import '../core/strings_123.dart';
 import '../core/strings_124.dart';
 import '../widgets/upgrade_prompt_dialog.dart';
-import '../core/s12.dart';
-import '../data/church_calendar.dart';
 import 'church_calendar_screen.dart';
-import '../v12/extras.dart';
-import '../v12/hubs.dart';
-import '../v12/strings.dart';
-import '../v12/church_today_screen.dart';
-import '../core/intentions_controller.dart';
-import '../models/intention.dart';
 
-part 'pray_tab_screen.dart';
-part 'candles_tab_screen.dart';
 
-mixin _PraySections<T extends StatefulWidget> on State<T> {
-  DateTime? get _injectedNow;
-  GlobalKey get _libraryKey;
 
-  DateTime get _now => _injectedNow ?? DayClock.instance.now();
-  Color get _seasonColor =>
-      AppColors.seasonColor(LiturgicalCalendar.seasonFor(_now).key);
-
-  /// 1.2.3: a quiet way in to "What's in Prayer Life Complete". Hidden
-  /// once Complete is unlocked; no price and no badge on Home.
-  Widget _compareEntry() {
-    return Semantics(
-      button: true,
-      child: InkWell(
-        key: const Key('today-compare'),
-        onTap: () => Navigator.of(
-          context,
-          rootNavigator: true,
-        ).push(CompleteCompareScreen.route()),
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(minHeight: AppSpacing.hitTarget),
-          child: Padding(
-            padding: const EdgeInsets.symmetric(vertical: AppSpacing.gap8),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: <Widget>[
-                Text(
-                  S128.t('compareTitle'),
-                  style: AppTextStyles.label.copyWith(
-                    color: AppColors.greyWarm,
-                  ),
-                ),
-                const SizedBox(height: AppSpacing.gap2),
-                Text(S128.t('compareHomeSub'), style: AppTextStyles.meta),
-              ],
-            ),
-          ),
-        ),
-      ),
-    );
-  }
-
-  /// Today in the Church as one quiet row; the detail (prayer, Scripture,
-  /// Mass readings, Pope's intention) is one tap away.
-  Widget _churchRow(Celebration c) {
-    final Celebration focus = ChurchDayPrayer.focus(_now) ?? c;
-    return AppCard(
-      key: const Key('church-today'),
-      onTap: () => Navigator.of(
-        context,
-        rootNavigator: true,
-      ).push(ChurchTodayScreen.route(now: _injectedNow)),
-      child: Row(
-        children: <Widget>[
-          Container(
-            width: AppSpacing.seasonDotSize,
-            height: AppSpacing.seasonDotSize,
-            decoration: BoxDecoration(
-              color: liturgicalColour(c.colour),
-              shape: BoxShape.circle,
-            ),
-          ),
-          const SizedBox(width: AppSpacing.gap12),
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: <Widget>[
-                Text(
-                  S12.t('churchToday'),
-                  style: AppTextStyles.label.copyWith(
-                    color: AppColors.greyWarm,
-                  ),
-                ),
-                const SizedBox(height: 2),
-                Text(focus.name, style: AppTextStyles.heading),
-                Text(
-                  // No published intention this month: don't promise one.
-                  V12.t(
-                    PopeIntention.forMonth(_now) == null
-                        ? 'churchTodaySubNoPope'
-                        : 'churchTodaySub',
-                  ),
-                  style: AppTextStyles.label.copyWith(
-                    color: AppColors.greyWarm,
-                  ),
-                ),
-              ],
-            ),
-          ),
-          Icon(Icons.chevron_right, size: 18, color: AppColors.greyWarm),
-        ],
-      ),
-    );
-  }
-
-  void _openAdventChristmas() {
-    final Section? section = AdventChristmas.section();
-    if (section == null) return;
-    Navigator.of(
-      context,
-      rootNavigator: true,
-    ).push(AdventChristmasScreen.route(originLabel: AppStrings.backToday));
-  }
-
-  Widget _adventCard() {
-    return AppCard(
-      onTap: _openAdventChristmas,
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: <Widget>[
-          EyebrowLabel(AppStrings.eyebrowSeason, color: _seasonColor),
-          const SizedBox(height: AppSpacing.gap6),
-          Text(AppStrings.adventChristmasTitle, style: AppTextStyles.heading),
-          const SizedBox(height: AppSpacing.gap6),
-          Text(
-            AppStrings.adventChristmasCardMeta,
-            style: AppTextStyles.excerpt,
-          ),
-          const SizedBox(height: AppSpacing.gap12),
-          Container(
-            padding: const EdgeInsets.only(top: AppSpacing.gap8),
-            decoration: BoxDecoration(
-              border: Border(
-                top: BorderSide(
-                  color: AppColors.hairline,
-                  width: AppSpacing.hairlineWidth,
-                ),
-              ),
-            ),
-            child: Text(
-              AppStrings.adventChristmasAction,
-              style: AppTextStyles.labelStrong.copyWith(color: AppColors.gilt),
-            ),
-          ),
-        ],
-      ),
-    );
-  }
-
-  void _openLent() {
-    final Section? section = LentEaster.section();
-    if (section == null) return;
-    Navigator.of(context, rootNavigator: true).push(
-      AdventChristmasScreen.sectionRoute(
-        section,
-        name: LentEaster.routeName,
-        originLabel: AppStrings.backToday,
-      ),
-    );
-  }
-
-  Widget _lentCard() {
-    return AppCard(
-      key: const Key('lent-card'),
-      onTap: _openLent,
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: <Widget>[
-          EyebrowLabel(AppStrings.eyebrowSeason, color: _seasonColor),
-          const SizedBox(height: AppSpacing.gap6),
-          Text(AppStrings.lentEasterTitle, style: AppTextStyles.heading),
-          const SizedBox(height: AppSpacing.gap6),
-          Text(AppStrings.lentEasterCardMeta, style: AppTextStyles.excerpt),
-          const SizedBox(height: AppSpacing.gap12),
-          Container(
-            padding: const EdgeInsets.only(top: AppSpacing.gap8),
-            decoration: BoxDecoration(
-              border: Border(
-                top: BorderSide(
-                  color: AppColors.hairline,
-                  width: AppSpacing.hairlineWidth,
-                ),
-              ),
-            ),
-            child: Text(
-              AppStrings.adventChristmasAction,
-              style: AppTextStyles.labelStrong.copyWith(color: AppColors.gilt),
-            ),
-          ),
-        ],
-      ),
-    );
-  }
-
-  void _openSearch(String need) {
-    final ShellScope? shell = ShellScope.maybeOf(context);
-    if (shell != null) {
-      shell.openSearch(need);
-      return;
-    }
-    Navigator.of(context).push(
-      MaterialPageRoute<void>(builder: (_) => SearchScreen(initialQuery: need)),
-    );
-  }
-
-  Widget _needs() {
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: <Widget>[
-        Wrap(
-          spacing: AppSpacing.gap8,
-          runSpacing: AppSpacing.gap8,
-          children: <Widget>[
-            for (int i = 0; i < AppStrings.needsEn.length; i++)
-              NeedChip(
-                AppStrings.needs[i],
-                onTap: () => _openSearch(AppStrings.needsEn[i]),
-              ),
-          ],
-        ),
-        // 1.2.4: one quiet link to Find when a need isn't listed.
-        Semantics(
-          button: true,
-          label: S124.t('todayMoreHint'),
-          excludeSemantics: true,
-          child: TextButton(
-            key: const Key('today-needs-more'),
-            onPressed: _openFind,
-            style: TextButton.styleFrom(
-              minimumSize: const Size(48, 44),
-              padding: const EdgeInsets.symmetric(horizontal: AppSpacing.gap6),
-            ),
-            child: Row(
-              mainAxisSize: MainAxisSize.min,
-              children: <Widget>[
-                Text(
-                  S124.t('todayMore'),
-                  style: AppTextStyles.label.copyWith(color: AppColors.gilt),
-                ),
-                Icon(Icons.chevron_right, size: 16, color: AppColors.gilt),
-              ],
-            ),
-          ),
-        ),
-      ],
-    );
-  }
-
-  /// "More" under the needs: the Find tab (or Find on its own outside the
-  /// tab shell).
-  void _openFind() {
-    // The library is further down on this same tab.
-    if (_libraryKey.currentContext case final BuildContext library) {
-      Scrollable.ensureVisible(
-        library,
-        duration: MediaQuery.disableAnimationsOf(context)
-            ? Duration.zero
-            : const Duration(milliseconds: 250),
-      );
-      return;
-    }
-    final ShellScope? shell = ShellScope.maybeOf(context);
-    if (shell != null) {
-      shell.selectTab(MainShell.findTab);
-      return;
-    }
-    Navigator.of(context).push(
-      MaterialPageRoute<void>(
-        settings: const RouteSettings(name: '/find'),
-        builder: (_) => const Scaffold(body: SafeArea(child: FindScreen())),
-      ),
-    );
-  }
-}
-
-mixin _CandleSections<T extends StatefulWidget> on State<T> {
-  /// The heart of Today with the prayer of the day: the people you pray
-  /// for, each one tap from a lit candle.
-  /// One box, a little more prominent than the need chips and in the
-  /// candle's warm accent, that opens the full list of intentions in Saved.
-  Widget _intentionsBox() {
-    final IntentionsController store = IntentionsScope.of(context);
-    final int open = store.items.where((Intention i) => !i.answered).length;
-    final BorderRadius radius = BorderRadius.circular(AppSpacing.radiusCard);
-    void toIntentions() {
-      SavedScreen.segmentRequest.value = 1;
-      MainShell.tabRequest.value = MainShell.candlesTab;
-    }
-
-    return Semantics(
-      button: true,
-      label: open > 0
-          ? '${V12.t('yourIntentions')}, $open'
-          : V12.t('yourIntentions'),
-      excludeSemantics: true,
-      child: Material(
-        key: const Key('today-intentions'),
-        color: AppColors.washWarm.withValues(
-          alpha: AppColors.dark ? 0.16 : 0.12,
-        ),
-        shape: RoundedRectangleBorder(
-          borderRadius: radius,
-          side: BorderSide(
-            color: AppColors.flameEdge.withValues(alpha: 0.55),
-            width: 1,
-          ),
-        ),
-        child: InkWell(
-          key: const Key('today-intentions-open'),
-          onTap: toIntentions,
-          borderRadius: radius,
-          child: ConstrainedBox(
-            constraints: const BoxConstraints(minHeight: 52),
-            child: Padding(
-              padding: const EdgeInsets.symmetric(
-                horizontal: AppSpacing.gap16,
-                vertical: AppSpacing.gap8,
-              ),
-              child: Row(
-                children: <Widget>[
-                  Icon(
-                    Icons.local_fire_department_outlined,
-                    size: 20,
-                    color: AppColors.dark
-                        ? AppColors.flameCore
-                        : AppColors.flameEdge,
-                  ),
-                  const SizedBox(width: AppSpacing.gap12),
-                  Expanded(
-                    child: Text(
-                      V12.t('yourIntentions'),
-                      style: AppTextStyles.body.copyWith(color: AppColors.ink),
-                    ),
-                  ),
-                  if (open > 0) ...<Widget>[
-                    const SizedBox(width: AppSpacing.gap8),
-                    Text(
-                      '$open',
-                      key: const Key('today-intentions-count'),
-                      style: AppTextStyles.secondary.copyWith(
-                        color: AppColors.greyWarm,
-                      ),
-                    ),
-                  ],
-                  const SizedBox(width: AppSpacing.gap4),
-                  Icon(
-                    Icons.chevron_right,
-                    size: 20,
-                    color: AppColors.greyWarm,
-                  ),
-                ],
-              ),
-            ),
-          ),
-        ),
-      ),
-    );
-  }
-}
 
 class TodayScreen extends StatefulWidget {
   const TodayScreen({super.key, this.now});
@@ -852,70 +477,6 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
   }
 
   Widget _prayerOfTheDayFallback() => const SizedBox.shrink();
-
-  Widget _prayerOfTheDay(Prayer prayer) {
-    return AppCard(
-      onTap: _openPrayerOfTheDay,
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: <Widget>[
-          if (UiCopy.code == 'en') ...<Widget>[
-            EyebrowLabel(
-              ContentL10n.needName(prayer.category),
-              color: _seasonColor,
-            ),
-            const SizedBox(height: AppSpacing.gap6),
-          ],
-          Text(PrayerL10n.title(prayer), style: AppTextStyles.heading),
-          const SizedBox(height: AppSpacing.gap6),
-          Text(
-            PrayerL10n.shown(prayer).openingFragment,
-            style: AppTextStyles.excerpt,
-            maxLines: 1,
-            overflow: TextOverflow.ellipsis,
-          ),
-          const SizedBox(height: AppSpacing.gap6),
-          Text(
-            prayer.attribution,
-            style: AppTextStyles.label.copyWith(color: AppColors.greyWarm),
-          ),
-          const SizedBox(height: AppSpacing.gap12),
-          _prayNowRow(prayer),
-        ],
-      ),
-    );
-  }
-
-  Widget _prayNowRow(Prayer prayer) {
-    return InkWell(
-      onTap: _openPrayerOfTheDay,
-      child: Container(
-        padding: const EdgeInsets.only(top: AppSpacing.gap8),
-        decoration: BoxDecoration(
-          border: Border(
-            top: BorderSide(
-              color: AppColors.hairline,
-              width: AppSpacing.hairlineWidth,
-            ),
-          ),
-        ),
-        child: Wrap(
-          spacing: AppSpacing.gap8,
-          crossAxisAlignment: WrapCrossAlignment.center,
-          children: <Widget>[
-            Text(
-              AppStrings.potdAction,
-              style: AppTextStyles.labelStrong.copyWith(color: AppColors.gilt),
-            ),
-            Text(
-              AppStrings.potdDuration(prayer.readingMinutes),
-              style: AppTextStyles.label.copyWith(color: AppColors.greyWarm),
-            ),
-          ],
-        ),
-      ),
-    );
-  }
 
   /// One quiet line on the first day after the welcome: where to begin.
   /// No popup; it goes away when dismissed, and the next day on its own.
