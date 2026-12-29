@@ -13,6 +13,7 @@ import 'app_storage.dart';
 import 'notification_service.dart';
 import 'review_prompt.dart' as review;
 import 'spiritual_days.dart';
+import 'usage_counts.dart';
 
 /// Text by language code. English is required; any other language may be
 /// missing and then falls back to English.
@@ -479,6 +480,7 @@ class Journeys {
       remindersOn: remindersOn,
     );
     _save(data);
+    if (id == 'novena') UsageCounts.recordNovenaStart();
     return true;
   }
 
@@ -534,6 +536,7 @@ class Journeys {
       remindersOn: p.remindersOn,
     );
     _save(data);
+    if (id == 'lent') UsageCounts.recordLentDay();
     return true;
   }
 

@@ -1,6 +1,7 @@
 import 'dart:convert';
 
 import 'app_storage.dart';
+import 'usage_counts.dart';
 
 /// The calendar days on which the person prayed (a finished prayer, a lit
 /// candle, a prayed novena day, or "Light a candle for today"). Only the set
@@ -40,14 +41,16 @@ class SpiritualDays {
     final Set<String> days = load();
     if (!days.add(dayKey(now))) return false;
     final List<String> sorted = days.toList()..sort();
-    final List<String> kept =
-        sorted.length > keep ? sorted.sublist(sorted.length - keep) : sorted;
+    final List<String> kept = sorted.length > keep
+        ? sorted.sublist(sorted.length - keep)
+        : sorted;
     AppStorage.setStr(
       key,
       jsonEncode(<Object>[
         for (final String d in kept) <String, String>{'day': d},
       ]),
     );
+    UsageCounts.recordPrayerChainDay();
     return true;
   }
 }
