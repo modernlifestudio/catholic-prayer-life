@@ -762,6 +762,18 @@ class _PlayerPart {
   final CustomPart part;
 }
 
+class CustomRoutinePlayerRoute {
+  const CustomRoutinePlayerRoute._();
+
+  static Route<void> route(String id) {
+    if (CustomRoutines.byId(id) == null) return CustomRoutinesScreen.route();
+    return MaterialPageRoute<void>(
+      settings: const RouteSettings(name: '/my-routines/pray'),
+      builder: (_) => CustomRoutinePlayer(id: id),
+    );
+  }
+}
+
 class CustomRoutinePlayer extends StatefulWidget {
   const CustomRoutinePlayer({super.key, required this.id, this.now});
   final String id;

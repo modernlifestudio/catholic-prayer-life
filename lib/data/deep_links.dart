@@ -180,6 +180,9 @@ class DeepLinks {
       case 'saintle':
       case 'scripture':
       case 'programmes':
+      case 'my-routines':
+        if (seg.length >= 2) return DeepLink(LinkKind.page, 'my-routines/${seg[1]}');
+        return const DeepLink(LinkKind.page, 'my-routines');
       case 'examen':
       case 'learn-by-heart':
       case 'journey':

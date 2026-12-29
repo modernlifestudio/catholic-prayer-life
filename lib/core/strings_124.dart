@@ -36,7 +36,7 @@ strings124 = <String, Map<String, String>>{
     'saintSource': 'Not from the book · {0}',
     'icloudBackupTitle': 'If you delete the app or change iPhone',
     'icloudBackupNote':
-        'With Sync with iCloud on, your saved prayers, intentions, days prayed, reminders, settings, candles, notes and journal are kept in your own iCloud. Reinstall the app, or sign in to a new iPhone with the same Apple Account, and they come back. With iCloud off, or on a different Apple Account, they stay on this iPhone only and are lost if the app is deleted. Prayer Life Complete comes back with Restore Purchases.',
+        'With Sync with iCloud on, your saved prayers, intentions, days prayed, prayer practice, your own prayer routines, reminders, settings, candles, notes and journal are kept in your own iCloud. Reinstall the app, or sign in to a new iPhone with the same Apple Account, and they come back. With iCloud off, or on a different Apple Account, they stay on this iPhone only and are lost if the app is deleted. Prayer Life Complete comes back with Restore Purchases.',
   },
   'es': <String, String>{
     'obLanguage': 'Idioma',
@@ -48,7 +48,7 @@ strings124 = <String, Map<String, String>>{
     'saintSource': 'No procede del libro · {0}',
     'icloudBackupTitle': 'Si borras la app o cambias de iPhone',
     'icloudBackupNote':
-        'Con Sincronizar con iCloud activado, tus oraciones favoritas, intenciones, días de oración, recordatorios, ajustes, velas, notas y diario se guardan en tu propio iCloud. Si reinstalas la app o inicias sesión en un iPhone nuevo con la misma cuenta de Apple, vuelven a aparecer. Con iCloud desactivado, o con otra cuenta de Apple, se quedan solo en este iPhone y se pierden si borras la app. Prayer Life Complete se recupera con Restaurar compras.',
+        'Con Sincronizar con iCloud activado, tus oraciones favoritas, intenciones, días de oración, práctica de oraciones, tus propias rutinas de oración, recordatorios, ajustes, velas, notas y diario se guardan en tu propio iCloud. Si reinstalas la app o inicias sesión en un iPhone nuevo con la misma cuenta de Apple, vuelven a aparecer. Con iCloud desactivado, o con otra cuenta de Apple, se quedan solo en este iPhone y se pierden si borras la app. Prayer Life Complete se recupera con Restaurar compras.',
   },
   'fr': <String, String>{
     'obLanguage': 'Langue',
@@ -61,7 +61,7 @@ strings124 = <String, Map<String, String>>{
     'saintSource': 'Ne vient pas du livre · {0}',
     'icloudBackupTitle': 'Si vous supprimez l’app ou changez d’iPhone',
     'icloudBackupNote':
-        'Avec Synchroniser avec iCloud activé, vos prières favorites, intentions, jours de prière, rappels, réglages, bougies, notes et journal sont conservés dans votre propre iCloud. Réinstallez l’app, ou connectez un nouvel iPhone avec le même compte Apple, et ils reviennent. Avec iCloud désactivé, ou avec un autre compte Apple, ils restent uniquement sur cet iPhone et sont perdus si l’app est supprimée. Prayer Life Complete se récupère avec Restaurer les achats.',
+        'Avec Synchroniser avec iCloud activé, vos prières favorites, intentions, jours de prière, prières apprises, vos propres moments de prière, rappels, réglages, bougies, notes et journal sont conservés dans votre propre iCloud. Réinstallez l’app, ou connectez un nouvel iPhone avec le même compte Apple, et ils reviennent. Avec iCloud désactivé, ou avec un autre compte Apple, ils restent uniquement sur cet iPhone et sont perdus si l’app est supprimée. Prayer Life Complete se récupère avec Restaurer les achats.',
   },
   'pt': <String, String>{
     'obLanguage': 'Idioma',
@@ -74,7 +74,7 @@ strings124 = <String, Map<String, String>>{
     'saintSource': 'Não vem do livro · {0}',
     'icloudBackupTitle': 'Se você apagar o app ou trocar de iPhone',
     'icloudBackupNote':
-        'Com Sincronizar com o iCloud ativado, as suas orações favoritas, intenções, dias de oração, lembretes, definições, velas, notas e diário ficam guardados no seu próprio iCloud. Reinstale o app, ou entre num novo iPhone com a mesma conta Apple, e eles voltam. Com o iCloud desativado, ou com outra conta Apple, ficam só neste iPhone e se perdem se o app for apagado. O Prayer Life Complete volta com Restaurar compras.',
+        'Com Sincronizar com o iCloud ativado, as suas orações favoritas, intenções, dias de oração, prática de orações, as suas próprias rotinas de oração, lembretes, definições, velas, notas e diário ficam guardados no seu próprio iCloud. Reinstale o app, ou entre num novo iPhone com a mesma conta Apple, e eles voltam. Com o iCloud desativado, ou com outra conta Apple, ficam só neste iPhone e se perdem se o app for apagado. O Prayer Life Complete volta com Restaurar compras.',
   },
   'it': <String, String>{
     'obLanguage': 'Lingua',
@@ -86,6 +86,6 @@ strings124 = <String, Map<String, String>>{
     'saintSource': 'Non è del libro · {0}',
     'icloudBackupTitle': 'Se elimini l’app o cambi iPhone',
     'icloudBackupNote':
-        'Con Sincronizza con iCloud attivo, le tue preghiere preferite, intenzioni, giorni di preghiera, promemoria, impostazioni, candele, note e diario restano nel tuo iCloud. Reinstalla l’app, o accedi a un nuovo iPhone con lo stesso account Apple, e tornano. Con iCloud disattivato, o con un altro account Apple, restano solo su questo iPhone e si perdono se elimini l’app. Prayer Life Complete si recupera con Ripristina acquisti.',
+        'Con Sincronizza con iCloud attivo, le tue preghiere preferite, intenzioni, giorni di preghiera, pratica delle preghiere, tue routine di preghiera, promemoria, impostazioni, candele, note e diario restano nel tuo iCloud. Reinstalla l’app, o accedi a un nuovo iPhone con lo stesso account Apple, e tornano. Con iCloud disattivato, o con un altro account Apple, restano solo su questo iPhone e si perdono se elimini l’app. Prayer Life Complete si recupera con Ripristina acquisti.',
   },
 };

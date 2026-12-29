@@ -14,6 +14,7 @@ import 'intention_reminders.dart';
 import 'saints_catalog.dart';
 import 'journeys.dart';
 import 'learn_prayers.dart';
+import 'custom_routines.dart';
 
 /// 1.2.1: keeps the user's own prayer life in their own iCloud, through
 /// Apple's iCloud key-value store (NSUbiquitousKeyValueStore), so it comes
@@ -501,6 +502,10 @@ class CloudSync extends ChangeNotifier {
     const _PreferencesCollection('reminders', SyncedPreferences.reminders),
     const _FavouriteSaintsCollection(),
     const _JourneysCollection(),
+    _JsonListCollection('customroutines', CustomRoutines.storageKey, (
+      Map<String, dynamic> r,
+    ) => CustomRoutine.fromJson(r)?.id),
+    const _StringMapCollection('customroutinedays', CustomRoutines.completedKey),
     const _StringMapCollection('learnprayers', LearnPrayers.progressKey),
     const _KeyValueCollection(
       'learnreminders',
@@ -547,6 +552,8 @@ class CloudSync extends ChangeNotifier {
       key == IntentionReminders.storageKey ||
       key == SaintsCatalog.favouritesKey ||
       key == Journeys.storageKey ||
+      key == CustomRoutines.storageKey ||
+      key == CustomRoutines.completedKey ||
       key == LearnPrayers.progressKey ||
       key == LearnPrayers.reminderKey ||
       key == LearnPrayers.practisedKey ||

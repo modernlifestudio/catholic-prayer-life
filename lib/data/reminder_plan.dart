@@ -36,6 +36,7 @@ import 'spiritual_days.dart';
 import '../core/strings_150.dart';
 import 'learn_prayers.dart';
 import '../core/strings_160.dart';
+import 'custom_routines.dart';
 
 /// What a reminder is for. The order is the priority used when a day or the
 /// whole schedule is full: earlier kinds are kept first.
@@ -66,6 +67,7 @@ enum ReminderKind {
   intentionSpecific,
   bedtime,
   prayerPractice,
+  customRoutine,
   reengage,
   gentle,
 }
@@ -131,6 +133,8 @@ class ReminderIds {
 
   static const int prayerPractice = 15000;
 
+  static const int customRoutine = 16000;
+
   /// Size of every id range.
   static const int rangeSize = 100;
 
@@ -159,6 +163,7 @@ class ReminderIds {
     ReminderKind.intentionSpecific => intentionSpecific,
     ReminderKind.bedtime => bedtime,
     ReminderKind.prayerPractice => prayerPractice,
+    ReminderKind.customRoutine => customRoutine,
     ReminderKind.reengage => reengage,
     ReminderKind.journey => journey,
     ReminderKind.novenaStart => novenaStartOverflow,
@@ -207,6 +212,8 @@ class ReminderPayloads {
   static String programme(String id) => 'open:programme/$id';
   static const String examen = 'open:examen';
   static const String learnByHeart = 'open:learn-by-heart';
+  static String customRoutine(String id) =>
+      'open:my-routines/${Uri.encodeComponent(id)}';
   static String intention(String name) =>
       'open:intention/${Uri.encodeComponent(name)}';
 }
@@ -344,6 +351,8 @@ class ReminderSettings {
     this.examenCompletedDay,
     this.practiceMinute,
     this.practisedDay,
+    this.customRoutines = const <CustomRoutine>[],
+    this.customRoutinesCompleted = const <String, String>{},
   });
 
   final int? morningMinute;
@@ -392,6 +401,8 @@ class ReminderSettings {
   final String? examenCompletedDay;
   final int? practiceMinute;
   final String? practisedDay;
+  final List<CustomRoutine> customRoutines;
+  final Map<String, String> customRoutinesCompleted;
   final bool dailyCompletedToday;
   final bool morningCompletedToday;
   final bool middayCompletedToday;
@@ -456,6 +467,7 @@ class ReminderSettings {
           saintleMinute != null,
           bedtimeMinute != null,
           practiceMinute != null,
+          customRoutines.isNotEmpty,
         ].where((bool b) => b).length;
 }
 
@@ -680,6 +692,21 @@ class ReminderPlanner {
             ReminderPayloads.learnByHeart,
           );
         }
+      }
+      for (final CustomRoutine r in s.customRoutines) {
+        final int? m = r.minute;
+        if (m == null || !r.reminder || r.steps.isEmpty) continue;
+        if (!r.weekdays.contains(day.weekday)) continue;
+        if (s.customRoutinesCompleted[r.id] == SpiritualDays.dayKey(day)) {
+          continue;
+        }
+        addIn(
+          ReminderKind.customRoutine,
+          m,
+          S160.t('routines'),
+          S160.t('routineBody'),
+          ReminderPayloads.customRoutine(r.id),
+        );
       }
       if (s.dailyPrayerMinute case final int m) {
         if (!(d == 0 && s.dailyCompletedToday)) {
@@ -1356,6 +1383,13 @@ class ReminderStore {
       examenCompletedDay: Examen.completedDay,
       practiceMinute: LearnPrayers.reminderOn ? LearnPrayers.reminderMinute : null,
       practisedDay: LearnPrayers.practisedDay,
+      customRoutines: Entitlement.instance.isComplete
+          ? <CustomRoutine>[
+              for (final CustomRoutine r in CustomRoutines.all())
+                if (r.reminder) r,
+            ]
+          : const <CustomRoutine>[],
+      customRoutinesCompleted: CustomRoutines.completed(),
       pausedUntil: pausedUntil,
       dailyPrayerMinute: dailyPrayerOn ? dailyPrayerMinute : null,
       scriptureMinute: scriptureOn ? scriptureMinute : null,

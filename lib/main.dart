@@ -61,6 +61,7 @@ import 'v12/hubs.dart';
 import 'v12/screenshot_hook.dart';
 import 'screens/examen_screen.dart';
 import 'screens/learn_prayers_screen.dart';
+import 'screens/custom_routines_screen.dart';
 
 final GlobalKey<NavigatorState> navigatorKey = GlobalKey<NavigatorState>();
 
@@ -175,6 +176,8 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
       'journeys',
       'learnprayers',
       'learnreminders',
+      'customroutines',
+      'customroutinedays',
     };
     if (changed.contains('settings')) {
       AppRefresh.bump();
@@ -188,6 +191,8 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
       'intentions',
       'journeys',
       'learnreminders',
+      'customroutines',
+      'customroutinedays',
     };
     if (changed.any(reminderChanges.contains)) unawaited(_topUpSchedule());
   }
@@ -339,6 +344,9 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
           'journey' => PrayerJourneyScreen.route(),
           'examen' => ExamenScreen.route(),
           'learn-by-heart' => LearnPrayersScreen.route(),
+          'my-routines' => CustomRoutinesScreen.route(),
+          String slug when slug.startsWith('my-routines/') =>
+            CustomRoutinePlayerRoute.route(slug.substring('my-routines/'.length)),
           _ => null,
         };
       case LinkKind.prayerJourney:
