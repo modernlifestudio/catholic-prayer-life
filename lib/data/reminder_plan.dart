@@ -34,6 +34,8 @@ import 'daily_use_l10n.dart';
 import 'examen.dart';
 import 'spiritual_days.dart';
 import '../core/strings_150.dart';
+import 'learn_prayers.dart';
+import '../core/strings_160.dart';
 
 /// What a reminder is for. The order is the priority used when a day or the
 /// whole schedule is full: earlier kinds are kept first.
@@ -63,6 +65,7 @@ enum ReminderKind {
   devotional,
   intentionSpecific,
   bedtime,
+  prayerPractice,
   reengage,
   gentle,
 }
@@ -126,6 +129,8 @@ class ReminderIds {
   /// 1.5.0 Nightly Examen bedtime reminder: 14000 to 14099.
   static const int bedtime = 14000;
 
+  static const int prayerPractice = 15000;
+
   /// Size of every id range.
   static const int rangeSize = 100;
 
@@ -153,6 +158,7 @@ class ReminderIds {
     ReminderKind.devotional => devotional,
     ReminderKind.intentionSpecific => intentionSpecific,
     ReminderKind.bedtime => bedtime,
+    ReminderKind.prayerPractice => prayerPractice,
     ReminderKind.reengage => reengage,
     ReminderKind.journey => journey,
     ReminderKind.novenaStart => novenaStartOverflow,
@@ -200,6 +206,7 @@ class ReminderPayloads {
   static const String journey = 'open:journey';
   static String programme(String id) => 'open:programme/$id';
   static const String examen = 'open:examen';
+  static const String learnByHeart = 'open:learn-by-heart';
   static String intention(String name) =>
       'open:intention/${Uri.encodeComponent(name)}';
 }
@@ -335,6 +342,8 @@ class ReminderSettings {
     this.saintleCompletedDays = const <String>{},
     this.bedtimeMinute,
     this.examenCompletedDay,
+    this.practiceMinute,
+    this.practisedDay,
   });
 
   final int? morningMinute;
@@ -381,6 +390,8 @@ class ReminderSettings {
   final Set<String> saintleCompletedDays;
   final int? bedtimeMinute;
   final String? examenCompletedDay;
+  final int? practiceMinute;
+  final String? practisedDay;
   final bool dailyCompletedToday;
   final bool morningCompletedToday;
   final bool middayCompletedToday;
@@ -444,6 +455,7 @@ class ReminderSettings {
           novenaFeastStarts.isNotEmpty,
           saintleMinute != null,
           bedtimeMinute != null,
+          practiceMinute != null,
         ].where((bool b) => b).length;
 }
 
@@ -655,6 +667,17 @@ class ReminderPlanner {
             S150.t('examen'),
             S150.t('bedtimeBody'),
             ReminderPayloads.examen,
+          );
+        }
+      }
+      if (s.practiceMinute case final int m) {
+        if (s.practisedDay != SpiritualDays.dayKey(day)) {
+          addIn(
+            ReminderKind.prayerPractice,
+            m,
+            S160.t('learn'),
+            S160.t('practiceBody'),
+            ReminderPayloads.learnByHeart,
           );
         }
       }
@@ -1331,6 +1354,8 @@ class ReminderStore {
           : const <String>{},
       bedtimeMinute: Examen.reminderOn ? Examen.minute : null,
       examenCompletedDay: Examen.completedDay,
+      practiceMinute: LearnPrayers.reminderOn ? LearnPrayers.reminderMinute : null,
+      practisedDay: LearnPrayers.practisedDay,
       pausedUntil: pausedUntil,
       dailyPrayerMinute: dailyPrayerOn ? dailyPrayerMinute : null,
       scriptureMinute: scriptureOn ? scriptureMinute : null,

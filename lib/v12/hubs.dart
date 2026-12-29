@@ -40,6 +40,8 @@ import 'extras.dart';
 import 'strings.dart';
 import '../core/strings_150.dart';
 import '../screens/examen_screen.dart';
+import '../screens/learn_prayers_screen.dart';
+import '../core/strings_160.dart';
 
 /// The four 1.2.0 hubs on Today. Each is one calm list: a few rows, grouped
 /// under sentence-case labels, nothing else.
@@ -257,6 +259,12 @@ class HubScreen extends StatelessWidget {
       title: S150.t('examen'),
       subtitle: S150.t('examenSub'),
       onTap: () => _push(context, ExamenScreen.route(now: now)),
+    ),
+    HubRow(
+      key: const Key('learn-by-heart-card'),
+      title: S160.t('learn'),
+      subtitle: S160.t('learnSub'),
+      onTap: () => _push(context, LearnPrayersScreen.route(now: now)),
     ),
     HubRow(
       key: const Key('rosary-card'),

@@ -13,6 +13,7 @@ import 'synced_preferences.dart';
 import 'intention_reminders.dart';
 import 'saints_catalog.dart';
 import 'journeys.dart';
+import 'learn_prayers.dart';
 
 /// 1.2.1: keeps the user's own prayer life in their own iCloud, through
 /// Apple's iCloud key-value store (NSUbiquitousKeyValueStore), so it comes
@@ -355,6 +356,35 @@ class _JourneysCollection extends SyncCollection {
   }
 }
 
+class _StringMapCollection extends SyncCollection {
+  const _StringMapCollection(this.name, this.key);
+  @override
+  final String name;
+  final String key;
+
+  @override
+  Map<String, String> read() {
+    final String? raw = AppStorage.getStr(key);
+    if (raw == null) return <String, String>{};
+    try {
+      final Object? o = jsonDecode(raw);
+      if (o is! Map) return <String, String>{};
+      return <String, String>{
+        for (final MapEntry<dynamic, dynamic> e in o.entries)
+          if (e.key is String && e.value is String)
+            e.key as String: e.value as String,
+      };
+    } on FormatException {
+      return <String, String>{};
+    }
+  }
+
+  @override
+  void write(Map<String, String> records, List<String> order) {
+    AppStorage.setStrQuiet(key, jsonEncode(records));
+  }
+}
+
 /// The native side (ios/Runner/AppDelegate.swift, "prayerlife/icloud").
 abstract class CloudStore {
   /// Values for [keys]; a missing key is absent. Throws if unavailable.
@@ -471,6 +501,12 @@ class CloudSync extends ChangeNotifier {
     const _PreferencesCollection('reminders', SyncedPreferences.reminders),
     const _FavouriteSaintsCollection(),
     const _JourneysCollection(),
+    const _StringMapCollection('learnprayers', LearnPrayers.progressKey),
+    const _KeyValueCollection(
+      'learnreminders',
+      <String>[],
+      <String>[LearnPrayers.reminderKey, LearnPrayers.practisedKey],
+    ),
     _JsonListCollection('journal', 'journal_v1', (Map<String, dynamic> e) {
       final Object? at = e['at'];
       final Object? text = e['text'];
@@ -511,6 +547,9 @@ class CloudSync extends ChangeNotifier {
       key == IntentionReminders.storageKey ||
       key == SaintsCatalog.favouritesKey ||
       key == Journeys.storageKey ||
+      key == LearnPrayers.progressKey ||
+      key == LearnPrayers.reminderKey ||
+      key == LearnPrayers.practisedKey ||
       SyncedPreferences.owns(key) ||
       _kv.owns(key);
 

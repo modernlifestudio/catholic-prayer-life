@@ -181,6 +181,7 @@ class DeepLinks {
       case 'scripture':
       case 'programmes':
       case 'examen':
+      case 'learn-by-heart':
       case 'journey':
         return DeepLink(LinkKind.page, head);
       // Growth standard: planned Custom Product Page routes.
