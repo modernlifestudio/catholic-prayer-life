@@ -6,36 +6,24 @@ class LentJourney {
   const LentJourney._();
 
   static const JourneySource fastingSource = JourneySource(
-    reference: <String, String>{
-      'en': 'United States Conference of Catholic Bishops: Fast and Abstinence',
-    },
+    reference: <String, String>{"en": "United States Conference of Catholic Bishops: Fast and Abstinence", "es": "Conferencia de Obispos Católicos de Estados Unidos: ayuno y abstinencia", "fr": "Conférence des évêques catholiques des États-Unis : jeûne et abstinence", "pt": "Conferência dos Bispos Católicos dos Estados Unidos: jejum e abstinência", "it": "Conferenza dei Vescovi Cattolici degli Stati Uniti: digiuno e astinenza"},
     url:
         'https://www.usccb.org/prayer-and-worship/liturgical-year-and-calendar/lent/catholic-information-on-lenten-fast-and-abstinence',
-    quote: <String, String>{
-      'en': '“Fridays during Lent are obligatory days of abstinence.”',
-    },
+    quote: <String, String>{"en": "“Fridays during Lent are obligatory days of abstinence.”", "es": "«Los viernes de Cuaresma son días obligatorios de abstinencia».", "fr": "« Les vendredis de Carême sont des jours obligatoires d’abstinence. »", "pt": "«As sextas-feiras da Quaresma são dias obrigatórios de abstinência.»", "it": "«I venerdì di Quaresima sono giorni obbligatori di astinenza»."},
   );
 
   static const JourneySource canonSource = JourneySource(
-    reference: <String, String>{'en': 'Code of Canon Law 1249–1253'},
+    reference: <String, String>{"en": "Code of Canon Law 1249–1253", "es": "Código de Derecho Canónico 1249–1253", "fr": "Code de droit canonique 1249–1253", "pt": "Código de Direito Canónico 1249–1253", "it": "Codice di Diritto Canonico 1249–1253"},
     url:
         'https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann1244-1253_en.html',
   );
 
   static final JourneyDefinition lent = JourneyDefinition(
     id: 'lent',
-    title: <String, String>{'en': "40 Days of Lent"},
-    summary: <String, String>{
-      'en': "A daily reflection and prayer from Ash Wednesday to Easter",
-    },
-    intro: <String, String>{
-      'en':
-          "Walk with the Church from Ash Wednesday, 10 February 2027, to Easter Sunday, 28 March 2027. Each day offers a short reflection and prayer, following the Church’s calendar. Sundays are days of rest from Lenten fasting, with a reflection of their own. If you start late or miss a day, join today where the Church is praying. Your first seven days of prayer are free; the rest of the journey is included with Complete.",
-    },
-    completion: <String, String>{
-      'en':
-          "You have prayed with the Church through Lent and into the joy of Easter. May the peace of the risen Christ remain with you.",
-    },
+    title: <String, String>{"en": "40 Days of Lent", "es": "40 días de Cuaresma", "fr": "40 jours de Carême", "pt": "40 dias de Quaresma", "it": "40 giorni di Quaresima"},
+    summary: <String, String>{"en": "A daily reflection and prayer from Ash Wednesday to Easter", "es": "Una reflexión y una oración diarias desde el Miércoles de Ceniza hasta la Pascua", "fr": "Une réflexion et une prière quotidiennes du mercredi des Cendres à Pâques", "pt": "Uma reflexão e uma oração diárias da Quarta-feira de Cinzas à Páscoa", "it": "Una riflessione e una preghiera quotidiane dal Mercoledì delle Ceneri a Pasqua"},
+    intro: <String, String>{"en": "Walk with the Church from Ash Wednesday, 10 February 2027, to Easter Sunday, 28 March 2027. Each day offers a short reflection and prayer, following the Church’s calendar. Sundays are days of rest from Lenten fasting, with a reflection of their own. If you start late or miss a day, join today where the Church is praying. Your first seven days of prayer are free; the rest of the journey is included with Complete.", "es": "Camina con la Iglesia desde el Miércoles de Ceniza, 10 de febrero de 2027, hasta el Domingo de Pascua, 28 de marzo de 2027. Cada día ofrece una breve reflexión y una oración, siguiendo el calendario de la Iglesia. Los domingos son días de descanso del ayuno cuaresmal y tienen su propia reflexión. Si empiezas tarde o dejas pasar un día, únete hoy a la oración de la Iglesia. Tus primeros siete días de oración son gratis; el resto del itinerario está incluido en Complete.", "fr": "Marchez avec l’Église du mercredi des Cendres, 10 février 2027, au dimanche de Pâques, 28 mars 2027. Chaque jour propose une courte réflexion et une prière, selon le calendrier de l’Église. Le dimanche interrompt le jeûne du Carême et offre une réflexion qui lui est propre. Si vous commencez tard ou si vous laissez passer un jour, unissez-vous aujourd’hui à la prière de l’Église. Vos sept premiers jours de prière sont gratuits ; le reste du parcours est inclus dans Complete.", "pt": "Caminhe com a Igreja desde a Quarta-feira de Cinzas, 10 de fevereiro de 2027, até ao Domingo de Páscoa, 28 de março de 2027. Cada dia oferece uma breve reflexão e uma oração, segundo o calendário da Igreja. Aos domingos interrompe-se o jejum quaresmal e há uma reflexão própria. Se começar mais tarde ou deixar passar um dia, junte-se hoje à oração da Igreja. Os seus primeiros sete dias de oração são grátis; o resto do caminho está incluído no Complete.", "it": "Cammina con la Chiesa dal Mercoledì delle Ceneri, 10 febbraio 2027, alla Domenica di Pasqua, 28 marzo 2027. Ogni giorno offre una breve riflessione e una preghiera, seguendo il calendario della Chiesa. Le domeniche sono giorni di riposo dal digiuno quaresimale e hanno una riflessione propria. Se inizi in ritardo o salti un giorno, unisciti oggi alla preghiera della Chiesa. I tuoi primi sette giorni di preghiera sono gratuiti; il resto del percorso è incluso in Complete."},
+    completion: <String, String>{"en": "You have prayed with the Church through Lent and into the joy of Easter. May the peace of the risen Christ remain with you.", "es": "Has rezado con la Iglesia durante la Cuaresma hasta llegar a la alegría de la Pascua. Que la paz de Cristo resucitado permanezca contigo.", "fr": "Vous avez prié avec l’Église pendant le Carême jusqu’à la joie de Pâques. Que la paix du Christ ressuscité demeure avec vous.", "pt": "Rezou com a Igreja durante a Quaresma até à alegria da Páscoa. Que a paz de Cristo ressuscitado permaneça consigo.", "it": "Hai pregato con la Chiesa durante la Quaresima fino alla gioia della Pasqua. La pace di Cristo risorto rimanga con te."},
     reminderBase: 9920,
     reminderCapacity: 40,
     availableFrom: DateTime(2027, 2, 10),
@@ -45,937 +33,521 @@ class LentJourney {
     calendarBased: true,
     freeDays: 7,
     source: JourneySource(
-      reference: <String, String>{'en': "Catechism of the Catholic Church 540"},
+      reference: <String, String>{"en": "Catechism of the Catholic Church 540", "es": "Catecismo de la Iglesia Católica 540", "fr": "Catéchisme de l’Église catholique 540", "pt": "Catecismo da Igreja Católica 540", "it": "Catechismo della Chiesa Cattolica 540"},
       url: "https://www.vatican.va/archive/ENG0015/__P1L.HTM",
-      quote: <String, String>{'en': "“forty days of Lent”"},
+      quote: <String, String>{"en": "“forty days of Lent”", "es": "«cuarenta días de Cuaresma»", "fr": "« quarante jours de Carême »", "pt": "«quarenta dias da Quaresma»", "it": "«quaranta giorni di Quaresima»"},
     ),
     additionalSources: const <JourneySource>[canonSource, fastingSource],
-    optionPrompt: <String, String>{'en': "Choose a practice for Lent"},
+    optionPrompt: <String, String>{"en": "Choose a practice for Lent", "es": "Elige una práctica para la Cuaresma", "fr": "Choisissez une pratique pour le Carême", "pt": "Escolha uma prática para a Quaresma", "it": "Scegli una pratica per la Quaresima"},
     options: <JourneyOption>[
       JourneyOption(
         id: 'prayer',
-        label: <String, String>{'en': "One prayer each day"},
-        prayer: <String, String>{
-          'en': "Lord, keep me faithful to our daily time together.",
-        },
+        label: <String, String>{"en": "One prayer each day", "es": "Una oración cada día", "fr": "Une prière chaque jour", "pt": "Uma oração por dia", "it": "Una preghiera ogni giorno"},
+        prayer: <String, String>{"en": "Lord, keep me faithful to our daily time together.", "es": "Señor, hazme fiel a nuestro encuentro diario.", "fr": "Seigneur, garde-moi fidèle à notre rendez-vous quotidien.", "pt": "Senhor, conserva-me fiel ao nosso encontro diário.", "it": "Signore, mantienimi fedele al nostro incontro quotidiano."},
       ),
       JourneyOption(
         id: 'fasting',
-        label: <String, String>{'en': "A small act of self-denial"},
-        prayer: <String, String>{
-          'en':
-              "Lord, receive what I give up today, and free my heart to love you.",
-        },
+        label: <String, String>{"en": "A small act of self-denial", "es": "Un pequeño acto de renuncia", "fr": "Un petit renoncement", "pt": "Um pequeno ato de renúncia", "it": "Una piccola rinuncia"},
+        prayer: <String, String>{"en": "Lord, receive what I give up today, and free my heart to love you.", "es": "Señor, recibe lo que hoy dejo y libera mi corazón para amarte.", "fr": "Seigneur, reçois ce à quoi je renonce aujourd’hui et libère mon cœur pour que je t’aime.", "pt": "Senhor, recebe aquilo a que hoje renuncio e liberta o meu coração para te amar.", "it": "Signore, accogli ciò a cui rinuncio oggi e libera il mio cuore perché ti ami."},
       ),
       JourneyOption(
         id: 'kindness',
-        label: <String, String>{'en': "A daily act of kindness"},
-        prayer: <String, String>{
-          'en': "Lord, help me to show your kindness to someone today.",
-        },
+        label: <String, String>{"en": "A daily act of kindness", "es": "Un acto de bondad cada día", "fr": "Un geste de bonté chaque jour", "pt": "Um gesto de bondade por dia", "it": "Un gesto di bontà ogni giorno"},
+        prayer: <String, String>{"en": "Lord, help me to show your kindness to someone today.", "es": "Señor, ayúdame a mostrar hoy tu bondad a alguien.", "fr": "Seigneur, aide-moi à montrer ta bonté à quelqu’un aujourd’hui.", "pt": "Senhor, ajuda-me a mostrar hoje a tua bondade a alguém.", "it": "Signore, aiutami a mostrare oggi la tua bontà a qualcuno."},
       ),
     ],
     days: <JourneyDay>[
       JourneyDay(
-        title: <String, String>{'en': "A change of heart"},
-        reflection: <String, String>{
-          'en':
-              "Ashes are a visible sign, but Lent begins within. Before choosing what to give up, ask God which part of your heart needs to turn back to him. Today is Ash Wednesday, a day of fasting and abstinence. Follow the guidance of your bishops; if illness or another valid reason prevents you from fasting, offer another act of penance.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Merciful Father, give me a new heart. Receive this small beginning, and lead me closer to you.",
-        },
+        title: <String, String>{"en": "A change of heart", "es": "Un cambio de corazón", "fr": "Un cœur renouvelé", "pt": "Uma mudança de coração", "it": "Un cambiamento del cuore"},
+        reflection: <String, String>{"en": "Ashes are a visible sign, but Lent begins within. Before choosing what to give up, ask God which part of your heart needs to turn back to him. Today is Ash Wednesday, a day of fasting and abstinence. Follow the guidance of your bishops; if illness or another valid reason prevents you from fasting, offer another act of penance.", "es": "La ceniza es un signo visible, pero la Cuaresma comienza en nuestro interior. Antes de elegir a qué vas a renunciar, pregunta a Dios qué parte de tu corazón necesita volver a él. Hoy es Miércoles de Ceniza, día de ayuno y abstinencia. Sigue la orientación de tus obispos; si una enfermedad u otra razón válida te impide ayunar, ofrece otro acto de penitencia.", "fr": "Les cendres sont un signe visible, mais le Carême commence à l’intérieur de nous. Avant de choisir à quoi renoncer, demandez à Dieu quelle part de votre cœur a besoin de revenir à lui. Aujourd’hui, c’est le mercredi des Cendres, jour de jeûne et d’abstinence. Suivez les indications de vos évêques ; si la maladie ou une autre raison valable vous empêche de jeûner, offrez un autre acte de pénitence.", "pt": "A cinza é um sinal visível, mas a Quaresma começa no nosso interior. Antes de escolher a que vai renunciar, pergunte a Deus que parte do seu coração precisa de voltar para Ele. Hoje é Quarta-feira de Cinzas, dia de jejum e abstinência. Siga as orientações dos seus bispos; se a doença ou outra razão válida o impedir de jejuar, ofereça outro ato de penitência.", "it": "Le ceneri sono un segno visibile, ma la Quaresima comincia dentro di noi. Prima di scegliere a cosa rinunciare, chiedi a Dio quale parte del tuo cuore ha bisogno di tornare a lui. Oggi è il Mercoledì delle Ceneri, giorno di digiuno e astinenza. Segui le indicazioni dei tuoi vescovi; se una malattia o un altro motivo valido ti impedisce di digiunare, offri un altro atto di penitenza."},
+        prayer: <String, String>{"en": "Merciful Father, give me a new heart. Receive this small beginning, and lead me closer to you.", "es": "Padre misericordioso, dame un corazón nuevo. Recibe este pequeño comienzo y acércame a ti.", "fr": "Père miséricordieux, donne-moi un cœur nouveau. Reçois ce petit commencement et conduis-moi plus près de toi.", "pt": "Pai misericordioso, dá-me um coração novo. Recebe este pequeno começo e aproxima-me de ti.", "it": "Padre misericordioso, donami un cuore nuovo. Accogli questo piccolo inizio e conducimi più vicino a te."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 1430",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 1430", "es": "Catecismo de la Iglesia Católica 1430", "fr": "Catéchisme de l’Église catholique 1430", "pt": "Catecismo da Igreja Católica 1430", "it": "Catechismo della Chiesa Cattolica 1430"},
           url: "https://www.vatican.va/archive/ENG0015/__P4A.HTM",
-          quote: <String, String>{'en': "“the conversion of the heart”"},
+          quote: <String, String>{"en": "“the conversion of the heart”", "es": "«la conversión del corazón»", "fr": "« la conversion du cœur »", "pt": "«a conversão do coração»", "it": "«la conversione del cuore»"},
         ),
-        label: <String, String>{'en': "Fasting and abstinence"},
+        label: <String, String>{"en": "Fasting and abstinence", "es": "Ayuno y abstinencia", "fr": "Jeûne et abstinence", "pt": "Jejum e abstinência", "it": "Digiuno e astinenza"},
       ),
       JourneyDay(
-        title: <String, String>{'en': "Prayer, fasting and giving"},
-        reflection: <String, String>{
-          'en':
-              "The Church offers three practices that belong together: prayer turns us towards God, fasting teaches us self-discipline, and almsgiving opens our hands to others. Choose one modest, realistic way to practise each of them this Lent.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Lord, help me to pray faithfully, to live more simply and to share generously. Amen.",
-        },
+        title: <String, String>{"en": "Prayer, fasting and giving", "es": "Oración, ayuno y limosna", "fr": "Prière, jeûne et aumône", "pt": "Oração, jejum e esmola", "it": "Preghiera, digiuno ed elemosina"},
+        reflection: <String, String>{"en": "The Church offers three practices that belong together: prayer turns us towards God, fasting teaches us self-discipline, and almsgiving opens our hands to others. Choose one modest, realistic way to practise each of them this Lent.", "es": "La Iglesia ofrece tres prácticas que van unidas: la oración nos vuelve hacia Dios, el ayuno nos enseña a dominarnos y la limosna nos abre las manos a los demás. Elige una manera sencilla y realista de practicar cada una durante esta Cuaresma.", "fr": "L’Église propose trois pratiques qui vont ensemble : la prière nous tourne vers Dieu, le jeûne nous apprend la maîtrise de soi et l’aumône ouvre nos mains aux autres. Choisissez une manière simple et réaliste de pratiquer chacune d’elles pendant ce Carême.", "pt": "A Igreja oferece três práticas que andam unidas: a oração volta-nos para Deus, o jejum ensina-nos a dominar-nos e a esmola abre as nossas mãos aos outros. Escolha uma forma simples e realista de praticar cada uma delas nesta Quaresma.", "it": "La Chiesa offre tre pratiche che vanno insieme: la preghiera ci rivolge a Dio, il digiuno ci insegna il dominio di sé e l’elemosina apre le nostre mani agli altri. Scegli un modo semplice e realistico di praticare ciascuna di esse in questa Quaresima."},
+        prayer: <String, String>{"en": "Lord, help me to pray faithfully, to live more simply and to share generously. Amen.", "es": "Señor, ayúdame a rezar con fidelidad, a vivir con mayor sencillez y a compartir con generosidad. Amén.", "fr": "Seigneur, aide-moi à prier fidèlement, à vivre plus simplement et à partager généreusement. Amen.", "pt": "Senhor, ajuda-me a rezar com fidelidade, a viver com mais simplicidade e a partilhar com generosidade. Ámen.", "it": "Signore, aiutami a pregare fedelmente, a vivere con più semplicità e a condividere con generosità. Amen."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 1434",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 1434", "es": "Catecismo de la Iglesia Católica 1434", "fr": "Catéchisme de l’Église catholique 1434", "pt": "Catecismo da Igreja Católica 1434", "it": "Catechismo della Chiesa Cattolica 1434"},
           url: "https://www.vatican.va/archive/ENG0015/__P4B.HTM",
-          quote: <String, String>{'en': "“fasting, prayer, and almsgiving”"},
+          quote: <String, String>{"en": "“fasting, prayer, and almsgiving”", "es": "«el ayuno, la oración y la limosna»", "fr": "« le jeûne, la prière et l’aumône »", "pt": "«o jejum, a oração e a esmola»", "it": "«il digiuno, la preghiera e l’elemosina»"},
         ),
       ),
       JourneyDay(
-        title: <String, String>{'en': "Remembering the Cross"},
-        reflection: <String, String>{
-          'en':
-              "Fridays recall the death of the Lord. Pray the Stations of the Cross today, at your parish or quietly at home. If you pray alone, pause at a few stations and imagine walking beside Jesus. Consider how much he accepted out of love for us.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Jesus, I walk with you on the way of the Cross. Help me to recognise your love and to follow you.",
-        },
+        title: <String, String>{"en": "Remembering the Cross", "es": "Recordando la Cruz", "fr": "En mémoire de la Croix", "pt": "Recordar a Cruz", "it": "Ricordando la Croce"},
+        reflection: <String, String>{"en": "Fridays recall the death of the Lord. Pray the Stations of the Cross today, at your parish or quietly at home. If you pray alone, pause at a few stations and imagine walking beside Jesus. Consider how much he accepted out of love for us.", "es": "Los viernes recuerdan la muerte del Señor. Reza hoy el Viacrucis, en tu parroquia o en la tranquilidad de tu casa. Si rezas a solas, detente en algunas estaciones e imagina que caminas junto a Jesús. Considera cuánto aceptó sufrir por amor a nosotros.", "fr": "Les vendredis rappellent la mort du Seigneur. Priez aujourd’hui le chemin de croix, dans votre paroisse ou dans le calme de votre maison. Si vous priez dans la solitude, arrêtez-vous à quelques stations et imaginez que vous marchez auprès de Jésus. Considérez tout ce qu’il a accepté par amour pour nous.", "pt": "As sextas-feiras recordam a morte do Senhor. Reze hoje a Via-Sacra, na sua paróquia ou na tranquilidade da sua casa. Se rezar sem companhia, detenha-se em algumas estações e imagine que caminha ao lado de Jesus. Considere tudo o que Ele aceitou por amor de nós.", "it": "I venerdì ricordano la morte del Signore. Prega oggi la Via Crucis, nella tua parrocchia o nella tranquillità della tua casa. Se preghi in solitudine, soffermati su alcune stazioni e immagina di camminare accanto a Gesù. Considera quanto ha accettato per amore nostro."},
+        prayer: <String, String>{"en": "Jesus, I walk with you on the way of the Cross. Help me to recognise your love and to follow you.", "es": "Jesús, camino contigo por el camino de la Cruz. Ayúdame a reconocer tu amor y a seguirte.", "fr": "Jésus, je marche avec toi sur le chemin de la Croix. Aide-moi à reconnaître ton amour et à te suivre.", "pt": "Jesus, caminho contigo pela via da Cruz. Ajuda-me a reconhecer o teu amor e a seguir-te.", "it": "Gesù, cammino con te sulla via della Croce. Aiutami a riconoscere il tuo amore e a seguirti."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 1674",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 1674", "es": "Catecismo de la Iglesia Católica 1674", "fr": "Catéchisme de l’Église catholique 1674", "pt": "Catecismo da Igreja Católica 1674", "it": "Catechismo della Chiesa Cattolica 1674"},
           url: "https://www.vatican.va/archive/ENG0015/__P58.HTM",
-          quote: <String, String>{'en': "“the stations of the cross”"},
+          quote: <String, String>{"en": "“the stations of the cross”", "es": "«el viacrucis»", "fr": "« le chemin de croix »", "pt": "«a via-sacra»", "it": "«la via crucis»"},
         ),
-        label: <String, String>{
-          'en': "Friday abstinence · Stations of the Cross",
-        },
+        label: <String, String>{"en": "Friday abstinence · Stations of the Cross", "es": "Abstinencia de viernes · Viacrucis", "fr": "Abstinence du vendredi · Chemin de croix", "pt": "Abstinência de sexta-feira · Via-Sacra", "it": "Astinenza del venerdì · Via Crucis"},
       ),
       JourneyDay(
-        title: <String, String>{'en': "With Mary in trust"},
-        reflection: <String, String>{
-          'en':
-              "When the angel announced that she would bear the Son of God, Mary trusted what God had promised. Saturdays are a fitting time to remember her. Bring God one worry today, and ask for the grace to respond with her willingness.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Holy Mary, pray for me. Lord, teach me to trust your promises when I cannot see the way ahead.",
-        },
+        title: <String, String>{"en": "With Mary in trust", "es": "Con María, en confianza", "fr": "Avec Marie, dans la confiance", "pt": "Com Maria, na confiança", "it": "Con Maria, nella fiducia"},
+        reflection: <String, String>{"en": "When the angel announced that she would bear the Son of God, Mary trusted what God had promised. Saturdays are a fitting time to remember her. Bring God one worry today, and ask for the grace to respond with her willingness.", "es": "Cuando el ángel le anunció que daría a luz al Hijo de Dios, María confió en lo que Dios había prometido. Los sábados son un buen momento para recordarla. Lleva hoy a Dios una preocupación y pídele la gracia de responder con la misma disposición que ella.", "fr": "Lorsque l’ange annonça à Marie qu’elle porterait le Fils de Dieu, elle se fia à la promesse de Dieu. Le samedi est un jour propice pour se souvenir d’elle. Confiez aujourd’hui un souci à Dieu et demandez la grâce de répondre avec la même disponibilité qu’elle.", "pt": "Quando o anjo anunciou a Maria que daria à luz o Filho de Deus, ela confiou naquilo que Deus tinha prometido. Os sábados são um bom momento para a recordar. Leve hoje a Deus uma preocupação e peça a graça de responder com a mesma disponibilidade de Maria.", "it": "Quando l’angelo annunciò a Maria che avrebbe dato alla luce il Figlio di Dio, ella si fidò di ciò che Dio aveva promesso. Il sabato è un momento adatto per ricordarla. Porta oggi a Dio una preoccupazione e chiedi la grazia di rispondere con la stessa disponibilità di Maria."},
+        prayer: <String, String>{"en": "Holy Mary, pray for me. Lord, teach me to trust your promises when I cannot see the way ahead.", "es": "Santa María, ruega por mí. Señor, enséñame a confiar en tus promesas cuando no vea el camino que tengo delante.", "fr": "Sainte Marie, prie pour moi. Seigneur, apprends-moi à me fier à tes promesses lorsque je ne vois pas le chemin à suivre.", "pt": "Santa Maria, rogai por mim. Senhor, ensina-me a confiar nas tuas promessas quando não vejo o caminho à minha frente.", "it": "Santa Maria, prega per me. Signore, insegnami a fidarmi delle tue promesse quando non vedo la strada davanti a me."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 494",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 494", "es": "Catecismo de la Iglesia Católica 494", "fr": "Catéchisme de l’Église catholique 494", "pt": "Catecismo da Igreja Católica 494", "it": "Catechismo della Chiesa Cattolica 494"},
           url: "https://www.vatican.va/archive/ENG0015/__P1K.HTM",
-          quote: <String, String>{
-            'en': "“with God nothing will be impossible”",
-          },
+          quote: <String, String>{"en": "“with God nothing will be impossible”", "es": "«para Dios nada hay imposible»", "fr": "« rien n’est impossible à Dieu »", "pt": "«a Deus nada é impossível»", "it": "«nulla è impossibile a Dio»"},
         ),
       ),
       JourneyDay(
-        title: <String, String>{'en': "God calls first"},
-        reflection: <String, String>{
-          'en':
-              "You do not have to make yourself perfect before you pray. God is already seeking you, even when you feel distant from him. Your prayer is an answer to his love. Begin by simply being present to him for a moment.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Father, thank you for calling me. Here I am; help me to listen and to answer.",
-        },
+        title: <String, String>{"en": "God calls first", "es": "Dios llama primero", "fr": "Dieu appelle le premier", "pt": "Deus chama primeiro", "it": "Dio chiama per primo"},
+        reflection: <String, String>{"en": "You do not have to make yourself perfect before you pray. God is already seeking you, even when you feel distant from him. Your prayer is an answer to his love. Begin by simply being present to him for a moment.", "es": "No tienes que hacerte perfecto antes de rezar. Dios ya te busca, incluso cuando te sientes lejos de él. Tu oración es una respuesta a su amor. Comienza sencillamente por estar en su presencia un momento.", "fr": "Vous n’avez pas besoin de devenir parfait avant de prier. Dieu vous cherche déjà, même lorsque vous vous sentez loin de lui. Votre prière est une réponse à son amour. Commencez simplement par vous tenir un instant en sa présence.", "pt": "Não precisa de se tornar perfeito antes de rezar. Deus já está à sua procura, mesmo quando se sente longe d’Ele. A sua oração é uma resposta ao amor de Deus. Comece simplesmente por estar um momento na sua presença.", "it": "Non devi renderti perfetto prima di pregare. Dio ti sta già cercando, anche quando ti senti lontano da lui. La tua preghiera è una risposta al suo amore. Comincia semplicemente stando un momento alla sua presenza."},
+        prayer: <String, String>{"en": "Father, thank you for calling me. Here I am; help me to listen and to answer.", "es": "Padre, gracias por llamarme. Aquí estoy; ayúdame a escuchar y a responder.", "fr": "Père, merci de m’appeler. Me voici ; aide-moi à écouter et à répondre.", "pt": "Pai, obrigado por me chamares. Eis-me aqui; ajuda-me a escutar e a responder.", "it": "Padre, grazie perché mi chiami. Eccomi; aiutami ad ascoltare e a rispondere."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 2567",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 2567", "es": "Catecismo de la Iglesia Católica 2567", "fr": "Catéchisme de l’Église catholique 2567", "pt": "Catecismo da Igreja Católica 2567", "it": "Catechismo della Chiesa Cattolica 2567"},
           url: "https://www.vatican.va/archive/ENG0015/__P90.HTM",
-          quote: <String, String>{'en': "“God calls man first.”"},
+          quote: <String, String>{"en": "“God calls man first.”"},
         ),
       ),
       JourneyDay(
-        title: <String, String>{'en': "Making time for God"},
-        reflection: <String, String>{
-          'en':
-              "A quiet moment rarely appears by itself. Choose a regular time and place for prayer, however short, and keep to it even on days when prayer feels dry. Faithfulness matters more than strong feelings.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Lord Jesus, I give you this time. When I am distracted or weary, bring my attention back to you.",
-        },
+        title: <String, String>{"en": "Making time for God"},
+        reflection: <String, String>{"en": "A quiet moment rarely appears by itself. Choose a regular time and place for prayer, however short, and keep to it even on days when prayer feels dry. Faithfulness matters more than strong feelings."},
+        prayer: <String, String>{"en": "Lord Jesus, I give you this time. When I am distracted or weary, bring my attention back to you."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 2710",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 2710", "es": "Catecismo de la Iglesia Católica 2710", "fr": "Catéchisme de l’Église catholique 2710", "pt": "Catecismo da Igreja Católica 2710", "it": "Catechismo della Chiesa Cattolica 2710"},
           url: "https://www.vatican.va/archive/ENG0015/__P9M.HTM",
-          quote: <String, String>{'en': "“makes time for the Lord”"},
+          quote: <String, String>{"en": "“makes time for the Lord”"},
         ),
       ),
       JourneyDay(
-        title: <String, String>{'en': "Beginning again"},
-        reflection: <String, String>{
-          'en':
-              "Conversion is a turning of our whole life towards God, sustained by hope in his mercy. If yesterday's good intentions slipped, do not give up. Name what happened honestly, ask for help, and take the next small step.",
-        },
-        prayer: <String, String>{
-          'en':
-              "God of mercy, I place my failures in your hands. Give me courage to begin again today.",
-        },
+        title: <String, String>{"en": "Beginning again"},
+        reflection: <String, String>{"en": "Conversion is a turning of our whole life towards God, sustained by hope in his mercy. If yesterday's good intentions slipped, do not give up. Name what happened honestly, ask for help, and take the next small step."},
+        prayer: <String, String>{"en": "God of mercy, I place my failures in your hands. Give me courage to begin again today."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 1431",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 1431", "es": "Catecismo de la Iglesia Católica 1431", "fr": "Catéchisme de l’Église catholique 1431", "pt": "Catecismo da Igreja Católica 1431", "it": "Catechismo della Chiesa Cattolica 1431"},
           url: "https://www.vatican.va/archive/ENG0015/__P4A.HTM",
-          quote: <String, String>{
-            'en': "“a conversion to God with all our heart”",
-          },
+          quote: <String, String>{"en": "“a conversion to God with all our heart”"},
         ),
       ),
       JourneyDay(
-        title: <String, String>{'en': "Listening to Scripture"},
-        reflection: <String, String>{
-          'en':
-              "Open the Gospel and read a few lines slowly. Notice a word that speaks to you, and consider what the Lord may be asking of you. There is no need to read a long passage; a little, received with attention, can stay with you all day.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Holy Spirit, open my mind and heart as I listen to your word. Show me how to live it today.",
-        },
+        title: <String, String>{"en": "Listening to Scripture"},
+        reflection: <String, String>{"en": "Open the Gospel and read a few lines slowly. Notice a word that speaks to you, and consider what the Lord may be asking of you. There is no need to read a long passage; a little, received with attention, can stay with you all day."},
+        prayer: <String, String>{"en": "Holy Spirit, open my mind and heart as I listen to your word. Show me how to live it today."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 2705",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 2705", "es": "Catecismo de la Iglesia Católica 2705", "fr": "Catéchisme de l’Église catholique 2705", "pt": "Catecismo da Igreja Católica 2705", "it": "Catechismo della Chiesa Cattolica 2705"},
           url: "https://www.vatican.va/archive/ENG0015/__P9L.HTM",
-          quote: <String, String>{'en': "“Meditation is above all a quest.”"},
+          quote: <String, String>{"en": "“Meditation is above all a quest.”"},
         ),
       ),
       JourneyDay(
-        title: <String, String>{'en': "Carrying the daily cross"},
-        reflection: <String, String>{
-          'en':
-              "Following Jesus often means accepting the ordinary difficulties of a day with patience. As you pray the Stations, think of the people who carry heavy burdens unseen. Offer them a prayer, and look for a practical way to lighten someone's load.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Christ my Saviour, through your Cross strengthen me in my daily trials, and make me gentle towards those who suffer.",
-        },
+        title: <String, String>{"en": "Carrying the daily cross"},
+        reflection: <String, String>{"en": "Following Jesus often means accepting the ordinary difficulties of a day with patience. As you pray the Stations, think of the people who carry heavy burdens unseen. Offer them a prayer, and look for a practical way to lighten someone's load."},
+        prayer: <String, String>{"en": "Christ my Saviour, through your Cross strengthen me in my daily trials, and make me gentle towards those who suffer."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 1435",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 1435", "es": "Catecismo de la Iglesia Católica 1435", "fr": "Catéchisme de l’Église catholique 1435", "pt": "Catecismo da Igreja Católica 1435", "it": "Catechismo della Chiesa Cattolica 1435"},
           url: "https://www.vatican.va/archive/ENG0015/__P4B.HTM",
-          quote: <String, String>{'en': "“Taking up one's cross each day”"},
+          quote: <String, String>{"en": "“Taking up one's cross each day”"},
         ),
-        label: <String, String>{
-          'en': "Friday abstinence · Stations of the Cross",
-        },
+        label: <String, String>{"en": "Friday abstinence · Stations of the Cross", "es": "Abstinencia de viernes · Viacrucis", "fr": "Abstinence du vendredi · Chemin de croix", "pt": "Abstinência de sexta-feira · Via-Sacra", "it": "Astinenza del venerdì · Via Crucis"},
       ),
       JourneyDay(
-        title: <String, String>{'en': "The gift of forgiveness"},
-        reflection: <String, String>{
-          'en':
-              "In the sacrament of Reconciliation, God restores us to his grace and friendship. If you have been putting off confession, find out when your parish offers it. Come to God truthfully, trusting that he wants to forgive.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Father of mercies, I am sorry for my sins. Help me to return to you and to receive your forgiveness.",
-        },
+        title: <String, String>{"en": "The gift of forgiveness"},
+        reflection: <String, String>{"en": "In the sacrament of Reconciliation, God restores us to his grace and friendship. If you have been putting off confession, find out when your parish offers it. Come to God truthfully, trusting that he wants to forgive."},
+        prayer: <String, String>{"en": "Father of mercies, I am sorry for my sins. Help me to return to you and to receive your forgiveness."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 1468",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 1468", "es": "Catecismo de la Iglesia Católica 1468", "fr": "Catéchisme de l’Église catholique 1468", "pt": "Catecismo da Igreja Católica 1468", "it": "Catechismo della Chiesa Cattolica 1468"},
           url: "https://www.vatican.va/archive/ENG0015/__P4F.HTM",
-          quote: <String, String>{'en': "“restoring us to God's grace”"},
+          quote: <String, String>{"en": "“restoring us to God's grace”"},
         ),
       ),
       JourneyDay(
-        title: <String, String>{'en': "Looking inward with hope"},
-        reflection: <String, String>{
-          'en':
-              "Before confession or at the end of the day, review your actions in the light of God's word. Thank him for what was good, and acknowledge where you hurt others or turned away from him. This is an honest meeting with a loving Father, not an exercise in self-condemnation.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Lord, let your light show me the truth about myself. Give me sincere sorrow and a willing heart.",
-        },
+        title: <String, String>{"en": "Looking inward with hope"},
+        reflection: <String, String>{"en": "Before confession or at the end of the day, review your actions in the light of God's word. Thank him for what was good, and acknowledge where you hurt others or turned away from him. This is an honest meeting with a loving Father, not an exercise in self-condemnation."},
+        prayer: <String, String>{"en": "Lord, let your light show me the truth about myself. Give me sincere sorrow and a willing heart."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 1454",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 1454", "es": "Catecismo de la Iglesia Católica 1454", "fr": "Catéchisme de l’Église catholique 1454", "pt": "Catecismo da Igreja Católica 1454", "it": "Catechismo della Chiesa Cattolica 1454"},
           url: "https://www.vatican.va/archive/ENG0015/__P4D.HTM",
-          quote: <String, String>{'en': "“an examination of conscience”"},
+          quote: <String, String>{"en": "“an examination of conscience”"},
         ),
       ),
       JourneyDay(
-        title: <String, String>{'en': "Contrition and a new resolve"},
-        reflection: <String, String>{
-          'en':
-              "Being sorry includes wanting to change. Think of one habit that draws you away from love, and decide on one concrete response the next time it arises. God's grace will help you keep that resolve.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Jesus, turn my sorrow into change. When temptation comes, remind me of your presence.",
-        },
+        title: <String, String>{"en": "Contrition and a new resolve"},
+        reflection: <String, String>{"en": "Being sorry includes wanting to change. Think of one habit that draws you away from love, and decide on one concrete response the next time it arises. God's grace will help you keep that resolve."},
+        prayer: <String, String>{"en": "Jesus, turn my sorrow into change. When temptation comes, remind me of your presence."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 1451",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 1451", "es": "Catecismo de la Iglesia Católica 1451", "fr": "Catéchisme de l’Église catholique 1451", "pt": "Catecismo da Igreja Católica 1451", "it": "Catechismo della Chiesa Cattolica 1451"},
           url: "https://www.vatican.va/archive/ENG0015/__P4D.HTM",
-          quote: <String, String>{'en': "“the resolution not to sin again”"},
+          quote: <String, String>{"en": "“the resolution not to sin again”"},
         ),
       ),
       JourneyDay(
-        title: <String, String>{'en': "The strength of grace"},
-        reflection: <String, String>{
-          'en':
-              "We cannot earn God's love by our Lenten efforts. Grace is his free gift, and it is what enables us to respond to him. Let this free you from comparing your progress with anyone else's.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Father, everything good in me comes from you. Thank you for your grace; help me to cooperate with it.",
-        },
+        title: <String, String>{"en": "The strength of grace"},
+        reflection: <String, String>{"en": "We cannot earn God's love by our Lenten efforts. Grace is his free gift, and it is what enables us to respond to him. Let this free you from comparing your progress with anyone else's."},
+        prayer: <String, String>{"en": "Father, everything good in me comes from you. Thank you for your grace; help me to cooperate with it."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 1996",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 1996", "es": "Catecismo de la Iglesia Católica 1996", "fr": "Catéchisme de l’Église catholique 1996", "pt": "Catecismo da Igreja Católica 1996", "it": "Catechismo della Chiesa Cattolica 1996"},
           url: "https://www.vatican.va/archive/ENG0015/__P6Z.HTM",
-          quote: <String, String>{'en': "“free and undeserved help”"},
+          quote: <String, String>{"en": "“free and undeserved help”"},
         ),
       ),
       JourneyDay(
-        title: <String, String>{'en': "Tempering our desires"},
-        reflection: <String, String>{
-          'en':
-              "Good things can take up more room in our lives than they should. Notice what you reach for automatically, whether food, shopping or your phone. Practising a little restraint today can make more room for God and for other people.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Lord, free me from whatever controls my attention. Teach me to use your gifts with balance and gratitude.",
-        },
+        title: <String, String>{"en": "Tempering our desires"},
+        reflection: <String, String>{"en": "Good things can take up more room in our lives than they should. Notice what you reach for automatically, whether food, shopping or your phone. Practising a little restraint today can make more room for God and for other people."},
+        prayer: <String, String>{"en": "Lord, free me from whatever controls my attention. Teach me to use your gifts with balance and gratitude."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 1809",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 1809", "es": "Catecismo de la Iglesia Católica 1809", "fr": "Catéchisme de l’Église catholique 1809", "pt": "Catecismo da Igreja Católica 1809", "it": "Catechismo della Chiesa Cattolica 1809"},
           url: "https://www.vatican.va/archive/ENG0015/__P65.HTM",
-          quote: <String, String>{
-            'en': "“provides balance in the use of created goods”",
-          },
+          quote: <String, String>{"en": "“provides balance in the use of created goods”"},
         ),
       ),
       JourneyDay(
-        title: <String, String>{'en': "Standing with the suffering"},
-        reflection: <String, String>{
-          'en':
-              "Christ took on our suffering and united himself to every person. During today's Stations of the Cross, remember those who are ill, lonely or afraid. A visit, a call or a message can show them that they are not alone.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Jesus, you are close to all who suffer. Comfort them, and use me to bring them your care.",
-        },
+        title: <String, String>{"en": "Standing with the suffering"},
+        reflection: <String, String>{"en": "Christ took on our suffering and united himself to every person. During today's Stations of the Cross, remember those who are ill, lonely or afraid. A visit, a call or a message can show them that they are not alone."},
+        prayer: <String, String>{"en": "Jesus, you are close to all who suffer. Comfort them, and use me to bring them your care."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 618",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 618", "es": "Catecismo de la Iglesia Católica 618", "fr": "Catéchisme de l’Église catholique 618", "pt": "Catecismo da Igreja Católica 618", "it": "Catechismo della Chiesa Cattolica 618"},
           url: "https://www.vatican.va/archive/ENG0015/__P1O.HTM",
-          quote: <String, String>{'en': "“united himself to every man”"},
+          quote: <String, String>{"en": "“united himself to every man”"},
         ),
-        label: <String, String>{
-          'en': "Friday abstinence · Stations of the Cross",
-        },
+        label: <String, String>{"en": "Friday abstinence · Stations of the Cross", "es": "Abstinencia de viernes · Viacrucis", "fr": "Abstinence du vendredi · Chemin de croix", "pt": "Abstinência de sexta-feira · Via-Sacra", "it": "Astinenza del venerdì · Via Crucis"},
       ),
       JourneyDay(
-        title: <String, String>{'en': "Remembering Baptism"},
-        reflection: <String, String>{
-          'en':
-              "Lent prepares the Church for Easter, when many people will be baptised. Recall your own Baptism, through which you became a child of God and a member of his Church. Pray today for those preparing to receive the sacraments at Easter.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Father, thank you for the gift of new life. Bless all who are preparing for Baptism this Easter.",
-        },
+        title: <String, String>{"en": "Remembering Baptism"},
+        reflection: <String, String>{"en": "Lent prepares the Church for Easter, when many people will be baptised. Recall your own Baptism, through which you became a child of God and a member of his Church. Pray today for those preparing to receive the sacraments at Easter."},
+        prayer: <String, String>{"en": "Father, thank you for the gift of new life. Bless all who are preparing for Baptism this Easter."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 1213",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 1213", "es": "Catecismo de la Iglesia Católica 1213", "fr": "Catéchisme de l’Église catholique 1213", "pt": "Catecismo da Igreja Católica 1213", "it": "Catechismo della Chiesa Cattolica 1213"},
           url: "https://www.vatican.va/archive/ENG0015/__P3G.HTM",
-          quote: <String, String>{
-            'en': "“the basis of the whole Christian life”",
-          },
+          quote: <String, String>{"en": "“the basis of the whole Christian life”"},
         ),
       ),
       JourneyDay(
-        title: <String, String>{'en': "A light for the world"},
-        reflection: <String, String>{
-          'en':
-              "Baptism has long been called enlightenment, because through it we receive the light of Christ. Consider one place in your ordinary routine where someone could use encouragement. A kind word or an honest action can reflect that light.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Lord Jesus, light of the world, let me live as your child and share your goodness with others.",
-        },
+        title: <String, String>{"en": "A light for the world"},
+        reflection: <String, String>{"en": "Baptism has long been called enlightenment, because through it we receive the light of Christ. Consider one place in your ordinary routine where someone could use encouragement. A kind word or an honest action can reflect that light."},
+        prayer: <String, String>{"en": "Lord Jesus, light of the world, let me live as your child and share your goodness with others."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 1216",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 1216", "es": "Catecismo de la Iglesia Católica 1216", "fr": "Catéchisme de l’Église catholique 1216", "pt": "Catecismo da Igreja Católica 1216", "it": "Catechismo della Chiesa Cattolica 1216"},
           url: "https://www.vatican.va/archive/ENG0015/__P3H.HTM",
-          quote: <String, String>{'en': "“the true light”"},
+          quote: <String, String>{"en": "“the true light”"},
         ),
       ),
       JourneyDay(
-        title: <String, String>{'en': "Hunger and almsgiving"},
-        reflection: <String, String>{
-          'en':
-              "When we ask God for daily bread, we ask for everyone, not only ourselves. The hunger of others calls Christians to respond. Set aside something today for a person in need or for a charity that helps them, according to your means.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Father, give daily bread to all your children. Make me attentive and generous to those who have too little.",
-        },
+        title: <String, String>{"en": "Hunger and almsgiving"},
+        reflection: <String, String>{"en": "When we ask God for daily bread, we ask for everyone, not only ourselves. The hunger of others calls Christians to respond. Set aside something today for a person in need or for a charity that helps them, according to your means."},
+        prayer: <String, String>{"en": "Father, give daily bread to all your children. Make me attentive and generous to those who have too little."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 2831",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 2831", "es": "Catecismo de la Iglesia Católica 2831", "fr": "Catéchisme de l’Église catholique 2831", "pt": "Catecismo da Igreja Católica 2831", "it": "Catechismo della Chiesa Cattolica 2831"},
           url: "https://www.vatican.va/archive/ENG0015/__PAA.HTM",
-          quote: <String, String>{
-            'en': "“those who hunger because they lack bread”",
-          },
+          quote: <String, String>{"en": "“those who hunger because they lack bread”"},
         ),
       ),
       JourneyDay(
-        title: <String, String>{'en': "Works of mercy"},
-        reflection: <String, String>{
-          'en':
-              "Mercy takes concrete forms, both for the body and for the spirit. Feeding someone who is hungry, visiting a sick person, comforting a grieving friend and forgiving an insult are all works of mercy. Pick one that is within your reach today.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Merciful Lord, show me the needs around me, and give me the willingness to help.",
-        },
+        title: <String, String>{"en": "Works of mercy"},
+        reflection: <String, String>{"en": "Mercy takes concrete forms, both for the body and for the spirit. Feeding someone who is hungry, visiting a sick person, comforting a grieving friend and forgiving an insult are all works of mercy. Pick one that is within your reach today."},
+        prayer: <String, String>{"en": "Merciful Lord, show me the needs around me, and give me the willingness to help."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 2447",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 2447", "es": "Catecismo de la Iglesia Católica 2447", "fr": "Catéchisme de l’Église catholique 2447", "pt": "Catecismo da Igreja Católica 2447", "it": "Catechismo della Chiesa Cattolica 2447"},
           url: "https://www.vatican.va/archive/ENG0015/__P8F.HTM",
-          quote: <String, String>{'en': "“feeding the hungry”"},
+          quote: <String, String>{"en": "“feeding the hungry”"},
         ),
       ),
       JourneyDay(
-        title: <String, String>{'en': "Faith when I feel weak"},
-        reflection: <String, String>{
-          'en':
-              "Faith is entrusting ourselves to God because he is truthful. If you are carrying doubts or questions, do not hide them from him. Bring them into prayer and speak with someone whose faith you trust.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Lord, strengthen my faith and keep me close to you, even when I have questions.",
-        },
+        title: <String, String>{"en": "Faith when I feel weak"},
+        reflection: <String, String>{"en": "Faith is entrusting ourselves to God because he is truthful. If you are carrying doubts or questions, do not hide them from him. Bring them into prayer and speak with someone whose faith you trust."},
+        prayer: <String, String>{"en": "Lord, strengthen my faith and keep me close to you, even when I have questions."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 1814",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 1814", "es": "Catecismo de la Iglesia Católica 1814", "fr": "Catéchisme de l’Église catholique 1814", "pt": "Catecismo da Igreja Católica 1814", "it": "Catechismo della Chiesa Cattolica 1814"},
           url: "https://www.vatican.va/archive/ENG0015/__P66.HTM",
-          quote: <String, String>{'en': "“Faith is the theological virtue”"},
+          quote: <String, String>{"en": "“Faith is the theological virtue”"},
         ),
       ),
       JourneyDay(
-        title: <String, String>{'en': "His love to the end"},
-        reflection: <String, String>{
-          'en':
-              "Jesus knew and loved each of us when he gave his life. Pray the Stations of the Cross slowly today, allowing that personal love to sink in. You may also pray for someone from whom you feel distant.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Jesus, you gave yourself for me. Draw me into your love, and teach me to love as you love.",
-        },
+        title: <String, String>{"en": "His love to the end"},
+        reflection: <String, String>{"en": "Jesus knew and loved each of us when he gave his life. Pray the Stations of the Cross slowly today, allowing that personal love to sink in. You may also pray for someone from whom you feel distant."},
+        prayer: <String, String>{"en": "Jesus, you gave yourself for me. Draw me into your love, and teach me to love as you love."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 616",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 616", "es": "Catecismo de la Iglesia Católica 616", "fr": "Catéchisme de l’Église catholique 616", "pt": "Catecismo da Igreja Católica 616", "it": "Catechismo della Chiesa Cattolica 616"},
           url: "https://www.vatican.va/archive/ENG0015/__P1O.HTM",
-          quote: <String, String>{'en': "“He knew and loved us all”"},
+          quote: <String, String>{"en": "“He knew and loved us all”"},
         ),
-        label: <String, String>{
-          'en': "Friday abstinence · Stations of the Cross",
-        },
+        label: <String, String>{"en": "Friday abstinence · Stations of the Cross", "es": "Abstinencia de viernes · Viacrucis", "fr": "Abstinence du vendredi · Chemin de croix", "pt": "Abstinência de sexta-feira · Via-Sacra", "it": "Astinenza del venerdì · Via Crucis"},
       ),
       JourneyDay(
-        title: <String, String>{'en': "Hope beyond our strength"},
-        reflection: <String, String>{
-          'en':
-              "Christian hope rests on Christ's promises and on the help of the Holy Spirit. It does not depend on everything going as we planned. If you feel discouraged halfway through Lent, remember that God continues to work in you.",
-        },
-        prayer: <String, String>{
-          'en':
-              "God of hope, when my own strength runs out, hold me in your promises. Amen.",
-        },
+        title: <String, String>{"en": "Hope beyond our strength"},
+        reflection: <String, String>{"en": "Christian hope rests on Christ's promises and on the help of the Holy Spirit. It does not depend on everything going as we planned. If you feel discouraged halfway through Lent, remember that God continues to work in you."},
+        prayer: <String, String>{"en": "God of hope, when my own strength runs out, hold me in your promises. Amen."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 1817",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 1817", "es": "Catecismo de la Iglesia Católica 1817", "fr": "Catéchisme de l’Église catholique 1817", "pt": "Catecismo da Igreja Católica 1817", "it": "Catechismo della Chiesa Cattolica 1817"},
           url: "https://www.vatican.va/archive/ENG0015/__P66.HTM",
-          quote: <String, String>{'en': "“relying not on our own strength”"},
+          quote: <String, String>{"en": "“relying not on our own strength”"},
         ),
       ),
       JourneyDay(
-        title: <String, String>{'en': "Giving thanks"},
-        reflection: <String, String>{
-          'en':
-              "Gratitude recognises that life is received as a gift. At the end of this week, name three things for which you are thankful, including small or ordinary ones. Let thanksgiving shape the way you come to Mass.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Father, thank you for the gifts I notice and for those I overlook. Make my heart grateful.",
-        },
+        title: <String, String>{"en": "Giving thanks"},
+        reflection: <String, String>{"en": "Gratitude recognises that life is received as a gift. At the end of this week, name three things for which you are thankful, including small or ordinary ones. Let thanksgiving shape the way you come to Mass."},
+        prayer: <String, String>{"en": "Father, thank you for the gifts I notice and for those I overlook. Make my heart grateful."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 2637",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 2637", "es": "Catecismo de la Iglesia Católica 2637", "fr": "Catéchisme de l’Église catholique 2637", "pt": "Catecismo da Igreja Católica 2637", "it": "Catechismo della Chiesa Cattolica 2637"},
           url: "https://www.vatican.va/archive/ENG0015/__P99.HTM",
-          quote: <String, String>{'en': "“Thanksgiving”"},
+          quote: <String, String>{"en": "“Thanksgiving”"},
         ),
       ),
       JourneyDay(
-        title: <String, String>{'en': "Forgiving others"},
-        reflection: <String, String>{
-          'en':
-              "The Lord's Prayer joins our request for forgiveness to our willingness to forgive others. Forgiveness can take time, especially when a wound is deep. Ask God to help you begin, even if all you can do today is pray for the desire to forgive.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Father, forgive me as I learn to forgive others. Heal the hurts I carry, and free me from resentment.",
-        },
+        title: <String, String>{"en": "Forgiving others"},
+        reflection: <String, String>{"en": "The Lord's Prayer joins our request for forgiveness to our willingness to forgive others. Forgiveness can take time, especially when a wound is deep. Ask God to help you begin, even if all you can do today is pray for the desire to forgive."},
+        prayer: <String, String>{"en": "Father, forgive me as I learn to forgive others. Heal the hurts I carry, and free me from resentment."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 2845",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 2845", "es": "Catecismo de la Iglesia Católica 2845", "fr": "Catéchisme de l’Église catholique 2845", "pt": "Catecismo da Igreja Católica 2845", "it": "Catechismo della Chiesa Cattolica 2845"},
           url: "https://www.vatican.va/archive/ENG0015/__PAB.HTM",
-          quote: <String, String>{'en': "“There is no limit or measure”"},
+          quote: <String, String>{"en": "“There is no limit or measure”"},
         ),
       ),
       JourneyDay(
-        title: <String, String>{'en': "Peace in my heart"},
-        reflection: <String, String>{
-          'en':
-              "Jesus calls us to peace of heart and warns against anger that feeds hatred. When irritation rises today, pause before speaking. A short prayer can help you answer calmly rather than wound someone further.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Prince of Peace, calm the anger within me. Guard my words and make me an instrument of your peace.",
-        },
+        title: <String, String>{"en": "Peace in my heart"},
+        reflection: <String, String>{"en": "Jesus calls us to peace of heart and warns against anger that feeds hatred. When irritation rises today, pause before speaking. A short prayer can help you answer calmly rather than wound someone further."},
+        prayer: <String, String>{"en": "Prince of Peace, calm the anger within me. Guard my words and make me an instrument of your peace."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 2302",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 2302", "es": "Catecismo de la Iglesia Católica 2302", "fr": "Catéchisme de l’Église catholique 2302", "pt": "Catecismo da Igreja Católica 2302", "it": "Catechismo della Chiesa Cattolica 2302"},
           url: "https://www.vatican.va/archive/ENG0015/__P81.HTM",
-          quote: <String, String>{'en': "“peace of heart”"},
+          quote: <String, String>{"en": "“peace of heart”"},
         ),
       ),
       JourneyDay(
-        title: <String, String>{'en': "Speaking the truth in love"},
-        reflection: <String, String>{
-          'en':
-              "Our words can damage another person's good name, even in casual conversation. Today, avoid gossip and refuse to repeat a story that could harm someone. If an opportunity arises, say something good about a person who is absent.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Lord, purify my speech. Help me to speak truthfully and to protect the dignity of others.",
-        },
+        title: <String, String>{"en": "Speaking the truth in love"},
+        reflection: <String, String>{"en": "Our words can damage another person's good name, even in casual conversation. Today, avoid gossip and refuse to repeat a story that could harm someone. If an opportunity arises, say something good about a person who is absent."},
+        prayer: <String, String>{"en": "Lord, purify my speech. Help me to speak truthfully and to protect the dignity of others."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 2479",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 2479", "es": "Catecismo de la Iglesia Católica 2479", "fr": "Catéchisme de l’Église catholique 2479", "pt": "Catecismo da Igreja Católica 2479", "it": "Catechismo della Chiesa Cattolica 2479"},
           url: "https://www.vatican.va/archive/ENG0015/__P8K.HTM",
-          quote: <String, String>{'en': "“destroy the reputation”"},
+          quote: <String, String>{"en": "“destroy the reputation”"},
         ),
       ),
       JourneyDay(
-        title: <String, String>{'en': "With Mary beneath the Cross"},
-        reflection: <String, String>{
-          'en':
-              "Mary remained with Jesus at the foot of the Cross. As you pray the Stations, remember her faithful presence. Sometimes we cannot remove another person's pain, but we can stay beside them and pray.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Holy Mary, you stood beside your Son in his Passion. Teach me to remain faithful to those who are suffering.",
-        },
+        title: <String, String>{"en": "With Mary beneath the Cross"},
+        reflection: <String, String>{"en": "Mary remained with Jesus at the foot of the Cross. As you pray the Stations, remember her faithful presence. Sometimes we cannot remove another person's pain, but we can stay beside them and pray."},
+        prayer: <String, String>{"en": "Holy Mary, you stood beside your Son in his Passion. Teach me to remain faithful to those who are suffering."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 969",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 969", "es": "Catecismo de la Iglesia Católica 969", "fr": "Catéchisme de l’Église catholique 969", "pt": "Catecismo da Igreja Católica 969", "it": "Catechismo della Chiesa Cattolica 969"},
           url: "https://www.vatican.va/archive/ENG0015/__P2C.HTM",
-          quote: <String, String>{'en': "“beneath the cross”"},
+          quote: <String, String>{"en": "“beneath the cross”"},
         ),
-        label: <String, String>{
-          'en': "Friday abstinence · Stations of the Cross",
-        },
+        label: <String, String>{"en": "Friday abstinence · Stations of the Cross", "es": "Abstinencia de viernes · Viacrucis", "fr": "Abstinence du vendredi · Chemin de croix", "pt": "Abstinência de sexta-feira · Via-Sacra", "it": "Astinenza del venerdì · Via Crucis"},
       ),
       JourneyDay(
-        title: <String, String>{'en': "The example of the saints"},
-        reflection: <String, String>{
-          'en':
-              "The saints went before us and continue to pray for the Church. Their lives show that holiness is possible in many different circumstances. Ask the intercession of a saint whose example encourages you, and imitate one small virtue of theirs.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Father, thank you for the witness of your saints. Through their prayers, help me to follow Christ each day.",
-        },
+        title: <String, String>{"en": "The example of the saints"},
+        reflection: <String, String>{"en": "The saints went before us and continue to pray for the Church. Their lives show that holiness is possible in many different circumstances. Ask the intercession of a saint whose example encourages you, and imitate one small virtue of theirs."},
+        prayer: <String, String>{"en": "Father, thank you for the witness of your saints. Through their prayers, help me to follow Christ each day."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 2683",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 2683", "es": "Catecismo de la Iglesia Católica 2683", "fr": "Catéchisme de l’Église catholique 2683", "pt": "Catecismo da Igreja Católica 2683", "it": "Catechismo della Chiesa Cattolica 2683"},
           url: "https://www.vatican.va/archive/ENG0015/__P9H.HTM",
-          quote: <String, String>{'en': "“The witnesses who have preceded us”"},
+          quote: <String, String>{"en": "“The witnesses who have preceded us”"},
         ),
       ),
       JourneyDay(
-        title: <String, String>{'en': "Love made practical"},
-        reflection: <String, String>{
-          'en':
-              "Charity is loving God above everything and loving our neighbour for his sake. This love is often expressed in unnoticed tasks done at home or at work. Offer today's ordinary duties to God, and do them with care.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Lord, let everything I do today, even the smallest task, be done out of love for you and for others.",
-        },
+        title: <String, String>{"en": "Love made practical"},
+        reflection: <String, String>{"en": "Charity is loving God above everything and loving our neighbour for his sake. This love is often expressed in unnoticed tasks done at home or at work. Offer today's ordinary duties to God, and do them with care."},
+        prayer: <String, String>{"en": "Lord, let everything I do today, even the smallest task, be done out of love for you and for others."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 1822",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 1822", "es": "Catecismo de la Iglesia Católica 1822", "fr": "Catéchisme de l’Église catholique 1822", "pt": "Catecismo da Igreja Católica 1822", "it": "Catechismo della Chiesa Cattolica 1822"},
           url: "https://www.vatican.va/archive/ENG0015/__P66.HTM",
-          quote: <String, String>{'en': "“love God above all things”"},
+          quote: <String, String>{"en": "“love God above all things”"},
         ),
       ),
       JourneyDay(
-        title: <String, String>{'en': "Loving those who are difficult"},
-        reflection: <String, String>{
-          'en':
-              "Jesus asks us to love even our enemies and to be a neighbour to those far from us. Think of someone you find difficult to be around. Pray for that person by name, without needing to pretend that the difficulty does not exist.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Jesus, you loved us while we were still far from you. Enlarge my heart to include those I struggle to love.",
-        },
+        title: <String, String>{"en": "Loving those who are difficult"},
+        reflection: <String, String>{"en": "Jesus asks us to love even our enemies and to be a neighbour to those far from us. Think of someone you find difficult to be around. Pray for that person by name, without needing to pretend that the difficulty does not exist."},
+        prayer: <String, String>{"en": "Jesus, you loved us while we were still far from you. Enlarge my heart to include those I struggle to love."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 1825",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 1825", "es": "Catecismo de la Iglesia Católica 1825", "fr": "Catéchisme de l’Église catholique 1825", "pt": "Catecismo da Igreja Católica 1825", "it": "Catechismo della Chiesa Cattolica 1825"},
           url: "https://www.vatican.va/archive/ENG0015/__P66.HTM",
-          quote: <String, String>{'en': "“even our enemies”"},
+          quote: <String, String>{"en": "“even our enemies”"},
         ),
       ),
       JourneyDay(
-        title: <String, String>{'en': "Courage to persevere"},
-        reflection: <String, String>{
-          'en':
-              "Fortitude helps us remain steady when doing good is hard. The coming days lead towards Holy Week. Ask for perseverance, not only to finish Lent, but to keep the habits of prayer and charity that have begun to grow.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Lord God, give me courage and perseverance. Keep me faithful on the road to Easter and beyond.",
-        },
+        title: <String, String>{"en": "Courage to persevere"},
+        reflection: <String, String>{"en": "Fortitude helps us remain steady when doing good is hard. The coming days lead towards Holy Week. Ask for perseverance, not only to finish Lent, but to keep the habits of prayer and charity that have begun to grow."},
+        prayer: <String, String>{"en": "Lord God, give me courage and perseverance. Keep me faithful on the road to Easter and beyond."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 1808",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 1808", "es": "Catecismo de la Iglesia Católica 1808", "fr": "Catéchisme de l’Église catholique 1808", "pt": "Catecismo da Igreja Católica 1808", "it": "Catechismo della Chiesa Cattolica 1808"},
           url: "https://www.vatican.va/archive/ENG0015/__P65.HTM",
-          quote: <String, String>{'en': "“firmness in difficulties”"},
+          quote: <String, String>{"en": "“firmness in difficulties”"},
         ),
       ),
       JourneyDay(
-        title: <String, String>{'en': "Praying for others"},
-        reflection: <String, String>{
-          'en':
-              "Intercession means bringing other people before God. No one is beyond the reach of this prayer. Take a moment to pray for your family, your parish, those preparing for Baptism, and anyone who has no one to pray for them.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Father, I entrust to you everyone I love and everyone in need. Let your mercy reach them.",
-        },
+        title: <String, String>{"en": "Praying for others"},
+        reflection: <String, String>{"en": "Intercession means bringing other people before God. No one is beyond the reach of this prayer. Take a moment to pray for your family, your parish, those preparing for Baptism, and anyone who has no one to pray for them."},
+        prayer: <String, String>{"en": "Father, I entrust to you everyone I love and everyone in need. Let your mercy reach them."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 2635",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 2635", "es": "Catecismo de la Iglesia Católica 2635", "fr": "Catéchisme de l’Église catholique 2635", "pt": "Catecismo da Igreja Católica 2635", "it": "Catechismo della Chiesa Cattolica 2635"},
           url: "https://www.vatican.va/archive/ENG0015/__P98.HTM",
-          quote: <String, String>{'en': "“asking on behalf of another”"},
+          quote: <String, String>{"en": "“asking on behalf of another”"},
         ),
       ),
       JourneyDay(
-        title: <String, String>{'en': "The faithful service of Saint Joseph"},
-        reflection: <String, String>{
-          'en':
-              "Today the Church celebrates the Solemnity of Saint Joseph, who cared for Jesus and Mary. Because a solemnity falls on this Friday, the general obligation of Friday abstinence does not apply. Learn from Joseph's quiet and faithful service. You may still choose to pray the Stations of the Cross.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Saint Joseph, guardian of the Holy Family, pray for us. Lord, make me faithful in the care of those entrusted to me.",
-        },
+        title: <String, String>{"en": "The faithful service of Saint Joseph"},
+        reflection: <String, String>{"en": "Today the Church celebrates the Solemnity of Saint Joseph, who cared for Jesus and Mary. Because a solemnity falls on this Friday, the general obligation of Friday abstinence does not apply. Learn from Joseph's quiet and faithful service. You may still choose to pray the Stations of the Cross."},
+        prayer: <String, String>{"en": "Saint Joseph, guardian of the Holy Family, pray for us. Lord, make me faithful in the care of those entrusted to me."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 532",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 532", "es": "Catecismo de la Iglesia Católica 532", "fr": "Catéchisme de l’Église catholique 532", "pt": "Catecismo da Igreja Católica 532", "it": "Catechismo della Chiesa Cattolica 532"},
           url: "https://www.vatican.va/archive/ENG0015/__P1L.HTM",
-          quote: <String, String>{
-            'en': "“Jesus' obedience to his mother and legal father”",
-          },
+          quote: <String, String>{"en": "“Jesus' obedience to his mother and legal father”"},
         ),
-        label: <String, String>{'en': "Solemnity of Saint Joseph"},
+        label: <String, String>{"en": "Solemnity of Saint Joseph"},
       ),
       JourneyDay(
-        title: <String, String>{'en': "Preparing to welcome the King"},
-        reflection: <String, String>{
-          'en':
-              "On the eve of Holy Week, remember that Jesus went to Jerusalem knowing the suffering that awaited him. He invites us to follow him there. Set aside some time this coming week for the liturgies of your parish, as far as you are able.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Lord Jesus, you go before me on the road to Jerusalem. Give me a steadfast heart to follow you this Holy Week.",
-        },
+        title: <String, String>{"en": "Preparing to welcome the King"},
+        reflection: <String, String>{"en": "On the eve of Holy Week, remember that Jesus went to Jerusalem knowing the suffering that awaited him. He invites us to follow him there. Set aside some time this coming week for the liturgies of your parish, as far as you are able."},
+        prayer: <String, String>{"en": "Lord Jesus, you go before me on the road to Jerusalem. Give me a steadfast heart to follow you this Holy Week."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 554",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 554", "es": "Catecismo de la Iglesia Católica 554", "fr": "Catéchisme de l’Église catholique 554", "pt": "Catecismo da Igreja Católica 554", "it": "Catechismo della Chiesa Cattolica 554"},
           url: "https://www.vatican.va/archive/ENG0015/__P1L.HTM",
-          quote: <String, String>{'en': "“must go to Jerusalem”"},
+          quote: <String, String>{"en": "“must go to Jerusalem”"},
         ),
       ),
       JourneyDay(
-        title: <String, String>{'en': "Following the humble King"},
-        reflection: <String, String>{
-          'en':
-              "Holy Week begins after the crowds welcomed Jesus into Jerusalem. Throughout his life he showed us humility. As this week unfolds, notice where you seek recognition or control, and choose one opportunity to serve without being noticed.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Humble Jesus, free me from pride. Help me to welcome you and to serve others as you have served us.",
-        },
+        title: <String, String>{"en": "Following the humble King"},
+        reflection: <String, String>{"en": "Holy Week begins after the crowds welcomed Jesus into Jerusalem. Throughout his life he showed us humility. As this week unfolds, notice where you seek recognition or control, and choose one opportunity to serve without being noticed."},
+        prayer: <String, String>{"en": "Humble Jesus, free me from pride. Help me to welcome you and to serve others as you have served us."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 520",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 520", "es": "Catecismo de la Iglesia Católica 520", "fr": "Catéchisme de l’Église catholique 520", "pt": "Catecismo da Igreja Católica 520", "it": "Catechismo della Chiesa Cattolica 520"},
           url: "https://www.vatican.va/archive/ENG0015/__P1L.HTM",
-          quote: <String, String>{'en': "“In humbling himself”"},
+          quote: <String, String>{"en": "“In humbling himself”"},
         ),
-        label: <String, String>{'en': "Holy Week"},
+        label: <String, String>{"en": "Holy Week"},
       ),
       JourneyDay(
-        title: <String, String>{'en': "Remaining faithful"},
-        reflection: <String, String>{
-          'en':
-              "Jesus prayed in Gethsemane in deep anguish, entrusting himself to the Father. Holy Week reminds us that even close disciples struggled to stay faithful. When you face fear or trouble, bring your honest feelings to God and remain with him in prayer.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Father, in moments of anguish I place myself in your hands. Help me to trust your will.",
-        },
+        title: <String, String>{"en": "Remaining faithful"},
+        reflection: <String, String>{"en": "Jesus prayed in Gethsemane in deep anguish, entrusting himself to the Father. Holy Week reminds us that even close disciples struggled to stay faithful. When you face fear or trouble, bring your honest feelings to God and remain with him in prayer."},
+        prayer: <String, String>{"en": "Father, in moments of anguish I place myself in your hands. Help me to trust your will."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 612",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 612", "es": "Catecismo de la Iglesia Católica 612", "fr": "Catéchisme de l’Église catholique 612", "pt": "Catecismo da Igreja Católica 612", "it": "Catechismo della Chiesa Cattolica 612"},
           url: "https://www.vatican.va/archive/ENG0015/__P1O.HTM",
-          quote: <String, String>{'en': "“in his agony in the garden”"},
+          quote: <String, String>{"en": "“in his agony in the garden”"},
         ),
-        label: <String, String>{'en': "Holy Week"},
+        label: <String, String>{"en": "Holy Week"},
       ),
       JourneyDay(
-        title: <String, String>{'en': "God's initiative of love"},
-        reflection: <String, String>{
-          'en':
-              "Our salvation begins with God's love. Today, spend a few minutes before a crucifix or simply sit in silence, and consider what it means that Christ died to reconcile us with the Father. If you wish to celebrate the Triduum with a free conscience, this is a good time to seek the sacrament of Reconciliation.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Father, thank you for loving me first. Reconcile me to yourself, and teach me to forgive.",
-        },
+        title: <String, String>{"en": "God's initiative of love"},
+        reflection: <String, String>{"en": "Our salvation begins with God's love. Today, spend a few minutes before a crucifix or simply sit in silence, and consider what it means that Christ died to reconcile us with the Father. If you wish to celebrate the Triduum with a free conscience, this is a good time to seek the sacrament of Reconciliation."},
+        prayer: <String, String>{"en": "Father, thank you for loving me first. Reconcile me to yourself, and teach me to forgive."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 620",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 620", "es": "Catecismo de la Iglesia Católica 620", "fr": "Catéchisme de l’Église catholique 620", "pt": "Catecismo da Igreja Católica 620", "it": "Catechismo della Chiesa Cattolica 620"},
           url: "https://www.vatican.va/archive/ENG0015/__P1O.HTM",
-          quote: <String, String>{
-            'en': "“Our salvation flows from God's initiative of love”",
-          },
+          quote: <String, String>{"en": "“Our salvation flows from God's initiative of love”"},
         ),
-        label: <String, String>{'en': "Holy Week"},
+        label: <String, String>{"en": "Holy Week"},
       ),
       JourneyDay(
-        title: <String, String>{'en': "The supper and the washing of feet"},
-        reflection: <String, String>{
-          'en':
-              "On the night before he died, Jesus washed the feet of his disciples and gave himself to them at the Last Supper. This evening begins the Paschal Triduum. Join the Mass of the Lord's Supper if you can, and spend some time in prayer with Jesus afterwards.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Lord Jesus, you gave yourself to us in the Eucharist and served your disciples. Make me humble, and deepen my love for you.",
-        },
+        title: <String, String>{"en": "The supper and the washing of feet"},
+        reflection: <String, String>{"en": "On the night before he died, Jesus washed the feet of his disciples and gave himself to them at the Last Supper. This evening begins the Paschal Triduum. Join the Mass of the Lord's Supper if you can, and spend some time in prayer with Jesus afterwards."},
+        prayer: <String, String>{"en": "Lord Jesus, you gave yourself to us in the Eucharist and served your disciples. Make me humble, and deepen my love for you."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 1337",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 1337", "es": "Catecismo de la Iglesia Católica 1337", "fr": "Catéchisme de l’Église catholique 1337", "pt": "Catecismo da Igreja Católica 1337", "it": "Catechismo della Chiesa Cattolica 1337"},
           url: "https://www.vatican.va/archive/ENG0015/__P3Z.HTM",
-          quote: <String, String>{'en': "“he washed their feet”"},
+          quote: <String, String>{"en": "“he washed their feet”"},
         ),
-        label: <String, String>{'en': "Holy Week"},
+        label: <String, String>{"en": "Holy Week"},
       ),
       JourneyDay(
-        title: <String, String>{'en': "Good Friday: at the foot of the Cross"},
-        reflection: <String, String>{
-          'en':
-              "Today the Church keeps the memorial of the Lord's Passion and death. It is a day of fasting and abstinence; observe it according to the guidance of your bishops and your health. Pray the Stations of the Cross, and if possible join the celebration of the Lord's Passion.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Lord Jesus Christ, you died on the Cross for our salvation. Have mercy on me and on the whole world.",
-        },
+        title: <String, String>{"en": "Good Friday: at the foot of the Cross"},
+        reflection: <String, String>{"en": "Today the Church keeps the memorial of the Lord's Passion and death. It is a day of fasting and abstinence; observe it according to the guidance of your bishops and your health. Pray the Stations of the Cross, and if possible join the celebration of the Lord's Passion."},
+        prayer: <String, String>{"en": "Lord Jesus Christ, you died on the Cross for our salvation. Have mercy on me and on the whole world."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 616",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 616", "es": "Catecismo de la Iglesia Católica 616", "fr": "Catéchisme de l’Église catholique 616", "pt": "Catecismo da Igreja Católica 616", "it": "Catechismo della Chiesa Cattolica 616"},
           url: "https://www.vatican.va/archive/ENG0015/__P1O.HTM",
-          quote: <String, String>{'en': "“the love of Christ”"},
+          quote: <String, String>{"en": "“the love of Christ”"},
         ),
-        label: <String, String>{
-          'en': "Holy Week · Fasting and abstinence · Stations of the Cross",
-        },
+        label: <String, String>{"en": "Holy Week · Fasting and abstinence · Stations of the Cross"},
       ),
       JourneyDay(
-        title: <String, String>{'en': "Holy Saturday: waiting in silence"},
-        reflection: <String, String>{
-          'en':
-              "On Holy Saturday the Church keeps watch beside the tomb of Christ. It is a day for silence and hopeful waiting. This evening the Easter Vigil celebrates the passage from darkness to light. Carry whatever grief or uncertainty you hold into that hope.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Lord Jesus, even in silence and darkness I trust you. Prepare my heart for the joy of your Resurrection.",
-        },
+        title: <String, String>{"en": "Holy Saturday: waiting in silence"},
+        reflection: <String, String>{"en": "On Holy Saturday the Church keeps watch beside the tomb of Christ. It is a day for silence and hopeful waiting. This evening the Easter Vigil celebrates the passage from darkness to light. Carry whatever grief or uncertainty you hold into that hope."},
+        prayer: <String, String>{"en": "Lord Jesus, even in silence and darkness I trust you. Prepare my heart for the joy of your Resurrection."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 625",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 625", "es": "Catecismo de la Iglesia Católica 625", "fr": "Catéchisme de l’Église catholique 625", "pt": "Catecismo da Igreja Católica 625", "it": "Catechismo della Chiesa Cattolica 625"},
           url: "https://www.vatican.va/archive/ENG0015/__P1P.HTM",
-          quote: <String, String>{'en': "“Christ's stay in the tomb”"},
+          quote: <String, String>{"en": "“Christ's stay in the tomb”"},
         ),
-        label: <String, String>{'en': "Holy Week"},
+        label: <String, String>{"en": "Holy Week"},
       ),
     ],
     restDays: <JourneyDay>[
       JourneyDay(
-        title: <String, String>{'en': "The first Sunday of Lent"},
-        reflection: <String, String>{
-          'en':
-              "Sunday celebrates the Lord's Resurrection, and Sundays in Lent are not days of Lenten fasting. Rest from the rhythm of your weekday penances, go to Mass, and give thanks.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Risen Lord, fill this Sunday with your joy. Renew my strength for the week ahead.",
-        },
+        title: <String, String>{"en": "The first Sunday of Lent"},
+        reflection: <String, String>{"en": "Sunday celebrates the Lord's Resurrection, and Sundays in Lent are not days of Lenten fasting. Rest from the rhythm of your weekday penances, go to Mass, and give thanks."},
+        prayer: <String, String>{"en": "Risen Lord, fill this Sunday with your joy. Renew my strength for the week ahead."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 2177",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 2177", "es": "Catecismo de la Iglesia Católica 2177", "fr": "Catéchisme de l’Église catholique 2177", "pt": "Catecismo da Igreja Católica 2177", "it": "Catechismo della Chiesa Cattolica 2177"},
           url: "https://www.vatican.va/archive/ENG0015/__P7O.HTM",
-          quote: <String, String>{'en': "“Sunday is the day”"},
+          quote: <String, String>{"en": "“Sunday is the day”"},
         ),
-        label: <String, String>{'en': "Sunday rest"},
+        label: <String, String>{"en": "Sunday rest"},
       ),
       JourneyDay(
-        title: <String, String>{'en': "Listen to him"},
-        reflection: <String, String>{
-          'en':
-              "Sunday is a day to gather with the Church and listen to God's word. At the Transfiguration, the disciples saw the glory of Christ, which prepared them for the way of the Cross. Rest today in his presence.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Father, help me to listen to your beloved Son and to rejoice in him today.",
-        },
+        title: <String, String>{"en": "Listen to him"},
+        reflection: <String, String>{"en": "Sunday is a day to gather with the Church and listen to God's word. At the Transfiguration, the disciples saw the glory of Christ, which prepared them for the way of the Cross. Rest today in his presence."},
+        prayer: <String, String>{"en": "Father, help me to listen to your beloved Son and to rejoice in him today."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 555",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 555", "es": "Catecismo de la Iglesia Católica 555", "fr": "Catéchisme de l’Église catholique 555", "pt": "Catecismo da Igreja Católica 555", "it": "Catechismo della Chiesa Cattolica 555"},
           url: "https://www.vatican.va/archive/ENG0015/__P1L.HTM",
-          quote: <String, String>{'en': "“Jesus discloses his divine glory”"},
+          quote: <String, String>{"en": "“Jesus discloses his divine glory”"},
         ),
-        label: <String, String>{'en': "Sunday rest"},
+        label: <String, String>{"en": "Sunday rest"},
       ),
       JourneyDay(
-        title: <String, String>{'en': "United in the Eucharist"},
-        reflection: <String, String>{
-          'en':
-              "Today is Sunday, the Lord's Day. Rest in God's presence and remember that every week the Eucharist renews the Church's life. Share a meal or some time with others if you can.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Lord, thank you for the rest and fellowship of this day. Refresh everyone who is weary.",
-        },
+        title: <String, String>{"en": "United in the Eucharist"},
+        reflection: <String, String>{"en": "Today is Sunday, the Lord's Day. Rest in God's presence and remember that every week the Eucharist renews the Church's life. Share a meal or some time with others if you can."},
+        prayer: <String, String>{"en": "Lord, thank you for the rest and fellowship of this day. Refresh everyone who is weary."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 1396",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 1396", "es": "Catecismo de la Iglesia Católica 1396", "fr": "Catéchisme de l’Église catholique 1396", "pt": "Catecismo da Igreja Católica 1396", "it": "Catechismo della Chiesa Cattolica 1396"},
           url: "https://www.vatican.va/archive/ENG0015/__P42.HTM",
-          quote: <String, String>{'en': "“the Eucharist makes the Church.”"},
+          quote: <String, String>{"en": "“the Eucharist makes the Church.”"},
         ),
-        label: <String, String>{'en': "Sunday rest"},
+        label: <String, String>{"en": "Sunday rest"},
       ),
       JourneyDay(
-        title: <String, String>{'en': "Rejoice on the Lord's Day"},
-        reflection: <String, String>{
-          'en':
-              "This is the Fourth Sunday of Lent, Laetare Sunday, when the Church's joy becomes more visible as Easter draws nearer. Rest today and rejoice in the mercy you have received.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Lord Jesus, thank you for drawing me close to you. Let your joy grow in me.",
-        },
+        title: <String, String>{"en": "Rejoice on the Lord's Day"},
+        reflection: <String, String>{"en": "This is the Fourth Sunday of Lent, Laetare Sunday, when the Church's joy becomes more visible as Easter draws nearer. Rest today and rejoice in the mercy you have received."},
+        prayer: <String, String>{"en": "Lord Jesus, thank you for drawing me close to you. Let your joy grow in me."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 1391",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 1391", "es": "Catecismo de la Iglesia Católica 1391", "fr": "Catéchisme de l’Église catholique 1391", "pt": "Catecismo da Igreja Católica 1391", "it": "Catechismo della Chiesa Cattolica 1391"},
           url: "https://www.vatican.va/archive/ENG0015/__P42.HTM",
-          quote: <String, String>{
-            'en': "“an intimate union with Christ Jesus”",
-          },
+          quote: <String, String>{"en": "“an intimate union with Christ Jesus”"},
         ),
-        label: <String, String>{'en': "Sunday rest"},
+        label: <String, String>{"en": "Sunday rest"},
       ),
       JourneyDay(
-        title: <String, String>{'en': "New life approaching"},
-        reflection: <String, String>{
-          'en':
-              "Each Sunday points towards Easter. Today, pause and give thanks for the new life Christ offers. Rest without abandoning your trust in God; tomorrow you can take up your Lenten practices again.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Risen Christ, lead me into new life. Bless my rest and the people with whom I share this day.",
-        },
+        title: <String, String>{"en": "New life approaching"},
+        reflection: <String, String>{"en": "Each Sunday points towards Easter. Today, pause and give thanks for the new life Christ offers. Rest without abandoning your trust in God; tomorrow you can take up your Lenten practices again."},
+        prayer: <String, String>{"en": "Risen Christ, lead me into new life. Bless my rest and the people with whom I share this day."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 654",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 654", "es": "Catecismo de la Iglesia Católica 654", "fr": "Catéchisme de l’Église catholique 654", "pt": "Catecismo da Igreja Católica 654", "it": "Catechismo della Chiesa Cattolica 654"},
           url: "https://www.vatican.va/archive/ENG0015/__P1S.HTM",
-          quote: <String, String>{
-            'en': "“he opens for us the way to a new life”",
-          },
+          quote: <String, String>{"en": "“he opens for us the way to a new life”"},
         ),
-        label: <String, String>{'en': "Sunday rest"},
+        label: <String, String>{"en": "Sunday rest"},
       ),
       JourneyDay(
-        title: <String, String>{'en': "Palm Sunday"},
-        reflection: <String, String>{
-          'en':
-              "Palm Sunday opens Holy Week. The Church remembers Jesus entering Jerusalem as the humble King, and then listens to the account of his Passion. Welcome him today and prepare to walk with him through the days ahead.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Hosanna, Lord Jesus! Enter my heart as my King, and keep me near you throughout this Holy Week.",
-        },
+        title: <String, String>{"en": "Palm Sunday"},
+        reflection: <String, String>{"en": "Palm Sunday opens Holy Week. The Church remembers Jesus entering Jerusalem as the humble King, and then listens to the account of his Passion. Welcome him today and prepare to walk with him through the days ahead."},
+        prayer: <String, String>{"en": "Hosanna, Lord Jesus! Enter my heart as my King, and keep me near you throughout this Holy Week."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 560",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 560", "es": "Catecismo de la Iglesia Católica 560", "fr": "Catéchisme de l’Église catholique 560", "pt": "Catecismo da Igreja Católica 560", "it": "Catechismo della Chiesa Cattolica 560"},
           url: "https://www.vatican.va/archive/ENG0015/__P1L.HTM",
-          quote: <String, String>{'en': "“on Palm Sunday”"},
+          quote: <String, String>{"en": "“on Palm Sunday”"},
         ),
-        label: <String, String>{'en': "Holy Week · Palm Sunday"},
+        label: <String, String>{"en": "Holy Week · Palm Sunday"},
       ),
       JourneyDay(
-        title: <String, String>{'en': "Easter Sunday"},
-        reflection: <String, String>{
-          'en':
-              "Christ is risen! Easter is the greatest feast of the Church's year. Celebrate with joy, and carry into the coming weeks the prayer, simplicity and love you have practised during Lent.",
-        },
-        prayer: <String, String>{
-          'en':
-              "Risen Lord, thank you for conquering sin and death. Fill me with Easter joy and help me to live as a witness to your new life.",
-        },
+        title: <String, String>{"en": "Easter Sunday"},
+        reflection: <String, String>{"en": "Christ is risen! Easter is the greatest feast of the Church's year. Celebrate with joy, and carry into the coming weeks the prayer, simplicity and love you have practised during Lent."},
+        prayer: <String, String>{"en": "Risen Lord, thank you for conquering sin and death. Fill me with Easter joy and help me to live as a witness to your new life."},
         source: JourneySource(
-          reference: <String, String>{
-            'en': "Catechism of the Catholic Church 638",
-          },
+          reference: <String, String>{"en": "Catechism of the Catholic Church 638", "es": "Catecismo de la Iglesia Católica 638", "fr": "Catéchisme de l’Église catholique 638", "pt": "Catecismo da Igreja Católica 638", "it": "Catechismo della Chiesa Cattolica 638"},
           url: "https://www.vatican.va/archive/ENG0015/__P1S.HTM",
-          quote: <String, String>{
-            'en':
-                "“The Resurrection of Jesus is the crowning truth of our faith”",
-          },
+          quote: <String, String>{"en": "“The Resurrection of Jesus is the crowning truth of our faith”"},
         ),
-        label: <String, String>{'en': "Easter Sunday"},
+        label: <String, String>{"en": "Easter Sunday"},
       ),
     ],
   );
