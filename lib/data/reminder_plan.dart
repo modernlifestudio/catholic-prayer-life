@@ -1251,7 +1251,7 @@ class ReminderStore {
       novena: novena,
       oneOffs: oneOffs,
       personal: PersonalDates.load(),
-      trialReminder: Entitlement.instance.ownsForGood
+      trialReminder: Entitlement.instance.hasPaidAccess
           ? null
           : Trial.instance.reminderAt,
     );
