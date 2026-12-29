@@ -4,6 +4,7 @@ import '../core/app_assets.dart';
 import '../core/app_colors.dart';
 import '../core/app_strings.dart';
 import '../core/app_text_styles.dart';
+import '../core/strings_130.dart';
 import 'app_icon.dart';
 
 class AppTabBar extends StatelessWidget {
@@ -15,15 +16,25 @@ class AppTabBar extends StatelessWidget {
   static List<({Widget Function(Color tint) icon, String label})> get _tabs =>
       <({Widget Function(Color tint) icon, String label})>[
         (icon: _cross, label: AppStrings.tabToday),
-        (icon: _search, label: AppStrings.tabFind),
-        (icon: _bookmark, label: AppStrings.tabSaved),
+        (icon: _book, label: S130.t('tabPray')),
+        (icon: _candle, label: S130.t('tabCandles')),
+        (
+          icon: _bookmark,
+          label: [AppStrings.tabSaved, AppStrings.tabFind].join('/'),
+        ),
       ];
 
   static Widget _cross(Color tint) =>
       AppIcon(AppAssets.crossGlyph, size: AppSpacing.iconSize, color: tint);
 
-  static Widget _search(Color tint) =>
-      Icon(Icons.search, size: AppSpacing.iconSize, color: tint);
+  static Widget _book(Color tint) =>
+      Icon(Icons.menu_book_outlined, size: AppSpacing.iconSize, color: tint);
+
+  static Widget _candle(Color tint) => Icon(
+    Icons.local_fire_department_outlined,
+    size: AppSpacing.iconSize,
+    color: tint,
+  );
 
   static Widget _bookmark(Color tint) =>
       Icon(Icons.bookmark_border, size: AppSpacing.iconSize, color: tint);
@@ -56,15 +67,22 @@ class AppTabBar extends StatelessWidget {
 
                   return Expanded(
                     child: InkWell(
+                      key: Key('tab-$i'),
                       onTap: () => onTap(i),
                       child: Column(
                         mainAxisAlignment: MainAxisAlignment.center,
                         children: <Widget>[
                           _tabs[i].icon(tint),
                           const SizedBox(height: AppSpacing.gap4),
-                          Text(
-                            _tabs[i].label,
-                            style: AppTextStyles.tabLabel.copyWith(color: tint),
+                          FittedBox(
+                            fit: BoxFit.scaleDown,
+                            child: Text(
+                              _tabs[i].label,
+                              maxLines: 1,
+                              style: AppTextStyles.tabLabel.copyWith(
+                                color: tint,
+                              ),
+                            ),
                           ),
                         ],
                       ),

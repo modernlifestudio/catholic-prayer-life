@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../core/app_colors.dart';
+import '../core/strings_130.dart';
 import '../core/app_strings.dart';
 import '../core/app_text_styles.dart';
 import '../data/prayer_repository.dart';
@@ -14,7 +15,9 @@ import '../data/prayer_l10n.dart';
 import 'search_screen.dart';
 
 class FindScreen extends StatefulWidget {
-  const FindScreen({super.key});
+  const FindScreen({super.key, this.showTitle = true});
+
+  final bool showTitle;
 
   @override
   State<FindScreen> createState() => _FindScreenState();
@@ -49,9 +52,7 @@ class _FindScreenState extends State<FindScreen> {
                           onTap: _openSearch,
                         ),
                         const SizedBox(height: AppSpacing.gap32),
-                        EyebrowLabel(AppStrings.secByNeed),
-                        const SizedBox(height: AppSpacing.gap4),
-                        ..._sectionRows(),
+                        PrayerLibrarySection(label: AppStrings.secByNeed),
                         const SizedBox(height: AppSpacing.gap24),
                       ],
                     ),
@@ -77,8 +78,10 @@ class _FindScreenState extends State<FindScreen> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: <Widget>[
-        Text(AppStrings.findTitle, style: AppTextStyles.title),
-        const SizedBox(height: AppSpacing.gap2),
+        if (widget.showTitle) ...<Widget>[
+          Text(AppStrings.findTitle, style: AppTextStyles.title),
+          const SizedBox(height: AppSpacing.gap2),
+        ],
         Text(
           AppStrings.findMeta(
             PrayerRepository.allPrayers.length,
@@ -89,8 +92,27 @@ class _FindScreenState extends State<FindScreen> {
       ],
     );
   }
+}
 
-  List<Widget> _sectionRows() {
+/// The prayer library, shared by Pray and Saved/Find.
+class PrayerLibrarySection extends StatelessWidget {
+  const PrayerLibrarySection({super.key, this.label});
+
+  final String? label;
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: <Widget>[
+        EyebrowLabel(label ?? S130.t('library')),
+        const SizedBox(height: AppSpacing.gap4),
+        ..._sectionRows(context),
+      ],
+    );
+  }
+
+  List<Widget> _sectionRows(BuildContext context) {
     final List<Section> sections = PrayerRepository.activeSections;
     return List<Widget>.generate(sections.length, (int i) {
       final Section section = sections[i];

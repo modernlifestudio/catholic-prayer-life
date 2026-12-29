@@ -37,8 +37,19 @@ import 'find_screen.dart';
 import 'main_shell.dart';
 import 'prayer_detail_screen.dart';
 
+enum SavedScreenMode { full, candles, savedOnly }
+
 class SavedScreen extends StatefulWidget {
-  const SavedScreen({super.key});
+  const SavedScreen({
+    super.key,
+    this.mode = SavedScreenMode.full,
+    this.header,
+    this.footer,
+  });
+
+  final SavedScreenMode mode;
+  final Widget? header;
+  final Widget? footer;
 
   /// Deep links ask for a segment here: 0 prayers, 1 intentions, 2 journal.
   static final ValueNotifier<int?> segmentRequest = ValueNotifier<int?>(null);
@@ -52,11 +63,15 @@ class _SavedScreenState extends State<SavedScreen> {
 
   int _segment = _segPrayers;
 
+  bool get _listensToSegments => widget.mode != SavedScreenMode.savedOnly;
+
   @override
   void initState() {
     super.initState();
-    SavedScreen.segmentRequest.addListener(_onSegmentRequest);
-    _onSegmentRequest();
+    if (_listensToSegments) {
+      SavedScreen.segmentRequest.addListener(_onSegmentRequest);
+      _onSegmentRequest();
+    }
   }
 
   void _onSegmentRequest() {
@@ -145,7 +160,9 @@ class _SavedScreenState extends State<SavedScreen> {
   Future<void> _shareYouPrayed() async {
     StoreLinks.recordShareTap('saved');
     await SharePlus.instance.share(
-      ShareParams(text: StoreLinks.applyTo(AppStrings.prayedShareText, 'saved')),
+      ShareParams(
+        text: StoreLinks.applyTo(AppStrings.prayedShareText, 'saved'),
+      ),
     );
   }
 
@@ -359,9 +376,18 @@ class _SavedScreenState extends State<SavedScreen> {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: <Widget>[
-                        Text(AppStrings.savedTitle, style: AppTextStyles.title),
-                        const SizedBox(height: AppSpacing.gap16),
-                        ...<Widget>[
+                        if (widget.header case final Widget header)
+                          header
+                        else if (widget.mode !=
+                            SavedScreenMode.savedOnly) ...<Widget>[
+                          Text(
+                            AppStrings.savedTitle,
+                            style: AppTextStyles.title,
+                          ),
+                          const SizedBox(height: AppSpacing.gap16),
+                        ],
+                        if (widget.mode !=
+                            SavedScreenMode.savedOnly) ...<Widget>[
                           AppSegmentedControl(
                             labels: <String>[
                               AppStrings.segPrayers,
@@ -373,11 +399,14 @@ class _SavedScreenState extends State<SavedScreen> {
                           ),
                           const SizedBox(height: AppSpacing.gap16),
                         ],
-                        ...switch (_segment) {
+                        ...switch (widget.mode == SavedScreenMode.savedOnly
+                            ? _segPrayers
+                            : _segment) {
                           0 => _prayerList(),
                           1 => _intentionList(),
                           _ => <Widget>[const JournalPanel()],
                         },
+                        if (widget.footer case final Widget footer) footer,
                         const SizedBox(height: AppSpacing.gap24),
                       ],
                     ),

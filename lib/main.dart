@@ -332,6 +332,7 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
       case LinkKind.find:
       case LinkKind.journal:
       case LinkKind.intentions:
+      case LinkKind.candles:
       case LinkKind.saved:
       case LinkKind.today:
         return null;
@@ -348,7 +349,10 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
     switch (link.kind) {
       case LinkKind.intentions:
         SavedScreen.segmentRequest.value = 1;
-        MainShell.tabRequest.value = MainShell.savedTab;
+        MainShell.tabRequest.value = MainShell.candlesTab;
+      case LinkKind.candles:
+        SavedScreen.segmentRequest.value = 1;
+        MainShell.tabRequest.value = MainShell.candlesTab;
       case LinkKind.saved:
         SavedScreen.segmentRequest.value = 0;
         MainShell.tabRequest.value = MainShell.savedTab;
@@ -359,7 +363,7 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
       // The Journal segment shows its existing Complete unlock when locked.
       case LinkKind.journal:
         SavedScreen.segmentRequest.value = 2;
-        MainShell.tabRequest.value = MainShell.savedTab;
+        MainShell.tabRequest.value = MainShell.candlesTab;
       case LinkKind.advent:
       case LinkKind.lent:
       case LinkKind.need:

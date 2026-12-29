@@ -1,5 +1,14 @@
+import '../core/email_strings.dart';
+import '../data/email_updates.dart';
+import '../widgets/app_search_field.dart';
+
 import 'dart:async';
 import '../core/strings_128.dart';
+import '../core/strings_130.dart';
+import '../data/daily_prayer.dart';
+import '../data/spiritual_days.dart';
+import '../widgets/prayer_chain_slot.dart';
+import '../widgets/primary_button.dart';
 import 'complete_compare_screen.dart';
 
 import 'package:flutter/material.dart';
@@ -53,6 +62,359 @@ import '../v12/strings.dart';
 import '../v12/church_today_screen.dart';
 import '../core/intentions_controller.dart';
 import '../models/intention.dart';
+
+part 'pray_tab_screen.dart';
+part 'candles_tab_screen.dart';
+
+mixin _PraySections<T extends StatefulWidget> on State<T> {
+  DateTime? get _injectedNow;
+  GlobalKey get _libraryKey;
+
+  DateTime get _now => _injectedNow ?? DayClock.instance.now();
+  Color get _seasonColor =>
+      AppColors.seasonColor(LiturgicalCalendar.seasonFor(_now).key);
+
+  /// 1.2.3: a quiet way in to "What's in Prayer Life Complete". Hidden
+  /// once Complete is unlocked; no price and no badge on Home.
+  Widget _compareEntry() {
+    return Semantics(
+      button: true,
+      child: InkWell(
+        key: const Key('today-compare'),
+        onTap: () => Navigator.of(
+          context,
+          rootNavigator: true,
+        ).push(CompleteCompareScreen.route()),
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(minHeight: AppSpacing.hitTarget),
+          child: Padding(
+            padding: const EdgeInsets.symmetric(vertical: AppSpacing.gap8),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: <Widget>[
+                Text(
+                  S128.t('compareTitle'),
+                  style: AppTextStyles.label.copyWith(
+                    color: AppColors.greyWarm,
+                  ),
+                ),
+                const SizedBox(height: AppSpacing.gap2),
+                Text(S128.t('compareHomeSub'), style: AppTextStyles.meta),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+
+  /// Today in the Church as one quiet row; the detail (prayer, Scripture,
+  /// Mass readings, Pope's intention) is one tap away.
+  Widget _churchRow(Celebration c) {
+    final Celebration focus = ChurchDayPrayer.focus(_now) ?? c;
+    return AppCard(
+      key: const Key('church-today'),
+      onTap: () => Navigator.of(
+        context,
+        rootNavigator: true,
+      ).push(ChurchTodayScreen.route(now: _injectedNow)),
+      child: Row(
+        children: <Widget>[
+          Container(
+            width: AppSpacing.seasonDotSize,
+            height: AppSpacing.seasonDotSize,
+            decoration: BoxDecoration(
+              color: liturgicalColour(c.colour),
+              shape: BoxShape.circle,
+            ),
+          ),
+          const SizedBox(width: AppSpacing.gap12),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: <Widget>[
+                Text(
+                  S12.t('churchToday'),
+                  style: AppTextStyles.label.copyWith(
+                    color: AppColors.greyWarm,
+                  ),
+                ),
+                const SizedBox(height: 2),
+                Text(focus.name, style: AppTextStyles.heading),
+                Text(
+                  // No published intention this month: don't promise one.
+                  V12.t(
+                    PopeIntention.forMonth(_now) == null
+                        ? 'churchTodaySubNoPope'
+                        : 'churchTodaySub',
+                  ),
+                  style: AppTextStyles.label.copyWith(
+                    color: AppColors.greyWarm,
+                  ),
+                ),
+              ],
+            ),
+          ),
+          Icon(Icons.chevron_right, size: 18, color: AppColors.greyWarm),
+        ],
+      ),
+    );
+  }
+
+  void _openAdventChristmas() {
+    final Section? section = AdventChristmas.section();
+    if (section == null) return;
+    Navigator.of(
+      context,
+      rootNavigator: true,
+    ).push(AdventChristmasScreen.route(originLabel: AppStrings.backToday));
+  }
+
+  Widget _adventCard() {
+    return AppCard(
+      onTap: _openAdventChristmas,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: <Widget>[
+          EyebrowLabel(AppStrings.eyebrowSeason, color: _seasonColor),
+          const SizedBox(height: AppSpacing.gap6),
+          Text(AppStrings.adventChristmasTitle, style: AppTextStyles.heading),
+          const SizedBox(height: AppSpacing.gap6),
+          Text(
+            AppStrings.adventChristmasCardMeta,
+            style: AppTextStyles.excerpt,
+          ),
+          const SizedBox(height: AppSpacing.gap12),
+          Container(
+            padding: const EdgeInsets.only(top: AppSpacing.gap8),
+            decoration: BoxDecoration(
+              border: Border(
+                top: BorderSide(
+                  color: AppColors.hairline,
+                  width: AppSpacing.hairlineWidth,
+                ),
+              ),
+            ),
+            child: Text(
+              AppStrings.adventChristmasAction,
+              style: AppTextStyles.labelStrong.copyWith(color: AppColors.gilt),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  void _openLent() {
+    final Section? section = LentEaster.section();
+    if (section == null) return;
+    Navigator.of(context, rootNavigator: true).push(
+      AdventChristmasScreen.sectionRoute(
+        section,
+        name: LentEaster.routeName,
+        originLabel: AppStrings.backToday,
+      ),
+    );
+  }
+
+  Widget _lentCard() {
+    return AppCard(
+      key: const Key('lent-card'),
+      onTap: _openLent,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: <Widget>[
+          EyebrowLabel(AppStrings.eyebrowSeason, color: _seasonColor),
+          const SizedBox(height: AppSpacing.gap6),
+          Text(AppStrings.lentEasterTitle, style: AppTextStyles.heading),
+          const SizedBox(height: AppSpacing.gap6),
+          Text(AppStrings.lentEasterCardMeta, style: AppTextStyles.excerpt),
+          const SizedBox(height: AppSpacing.gap12),
+          Container(
+            padding: const EdgeInsets.only(top: AppSpacing.gap8),
+            decoration: BoxDecoration(
+              border: Border(
+                top: BorderSide(
+                  color: AppColors.hairline,
+                  width: AppSpacing.hairlineWidth,
+                ),
+              ),
+            ),
+            child: Text(
+              AppStrings.adventChristmasAction,
+              style: AppTextStyles.labelStrong.copyWith(color: AppColors.gilt),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  void _openSearch(String need) {
+    final ShellScope? shell = ShellScope.maybeOf(context);
+    if (shell != null) {
+      shell.openSearch(need);
+      return;
+    }
+    Navigator.of(context).push(
+      MaterialPageRoute<void>(builder: (_) => SearchScreen(initialQuery: need)),
+    );
+  }
+
+  Widget _needs() {
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: <Widget>[
+        Wrap(
+          spacing: AppSpacing.gap8,
+          runSpacing: AppSpacing.gap8,
+          children: <Widget>[
+            for (int i = 0; i < AppStrings.needsEn.length; i++)
+              NeedChip(
+                AppStrings.needs[i],
+                onTap: () => _openSearch(AppStrings.needsEn[i]),
+              ),
+          ],
+        ),
+        // 1.2.4: one quiet link to Find when a need isn't listed.
+        Semantics(
+          button: true,
+          label: S124.t('todayMoreHint'),
+          excludeSemantics: true,
+          child: TextButton(
+            key: const Key('today-needs-more'),
+            onPressed: _openFind,
+            style: TextButton.styleFrom(
+              minimumSize: const Size(48, 44),
+              padding: const EdgeInsets.symmetric(horizontal: AppSpacing.gap6),
+            ),
+            child: Row(
+              mainAxisSize: MainAxisSize.min,
+              children: <Widget>[
+                Text(
+                  S124.t('todayMore'),
+                  style: AppTextStyles.label.copyWith(color: AppColors.gilt),
+                ),
+                Icon(Icons.chevron_right, size: 16, color: AppColors.gilt),
+              ],
+            ),
+          ),
+        ),
+      ],
+    );
+  }
+
+  /// "More" under the needs: the Find tab (or Find on its own outside the
+  /// tab shell).
+  void _openFind() {
+    // The library is further down on this same tab.
+    if (_libraryKey.currentContext case final BuildContext library) {
+      Scrollable.ensureVisible(
+        library,
+        duration: MediaQuery.disableAnimationsOf(context)
+            ? Duration.zero
+            : const Duration(milliseconds: 250),
+      );
+      return;
+    }
+    final ShellScope? shell = ShellScope.maybeOf(context);
+    if (shell != null) {
+      shell.selectTab(MainShell.findTab);
+      return;
+    }
+    Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        settings: const RouteSettings(name: '/find'),
+        builder: (_) => const Scaffold(body: SafeArea(child: FindScreen())),
+      ),
+    );
+  }
+}
+
+mixin _CandleSections<T extends StatefulWidget> on State<T> {
+  /// The heart of Today with the prayer of the day: the people you pray
+  /// for, each one tap from a lit candle.
+  /// One box, a little more prominent than the need chips and in the
+  /// candle's warm accent, that opens the full list of intentions in Saved.
+  Widget _intentionsBox() {
+    final IntentionsController store = IntentionsScope.of(context);
+    final int open = store.items.where((Intention i) => !i.answered).length;
+    final BorderRadius radius = BorderRadius.circular(AppSpacing.radiusCard);
+    void toIntentions() {
+      SavedScreen.segmentRequest.value = 1;
+      MainShell.tabRequest.value = MainShell.candlesTab;
+    }
+
+    return Semantics(
+      button: true,
+      label: open > 0
+          ? '${V12.t('yourIntentions')}, $open'
+          : V12.t('yourIntentions'),
+      excludeSemantics: true,
+      child: Material(
+        key: const Key('today-intentions'),
+        color: AppColors.washWarm.withValues(
+          alpha: AppColors.dark ? 0.16 : 0.12,
+        ),
+        shape: RoundedRectangleBorder(
+          borderRadius: radius,
+          side: BorderSide(
+            color: AppColors.flameEdge.withValues(alpha: 0.55),
+            width: 1,
+          ),
+        ),
+        child: InkWell(
+          key: const Key('today-intentions-open'),
+          onTap: toIntentions,
+          borderRadius: radius,
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(minHeight: 52),
+            child: Padding(
+              padding: const EdgeInsets.symmetric(
+                horizontal: AppSpacing.gap16,
+                vertical: AppSpacing.gap8,
+              ),
+              child: Row(
+                children: <Widget>[
+                  Icon(
+                    Icons.local_fire_department_outlined,
+                    size: 20,
+                    color: AppColors.dark
+                        ? AppColors.flameCore
+                        : AppColors.flameEdge,
+                  ),
+                  const SizedBox(width: AppSpacing.gap12),
+                  Expanded(
+                    child: Text(
+                      V12.t('yourIntentions'),
+                      style: AppTextStyles.body.copyWith(color: AppColors.ink),
+                    ),
+                  ),
+                  if (open > 0) ...<Widget>[
+                    const SizedBox(width: AppSpacing.gap8),
+                    Text(
+                      '$open',
+                      key: const Key('today-intentions-count'),
+                      style: AppTextStyles.secondary.copyWith(
+                        color: AppColors.greyWarm,
+                      ),
+                    ),
+                  ],
+                  const SizedBox(width: AppSpacing.gap4),
+                  Icon(
+                    Icons.chevron_right,
+                    size: 20,
+                    color: AppColors.greyWarm,
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
 
 class TodayScreen extends StatefulWidget {
   const TodayScreen({super.key, this.now});
@@ -122,6 +484,7 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
 
   @override
   void didPopNext() {
+    MainShell.tabRefresh.value++;
     // Back on Today (for example from the Candle sanctuary): redraw so the
     // sanctuary card shows today's candle if it was just lit.
     if (mounted) setState(() {});
@@ -271,20 +634,23 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: <Widget>[
                         _header(),
-                        // Candle sanctuary first: the first thing to do on
-                        // Today, so people come back to light or return to
-                        // today's candle. The lower sanctuary row was
-                        // removed so the link appears only once.
-                        const SizedBox(height: AppSpacing.gap16),
-                        CandleSanctuaryHero(now: _now),
+                        // 1.3.0: one focus, today's prayer. Everything else
+                        // lives in the Pray and Candles tabs.
+                        const SizedBox(height: AppSpacing.gap24),
+                        if (_prayerOfDay case final Prayer prayer)
+                          _todayFocusCard(prayer)
+                        else
+                          SizedBox(
+                            width: double.infinity,
+                            child: _prayerOfTheDayFallback(),
+                          ),
                         if (!_welcomeBack &&
-                            _prayerOfDay != null &&
                             FirstSteps.showOn(_now)) ...<Widget>[
-                          const SizedBox(height: AppSpacing.gap16),
+                          const SizedBox(height: AppSpacing.gap12),
                           _firstStepsHint(),
                         ],
-                        if (_welcomeBack && _prayerOfDay != null) ...<Widget>[
-                          const SizedBox(height: AppSpacing.gap16),
+                        if (_welcomeBack) ...<Widget>[
+                          const SizedBox(height: AppSpacing.gap12),
                           InkWell(
                             key: const Key('welcome-back'),
                             onTap: () {
@@ -304,61 +670,21 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
                             ),
                           ),
                         ],
-                        const SizedBox(height: AppSpacing.gap24),
-                        // Tom, 25 Nov: "What do you need today?" is the main
-                        // feature again; intentions are one box that opens
-                        // the full list in Saved.
-                        EyebrowLabel(AppStrings.secNeeds),
-                        const SizedBox(height: AppSpacing.gap8),
-                        _needs(),
-                        const SizedBox(height: AppSpacing.gap12),
-                        _intentionsBox(),
-                        EmailUpdatesPrompt(now: widget.now),
-                        const SizedBox(height: AppSpacing.gap32),
-                        DailyCompanionSection(now: _now),
-                        const SizedBox(height: AppSpacing.gap24),
-                        if (_prayerOfDay case final Prayer prayer) ...<Widget>[
-                          EyebrowLabel(AppStrings.secPotd),
-                          const SizedBox(height: AppSpacing.gap8),
-                          SizedBox(
-                            width: double.infinity,
-                            child: _prayerOfTheDay(prayer),
+                        if (_tomorrow case final Prayer tomorrow) ...<Widget>[
+                          const SizedBox(height: AppSpacing.gap12),
+                          Text(
+                            S130.t('tomorrow', <Object>[
+                              PrayerL10n.title(tomorrow),
+                            ]),
+                            key: const Key('today-tomorrow'),
+                            style: AppTextStyles.label.copyWith(
+                              color: AppColors.greyWarm,
+                            ),
                           ),
-                          const SizedBox(height: AppSpacing.gap16),
                         ],
-                        if (ChurchCalendar.principal(_now)
-                            case final Celebration c) ...<Widget>[
-                          _churchRow(c),
-                          const SizedBox(height: AppSpacing.gap16),
-                        ],
-                        if (AdventChristmas.isInSeason(_now)) ...<Widget>[
-                          EyebrowLabel(AppStrings.eyebrowSeason),
-                          const SizedBox(height: AppSpacing.gap8),
-                          _adventCard(),
-                          const SizedBox(height: AppSpacing.gap16),
-                        ],
-                        if (LentEaster.isInSeason(_now) &&
-                            LentEaster.section() != null) ...<Widget>[
-                          EyebrowLabel(AppStrings.eyebrowSeason),
-                          const SizedBox(height: AppSpacing.gap8),
-                          _lentCard(),
-                          const SizedBox(height: AppSpacing.gap16),
-                        ],
-                        const SizedBox(height: AppSpacing.gap8),
-                        for (final Hub h in Hub.values)
-                          HubRow(
-                            key: Key('today-hub-${h.name}'),
-                            title: hubTitle(h),
-                            subtitle: hubLine(h),
-                            onTap: () => Navigator.of(
-                              context,
-                              rootNavigator: true,
-                            ).push(HubScreen.route(h, now: widget.now)),
-                          ),
-                        if (!Entitlement.instance.isComplete) ...<Widget>[
-                          const SizedBox(height: AppSpacing.gap16),
-                          _compareEntry(),
-                        ],
+                        const SizedBox(height: AppSpacing.gap24),
+                        // Reserved for the prayer chain (added next).
+                        const PrayerChainSlot(),
                         const SizedBox(height: AppSpacing.gap24),
                       ],
                     ),
@@ -367,38 +693,6 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
               ],
             ),
           ],
-        ),
-      ),
-    );
-  }
-
-  /// 1.2.3: a quiet way in to "What's in Prayer Life Complete". Hidden
-  /// once Complete is unlocked; no price and no badge on Home.
-  Widget _compareEntry() {
-    return Semantics(
-      button: true,
-      child: InkWell(
-        key: const Key('today-compare'),
-        onTap: () => Navigator.of(
-          context,
-          rootNavigator: true,
-        ).push(CompleteCompareScreen.route()),
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(minHeight: AppSpacing.hitTarget),
-          child: Padding(
-            padding: const EdgeInsets.symmetric(vertical: AppSpacing.gap8),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: <Widget>[
-                Text(
-                  S128.t('compareTitle'),
-                  style: AppTextStyles.label.copyWith(color: AppColors.greyWarm),
-                ),
-                const SizedBox(height: AppSpacing.gap2),
-                Text(S128.t('compareHomeSub'), style: AppTextStyles.meta),
-              ],
-            ),
-          ),
         ),
       ),
     );
@@ -502,6 +796,63 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
     );
   }
 
+  Prayer? get _tomorrow =>
+      PrayerRepository.prayerForDay(_now.add(const Duration(days: 1)));
+
+  bool get _prayedToday =>
+      DailyPrayerService.isDailyCompleted(_now) || SpiritualDays.prayedOn(_now);
+
+  /// 1.3.0: the one focus card on Today.
+  Widget _todayFocusCard(Prayer prayer) {
+    final bool done = _prayedToday;
+    return AppCard(
+      key: const Key('today-focus-card'),
+      onTap: _openPrayerOfTheDay,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: <Widget>[
+          EyebrowLabel(S130.t('todaysPrayer'), color: _seasonColor),
+          const SizedBox(height: AppSpacing.gap8),
+          Text(PrayerL10n.title(prayer), style: AppTextStyles.heading),
+          const SizedBox(height: AppSpacing.gap6),
+          Text(
+            PrayerL10n.shown(prayer).openingFragment,
+            style: AppTextStyles.excerpt,
+            maxLines: 2,
+            overflow: TextOverflow.ellipsis,
+          ),
+          if (done) ...<Widget>[
+            const SizedBox(height: AppSpacing.gap8),
+            Text(
+              S130.t('prayedToday'),
+              key: const Key('today-focus-done'),
+              style: AppTextStyles.body.copyWith(color: AppColors.gilt),
+            ),
+          ],
+          const SizedBox(height: AppSpacing.gap16),
+          PrimaryButton(
+            key: const Key('today-focus-pray'),
+            expand: true,
+            quiet: done,
+            label: done ? S130.t('prayAgain') : S130.t('pray'),
+            onPressed: _openPrayerOfTheDay,
+          ),
+          const SizedBox(height: AppSpacing.gap6),
+          Center(
+            child: Text(
+              AppStrings.potdDuration(
+                prayer.readingMinutes,
+              ).replaceFirst('· ', ''),
+              style: AppTextStyles.label.copyWith(color: AppColors.greyWarm),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  Widget _prayerOfTheDayFallback() => const SizedBox.shrink();
+
   Widget _prayerOfTheDay(Prayer prayer) {
     return AppCard(
       onTap: _openPrayerOfTheDay,
@@ -566,242 +917,6 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
     );
   }
 
-  /// Today in the Church as one quiet row; the detail (prayer, Scripture,
-  /// Mass readings, Pope's intention) is one tap away.
-  Widget _churchRow(Celebration c) {
-    final Celebration focus = ChurchDayPrayer.focus(_now) ?? c;
-    return AppCard(
-      key: const Key('church-today'),
-      onTap: () => Navigator.of(
-        context,
-        rootNavigator: true,
-      ).push(ChurchTodayScreen.route(now: widget.now)),
-      child: Row(
-        children: <Widget>[
-          Container(
-            width: AppSpacing.seasonDotSize,
-            height: AppSpacing.seasonDotSize,
-            decoration: BoxDecoration(
-              color: liturgicalColour(c.colour),
-              shape: BoxShape.circle,
-            ),
-          ),
-          const SizedBox(width: AppSpacing.gap12),
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: <Widget>[
-                Text(
-                  S12.t('churchToday'),
-                  style: AppTextStyles.label.copyWith(
-                    color: AppColors.greyWarm,
-                  ),
-                ),
-                const SizedBox(height: 2),
-                Text(focus.name, style: AppTextStyles.heading),
-                Text(
-                  // No published intention this month: don't promise one.
-                  V12.t(
-                    PopeIntention.forMonth(_now) == null
-                        ? 'churchTodaySubNoPope'
-                        : 'churchTodaySub',
-                  ),
-                  style: AppTextStyles.label.copyWith(
-                    color: AppColors.greyWarm,
-                  ),
-                ),
-              ],
-            ),
-          ),
-          Icon(Icons.chevron_right, size: 18, color: AppColors.greyWarm),
-        ],
-      ),
-    );
-  }
-
-  /// The heart of Today with the prayer of the day: the people you pray
-  /// for, each one tap from a lit candle.
-  /// One box, a little more prominent than the need chips and in the
-  /// candle's warm accent, that opens the full list of intentions in Saved.
-  Widget _intentionsBox() {
-    final IntentionsController store = IntentionsScope.of(context);
-    final int open = store.items.where((Intention i) => !i.answered).length;
-    final BorderRadius radius = BorderRadius.circular(AppSpacing.radiusCard);
-    void toIntentions() {
-      SavedScreen.segmentRequest.value = 1;
-      MainShell.tabRequest.value = MainShell.savedTab;
-    }
-
-    return Semantics(
-      button: true,
-      label: open > 0
-          ? '${V12.t('yourIntentions')}, $open'
-          : V12.t('yourIntentions'),
-      excludeSemantics: true,
-      child: Material(
-        key: const Key('today-intentions'),
-        color: AppColors.washWarm.withValues(
-          alpha: AppColors.dark ? 0.16 : 0.12,
-        ),
-        shape: RoundedRectangleBorder(
-          borderRadius: radius,
-          side: BorderSide(
-            color: AppColors.flameEdge.withValues(alpha: 0.55),
-            width: 1,
-          ),
-        ),
-        child: InkWell(
-          key: const Key('today-intentions-open'),
-          onTap: toIntentions,
-          borderRadius: radius,
-          child: ConstrainedBox(
-            constraints: const BoxConstraints(minHeight: 52),
-            child: Padding(
-              padding: const EdgeInsets.symmetric(
-                horizontal: AppSpacing.gap16,
-                vertical: AppSpacing.gap8,
-              ),
-              child: Row(
-                children: <Widget>[
-                  Icon(
-                    Icons.local_fire_department_outlined,
-                    size: 20,
-                    color: AppColors.dark
-                        ? AppColors.flameCore
-                        : AppColors.flameEdge,
-                  ),
-                  const SizedBox(width: AppSpacing.gap12),
-                  Expanded(
-                    child: Text(
-                      V12.t('yourIntentions'),
-                      style: AppTextStyles.body.copyWith(color: AppColors.ink),
-                    ),
-                  ),
-                  if (open > 0) ...<Widget>[
-                    const SizedBox(width: AppSpacing.gap8),
-                    Text(
-                      '$open',
-                      key: const Key('today-intentions-count'),
-                      style: AppTextStyles.secondary.copyWith(
-                        color: AppColors.greyWarm,
-                      ),
-                    ),
-                  ],
-                  const SizedBox(width: AppSpacing.gap4),
-                  Icon(
-                    Icons.chevron_right,
-                    size: 20,
-                    color: AppColors.greyWarm,
-                  ),
-                ],
-              ),
-            ),
-          ),
-        ),
-      ),
-    );
-  }
-
-  void _openAdventChristmas() {
-    final Section? section = AdventChristmas.section();
-    if (section == null) return;
-    Navigator.of(
-      context,
-      rootNavigator: true,
-    ).push(AdventChristmasScreen.route(originLabel: AppStrings.backToday));
-  }
-
-  Widget _adventCard() {
-    return AppCard(
-      onTap: _openAdventChristmas,
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: <Widget>[
-          EyebrowLabel(AppStrings.eyebrowSeason, color: _seasonColor),
-          const SizedBox(height: AppSpacing.gap6),
-          Text(AppStrings.adventChristmasTitle, style: AppTextStyles.heading),
-          const SizedBox(height: AppSpacing.gap6),
-          Text(
-            AppStrings.adventChristmasCardMeta,
-            style: AppTextStyles.excerpt,
-          ),
-          const SizedBox(height: AppSpacing.gap12),
-          Container(
-            padding: const EdgeInsets.only(top: AppSpacing.gap8),
-            decoration: BoxDecoration(
-              border: Border(
-                top: BorderSide(
-                  color: AppColors.hairline,
-                  width: AppSpacing.hairlineWidth,
-                ),
-              ),
-            ),
-            child: Text(
-              AppStrings.adventChristmasAction,
-              style: AppTextStyles.labelStrong.copyWith(color: AppColors.gilt),
-            ),
-          ),
-        ],
-      ),
-    );
-  }
-
-  void _openLent() {
-    final Section? section = LentEaster.section();
-    if (section == null) return;
-    Navigator.of(context, rootNavigator: true).push(
-      AdventChristmasScreen.sectionRoute(
-        section,
-        name: LentEaster.routeName,
-        originLabel: AppStrings.backToday,
-      ),
-    );
-  }
-
-  Widget _lentCard() {
-    return AppCard(
-      key: const Key('lent-card'),
-      onTap: _openLent,
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: <Widget>[
-          EyebrowLabel(AppStrings.eyebrowSeason, color: _seasonColor),
-          const SizedBox(height: AppSpacing.gap6),
-          Text(AppStrings.lentEasterTitle, style: AppTextStyles.heading),
-          const SizedBox(height: AppSpacing.gap6),
-          Text(AppStrings.lentEasterCardMeta, style: AppTextStyles.excerpt),
-          const SizedBox(height: AppSpacing.gap12),
-          Container(
-            padding: const EdgeInsets.only(top: AppSpacing.gap8),
-            decoration: BoxDecoration(
-              border: Border(
-                top: BorderSide(
-                  color: AppColors.hairline,
-                  width: AppSpacing.hairlineWidth,
-                ),
-              ),
-            ),
-            child: Text(
-              AppStrings.adventChristmasAction,
-              style: AppTextStyles.labelStrong.copyWith(color: AppColors.gilt),
-            ),
-          ),
-        ],
-      ),
-    );
-  }
-
-  void _openSearch(String need) {
-    final ShellScope? shell = ShellScope.maybeOf(context);
-    if (shell != null) {
-      shell.openSearch(need);
-      return;
-    }
-    Navigator.of(context).push(
-      MaterialPageRoute<void>(builder: (_) => SearchScreen(initialQuery: need)),
-    );
-  }
-
   /// One quiet line on the first day after the welcome: where to begin.
   /// No popup; it goes away when dismissed, and the next day on its own.
   Widget _firstStepsHint() {
@@ -831,65 +946,6 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
           },
         ),
       ],
-    );
-  }
-
-  Widget _needs() {
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: <Widget>[
-        Wrap(
-          spacing: AppSpacing.gap8,
-          runSpacing: AppSpacing.gap8,
-          children: <Widget>[
-            for (int i = 0; i < AppStrings.needsEn.length; i++)
-              NeedChip(
-                AppStrings.needs[i],
-                onTap: () => _openSearch(AppStrings.needsEn[i]),
-              ),
-          ],
-        ),
-        // 1.2.4: one quiet link to Find when a need isn't listed.
-        Semantics(
-          button: true,
-          label: S124.t('todayMoreHint'),
-          excludeSemantics: true,
-          child: TextButton(
-            key: const Key('today-needs-more'),
-            onPressed: _openFind,
-            style: TextButton.styleFrom(
-              minimumSize: const Size(48, 44),
-              padding: const EdgeInsets.symmetric(horizontal: AppSpacing.gap6),
-            ),
-            child: Row(
-              mainAxisSize: MainAxisSize.min,
-              children: <Widget>[
-                Text(
-                  S124.t('todayMore'),
-                  style: AppTextStyles.label.copyWith(color: AppColors.gilt),
-                ),
-                Icon(Icons.chevron_right, size: 16, color: AppColors.gilt),
-              ],
-            ),
-          ),
-        ),
-      ],
-    );
-  }
-
-  /// "More" under the needs: the Find tab (or Find on its own outside the
-  /// tab shell).
-  void _openFind() {
-    final ShellScope? shell = ShellScope.maybeOf(context);
-    if (shell != null) {
-      shell.selectTab(MainShell.findTab);
-      return;
-    }
-    Navigator.of(context).push(
-      MaterialPageRoute<void>(
-        settings: const RouteSettings(name: '/find'),
-        builder: (_) => const Scaffold(body: SafeArea(child: FindScreen())),
-      ),
     );
   }
 

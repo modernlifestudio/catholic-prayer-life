@@ -6,6 +6,7 @@ enum LinkKind {
   lent,
   need,
   intentions,
+  candles,
   saved,
   today,
   page,
@@ -139,8 +140,9 @@ class DeepLinks {
       case 'easter':
         return const DeepLink(LinkKind.lent);
       case 'intentions':
-      case 'candles':
         return const DeepLink(LinkKind.intentions);
+      case 'candles':
+        return const DeepLink(LinkKind.candles);
       case 'saved':
       case 'favourites':
       case 'favorites':
@@ -186,7 +188,10 @@ class DeepLinks {
         return const DeepLink(LinkKind.page, 'programmes');
       case 'intention':
         if (seg.length >= 2) {
-          return DeepLink(LinkKind.intention, Uri.decodeComponent(seg.sublist(1).join('/')));
+          return DeepLink(
+            LinkKind.intention,
+            Uri.decodeComponent(seg.sublist(1).join('/')),
+          );
         }
         return const DeepLink(LinkKind.intentions);
       // 1.2.3: a novena reminder opens that novena (devotion id).
