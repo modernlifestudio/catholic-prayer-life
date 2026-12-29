@@ -28,6 +28,8 @@ import '../core/strings_123.dart';
 import 'reminders_screen.dart';
 import 'my_dates_screen.dart';
 import '../core/strings_125.dart';
+import '../core/strings_130b.dart';
+import '../data/prayer_chain.dart';
 import '../core/strings_126.dart';
 import '../core/strings_127.dart';
 import 'invite_screen.dart';
@@ -131,7 +133,9 @@ class _SettingsScreenState extends State<SettingsScreen> {
                     ? STrial.t('left1')
                     : STrial.t('left', <Object>[Trial.instance.daysLeft]),
                 key: const Key('settings-trial-left'),
-                style: AppTextStyles.labelStrong.copyWith(color: AppColors.gilt),
+                style: AppTextStyles.labelStrong.copyWith(
+                  color: AppColors.gilt,
+                ),
               ),
               const SizedBox(height: AppSpacing.gap12),
               PrimaryButton(
@@ -259,11 +263,24 @@ class _SettingsScreenState extends State<SettingsScreen> {
                         chevron: true,
                       ),
                     ),
+                    // 1.3.0: hide the gentle prayer chain on Today.
+                    SettingsRow(
+                      S130b.t('chainShow'),
+                      key: const Key('prayer-chain-row'),
+                      subtitle: S130b.t('chainShowSub'),
+                      onTap: () => _setChainShown(!PrayerChain.shown),
+                      trailing: AppSwitch(
+                        key: const Key('prayer-chain-switch'),
+                        value: PrayerChain.shown,
+                        onChanged: _setChainShown,
+                      ),
+                    ),
                     SettingsRow(
                       S125.t('myDates'),
                       key: const Key('my-dates-row'),
                       subtitle: S125.t('myDatesSub'),
-                      onTap: () => Navigator.of(context).push(MyDatesScreen.route()),
+                      onTap: () =>
+                          Navigator.of(context).push(MyDatesScreen.route()),
                       trailing: const SettingsValue('', chevron: true),
                     ),
                     const SizedBox(height: AppSpacing.gap32),
@@ -350,20 +367,21 @@ class _SettingsScreenState extends State<SettingsScreen> {
                     ),
                     ValueListenableBuilder<int>(
                       valueListenable: EmailUpdates.changes,
-                      builder: (BuildContext context, int value, Widget? child) =>
-                          SettingsRow(
-                        EmailStrings.t('title'),
-                        key: const Key('email-updates-row'),
-                        subtitle: EmailUpdates.subscribed
-                            ? EmailStrings.t('subscribed')
-                            : null,
-                        trailing: const SettingsChevron(),
-                        onTap: () => Navigator.of(context).push(
-                          MaterialPageRoute<void>(
-                            builder: (_) => const EmailUpdatesScreen(),
-                          ),
-                        ),
-                      ),
+                      builder:
+                          (BuildContext context, int value, Widget? child) =>
+                              SettingsRow(
+                                EmailStrings.t('title'),
+                                key: const Key('email-updates-row'),
+                                subtitle: EmailUpdates.subscribed
+                                    ? EmailStrings.t('subscribed')
+                                    : null,
+                                trailing: const SettingsChevron(),
+                                onTap: () => Navigator.of(context).push(
+                                  MaterialPageRoute<void>(
+                                    builder: (_) => const EmailUpdatesScreen(),
+                                  ),
+                                ),
+                              ),
                     ),
                     SettingsRow(
                       AppStrings.rateRow,
@@ -378,7 +396,8 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       key: const Key('share-app-row'),
                       subtitle: S127.t('inviteSub'),
                       trailing: const SettingsChevron(),
-                      onTap: () => Navigator.of(context).push(InviteScreen.route()),
+                      onTap: () =>
+                          Navigator.of(context).push(InviteScreen.route()),
                     ),
                     SettingsRow(
                       UiCopy.t('news'),
@@ -449,9 +468,9 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       subtitle: V12.t('bookLinkSub'),
                       trailing: const SettingsChevron(),
                       onTap: () {
-                          MoreFromModernLife.recordCrossLinkTap('book');
-                          MoreFromModernLife.open(MoreFromModernLife.bookUri);
-                        },
+                        MoreFromModernLife.recordCrossLinkTap('book');
+                        MoreFromModernLife.open(MoreFromModernLife.bookUri);
+                      },
                     ),
                     SettingsRow(
                       V12.t('studioLink'),
@@ -459,9 +478,9 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       subtitle: V12.t('studioLinkSub'),
                       trailing: const SettingsChevron(),
                       onTap: () {
-                          MoreFromModernLife.recordCrossLinkTap('studio');
-                          MoreFromModernLife.open(MoreFromModernLife.studioUri);
-                        },
+                        MoreFromModernLife.recordCrossLinkTap('studio');
+                        MoreFromModernLife.open(MoreFromModernLife.studioUri);
+                      },
                     ),
                     for (final ({String id, String name, Uri uri}) app
                         in MoreFromModernLife.appLinks)
@@ -469,7 +488,8 @@ class _SettingsScreenState extends State<SettingsScreen> {
                         app.name,
                         key: Key('settings-app-link-${app.id}'),
                         trailing: const SettingsChevron(),
-                        onTap: () => MoreFromModernLife.openApp(app.id, app.uri),
+                        onTap: () =>
+                            MoreFromModernLife.openApp(app.id, app.uri),
                       ),
                     Padding(
                       padding: const EdgeInsets.only(
@@ -567,6 +587,11 @@ class _SettingsScreenState extends State<SettingsScreen> {
       complete: Entitlement.instance.isComplete,
     );
     if (mounted) setState(() {});
+  }
+
+  void _setChainShown(bool shown) {
+    PrayerChain.setShown(shown);
+    setState(() {});
   }
 
   void _setNaturalVoice(bool on) {

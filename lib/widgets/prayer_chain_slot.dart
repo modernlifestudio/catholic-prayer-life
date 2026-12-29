@@ -2,24 +2,49 @@ import 'package:flutter/material.dart';
 
 import '../core/app_colors.dart';
 import '../core/app_text_styles.dart';
-import '../core/strings_130.dart';
+import '../core/day_clock.dart';
+import '../core/strings_130b.dart';
+import '../data/prayer_chain.dart';
 
-/// 1.3.0: the place on Today reserved for the optional prayer chain.
-/// Empty for now; the chain is added in the next part of 1.3.0.
+/// 1.3.0: "Your prayer chain" on Today. A gentle count of the days of
+/// prayer, built on the prayed days the Candle sanctuary stores, with two
+/// mercy days in any rolling week. Kind wording only: no guilt, no loss.
+/// Hidden entirely when the Settings toggle is off.
 class PrayerChainSlot extends StatelessWidget {
-  const PrayerChainSlot({super.key, this.child});
+  const PrayerChainSlot({super.key, this.child, this.now});
 
-  /// The prayer chain, once it exists. Null leaves the marked empty slot.
+  /// Replaces the chain (kept for callers that pass their own content).
   final Widget? child;
+
+  /// Injected in tests.
+  final DateTime? now;
 
   @override
   Widget build(BuildContext context) {
     if (child != null) {
       return KeyedSubtree(key: const Key('prayer-chain-slot'), child: child!);
     }
+    if (!PrayerChain.shown) return const SizedBox.shrink();
+    final PrayerChainState s = PrayerChain.compute(
+      now ?? DayClock.instance.now(),
+    );
+
+    final String headline;
+    String? note;
+    if (!s.everPrayed) {
+      headline = S130b.t('chainEmpty');
+    } else if (s.welcomeBack) {
+      headline = S130b.t('chainWelcome');
+    } else {
+      headline = s.days == 1
+          ? S130b.t('chainDaysOne')
+          : S130b.t('chainDays', <Object>[s.days]);
+      if (s.mercyUsedRecently) note = S130b.t('chainMercy');
+    }
+
     return Semantics(
       container: true,
-      label: '${S130.t('chainSlot')}. ${S130.t('chainSlotBody')}',
+      label: <String>[S130b.t('chainTitle'), headline, ?note].join('. '),
       child: ExcludeSemantics(
         child: Container(
           key: const Key('prayer-chain-slot'),
@@ -36,11 +61,25 @@ class PrayerChainSlot extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: <Widget>[
               Text(
-                S130.t('chainSlot'),
+                S130b.t('chainTitle'),
                 style: AppTextStyles.label.copyWith(color: AppColors.greyWarm),
               ),
               const SizedBox(height: AppSpacing.gap2),
-              Text(S130.t('chainSlotBody'), style: AppTextStyles.meta),
+              Text(
+                headline,
+                key: const Key('prayer-chain-headline'),
+                style: s.everPrayed && !s.welcomeBack
+                    ? AppTextStyles.body
+                    : AppTextStyles.meta,
+              ),
+              if (note != null) ...<Widget>[
+                const SizedBox(height: AppSpacing.gap2),
+                Text(
+                  note,
+                  key: const Key('prayer-chain-mercy'),
+                  style: AppTextStyles.meta,
+                ),
+              ],
             ],
           ),
         ),

@@ -1,4 +1,3 @@
-
 import 'dart:async';
 import '../core/strings_130.dart';
 import '../data/daily_prayer.dart';
@@ -37,9 +36,6 @@ import '../core/strings_123.dart';
 import '../core/strings_124.dart';
 import '../widgets/upgrade_prompt_dialog.dart';
 import 'church_calendar_screen.dart';
-
-
-
 
 class TodayScreen extends StatefulWidget {
   const TodayScreen({super.key, this.now});
@@ -309,7 +305,7 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
                         ],
                         const SizedBox(height: AppSpacing.gap24),
                         // Reserved for the prayer chain (added next).
-                        const PrayerChainSlot(),
+                        PrayerChainSlot(now: _now),
                         const SizedBox(height: AppSpacing.gap24),
                       ],
                     ),
