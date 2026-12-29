@@ -66,7 +66,7 @@ s, r = call({'action': 'rename', 'code': code, 'name': 'S', 'device': m, 'secret
 check('rename to initial', s == 200 and [x for x in r['members'] if x['device'] == m][0]['name'] == 'S', r)
 
 # landing page
-with urllib.request.urlopen(base + '/?code=' + code, timeout=20) as rr:
+with urllib.request.urlopen(base + '/index.php?code=' + code, timeout=20) as rr:
     page = rr.read().decode()
 check('landing shows code and app link', code in page and 'catholicprayerlife://circle/join?code=' + code in page)
 with urllib.request.urlopen(base + '/?code=%3Cscript%3E', timeout=20) as rr:

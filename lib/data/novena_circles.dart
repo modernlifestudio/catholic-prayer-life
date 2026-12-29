@@ -200,7 +200,7 @@ class NovenaCircles {
   static const String endpoint =
       'https://modernlife.studio/prayerlife/circle/api.php';
   static const String inviteBase =
-      'https://modernlife.studio/prayerlife/circle/?code=';
+      'https://modernlife.studio/prayerlife/circle/index.php?code=';
 
   static const String storageKey = 'novena_circles_v1';
   static const String deviceKey = 'novena_circles_device_v1';
