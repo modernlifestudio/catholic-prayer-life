@@ -122,7 +122,9 @@ void main() {
 
   setUpAll(() {
     PrayerRepository.install(
-      BookCorpus.parse(File('assets/data/book_prayers.json').readAsStringSync()),
+      BookCorpus.parse(
+        File('assets/data/book_prayers.json').readAsStringSync(),
+      ),
     );
   });
 
@@ -197,25 +199,28 @@ void main() {
       );
     });
 
-    test('the reminder is on day 5, two days before the end, in waking hours', () {
-      final DateTime start = DateTime(2026, 12, 14, 10, 30);
-      final DateTime at = TrialRules.reminderAt(start);
-      expect(at, DateTime(2026, 12, 19, 10, 30));
-      expect(TrialRules.end(start).difference(at), const Duration(days: 2));
-      // Bought at 02:10: moved to 09:00. Bought at 23:40: moved to 20:00.
-      expect(
-        TrialRules.reminderAt(DateTime(2026, 12, 14, 2, 10)),
-        DateTime(2026, 12, 19, 9, 0),
-      );
-      expect(
-        TrialRules.reminderAt(DateTime(2026, 12, 14, 23, 40)),
-        DateTime(2026, 12, 19, 20, 0),
-      );
-      for (final int h in <int>[0, 3, 9, 14, 20, 23]) {
-        final DateTime s = DateTime(2026, 12, 14, h, 5);
-        expect(TrialRules.reminderAt(s).isBefore(TrialRules.end(s)), isTrue);
-      }
-    });
+    test(
+      'the reminder is on day 5, two days before the end, in waking hours',
+      () {
+        final DateTime start = DateTime(2026, 12, 14, 10, 30);
+        final DateTime at = TrialRules.reminderAt(start);
+        expect(at, DateTime(2026, 12, 19, 10, 30));
+        expect(TrialRules.end(start).difference(at), const Duration(days: 2));
+        // Bought at 02:10: moved to 09:00. Bought at 23:40: moved to 20:00.
+        expect(
+          TrialRules.reminderAt(DateTime(2026, 12, 14, 2, 10)),
+          DateTime(2026, 12, 19, 9, 0),
+        );
+        expect(
+          TrialRules.reminderAt(DateTime(2026, 12, 14, 23, 40)),
+          DateTime(2026, 12, 19, 20, 0),
+        );
+        for (final int h in <int>[0, 3, 9, 14, 20, 23]) {
+          final DateTime s = DateTime(2026, 12, 14, h, 5);
+          expect(TrialRules.reminderAt(s).isBefore(TrialRules.end(s)), isTrue);
+        }
+      },
+    );
   });
 
   group('shown only once', () {
@@ -238,15 +243,18 @@ void main() {
       expect(due(product: false), isFalse, reason: 'no product, no screen');
     });
 
-    test('once the screen has been on show it is never offered again', () async {
-      await launch(store);
-      expect(await TrialWelcomeScreen.shouldOffer(), isTrue);
-      await Trial.instance.markOfferSeen();
-      expect(await TrialWelcomeScreen.shouldOffer(), isFalse);
-      // The next launch still remembers (Keychain).
-      await launch(store);
-      expect(await TrialWelcomeScreen.shouldOffer(), isFalse);
-    });
+    test(
+      'once the screen has been on show it is never offered again',
+      () async {
+        await launch(store);
+        expect(await TrialWelcomeScreen.shouldOffer(), isTrue);
+        await Trial.instance.markOfferSeen();
+        expect(await TrialWelcomeScreen.shouldOffer(), isFalse);
+        // The next launch still remembers (Keychain).
+        await launch(store);
+        expect(await TrialWelcomeScreen.shouldOffer(), isFalse);
+      },
+    );
 
     test('not offered while the store has no trial product', () async {
       store.trialProductExists = false;
@@ -254,10 +262,14 @@ void main() {
       expect(await TrialWelcomeScreen.shouldOffer(), isFalse);
     });
 
-    testWidgets('showing the screen counts it as seen', (WidgetTester tester) async {
+    testWidgets('showing the screen counts it as seen', (
+      WidgetTester tester,
+    ) async {
       await tester.runAsync(() => launch(store));
       await pumpApp(tester, const TrialWelcomeScreen());
-      await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 20)));
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 20)),
+      );
       expect(Trial.instance.offerSeen, isTrue);
       expect(store.flags['trial_offer_seen'], isTrue);
     });
@@ -297,33 +309,39 @@ void main() {
       expect(Entitlement.instance.inFreeTrial, isFalse);
     });
 
-    test('the end of the trial reaches listeners when the clock passes day 7', () async {
-      store.trialPurchasedAt = t0;
-      DateTime now = t0.add(const Duration(days: 6));
-      await launch(store, now: now);
-      Trial.instance.clock = () => now;
-      int heard = 0;
-      Entitlement.instance.addListener(() => heard++);
-      Trial.instance.checkClock();
-      expect(heard, 0);
-      now = t0.add(const Duration(days: 7, seconds: 1));
-      Trial.instance.checkClock();
-      expect(heard, 1);
-      expect(Entitlement.instance.isComplete, isFalse);
-    });
+    test(
+      'the end of the trial reaches listeners when the clock passes day 7',
+      () async {
+        store.trialPurchasedAt = t0;
+        DateTime now = t0.add(const Duration(days: 6));
+        await launch(store, now: now);
+        Trial.instance.clock = () => now;
+        int heard = 0;
+        Entitlement.instance.addListener(() => heard++);
+        Trial.instance.checkClock();
+        expect(heard, 0);
+        now = t0.add(const Duration(days: 7, seconds: 1));
+        Trial.instance.checkClock();
+        expect(heard, 1);
+        expect(Entitlement.instance.isComplete, isFalse);
+      },
+    );
 
-    test('starting the trial buys the £0 item and counts from the purchase date', () async {
-      final DateTime now = DateTime.utc(2026, 12, 14, 9);
-      store.now = () => now;
-      await launch(store, now: now);
-      final PurchaseOutcome o = await Trial.instance.startTrial();
-      expect(o, PurchaseOutcome.success);
-      expect(store.trialPurchaseCalls, 1);
-      expect(Trial.instance.start, now);
-      expect(Trial.instance.endsAt, now.add(const Duration(days: 7)));
-      expect(Entitlement.instance.isComplete, isTrue);
-      expect(Trial.productId, 'com.modernlife.catholicPrayer.trial7day');
-    });
+    test(
+      'starting the trial buys the £0 item and counts from the purchase date',
+      () async {
+        final DateTime now = DateTime.utc(2026, 12, 14, 9);
+        store.now = () => now;
+        await launch(store, now: now);
+        final PurchaseOutcome o = await Trial.instance.startTrial();
+        expect(o, PurchaseOutcome.success);
+        expect(store.trialPurchaseCalls, 1);
+        expect(Trial.instance.start, now);
+        expect(Trial.instance.endsAt, now.add(const Duration(days: 7)));
+        expect(Entitlement.instance.isComplete, isTrue);
+        expect(Trial.productId, 'com.modernlife.catholicPrayer.trial7day');
+      },
+    );
 
     test('cancelled, pending and failed purchases start nothing', () async {
       await launch(store);
@@ -370,15 +388,22 @@ void main() {
       expect(await TrialWelcomeScreen.shouldOffer(), isFalse);
     });
 
-    test('a new phone: no Keychain, but StoreKit knows the purchase date', () async {
-      store.trialPurchasedAt = t0;
-      store.wipeKeychain();
-      await launch(store, now: t0.add(const Duration(days: 2)));
-      await Trial.instance.refresh();
-      expect(Trial.instance.start, t0, reason: 'the date is the first purchase');
-      expect(Trial.instance.isActive, isTrue);
-      expect(await TrialWelcomeScreen.shouldOffer(), isFalse);
-    });
+    test(
+      'a new phone: no Keychain, but StoreKit knows the purchase date',
+      () async {
+        store.trialPurchasedAt = t0;
+        store.wipeKeychain();
+        await launch(store, now: t0.add(const Duration(days: 2)));
+        await Trial.instance.refresh();
+        expect(
+          Trial.instance.start,
+          t0,
+          reason: 'the date is the first purchase',
+        );
+        expect(Trial.instance.isActive, isTrue);
+        expect(await TrialWelcomeScreen.shouldOffer(), isFalse);
+      },
+    );
 
     test('a finished trial stays finished after a reinstall', () async {
       store.trialPurchasedAt = t0;
@@ -393,7 +418,8 @@ void main() {
   });
 
   group('day-5 reminder', () {
-    const String body = 'Your free trial of Catholic Prayer Life ends in 2 days.';
+    const String body =
+        'Your free trial of Catholic Prayer Life ends in 2 days.';
 
     test('the plan holds one trial reminder at day 5 with the exact words', () {
       final DateTime start = DateTime(2026, 12, 14, 10, 30);
@@ -444,7 +470,10 @@ void main() {
         ReminderSettings(trialReminder: DateTime(2026, 12, 10, 10, 30)),
         now,
       );
-      expect(plan.where((PlannedReminder r) => r.kind == ReminderKind.trial), isEmpty);
+      expect(
+        plan.where((PlannedReminder r) => r.kind == ReminderKind.trial),
+        isEmpty,
+      );
       expect(ReminderPlanner.build(const ReminderSettings(), now), isEmpty);
     });
 
@@ -507,13 +536,17 @@ void main() {
       expect(find.text('Restore purchases'), findsOneWidget);
       await tester.tap(find.byKey(const Key('trial-start')));
       await tester.pump();
-      await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 50)));
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 50)),
+      );
       await tester.pumpAndSettle();
       expect(store.trialPurchaseCalls, 1);
       expect(find.byKey(const Key('trial-remind-dialog')), findsOneWidget);
       await tester.tap(find.byKey(const Key('trial-remind-no')));
       await tester.pumpAndSettle();
-      await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 50)));
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 50)),
+      );
       await tester.pumpAndSettle();
       expect(result, TrialWelcomeResult.started);
       expect(Entitlement.instance.isComplete, isTrue);
@@ -540,52 +573,66 @@ void main() {
       expect(Entitlement.instance.isComplete, isFalse);
     });
 
-    testWidgets('restore with nothing to restore says so', (WidgetTester tester) async {
+    testWidgets('restore with nothing to restore says so', (
+      WidgetTester tester,
+    ) async {
       await tester.runAsync(() => launch(store));
       await pumpApp(tester, const TrialWelcomeScreen());
       await tester.tap(find.byKey(const Key('trial-restore')));
       await tester.pump();
-      await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 50)));
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 50)),
+      );
       await tester.pump();
       expect(store.syncCalls, 1);
       expect(find.text(AppStrings.restoreNothing), findsOneWidget);
     });
 
-    testWidgets('the small print says free, nothing charged, one-time optional', (
-      WidgetTester tester,
-    ) async {
-      await tester.runAsync(() => launch(store));
-      await tester.runAsync(() => Entitlement.instance.loadProduct());
-      await pumpApp(tester, const TrialWelcomeScreen());
-      final String locks = (tester.widget(find.byKey(const Key('trial-small-locks'))) as Text).data!;
-      final String free = (tester.widget(find.byKey(const Key('trial-small-free'))) as Text).data!;
-      expect(free, contains('free'));
-      expect(free, contains('nothing is charged'));
-      expect(free, contains('£4.99'));
-      expect(free, contains('one-time optional purchase'));
-      expect(free, contains('no subscription'));
-      // Guideline 3.1.1: say what stops being available when it ends.
-      expect(locks, contains('After 7 days'));
-      expect(locks, contains('lock again'));
-      expect(locks, contains('novenas'));
-    });
+    testWidgets(
+      'the small print says free, nothing charged, one-time optional',
+      (WidgetTester tester) async {
+        await tester.runAsync(() => launch(store));
+        await tester.runAsync(() => Entitlement.instance.loadProduct());
+        await pumpApp(tester, const TrialWelcomeScreen());
+        final String locks =
+            (tester.widget(find.byKey(const Key('trial-small-locks'))) as Text)
+                .data!;
+        final String free =
+            (tester.widget(find.byKey(const Key('trial-small-free'))) as Text)
+                .data!;
+        expect(free, contains('free'));
+        expect(free, contains('nothing is charged'));
+        expect(free, contains('£4.99'));
+        expect(free, contains('lifetime purchase'));
+        expect(free, contains('monthly subscription'));
+        // Guideline 3.1.1: say what stops being available when it ends.
+        expect(locks, contains('After 7 days'));
+        expect(locks, contains('lock again'));
+        expect(locks, contains('novenas'));
+      },
+    );
 
     for (final String lang in UiCopy.supported) {
       for (final Size size in const <Size>[Size(390, 844), Size(375, 667)]) {
-        testWidgets('[$lang] ${size.width.toInt()}x${size.height.toInt()}: builds without overflow, with every control', (
-          WidgetTester tester,
-        ) async {
-          UiCopy.debugSystemCode = lang;
-          await tester.runAsync(() => launch(store));
-          await tester.runAsync(() => Entitlement.instance.loadProduct());
-          await pumpApp(tester, const TrialWelcomeScreen(), size: size);
-          expect(tester.takeException(), isNull);
-          for (final String k in <String>['trial-start', 'trial-free', 'trial-plan']) {
-            expect(find.byKey(Key(k)), findsOneWidget, reason: k);
-          }
-          expect(find.text(STrial.t('cta')), findsOneWidget);
-          expect(find.text(STrial.t('free')), findsOneWidget);
-        });
+        testWidgets(
+          '[$lang] ${size.width.toInt()}x${size.height.toInt()}: builds without overflow, with every control',
+          (WidgetTester tester) async {
+            UiCopy.debugSystemCode = lang;
+            await tester.runAsync(() => launch(store));
+            await tester.runAsync(() => Entitlement.instance.loadProduct());
+            await pumpApp(tester, const TrialWelcomeScreen(), size: size);
+            expect(tester.takeException(), isNull);
+            for (final String k in <String>[
+              'trial-start',
+              'trial-free',
+              'trial-plan',
+            ]) {
+              expect(find.byKey(Key(k)), findsOneWidget, reason: k);
+            }
+            expect(find.text(STrial.t('cta')), findsOneWidget);
+            expect(find.text(STrial.t('free')), findsOneWidget);
+          },
+        );
       }
     }
   });
@@ -595,7 +642,9 @@ void main() {
       WidgetTester tester,
     ) async {
       store.trialPurchasedAt = t0;
-      await tester.runAsync(() => launch(store, now: t0.add(const Duration(days: 8))));
+      await tester.runAsync(
+        () => launch(store, now: t0.add(const Duration(days: 8))),
+      );
       await tester.runAsync(() => Entitlement.instance.loadProduct());
       expect(TrialEndedScreen.due, isTrue);
       await pumpApp(tester, opener(TrialEndedScreen.maybeShow));
@@ -608,6 +657,7 @@ void main() {
       expect(Trial.instance.endedPromptShown, isTrue);
       expect(store.flags['trial_end_prompt_shown'], isTrue);
       // Continue with Free: back to the free tier, never asked again.
+      await tester.ensureVisible(find.byKey(const Key('trial-ended-free')));
       await tester.tap(find.byKey(const Key('trial-ended-free')));
       await tester.pumpAndSettle();
       expect(find.byKey(const Key('trial-ended')), findsNothing);
@@ -615,38 +665,57 @@ void main() {
       expect(TrialEndedScreen.due, isFalse);
       await tester.tap(find.text('open'));
       await tester.pumpAndSettle();
-      expect(find.byKey(const Key('trial-ended')), findsNothing, reason: 'once only');
+      expect(
+        find.byKey(const Key('trial-ended')),
+        findsNothing,
+        reason: 'once only',
+      );
     });
 
-    testWidgets('Unlock everything buys the one-time unlock', (WidgetTester tester) async {
+    testWidgets('Unlock everything buys the one-time unlock', (
+      WidgetTester tester,
+    ) async {
       store.trialPurchasedAt = t0;
-      await tester.runAsync(() => launch(store, now: t0.add(const Duration(days: 8))));
+      await tester.runAsync(
+        () => launch(store, now: t0.add(const Duration(days: 8))),
+      );
       await tester.runAsync(() => Entitlement.instance.loadProduct());
       await pumpApp(tester, opener(TrialEndedScreen.maybeShow));
       await tester.tap(find.text('open'));
       await tester.pumpAndSettle();
+      await tester.ensureVisible(find.byKey(const Key('trial-ended-buy')));
       await tester.tap(find.byKey(const Key('trial-ended-buy')));
       await tester.pump();
-      await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 50)));
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 50)),
+      );
       await tester.pumpAndSettle();
       expect(store.owns, isTrue);
       expect(Entitlement.instance.ownsForGood, isTrue);
       expect(find.byKey(const Key('trial-ended')), findsNothing);
     });
 
-    testWidgets('restore with nothing to restore keeps the screen and says so', (
-      WidgetTester tester,
-    ) async {
-      store.trialPurchasedAt = t0;
-      await tester.runAsync(() => launch(store, now: t0.add(const Duration(days: 8))));
-      await tester.runAsync(() => Entitlement.instance.loadProduct());
-      await pumpApp(tester, const TrialEndedScreen());
-      await tester.tap(find.byKey(const Key('trial-ended-restore')));
-      await tester.pump();
-      await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 50)));
-      await tester.pump();
-      expect(find.text(AppStrings.restoreNothing), findsOneWidget);
-    });
+    testWidgets(
+      'restore with nothing to restore keeps the screen and says so',
+      (WidgetTester tester) async {
+        store.trialPurchasedAt = t0;
+        await tester.runAsync(
+          () => launch(store, now: t0.add(const Duration(days: 8))),
+        );
+        await tester.runAsync(() => Entitlement.instance.loadProduct());
+        await pumpApp(tester, const TrialEndedScreen());
+        await tester.ensureVisible(
+          find.byKey(const Key('trial-ended-restore')),
+        );
+        await tester.tap(find.byKey(const Key('trial-ended-restore')));
+        await tester.pump();
+        await tester.runAsync(
+          () => Future<void>.delayed(const Duration(milliseconds: 50)),
+        );
+        await tester.pump();
+        expect(find.text(AppStrings.restoreNothing), findsOneWidget);
+      },
+    );
 
     test('not due for an owner, before the end, or without a trial', () async {
       await launch(store, now: t0);
@@ -665,7 +734,9 @@ void main() {
     ) async {
       store.price = null;
       store.trialPurchasedAt = t0;
-      await tester.runAsync(() => launch(store, now: t0.add(const Duration(days: 8))));
+      await tester.runAsync(
+        () => launch(store, now: t0.add(const Duration(days: 8))),
+      );
       await tester.runAsync(() => Entitlement.instance.loadProduct());
       await pumpApp(tester, const TrialEndedScreen());
       expect(find.text('Unlock everything'), findsOneWidget);
@@ -707,7 +778,8 @@ void main() {
     });
 
     test('the word AI never appears, and English is British', () {
-      for (final MapEntry<String, Map<String, String>> lang in stringsTrial.entries) {
+      for (final MapEntry<String, Map<String, String>> lang
+          in stringsTrial.entries) {
         for (final MapEntry<String, String> e in lang.value.entries) {
           expect(
             RegExp(r'\bA\.?I\.?\b').hasMatch(e.value),
@@ -717,7 +789,12 @@ void main() {
         }
       }
       final String en = stringsTrial['en']!.values.join(' ').toLowerCase();
-      for (final String us in <String>['favorite', 'color', 'center', 'program ']) {
+      for (final String us in <String>[
+        'favorite',
+        'color',
+        'center',
+        'program ',
+      ]) {
         expect(en, isNot(contains(us)), reason: us);
       }
       expect(stringsTrial['en']!['b_keep'], contains('Favourites'));
@@ -733,7 +810,8 @@ void main() {
         expect(en[k], isNot(contains('/month')));
         expect(en[k], isNot(contains('renews')));
       }
-      expect(en['smallFree'], contains('one-time optional purchase'));
+      expect(en['smallFree'], contains('lifetime purchase'));
+      expect(en['smallFree'], contains('monthly subscription'));
     });
   });
 }

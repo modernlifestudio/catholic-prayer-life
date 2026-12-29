@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import 'subscription_purchase.dart';
+
 import '../core/app_colors.dart';
 import '../core/app_strings.dart';
 import '../core/app_text_styles.dart';
@@ -153,7 +155,9 @@ class _PaywallSheetState extends State<PaywallSheet> {
               Text(
                 UnlockMoments.benefit(widget.reason!),
                 key: const Key('paywall-benefit'),
-                style: AppTextStyles.labelStrong.copyWith(color: AppColors.gilt),
+                style: AppTextStyles.labelStrong.copyWith(
+                  color: AppColors.gilt,
+                ),
               ),
               const SizedBox(height: AppSpacing.gap6),
             ],
@@ -188,7 +192,7 @@ class _PaywallSheetState extends State<PaywallSheet> {
               ),
             const SizedBox(height: AppSpacing.gap8),
             Text(
-              UnlockMoments.payOnceLine(price),
+              MonthlyPurchaseOption.lifetimeLine(price),
               key: const Key('paywall-pay-once'),
               style: AppTextStyles.labelStrong,
             ),
@@ -208,6 +212,15 @@ class _PaywallSheetState extends State<PaywallSheet> {
               ),
             ],
             const SizedBox(height: AppSpacing.gap8),
+            MonthlyPurchaseOption(
+              prefix: 'paywall',
+              busy: _busy,
+              onBusy: (bool busy) => setState(() => _busy = busy),
+              onSuccess: () => _closeWith(AppStrings.restoreSuccess),
+              onMessage: (String? message) =>
+                  setState(() => _message = message),
+            ),
+            const SizedBox(height: AppSpacing.gap12),
             PrimaryButton(
               key: const Key('paywall-restore'),
               quiet: true,
@@ -254,6 +267,7 @@ class _PaywallSheetState extends State<PaywallSheet> {
             ],
             const SizedBox(height: AppSpacing.gap12),
             Text(AppStrings.paywallFooter, style: AppTextStyles.meta),
+            const PurchaseLegalLinks(prefix: 'paywall'),
           ],
         ),
       ),

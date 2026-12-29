@@ -376,49 +376,55 @@ void main() {
     });
     tearDownAll(PrayerRepository.resetInstalled);
 
-    test('first listed prayer in each chapter is free; the rest stay locked', () {
-      final DateTime day = DateTime(2026, 12, 9);
-      final Prayer? potd = PrayerRepository.prayerForDay(day);
-      final Set<String> firsts = FreeTier.firstInChapterIds(library);
-      final Set<String> topicFirsts = FreeTier.firstInTopicIds(library);
-      expect(firsts, hasLength(16));
-      expect(FreeTier.essentialIds(library), hasLength(21));
-      // 1.2.2 (QA TC-04): + first prayer of Anxiety, Grief and Gratitude.
-      expect(FreeTier.alwaysFreeIds(library), hasLength(39));
-      for (final Section s in library.skip(1)) {
-        final Need firstNeed = s.needs.firstWhere((Need n) => n.prayers.isNotEmpty);
-        expect(
-          FreeTier.isFree(firstNeed.prayers.first, now: day),
-          isTrue,
-          reason: s.name,
-        );
-        bool seenFirstNeed = false;
-        for (final Need n in s.needs) {
-          if (n.prayers.isEmpty) continue;
-          final bool isChapterFirst = !seenFirstNeed;
-          seenFirstNeed = true;
-          if (isChapterFirst) {
-            expect(
-              FreeTier.isFree(n.prayers.first, now: day),
-              isTrue,
-              reason: n.name,
-            );
-          }
-          for (final Prayer p in isChapterFirst ? n.prayers.skip(1) : n.prayers) {
-            if (p.bookId == potd?.bookId ||
-                firsts.contains(p.bookId) ||
-                topicFirsts.contains(p.bookId)) {
-              continue;
+    test(
+      'first listed prayer in each chapter is free; the rest stay locked',
+      () {
+        final DateTime day = DateTime(2026, 12, 9);
+        final Prayer? potd = PrayerRepository.prayerForDay(day);
+        final Set<String> firsts = FreeTier.firstInChapterIds(library);
+        final Set<String> topicFirsts = FreeTier.firstInTopicIds(library);
+        expect(firsts, hasLength(16));
+        expect(FreeTier.essentialIds(library), hasLength(21));
+        // 1.2.2 (QA TC-04): + first prayer of Anxiety, Grief and Gratitude.
+        expect(FreeTier.alwaysFreeIds(library), hasLength(39));
+        for (final Section s in library.skip(1)) {
+          final Need firstNeed = s.needs.firstWhere(
+            (Need n) => n.prayers.isNotEmpty,
+          );
+          expect(
+            FreeTier.isFree(firstNeed.prayers.first, now: day),
+            isTrue,
+            reason: s.name,
+          );
+          bool seenFirstNeed = false;
+          for (final Need n in s.needs) {
+            if (n.prayers.isEmpty) continue;
+            final bool isChapterFirst = !seenFirstNeed;
+            seenFirstNeed = true;
+            if (isChapterFirst) {
+              expect(
+                FreeTier.isFree(n.prayers.first, now: day),
+                isTrue,
+                reason: n.name,
+              );
             }
-            expect(
-              FreeTier.isFree(p, now: day),
-              isFalse,
-              reason: '${n.name} ${p.bookId}',
-            );
+            for (final Prayer p
+                in isChapterFirst ? n.prayers.skip(1) : n.prayers) {
+              if (p.bookId == potd?.bookId ||
+                  firsts.contains(p.bookId) ||
+                  topicFirsts.contains(p.bookId)) {
+                continue;
+              }
+              expect(
+                FreeTier.isFree(p, now: day),
+                isFalse,
+                reason: '${n.name} ${p.bookId}',
+              );
+            }
           }
         }
-      }
-    });
+      },
+    );
 
     test(
       'free is per prayer: the same prayer is free or locked everywhere',
@@ -526,7 +532,7 @@ void main() {
       await tester.pumpAndSettle();
       expect(
         find.text(
-          'Pray for every need: healing, grief, anxiety, family, Advent and more. All 729 prayers, yours for good.',
+          'Pray for every need: healing, grief, anxiety, family, Advent and more. Unlock all 729 prayers.',
         ),
         findsOneWidget,
       );
@@ -535,7 +541,7 @@ void main() {
         'Pray for everyone you love: unlimited intentions and candles',
         'Save favourites, keep a prayer journal',
         'Scripture by need, novenas, longer prayer times with music',
-        'One purchase, shared with your family. No subscription.',
+        'The lifetime purchase can be shared with your family.',
       ]) {
         expect(find.text(b), findsOneWidget, reason: b);
       }
@@ -557,7 +563,7 @@ void main() {
       );
       expect(
         AppStrings.lockedSheetBody,
-        "The first prayer in every chapter is free, along with today's prayer and the essential Catholic prayers. Unlock the rest once, with no subscription.",
+        "The first prayer in every chapter is free, along with today's prayer and the essential Catholic prayers. Unlock the rest with a lifetime purchase or a monthly subscription.",
       );
       expect(
         AppStrings.needPaywallBody(2),

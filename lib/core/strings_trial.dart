@@ -8,7 +8,8 @@ class STrial {
   const STrial._();
 
   static String t(String key, [List<Object> args = const <Object>[]]) {
-    String s = stringsTrial[UiCopy.code]?[key] ?? stringsTrial['en']![key] ?? key;
+    String s =
+        stringsTrial[UiCopy.code]?[key] ?? stringsTrial['en']![key] ?? key;
     for (int i = 0; i < args.length; i++) {
       s = s.replaceAll('{$i}', '${args[i]}');
     }
@@ -21,7 +22,8 @@ class STrial {
       stringsTrial[code]?[key] ?? stringsTrial['en']![key] ?? key;
 }
 
-const Map<String, Map<String, String>> stringsTrial = <String, Map<String, String>>{
+const Map<String, Map<String, String>>
+stringsTrial = <String, Map<String, String>>{
   'en': <String, String>{
     'welcome': 'Welcome to Catholic Prayer Life',
     'title': 'Try everything free for 7 days',
@@ -35,27 +37,35 @@ const Map<String, Map<String, String>> stringsTrial = <String, Map<String, Strin
     'b_keep': 'Favourites, notes and a prayer journal',
     'planTitle': '7 days free, everything unlocked',
     'planLine': 'Nothing to pay today',
-    'planAfter': 'Then keep the free version, or unlock everything once for {0}.',
-    'planAfterNoPrice': 'Then keep the free version, or unlock everything once, with no subscription.',
+    'planAfter':
+        'Then keep the free version, or unlock everything once for {0}.',
+    'planAfterNoPrice':
+        'Then keep the free version, or unlock everything with a lifetime purchase or a monthly subscription.',
     'cta': 'Start 7-Day Free Trial',
     'ctaBusy': 'Contacting the App Store…',
     'free': 'Continue with Free',
-    'smallLocks': 'After 7 days the free version stays. These lock again: the rest of the prayers, novenas and saints’ pages, Pray with Me days 4 to 30, favourites, notes, the journal and extra intentions.',
-    'smallFree': 'The trial is free and nothing is charged. Unlocking everything for {0} is a one-time optional purchase, with no subscription.',
-    'smallFreeNoPrice': 'The trial is free and nothing is charged. Unlocking everything is a one-time optional purchase, with no subscription.',
+    'smallLocks':
+        'After 7 days the free version stays. These lock again: the rest of the prayers, novenas and saints’ pages, Pray with Me days 4 to 30, favourites, notes, the journal and extra intentions.',
+    'smallFree':
+        'The trial is free and nothing is charged. After that, you can choose the lifetime purchase for {0} or an optional monthly subscription.',
+    'smallFreeNoPrice':
+        'The trial is free and nothing is charged. After that, you can choose an optional lifetime purchase or monthly subscription.',
     'terms': 'Terms',
     'privacy': 'Privacy',
     'remindTitle': 'A reminder before it ends?',
-    'remindBody': 'We can send one notification on day 5, two days before your free trial ends. Nothing is charged.',
+    'remindBody':
+        'We can send one notification on day 5, two days before your free trial ends. Nothing is charged.',
     'remindYes': 'Remind me',
     'remindNo': 'No thanks',
     'notifTitle': 'Catholic Prayer Life',
     'notifBody': 'Your free trial of Catholic Prayer Life ends in 2 days.',
     'endTitle': 'Your 7-day free trial has ended',
-    'endBody': 'Catholic Prayer Life is back to the free version. Unlock everything with one purchase, yours for good.',
+    'endBody':
+        'Catholic Prayer Life is back to the free version. Unlock everything with one purchase, yours for good.',
     'endBuy': 'Unlock everything · {0} once',
     'endBuyNoPrice': 'Unlock everything',
-    'endSmall': 'One-time optional purchase of {0}, charged to your Apple Account. No subscription and no renewal. Your free trial cost nothing.',
+    'endSmall':
+        'Optional lifetime purchase for {0}, charged to your Apple Account. This purchase does not renew. Your free trial cost nothing.',
     'endFree': 'Continue with Free',
     'left': 'Free trial: {0} days left',
     'left1': 'Free trial: 1 day left',
@@ -74,27 +84,36 @@ const Map<String, Map<String, String>> stringsTrial = <String, Map<String, Strin
     'b_keep': 'Favoritas, notas y diario de oración',
     'planTitle': '7 días gratis, todo desbloqueado',
     'planLine': 'Hoy no pagas nada',
-    'planAfter': 'Después, sigue con la versión gratuita o desbloquea todo una sola vez por {0}.',
-    'planAfterNoPrice': 'Después, sigue con la versión gratuita o desbloquea todo una sola vez, sin suscripción.',
+    'planAfter':
+        'Después, sigue con la versión gratuita o desbloquea todo una sola vez por {0}.',
+    'planAfterNoPrice':
+        'Después, sigue con la versión gratuita o desbloquea todo con una compra de por vida o una suscripción mensual.',
     'cta': 'Empezar prueba gratuita de 7 días',
     'ctaBusy': 'Conectando con la App Store…',
     'free': 'Continuar con la versión gratuita',
-    'smallLocks': 'Pasados los 7 días, la versión gratuita sigue contigo. Se vuelven a bloquear: el resto de las oraciones, las novenas y las páginas de santos, los días 4 a 30 de Reza conmigo, las favoritas, las notas, el diario y las intenciones adicionales.',
-    'smallFree': 'La prueba es gratuita y no se cobra nada. Desbloquearlo todo por {0} es una compra única opcional, sin suscripción.',
-    'smallFreeNoPrice': 'La prueba es gratuita y no se cobra nada. Desbloquearlo todo es una compra única opcional, sin suscripción.',
+    'smallLocks':
+        'Pasados los 7 días, la versión gratuita sigue contigo. Se vuelven a bloquear: el resto de las oraciones, las novenas y las páginas de santos, los días 4 a 30 de Reza conmigo, las favoritas, las notas, el diario y las intenciones adicionales.',
+    'smallFree':
+        'La prueba es gratuita y no se cobra nada. Después, puedes elegir la compra de por vida por {0} o una suscripción mensual opcional.',
+    'smallFreeNoPrice':
+        'La prueba es gratuita y no se cobra nada. Después, puedes elegir una compra de por vida o una suscripción mensual, ambas opcionales.',
     'terms': 'Términos',
     'privacy': 'Privacidad',
     'remindTitle': '¿Un aviso antes de que termine?',
-    'remindBody': 'Podemos enviarte una notificación el día 5, dos días antes de que termine tu prueba gratuita. No se cobra nada.',
+    'remindBody':
+        'Podemos enviarte una notificación el día 5, dos días antes de que termine tu prueba gratuita. No se cobra nada.',
     'remindYes': 'Avisarme',
     'remindNo': 'No, gracias',
     'notifTitle': 'Catholic Prayer Life',
-    'notifBody': 'Tu prueba gratuita de Catholic Prayer Life termina en 2 días.',
+    'notifBody':
+        'Tu prueba gratuita de Catholic Prayer Life termina en 2 días.',
     'endTitle': 'Tu prueba gratuita de 7 días ha terminado',
-    'endBody': 'Catholic Prayer Life vuelve a la versión gratuita. Desbloquea todo con una sola compra, tuyo para siempre.',
+    'endBody':
+        'Catholic Prayer Life vuelve a la versión gratuita. Desbloquea todo con una sola compra, tuyo para siempre.',
     'endBuy': 'Desbloquear todo · {0}, una sola vez',
     'endBuyNoPrice': 'Desbloquear todo',
-    'endSmall': 'Compra única opcional de {0}, cargada a tu cuenta de Apple. Sin suscripción y sin renovación. Tu prueba gratuita no costó nada.',
+    'endSmall':
+        'Compra opcional de por vida por {0}, cargada a tu cuenta de Apple. Esta compra no se renueva. Tu prueba gratuita no costó nada.',
     'endFree': 'Continuar con la versión gratuita',
     'left': 'Prueba gratuita: quedan {0} días',
     'left1': 'Prueba gratuita: queda 1 día',
@@ -113,27 +132,36 @@ const Map<String, Map<String, String>> stringsTrial = <String, Map<String, Strin
     'b_keep': 'Favoris, notes et journal de prière',
     'planTitle': '7 jours gratuits, tout est débloqué',
     'planLine': 'Rien à payer aujourd’hui',
-    'planAfter': 'Ensuite, gardez la version gratuite ou débloquez tout une seule fois pour {0}.',
-    'planAfterNoPrice': 'Ensuite, gardez la version gratuite ou débloquez tout une seule fois, sans abonnement.',
+    'planAfter':
+        'Ensuite, gardez la version gratuite ou débloquez tout une seule fois pour {0}.',
+    'planAfterNoPrice':
+        'Ensuite, gardez la version gratuite ou débloquez tout avec un achat à vie ou un abonnement mensuel.',
     'cta': 'Commencer l’essai gratuit de 7 jours',
     'ctaBusy': 'Connexion à l’App Store…',
     'free': 'Continuer avec la version gratuite',
-    'smallLocks': 'Après 7 jours, la version gratuite reste. Ces éléments sont de nouveau verrouillés : le reste des prières, les neuvaines et les pages des saints, les jours 4 à 30 de Prier avec moi, les favoris, les notes, le journal et les intentions supplémentaires.',
-    'smallFree': 'L’essai est gratuit et rien n’est débité. Tout débloquer pour {0} est un achat unique facultatif, sans abonnement.',
-    'smallFreeNoPrice': 'L’essai est gratuit et rien n’est débité. Tout débloquer est un achat unique facultatif, sans abonnement.',
+    'smallLocks':
+        'Après 7 jours, la version gratuite reste. Ces éléments sont de nouveau verrouillés : le reste des prières, les neuvaines et les pages des saints, les jours 4 à 30 de Prier avec moi, les favoris, les notes, le journal et les intentions supplémentaires.',
+    'smallFree':
+        'L’essai est gratuit et rien n’est débité. Ensuite, vous pouvez choisir l’achat à vie pour {0} ou un abonnement mensuel facultatif.',
+    'smallFreeNoPrice':
+        'L’essai est gratuit et rien n’est débité. Ensuite, vous pouvez choisir un achat à vie ou un abonnement mensuel, tous deux facultatifs.',
     'terms': 'Conditions',
     'privacy': 'Confidentialité',
     'remindTitle': 'Un rappel avant la fin ?',
-    'remindBody': 'Nous pouvons vous envoyer une notification le jour 5, deux jours avant la fin de votre essai gratuit. Rien n’est débité.',
+    'remindBody':
+        'Nous pouvons vous envoyer une notification le jour 5, deux jours avant la fin de votre essai gratuit. Rien n’est débité.',
     'remindYes': 'Me le rappeler',
     'remindNo': 'Non merci',
     'notifTitle': 'Catholic Prayer Life',
-    'notifBody': 'Votre essai gratuit de Catholic Prayer Life se termine dans 2 jours.',
+    'notifBody':
+        'Votre essai gratuit de Catholic Prayer Life se termine dans 2 jours.',
     'endTitle': 'Votre essai gratuit de 7 jours est terminé',
-    'endBody': 'Catholic Prayer Life revient à la version gratuite. Débloquez tout avec un seul achat, à vous pour toujours.',
+    'endBody':
+        'Catholic Prayer Life revient à la version gratuite. Débloquez tout avec un seul achat, à vous pour toujours.',
     'endBuy': 'Tout débloquer · {0}, une seule fois',
     'endBuyNoPrice': 'Tout débloquer',
-    'endSmall': 'Achat unique facultatif de {0}, débité sur votre compte Apple. Aucun abonnement ni renouvellement. Votre essai gratuit n’a rien coûté.',
+    'endSmall':
+        'Achat à vie facultatif pour {0}, débité sur votre compte Apple. Cet achat ne se renouvelle pas. Votre essai gratuit n’a rien coûté.',
     'endFree': 'Continuer avec la version gratuite',
     'left': 'Essai gratuit : {0} jours restants',
     'left1': 'Essai gratuit : 1 jour restant',
@@ -152,27 +180,35 @@ const Map<String, Map<String, String>> stringsTrial = <String, Map<String, Strin
     'b_keep': 'Favoritas, notas e diário de oração',
     'planTitle': '7 dias grátis, tudo desbloqueado',
     'planLine': 'Nada a pagar hoje',
-    'planAfter': 'Depois, continue com a versão gratuita ou desbloqueie tudo uma única vez por {0}.',
-    'planAfterNoPrice': 'Depois, continue com a versão gratuita ou desbloqueie tudo uma única vez, sem assinatura.',
+    'planAfter':
+        'Depois, continue com a versão gratuita ou desbloqueie tudo uma única vez por {0}.',
+    'planAfterNoPrice':
+        'Depois, continue com a versão gratuita ou desbloqueie tudo com uma compra vitalícia ou uma subscrição mensal.',
     'cta': 'Começar teste grátis de 7 dias',
     'ctaBusy': 'Conectando à App Store…',
     'free': 'Continuar com a versão gratuita',
-    'smallLocks': 'Depois de 7 dias, a versão gratuita continua. Voltam a ficar bloqueados: o resto das orações, as novenas e as páginas dos santos, os dias 4 a 30 do Reze comigo, as favoritas, as notas, o diário e as intenções adicionais.',
-    'smallFree': 'O teste é grátis e nada é cobrado. Desbloquear tudo por {0} é uma compra única opcional, sem assinatura.',
-    'smallFreeNoPrice': 'O teste é grátis e nada é cobrado. Desbloquear tudo é uma compra única opcional, sem assinatura.',
+    'smallLocks':
+        'Depois de 7 dias, a versão gratuita continua. Voltam a ficar bloqueados: o resto das orações, as novenas e as páginas dos santos, os dias 4 a 30 do Reze comigo, as favoritas, as notas, o diário e as intenções adicionais.',
+    'smallFree':
+        'O período experimental é gratuito e nada é cobrado. Depois, pode escolher a compra vitalícia por {0} ou uma subscrição mensal opcional.',
+    'smallFreeNoPrice':
+        'O período experimental é gratuito e nada é cobrado. Depois, pode escolher uma compra vitalícia ou uma subscrição mensal, ambas opcionais.',
     'terms': 'Termos',
     'privacy': 'Privacidade',
     'remindTitle': 'Um lembrete antes de terminar?',
-    'remindBody': 'Podemos enviar uma notificação no dia 5, dois dias antes de o seu teste grátis terminar. Nada é cobrado.',
+    'remindBody':
+        'Podemos enviar uma notificação no dia 5, dois dias antes de o seu teste grátis terminar. Nada é cobrado.',
     'remindYes': 'Lembrar-me',
     'remindNo': 'Não, obrigado',
     'notifTitle': 'Catholic Prayer Life',
     'notifBody': 'Seu teste grátis do Catholic Prayer Life termina em 2 dias.',
     'endTitle': 'Seu teste grátis de 7 dias terminou',
-    'endBody': 'O Catholic Prayer Life voltou à versão gratuita. Desbloqueie tudo com uma única compra, sua para sempre.',
+    'endBody':
+        'O Catholic Prayer Life voltou à versão gratuita. Desbloqueie tudo com uma única compra, sua para sempre.',
     'endBuy': 'Desbloquear tudo · {0}, uma única vez',
     'endBuyNoPrice': 'Desbloquear tudo',
-    'endSmall': 'Compra única opcional de {0}, cobrada na sua conta Apple. Sem assinatura e sem renovação. Seu teste grátis não custou nada.',
+    'endSmall':
+        'Compra vitalícia opcional por {0}, cobrada na sua conta Apple. Esta compra não se renova. O seu período experimental não custou nada.',
     'endFree': 'Continuar com a versão gratuita',
     'left': 'Teste grátis: faltam {0} dias',
     'left1': 'Teste grátis: falta 1 dia',
@@ -191,27 +227,36 @@ const Map<String, Map<String, String>> stringsTrial = <String, Map<String, Strin
     'b_keep': 'Preferiti, note e diario di preghiera',
     'planTitle': '7 giorni gratis, tutto sbloccato',
     'planLine': 'Oggi non paghi nulla',
-    'planAfter': 'Poi continua con la versione gratuita oppure sblocca tutto una volta sola per {0}.',
-    'planAfterNoPrice': 'Poi continua con la versione gratuita oppure sblocca tutto una volta sola, senza abbonamento.',
+    'planAfter':
+        'Poi continua con la versione gratuita oppure sblocca tutto una volta sola per {0}.',
+    'planAfterNoPrice':
+        'Poi continua con la versione gratuita oppure sblocca tutto con un acquisto a vita o un abbonamento mensile.',
     'cta': 'Inizia la prova gratuita di 7 giorni',
     'ctaBusy': 'Connessione all’App Store…',
     'free': 'Continua con la versione gratuita',
-    'smallLocks': 'Dopo 7 giorni resta la versione gratuita. Si bloccano di nuovo: il resto delle preghiere, le novene e le pagine dei santi, i giorni da 4 a 30 di Prega con me, i preferiti, le note, il diario e le intenzioni aggiuntive.',
-    'smallFree': 'La prova è gratuita e non viene addebitato nulla. Sbloccare tutto per {0} è un acquisto unico facoltativo, senza abbonamento.',
-    'smallFreeNoPrice': 'La prova è gratuita e non viene addebitato nulla. Sbloccare tutto è un acquisto unico facoltativo, senza abbonamento.',
+    'smallLocks':
+        'Dopo 7 giorni resta la versione gratuita. Si bloccano di nuovo: il resto delle preghiere, le novene e le pagine dei santi, i giorni da 4 a 30 di Prega con me, i preferiti, le note, il diario e le intenzioni aggiuntive.',
+    'smallFree':
+        'La prova è gratuita e non viene addebitato nulla. In seguito puoi scegliere l’acquisto a vita a {0} o un abbonamento mensile facoltativo.',
+    'smallFreeNoPrice':
+        'La prova è gratuita e non viene addebitato nulla. In seguito puoi scegliere un acquisto a vita o un abbonamento mensile, entrambi facoltativi.',
     'terms': 'Termini',
     'privacy': 'Privacy',
     'remindTitle': 'Un promemoria prima della fine?',
-    'remindBody': 'Possiamo inviarti una notifica il giorno 5, due giorni prima della fine della prova gratuita. Non viene addebitato nulla.',
+    'remindBody':
+        'Possiamo inviarti una notifica il giorno 5, due giorni prima della fine della prova gratuita. Non viene addebitato nulla.',
     'remindYes': 'Ricordamelo',
     'remindNo': 'No, grazie',
     'notifTitle': 'Catholic Prayer Life',
-    'notifBody': 'La tua prova gratuita di Catholic Prayer Life termina tra 2 giorni.',
+    'notifBody':
+        'La tua prova gratuita di Catholic Prayer Life termina tra 2 giorni.',
     'endTitle': 'La tua prova gratuita di 7 giorni è terminata',
-    'endBody': 'Catholic Prayer Life è tornata alla versione gratuita. Sblocca tutto con un solo acquisto, tuo per sempre.',
+    'endBody':
+        'Catholic Prayer Life è tornata alla versione gratuita. Sblocca tutto con un solo acquisto, tuo per sempre.',
     'endBuy': 'Sblocca tutto · {0}, una volta sola',
     'endBuyNoPrice': 'Sblocca tutto',
-    'endSmall': 'Acquisto unico facoltativo di {0}, addebitato sul tuo account Apple. Nessun abbonamento e nessun rinnovo. La prova gratuita non è costata nulla.',
+    'endSmall':
+        'Acquisto a vita facoltativo a {0}, addebitato sul tuo account Apple. Questo acquisto non si rinnova. La prova gratuita non è costata nulla.',
     'endFree': 'Continua con la versione gratuita',
     'left': 'Prova gratuita: restano {0} giorni',
     'left1': 'Prova gratuita: resta 1 giorno',

@@ -9,6 +9,7 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../core/app_colors.dart';
 import '../core/entitlement.dart';
+import '../core/subscription_strings.dart';
 import '../widgets/app_card.dart';
 import '../widgets/app_snack_bar.dart';
 import '../widgets/paywall_sheet.dart';
@@ -119,7 +120,14 @@ class _SettingsScreenState extends State<SettingsScreen> {
     return <Widget>[
       EyebrowLabel(AppStrings.groupComplete),
       const SizedBox(height: AppSpacing.gap8),
-      if (entitlement.isComplete && !entitlement.ownsForGood)
+      if (entitlement.hasActiveSubscription && !entitlement.ownsForGood)
+        SettingsRow(
+          AppStrings.completeTitle,
+          key: const Key('settings-subscription'),
+          subtitle: SubscriptionStrings.t('active'),
+          onTap: () => PaywallSheet.show(context),
+        )
+      else if (entitlement.isComplete && !entitlement.ownsForGood)
         // 1.2.5: inside the 7-day free trial; unlocking is still offered.
         AppCard(
           key: const Key('settings-trial-card'),

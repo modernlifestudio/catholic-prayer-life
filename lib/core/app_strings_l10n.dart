@@ -24,7 +24,7 @@ appStringsL10n = <String, Map<String, String>>{
     'restorePurchases': 'Restaurar compras',
     'paywallDismiss': 'Ahora no',
     'paywallFooter':
-        'Compra única, cargada a tu cuenta de Apple. Sin suscripción y sin renovación.',
+        'Opción de por vida: compra única, cargada a tu cuenta de Apple. No se renueva.',
     'secondIntentionPrompt':
         'Guarda más de una intención con Prayer Life Complete.',
     'moreFavouritesPrompt': 'Guarda favoritas con Prayer Life Complete.',
@@ -36,7 +36,7 @@ appStringsL10n = <String, Map<String, String>>{
     'needUnlock': 'Desbloquear',
     'upgradePromptTitle': 'El resto del libro está aquí cuando quieras',
     'upgradePromptBody':
-        'Prayer Life Complete desbloquea las {0} oraciones, para cada necesidad, con una sola compra. Sin suscripción.',
+        'Prayer Life Complete desbloquea las {0} oraciones, para cada necesidad. Elige una compra de por vida o una suscripción mensual.',
     'completeUnlocked': 'Desbloqueado',
     'legacyNote':
         'Gracias por apoyar Catholic Prayer Life desde el principio. Tienes Prayer Life Complete para siempre.',
@@ -137,7 +137,8 @@ appStringsL10n = <String, Map<String, String>>{
         'Mientras tanto, explora todas las necesidades en Buscar.',
     'emptyNeedLink': 'Buscar',
     'notifChannelName': 'Oraciones',
-    'notifChannelDescription': 'Recordatorios de oración suaves, a las horas que elijas.',
+    'notifChannelDescription':
+        'Recordatorios de oración suaves, a las horas que elijas.',
     'notifTitle': 'Oración del día',
     'notifOneOffTitle': 'Una oración para ti',
     'prePromptTitle': '¿Recordatorios de oración?',
@@ -181,7 +182,7 @@ appStringsL10n = <String, Map<String, String>>{
         '¿Preguntas, correcciones o una oración que te gustaría ver aquí? Nos encantará saber de ti (en inglés o en español).',
     'onboardTitle': 'Bienvenido a Catholic Prayer Life',
     'onboardBody':
-        'Siempre gratis: la oración del día, las oraciones católicas esenciales, la primera oración de cada capítulo y de cada uno de los seis temas de Hoy, además de una intención y una vela. Prayer Life Complete desbloquea las {0} oraciones del libro con una sola compra. Sin suscripción, nunca.',
+        'Siempre gratis: la oración del día, las oraciones católicas esenciales, la primera oración de cada capítulo y de cada uno de los seis temas de Hoy, además de una intención y una vela. Prayer Life Complete desbloquea las {0} oraciones del libro con una compra de por vida o una suscripción mensual opcional.',
     'onboardStart': 'Empezar a rezar',
     'onboardSee': 'Ver Prayer Life Complete',
     'rateRow': 'Valorar Prayer Life',
@@ -253,7 +254,7 @@ appStringsL10n = <String, Map<String, String>>{
     'restorePurchases': 'Restaurer les achats',
     'paywallDismiss': 'Plus tard',
     'paywallFooter':
-        'Achat unique, facturé sur votre compte Apple. Aucun abonnement, aucun renouvellement.',
+        'Option à vie : achat unique, facturé sur votre compte Apple. Sans renouvellement.',
     'secondIntentionPrompt':
         'Gardez plus d’une intention avec Prayer Life Complete.',
     'moreFavouritesPrompt':
@@ -267,7 +268,7 @@ appStringsL10n = <String, Map<String, String>>{
     'upgradePromptTitle':
         'Le reste du livre est là, pour quand vous le voudrez',
     'upgradePromptBody':
-        'Prayer Life Complete débloque les {0} prières, pour chaque besoin, en un seul achat. Aucun abonnement.',
+        'Prayer Life Complete débloque les {0} prières, pour chaque besoin. Choisissez un achat à vie ou un abonnement mensuel.',
     'completeUnlocked': 'Débloqué',
     'legacyNote':
         'Merci de soutenir Catholic Prayer Life depuis le début. Vous avez Prayer Life Complete pour de bon.',
@@ -412,7 +413,7 @@ appStringsL10n = <String, Map<String, String>>{
         'Des questions, des corrections ou une prière que vous aimeriez voir ici ? Écrivez-nous (en anglais ou en français).',
     'onboardTitle': 'Bienvenue dans Catholic Prayer Life',
     'onboardBody':
-        'Toujours gratuit : la prière du jour, les prières catholiques essentielles, la première prière de chaque chapitre et de chacun des six thèmes d’Aujourd’hui, ainsi qu’une intention et une bougie. Prayer Life Complete débloque les {0} prières du livre en un seul achat. Aucun abonnement, jamais.',
+        'Toujours gratuit : la prière du jour, les prières catholiques essentielles, la première prière de chaque chapitre et de chacun des six thèmes d’Aujourd’hui, ainsi qu’une intention et une bougie. Prayer Life Complete débloque les {0} prières du livre avec un achat à vie ou un abonnement mensuel facultatif.',
     'onboardStart': 'Commencer à prier',
     'onboardSee': 'Voir Prayer Life Complete',
     'rateRow': 'Noter Prayer Life',
@@ -486,7 +487,7 @@ appStringsL10n = <String, Map<String, String>>{
     'restorePurchases': 'Restaurar compras',
     'paywallDismiss': 'Agora não',
     'paywallFooter':
-        'Compra única, cobrada na sua conta Apple. Sem assinatura e sem renovação.',
+        'Opção vitalícia: compra única, cobrada na sua conta Apple. Não se renova.',
     'secondIntentionPrompt':
         'Guarde mais de uma intenção com o Prayer Life Complete.',
     'moreFavouritesPrompt': 'Salve favoritas com o Prayer Life Complete.',
@@ -498,7 +499,7 @@ appStringsL10n = <String, Map<String, String>>{
     'needUnlock': 'Desbloquear',
     'upgradePromptTitle': 'O resto do livro está aqui, para quando você quiser',
     'upgradePromptBody':
-        'O Prayer Life Complete desbloqueia as {0} orações, para cada necessidade, com uma única compra. Sem assinatura.',
+        'O Prayer Life Complete desbloqueia as {0} orações, para cada necessidade. Escolha uma compra vitalícia ou uma subscrição mensal.',
     'completeUnlocked': 'Desbloqueado',
     'legacyNote':
         'Obrigado por apoiar o Catholic Prayer Life desde o início. Você tem o Prayer Life Complete para sempre.',
@@ -644,7 +645,7 @@ appStringsL10n = <String, Map<String, String>>{
         'Perguntas, correções ou uma oração que você gostaria de ver aqui? Adoraríamos ouvir você (em inglês ou em português).',
     'onboardTitle': 'Bem-vindo ao Catholic Prayer Life',
     'onboardBody':
-        'Sempre grátis: a oração do dia, as orações católicas essenciais, a primeira oração de cada capítulo e de cada um dos seis temas de Hoje, além de uma intenção e uma vela. O Prayer Life Complete desbloqueia as {0} orações do livro com uma única compra. Sem assinatura, nunca.',
+        'Sempre grátis: a oração do dia, as orações católicas essenciais, a primeira oração de cada capítulo e de cada um dos seis temas de Hoje, além de uma intenção e uma vela. O Prayer Life Complete desbloqueia as {0} orações do livro com uma compra vitalícia ou uma subscrição mensal opcional.',
     'onboardStart': 'Começar a rezar',
     'onboardSee': 'Ver o Prayer Life Complete',
     'rateRow': 'Avaliar o Prayer Life',
@@ -717,7 +718,7 @@ appStringsL10n = <String, Map<String, String>>{
     'restorePurchases': 'Ripristina acquisti',
     'paywallDismiss': 'Non ora',
     'paywallFooter':
-        'Acquisto unico, addebitato sul tuo account Apple. Nessun abbonamento e nessun rinnovo.',
+        'Opzione a vita: acquisto unico, addebitato sul tuo account Apple. Non si rinnova.',
     'secondIntentionPrompt':
         'Tieni più di un’intenzione con Prayer Life Complete.',
     'moreFavouritesPrompt': 'Salva i preferiti con Prayer Life Complete.',
@@ -729,7 +730,7 @@ appStringsL10n = <String, Map<String, String>>{
     'needUnlock': 'Sblocca',
     'upgradePromptTitle': 'Il resto del libro è qui, quando vorrai',
     'upgradePromptBody':
-        'Prayer Life Complete sblocca le {0} preghiere, per ogni bisogno, con un solo acquisto. Nessun abbonamento.',
+        'Prayer Life Complete sblocca le {0} preghiere, per ogni bisogno. Scegli un acquisto a vita o un abbonamento mensile.',
     'completeUnlocked': 'Sbloccato',
     'legacyNote':
         'Grazie per aver sostenuto Catholic Prayer Life fin dall’inizio. Hai Prayer Life Complete per sempre.',
@@ -874,7 +875,7 @@ appStringsL10n = <String, Map<String, String>>{
         'Domande, correzioni o una preghiera che vorresti vedere qui? Ci farebbe piacere sentirti (in inglese o in italiano).',
     'onboardTitle': 'Benvenuto in Catholic Prayer Life',
     'onboardBody':
-        'Sempre gratis: la preghiera del giorno, le preghiere cattoliche essenziali, la prima preghiera di ogni capitolo e di ciascuno dei sei temi di Oggi, più un’intenzione e una candela. Prayer Life Complete sblocca le {0} preghiere del libro con un solo acquisto. Nessun abbonamento, mai.',
+        'Sempre gratis: la preghiera del giorno, le preghiere cattoliche essenziali, la prima preghiera di ogni capitolo e di ciascuno dei sei temi di Oggi, più un’intenzione e una candela. Prayer Life Complete sblocca le {0} preghiere del libro con un acquisto a vita o un abbonamento mensile facoltativo.',
     'onboardStart': 'Inizia a pregare',
     'onboardSee': 'Scopri Prayer Life Complete',
     'rateRow': 'Valuta Prayer Life',

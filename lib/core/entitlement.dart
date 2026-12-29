@@ -251,10 +251,18 @@ class Entitlement extends ChangeNotifier {
   }
 
   Future<void> loadSubscriptionProduct() async {
-    final Map<String, dynamic>? product = await _invokeMap(
-      'subscriptionProduct',
-      null,
-    );
+    // No timeout: an unanswered store call must not leave a timer behind
+    // after a paywall closes. A missing price simply disables the button.
+    Map<String, dynamic>? product;
+    try {
+      final Map<Object?, Object?>? raw = await _channel
+          .invokeMethod<Map<Object?, Object?>>('subscriptionProduct');
+      if (raw != null) {
+        product = raw.map((Object? k, Object? v) => MapEntry(k.toString(), v));
+      }
+    } catch (_) {
+      product = null;
+    }
     final String? price = product?['displayPrice'] as String?;
     _subscriptionPrice = price;
     _subscriptionUnavailable = price == null;

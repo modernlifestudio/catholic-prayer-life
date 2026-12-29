@@ -1,12 +1,13 @@
 import 'package:flutter/material.dart';
 
+import '../widgets/subscription_purchase.dart';
+
 import '../core/app_colors.dart';
 import '../core/app_strings.dart';
 import '../core/app_text_styles.dart';
 import '../core/entitlement.dart';
 import '../core/strings_128.dart';
 import '../data/prayer_repository.dart';
-import '../data/unlock_moments.dart';
 import '../widgets/app_snack_bar.dart';
 import '../widgets/primary_button.dart';
 
@@ -36,7 +37,11 @@ class CompleteCompareScreen extends StatefulWidget {
     CompareRow(S128.t('rowChapters'), '', ''),
     CompareRow(S128.t('rowSanctuary'), '', ''),
     CompareRow(S128.t('rowPwm'), S128.t('valDays3'), S128.t('valDays30')),
-    CompareRow(S128.t('rowIntentions'), S128.t('valOne'), S128.t('valUnlimited')),
+    CompareRow(
+      S128.t('rowIntentions'),
+      S128.t('valOne'),
+      S128.t('valUnlimited'),
+    ),
     CompareRow(S128.t('rowAll', <Object>[count]), null, ''),
     CompareRow(S128.t('rowNovenas'), null, ''),
     CompareRow(S128.t('rowKeep'), null, ''),
@@ -112,7 +117,11 @@ class _CompleteCompareScreenState extends State<CompleteCompareScreen> {
       return Semantics(
         label: S128.t('notIncluded'),
         child: ExcludeSemantics(
-          child: Text('–', textAlign: TextAlign.center, style: AppTextStyles.secondary),
+          child: Text(
+            '–',
+            textAlign: TextAlign.center,
+            style: AppTextStyles.secondary,
+          ),
         ),
       );
     }
@@ -120,21 +129,32 @@ class _CompleteCompareScreenState extends State<CompleteCompareScreen> {
       return Semantics(
         label: S128.t('included'),
         child: ExcludeSemantics(
-          child: Icon(Icons.check, size: 18, color: complete ? AppColors.gilt : AppColors.inkSoft),
+          child: Icon(
+            Icons.check,
+            size: 18,
+            color: complete ? AppColors.gilt : AppColors.inkSoft,
+          ),
         ),
       );
     }
     return Text(
       value,
       textAlign: TextAlign.center,
-      style: AppTextStyles.label.copyWith(color: complete ? AppColors.gilt : AppColors.inkSoft),
+      style: AppTextStyles.label.copyWith(
+        color: complete ? AppColors.gilt : AppColors.inkSoft,
+      ),
     );
   }
 
   Widget _row(CompareRow r) => Container(
     padding: const EdgeInsets.symmetric(vertical: AppSpacing.gap12),
     decoration: BoxDecoration(
-      border: Border(bottom: BorderSide(color: AppColors.hairline, width: AppSpacing.hairlineWidth)),
+      border: Border(
+        bottom: BorderSide(
+          color: AppColors.hairline,
+          width: AppSpacing.hairlineWidth,
+        ),
+      ),
     ),
     child: Row(
       crossAxisAlignment: CrossAxisAlignment.center,
@@ -142,7 +162,10 @@ class _CompleteCompareScreenState extends State<CompleteCompareScreen> {
         Expanded(flex: 5, child: Text(r.label, style: AppTextStyles.body)),
         const SizedBox(width: AppSpacing.gap8),
         Expanded(flex: 2, child: Center(child: _cell(r.free, complete: false))),
-        Expanded(flex: 2, child: Center(child: _cell(r.complete, complete: true))),
+        Expanded(
+          flex: 2,
+          child: Center(child: _cell(r.complete, complete: true)),
+        ),
       ],
     ),
   );
@@ -164,7 +187,11 @@ class _CompleteCompareScreenState extends State<CompleteCompareScreen> {
         child: ListView(
           key: const Key('complete-compare-list'),
           padding: const EdgeInsets.fromLTRB(
-            AppSpacing.pagePadding, 0, AppSpacing.pagePadding, AppSpacing.gap40),
+            AppSpacing.pagePadding,
+            0,
+            AppSpacing.pagePadding,
+            AppSpacing.gap40,
+          ),
           children: <Widget>[
             Text(S128.t('compareTitle'), style: AppTextStyles.title),
             const SizedBox(height: AppSpacing.gap8),
@@ -176,26 +203,39 @@ class _CompleteCompareScreenState extends State<CompleteCompareScreen> {
                 const SizedBox(width: AppSpacing.gap8),
                 Expanded(
                   flex: 2,
-                  child: Text(S128.t('colFree'),
-                      textAlign: TextAlign.center,
-                      style: AppTextStyles.labelStrong.copyWith(color: AppColors.greyWarm)),
+                  child: Text(
+                    S128.t('colFree'),
+                    textAlign: TextAlign.center,
+                    style: AppTextStyles.labelStrong.copyWith(
+                      color: AppColors.greyWarm,
+                    ),
+                  ),
                 ),
                 Expanded(
                   flex: 2,
-                  child: Text(S128.t('colComplete'),
-                      textAlign: TextAlign.center,
-                      style: AppTextStyles.labelStrong.copyWith(color: AppColors.gilt)),
+                  child: Text(
+                    S128.t('colComplete'),
+                    textAlign: TextAlign.center,
+                    style: AppTextStyles.labelStrong.copyWith(
+                      color: AppColors.gilt,
+                    ),
+                  ),
                 ),
               ],
             ),
             Divider(color: AppColors.hairline, height: AppSpacing.gap16),
-            for (final CompareRow r in CompleteCompareScreen.rows(count)) _row(r),
+            for (final CompareRow r in CompleteCompareScreen.rows(count))
+              _row(r),
             const SizedBox(height: AppSpacing.gap24),
             if (owned)
-              Text(S128.t('compareOwned'), key: const Key('compare-owned'), style: AppTextStyles.body)
+              Text(
+                S128.t('compareOwned'),
+                key: const Key('compare-owned'),
+                style: AppTextStyles.body,
+              )
             else ...<Widget>[
               Text(
-                UnlockMoments.payOnceLine(price),
+                MonthlyPurchaseOption.lifetimeLine(price),
                 key: const Key('compare-pay-once'),
                 style: AppTextStyles.labelStrong,
               ),
@@ -204,14 +244,29 @@ class _CompleteCompareScreenState extends State<CompleteCompareScreen> {
                 key: const Key('compare-buy'),
                 expand: true,
                 large: true,
-                label: price == null ? AppStrings.unlockAll(count) : AppStrings.unlockAllOnce(count, price),
+                label: price == null
+                    ? AppStrings.unlockAll(count)
+                    : AppStrings.unlockAllOnce(count, price),
                 onPressed: _busy || price == null ? null : _buy,
               ),
               if (price == null && _entitlement.productUnavailable) ...<Widget>[
                 const SizedBox(height: AppSpacing.gap8),
-                Text(AppStrings.paywallUnavailable, style: AppTextStyles.secondary),
+                Text(
+                  AppStrings.paywallUnavailable,
+                  style: AppTextStyles.secondary,
+                ),
               ],
               const SizedBox(height: AppSpacing.gap8),
+              MonthlyPurchaseOption(
+                prefix: 'compare',
+                busy: _busy,
+                onBusy: (bool busy) => setState(() => _busy = busy),
+                onSuccess: () =>
+                    showAppSnackBar(context, AppStrings.restoreSuccess),
+                onMessage: (String? message) =>
+                    setState(() => _message = message),
+              ),
+              const SizedBox(height: AppSpacing.gap12),
               PrimaryButton(
                 key: const Key('compare-restore'),
                 quiet: true,
@@ -225,10 +280,15 @@ class _CompleteCompareScreenState extends State<CompleteCompareScreen> {
               ],
               if (_message != null) ...<Widget>[
                 const SizedBox(height: AppSpacing.gap12),
-                Text(_message!, key: const Key('compare-message'), style: AppTextStyles.secondary),
+                Text(
+                  _message!,
+                  key: const Key('compare-message'),
+                  style: AppTextStyles.secondary,
+                ),
               ],
               const SizedBox(height: AppSpacing.gap12),
               Text(AppStrings.paywallFooter, style: AppTextStyles.meta),
+              const PurchaseLegalLinks(prefix: 'compare'),
             ],
           ],
         ),

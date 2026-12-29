@@ -316,28 +316,43 @@ void main() {
       }
     });
 
-    test('1.2.1-chapters: Essential prayers chapter (21) plus the first prayer in every chapter', () {
-      expect(FreeTier.essentialIds(library).length, 21);
-      final Set<String> firsts = FreeTier.firstInChapterIds(library);
-      expect(firsts.length, library.length);
-      expect(firsts, hasLength(16));
-      final Set<String> free = FreeTier.alwaysFreeIds(library);
-      // 1.2.2 (QA TC-04): plus the first prayer of Anxiety, Grief and
-      // Gratitude (the other Today topics are already chapter firsts): 39.
-      expect(free, hasLength(39));
-      expect(free, containsAll(firsts));
-      expect(free, containsAll(<String>['cpl-0082', 'cpl-0106', 'cpl-0337']));
-      expect(free, isNot(contains('cpl-0083'))); // rest of Anxiety stays locked
-      expect(free, isNot(contains('cpl-0107'))); // rest of Grief stays locked
-      expect(free, contains('cpl-0001')); // first in Essential prayers
-      expect(free, contains('cpl-0022')); // first in Strength
-      expect(free, contains('cpl-0139')); // first in Physical Healing / Healing chapter
-      expect(free, isNot(contains('cpl-0023')));
-      expect(free, isNot(contains('cpl-0140')));
-      expect(free, isNot(contains('cpl-0142'))); // first of a later Healing need
-      expect(free, contains('cpl-0613')); // first in the Times of Loss chapter
-      expect(free, isNot(contains('cpl-0614')));
-    });
+    test(
+      '1.2.1-chapters: Essential prayers chapter (21) plus the first prayer in every chapter',
+      () {
+        expect(FreeTier.essentialIds(library).length, 21);
+        final Set<String> firsts = FreeTier.firstInChapterIds(library);
+        expect(firsts.length, library.length);
+        expect(firsts, hasLength(16));
+        final Set<String> free = FreeTier.alwaysFreeIds(library);
+        // 1.2.2 (QA TC-04): plus the first prayer of Anxiety, Grief and
+        // Gratitude (the other Today topics are already chapter firsts): 39.
+        expect(free, hasLength(39));
+        expect(free, containsAll(firsts));
+        expect(free, containsAll(<String>['cpl-0082', 'cpl-0106', 'cpl-0337']));
+        expect(
+          free,
+          isNot(contains('cpl-0083')),
+        ); // rest of Anxiety stays locked
+        expect(free, isNot(contains('cpl-0107'))); // rest of Grief stays locked
+        expect(free, contains('cpl-0001')); // first in Essential prayers
+        expect(free, contains('cpl-0022')); // first in Strength
+        expect(
+          free,
+          contains('cpl-0139'),
+        ); // first in Physical Healing / Healing chapter
+        expect(free, isNot(contains('cpl-0023')));
+        expect(free, isNot(contains('cpl-0140')));
+        expect(
+          free,
+          isNot(contains('cpl-0142')),
+        ); // first of a later Healing need
+        expect(
+          free,
+          contains('cpl-0613'),
+        ); // first in the Times of Loss chapter
+        expect(free, isNot(contains('cpl-0614')));
+      },
+    );
 
     test('locked outside the free set; prayer of the day always free', () {
       final Prayer healing2 = byId('cpl-0140');
@@ -557,7 +572,7 @@ void main() {
       expect(find.text('Not now'), findsOneWidget);
       expect(
         find.text(
-          'One-time purchase, charged to your Apple Account. No subscription and no renewal.',
+          'Lifetime option: a one-time purchase charged to your Apple Account. It does not renew.',
         ),
         findsOneWidget,
       );

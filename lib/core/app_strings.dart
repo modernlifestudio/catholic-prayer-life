@@ -97,7 +97,8 @@ class AppStrings {
       UiCopy.tr('completeTitle', 'Prayer Life Complete');
   static String paywallHeadline(int count) => UnlockCopy.headline(count);
   static List<String> paywallBullets(int count) => <String>[
-    for (final String line in UnlockCopy.bullets) line.replaceAll('{0}', '$count'),
+    for (final String line in UnlockCopy.bullets)
+      line.replaceAll('{0}', '$count'),
   ];
 
   static String paywallBuy(String displayPrice) => UiCopy.tr(
@@ -113,6 +114,7 @@ class AppStrings {
       UnlockCopy.buttonOnce(count, price);
   static String unlockAll(int count) => UnlockCopy.button(count);
   static String get needUnlock => UiCopy.tr('needUnlock', 'Unlock');
+
   /// Lead line on the sheet opened from a need or chapter; [locked] counts
   /// only the prayers there that are locked.
   static String needPaywallBody(int locked) => UnlockCopy.needLead(locked);
@@ -122,7 +124,7 @@ class AppStrings {
   );
   static String upgradePromptBody(int count) => UiCopy.tr(
     'upgradePromptBody',
-    'Prayer Life Complete unlocks all {0} prayers, for every need, with one purchase. No subscription.',
+    'Prayer Life Complete unlocks all {0} prayers, for every need. Choose a lifetime purchase or a monthly subscription.',
   ).replaceAll('{0}', '$count');
   static String get paywallUnavailable => UiCopy.tr(
     'paywallUnavailable',
@@ -133,7 +135,7 @@ class AppStrings {
   static String get paywallDismiss => UiCopy.tr('paywallDismiss', 'Not now');
   static String get paywallFooter => UiCopy.tr(
     'paywallFooter',
-    'One-time purchase, charged to your Apple Account. No subscription and no renewal.',
+    'Lifetime option: a one-time purchase charged to your Apple Account. It does not renew.',
   );
   static String get lockedSheetTitle => UnlockCopy.lockFallback;
   static String get lockedSheetBody => UnlockCopy.lockBody;
@@ -423,8 +425,7 @@ class AppStrings {
       _legal('privacyPolicyText', "Privacy Policy – Catholic Prayer Life");
   static String get effective => _legal('effective', "Effective date:");
   static String get date => _legal('date', " December 29, 2026");
-  static String get personalInformation =>
-      EmailStrings.t('publisher');
+  static String get personalInformation => EmailStrings.t('publisher');
 
   static String get summary => _legal('summary', "Summary");
   static String get _originalSummaryText => _legal(
@@ -524,8 +525,7 @@ class AppStrings {
   static String get childrenPrivacyText => EmailStrings.t('children');
 
   static String get yourRights => _legal('yourRights', "Your rights");
-  static String get yourRightsText =>
-      EmailStrings.t('rights');
+  static String get yourRightsText => EmailStrings.t('rights');
 
   static String get internationalUser =>
       _legal('internationalUser', "International users");
@@ -734,7 +734,7 @@ class AppStrings {
     "Always free: today's prayer, the essential Catholic prayers, the first "
         'prayer in every chapter and in each of the six topics on Today, plus one '
         'intention and candle. Prayer Life Complete unlocks all {0} prayers in the '
-        'book with one purchase. No subscription, ever.',
+        'book with a lifetime purchase or an optional monthly subscription.',
   ).replaceAll('{0}', '$count');
   static String get onboardStart => UiCopy.tr('onboardStart', 'Start praying');
   static String get onboardSee =>

@@ -16,7 +16,8 @@ class S128 {
   }
 }
 
-const Map<String, Map<String, String>> strings128 = <String, Map<String, String>>{
+const Map<String, Map<String, String>>
+strings128 = <String, Map<String, String>>{
   'en': <String, String>{
     'why_prayer': 'Every prayer in the book, for every need',
     'why_novena': 'Every novena, all nine days',
@@ -29,11 +30,12 @@ const Map<String, Map<String, String>> strings128 = <String, Map<String, String>
     'why_scripture': 'Scripture for every need',
     'why_calendar': 'The full Catholic calendar, 2026 to 2032',
     'why_music': 'Longer prayer times, with music',
-    'why_feature': 'Everything in Prayer Life, for good',
-    'payOnce': 'Pay once {0}. No subscription, no ads.',
-    'payOnceNoPrice': 'Pay once. No subscription, no ads.',
+    'why_feature': 'Everything in Prayer Life',
+    'payOnce': 'Lifetime: {0}. No ads.',
+    'payOnceNoPrice': 'Lifetime access. No ads.',
     'compareTitle': 'What’s in Prayer Life Complete',
-    'compareIntro': 'Prayer Life stays free to use. Complete opens everything else with a single purchase, yours for good.',
+    'compareIntro':
+        'Prayer Life stays free to use. Complete opens everything else with a single purchase, yours for good.',
     'compareHomeSub': 'Everything included in the one-time unlock',
     'colFree': 'Free',
     'colComplete': 'Complete',
@@ -55,15 +57,20 @@ const Map<String, Map<String, String>> strings128 = <String, Map<String, String>
     'valDays30': 'All 30 days',
     'included': 'Included',
     'notIncluded': 'Not included',
-    'compareOwned': 'Prayer Life Complete is unlocked on this device. Thank you.',
+    'compareOwned':
+        'Prayer Life Complete is unlocked on this device. Thank you.',
     'milestone_favourites': 'Three prayers kept close',
-    'milestone_favouritesBody': 'It is good to return to the prayers that help you. With Prayer Life Complete you can keep as many as you like.',
+    'milestone_favouritesBody':
+        'It is good to return to the prayers that help you. With Prayer Life Complete you can keep as many as you like.',
     'milestone_intentions': 'Three people in your prayers',
-    'milestone_intentionsBody': 'Each name is held in prayer. With Prayer Life Complete you can add everyone you love, each with a candle.',
+    'milestone_intentionsBody':
+        'Each name is held in prayer. With Prayer Life Complete you can add everyone you love, each with a candle.',
     'obFirstTitle': 'Begin with a prayer',
-    'obFirstBody': 'Make the Sign of the Cross and pray slowly. Then light your first candle in the Candle sanctuary.',
+    'obFirstBody':
+        'Make the Sign of the Cross and pray slowly. Then light your first candle in the Candle sanctuary.',
     'obPrayerName': 'Glory Be',
-    'obPrayer': 'Glory be to the Father, and to the Son, and to the Holy Spirit. As it was in the beginning, is now, and ever shall be, world without end. Amen.',
+    'obPrayer':
+        'Glory be to the Father, and to the Son, and to the Holy Spirit. As it was in the beginning, is now, and ever shall be, world without end. Amen.',
     'obLight': 'Light my first candle',
     'obLit': 'Your first candle is lit in the Candle sanctuary.',
     'obContinue': 'Continue',
@@ -74,17 +81,19 @@ const Map<String, Map<String, String>> strings128 = <String, Map<String, String>
     'why_saint': 'La vida y las oraciones de cada santo',
     'why_prayWithMe': 'Los 30 días de Reza conmigo',
     'why_favourites': 'Guarda las oraciones que te hablan',
-    'why_intentions': 'Reza por todos los que quieres, con una vela para cada uno',
+    'why_intentions':
+        'Reza por todos los que quieres, con una vela para cada uno',
     'why_journal': 'Un diario de oración privado',
     'why_notes': 'Notas privadas en cualquier oración',
     'why_scripture': 'La Escritura para cada necesidad',
     'why_calendar': 'El calendario católico completo, de 2026 a 2032',
     'why_music': 'Ratos de oración más largos, con música',
-    'why_feature': 'Todo Prayer Life, para siempre',
-    'payOnce': 'Un solo pago de {0}. Sin suscripción y sin anuncios.',
-    'payOnceNoPrice': 'Un solo pago. Sin suscripción y sin anuncios.',
+    'why_feature': 'Todo Prayer Life',
+    'payOnce': 'De por vida: {0}. Sin anuncios.',
+    'payOnceNoPrice': 'Acceso de por vida. Sin anuncios.',
     'compareTitle': 'Qué incluye Prayer Life Complete',
-    'compareIntro': 'Prayer Life sigue siendo gratuita. Complete abre todo lo demás con una sola compra, tuya para siempre.',
+    'compareIntro':
+        'Prayer Life sigue siendo gratuita. Complete abre todo lo demás con una sola compra, tuya para siempre.',
     'compareHomeSub': 'Todo lo que incluye el desbloqueo único',
     'colFree': 'Gratis',
     'colComplete': 'Complete',
@@ -106,15 +115,20 @@ const Map<String, Map<String, String>> strings128 = <String, Map<String, String>
     'valDays30': 'Los 30 días',
     'included': 'Incluido',
     'notIncluded': 'No incluido',
-    'compareOwned': 'Prayer Life Complete está desbloqueado en este dispositivo. Gracias.',
+    'compareOwned':
+        'Prayer Life Complete está desbloqueado en este dispositivo. Gracias.',
     'milestone_favourites': 'Tres oraciones guardadas',
-    'milestone_favouritesBody': 'Es bueno volver a las oraciones que te ayudan. Con Prayer Life Complete puedes guardar todas las que quieras.',
+    'milestone_favouritesBody':
+        'Es bueno volver a las oraciones que te ayudan. Con Prayer Life Complete puedes guardar todas las que quieras.',
     'milestone_intentions': 'Tres personas en tu oración',
-    'milestone_intentionsBody': 'Cada nombre queda en oración. Con Prayer Life Complete puedes añadir a todos los que quieres, cada uno con su vela.',
+    'milestone_intentionsBody':
+        'Cada nombre queda en oración. Con Prayer Life Complete puedes añadir a todos los que quieres, cada uno con su vela.',
     'obFirstTitle': 'Empieza con una oración',
-    'obFirstBody': 'Haz la señal de la cruz y reza despacio. Después enciende tu primera vela en el Santuario de velas.',
+    'obFirstBody':
+        'Haz la señal de la cruz y reza despacio. Después enciende tu primera vela en el Santuario de velas.',
     'obPrayerName': 'Gloria',
-    'obPrayer': 'Gloria al Padre, y al Hijo, y al Espíritu Santo. Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.',
+    'obPrayer':
+        'Gloria al Padre, y al Hijo, y al Espíritu Santo. Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.',
     'obLight': 'Encender mi primera vela',
     'obLit': 'Tu primera vela está encendida en el Santuario de velas.',
     'obContinue': 'Continuar',
@@ -125,17 +139,19 @@ const Map<String, Map<String, String>> strings128 = <String, Map<String, String>
     'why_saint': 'La vie et les prières de chaque saint',
     'why_prayWithMe': 'Les 30 jours de Prie avec moi',
     'why_favourites': 'Gardez les prières qui vous parlent',
-    'why_intentions': 'Priez pour tous ceux que vous aimez, avec une bougie pour chacun',
+    'why_intentions':
+        'Priez pour tous ceux que vous aimez, avec une bougie pour chacun',
     'why_journal': 'Un journal de prière privé',
     'why_notes': 'Des notes privées sur chaque prière',
     'why_scripture': 'L’Écriture pour chaque besoin',
     'why_calendar': 'Le calendrier catholique complet, de 2026 à 2032',
     'why_music': 'Des temps de prière plus longs, en musique',
-    'why_feature': 'Tout Prayer Life, pour toujours',
-    'payOnce': 'Un seul paiement de {0}. Sans abonnement, sans publicité.',
-    'payOnceNoPrice': 'Un seul paiement. Sans abonnement, sans publicité.',
+    'why_feature': 'Tout Prayer Life',
+    'payOnce': 'À vie : {0}. Sans publicité.',
+    'payOnceNoPrice': 'Accès à vie. Sans publicité.',
     'compareTitle': 'Ce que comprend Prayer Life Complete',
-    'compareIntro': 'Prayer Life reste gratuite. Complete ouvre tout le reste en un seul achat, à vous pour toujours.',
+    'compareIntro':
+        'Prayer Life reste gratuite. Complete ouvre tout le reste en un seul achat, à vous pour toujours.',
     'compareHomeSub': 'Tout ce que comprend le déblocage unique',
     'colFree': 'Gratuit',
     'colComplete': 'Complete',
@@ -157,17 +173,23 @@ const Map<String, Map<String, String>> strings128 = <String, Map<String, String>
     'valDays30': 'Les 30 jours',
     'included': 'Inclus',
     'notIncluded': 'Non inclus',
-    'compareOwned': 'Prayer Life Complete est débloqué sur cet appareil. Merci.',
+    'compareOwned':
+        'Prayer Life Complete est débloqué sur cet appareil. Merci.',
     'milestone_favourites': 'Trois prières gardées près de vous',
-    'milestone_favouritesBody': 'Il est bon de revenir aux prières qui vous aident. Avec Prayer Life Complete, vous pouvez en garder autant que vous le souhaitez.',
+    'milestone_favouritesBody':
+        'Il est bon de revenir aux prières qui vous aident. Avec Prayer Life Complete, vous pouvez en garder autant que vous le souhaitez.',
     'milestone_intentions': 'Trois personnes dans votre prière',
-    'milestone_intentionsBody': 'Chaque nom est confié à la prière. Avec Prayer Life Complete, vous pouvez ajouter tous ceux que vous aimez, chacun avec sa bougie.',
+    'milestone_intentionsBody':
+        'Chaque nom est confié à la prière. Avec Prayer Life Complete, vous pouvez ajouter tous ceux que vous aimez, chacun avec sa bougie.',
     'obFirstTitle': 'Commencez par une prière',
-    'obFirstBody': 'Faites le signe de croix et priez lentement. Puis allumez votre première bougie dans le Sanctuaire des bougies.',
+    'obFirstBody':
+        'Faites le signe de croix et priez lentement. Puis allumez votre première bougie dans le Sanctuaire des bougies.',
     'obPrayerName': 'Gloire au Père',
-    'obPrayer': 'Gloire au Père, et au Fils, et au Saint-Esprit, comme il était au commencement, maintenant et toujours, et dans les siècles des siècles. Amen.',
+    'obPrayer':
+        'Gloire au Père, et au Fils, et au Saint-Esprit, comme il était au commencement, maintenant et toujours, et dans les siècles des siècles. Amen.',
     'obLight': 'Allumer ma première bougie',
-    'obLit': 'Votre première bougie est allumée dans le Sanctuaire des bougies.',
+    'obLit':
+        'Votre première bougie est allumée dans le Sanctuaire des bougies.',
     'obContinue': 'Continuer',
   },
   'pt': <String, String>{
@@ -182,11 +204,12 @@ const Map<String, Map<String, String>> strings128 = <String, Map<String, String>
     'why_scripture': 'A Escritura para cada necessidade',
     'why_calendar': 'O calendário católico completo, de 2026 a 2032',
     'why_music': 'Momentos de oração mais longos, com música',
-    'why_feature': 'Todo o Prayer Life, para sempre',
-    'payOnce': 'Pagamento único de {0}. Sem assinatura e sem anúncios.',
-    'payOnceNoPrice': 'Pagamento único. Sem assinatura e sem anúncios.',
+    'why_feature': 'Todo o Prayer Life',
+    'payOnce': 'Vitalício: {0}. Sem anúncios.',
+    'payOnceNoPrice': 'Acesso vitalício. Sem anúncios.',
     'compareTitle': 'O que inclui o Prayer Life Complete',
-    'compareIntro': 'O Prayer Life continua gratuito. O Complete abre todo o resto com uma única compra, sua para sempre.',
+    'compareIntro':
+        'O Prayer Life continua gratuito. O Complete abre todo o resto com uma única compra, sua para sempre.',
     'compareHomeSub': 'Tudo o que o desbloqueio único inclui',
     'colFree': 'Grátis',
     'colComplete': 'Complete',
@@ -208,15 +231,20 @@ const Map<String, Map<String, String>> strings128 = <String, Map<String, String>
     'valDays30': 'Os 30 dias',
     'included': 'Incluído',
     'notIncluded': 'Não incluído',
-    'compareOwned': 'O Prayer Life Complete está desbloqueado neste aparelho. Obrigado.',
+    'compareOwned':
+        'O Prayer Life Complete está desbloqueado neste aparelho. Obrigado.',
     'milestone_favourites': 'Três orações guardadas',
-    'milestone_favouritesBody': 'É bom voltar às orações que ajudam você. Com o Prayer Life Complete, você pode guardar quantas quiser.',
+    'milestone_favouritesBody':
+        'É bom voltar às orações que ajudam você. Com o Prayer Life Complete, você pode guardar quantas quiser.',
     'milestone_intentions': 'Três pessoas em sua oração',
-    'milestone_intentionsBody': 'Cada nome fica em oração. Com o Prayer Life Complete, você pode incluir todos que ama, cada um com sua vela.',
+    'milestone_intentionsBody':
+        'Cada nome fica em oração. Com o Prayer Life Complete, você pode incluir todos que ama, cada um com sua vela.',
     'obFirstTitle': 'Comece com uma oração',
-    'obFirstBody': 'Faça o sinal da cruz e reze devagar. Depois acenda sua primeira vela no Santuário das velas.',
+    'obFirstBody':
+        'Faça o sinal da cruz e reze devagar. Depois acenda sua primeira vela no Santuário das velas.',
     'obPrayerName': 'Glória',
-    'obPrayer': 'Glória ao Pai, ao Filho e ao Espírito Santo. Como era no princípio, agora e sempre. Amém.',
+    'obPrayer':
+        'Glória ao Pai, ao Filho e ao Espírito Santo. Como era no princípio, agora e sempre. Amém.',
     'obLight': 'Acender minha primeira vela',
     'obLit': 'Sua primeira vela está acesa no Santuário das velas.',
     'obContinue': 'Continuar',
@@ -227,17 +255,19 @@ const Map<String, Map<String, String>> strings128 = <String, Map<String, String>
     'why_saint': 'La vita e le preghiere di ogni santo',
     'why_prayWithMe': 'Tutti i 30 giorni di Prega con me',
     'why_favourites': 'Conserva le preghiere che ti parlano',
-    'why_intentions': 'Prega per tutti quelli che ami, con una candela per ciascuno',
+    'why_intentions':
+        'Prega per tutti quelli che ami, con una candela per ciascuno',
     'why_journal': 'Un diario di preghiera privato',
     'why_notes': 'Note private su ogni preghiera',
     'why_scripture': 'La Scrittura per ogni bisogno',
     'why_calendar': 'Il calendario cattolico completo, dal 2026 al 2032',
     'why_music': 'Momenti di preghiera più lunghi, con musica',
-    'why_feature': 'Tutto Prayer Life, per sempre',
-    'payOnce': 'Un solo pagamento di {0}. Nessun abbonamento, nessuna pubblicità.',
-    'payOnceNoPrice': 'Un solo pagamento. Nessun abbonamento, nessuna pubblicità.',
+    'why_feature': 'Tutto Prayer Life',
+    'payOnce': 'A vita: {0}. Nessuna pubblicità.',
+    'payOnceNoPrice': 'Accesso a vita. Nessuna pubblicità.',
     'compareTitle': 'Cosa include Prayer Life Complete',
-    'compareIntro': 'Prayer Life resta gratuita. Complete apre tutto il resto con un solo acquisto, tuo per sempre.',
+    'compareIntro':
+        'Prayer Life resta gratuita. Complete apre tutto il resto con un solo acquisto, tuo per sempre.',
     'compareHomeSub': 'Tutto ciò che include lo sblocco unico',
     'colFree': 'Gratis',
     'colComplete': 'Complete',
@@ -259,15 +289,20 @@ const Map<String, Map<String, String>> strings128 = <String, Map<String, String>
     'valDays30': 'Tutti i 30 giorni',
     'included': 'Incluso',
     'notIncluded': 'Non incluso',
-    'compareOwned': 'Prayer Life Complete è sbloccato su questo dispositivo. Grazie.',
+    'compareOwned':
+        'Prayer Life Complete è sbloccato su questo dispositivo. Grazie.',
     'milestone_favourites': 'Tre preghiere tenute vicine',
-    'milestone_favouritesBody': 'È bello tornare alle preghiere che ti aiutano. Con Prayer Life Complete puoi conservarne quante vuoi.',
+    'milestone_favouritesBody':
+        'È bello tornare alle preghiere che ti aiutano. Con Prayer Life Complete puoi conservarne quante vuoi.',
     'milestone_intentions': 'Tre persone nella tua preghiera',
-    'milestone_intentionsBody': 'Ogni nome è affidato alla preghiera. Con Prayer Life Complete puoi aggiungere tutti quelli che ami, ciascuno con la sua candela.',
+    'milestone_intentionsBody':
+        'Ogni nome è affidato alla preghiera. Con Prayer Life Complete puoi aggiungere tutti quelli che ami, ciascuno con la sua candela.',
     'obFirstTitle': 'Inizia con una preghiera',
-    'obFirstBody': 'Fai il segno della croce e prega lentamente. Poi accendi la tua prima candela nel Santuario delle candele.',
+    'obFirstBody':
+        'Fai il segno della croce e prega lentamente. Poi accendi la tua prima candela nel Santuario delle candele.',
     'obPrayerName': 'Gloria al Padre',
-    'obPrayer': 'Gloria al Padre e al Figlio e allo Spirito Santo. Come era nel principio, e ora e sempre, nei secoli dei secoli. Amen.',
+    'obPrayer':
+        'Gloria al Padre e al Figlio e allo Spirito Santo. Come era nel principio, e ora e sempre, nei secoli dei secoli. Amen.',
     'obLight': 'Accendi la mia prima candela',
     'obLit': 'La tua prima candela è accesa nel Santuario delle candele.',
     'obContinue': 'Continua',

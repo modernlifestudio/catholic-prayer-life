@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import '../widgets/subscription_purchase.dart';
+
 import '../core/app_colors.dart';
 import '../core/app_strings.dart';
 import '../core/app_text_styles.dart';
@@ -193,6 +195,15 @@ class _TrialEndedScreenState extends State<TrialEndedScreen> {
                         ),
                       ],
                       const SizedBox(height: AppSpacing.gap8),
+                      MonthlyPurchaseOption(
+                        prefix: 'trial-ended',
+                        busy: _busy,
+                        onBusy: (bool busy) => setState(() => _busy = busy),
+                        onSuccess: () => _close(AppStrings.restoreSuccess),
+                        onMessage: (String? message) =>
+                            setState(() => _message = message),
+                      ),
+                      const SizedBox(height: AppSpacing.gap12),
                       PrimaryButton(
                         key: const Key('trial-ended-restore'),
                         quiet: true,
@@ -237,6 +248,7 @@ class _TrialEndedScreenState extends State<TrialEndedScreen> {
                         key: const Key('trial-ended-small'),
                         style: AppTextStyles.meta,
                       ),
+                      const PurchaseLegalLinks(prefix: 'trial-ended'),
                       const SizedBox(height: AppSpacing.gap16),
                     ],
                   ),

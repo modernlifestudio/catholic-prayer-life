@@ -155,7 +155,7 @@ void main() {
         await tester.pumpAndSettle();
         expect(
           find.text(
-            "The first prayer in every chapter is free, along with today's prayer and the essential Catholic prayers. Unlock the rest once, with no subscription.",
+            "The first prayer in every chapter is free, along with today's prayer and the essential Catholic prayers. Unlock the rest with a lifetime purchase or a monthly subscription.",
           ),
           findsOneWidget,
         );
