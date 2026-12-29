@@ -276,7 +276,9 @@ class _PlayerState extends State<_Player> {
               ChoiceChip(
                 key: Key('guided-audio-timer-${m ?? 'off'}'),
                 label: Text(
-                  m == null ? SGA.t('timerOff') : SGA.t('timerMinutes', <Object>[m]),
+                  m == null
+                      ? SGA.t('timerOff')
+                      : SGA.t('timerMinutes', <Object>[m]),
                 ),
                 selected: _session.timerMinutes == m,
                 onSelected: (_) => _session.setTimer(m),
@@ -289,7 +291,9 @@ class _PlayerState extends State<_Player> {
             child: Text(
               ended
                   ? SGA.t('timerEnded')
-                  : SGA.t('timerLeft', <Object>[GuidedAudioSession.clock(left)]),
+                  : SGA.t('timerLeft', <Object>[
+                      GuidedAudioSession.clock(left),
+                    ]),
               key: const Key('guided-audio-timer-left'),
               style: AppTextStyles.label.copyWith(color: AppColors.greyWarm),
             ),

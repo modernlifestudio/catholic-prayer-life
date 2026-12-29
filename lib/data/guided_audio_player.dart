@@ -197,7 +197,8 @@ class GuidedAudioSession extends ChangeNotifier {
   DateTime? _timerEnds;
   int? _timerLeftMs;
   Timer? _ticker;
-  final List<StreamSubscription<Object?>> _subs = <StreamSubscription<Object?>>[];
+  final List<StreamSubscription<Object?>> _subs =
+      <StreamSubscription<Object?>>[];
 
   List<GuidedCue> get cues => _cues;
   int get index => _index;
@@ -225,30 +226,41 @@ class GuidedAudioSession extends ChangeNotifier {
     _cues = cues;
     _index = 0;
     _finished = false;
+    _playing = false;
+    for (final StreamSubscription<Object?> sub in _subs) {
+      await sub.cancel();
+    }
+    _subs.clear();
     if (cues.isEmpty) return;
     _lock.listen();
     _lock.onCommand = handleRemote;
-    _subs.add(_engine.cueIndexStream.listen((int i) {
-      if (i != _index) {
-        _index = i;
+    _subs.add(
+      _engine.cueIndexStream.listen((int i) {
+        if (i != _index) {
+          _index = i;
+          _publishLock();
+          notifyListeners();
+        }
+      }),
+    );
+    _subs.add(
+      _engine.playingStream.listen((bool p) {
+        if (p != _playing) {
+          _playing = p;
+          if (!p) _holdTimer();
+          _publishLock();
+          notifyListeners();
+        }
+      }),
+    );
+    _subs.add(
+      _engine.completedStream.listen((_) {
+        _playing = false;
+        _finished = true;
         _publishLock();
         notifyListeners();
-      }
-    }));
-    _subs.add(_engine.playingStream.listen((bool p) {
-      if (p != _playing) {
-        _playing = p;
-        if (!p) _holdTimer();
-        _publishLock();
-        notifyListeners();
-      }
-    }));
-    _subs.add(_engine.completedStream.listen((_) {
-      _playing = false;
-      _finished = true;
-      _publishLock();
-      notifyListeners();
-    }));
+      }),
+    );
     try {
       await _engine.load(cues, loop: false);
       _loaded = true;
@@ -363,11 +375,9 @@ class GuidedAudioSession extends ChangeNotifier {
 
   void _publishLock() {
     final GuidedCue? c = current;
-    unawaited(_lock.update(
-      title: title,
-      subtitle: c?.label ?? '',
-      playing: _playing,
-    ));
+    unawaited(
+      _lock.update(title: title, subtitle: c?.label ?? '', playing: _playing),
+    );
   }
 
   static String clock(int ms) {

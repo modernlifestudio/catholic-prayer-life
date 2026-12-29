@@ -44,7 +44,8 @@ class SGA {
     },
     'es': <String, String>{
       'title': 'Audio guiado',
-      'sub': 'Escucha el Rosario, la oración de la noche y oraciones para dormir',
+      'sub':
+          'Escucha el Rosario, la oración de la noche y oraciones para dormir',
       'lock':
           'Escucha el Rosario guiado, la oración de la noche y oraciones para dormir con Prayer Life Complete.',
       'intro':
@@ -72,7 +73,8 @@ class SGA {
     },
     'fr': <String, String>{
       'title': 'Audio guidé',
-      'sub': 'Écoutez le Rosaire, la prière de la nuit et des prières pour le sommeil',
+      'sub':
+          'Écoutez le Rosaire, la prière de la nuit et des prières pour le sommeil',
       'lock':
           'Écoutez le Rosaire guidé, la prière de la nuit et des prières pour le sommeil avec Prayer Life Complete.',
       'intro':
@@ -128,7 +130,8 @@ class SGA {
     },
     'it': <String, String>{
       'title': 'Audio guidato',
-      'sub': 'Ascolta il Rosario, la preghiera della notte e preghiere per dormire',
+      'sub':
+          'Ascolta il Rosario, la preghiera della notte e preghiere per dormire',
       'lock':
           'Ascolta il Rosario guidato, la preghiera della notte e preghiere per dormire con Prayer Life Complete.',
       'intro':

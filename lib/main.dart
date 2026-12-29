@@ -361,9 +361,7 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
           'audio/night-prayer' => GuidedAudioPlayerScreen.route(
             GuidedAudioKind.nightPrayer,
           ),
-          'audio/sleep' => GuidedAudioPlayerScreen.route(
-            GuidedAudioKind.sleep,
-          ),
+          'audio/sleep' => GuidedAudioPlayerScreen.route(GuidedAudioKind.sleep),
           'my-routines' => CustomRoutinesScreen.route(),
           String slug when slug.startsWith('my-routines/') =>
             CustomRoutinePlayerRoute.route(slug.substring('my-routines/'.length)),

@@ -86,8 +86,21 @@ class GuidedAudio {
   /// when there is no matching recording or the prayer is rights-flagged.
   static ({String asset, String text})? bookClip(String id) {
     if (isRightsFlagged(id)) return null;
-    final Prayer? p = _book(id);
-    if (p == null || p.contentLanguage != 'en') return null;
+    final Prayer? found = _book(id);
+    if (found == null) return null;
+    // The recordings are English, so use the book's English words even when
+    // the app is in another language.
+    final Prayer p = found.contentLanguage == 'en'
+        ? found
+        : Prayer(
+            title: found.title,
+            attribution: found.attribution,
+            paragraphs: found.paragraphs,
+            aboutText: found.aboutText,
+            category: found.category,
+            excerpt: found.excerpt,
+            bookId: found.bookId,
+          );
     final VoiceClip? clip = HumanVoice.clipFor(p);
     if (clip == null) return null;
     return (asset: clip.asset, text: p.paragraphs.join('\n\n'));
@@ -168,30 +181,38 @@ class GuidedAudio {
   static List<GuidedCue> rosary(MysterySet set) {
     final List<GuidedCue> out = <GuidedCue>[];
     void narration(String id, String label, String text, {int? decade}) {
-      out.add(GuidedCue(
-        asset: guided(id),
-        label: label,
-        text: text,
-        pauseMs: rosaryPause * 1000,
-        decade: decade,
-      ));
+      out.add(
+        GuidedCue(
+          asset: guided(id),
+          label: label,
+          text: text,
+          pauseMs: rosaryPause * 1000,
+          decade: decade,
+        ),
+      );
     }
 
     void prayer(String id, String label, {int? decade, int? bead}) {
       final ({String asset, String text})? c = bookClip(id);
       if (c == null) return;
-      out.add(GuidedCue(
-        asset: c.asset,
-        label: label,
-        text: c.text,
-        pauseMs: rosaryPause * 1000,
-        decade: decade,
-        bead: bead,
-      ));
+      out.add(
+        GuidedCue(
+          asset: c.asset,
+          label: label,
+          text: c.text,
+          pauseMs: rosaryPause * 1000,
+          decade: decade,
+          bead: bead,
+        ),
+      );
     }
 
     final String setName = _englishSet(set);
-    narration('ga-rosary-intro', 'The Holy Rosary', 'Let us pray the Holy Rosary.');
+    narration(
+      'ga-rosary-intro',
+      'The Holy Rosary',
+      'Let us pray the Holy Rosary.',
+    );
     narration(_setClip[set]!, setName, '$setName.');
     prayer('cpl-0001', 'The Sign of the Cross');
     prayer('cpl-0014', 'The Apostles\u2019 Creed');
@@ -202,8 +223,7 @@ class GuidedAudio {
     prayer('cpl-0011', 'Glory Be');
     for (int d = 1; d <= 5; d++) {
       final Mystery m = Rosary.mysteries[set]![d - 1];
-      final String title =
-          '${S12.t('ord$d')} mystery: ${S12.t(m.key)}';
+      final String title = '${S12.t('ord$d')} mystery: ${S12.t(m.key)}';
       narration(
         'ga-${_setLetter[set]}$d',
         title,
@@ -244,25 +264,32 @@ class GuidedAudio {
 
   static List<GuidedCue> nightPrayer() {
     final List<GuidedCue> out = <GuidedCue>[];
-    void narration(String id, String label, String text) => out.add(GuidedCue(
-      asset: guided(id),
-      label: label,
-      text: text,
-      pauseMs: nightPause * 1000,
-    ));
+    void narration(String id, String label, String text) => out.add(
+      GuidedCue(
+        asset: guided(id),
+        label: label,
+        text: text,
+        pauseMs: nightPause * 1000,
+      ),
+    );
     void prayer(String id, String label) {
       final ({String asset, String text})? c = bookClip(id);
       if (c == null) return;
-      out.add(GuidedCue(
-        asset: c.asset,
-        label: label,
-        text: c.text,
-        pauseMs: nightPause * 1000,
-      ));
+      out.add(
+        GuidedCue(
+          asset: c.asset,
+          label: label,
+          text: c.text,
+          pauseMs: nightPause * 1000,
+        ),
+      );
     }
 
-    narration('ga-night-intro', 'Night Prayer',
-        'Night Prayer. Let us end the day in the presence of God.');
+    narration(
+      'ga-night-intro',
+      'Night Prayer',
+      'Night Prayer. Let us end the day in the presence of God.',
+    );
     prayer('cpl-0001', 'The Sign of the Cross');
     narration('ga-compline-responsory', 'Compline', complineResponsory);
     prayer('cpl-0131', 'Psalms 138 and 4');
@@ -277,25 +304,32 @@ class GuidedAudio {
 
   static List<GuidedCue> sleep() {
     final List<GuidedCue> out = <GuidedCue>[];
-    void narration(String id, String label, String text) => out.add(GuidedCue(
-      asset: guided(id),
-      label: label,
-      text: text,
-      pauseMs: sleepPause * 1000,
-    ));
+    void narration(String id, String label, String text) => out.add(
+      GuidedCue(
+        asset: guided(id),
+        label: label,
+        text: text,
+        pauseMs: sleepPause * 1000,
+      ),
+    );
     void prayer(String id, String label) {
       final ({String asset, String text})? c = bookClip(id);
       if (c == null) return;
-      out.add(GuidedCue(
-        asset: c.asset,
-        label: label,
-        text: c.text,
-        pauseMs: sleepPause * 1000,
-      ));
+      out.add(
+        GuidedCue(
+          asset: c.asset,
+          label: label,
+          text: c.text,
+          pauseMs: sleepPause * 1000,
+        ),
+      );
     }
 
-    narration('ga-sleep-intro', 'Prayers for sleep',
-        'Prayers for sleep. Settle in, breathe slowly, and rest in God\u2019s care.');
+    narration(
+      'ga-sleep-intro',
+      'Prayers for sleep',
+      'Prayers for sleep. Settle in, breathe slowly, and rest in God\u2019s care.',
+    );
     prayer('cpl-0001', 'The Sign of the Cross');
     prayer('cpl-0132', 'Evening Offering');
     prayer('cpl-0133', 'Prayer for Peaceful Sleep');
@@ -304,7 +338,11 @@ class GuidedAudio {
     prayer('cpl-0130', 'Night Prayer of St Augustine');
     prayer('cpl-0295', 'Evening Prayer for Safe Rest');
     prayer('cpl-0131', 'Psalms 138 and 4');
-    narration('ga-sleep-close', 'Rest', 'Rest now in the peace of Christ. Amen.');
+    narration(
+      'ga-sleep-close',
+      'Rest',
+      'Rest now in the peace of Christ. Amen.',
+    );
     return out;
   }
 
