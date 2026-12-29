@@ -11,7 +11,6 @@ import 'package:catholic_prayer/data/prayer_repository.dart';
 import 'package:catholic_prayer/data/spiritual_days.dart';
 import 'package:catholic_prayer/data/unlock_moments.dart';
 import 'package:catholic_prayer/screens/complete_compare_screen.dart';
-import 'package:catholic_prayer/screens/onboarding_screen.dart';
 import 'package:catholic_prayer/widgets/complete_gate.dart';
 import 'package:catholic_prayer/widgets/paywall_sheet.dart';
 import 'package:flutter/material.dart';
