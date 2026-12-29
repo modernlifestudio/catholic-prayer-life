@@ -670,7 +670,7 @@ class JourneyContent {
           "fr":
               "Seigneur Jésus, tu ne cesses jamais de prier pour nous. Aujourd’hui, je pense à tous ceux qui attendent, qui souffrent ou qui se sentent seuls. Avec Marie et tous les saints, je les confie à ton amour.",
           "pt":
-              "Senhor Jesus, nunca deixas de rezar por nós. Hoje lembro-me de todos os que esperam, sofrem ou se sentem sós. Com Maria e todos os santos, confio-os ao teu cuidado.",
+              "Senhor Jesus, nunca deixas de interceder por nós. Hoje lembro-me de todos os que esperam, sofrem ou se sentem sós. Com Maria e todos os santos, confio-os ao teu cuidado.",
           "it":
               "Signore Gesù, non smetti mai di pregare per noi. Oggi ricordo tutti coloro che aspettano, soffrono o si sentono soli. Con Maria e tutti i santi, li affido alle tue cure.",
         },
@@ -794,7 +794,7 @@ class JourneyContent {
           "fr":
               "Père, Fils et Saint-Esprit, merci pour ces jours de prière et pour chaque don, visible ou invisible. Je laisse mon intention entre tes mains. Reste avec moi et aide-moi à continuer de prier chaque jour. Amen.",
           "pt":
-              "Pai, Filho e Espírito Santo, obrigado por estes dias de oração e por cada dom, visível e invisível. Deixo a minha intenção nas tuas mãos. Fica comigo e ajuda-me a continuar a rezar todos os dias. Amém.",
+              "Pai, Filho e Espírito Santo, obrigado por estes dias de oração e por cada dom, visível e invisível. Deixo a minha intenção nas tuas mãos. Fica comigo e ajuda-me a continuar a rezar todos os dias. Ámen.",
           "it":
               "Padre, Figlio e Spirito Santo, grazie per questi giorni di preghiera e per ogni dono, visibile e invisibile. Lascio la mia intenzione nelle tue mani. Rimani con me e aiutami a continuare a pregare ogni giorno. Amen.",
         },
