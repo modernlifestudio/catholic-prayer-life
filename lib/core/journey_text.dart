@@ -297,7 +297,7 @@ class JourneyContent {
       "fr":
           "Une neuvaine consiste à prier pendant neuf jours. La tradition de l’Église se souvient des jours entre l’Ascension et la Pentecôte, où Marie et les disciples priaient ensemble en attendant l’Esprit Saint. Présentez une intention et offrez une courte prière chaque jour. Si vous manquez un jour, reprenez simplement là où vous en étiez.",
       "pt":
-          "Uma novena são nove dias de oração. A tradição da Igreja recorda os dias entre a Ascensão e o Pentecostes, em que Maria e os discípulos rezavam juntos à espera do Espírito Santo. Traga uma intenção e ofereça uma breve oração em cada dia. Se faltar um dia, continue onde ficou.",
+          "Uma novena são nove dias de oração. A tradição da Igreja recorda os dias entre a Ascensão e o Pentecostes, em que Maria e os discípulos rezavam juntos à espera do Espírito Santo. Traga uma intenção e ofereça uma breve oração em cada dia. Se perder um dia, continue onde ficou.",
       "it":
           "Una novena consiste in nove giorni di preghiera. La tradizione della Chiesa ricorda i giorni tra l’Ascensione e la Pentecoste, quando Maria e i discepoli pregavano insieme in attesa dello Spirito Santo. Porta una sola intenzione e offri una breve preghiera ogni giorno. Se salti un giorno, riprendi semplicemente da dove eri rimasto.",
     },
@@ -315,11 +315,21 @@ class JourneyContent {
     },
     optionPrompt: <String, String>{
       "en": "What would you like to pray for?",
-      "es": "¿Por qué quieres rezar?",
+      "es": "¿Cuál es tu intención de oración?",
       "fr": "Pour quelle intention voulez-vous prier ?",
       "pt": "Por que intenção deseja rezar?",
       "it": "Per quale intenzione vuoi pregare?",
     },
+    source: JourneySource(
+      reference: <String, String>{
+        "en": "Catechism of the Catholic Church 965",
+        "es": "Catecismo de la Iglesia Católica 965",
+        "fr": "Catéchisme de l’Église catholique 965",
+        "pt": "Catecismo da Igreja Católica 965",
+        "it": "Catechismo della Chiesa Cattolica 965",
+      },
+      url: "https://www.vatican.va/archive/ENG0015/__P2C.HTM",
+    ),
     reminderBase: 9900,
     reminderCapacity: 20,
     allowCustomOption: true,
@@ -450,12 +460,22 @@ class JourneyContent {
           "es":
               "Padre, ya me llamabas antes de que yo viniera a ti. Aquí estoy, tal como soy hoy. Aquieta mi corazón y ayúdame a poner ante ti lo que llevo dentro.",
           "fr":
-              "Père, tu m’appelais déjà avant que je vienne à toi. Me voici, tel que je suis aujourd’hui. Apaise mon cœur et aide-moi à déposer devant toi ce que je porte.",
+              "Père, tu m’appelais déjà avant que je vienne à toi. Me voici devant toi, comme je suis aujourd’hui. Apaise mon cœur et aide-moi à déposer devant toi ce que je porte.",
           "pt":
               "Pai, já me chamavas antes de eu vir até ti. Aqui estou, tal como sou hoje. Acalma o meu coração e ajuda-me a colocar diante de ti aquilo que trago comigo.",
           "it":
               "Padre, mi chiamavi già prima che io venissi a te. Eccomi, come sono oggi. Rendi quieto il mio cuore e aiutami a deporre davanti a te ciò che porto con me.",
         },
+        source: JourneySource(
+          reference: <String, String>{
+            "en": "Catechism of the Catholic Church 2567",
+            "es": "Catecismo de la Iglesia Católica 2567",
+            "fr": "Catéchisme de l’Église catholique 2567",
+            "pt": "Catecismo da Igreja Católica 2567",
+            "it": "Catechismo della Chiesa Cattolica 2567",
+          },
+          url: "https://www.vatican.va/archive/ENG0015/__P90.HTM",
+        ),
       ),
       JourneyDay(
         title: <String, String>{
@@ -477,6 +497,16 @@ class JourneyContent {
           "it":
               "Spirito Santo, Maria e i primi discepoli ti hanno atteso nella preghiera. Unisco la mia preghiera alla loro. Vieni nel mio cuore e insegnami a pregare quando non trovo le parole.",
         },
+        source: JourneySource(
+          reference: <String, String>{
+            "en": "Catechism of the Catholic Church 965",
+            "es": "Catecismo de la Iglesia Católica 965",
+            "fr": "Catéchisme de l’Église catholique 965",
+            "pt": "Catecismo da Igreja Católica 965",
+            "it": "Catechismo della Chiesa Cattolica 965",
+          },
+          url: "https://www.vatican.va/archive/ENG0015/__P2C.HTM",
+        ),
       ),
       JourneyDay(
         title: <String, String>{
@@ -490,14 +520,24 @@ class JourneyContent {
           "en":
               "Merciful Lord, forgive me for the times I have turned away from you or from others. Free my heart from whatever weighs on it, and help me to forgive as I am forgiven.",
           "es":
-              "Señor misericordioso, perdóname por las veces en que me aparté de ti o de los demás. Libera mi corazón de todo lo que me pesa y ayúdame a perdonar como soy perdonado.",
+              "Señor misericordioso, perdóname por las veces en que me aparté de ti o de los demás. Libera mi corazón de todo lo que me pesa y ayúdame a perdonar como tú me perdonas.",
           "fr":
               "Seigneur miséricordieux, pardonne-moi pour les fois où je me suis détourné de toi ou des autres. Libère mon cœur de tout ce qui pèse sur lui et aide-moi à pardonner, puisque je reçois ton pardon.",
           "pt":
-              "Senhor misericordioso, perdoa-me pelas vezes em que me afastei de ti ou dos outros. Liberta o meu coração de tudo o que o pesa e ajuda-me a perdoar, pois recebo o teu perdão.",
+              "Senhor misericordioso, perdoa-me pelas vezes em que me afastei de ti ou dos outros. Liberta o meu coração de tudo o que pesa sobre ele e ajuda-me a perdoar, pois recebo o teu perdão.",
           "it":
               "Signore misericordioso, perdonami per le volte in cui mi sono allontanato da te o dagli altri. Libera il mio cuore da ciò che lo appesantisce e aiutami a perdonare, sapendo di ricevere il tuo perdono.",
         },
+        source: JourneySource(
+          reference: <String, String>{
+            "en": "Catechism of the Catholic Church 2629",
+            "es": "Catecismo de la Iglesia Católica 2629",
+            "fr": "Catéchisme de l’Église catholique 2629",
+            "pt": "Catecismo da Igreja Católica 2629",
+            "it": "Catechismo della Chiesa Cattolica 2629",
+          },
+          url: "https://www.vatican.va/archive/ENG0015/__P97.HTM",
+        ),
       ),
       JourneyDay(
         title: <String, String>{
@@ -519,6 +559,16 @@ class JourneyContent {
           "it":
               "Gesù, ti ho parlato; ora voglio ascoltare. Apri il mio cuore alla tua parola. Mostrami una piccola cosa che posso fare oggi con amore, per te e per chi mi sta vicino.",
         },
+        source: JourneySource(
+          reference: <String, String>{
+            "en": "Catechism of the Catholic Church 2653",
+            "es": "Catecismo de la Iglesia Católica 2653",
+            "fr": "Catéchisme de l’Église catholique 2653",
+            "pt": "Catecismo da Igreja Católica 2653",
+            "it": "Catechismo della Chiesa Cattolica 2653",
+          },
+          url: "https://www.vatican.va/archive/ENG0015/__P9D.HTM",
+        ),
       ),
       JourneyDay(
         title: <String, String>{
@@ -540,6 +590,16 @@ class JourneyContent {
           "it":
               "Signore Gesù, non smetti mai di pregare per noi. Oggi ricordo tutti coloro che aspettano, soffrono o si sentono soli. Con Maria e tutti i santi, li affido alle tue cure.",
         },
+        source: JourneySource(
+          reference: <String, String>{
+            "en": "Catechism of the Catholic Church 2634",
+            "es": "Catecismo de la Iglesia Católica 2634",
+            "fr": "Catéchisme de l’Église catholique 2634",
+            "pt": "Catecismo da Igreja Católica 2634",
+            "it": "Catechismo della Chiesa Cattolica 2634",
+          },
+          url: "https://www.vatican.va/archive/ENG0015/__P98.HTM",
+        ),
       ),
       JourneyDay(
         title: <String, String>{
@@ -557,10 +617,20 @@ class JourneyContent {
           "fr":
               "Dieu fidèle, certains jours ma prière est distraite ou aride. Merci de m’accueillir chaque fois que je reviens. Donne-moi la patience de revenir vers toi, un jour après l’autre.",
           "pt":
-              "Deus fiel, há dias em que a minha oração é distraída ou árida. Obrigado por me acolheres sempre que volto. Dá-me paciência para continuar a voltar a ti, um dia de cada vez.",
+              "Deus fiel, há dias em que a minha oração é distraída ou árida. Recebe a minha gratidão por me acolheres sempre que volto. Dá-me paciência para continuar a voltar a ti, um dia de cada vez.",
           "it":
               "Dio fedele, ci sono giorni in cui la mia preghiera è distratta o arida. Grazie perché mi accogli ogni volta che torno. Dammi la pazienza di continuare a tornare a te, un giorno alla volta.",
         },
+        source: JourneySource(
+          reference: <String, String>{
+            "en": "Catechism of the Catholic Church 2729",
+            "es": "Catecismo de la Iglesia Católica 2729",
+            "fr": "Catéchisme de l’Église catholique 2729",
+            "pt": "Catecismo da Igreja Católica 2729",
+            "it": "Catechismo della Chiesa Cattolica 2729",
+          },
+          url: "https://www.vatican.va/archive/ENG0015/__P9Q.HTM",
+        ),
       ),
       JourneyDay(
         title: <String, String>{
@@ -582,6 +652,16 @@ class JourneyContent {
           "it":
               "Padre, non so come andranno le cose, ma confido nel tuo amore. Unisci la mia preghiera a quella di Gesù. Aiutami a dire con lui che voglio la tua volontà e dammi pace mentre aspetto.",
         },
+        source: JourneySource(
+          reference: <String, String>{
+            "en": "Catechism of the Catholic Church 2734",
+            "es": "Catecismo de la Iglesia Católica 2734",
+            "fr": "Catéchisme de l’Église catholique 2734",
+            "pt": "Catecismo da Igreja Católica 2734",
+            "it": "Catechismo della Chiesa Cattolica 2734",
+          },
+          url: "https://www.vatican.va/archive/ENG0015/__P9R.HTM",
+        ),
       ),
       JourneyDay(
         title: <String, String>{
@@ -603,6 +683,16 @@ class JourneyContent {
           "it":
               "Dio della speranza, anche nella tristezza rimani vicino. Riempimi di speranza in Cristo risorto, per me e per tutti coloro che amo. Fa’ che questa speranza raggiunga oggi qualcuno attraverso una parola o un gesto di bontà.",
         },
+        source: JourneySource(
+          reference: <String, String>{
+            "en": "Catechism of the Catholic Church 2738",
+            "es": "Catecismo de la Iglesia Católica 2738",
+            "fr": "Catéchisme de l’Église catholique 2738",
+            "pt": "Catecismo da Igreja Católica 2738",
+            "it": "Catechismo della Chiesa Cattolica 2738",
+          },
+          url: "https://www.vatican.va/archive/ENG0015/__P9R.HTM",
+        ),
       ),
       JourneyDay(
         title: <String, String>{
@@ -620,10 +710,20 @@ class JourneyContent {
           "fr":
               "Père, Fils et Saint-Esprit, merci pour ces jours de prière et pour chaque don, visible ou invisible. Je laisse mon intention entre tes mains. Reste avec moi et aide-moi à continuer de prier chaque jour. Amen.",
           "pt":
-              "Pai, Filho e Espírito Santo, obrigado por estes dias de oração e por cada dom, visível e invisível. Deixo a minha intenção nas tuas mãos. Fica comigo e ajuda-me a continuar a rezar todos os dias. Ámen.",
+              "Pai, Filho e Espírito Santo, obrigado por estes dias de oração e por cada dom, visível e invisível. Deixo a minha intenção nas tuas mãos. Fica comigo e ajuda-me a continuar a rezar todos os dias. Amém.",
           "it":
               "Padre, Figlio e Spirito Santo, grazie per questi giorni di preghiera e per ogni dono, visibile e invisibile. Lascio la mia intenzione nelle tue mani. Rimani con me e aiutami a continuare a pregare ogni giorno. Amen.",
         },
+        source: JourneySource(
+          reference: <String, String>{
+            "en": "Catechism of the Catholic Church 2638",
+            "es": "Catecismo de la Iglesia Católica 2638",
+            "fr": "Catéchisme de l’Église catholique 2638",
+            "pt": "Catecismo da Igreja Católica 2638",
+            "it": "Catechismo della Chiesa Cattolica 2638",
+          },
+          url: "https://www.vatican.va/archive/ENG0015/__P99.HTM",
+        ),
       ),
     ],
   );

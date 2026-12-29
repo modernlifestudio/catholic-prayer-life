@@ -166,7 +166,8 @@ class ReminderPayloads {
   static const String programmes = 'open:programmes';
   static const String journey = 'open:journey';
   static String programme(String id) => 'open:programme/$id';
-  static String intention(String name) => 'open:intention/${Uri.encodeComponent(name)}';
+  static String intention(String name) =>
+      'open:intention/${Uri.encodeComponent(name)}';
 }
 
 /// Quiet hours, as minutes after midnight. [startMinute] after
@@ -594,7 +595,9 @@ class ReminderPlanner {
             ReminderKind.dailyPrayer,
             m,
             DailyUseL10n.t('Daily Prayer'),
-            DailyUseL10n.t(NotificationMessages.pick(NotificationMessages.dailyPrayer, day)),
+            DailyUseL10n.t(
+              NotificationMessages.pick(NotificationMessages.dailyPrayer, day),
+            ),
             ReminderPayloads.daily,
           );
         }
@@ -604,7 +607,9 @@ class ReminderPlanner {
           ReminderKind.scripture,
           m,
           DailyUseL10n.t('Scripture of the Day'),
-          DailyUseL10n.t(NotificationMessages.pick(NotificationMessages.scripture, day)),
+          DailyUseL10n.t(
+            NotificationMessages.pick(NotificationMessages.scripture, day),
+          ),
           ReminderPayloads.scripture,
         );
       }
@@ -613,7 +618,9 @@ class ReminderPlanner {
           ReminderKind.saint,
           m,
           DailyUseL10n.t('Saint of the Day'),
-          DailyUseL10n.t(NotificationMessages.pick(NotificationMessages.saint, day)),
+          DailyUseL10n.t(
+            NotificationMessages.pick(NotificationMessages.saint, day),
+          ),
           ReminderPayloads.saint,
         );
       }
@@ -624,7 +631,9 @@ class ReminderPlanner {
             ReminderKind.programme,
             m,
             DailyUseL10n.t(s.activeProgrammeTitle ?? 'Guided Prayer Programme'),
-            DailyUseL10n.t(NotificationMessages.pick(NotificationMessages.programmes, day)),
+            DailyUseL10n.t(
+              NotificationMessages.pick(NotificationMessages.programmes, day),
+            ),
             ReminderPayloads.programme(pid),
           );
         }
@@ -635,7 +644,9 @@ class ReminderPlanner {
             ReminderKind.sunday,
             m,
             DailyUseL10n.t('Sunday Prayer'),
-            DailyUseL10n.t(NotificationMessages.pick(NotificationMessages.sunday, day)),
+            DailyUseL10n.t(
+              NotificationMessages.pick(NotificationMessages.sunday, day),
+            ),
             ReminderPayloads.daily,
           );
         }
@@ -647,7 +658,9 @@ class ReminderPlanner {
             ReminderKind.advent,
             m,
             DailyUseL10n.t('Advent Prayer'),
-            DailyUseL10n.t(NotificationMessages.pick(NotificationMessages.advent, day)),
+            DailyUseL10n.t(
+              NotificationMessages.pick(NotificationMessages.advent, day),
+            ),
             ReminderPayloads.daily,
           );
         }
@@ -658,7 +671,9 @@ class ReminderPlanner {
             ReminderKind.lent,
             m,
             DailyUseL10n.t('Lent Prayer'),
-            DailyUseL10n.t(NotificationMessages.pick(NotificationMessages.lent, day)),
+            DailyUseL10n.t(
+              NotificationMessages.pick(NotificationMessages.lent, day),
+            ),
             ReminderPayloads.daily,
           );
         }
@@ -669,7 +684,9 @@ class ReminderPlanner {
             ReminderKind.easter,
             m,
             DailyUseL10n.t('Easter Prayer'),
-            DailyUseL10n.t(NotificationMessages.pick(NotificationMessages.easter, day)),
+            DailyUseL10n.t(
+              NotificationMessages.pick(NotificationMessages.easter, day),
+            ),
             ReminderPayloads.daily,
           );
         }
@@ -680,7 +697,9 @@ class ReminderPlanner {
             ReminderKind.devotional,
             m,
             DailyUseL10n.t('Catholic Devotion'),
-            DailyUseL10n.t(NotificationMessages.pick(NotificationMessages.devotional, day)),
+            DailyUseL10n.t(
+              NotificationMessages.pick(NotificationMessages.devotional, day),
+            ),
             ReminderPayloads.today,
           );
         }
@@ -1040,16 +1059,20 @@ class ReminderStore {
     final int ms = AppStorage.getInt(pausedUntilMsKey, fallback: 0);
     return ms > 0 ? DateTime.fromMillisecondsSinceEpoch(ms) : null;
   }
+
   static void setPausedUntil(DateTime? until) =>
       AppStorage.setInt(pausedUntilMsKey, until?.millisecondsSinceEpoch ?? 0);
   static bool get dailyPrayerOn => AppStorage.getFlag(dailyPrayerOnKey);
-  static int get dailyPrayerMinute => minuteOr(dailyPrayerTimeKey, defaultDailyPrayerMinute);
+  static int get dailyPrayerMinute =>
+      minuteOr(dailyPrayerTimeKey, defaultDailyPrayerMinute);
   static bool get scriptureOn => AppStorage.getFlag(scriptureOnKey);
-  static int get scriptureMinute => minuteOr(scriptureTimeKey, defaultScriptureMinute);
+  static int get scriptureMinute =>
+      minuteOr(scriptureTimeKey, defaultScriptureMinute);
   static bool get saintOn => AppStorage.getFlag(saintOnKey);
   static int get saintMinute => minuteOr(saintTimeKey, defaultSaintMinute);
   static bool get programmeOn => AppStorage.getFlag(programmeOnKey);
-  static int get programmeMinute => minuteOr(programmeTimeKey, defaultProgrammeMinute);
+  static int get programmeMinute =>
+      minuteOr(programmeTimeKey, defaultProgrammeMinute);
   static bool get sundayOn => AppStorage.getFlag(sundayOnKey);
   static int get sundayMinute => minuteOr(sundayTimeKey, defaultSundayMinute);
   static bool get adventOn => AppStorage.getFlag(adventOnKey);
@@ -1059,7 +1082,8 @@ class ReminderStore {
   static bool get easterOn => AppStorage.getFlag(easterOnKey);
   static int get easterMinute => minuteOr(easterTimeKey, defaultSeasonalMinute);
   static bool get devotionalOn => AppStorage.getFlag(devotionalOnKey);
-  static int get devotionalMinute => minuteOr(devotionalTimeKey, defaultDevotionalMinute);
+  static int get devotionalMinute =>
+      minuteOr(devotionalTimeKey, defaultDevotionalMinute);
   static bool get reengageOn => AppStorage.getFlag(reengageOnKey);
   static bool get quietOn => AppStorage.getFlag(quietOnKey);
   static int get quietStart => minuteOr(quietStartKey, QuietHours.defaultStart);
@@ -1164,7 +1188,9 @@ class ReminderStore {
       dailyPrayerMinute: dailyPrayerOn ? dailyPrayerMinute : null,
       scriptureMinute: scriptureOn ? scriptureMinute : null,
       saintMinute: saintOn ? saintMinute : null,
-      programmeMinute: (progRemind && activeProg != null) ? programmeMinute : null,
+      programmeMinute: (progRemind && activeProg != null)
+          ? programmeMinute
+          : null,
       activeProgrammeId: activeProg?.programme.id,
       activeProgrammeTitle: activeProg?.programme.title,
       sundayMinute: sundayOn ? sundayMinute : null,
@@ -1175,9 +1201,18 @@ class ReminderStore {
       intentionReminders: IntentionReminders.loadAll(),
       reengagementOn: reengageOn,
       dailyCompletedToday: DailyPrayerService.isDailyCompleted(ref),
-      morningCompletedToday: DailyPrayerService.isSlotCompleted(PrayerTimeSlot.morning, ref),
-      middayCompletedToday: DailyPrayerService.isSlotCompleted(PrayerTimeSlot.midday, ref),
-      eveningCompletedToday: DailyPrayerService.isSlotCompleted(PrayerTimeSlot.evening, ref),
+      morningCompletedToday: DailyPrayerService.isSlotCompleted(
+        PrayerTimeSlot.morning,
+        ref,
+      ),
+      middayCompletedToday: DailyPrayerService.isSlotCompleted(
+        PrayerTimeSlot.midday,
+        ref,
+      ),
+      eveningCompletedToday: DailyPrayerService.isSlotCompleted(
+        PrayerTimeSlot.evening,
+        ref,
+      ),
       morningMinute: morningOn ? morningMinute : null,
       middayMinute: middayOn ? middayMinute : null,
       mealLunch: mealLunch,

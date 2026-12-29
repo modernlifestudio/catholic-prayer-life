@@ -29,11 +29,7 @@ class JourneyText {
 
 @immutable
 class JourneySource {
-  const JourneySource({
-    required this.reference,
-    required this.url,
-    this.quote,
-  });
+  const JourneySource({required this.reference, required this.url, this.quote});
 
   final LocalizedJourneyText reference;
   final String url;
@@ -170,15 +166,16 @@ class JourneyProgress {
     return completed;
   }
 
-  JourneyProgress copyWith({int? touched, bool? remindersOn}) => JourneyProgress(
-    journeyId: journeyId,
-    started: started,
-    prayedDays: prayedDays,
-    touched: touched ?? this.touched,
-    optionId: optionId,
-    customText: customText,
-    remindersOn: remindersOn ?? this.remindersOn,
-  );
+  JourneyProgress copyWith({int? touched, bool? remindersOn}) =>
+      JourneyProgress(
+        journeyId: journeyId,
+        started: started,
+        prayedDays: prayedDays,
+        touched: touched ?? this.touched,
+        optionId: optionId,
+        customText: customText,
+        remindersOn: remindersOn ?? this.remindersOn,
+      );
 
   Map<String, Object?> toJson() => <String, Object?>{
     'started': started,
@@ -323,18 +320,16 @@ class Journeys {
     if (d == null) return false;
     final Map<String, JourneyProgress> data = _load();
     final JourneyProgress? existing = data[id];
-    if (existing != null && !existing.isComplete(d!)) return false;
+    if (existing != null && !existing.isComplete(d)) return false;
 
     String? chosen;
     String? custom;
-    if (d!.needsOption) {
+    if (d.needsOption) {
       final String text = (customText ?? '').trim();
       if (text.isNotEmpty) {
-        if (!d!.allowCustomOption) return false;
-        custom = text.length > maxCustomLength
-            ? text.substring(0, maxCustomLength)
-            : text;
-      } else if (d!.option(optionId) != null) {
+        if (!d.allowCustomOption) return false;
+        custom = String.fromCharCodes(text.runes.take(maxCustomLength));
+      } else if (d.option(optionId) != null) {
         chosen = optionId;
       } else {
         return false;
@@ -376,7 +371,10 @@ class Journeys {
     final Map<String, JourneyProgress> data = _load();
     final JourneyProgress p = data[id]!;
     if (day != null && day != p.completed + 1) return false;
-    final List<String> days = <String>[...p.prayedDays, SpiritualDays.dayKey(at)];
+    final List<String> days = <String>[
+      ...p.prayedDays,
+      SpiritualDays.dayKey(at),
+    ];
     SpiritualDays.record(at);
     review.recordCompletion(
       at,
@@ -426,18 +424,14 @@ class Journeys {
     final JourneyProgress? p = data[id];
     if (p == null || active.length < 2) return;
     if (current?.journeyId == id) return;
-    data[id] = p.copyWith(
-      touched: _touch(data, DayClock.instance.now()),
-    );
+    data[id] = p.copyWith(touched: _touch(data, DayClock.instance.now()));
     _save(data, reschedule: false);
   }
 
   /// The person's chosen daily reminder time, as minutes after midnight.
   static int get reminderMinute {
     final t = AppStorage.reminderTime;
-    return t == null
-        ? defaultReminderMinute
-        : t.hour * 60 + t.minute;
+    return t == null ? defaultReminderMinute : t.hour * 60 + t.minute;
   }
 
   static List<JourneyReminder> reminders() {
@@ -462,8 +456,7 @@ class Journeys {
   }) {
     final JourneyDefinition d = r.definition;
     final JourneyProgress p = r.progress;
-    final List<({DateTime when, int day})> out =
-        <({DateTime when, int day})>[];
+    final List<({DateTime when, int day})> out = <({DateTime when, int day})>[];
     int next = p.completed + 1;
     for (int i = 0; i <= windowDays; i++) {
       if (next > d.length || out.length >= d.reminderCapacity) break;
@@ -487,9 +480,7 @@ class Journeys {
   /// The intention as the person sees it.
   static String intentionLabel(JourneyProgress p) {
     if (p.customText != null) return p.customText!;
-    return JourneyText.resolve(
-      byId(p.journeyId)?.option(p.optionId)?.label,
-    );
+    return JourneyText.resolve(byId(p.journeyId)?.option(p.optionId)?.label);
   }
 
   /// The line prayed after the day's prayer for the chosen intention.
@@ -498,8 +489,6 @@ class Journeys {
     if (custom != null) {
       return JourneyStrings.t('customPrayer', <Object>[custom]);
     }
-    return JourneyText.resolve(
-      byId(p.journeyId)?.option(p.optionId)?.prayer,
-    );
+    return JourneyText.resolve(byId(p.journeyId)?.option(p.optionId)?.prayer);
   }
 }
