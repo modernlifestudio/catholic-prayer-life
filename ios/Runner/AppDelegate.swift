@@ -59,6 +59,8 @@ import WidgetKit
 /// this side only reports what StoreKit says and keeps a small Keychain cache.
 final class EntitlementBridge: NSObject {
   static let productID = "com.modernlife.catholicPrayer.complete"
+  /// 1.3.0: auto-renewing monthly subscription, separate from the lifetime unlock.
+  static let monthlyProductID = "com.modernlife.catholicPrayer.complete.monthly"
   /// 1.2.5: the 7-day free trial, a non-consumable at Price Tier 0
   /// (App Review Guideline 3.1.1). Created in App Store Connect.
   static let trialProductID = "com.modernlife.catholicPrayer.trial7day"
@@ -163,6 +165,35 @@ final class EntitlementBridge: NSObject {
         let outcome = await EntitlementBridge.purchase()
         result(outcome)
       }
+    case "subscriptionOwnership":
+      Task { @MainActor in
+        let info = await EntitlementBridge.subscriptionOwnership()
+        result(info)
+      }
+    case "subscriptionProduct":
+      Task { @MainActor in
+        let info = await EntitlementBridge.subscriptionProduct()
+        result(info)
+      }
+    case "subscriptionPurchase":
+      Task { @MainActor in
+        let info = await EntitlementBridge.ownership()
+        if info["owns"] as? Bool == true {
+          result("failed")
+          return
+        }
+        do {
+          let products = try await Product.products(for: [EntitlementBridge.monthlyProductID])
+          guard let product = products.first,
+            product.type == .autoRenewable else {
+            result("failed")
+            return
+          }
+          result(await EntitlementBridge.purchase(product: product))
+        } catch {
+          result("failed")
+        }
+      }
     case "sync":
       Task { @MainActor in
         do {
@@ -246,6 +277,48 @@ final class EntitlementBridge: NSObject {
       }
     }
     return ["owns": owns, "revoked": revoked]
+  }
+
+  /// Verified monthly subscription only. Expired, refunded and revoked
+  /// subscriptions do not grant access; an App Store billing grace period does.
+  static func subscriptionOwnership() async -> [String: Any] {
+    var latest: Date?
+    for await entitlement in Transaction.currentEntitlements {
+      guard case .verified(let transaction) = entitlement,
+        transaction.productID == monthlyProductID,
+        transaction.revocationDate == nil,
+        !transaction.isUpgraded,
+        let expiration = transaction.expirationDate
+      else { continue }
+      var end = expiration
+      if expiration <= Date(),
+        let status = await transaction.subscriptionStatus,
+        status.state == .inGracePeriod,
+        case .verified(let renewal) = status.renewalInfo,
+        let grace = renewal.gracePeriodExpirationDate
+      {
+        end = grace
+      }
+      if end > Date() && (latest == nil || end > latest!) {
+        latest = end
+      }
+    }
+    guard let end = latest else { return ["active": false] }
+    return [
+      "active": true,
+      "productId": monthlyProductID,
+      "expiresMs": end.timeIntervalSince1970 * 1000,
+    ]
+  }
+
+  static func subscriptionProduct() async -> [String: Any]? {
+    do {
+      let products = try await Product.products(for: [monthlyProductID])
+      guard let product = products.first else { return nil }
+      return ["id": product.id, "displayPrice": product.displayPrice]
+    } catch {
+      return nil
+    }
   }
 
   /// 1.2.5: whether the free-trial purchase is owned, and the date it was

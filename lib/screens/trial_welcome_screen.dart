@@ -41,7 +41,10 @@ class TrialWelcomeScreen extends StatefulWidget {
   static Future<bool> shouldOffer() async {
     final Trial trial = Trial.instance;
     final Entitlement entitlement = Entitlement.instance;
-    if (trial.offerSeen || trial.start != null || entitlement.ownsForGood) {
+    if (trial.offerSeen ||
+        trial.start != null ||
+        entitlement.ownsForGood ||
+        entitlement.hasActiveSubscription) {
       return false;
     }
     final bool available = await trial.loadProduct().timeout(
@@ -58,14 +61,14 @@ class TrialWelcomeScreen extends StatefulWidget {
     return TrialRules.offerDue(
       offerSeen: trial.offerSeen,
       start: trial.start,
-      ownsForGood: entitlement.ownsForGood,
+      ownsForGood: entitlement.ownsForGood || entitlement.hasActiveSubscription,
       productAvailable: available,
     );
   }
 
   static Future<TrialWelcomeResult> show(BuildContext context) async {
-    final TrialWelcomeResult? r = await Navigator.of(context, rootNavigator: true)
-        .push(
+    final TrialWelcomeResult? r =
+        await Navigator.of(context, rootNavigator: true).push(
           MaterialPageRoute<TrialWelcomeResult>(
             fullscreenDialog: true,
             settings: const RouteSettings(name: '/trial'),
@@ -112,7 +115,10 @@ class _TrialWelcomeScreenState extends State<TrialWelcomeScreen> {
         .where((Devotion d) => d.kind == DevotionKind.saint)
         .length;
     return <({IconData icon, String text})>[
-      (icon: Icons.menu_book_outlined, text: STrial.t('b_prayers', <Object>[prayers])),
+      (
+        icon: Icons.menu_book_outlined,
+        text: STrial.t('b_prayers', <Object>[prayers]),
+      ),
       (
         icon: Icons.event_repeat_outlined,
         text: novenas > 0
@@ -126,7 +132,10 @@ class _TrialWelcomeScreenState extends State<TrialWelcomeScreen> {
             : STrial.t('b_saintsPlain'),
       ),
       (icon: Icons.self_improvement_outlined, text: STrial.t('b_pwm')),
-      (icon: Icons.local_fire_department_outlined, text: STrial.t('b_intentions')),
+      (
+        icon: Icons.local_fire_department_outlined,
+        text: STrial.t('b_intentions'),
+      ),
       (icon: Icons.edit_note_outlined, text: STrial.t('b_keep')),
     ];
   }
@@ -296,7 +305,9 @@ class _TrialWelcomeScreenState extends State<TrialWelcomeScreen> {
                     mainAxisAlignment: MainAxisAlignment.center,
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: <Widget>[
-                      SizedBox(height: compact ? AppSpacing.gap8 : AppSpacing.gap16),
+                      SizedBox(
+                        height: compact ? AppSpacing.gap8 : AppSpacing.gap16,
+                      ),
                       if (!compact)
                         Icon(
                           Icons.local_fire_department,
@@ -306,7 +317,9 @@ class _TrialWelcomeScreenState extends State<TrialWelcomeScreen> {
                       Text(
                         STrial.t('welcome').toUpperCase(),
                         textAlign: TextAlign.center,
-                        style: AppTextStyles.label.copyWith(color: AppColors.gilt),
+                        style: AppTextStyles.label.copyWith(
+                          color: AppColors.gilt,
+                        ),
                       ),
                       const SizedBox(height: AppSpacing.gap4),
                       Text(
@@ -315,7 +328,9 @@ class _TrialWelcomeScreenState extends State<TrialWelcomeScreen> {
                         textAlign: TextAlign.center,
                         style: AppTextStyles.title.copyWith(fontSize: 22),
                       ),
-                      SizedBox(height: compact ? AppSpacing.gap8 : AppSpacing.gap12),
+                      SizedBox(
+                        height: compact ? AppSpacing.gap8 : AppSpacing.gap12,
+                      ),
                       Column(
                         key: const Key('trial-benefits'),
                         children: <Widget>[
@@ -334,7 +349,9 @@ class _TrialWelcomeScreenState extends State<TrialWelcomeScreen> {
                             ),
                         ],
                       ),
-                      SizedBox(height: compact ? AppSpacing.gap8 : AppSpacing.gap12),
+                      SizedBox(
+                        height: compact ? AppSpacing.gap8 : AppSpacing.gap12,
+                      ),
                       Container(
                         key: const Key('trial-plan'),
                         padding: const EdgeInsets.symmetric(
@@ -374,7 +391,9 @@ class _TrialWelcomeScreenState extends State<TrialWelcomeScreen> {
                           ],
                         ),
                       ),
-                      SizedBox(height: compact ? AppSpacing.gap8 : AppSpacing.gap12),
+                      SizedBox(
+                        height: compact ? AppSpacing.gap8 : AppSpacing.gap12,
+                      ),
                       PrimaryButton(
                         key: const Key('trial-start'),
                         expand: true,

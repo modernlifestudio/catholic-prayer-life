@@ -22,7 +22,9 @@ class TrialEndedScreen extends StatefulWidget {
   static bool get due => TrialRules.endedPromptDue(
     phase: Trial.instance.phase,
     promptShown: Trial.instance.endedPromptShown,
-    ownsForGood: Entitlement.instance.ownsForGood,
+    ownsForGood:
+        Entitlement.instance.ownsForGood ||
+        Entitlement.instance.hasActiveSubscription,
   );
 
   /// Shows it once if due. Counted as shown the moment it is on screen.
@@ -215,7 +217,9 @@ class _TrialEndedScreenState extends State<TrialEndedScreen> {
                       ),
                       if (_busy) ...<Widget>[
                         const SizedBox(height: AppSpacing.gap8),
-                        const Center(child: CircularProgressIndicator.adaptive()),
+                        const Center(
+                          child: CircularProgressIndicator.adaptive(),
+                        ),
                       ],
                       if (_message != null) ...<Widget>[
                         const SizedBox(height: AppSpacing.gap8),
