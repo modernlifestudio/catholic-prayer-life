@@ -364,6 +364,7 @@ void main() {
       if (Journeys.markPrayed('lent')) count++;
       now = DateTime(now.year, now.month, now.day + 1, 12);
     }
+    Entitlement.instance.debugSet(complete: false, price: '£4.99');
     await show(tester, const JourneyScreen(journeyId: 'lent'));
     expect(find.byKey(const Key('journey-locked')), findsOneWidget);
     expect(find.byKey(const Key('journey-reflection')), findsNothing);
