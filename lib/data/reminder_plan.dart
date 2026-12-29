@@ -18,6 +18,8 @@ import '../core/ui_copy.dart';
 import 'daily_prayer.dart';
 import 'guided_programmes.dart';
 import 'intention_reminders.dart';
+import 'journeys.dart';
+import '../core/journey_text.dart';
 import 'liturgical_calendar.dart';
 import 'notification_messages.dart';
 import 'prayer_repository.dart';
@@ -31,6 +33,7 @@ enum ReminderKind {
   trial,
   oneOff,
   novena,
+  journey,
   personal,
   feast,
   morning,
@@ -95,6 +98,9 @@ class ReminderIds {
   static const int intentionSpecific = 9700;
   static const int reengage = 9800;
 
+  /// 1.3.0 journeys: 9900 to 9998, split between journeys.
+  static const int journey = 9900;
+
   /// Used only by the debug "fire a test reminder" helper.
   static const int test = 9999;
 
@@ -124,6 +130,7 @@ class ReminderIds {
     ReminderKind.devotional => devotional,
     ReminderKind.intentionSpecific => intentionSpecific,
     ReminderKind.reengage => reengage,
+    ReminderKind.journey => journey,
   };
 
   static bool isLegacyOneOff(int id) =>
@@ -132,6 +139,7 @@ class ReminderIds {
   /// The kind an id belongs to, or null for ids the app does not manage.
   static ReminderKind? kindOf(int id) {
     for (final ReminderKind k in ReminderKind.values) {
+      if (k == ReminderKind.journey && id == test) continue;
       final int base = baseFor(k);
       if (id >= base && id < base + rangeSize) return k;
     }
@@ -139,7 +147,6 @@ class ReminderIds {
   }
 }
 
-/// Payloads a reminder carries; they open the right place when tapped.
 class ReminderPayloads {
   const ReminderPayloads._();
 
@@ -287,6 +294,7 @@ class ReminderSettings {
     this.morningCompletedToday = false,
     this.middayCompletedToday = false,
     this.eveningCompletedToday = false,
+    this.journeys = const <JourneyReminder>[],
   });
 
   final int? morningMinute;
@@ -327,6 +335,7 @@ class ReminderSettings {
   final int? devotionalMinute;
   final List<IntentionReminderItem> intentionReminders;
   final bool reengagementOn;
+  final List<JourneyReminder> journeys;
   final bool dailyCompletedToday;
   final bool morningCompletedToday;
   final bool middayCompletedToday;
@@ -386,6 +395,7 @@ class ReminderSettings {
           devotionalMinute != null,
           reengagementOn,
           intentionReminders.isNotEmpty,
+          journeys.isNotEmpty,
         ].where((bool b) => b).length;
 }
 
@@ -809,6 +819,24 @@ class ReminderPlanner {
         o.payload,
       );
     }
+    for (final JourneyReminder j in s.journeys) {
+      for (final ({DateTime when, int day}) e in Journeys.reminderTimes(
+        j,
+        now,
+        windowDays: windowDays,
+      )) {
+        add(
+          ReminderKind.journey,
+          e.when,
+          JourneyText.resolve(j.definition.title),
+          JourneyStrings.t('notificationBody', <Object>[
+            e.day,
+            j.definition.length,
+          ]),
+          j.definition.payload,
+        );
+      }
+    }
     return out;
   }
 
@@ -889,10 +917,34 @@ class ReminderPlanner {
       ...rest.take((room - reserved.length).clamp(0, room)),
     ]..sort(_byTimeThenPriority);
 
+    // The journey reminder takes the place of the ordinary daily reminder
+    // when both would arrive at the same moment, so only one is sent.
+    final Set<DateTime> journeyTimes = <DateTime>{
+      for (final PlannedReminder r in chosen)
+        if (r.kind == ReminderKind.journey) r.when,
+    };
+    chosen.removeWhere(
+      (PlannedReminder r) =>
+          r.kind == ReminderKind.morning && journeyTimes.contains(r.when),
+    );
+
     // 4. Ids: each kind counts up from the start of its own range.
     final Map<ReminderKind, int> next = <ReminderKind, int>{};
+    final Map<String, int> journeyNext = <String, int>{};
     final List<PlannedReminder> out = <PlannedReminder>[];
     for (final PlannedReminder r in chosen) {
+      if (r.kind == ReminderKind.journey) {
+        JourneyDefinition? d;
+        for (final JourneyReminder j in s.journeys) {
+          if (j.definition.payload == r.payload) d = j.definition;
+        }
+        if (d == null) continue;
+        final int n = journeyNext[d.id] ?? 0;
+        if (n >= d.reminderCapacity) continue;
+        journeyNext[d.id] = n + 1;
+        out.add(r.copyWith(id: d.reminderBase + n));
+        continue;
+      }
       final int n = next[r.kind] ?? 0;
       next[r.kind] = n + 1;
       out.add(r.copyWith(id: ReminderIds.baseFor(r.kind) + n));
@@ -1107,6 +1159,7 @@ class ReminderStore {
         programmeOn || (activeProg?.progress.reminderEnabled ?? false);
     return ReminderSettings(
       masterOn: masterOn,
+      journeys: Journeys.reminders(),
       pausedUntil: pausedUntil,
       dailyPrayerMinute: dailyPrayerOn ? dailyPrayerMinute : null,
       scriptureMinute: scriptureOn ? scriptureMinute : null,
@@ -1174,6 +1227,7 @@ class ReminderStore {
       AppStorage.setFlag(k, false);
     }
     setNovena(null);
+    Journeys.allRemindersOff();
     setOneOffs(<OneOffReminder>[]);
     PersonalDates.allRemindersOff();
   }
