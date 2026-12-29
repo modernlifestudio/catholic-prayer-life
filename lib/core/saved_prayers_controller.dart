@@ -1,3 +1,4 @@
+import '../data/prayer_collections.dart';
 import 'package:flutter/material.dart';
 
 import '../data/prayer_repository.dart';
@@ -8,7 +9,11 @@ class SavedPrayersController extends ChangeNotifier {
   SavedPrayersController({
     List<SavedPrayer> initial = const <SavedPrayer>[],
     this.onChanged,
-  }) : _saved = List<SavedPrayer>.of(initial);
+  }) : _saved = List<SavedPrayer>.of(initial) {
+    _known = <String>{for (final SavedPrayer s in initial) s.identity};
+  }
+
+  late Set<String> _known;
 
   final List<SavedPrayer> _saved;
 
@@ -17,7 +22,13 @@ class SavedPrayersController extends ChangeNotifier {
 
   @override
   void notifyListeners() {
+    final Set<String> now = <String>{
+      for (final SavedPrayer s in _saved) s.identity,
+    };
+    final Set<String> removed = _known.difference(now);
+    _known = now;
     onChanged?.call(saved);
+    PrayerCollections.forget(removed);
     super.notifyListeners();
   }
 
@@ -56,6 +67,7 @@ class SavedPrayersController extends ChangeNotifier {
     _saved
       ..clear()
       ..addAll(saved);
+    _known = <String>{for (final SavedPrayer s in saved) s.identity};
     super.notifyListeners();
   }
 

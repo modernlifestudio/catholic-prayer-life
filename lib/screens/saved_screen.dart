@@ -1,3 +1,7 @@
+import '../widgets/practice_170.dart';
+import '../data/prayer_collections.dart';
+import '../core/strings_170.dart';
+import 'prayer_collections_screen.dart';
 import 'package:flutter/material.dart';
 import '../data/store_links.dart';
 import '../data/unlock_moments.dart';
@@ -487,9 +491,24 @@ class _SavedScreenState extends State<SavedScreen> {
     );
   }
 
+  Widget _collectionsEntry() => Padding(
+    padding: const EdgeInsets.only(bottom: AppSpacing.gap8),
+    child: Entry170(
+      key: const Key('collections-card'),
+      title: S170.t('collections'),
+      subtitle: S170.t('collectionsSub'),
+      locked: !Entitlement.instance.isComplete,
+      onTap: () => Navigator.of(
+        context,
+        rootNavigator: true,
+      ).push(PrayerCollectionsScreen.route()),
+    ),
+  );
+
   List<Widget> _prayerList() {
     if (_prayers.isEmpty) {
       return <Widget>[
+        if (PrayerCollections.load().isNotEmpty) _collectionsEntry(),
         _emptyState(
           lead: AppStrings.emptyPrayersLead,
           body: AppStrings.emptyPrayersBody,
@@ -499,6 +518,7 @@ class _SavedScreenState extends State<SavedScreen> {
     }
 
     return <Widget>[
+      _collectionsEntry(),
       for (int i = 0; i < _prayers.length; i++) _savedRow(_prayers[i], i),
       _swipeHint(),
     ];

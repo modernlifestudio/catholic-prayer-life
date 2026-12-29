@@ -1,3 +1,5 @@
+import '../core/strings_170.dart';
+import '../screens/prayer_collections_screen.dart';
 import 'package:flutter/material.dart';
 import '../data/unlock_moments.dart';
 import 'package:flutter/services.dart';
@@ -100,6 +102,22 @@ class _PrayerToolsState extends State<PrayerTools> {
                       semanticLabel: S123.t('paidOnly'),
                     ),
               label: Text(S12.t(note == null ? 'addNote' : 'editNote'), style: link),
+            ),
+            TextButton.icon(
+              key: const Key('prayer-add-collection'),
+              style: TextButton.styleFrom(
+                padding: EdgeInsets.zero,
+                minimumSize: const Size(48, 48),
+              ),
+              onPressed: () => showAddToCollection(context, widget.original),
+              icon: Icon(
+                Entitlement.instance.isComplete
+                    ? Icons.library_add_outlined
+                    : Icons.lock_outline,
+                size: 18,
+                color: AppColors.gilt,
+              ),
+              label: Text(S170.t('addToCollection'), style: link),
             ),
           ],
         ),

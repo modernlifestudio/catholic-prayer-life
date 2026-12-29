@@ -1,3 +1,4 @@
+import 'screens/prayer_collections_screen.dart';
 import 'dart:async';
 
 import 'package:flutter/material.dart';
@@ -344,6 +345,7 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
           'journey' => PrayerJourneyScreen.route(),
           'examen' => ExamenScreen.route(),
           'learn-by-heart' => LearnPrayersScreen.route(),
+          'collections' => PrayerCollectionsScreen.route(),
           'my-routines' => CustomRoutinesScreen.route(),
           String slug when slug.startsWith('my-routines/') =>
             CustomRoutinePlayerRoute.route(slug.substring('my-routines/'.length)),
