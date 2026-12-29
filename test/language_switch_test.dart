@@ -1,5 +1,6 @@
 import 'dart:io';
 
+import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -15,16 +16,20 @@ void main() {
     SharedPreferences.setMockInitialValues(<String, Object>{});
     await AppStorage.init();
     PrayerRepository.install(
-      BookCorpus.parse(File('assets/data/book_prayers.json').readAsStringSync()),
+      BookCorpus.parse(
+        File('assets/data/book_prayers.json').readAsStringSync(),
+      ),
     );
   });
   tearDownAll(PrayerRepository.resetInstalled);
 
-  testWidgets('changing the app language updates Today without a restart', (
+  testWidgets('changing the app language updates Pray without a restart', (
     WidgetTester tester,
   ) async {
     AppStorage.setUiLanguage('en');
     await tester.pumpWidget(const CatholicPrayerApp());
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const Key('tab-1')));
     await tester.pumpAndSettle();
     final String en = V12.t('hub_family');
     expect(find.text(en), findsWidgets);

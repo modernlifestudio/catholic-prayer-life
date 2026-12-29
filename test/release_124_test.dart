@@ -4,6 +4,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 
+import 'package:catholic_prayer/core/strings_130.dart';
+import 'package:catholic_prayer/screens/pray_tab_screen.dart';
 import 'package:catholic_prayer/core/strings_124.dart';
 import 'package:catholic_prayer/core/ui_copy.dart';
 import 'package:catholic_prayer/data/app_storage.dart';
@@ -194,12 +196,12 @@ void main() {
   group('Today', () {
     for (final String lang in _langs) {
       testWidgets(
-        '[$lang] More opens Find; the date opens the Catholic calendar',
+        '[$lang] Pray More shows the library; the date opens the Catholic calendar',
         (WidgetTester tester) async {
           UiCopy.debugSystemCode = lang;
           await _tall(tester);
           await tester.pumpWidget(
-            MaterialApp(home: TodayScreen(now: DateTime(2026, 12, 11, 9))),
+            MaterialApp(home: PrayScreen(now: DateTime(2026, 12, 11, 9))),
           );
           await tester.pump();
           final Finder more = find.byKey(const Key('today-needs-more'));
@@ -210,9 +212,35 @@ void main() {
           );
           await tester.tap(more);
           await tester.pumpAndSettle();
-          expect(find.byType(FindScreen), findsOneWidget);
-          Navigator.of(tester.element(find.byType(FindScreen))).pop();
-          await tester.pumpAndSettle();
+          final Finder library = find.descendant(
+            of: find.byType(PrayScreen),
+            matching: find.byType(PrayerLibrarySection),
+          );
+          expect(library, findsOneWidget);
+          expect(
+            find.descendant(
+              of: library,
+              matching: find.text(S130.t('library')),
+            ),
+            findsWidgets,
+          );
+          final double top = tester.getTopLeft(library).dy;
+          expect(top, greaterThanOrEqualTo(0));
+          expect(
+            top,
+            lessThan(
+              tester.view.physicalSize.height / tester.view.devicePixelRatio,
+            ),
+          );
+          expect(find.byType(FindScreen), findsNothing);
+
+          await tester.pumpWidget(const SizedBox.shrink());
+          await tester.pumpWidget(
+            MaterialApp(home: TodayScreen(now: DateTime(2026, 12, 11, 9))),
+          );
+          await tester.pump();
+          expect(find.byKey(const Key('today-focus-card')), findsOneWidget);
+          expect(find.byKey(const Key('today-needs-more')), findsNothing);
 
           final Finder date = find.byKey(const Key('today-date'));
           expect(date, findsOneWidget);
@@ -242,7 +270,10 @@ void main() {
         joseph.sections.expand((DevotionSection s) => s.paragraphs).join(' '),
         contains('To thee, O blessed Joseph'),
       );
-      expect(Devotions.ofKind(DevotionKind.novena).length, greaterThanOrEqualTo(5));
+      expect(
+        Devotions.ofKind(DevotionKind.novena).length,
+        greaterThanOrEqualTo(5),
+      );
       final List<Devotion> saints = Devotions.ofKind(DevotionKind.saint);
       expect(
         saints.map((Devotion d) => d.id),

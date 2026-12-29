@@ -9,6 +9,7 @@ import '../core/strings_125.dart';
 import '../data/spiritual_days.dart';
 import '../models/intention.dart';
 import '../screens/candle_sanctuary_screen.dart';
+import '../screens/main_shell.dart';
 import 'eyebrow_label.dart';
 
 /// The name of the intention a candle was most recently lit for on [now]'s
@@ -46,6 +47,8 @@ class CandleSanctuaryHero extends StatelessWidget {
       context,
       rootNavigator: true,
     ).push(CandleSanctuaryScreen.route(now: now));
+    // Show the candle just lit, on every tab that displays it.
+    MainShell.tabRefresh.value++;
   }
 
   @override

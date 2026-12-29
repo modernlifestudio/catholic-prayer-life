@@ -1,8 +1,10 @@
 import 'dart:io';
 
 import 'package:flutter/services.dart';
+import 'package:flutter/foundation.dart' show Key;
 import 'package:flutter_test/flutter_test.dart';
 
+import 'package:catholic_prayer/core/strings_130.dart';
 import 'package:catholic_prayer/core/app_strings.dart';
 import 'package:catholic_prayer/data/book_corpus.dart';
 import 'package:catholic_prayer/data/prayer_repository.dart';
@@ -26,7 +28,9 @@ Future<void> pushLink(WidgetTester tester, String location) async {
 void main() {
   setUpAll(() {
     PrayerRepository.install(
-      BookCorpus.parse(File('assets/data/book_prayers.json').readAsStringSync()),
+      BookCorpus.parse(
+        File('assets/data/book_prayers.json').readAsStringSync(),
+      ),
     );
   });
   tearDownAll(PrayerRepository.resetInstalled);
@@ -60,7 +64,9 @@ void main() {
   ) async {
     tester.binding.platformDispatcher.defaultRouteNameTestValue =
         'catholicprayerlife://need/grief';
-    addTearDown(tester.binding.platformDispatcher.clearDefaultRouteNameTestValue);
+    addTearDown(
+      tester.binding.platformDispatcher.clearDefaultRouteNameTestValue,
+    );
     await tester.pumpWidget(const CatholicPrayerApp());
     await tester.pumpAndSettle();
     expect(find.text('Times of Loss'), findsOneWidget);
@@ -70,10 +76,13 @@ void main() {
     WidgetTester tester,
   ) async {
     tester.binding.platformDispatcher.defaultRouteNameTestValue = '/settings/x';
-    addTearDown(tester.binding.platformDispatcher.clearDefaultRouteNameTestValue);
+    addTearDown(
+      tester.binding.platformDispatcher.clearDefaultRouteNameTestValue,
+    );
     await tester.pumpWidget(const CatholicPrayerApp());
     await tester.pumpAndSettle();
     expect(tester.takeException(), isNull);
-    expect(find.text(AppStrings.secPotd), findsOneWidget);
+    expect(find.byKey(const Key('today-focus-card')), findsOneWidget);
+    expect(find.text(S130.t('todaysPrayer')), findsOneWidget);
   });
 }
