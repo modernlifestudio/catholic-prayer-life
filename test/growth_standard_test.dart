@@ -29,6 +29,8 @@ import 'package:catholic_prayer/screens/saint_screen.dart';
 import 'package:catholic_prayer/screens/settings_screen.dart';
 import 'package:catholic_prayer/v12/extras.dart';
 import 'package:catholic_prayer/widgets/contextual_notification_banner.dart';
+import 'package:catholic_prayer/data/personalisation.dart';
+import 'helpers/onboarding_130.dart';
 
 Future<void> pushLink(WidgetTester tester, String location) async {
   final ByteData message = const JSONMethodCodec().encodeMethodCall(
@@ -191,7 +193,7 @@ void main() {
     });
   });
 
-  group('notification invitation: global cooldown, limits, no onboarding dialog', () {
+  group('notification invitation: global cooldown, limits, onboarding permission', () {
     const NotificationPromptPlacement a =
         NotificationPromptPlacement.firstPrayerCompleted;
     const NotificationPromptPlacement b =
@@ -273,37 +275,47 @@ void main() {
           findsNothing);
     });
 
-    testWidgets('onboarding "Remind me" saves the time and never asks iOS', (
+    testWidgets('onboarding "Remind me" saves the time and asks iOS then', (
       WidgetTester tester,
     ) async {
       NotificationService.instance.debugFakePlatform(granted: false);
-      await tester.pumpWidget(
-        MaterialApp(
-          home: OnboardingFlow(count: PrayerRepository.uniquePrayerCount),
-        ),
+      await openOnboarding(tester);
+      await goToOnboardingReminder(
+        tester,
+        onStep: (String step) {
+          expect(NotificationPrompts.lastAskedAt, isNull, reason: step);
+          expect(NotificationPrompts.recordedState,
+              NotificationPermissionState.notDetermined, reason: step);
+        },
       );
-      await tester.pumpAndSettle();
-      await tester.ensureVisible(find.byKey(const Key('onboarding-next-1')));
-      await tester.pumpAndSettle();
-      await tester.tap(find.byKey(const Key('onboarding-next-1')));
-      await tester.pumpAndSettle();
-      await tester.tap(find.byKey(const Key('onboarding-next-2')));
-      await tester.pumpAndSettle();
-      await tester.tap(find.byKey(const Key('onboarding-remind')));
-      await tester.pumpAndSettle();
-      expect(AppStorage.reminderTime, isNotNull);
+      await tapOnboarding(tester, 'onboarding-when-lunch');
+      // Choosing a time only selects it; saving asks for permission.
+      expect(NotificationPrompts.lastAskedAt, isNull);
+      await tapOnboarding(tester, 'onboarding-remind');
+      expect(AppStorage.reminderTime, const TimeOfDay(hour: 12, minute: 30));
+      expect(Personalisation.prayWhen, 'lunch');
+      // Declining the system permission keeps the time but leaves it off.
       expect(AppStorage.dailyOn, isFalse);
       expect(NotificationPrompts.reminderOptedInAtOnboarding, isTrue);
-      expect(NotificationPrompts.lastAskedAt, isNull);
+      expect(NotificationPrompts.lastAskedAt, isNotNull);
       expect(NotificationPrompts.recordedState,
-          NotificationPermissionState.notDetermined);
+          NotificationPermissionState.denied);
+      expect(AppAnalytics.countOf('notification_permission_requested'), 1);
       expect(find.byType(AlertDialog), findsNothing);
+      await tester.pump(const Duration(seconds: 21));
+      await dismissOnboardingOffer(tester);
+      expect(find.byType(OnboardingFlow), findsNothing);
     });
 
-    test('onboarding source never calls the permission request', () {
+    test('onboarding source asks permission only when saving the reminder time', () {
       final String src =
           File('lib/screens/onboarding_screen.dart').readAsStringSync();
-      expect(src.contains('requestPermission'), isFalse);
+      final int start = src.indexOf('Future<void> _saveWhen()');
+      final int end = src.indexOf('Future<void> _notNow()');
+      expect(start, greaterThanOrEqualTo(0));
+      expect(end, greaterThan(start));
+      expect('requestPermission'.allMatches(src).length, 1);
+      expect(src.substring(start, end).contains('requestPermission'), isTrue);
       expect(src.contains('ensurePermission'), isFalse);
     });
   });

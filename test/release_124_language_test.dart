@@ -12,6 +12,8 @@ import 'package:catholic_prayer/data/app_storage.dart';
 import 'package:catholic_prayer/data/book_corpus.dart';
 import 'package:catholic_prayer/data/prayer_repository.dart';
 import 'package:catholic_prayer/screens/onboarding_screen.dart';
+import 'package:catholic_prayer/core/strings_130.dart';
+import 'helpers/onboarding_130.dart';
 
 const Map<String, String> _names = <String, String>{
   'en': 'English',
@@ -84,12 +86,12 @@ void main() {
     await tester.pumpAndSettle();
     expect(_style(tester, 'fr')?.decoration, TextDecoration.underline);
     expect(_style(tester, 'en')?.decoration, TextDecoration.none);
-    expect(find.text(S128.t('obFirstTitle')), findsOneWidget);
+    expect(find.text(S130.t('firstTitle')), findsOneWidget);
     expect(AppStorage.uiLanguage, isNull);
   });
 
   for (final String code in _names.keys) {
-    testWidgets('[$code] tapping switches all 3 screens live and is saved', (
+    testWidgets('[$code] tapping switches all 5 screens live and is saved', (
       WidgetTester tester,
     ) async {
       UiCopy.debugSystemCode = code == 'en' ? 'it' : 'en';
@@ -101,27 +103,43 @@ void main() {
       expect(AppStorage.uiLanguage, code);
       expect(UiCopy.code, code);
       expect(_style(tester, code)?.decoration, TextDecoration.underline);
-      expect(find.text(strings128[code]!['obFirstTitle']!), findsOneWidget);
+      expect(find.text(strings130[code]!['firstTitle']!), findsOneWidget);
       expect(
         find.descendant(
-          of: find.byKey(const Key('onboarding-light')),
-          matching: find.text(strings128[code]!['obLight']!),
+          of: find.byKey(const Key('onboarding-pray')),
+          matching: find.text(strings130[code]!['prayWithMe']!),
         ),
         findsOneWidget,
       );
+      expect(find.text(strings128[code]!['obPrayer']!), findsOneWidget);
       expect(find.text(strings123[code]!['obSkip']!), findsOneWidget);
 
-      await tester.ensureVisible(find.byKey(const Key('onboarding-next-1')));
-
-      await tester.pumpAndSettle();
-
-      await tester.tap(find.byKey(const Key('onboarding-next-1')));
-      await tester.pumpAndSettle();
-      expect(find.text(strings123[code]!['ob2Title']!), findsOneWidget);
-      await tester.tap(find.byKey(const Key('onboarding-next-2')));
-      await tester.pumpAndSettle();
-      expect(find.text(strings123[code]!['ob3Title']!), findsOneWidget);
-      expect(find.text(strings123[code]!['obRemindYes']!), findsOneWidget);
+      const Map<String, List<String>> expected = <String, List<String>>{
+        'onboarding-page-1': <String>['firstTitle', 'firstBody'],
+        'onboarding-heart': <String>['heartTitle', 'heart_peace'],
+        'onboarding-time-of-day': <String>['timeTitle', 'time_morning'],
+        'onboarding-prayer-type': <String>['typeTitle', 'type_short'],
+        'onboarding-when': <String>[
+          'whenTitle',
+          'whenBody',
+          'when_breakfast',
+          'saveTime',
+          'notNow',
+        ],
+      };
+      final List<String> seen = <String>[];
+      await goToOnboardingReminder(
+        tester,
+        onStep: (String step) {
+          seen.add(step);
+          for (final String key in expected[step]!) {
+            expect(find.text(strings130[code]![key]!), findsOneWidget,
+                reason: '$code $step $key');
+          }
+        },
+      );
+      expect(seen, expected.keys.toList());
+      expect(AppStorage.uiLanguage, code);
       expect(tester.takeException(), isNull);
     });
   }
@@ -140,6 +158,6 @@ void main() {
     await tester.pumpWidget(_app());
     await tester.pumpAndSettle();
     expect(_style(tester, 'pt')?.decoration, TextDecoration.underline);
-    expect(find.text(strings128['pt']!['obFirstTitle']!), findsOneWidget);
+    expect(find.text(strings130['pt']!['firstTitle']!), findsOneWidget);
   });
 }

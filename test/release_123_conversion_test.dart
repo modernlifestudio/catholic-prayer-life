@@ -17,6 +17,8 @@ import 'package:catholic_prayer/widgets/paywall_sheet.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:catholic_prayer/data/personalisation.dart';
+import 'helpers/onboarding_130.dart';
 
 const List<String> _langs = <String>['en', 'es', 'fr', 'pt', 'it'];
 
@@ -332,23 +334,32 @@ void main() {
       testWidgets('[$l] a prayer and the first candle come before Complete', (WidgetTester tester) async {
         UiCopy.debugSystemCode = l;
         _phone(tester, const Size(375, 667));
-        await tester.pumpWidget(MaterialApp(home: OnboardingFlow(count: PrayerRepository.uniquePrayerCount)));
-        await tester.pumpAndSettle();
+        await openOnboarding(tester);
         expect(find.text(S128.t('obPrayer')), findsOneWidget);
         expect(find.textContaining('Complete'), findsNothing);
         expect(find.textContaining('£'), findsNothing);
         expect(find.byKey(const Key('onboarding-skip')), findsOneWidget);
-        await tester.ensureVisible(find.byKey(const Key('onboarding-light')));
-        await tester.tap(find.byKey(const Key('onboarding-light')));
-        await tester.pumpAndSettle();
+        await tapOnboarding(tester, 'onboarding-pray');
         expect(find.byKey(const Key('onboarding-lit')), findsOneWidget);
+        expect(Personalisation.firstPrayerDone, isTrue);
         expect(SpiritualDays.load().length, 1);
         expect(tester.takeException(), isNull);
-        await tester.ensureVisible(find.byKey(const Key('onboarding-continue')));
-        await tester.tap(find.byKey(const Key('onboarding-continue')));
-        await tester.pumpAndSettle();
-        expect(find.byKey(const Key('onboarding-page-2')), findsOneWidget);
-        expect(find.byKey(const Key('onboarding-see')), findsOneWidget);
+        await tapOnboarding(tester, 'onboarding-continue');
+        expect(find.byKey(const Key('onboarding-heart')), findsOneWidget);
+        await tapOnboarding(tester, 'onboarding-heart-peace');
+        expect(find.byKey(const Key('onboarding-time-of-day')), findsOneWidget);
+        await tapOnboarding(tester, 'onboarding-time-morning');
+        expect(find.byKey(const Key('onboarding-prayer-type')), findsOneWidget);
+        await tapOnboarding(tester, 'onboarding-type-short');
+        expect(find.byKey(const Key('onboarding-when')), findsOneWidget);
+        expect(find.textContaining('Complete'), findsNothing);
+        expect(find.textContaining('£'), findsNothing);
+        expectNoOnboardingOffer();
+        await tapOnboarding(tester, 'onboarding-not-now');
+        expect(find.byType(PaywallSheet), findsOneWidget);
+        await tester.pump(const Duration(seconds: 21));
+        await tapOnboarding(tester, 'paywall-dismiss');
+        expect(find.byType(PaywallSheet), findsNothing);
         expect(tester.takeException(), isNull);
       });
     }

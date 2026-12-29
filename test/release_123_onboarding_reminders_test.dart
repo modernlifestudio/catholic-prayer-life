@@ -15,6 +15,11 @@ import 'package:catholic_prayer/screens/onboarding_screen.dart';
 import 'package:catholic_prayer/widgets/save_heart_button.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:catholic_prayer/core/entitlement.dart';
+import 'package:catholic_prayer/core/strings_130.dart';
+import 'package:catholic_prayer/data/notification_prompts.dart';
+import 'package:catholic_prayer/data/personalisation.dart';
+import 'helpers/onboarding_130.dart';
 
 const List<String> _langs = <String>['en', 'es', 'fr', 'pt', 'it'];
 
@@ -60,7 +65,7 @@ void main() {
   group('onboarding', () {
     for (final String lang in _langs) {
       testWidgets(
-        '[$lang] Start praying leads, free copy is honest, 3 screens and a reminder explainer',
+        '[$lang] a prayer leads, then three questions and a chosen reminder time',
         (WidgetTester tester) async {
           UiCopy.debugSystemCode = lang;
           final int count = PrayerRepository.uniquePrayerCount;
@@ -70,35 +75,42 @@ void main() {
           await tester.pumpAndSettle();
 
           expect(find.byKey(const Key('onboarding-page-1')), findsOneWidget);
-          // 1.2.3: a prayer and the first candle lead; Complete waits.
-          expect(find.byKey(const Key('onboarding-light')), findsOneWidget);
+          // 1.3.0: a guided prayer and the first candle lead; offers wait.
+          expect(find.byKey(const Key('onboarding-pray')), findsOneWidget);
+          expect(find.byKey(const Key('onboarding-continue')), findsNothing);
+          expect(find.byKey(const Key('onboarding-lit')), findsNothing);
           expect(find.text(S128.t('obPrayer')), findsOneWidget);
           expect(AppStrings.onboardBody(count), contains('$count'));
           expect(find.textContaining('£'), findsNothing);
           expect(find.byKey(const Key('onboarding-skip')), findsOneWidget);
           expect(find.byKey(const Key('onboarding-dots')), findsOneWidget);
 
-          await tester.ensureVisible(find.byKey(const Key('onboarding-next-1')));
-
-          await tester.pumpAndSettle();
-
-          await tester.tap(find.byKey(const Key('onboarding-next-1')));
-          await tester.pumpAndSettle();
-          expect(find.byKey(const Key('onboarding-page-2')), findsOneWidget);
-          expect(find.text(S123.t('ob2Title')), findsOneWidget);
-          expect(find.byKey(const Key('onboarding-see')), findsOneWidget);
-          expect(find.text(AppStrings.onboardBody(count)), findsOneWidget);
-          expect(
-            find.descendant(
-              of: find.byKey(const Key('onboarding-start')),
-              matching: find.text(AppStrings.onboardStart),
-            ),
-            findsOneWidget,
+          const Map<String, String> titles = <String, String>{
+            'onboarding-page-1': 'firstTitle',
+            'onboarding-heart': 'heartTitle',
+            'onboarding-time-of-day': 'timeTitle',
+            'onboarding-prayer-type': 'typeTitle',
+            'onboarding-when': 'whenTitle',
+          };
+          final List<String> seen = <String>[];
+          await goToOnboardingReminder(
+            tester,
+            onStep: (String step) {
+              seen.add(step);
+              expect(find.byKey(Key(step)), findsOneWidget, reason: step);
+              expect(find.text(strings130[lang]![titles[step]!]!), findsOneWidget,
+                  reason: '$lang $step');
+              expect(find.textContaining('£'), findsNothing, reason: step);
+              expect(find.byKey(const Key('onboarding-skip')), findsOneWidget);
+              expectNoOnboardingOffer(step);
+              expect(NotificationPrompts.lastAskedAt, isNull, reason: step);
+            },
           );
-
-          await tester.tap(find.byKey(const Key('onboarding-next-2')));
-          await tester.pumpAndSettle();
-          expect(find.byKey(const Key('onboarding-page-3')), findsOneWidget);
+          expect(seen, titles.keys.toList());
+          expect(Personalisation.firstPrayerDone, isTrue);
+          expect(Personalisation.heart, 'peace');
+          expect(Personalisation.timeOfDay, 'morning');
+          expect(Personalisation.prayerType, 'short');
           expect(
             find.byKey(const Key('onboarding-reminder-explainer')),
             findsOneWidget,
@@ -122,20 +134,17 @@ void main() {
 
     testWidgets('Not now leaves reminders off', (WidgetTester tester) async {
       NotificationService.instance.debugFakePlatform(granted: true);
-      await tester.pumpWidget(
-        MaterialApp(
-          home: OnboardingFlow(count: PrayerRepository.uniquePrayerCount),
-        ),
-      );
-      await tester.pumpAndSettle();
-      await tester.ensureVisible(find.byKey(const Key('onboarding-next-1')));
-      await tester.pumpAndSettle();
-      await tester.tap(find.byKey(const Key('onboarding-next-1')));
-      await tester.pumpAndSettle();
-      await tester.tap(find.byKey(const Key('onboarding-next-2')));
-      await tester.pumpAndSettle();
-      await tester.tap(find.byKey(const Key('onboarding-not-now')));
-      await tester.pumpAndSettle();
+      Entitlement.instance.debugSet(complete: false, price: '£4.99');
+      addTearDown(Entitlement.instance.debugReset);
+      await openOnboarding(tester);
+      await goToOnboardingReminder(tester);
+      await tapOnboarding(tester, 'onboarding-not-now');
+      expect(AppStorage.dailyOn, isFalse);
+      expect(NotificationPrompts.reminderOptedInAtOnboarding, isFalse);
+      expect(NotificationPrompts.lastAskedAt, isNull);
+      expect(NotificationService.instance.debugScheduled, isEmpty);
+      await dismissOnboardingOffer(tester);
+      expect(find.byType(OnboardingFlow), findsNothing);
       expect(AppStorage.dailyOn, isFalse);
     });
   });

@@ -23,6 +23,7 @@ import 'package:catholic_prayer/screens/settings_screen.dart';
 import 'package:catholic_prayer/screens/onboarding_screen.dart';
 import 'package:catholic_prayer/widgets/paywall_sheet.dart';
 import 'package:catholic_prayer/widgets/upgrade_prompt_dialog.dart';
+import 'helpers/onboarding_130.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -414,36 +415,39 @@ void main() {
     });
 
     testWidgets(
-      'welcome leads with Start praying; the unlock is a quiet link, no price',
+      'welcome leads with a prayer; the unlock waits until onboarding is done',
       (WidgetTester tester) async {
         final int count = PrayerRepository.uniquePrayerCount;
-        await tester.pumpWidget(
-          MaterialApp(home: OnboardingFlow(count: count)),
-        );
-        await tester.pumpAndSettle();
+        Entitlement.instance.debugSet(complete: false, price: '£4.99');
+        await openOnboarding(tester);
         expect(find.byKey(const Key('onboarding')), findsOneWidget);
-        // 1.2.3: screen 1 is a prayer and the first candle, no price.
+        // 1.3.0: screen 1 is a prayer and the first candle, no price.
         expect(find.textContaining('£'), findsNothing);
-        await tester.ensureVisible(find.byKey(const Key('onboarding-next-1')));
-        await tester.pumpAndSettle();
-        await tester.tap(find.byKey(const Key('onboarding-next-1')));
-        await tester.pumpAndSettle();
-        expect(find.text(AppStrings.onboardBody(count)), findsOneWidget);
-        expect(find.byKey(const Key('onboarding-start')), findsOneWidget);
-        expect(
-          find.descendant(
-            of: find.byKey(const Key('onboarding-start')),
-            matching: find.text(AppStrings.onboardStart),
-          ),
-          findsOneWidget,
+        expect(find.byKey(const Key('onboarding-prayer')), findsOneWidget);
+        await goToOnboardingReminder(
+          tester,
+          onStep: (String step) {
+            // No payment before the prayer, questions and reminder choice.
+            expect(find.textContaining('£'), findsNothing, reason: step);
+            expect(
+              find.text(AppStrings.unlockAllOnce(count, '£4.99')),
+              findsNothing,
+              reason: step,
+            );
+            expectNoOnboardingOffer(step);
+            expect(find.byKey(const Key('onboarding-skip')), findsOneWidget);
+          },
         );
-        // No payment on the first screen.
-        expect(find.textContaining('£'), findsNothing);
+        await tapOnboarding(tester, 'onboarding-not-now');
+        expect(find.byType(PaywallSheet), findsOneWidget);
         expect(
           find.text(AppStrings.unlockAllOnce(count, '£4.99')),
-          findsNothing,
+          findsOneWidget,
         );
-        expect(find.byKey(const Key('onboarding-skip')), findsOneWidget);
+        expect(find.byKey(const Key('paywall-dismiss')), findsOneWidget);
+        await tester.pump(const Duration(seconds: 21));
+        await tapOnboarding(tester, 'paywall-dismiss');
+        expect(find.byType(OnboardingFlow), findsNothing);
       },
     );
 
