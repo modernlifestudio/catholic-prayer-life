@@ -21,6 +21,7 @@ enum LinkKind {
   rosary,
   prayWithMe,
   paywall,
+  novenaCircle,
   saint,
 }
 
@@ -90,7 +91,44 @@ class DeepLinks {
   static String prayerPayload(String id) =>
       '${PrayerRepository.bookPayloadPrefix}$id';
 
+  /// Novena Circles invite: `circle/join?code=XXXXXXXXXX`, or `circle` for
+  /// the circles list. The code is kept as given (upper case).
+  static DeepLink? _circle(Uri uri, List<String> segments) {
+    final List<String> seg = <String>[
+      for (final String p in segments)
+        if (p.trim().isNotEmpty) p.trim().toLowerCase(),
+    ];
+    if (seg.isNotEmpty && seg.first == 'open') seg.removeAt(0);
+    if (seg.isEmpty || seg.first != 'circle') return null;
+    if (seg.length == 1) return const DeepLink(LinkKind.novenaCircle);
+    if (seg.length == 2 && seg[1] == 'join') {
+      final String code = (uri.queryParameters['code'] ?? '')
+          .toUpperCase()
+          .replaceAll(RegExp(r'[^A-Z0-9]'), '');
+      return DeepLink(LinkKind.novenaCircle, code.isEmpty ? null : code);
+    }
+    return null;
+  }
+
+  static List<String> _segments(Uri uri) {
+    final String s = uri.scheme.toLowerCase();
+    if (s == scheme) {
+      return <String>[if (uri.host.isNotEmpty) uri.host, ...uri.pathSegments];
+    } else if (s == 'https' || s == 'http') {
+      if (uri.host.toLowerCase() != 'modernlife.studio' &&
+          uri.host.toLowerCase() != 'www.modernlife.studio') {
+        return const <String>[];
+      }
+      return uri.pathSegments;
+    } else if (s.isEmpty) {
+      return uri.pathSegments;
+    }
+    return const <String>[];
+  }
+
   static DeepLink? parseUri(Uri uri) {
+    final DeepLink? circle = _circle(uri, _segments(uri));
+    if (circle != null) return circle;
     final String s = uri.scheme.toLowerCase();
     List<String> segments;
     if (s == scheme) {

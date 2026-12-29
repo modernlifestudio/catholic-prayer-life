@@ -54,6 +54,7 @@ import 'screens/journey_screen.dart';
 import 'data/journeys.dart';
 import 'novenas/novena_catalogue.dart';
 import 'screens/novena_catalogue_screen.dart';
+import 'screens/novena_circles_screen.dart';
 import 'screens/programmes_screen.dart';
 import 'screens/saint_screen.dart';
 import 'screens/scripture_screen.dart';
@@ -395,6 +396,8 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
         return PrayWithMeScreen.route();
       case LinkKind.paywall:
         return PaywallLinkScreen.route();
+      case LinkKind.novenaCircle:
+        return NovenaCirclesScreen.route(joinCode: link.slug);
       case LinkKind.find:
       case LinkKind.journal:
       case LinkKind.intentions:
@@ -443,6 +446,7 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
       case LinkKind.prayWithMe:
       case LinkKind.paywall:
       case LinkKind.saint:
+      case LinkKind.novenaCircle:
         break;
     }
   }

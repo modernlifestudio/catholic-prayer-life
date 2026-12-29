@@ -102,6 +102,11 @@ class PrivacyScreen extends StatelessWidget {
 
                     SizedBox(height: AppSpacing.gap16),
                     pricacyPolicyText(
+                      AppStrings.circlesPrivacy,
+                      AppStrings.circlesPrivacyText,
+                    ),
+                    SizedBox(height: AppSpacing.gap16),
+                    pricacyPolicyText(
                       AppStrings.thirdParty,
                       AppStrings.thirdPartyText,
                     ),

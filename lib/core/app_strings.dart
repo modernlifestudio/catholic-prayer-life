@@ -436,6 +436,7 @@ class AppStrings {
   static String get summaryText {
     final List<String> lines = _originalSummaryText.split('\n');
     if (lines.length > 1) lines[1] = '- ${EmailStrings.t('privacy')}';
+    lines.add('- $circlesSummary');
     return lines.join('\n');
   }
 
@@ -509,6 +510,18 @@ class AppStrings {
   static String get purchasesText => _legal(
     'purchasesText',
     "The App is sold through the Apple App Store (and, where available, other app stores). Payments are handled entirely by the store. We do not receive your name, address, or payment details. We may receive anonymous, aggregated sales and download reports from the store. The store's handling of your information is governed by its own privacy policy.",
+  );
+
+  static String get circlesSummary => _legal(
+    'circlesSummary',
+    "If you choose to start or join a Novena Circle, the circle keeps only the first name or initial you enter, an anonymous device ID and the days you mark as prayed, on our website, until you leave or the circle is deleted.",
+  );
+
+  /// Novena Circles (optional): what a circle stores on our website.
+  static String get circlesPrivacy => _legal('circlesPrivacy', "Novena Circles");
+  static String get circlesPrivacyText => _legal(
+    'circlesPrivacyText',
+    "Novena Circles are optional. If you start or join a circle, the App stores on our website, modernlife.studio, only the first name or initial you enter for the circle, an anonymous ID created on your device, a secret code that proves you are that member, the circle's novena and start date, and the days you mark as prayed in the circle. Other members of the circle can see your first name or initial and whether you have prayed each day. We do not ask for an account, email address or full name, and we do not use this information for advertising, analytics or tracking. Like any web request, connecting to the circle lets modernlife.studio see your device's IP address; the circle service uses it only to limit misuse and does not store it. You can leave a circle at any time, which deletes your name and prayed days from it; if the host leaves, the circle closes. Circles are deleted automatically about 30 days after their novena ends. If you never start or join a circle, none of this applies.",
   );
 
   static String get thirdParty => _legal('thirdParty', "Third-party services");

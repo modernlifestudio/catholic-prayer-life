@@ -9,6 +9,8 @@ import '../data/journeys.dart';
 import '../data/notification_service.dart';
 import '../data/reminder_plan.dart';
 import '../novenas/novena_catalogue.dart';
+import '../core/circle_strings.dart';
+import 'novena_circles_screen.dart';
 import '../novenas/novena_strings.dart';
 import '../widgets/app_card.dart';
 import '../widgets/eyebrow_label.dart';
@@ -106,6 +108,16 @@ class _NovenaCatalogueScreenState extends State<NovenaCatalogueScreen> {
                       ),
                       const SizedBox(height: 8),
                     ],
+                    ListTile(
+                      key: const Key('novena-circles-row'),
+                      contentPadding: EdgeInsets.zero,
+                      title: Text(CircleStrings.t('title')),
+                      subtitle: Text(CircleStrings.t('rowSub')),
+                      trailing: const Icon(Icons.chevron_right),
+                      onTap: () => Navigator.of(
+                        context,
+                      ).push(NovenaCirclesScreen.route()),
+                    ),
                     NovenaFeastReminderSwitch(
                       key: const Key('novena-all-feast-reminders'),
                     ),

@@ -19,6 +19,9 @@ import 'daily_prayer.dart';
 import 'guided_programmes.dart';
 import 'intention_reminders.dart';
 import 'journeys.dart';
+import 'novena_circles.dart';
+import 'spiritual_days.dart';
+import '../core/circle_strings.dart';
 import '../novenas/novena_catalogue.dart';
 import '../core/day_math.dart';
 import '../saintle/saintle_controller.dart';
@@ -32,7 +35,6 @@ import 'prayer_repository.dart';
 import 'reengagement.dart';
 import 'daily_use_l10n.dart';
 import 'examen.dart';
-import 'spiritual_days.dart';
 import '../core/strings_150.dart';
 import 'learn_prayers.dart';
 import '../core/strings_160.dart';
@@ -992,7 +994,7 @@ class ReminderPlanner {
   static bool _exempt(ReminderKind k) =>
       k == ReminderKind.oneOff || k == ReminderKind.trial;
 
-  static int _byTimeThenPriority(PlannedReminder a, PlannedReminder b) {
+  static int byTimeThenPriority(PlannedReminder a, PlannedReminder b) {
     final int t = a.when.compareTo(b.when);
     return t != 0 ? t : a.kind.index.compareTo(b.kind.index);
   }
@@ -1077,7 +1079,7 @@ class ReminderPlanner {
     final List<PlannedReminder> reserved = capped.where(reservedKind).toList();
     final List<PlannedReminder> rest =
         capped.where((PlannedReminder r) => !reservedKind(r)).toList()
-          ..sort(_byTimeThenPriority);
+          ..sort(byTimeThenPriority);
     final int room = budget.clamp(0, maxPending);
     // Keep the next few feast-start reminders even when daily reminders fill
     // the rolling schedule.
@@ -1097,7 +1099,7 @@ class ReminderPlanner {
       ...reserved.take(room),
       ...keptStarts,
       ...rest.take((room - reserved.length - keptStarts.length).clamp(0, room)),
-    ]..sort(_byTimeThenPriority);
+    ]..sort(byTimeThenPriority);
 
     // The journey reminder takes the place of the ordinary daily reminder
     // when both would arrive at the same moment, so only one is sent.
@@ -1157,8 +1159,76 @@ class ReminderPlanner {
       out.add(r.copyWith(id: startIds[startIndex++]));
       addedStart = true;
     }
-    if (addedStart) out.sort(_byTimeThenPriority);
-    return out;
+    if (addedStart) out.sort(byTimeThenPriority);
+    return NovenaCircleReminders.add(out, s, now, budget: budget);
+  }
+}
+
+/// Novena Circles daily reminders, ids 17000 to 17099.
+///
+/// One reminder a day for each circle whose reminder is on, at the novena
+/// reminder time, while the circle's novena is running and this member has
+/// not yet marked today as prayed. They follow the master switch and pauses,
+/// and never push the schedule past its budget.
+class NovenaCircleReminders {
+  const NovenaCircleReminders._();
+
+  static const int base = 17000;
+  static const int capacity = 15;
+  static const String payload = 'open:circle';
+
+  static List<PlannedReminder> add(
+    List<PlannedReminder> plan,
+    ReminderSettings s,
+    DateTime now, {
+    int budget = ReminderPlanner.maxPending,
+  }) {
+    if (!s.masterOn) return plan;
+    final List<CircleMembership> circles = NovenaCircles.reminderCircles(now);
+    if (circles.isEmpty) return plan;
+    final int minute = Journeys.reminderMinute;
+    final String today = SpiritualDays.dayKey(now);
+    final String me = NovenaCircles.deviceId();
+    final List<PlannedReminder> extra = <PlannedReminder>[];
+    final Set<String> days = <String>{};
+    for (int i = 0; i < ReminderPlanner.windowDays; i++) {
+      if (extra.length >= capacity) break;
+      final DateTime day = DateTime(now.year, now.month, now.day + i);
+      final DateTime at = DateTime(
+        day.year,
+        day.month,
+        day.day,
+        minute ~/ 60,
+        minute % 60,
+      );
+      if (!at.isAfter(now)) continue;
+      if (s.pausedUntil != null && !at.isAfter(s.pausedUntil!)) continue;
+      bool wanted = false;
+      for (final CircleMembership m in circles) {
+        final CircleState c = m.cached!;
+        if (c.finished(day) || c.notStarted(day)) continue;
+        if (SpiritualDays.dayKey(day) == today &&
+            (c.member(me)?.prayedOn(day) ?? false)) {
+          continue;
+        }
+        wanted = true;
+      }
+      if (!wanted || !days.add(SpiritualDays.dayKey(day))) continue;
+      extra.add(
+        PlannedReminder(
+          id: base + extra.length,
+          kind: ReminderKind.journey,
+          when: at,
+          title: CircleStrings.t('notifTitle'),
+          body: CircleStrings.t('notifBody'),
+          payload: payload,
+        ),
+      );
+    }
+    final int room = budget.clamp(0, ReminderPlanner.maxPending) - plan.length;
+    if (room <= 0) return plan;
+    return <PlannedReminder>[...plan, ...extra.take(room)]
+      ..sort(ReminderPlanner.byTimeThenPriority);
   }
 }
 

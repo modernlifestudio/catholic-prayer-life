@@ -4,6 +4,9 @@
 
 const Map<String, Map<String, String>> legalL10n = <String, Map<String, String>>{
   'es': <String, String>{
+    'circlesSummary': "Si decides crear un círculo de novena o unirte a uno, el círculo solo guarda el nombre o inicial que escribes, un ID anónimo del dispositivo y los días que marcas como rezados, en nuestra web, hasta que sales o se borra el círculo.",
+    'circlesPrivacy': "Círculos de novena",
+    'circlesPrivacyText': "Los círculos de novena son opcionales. Si creas un círculo o te unes a uno, la App guarda en nuestra web, modernlife.studio, solo el nombre o inicial que escribes para el círculo, un ID anónimo creado en tu dispositivo, un código secreto que demuestra que eres ese miembro, la novena y la fecha de inicio del círculo, y los días que marcas como rezados en el círculo. Los demás miembros del círculo pueden ver tu nombre o inicial y si has rezado cada día. No pedimos cuenta, correo electrónico ni nombre completo, y no usamos esta información para publicidad, analítica ni seguimiento. Como en cualquier solicitud web, conectarse al círculo permite a modernlife.studio ver la dirección IP de tu dispositivo; el servicio del círculo solo la usa para limitar abusos y no la guarda. Puedes salir de un círculo en cualquier momento, lo que borra tu nombre y tus días rezados; si sale el anfitrión, el círculo se cierra. Los círculos se borran automáticamente unos 30 días después de terminar su novena. Si nunca creas un círculo ni te unes a uno, nada de esto se aplica.",
     'privacyPageTitle': "Política de privacidad",
     'privacyPolicyText': "Política de privacidad – Catholic Prayer Life",
     'effective': "Fecha de entrada en vigor:",
@@ -59,6 +62,9 @@ const Map<String, Map<String, String>> legalL10n = <String, Map<String, String>>
     'preferWriteText': "El correo electrónico es la mejor forma de contactarnos. Leemos todos los mensajes y respondemos lo antes posible.",
   },
   'fr': <String, String>{
+    'circlesSummary': "Si vous choisissez de créer un cercle de neuvaine ou d’en rejoindre un, le cercle conserve uniquement le prénom ou l’initiale que vous saisissez, un identifiant anonyme de l’appareil et les jours marqués comme priés, sur notre site, jusqu’à ce que vous le quittiez ou que le cercle soit supprimé.",
+    'circlesPrivacy': "Cercles de neuvaine",
+    'circlesPrivacyText': "Les cercles de neuvaine sont facultatifs. Si vous créez un cercle ou en rejoignez un, l’App conserve sur notre site, modernlife.studio, uniquement le prénom ou l’initiale que vous saisissez pour le cercle, un identifiant anonyme créé sur votre appareil, un code secret prouvant que vous êtes ce membre, la neuvaine et la date de début du cercle, et les jours que vous marquez comme priés dans le cercle. Les autres membres du cercle peuvent voir votre prénom ou initiale et si vous avez prié chaque jour. Nous ne demandons ni compte, ni adresse e-mail, ni nom complet, et nous n’utilisons pas ces informations pour la publicité, l’analyse ou le suivi. Comme pour toute requête web, la connexion au cercle permet à modernlife.studio de voir l’adresse IP de votre appareil ; le service des cercles ne l’utilise que pour limiter les abus et ne la conserve pas. Vous pouvez quitter un cercle à tout moment, ce qui supprime votre nom et vos jours de prière ; si l’hôte le quitte, le cercle se ferme. Les cercles sont supprimés automatiquement environ 30 jours après la fin de leur neuvaine. Si vous ne créez ni ne rejoignez jamais de cercle, rien de tout cela ne s’applique.",
     'privacyPageTitle': "Politique de confidentialité",
     'privacyPolicyText': "Politique de confidentialité – Catholic Prayer Life",
     'effective': "Date d’entrée en vigueur :",
@@ -114,6 +120,9 @@ const Map<String, Map<String, String>> legalL10n = <String, Map<String, String>>
     'preferWriteText': "L’e-mail est le meilleur moyen de nous joindre. Nous lisons chaque message et répondons aussi vite que possible.",
   },
   'pt': <String, String>{
+    'circlesSummary': "Se optar por criar um círculo de novena ou entrar num, o círculo guarda apenas o primeiro nome ou inicial que escreve, um ID anónimo do dispositivo e os dias que marca como rezados, no nosso site, até sair ou o círculo ser apagado.",
+    'circlesPrivacy': "Círculos de novena",
+    'circlesPrivacyText': "Os círculos de novena são opcionais. Se criar um círculo ou entrar num, a App guarda no nosso site, modernlife.studio, apenas o primeiro nome ou inicial que escreve para o círculo, um ID anónimo criado no seu dispositivo, um código secreto que prova que é esse membro, a novena e a data de início do círculo, e os dias que marca como rezados no círculo. Os outros membros do círculo podem ver o seu primeiro nome ou inicial e se rezou em cada dia. Não pedimos conta, endereço de email nem nome completo, e não usamos esta informação para publicidade, análise ou rastreamento. Como em qualquer pedido web, ligar-se ao círculo permite ao modernlife.studio ver o endereço IP do seu dispositivo; o serviço dos círculos usa-o apenas para limitar abusos e não o guarda. Pode sair de um círculo a qualquer momento, o que apaga o seu nome e os dias rezados; se o anfitrião sair, o círculo é encerrado. Os círculos são apagados automaticamente cerca de 30 dias depois de a sua novena terminar. Se nunca criar nem entrar num círculo, nada disto se aplica.",
     'privacyPageTitle': "Política de privacidade",
     'privacyPolicyText': "Política de privacidade – Catholic Prayer Life",
     'effective': "Data de entrada em vigor:",
@@ -169,6 +178,9 @@ const Map<String, Map<String, String>> legalL10n = <String, Map<String, String>>
     'preferWriteText': "O e-mail é a melhor forma de nos contactar. Lemos todas as mensagens e respondemos o mais depressa possível.",
   },
   'it': <String, String>{
+    'circlesSummary': "Se scegli di creare un cerchio di novena o di unirti a uno, il cerchio conserva solo il nome o l’iniziale che inserisci, un ID anonimo del dispositivo e i giorni che segni come pregati, sul nostro sito, finché non lo lasci o il cerchio viene eliminato.",
+    'circlesPrivacy': "Cerchi di novena",
+    'circlesPrivacyText': "I cerchi di novena sono facoltativi. Se crei un cerchio o ti unisci a uno, l’App conserva sul nostro sito, modernlife.studio, solo il nome o l’iniziale che inserisci per il cerchio, un ID anonimo creato sul tuo dispositivo, un codice segreto che dimostra che sei quel membro, la novena e la data di inizio del cerchio, e i giorni che segni come pregati nel cerchio. Gli altri membri del cerchio possono vedere il tuo nome o iniziale e se hai pregato ogni giorno. Non chiediamo account, indirizzo email né nome completo e non usiamo queste informazioni per pubblicità, analisi o tracciamento. Come per qualsiasi richiesta web, il collegamento al cerchio permette a modernlife.studio di vedere l’indirizzo IP del tuo dispositivo; il servizio dei cerchi lo usa solo per limitare gli abusi e non lo conserva. Puoi lasciare un cerchio in qualsiasi momento, eliminando così il tuo nome e i giorni pregati; se lo lascia chi l’ha creato, il cerchio si chiude. I cerchi vengono eliminati automaticamente circa 30 giorni dopo la fine della loro novena. Se non crei né ti unisci mai a un cerchio, nulla di tutto questo si applica.",
     'privacyPageTitle': "Informativa sulla privacy",
     'privacyPolicyText': "Informativa sulla privacy – Catholic Prayer Life",
     'effective': "Data di entrata in vigore:",
