@@ -47,6 +47,8 @@ import 'screens/daily_prayer_screen.dart';
 import 'screens/prayer_journey_screen.dart';
 import 'screens/journey_screen.dart';
 import 'data/journeys.dart';
+import 'novenas/novena_catalogue.dart';
+import 'screens/novena_catalogue_screen.dart';
 import 'screens/programmes_screen.dart';
 import 'screens/saint_screen.dart';
 import 'screens/scripture_screen.dart';
@@ -306,6 +308,9 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
           _ => null,
         };
       case LinkKind.prayerJourney:
+        if (link.slug == NovenaCatalogue.routeId) {
+          return NovenaCatalogueScreen.route();
+        }
         final JourneyDefinition? journey = Journeys.byId(link.slug);
         if (journey == null) return null;
         return JourneyScreen.route(journey.id);
