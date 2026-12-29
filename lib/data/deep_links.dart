@@ -11,6 +11,7 @@ enum LinkKind {
   today,
   page,
   novena,
+  prayerJourney,
   prayer,
   programme,
   intention,
@@ -133,6 +134,13 @@ class DeepLinks {
     if (seg.isEmpty) return null;
     final String head = seg.first;
     switch (head) {
+      // 1.3.0: guided journeys. The single-segment 'journey' route is the
+      // earlier prayer journey and stays as it was.
+      case 'journeys':
+        if (seg.length == 2 && seg[1] == 'novena') {
+          return DeepLink(LinkKind.prayerJourney, seg[1]);
+        }
+        return null;
       case 'advent':
       case 'christmas':
         return const DeepLink(LinkKind.advent);

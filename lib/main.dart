@@ -43,6 +43,8 @@ import 'screens/routine_screen.dart';
 import 'screens/church_calendar_screen.dart';
 import 'screens/daily_prayer_screen.dart';
 import 'screens/prayer_journey_screen.dart';
+import 'screens/journey_screen.dart';
+import 'data/journeys.dart';
 import 'screens/programmes_screen.dart';
 import 'screens/saint_screen.dart';
 import 'screens/scripture_screen.dart';
@@ -298,6 +300,10 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
           'journey' => PrayerJourneyScreen.route(),
           _ => null,
         };
+      case LinkKind.prayerJourney:
+        final JourneyDefinition? journey = Journeys.byId(link.slug);
+        if (journey == null) return null;
+        return JourneyScreen.route(journey.id);
       case LinkKind.novena:
         final Devotion? d = Devotions.byId(link.slug ?? '');
         if (d == null) return null;
@@ -369,6 +375,7 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
       case LinkKind.need:
       case LinkKind.page:
       case LinkKind.novena:
+      case LinkKind.prayerJourney:
       case LinkKind.prayer:
       case LinkKind.programme:
       case LinkKind.intention:
