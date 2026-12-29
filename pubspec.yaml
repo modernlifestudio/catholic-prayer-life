@@ -84,6 +84,8 @@ flutter:
     - assets/audio/veni_sancte_spiritus.m4a
     - assets/audio/voice/manifest.json
     - assets/audio/voice/en/
+    # Guided audio narration and the silence between prayers.
+    - assets/audio/guided/
 
   fonts:
     # Serif for prayer text and titles. Sans is the system font.
