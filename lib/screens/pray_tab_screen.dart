@@ -1,3 +1,4 @@
+import '../widgets/journeys_section.dart';
 import '../widgets/app_search_field.dart';
 import '../core/strings_128.dart';
 import '../core/strings_130.dart';
@@ -90,6 +91,8 @@ class _PrayScreenState extends State<PrayScreen> {
                     key: const Key('pray-search'),
                     onTap: () => _openSearch(''),
                   ),
+                  const SizedBox(height: AppSpacing.gap24),
+                  JourneysSection(now: _injectedNow),
                   const SizedBox(height: AppSpacing.gap24),
                   EyebrowLabel(AppStrings.secNeeds),
                   const SizedBox(height: AppSpacing.gap8),

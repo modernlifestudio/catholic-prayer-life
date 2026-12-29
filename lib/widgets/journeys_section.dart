@@ -1,0 +1,118 @@
+import 'package:flutter/material.dart';
+
+import '../core/app_colors.dart';
+import '../core/app_refresh.dart';
+import '../core/app_text_styles.dart';
+import '../core/day_clock.dart';
+import '../core/journey_text.dart';
+import '../data/journeys.dart';
+import '../screens/journey_screen.dart';
+import 'app_card.dart';
+import 'eyebrow_label.dart';
+
+String journeyStatus(JourneyProgress p, DateTime now) {
+  final JourneyDefinition d = Journeys.byId(p.journeyId)!;
+  if (p.isComplete(d)) return JourneyStrings.t('completed');
+  final String day = JourneyStrings.t('dayOf', <Object>[
+    p.displayIndex(d, now) + 1,
+    d.length,
+  ]);
+  if (d.isBeforeStart(now)) {
+    return JourneyStrings.t('begins', <Object>[journeyDate(d.availableFrom!)]);
+  }
+  if (p.prayedOn(now)) {
+    return <String>[day, JourneyStrings.t('doneToday')].join(' · ');
+  }
+  if (d.isRestDay(now)) {
+    return <String>[day, JourneyStrings.t('rest')].join(' · ');
+  }
+  return day;
+}
+
+class JourneysSection extends StatelessWidget {
+  const JourneysSection({super.key, this.now});
+
+  final DateTime? now;
+
+  @override
+  Widget build(BuildContext context) {
+    return ListenableBuilder(
+      listenable: Listenable.merge(<Listenable>[
+        Journeys.changes,
+        DayClock.instance.tick,
+        AppRefresh.tick,
+      ]),
+      builder: (BuildContext context, _) {
+        final DateTime at = now ?? DayClock.instance.now();
+        return Column(
+          key: const Key('pray-journeys'),
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: <Widget>[
+            Semantics(
+              header: true,
+              child: EyebrowLabel(JourneyStrings.t('journeys')),
+            ),
+            const SizedBox(height: AppSpacing.gap8),
+            for (final JourneyDefinition d in Journeys.all)
+              _entry(context, d, at),
+          ],
+        );
+      },
+    );
+  }
+
+  Widget _entry(BuildContext context, JourneyDefinition d, DateTime now) {
+    final JourneyProgress? p = Journeys.progress(d.id);
+    String status;
+    if (p != null) {
+      status = journeyStatus(p, now);
+    } else if (d.isBeforeStart(now)) {
+      status = JourneyStrings.t('begins', <Object>[
+        journeyDate(d.availableFrom!),
+      ]);
+    } else {
+      status = JourneyStrings.t('free');
+    }
+    return Padding(
+      padding: EdgeInsets.only(
+        bottom: d == Journeys.all.last ? 0 : AppSpacing.gap8,
+      ),
+      child: Semantics(
+        button: true,
+        child: AppCard(
+          key: Key(['pray-journey', d.id].join('-')),
+          onTap: () => JourneyScreen.open(context, d.id),
+          child: Row(
+            children: <Widget>[
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: <Widget>[
+                    Text(
+                      JourneyText.resolve(d.title),
+                      style: AppTextStyles.rowTitle,
+                    ),
+                    const SizedBox(height: AppSpacing.gap4),
+                    Text(
+                      JourneyText.resolve(d.summary),
+                      style: AppTextStyles.secondary,
+                    ),
+                    const SizedBox(height: AppSpacing.gap6),
+                    Text(
+                      status,
+                      style: AppTextStyles.meta.copyWith(
+                        color: AppColors.inkSoft,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+              const SizedBox(width: AppSpacing.gap8),
+              Icon(Icons.chevron_right, color: AppColors.inkSoft),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}

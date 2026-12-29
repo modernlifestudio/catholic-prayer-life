@@ -34,7 +34,7 @@ class JourneyScreen extends StatefulWidget {
   static Future<void> open(
     BuildContext context, [
     String journeyId = Journeys.novenaId,
-  ]) => Navigator.of(context).push(route(journeyId));
+  ]) => Navigator.of(context, rootNavigator: true).push(route(journeyId));
 
   @override
   State<JourneyScreen> createState() => _JourneyScreenState();
