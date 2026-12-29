@@ -69,9 +69,12 @@ check('rename to initial', s == 200 and [x for x in r['members'] if x['device'] 
 with urllib.request.urlopen(base + '/index.php?code=' + code, timeout=20) as rr:
     page = rr.read().decode()
 check('landing shows code and app link', code in page and 'catholicprayerlife://circle/join?code=' + code in page)
-with urllib.request.urlopen(base + '/?code=%3Cscript%3E', timeout=20) as rr:
-    page = rr.read().decode()
-check('landing escapes bad code', '<script>' not in page)
+try:
+    with urllib.request.urlopen(base + '/index.php?code=%3Cscript%3E', timeout=20) as rr:
+        page = rr.read().decode(); st = rr.status
+except urllib.error.HTTPError as e:
+    st, page = e.code, e.read().decode('latin1')
+check('landing escapes or rejects bad code', '<script>' not in page and st in (200, 403), st)
 
 # leave deletes member
 s, r = call({'action': 'leave', 'code': code, 'device': m, 'secret': ms})
