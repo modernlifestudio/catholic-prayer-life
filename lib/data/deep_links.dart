@@ -137,7 +137,7 @@ class DeepLinks {
       // 1.3.0: guided journeys. The single-segment 'journey' route is the
       // earlier prayer journey and stays as it was.
       case 'journeys':
-        if (seg.length == 2 && seg[1] == 'novena') {
+        if (seg.length == 2 && (seg[1] == 'novena' || seg[1] == 'lent')) {
           return DeepLink(LinkKind.prayerJourney, seg[1]);
         }
         return null;

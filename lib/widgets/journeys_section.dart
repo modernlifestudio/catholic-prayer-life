@@ -13,6 +13,16 @@ import 'eyebrow_label.dart';
 String journeyStatus(JourneyProgress p, DateTime now) {
   final JourneyDefinition d = Journeys.byId(p.journeyId)!;
   if (p.isComplete(d)) return JourneyStrings.t('completed');
+  if (d.isAfterEnd(now)) return JourneyStrings.t('ended');
+  final JourneyDay? rest = d.restContent(now);
+  if (rest != null) {
+    return <String>[
+      JourneyStrings.t('sunday'),
+      JourneyText.resolve(
+        Journeys.isLocked(d.id, now: now) ? d.title : rest.title,
+      ),
+    ].join(' · ');
+  }
   final String day = JourneyStrings.t('dayOf', <Object>[
     p.displayIndex(d, now) + 1,
     d.length,
@@ -54,7 +64,7 @@ class JourneysSection extends StatelessWidget {
             ),
             const SizedBox(height: AppSpacing.gap8),
             for (final JourneyDefinition d in Journeys.all)
-              _entry(context, d, at),
+              if (!d.isHidden(at)) _entry(context, d, at),
           ],
         );
       },
@@ -70,6 +80,10 @@ class JourneysSection extends StatelessWidget {
       status = JourneyStrings.t('begins', <Object>[
         journeyDate(d.availableFrom!),
       ]);
+    } else if (d.isAfterEnd(now)) {
+      status = JourneyStrings.t('ended');
+    } else if (d.freeDays != null) {
+      status = JourneyStrings.t('freeDays', <Object>[d.freeDays!]);
     } else {
       status = JourneyStrings.t('free');
     }

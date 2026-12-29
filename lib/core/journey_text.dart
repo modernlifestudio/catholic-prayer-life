@@ -260,6 +260,90 @@ class JourneyStrings {
       "pt": "Dia {0} de {1}. Reserve um momento tranquilo para rezar.",
       "it": "Giorno {0} di {1}. Dedica un momento di quiete alla preghiera.",
     },
+    "lockedTitle": <String, String>{
+      "en": "Continue with Complete",
+      "es": "Continúa con Complete",
+      "fr": "Continuez avec Complete",
+      "pt": "Continue com o Complete",
+      "it": "Continua con Complete",
+    },
+    "lockedBody": <String, String>{
+      "en":
+          "Your {0} free days are complete. Unlock Prayer Life Complete to continue this journey. Your progress is saved.",
+      "es":
+          "Has terminado tus {0} días gratuitos. Desbloquea Prayer Life Complete para continuar este itinerario. Tu progreso está guardado.",
+      "fr":
+          "Vos {0} jours gratuits sont terminés. Débloquez Prayer Life Complete pour poursuivre ce parcours. Votre progression est enregistrée.",
+      "pt":
+          "Terminou os seus {0} dias gratuitos. Desbloqueie o Prayer Life Complete para continuar este caminho. O seu progresso está guardado.",
+      "it":
+          "Hai completato i tuoi {0} giorni gratuiti. Sblocca Prayer Life Complete per continuare questo percorso. I tuoi progressi sono salvati.",
+    },
+    "unlock": <String, String>{
+      "en": "Unlock Complete",
+      "es": "Desbloquear Complete",
+      "fr": "Débloquer Complete",
+      "pt": "Desbloquear o Complete",
+      "it": "Sblocca Complete",
+    },
+    "ended": <String, String>{
+      "en": "This season’s journey has ended.",
+      "es": "El itinerario de este tiempo litúrgico ha terminado.",
+      "fr": "Le parcours de ce temps liturgique est terminé.",
+      "pt": "O caminho deste tempo litúrgico terminou.",
+      "it": "Il percorso di questo tempo liturgico è terminato.",
+    },
+    "freeDays": <String, String>{
+      "en": "First {0} days free",
+      "es": "Primeros {0} días gratis",
+      "fr": "{0} premiers jours gratuits",
+      "pt": "Primeiros {0} dias grátis",
+      "it": "Primi {0} giorni gratuiti",
+    },
+    "offerTitle": <String, String>{
+      "en": "A fresh start this Lent",
+      "es": "Un nuevo comienzo esta Cuaresma",
+      "fr": "Un nouveau départ pour ce Carême",
+      "pt": "Um novo começo nesta Quaresma",
+      "it": "Un nuovo inizio questa Quaresima",
+    },
+    "offerBody": <String, String>{
+      "en":
+          "Lent begins on Ash Wednesday, {0}. Prepare a little time each day to pray with the Church. Your first {1} days are free.",
+      "es":
+          "La Cuaresma comienza el Miércoles de Ceniza, {0}. Reserva un poco de tiempo cada día para rezar con la Iglesia. Tus primeros {1} días son gratis.",
+      "fr":
+          "Le Carême commence le mercredi des Cendres, {0}. Réservez un peu de temps chaque jour pour prier avec l’Église. Vos {1} premiers jours sont gratuits.",
+      "pt":
+          "A Quaresma começa na Quarta-feira de Cinzas, {0}. Reserve um pouco de tempo por dia para rezar com a Igreja. Os seus primeiros {1} dias são grátis.",
+      "it":
+          "La Quaresima comincia il Mercoledì delle Ceneri, {0}. Dedica un po’ di tempo ogni giorno per pregare con la Chiesa. I tuoi primi {1} giorni sono gratuiti.",
+    },
+    "offerOpen": <String, String>{
+      "en": "Walk to Easter with the Church",
+      "es": "Camina hacia la Pascua con la Iglesia",
+      "fr": "Marchez vers Pâques avec l’Église",
+      "pt": "Caminhe para a Páscoa com a Igreja",
+      "it": "Cammina verso la Pasqua con la Chiesa",
+    },
+    "offerOpenBody": <String, String>{
+      "en": "Join the Lent journey today with a short reflection and prayer.",
+      "es":
+          "Únete hoy al itinerario de Cuaresma con una breve reflexión y oración.",
+      "fr":
+          "Rejoignez aujourd’hui le parcours de Carême avec une courte réflexion et une prière.",
+      "pt":
+          "Junte-se hoje ao caminho da Quaresma com uma breve reflexão e oração.",
+      "it":
+          "Unisciti oggi al percorso di Quaresima con una breve riflessione e una preghiera.",
+    },
+    "sunday": <String, String>{
+      "en": "Sunday",
+      "es": "Domingo",
+      "fr": "Dimanche",
+      "pt": "Domingo",
+      "it": "Domenica",
+    },
     "sourceFailed": <String, String>{
       "en": "Could not open the source.",
       "es": "No se pudo abrir la fuente.",

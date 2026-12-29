@@ -8,6 +8,8 @@ import '../core/app_refresh.dart';
 import '../core/app_strings.dart';
 import '../core/app_text_styles.dart';
 import '../core/day_clock.dart';
+import '../core/entitlement.dart';
+import '../widgets/paywall_sheet.dart';
 import '../core/day_math.dart';
 import '../core/journey_text.dart';
 import '../data/journeys.dart';
@@ -58,6 +60,7 @@ class _JourneyScreenState extends State<JourneyScreen> {
     Journeys.changes,
     DayClock.instance.tick,
     AppRefresh.tick,
+    Entitlement.instance,
   ]);
 
   JourneyDefinition get d => Journeys.byId(widget.journeyId)!;
@@ -141,6 +144,9 @@ class _JourneyScreenState extends State<JourneyScreen> {
   }
 
   bool get _canStart {
+    final DateTime now = DayClock.instance.now();
+    if (d.isHidden(now) || d.isAfterEnd(now)) return false;
+    if (d.calendarBased && d.isLastDay(now)) return false;
     if (!d.needsOption) return true;
     if (_choice == _own) return _custom.text.trim().isNotEmpty;
     return d.option(_choice) != null;
@@ -315,7 +321,80 @@ class _JourneyScreenState extends State<JourneyScreen> {
     );
   }
 
+  List<Widget> _locked() => <Widget>[
+    Semantics(
+      header: true,
+      child: Text(
+        _t('lockedTitle'),
+        key: const Key('journey-locked'),
+        style: AppTextStyles.title,
+      ),
+    ),
+    const SizedBox(height: 12),
+    Text(
+      _t('lockedBody', <Object>[d.freeDays ?? 0]),
+      style: AppTextStyles.body,
+    ),
+    const SizedBox(height: 16),
+    PrimaryButton(
+      key: const Key('journey-unlock'),
+      label: _t('unlock'),
+      expand: true,
+      onPressed: () async {
+        await PaywallSheet.show(context);
+        unawaited(NotificationService.instance.reschedule());
+      },
+    ),
+  ];
+
+  List<Widget> _content(JourneyDay day) => <Widget>[
+    if (day.label != null) ...<Widget>[
+      Text(
+        JourneyText.resolve(day.label),
+        key: const Key('journey-label'),
+        style: AppTextStyles.label.copyWith(color: AppColors.inkSoft),
+      ),
+      const SizedBox(height: 8),
+    ],
+    Semantics(
+      header: true,
+      child: Text(JourneyText.resolve(day.title), style: AppTextStyles.title),
+    ),
+    const SizedBox(height: 16),
+    if (day.reflection != null) ...<Widget>[
+      Text(
+        JourneyText.resolve(day.reflection),
+        key: const Key('journey-reflection'),
+        style: AppTextStyles.body,
+      ),
+      const SizedBox(height: 16),
+    ],
+    Text(JourneyText.resolve(day.prayer), style: AppTextStyles.prayerBody),
+  ];
+
   List<Widget> _setup(DateTime now) {
+    if (d.isAfterEnd(now) || d.isHidden(now)) {
+      return <Widget>[
+        Text(
+          d.isAfterEnd(now)
+              ? _t('ended')
+              : _t('begins', <Object>[journeyDate(d.availableFrom!)]),
+          key: const Key('journey-status'),
+          style: AppTextStyles.body,
+        ),
+      ];
+    }
+    if (d.calendarBased && d.isLastDay(now)) {
+      final JourneyDay rest = d.restContent(now)!;
+      return <Widget>[
+        if (Journeys.isLocked(d.id, now: now))
+          ..._locked()
+        else ...<Widget>[
+          ..._content(rest),
+          if (rest.source != null) _source(rest.source!),
+        ],
+      ];
+    }
     return <Widget>[
       Text(JourneyText.resolve(d.intro), style: AppTextStyles.body),
       if (d.isBeforeStart(now)) ...<Widget>[
@@ -438,7 +517,8 @@ class _JourneyScreenState extends State<JourneyScreen> {
 
   List<Widget> _active(JourneyProgress p, DateTime now) {
     final int index = p.displayIndex(d, now);
-    final JourneyDay day = d.days[index];
+    final JourneyDay? rest = d.restContent(now);
+    final JourneyDay day = rest ?? d.days[index];
     final bool canPray = Journeys.canPray(d.id, now: now);
     final bool prayed = p.prayedOn(now);
 
@@ -453,6 +533,8 @@ class _JourneyScreenState extends State<JourneyScreen> {
       status = _t('rest');
     }
 
+    final bool waiting = d.calendarBased && d.isBeforeStart(now);
+    final bool locked = !waiting && Journeys.isLocked(d.id, now: now);
     DateTime nextDate = DayMath.addDays(now, 1);
     while (d.restWeekdays.length < 7 &&
         (d.isRestDay(nextDate) || d.isBeforeStart(nextDate))) {
@@ -461,20 +543,15 @@ class _JourneyScreenState extends State<JourneyScreen> {
     final String intention = Journeys.intentionPrayer(p);
 
     return <Widget>[
-      _progress(p, index + 1),
-      const SizedBox(height: 24),
+      if (rest == null) _progress(p, index + 1),
+      if (rest == null) const SizedBox(height: 24),
       _intention(p),
-      Semantics(
-        header: true,
-        child: Text(JourneyText.resolve(day.title), style: AppTextStyles.title),
-      ),
-      const SizedBox(height: 16),
-      Text(JourneyText.resolve(day.prayer), style: AppTextStyles.prayerBody),
-      if (intention.isNotEmpty) ...<Widget>[
+      if (locked) ..._locked() else if (!waiting) ..._content(day),
+      if (!locked && !waiting && intention.isNotEmpty) ...<Widget>[
         const SizedBox(height: 16),
         Text(intention, style: AppTextStyles.prayerBody),
       ],
-      if (day.source != null) ...<Widget>[
+      if (!locked && !waiting && day.source != null) ...<Widget>[
         const SizedBox(height: 8),
         _source(day.source!),
       ],
@@ -495,12 +572,23 @@ class _JourneyScreenState extends State<JourneyScreen> {
             style: AppTextStyles.body,
           ),
         ),
-      if (prayed && p.completed < d.length) ...<Widget>[
+      if (prayed &&
+          p.completed < d.length &&
+          !p.isComplete(d) &&
+          !d.isAfterEnd(nextDate)) ...<Widget>[
         const SizedBox(height: 8),
         Text(
           _t(
             DayMath.daysBetween(now, nextDate) == 1 ? 'tomorrow' : 'next',
-            <Object>[JourneyText.resolve(d.days[p.completed].title)],
+            <Object>[
+              JourneyText.resolve(
+                d
+                    .days[d.calendarBased
+                        ? d.calendarIndex(nextDate)
+                        : p.completed]
+                    .title,
+              ),
+            ],
           ),
           style: AppTextStyles.secondary,
         ),
@@ -520,6 +608,8 @@ class _JourneyScreenState extends State<JourneyScreen> {
           children: <Widget>[
             Text(JourneyText.resolve(d.intro), style: AppTextStyles.secondary),
             if (d.source != null) _source(d.source!),
+            for (final JourneySource source in d.additionalSources)
+              _source(source),
             const SizedBox(height: 12),
           ],
         ),
@@ -588,8 +678,13 @@ class _JourneyScreenState extends State<JourneyScreen> {
     final DateTime now = DayClock.instance.now();
     final JourneyProgress? p = Journeys.progress(d.id);
     final List<Widget> body;
-    if (p == null || (_restarting && p.isComplete(d))) {
+    if (d.calendarBased && d.isAfterEnd(now)) {
       body = _setup(now);
+    } else if (p == null || (_restarting && p.isComplete(d))) {
+      body = _setup(now);
+    } else if (d.calendarBased &&
+        (d.isLastDay(now) || (p.isComplete(d) && p.prayedOn(now)))) {
+      body = _active(p, now);
     } else if (p.isComplete(d)) {
       body = _completed(p);
     } else {

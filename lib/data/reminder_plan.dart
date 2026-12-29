@@ -890,6 +890,22 @@ class ReminderPlanner {
         when = shifted;
       }
       if (pauseUntil != null && !when.isAfter(pauseUntil)) continue;
+      // Quiet hours must not move a seasonal journey reminder onto a rest
+      // day, a different calendar prayer, or beyond the end of the season.
+      if (r.kind == ReminderKind.journey) {
+        bool movedAway = false;
+        for (final JourneyReminder j in s.journeys) {
+          final JourneyDefinition d = j.definition;
+          if (d.calendarBased &&
+              d.payload == r.payload &&
+              (!DayMath.sameDay(when, r.when) ||
+                  d.isAfterEnd(when) ||
+                  d.isRestDay(when))) {
+            movedAway = true;
+          }
+        }
+        if (movedAway) continue;
+      }
       final String dedup =
           '${r.kind.name}|${when.year}-${when.month}-${when.day}|${when.hour}:${when.minute}|${r.payload}';
       if (!seenKeys.add(dedup)) continue;
