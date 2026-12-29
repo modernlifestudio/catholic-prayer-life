@@ -3,12 +3,12 @@ import 'package:share_plus/share_plus.dart';
 
 import '../core/app_colors.dart';
 import '../core/app_text_styles.dart';
+import '../data/store_links.dart';
 import '../data/app_analytics.dart';
 import '../data/app_storage.dart';
 import '../data/notification_service.dart';
 import '../data/reminder_plan.dart';
 import '../data/saints_catalog.dart';
-import '../data/scripture_daily.dart';
 import '../widgets/app_card.dart';
 import '../widgets/app_snack_bar.dart';
 import '../widgets/app_switch.dart';
@@ -72,7 +72,8 @@ class _SaintScreenState extends State<SaintScreen> {
   Future<void> _share() async {
     final SaintEntry s = _saint;
     final String text =
-        '${DailyUseL10n.t(s.name)} (${DailyUseL10n.f('Feast: {0}', <Object>[DailyUseL10n.t(s.feastLabel)])})\n\n“${DailyUseL10n.t(s.quotation)}”\n— ${DailyUseL10n.t(s.quotationAttribution)}\n\n${DailyUseL10n.t(s.relatedPrayerText)}\n\n${DailyUseL10n.t('Shared from Catholic Prayer Life')}\n${ScriptureDailyService.appStoreUrl}';
+        '${DailyUseL10n.t(s.name)} (${DailyUseL10n.f('Feast: {0}', <Object>[DailyUseL10n.t(s.feastLabel)])})\n\n“${DailyUseL10n.t(s.quotation)}”\n— ${DailyUseL10n.t(s.quotationAttribution)}\n\n${DailyUseL10n.t(s.relatedPrayerText)}\n\n${DailyUseL10n.t('Shared from Catholic Prayer Life')}\n${StoreLinks.shareUrl('saint')}';
+    StoreLinks.recordShareTap('saint');
     try {
       await SharePlus.instance.share(ShareParams(text: text));
     } catch (_) {}

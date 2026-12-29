@@ -2,8 +2,6 @@ import 'dart:async';
 import '../core/strings_128.dart';
 import 'complete_compare_screen.dart';
 
-import '../core/strings_125.dart';
-import 'candle_sanctuary_screen.dart';
 import 'package:flutter/material.dart';
 
 import '../core/app_colors.dart';
@@ -20,6 +18,7 @@ import '../models/need.dart';
 import '../models/prayer.dart';
 import '../models/section.dart';
 import '../widgets/app_card.dart';
+import '../widgets/candle_sanctuary_hero.dart';
 import '../widgets/daily_companion_section.dart';
 import '../widgets/eyebrow_label.dart';
 import '../widgets/need_chip.dart';
@@ -123,6 +122,9 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
 
   @override
   void didPopNext() {
+    // Back on Today (for example from the Candle sanctuary): redraw so the
+    // sanctuary card shows today's candle if it was just lit.
+    if (mounted) setState(() {});
     unawaited(_maybeShowTrialEnded());
     final DateTime now = DateTime.now();
     if (!UpgradePromptDialog.maybeStartOnHome(context, now)) {
@@ -278,6 +280,12 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: <Widget>[
                         _header(),
+                        // Candle sanctuary first: the first thing to do on
+                        // Today, so people come back to light or return to
+                        // today's candle. The lower sanctuary row was
+                        // removed so the link appears only once.
+                        const SizedBox(height: AppSpacing.gap16),
+                        CandleSanctuaryHero(now: _now),
                         if (!_welcomeBack &&
                             _prayerOfDay != null &&
                             FirstSteps.showOn(_now)) ...<Widget>[
@@ -355,15 +363,6 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
                               rootNavigator: true,
                             ).push(HubScreen.route(h, now: widget.now)),
                           ),
-                        HubRow(
-                          key: const Key('today-sanctuary'),
-                          title: S125.t('sanctuaryTitle'),
-                          subtitle: S125.t('sanctuaryRowSub'),
-                          onTap: () => Navigator.of(
-                            context,
-                            rootNavigator: true,
-                          ).push(CandleSanctuaryScreen.route(now: widget.now)),
-                        ),
                         if (!Entitlement.instance.isComplete) ...<Widget>[
                           const SizedBox(height: AppSpacing.gap16),
                           _compareEntry(),

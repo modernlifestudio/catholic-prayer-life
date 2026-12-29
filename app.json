@@ -2,18 +2,18 @@
   "expo": {
     "name": "Catholic Prayer Life",
     "slug": "catholic-prayer-life",
-    "owner": "modern-life-studio",
-    "version": "1.2.2",
+    "owner": "modernlifestudio",
+    "version": "1.2.8",
     "ios": {
       "bundleIdentifier": "com.modernlife.catholicPrayer",
-      "buildNumber": "15",
+      "buildNumber": "28",
       "entitlements": {
         "com.apple.developer.ubiquity-kvstore-identifier": "$(TeamIdentifierPrefix)$(CFBundleIdentifier)"
       }
     },
     "extra": {
       "eas": {
-        "projectId": "d01c7dba-0920-4ec5-95fb-9394ea82ec37"
+        "projectId": "f87ce278-803e-4cbb-88af-8fe6786250c3"
       }
     }
   }

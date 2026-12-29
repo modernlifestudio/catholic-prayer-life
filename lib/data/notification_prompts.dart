@@ -2,6 +2,7 @@ import 'package:flutter/foundation.dart';
 
 import 'app_analytics.dart';
 import 'app_storage.dart';
+import 'growth_session.dart';
 
 /// Recorded notification permission state (Phase 2.1).
 enum NotificationPermissionState {
@@ -40,7 +41,19 @@ class NotificationPrompts {
   static const String stateKey = 'cpl_notif_perm_state_v1';
   static const String lastAskedMsKey = 'cpl_notif_last_asked_ms_v1';
   static const String lastOutcomeKey = 'cpl_notif_last_outcome_v1';
+  /// Legacy per-placement cooldown, kept for stored values only.
   static const int cooldownDays = 7;
+
+  /// "Not now" hides the reminder invitation everywhere in the app for
+  /// this many days.
+  static const int globalCooldownDays = 14;
+
+  /// At most this many automatic invitations, ever.
+  static const int maxAutomaticOffers = 2;
+
+  static const String globalDismissMsKey = 'cpl_notif_prompt_dismiss_global_v1';
+  static const String offersKey = 'cpl_notif_prompt_offers_v1';
+  static const String reminderOptInKey = 'cpl_reminder_opt_in_v1';
 
   static String _dismissKey(NotificationPromptPlacement p) =>
       'cpl_notif_prompt_dismiss_${p.name}';
@@ -109,6 +122,15 @@ class NotificationPrompts {
       AppStorage.setInt(_dismissKey(placement), when.millisecondsSinceEpoch);
     }
     AppAnalytics.track(
+      'notification_permission_result',
+      AnalyticsCategory.notifications,
+      properties: <String, Object>{
+        'placement': placement.name,
+        'result': accepted ? 'granted' : 'denied',
+      },
+      now: when,
+    );
+    AppAnalytics.track(
       accepted
           ? 'notification_permission_granted'
           : 'notification_permission_denied',
@@ -124,6 +146,7 @@ class NotificationPrompts {
   }) {
     final DateTime when = now ?? DateTime.now();
     AppStorage.setInt(_dismissKey(placement), when.millisecondsSinceEpoch);
+    AppStorage.setInt(globalDismissMsKey, when.millisecondsSinceEpoch);
     AppAnalytics.track(
       'notification_prompt_dismissed',
       AnalyticsCategory.notifications,
@@ -132,21 +155,69 @@ class NotificationPrompts {
     );
   }
 
+  /// True when the person chose a reminder time during onboarding. The
+  /// permission itself is only asked later, from a contextual invitation.
+  static bool get reminderOptedInAtOnboarding =>
+      AppStorage.getFlag(reminderOptInKey);
+
+  static void recordOnboardingChoice({required bool wantsReminder}) {
+    AppStorage.setFlag(reminderOptInKey, wantsReminder);
+  }
+
+  static int get automaticOffers => AppStorage.getInt(offersKey, fallback: 0);
+
+  static DateTime? get globalDismissedAt {
+    final int ms = AppStorage.getInt(globalDismissMsKey, fallback: 0);
+    return ms > 0 ? DateTime.fromMillisecondsSinceEpoch(ms) : null;
+  }
+
+  /// Called when an invitation actually appears. Counts once per session.
+  static void recordOfferShown(
+    NotificationPromptPlacement placement, {
+    DateTime? now,
+  }) {
+    if (GrowthSession.notificationPromptShown) return;
+    GrowthSession.markNotificationPromptShown();
+    AppStorage.setInt(offersKey, automaticOffers + 1);
+    AppAnalytics.track(
+      'notification_prompt_shown',
+      AnalyticsCategory.notifications,
+      properties: <String, Object>{'placement': placement.name},
+      now: now,
+    );
+  }
+
   /// Whether a contextual prompt at [placement] should be shown.
-  /// Returns false if permission is already granted or if the user recently
-  /// dismissed this placement within [cooldownDays].
+  ///
+  /// One global rule for every placement: never during onboarding, never
+  /// once permission is granted, never within [globalCooldownDays] of a
+  /// "Not now" anywhere in the app, at most [maxAutomaticOffers] automatic
+  /// offers, and never in a session that already offered a prompt (the
+  /// reminder invitation or the review prompt). An invitation already shown
+  /// in this session stays visible on its own screen.
   static bool shouldShow(
     NotificationPromptPlacement placement, {
     required bool permissionGranted,
     DateTime? now,
   }) {
     if (permissionGranted) return false;
+    if (placement == NotificationPromptPlacement.firstLaunch) return false;
+    if (GrowthSession.onboardingVisible) return false;
     final DateTime ref = now ?? DateTime.now();
+    final DateTime? dismissed = globalDismissedAt;
+    if (dismissed != null &&
+        ref.difference(dismissed).inDays < globalCooldownDays) {
+      return false;
+    }
+    // Legacy per-placement dismissals from earlier versions still count.
     final int dismissedMs = AppStorage.getInt(_dismissKey(placement), fallback: 0);
     if (dismissedMs > 0) {
       final DateTime d = DateTime.fromMillisecondsSinceEpoch(dismissedMs);
-      if (ref.difference(d).inDays < cooldownDays) return false;
+      if (ref.difference(d).inDays < globalCooldownDays) return false;
     }
+    if (GrowthSession.notificationPromptShown) return false;
+    if (GrowthSession.reviewPromptShown) return false;
+    if (automaticOffers >= maxAutomaticOffers) return false;
     return true;
   }
 

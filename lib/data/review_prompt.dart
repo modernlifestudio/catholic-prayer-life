@@ -1,15 +1,65 @@
+import 'dart:convert';
+
 import 'package:in_app_review/in_app_review.dart';
 
 import '../core/entitlement.dart';
+import 'app_analytics.dart';
 import 'app_storage.dart';
+import 'growth_session.dart';
+import 'speech_service.dart';
 import 'spiritual_days.dart';
+
+/// Days on which a prayer must have been marked prayed before the native
+/// review prompt may be requested: the 3rd distinct day.
+const int reviewMinDistinctDays = 3;
+
+/// At most this many requests in any rolling 365 days (Apple's limit).
+const int reviewMaxPerYear = 3;
+
+/// At least this many days between two requests.
+const int reviewCooldownDays = 120;
+
+const String reviewRequestsKey = 'cpl_review_requests_ms_v1';
+
+/// Times the native prompt was requested, oldest first.
+List<DateTime> reviewRequests() {
+  final String? raw = AppStorage.getStr(reviewRequestsKey);
+  final List<DateTime> out = <DateTime>[];
+  if (raw != null) {
+    try {
+      final Object? decoded = jsonDecode(raw);
+      if (decoded is List) {
+        for (final Object? v in decoded) {
+          if (v is int) out.add(DateTime.fromMillisecondsSinceEpoch(v));
+        }
+      }
+    } catch (_) {}
+  }
+  // Earlier versions only kept the last request time.
+  final DateTime? last = AppStorage.reviewAskedAt;
+  if (last != null && !out.contains(last)) out.add(last);
+  out.sort();
+  return out;
+}
+
+void _recordReviewRequest(DateTime now) {
+  final List<DateTime> all = reviewRequests()..add(now);
+  final List<DateTime> kept = all.length > 12 ? all.sublist(all.length - 12) : all;
+  AppStorage.setStr(
+    reviewRequestsKey,
+    jsonEncode(<int>[for (final DateTime d in kept) d.millisecondsSinceEpoch]),
+  );
+  AppStorage.setReviewAskedAt(now);
+}
 
 /// A native review prompt is only appropriate after real use.
 /// It is never decided at launch, and not while speech is playing.
 ///
-/// [warmMoment] is true for a lit candle or the last day of a novena: a
-/// natural good moment, so 2 completions (the moment counts as one) on 2
-/// different days are enough instead of 3. Every other rule is unchanged.
+/// It needs a prayer marked prayed on at least [reviewMinDistinctDays]
+/// distinct days, including for a lit candle or the last day of a novena
+/// ([warmMoment] no longer lowers the bar). At most [reviewMaxPerYear]
+/// requests in any rolling 365 days, and at least [reviewCooldownDays]
+/// days between requests.
 bool reviewShouldAsk({
   required int completedPrayers,
   required int distinctDays,
@@ -17,12 +67,34 @@ bool reviewShouldAsk({
   required DateTime? lastAsked,
   required DateTime now,
   bool warmMoment = false,
+  List<DateTime>? requests,
+  bool firstSession = false,
+  bool onboarding = false,
 }) {
   if (speaking) return false;
-  if (completedPrayers < (warmMoment ? 2 : 3) || distinctDays < 2) return false;
-  if (lastAsked != null && now.difference(lastAsked).inDays < 120) return false;
+  if (firstSession || onboarding) return false;
+  if (completedPrayers < (warmMoment ? 2 : 3)) return false;
+  if (distinctDays < reviewMinDistinctDays) return false;
+  final List<DateTime> history = requests ??
+      <DateTime>[?lastAsked];
+  DateTime? latest = lastAsked;
+  for (final DateTime r in history) {
+    if (latest == null || r.isAfter(latest)) latest = r;
+  }
+  if (latest != null && now.difference(latest).inDays < reviewCooldownDays) {
+    return false;
+  }
+  final int inYear = history
+      .where((DateTime r) => now.difference(r).inDays < 365 && !r.isAfter(now))
+      .length;
+  if (inYear >= reviewMaxPerYear) return false;
   return true;
 }
+
+bool _blockedByContext() =>
+    Entitlement.instance.paywallSeenThisSession ||
+    GrowthSession.isFirstSession ||
+    GrowthSession.onboardingVisible;
 
 /// Records one finished prayer and returns whether to show the native prompt.
 bool recordPrayerFinished(
@@ -37,8 +109,9 @@ bool recordPrayerFinished(
   AppStorage.setReviewDays(days.length > 14 ? days.sublist(days.length - 14) : days);
   final int completed = AppStorage.reviewCompleted + 1;
   AppStorage.setReviewCompleted(completed);
-  // Never in the same session as a paywall view or a purchase.
-  if (Entitlement.instance.paywallSeenThisSession) return false;
+  // Never in the same session as a paywall view or a purchase, in the first
+  // session, or during onboarding.
+  if (_blockedByContext()) return false;
   return reviewShouldAsk(
     completedPrayers: completed,
     distinctDays: days.toSet().length,
@@ -46,6 +119,7 @@ bool recordPrayerFinished(
     lastAsked: AppStorage.reviewAskedAt,
     now: now,
     warmMoment: warmMoment,
+    requests: reviewRequests(),
   );
 }
 
@@ -67,26 +141,46 @@ void recordCompletion(
   }
 }
 
-/// Lighting a candle for an intention also counts as using the app, and is a
-/// warm moment (2 completions on 2 days are enough).
+/// Lighting a candle for an intention also counts as using the app.
 void recordCandleLit(DateTime now) =>
     recordCompletion(now, speaking: false, warmMoment: true);
 
 /// "I prayed today's novena" (days 1 to 9). It counts as one completion.
-/// Day 9, the novena finished, is a warm moment like a lit candle.
 void recordNovenaDayPrayed(DateTime now, {required int day}) =>
     recordCompletion(now, speaking: false, warmMoment: day >= 9);
 
 /// Called when the home screen becomes visible again.
 Future<void> maybeAskOnHome(DateTime now) async {
   if (!reviewPending) return;
+  // Only one prompt per session: if the reminder invitation was already
+  // offered, keep the review for a later session.
+  if (GrowthSession.promptShownThisSession) return;
   reviewPending = false;
-  if (Entitlement.instance.paywallSeenThisSession) return;
+  if (_blockedByContext()) return;
+  if (SpeechService.instance.isSpeaking) return;
+  final List<String> days = AppStorage.reviewDays;
+  if (!reviewShouldAsk(
+    completedPrayers: AppStorage.reviewCompleted,
+    distinctDays: days.toSet().length,
+    speaking: false,
+    lastAsked: AppStorage.reviewAskedAt,
+    now: now,
+    warmMoment: true,
+    requests: reviewRequests(),
+  )) {
+    return;
+  }
   await requestNativeReview(now);
 }
 
 Future<void> requestNativeReview(DateTime now) async {
-  AppStorage.setReviewAskedAt(now);
+  _recordReviewRequest(now);
+  GrowthSession.markReviewPromptShown();
+  AppAnalytics.track(
+    'review_prompt_requested',
+    AnalyticsCategory.engagement,
+    now: now,
+  );
   try {
     final InAppReview review = InAppReview.instance;
     if (await review.isAvailable()) {

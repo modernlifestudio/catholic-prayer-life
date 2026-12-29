@@ -6,6 +6,7 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../core/day_math.dart';
 import '../core/ui_copy.dart';
+import '../data/app_analytics.dart';
 import '../data/app_storage.dart';
 import '../data/church_calendar.dart';
 import '../data/intentions_feed.dart';
@@ -268,6 +269,72 @@ class MoreFromModernLife {
     '/app/id$catholicFamilyAppId',
     <String, String>{'pt': providerToken, 'ct': campaignToken},
   );
+
+  /// Other Catholic apps from Modern Life Studio.
+  static const String pontifexAppId = '6846537971';
+  static const String spreadTheGospelAppId = '6846736972';
+
+  static Uri _appUri(String appId) => Uri.https(
+    'apps.apple.com',
+    '/app/id$appId',
+    <String, String>{'pt': providerToken, 'ct': campaignToken},
+  );
+
+  static final Uri pontifexUri = _appUri(pontifexAppId);
+  static final Uri spreadTheGospelUri = _appUri(spreadTheGospelAppId);
+
+  /// The apps listed in Settings, in order. Catholic Family only appears
+  /// once [showCatholicFamily] is true. Apps outside the Catholic range
+  /// are never listed.
+  static List<({String id, String name, Uri uri})> get appLinks =>
+      <({String id, String name, Uri uri})>[
+        (id: pontifexAppId, name: 'Pontifex', uri: pontifexUri),
+        (
+          id: spreadTheGospelAppId,
+          name: 'Spread the Gospel',
+          uri: spreadTheGospelUri,
+        ),
+        if (showCatholicFamily)
+          (
+            id: catholicFamilyAppId,
+            name: 'Catholic Family',
+            uri: catholicFamilyUri,
+          ),
+      ];
+
+  static const MethodChannel _storeChannel = MethodChannel('prayerlife/store');
+
+  /// Opens another app's App Store page in the native App Store sheet
+  /// (`SKStoreProductViewController`). If the sheet is not available, the
+  /// App Store link opens instead.
+  static void recordCrossLinkTap(String placement) {
+    AppAnalytics.track(
+      'cross_link_tap',
+      AnalyticsCategory.engagement,
+      properties: <String, Object>{'placement': placement},
+    );
+  }
+
+  static Future<void> openApp(String appId, Uri fallback) async {
+    AppAnalytics.track(
+      'cross_link_tap',
+      AnalyticsCategory.engagement,
+      properties: <String, Object>{'placement': 'settings', 'product': appId},
+    );
+    final Future<bool> Function(Uri uri)? hook = debugOpen;
+    if (hook != null) {
+      await hook(fallback);
+      return;
+    }
+    try {
+      final bool? shown = await _storeChannel.invokeMethod<bool>(
+        'showProduct',
+        <String, String>{'id': appId},
+      );
+      if (shown ?? false) return;
+    } catch (_) {}
+    await open(fallback);
+  }
 
   /// Test hook: when set, used instead of [launchUrl].
   @visibleForTesting

@@ -17,10 +17,15 @@ import 'data/advent_christmas.dart';
 import 'data/app_analytics.dart';
 import 'data/daily_prayer.dart';
 import 'data/deep_links.dart';
+import 'data/growth_session.dart';
 import 'data/reengagement.dart';
 import 'data/lent_easter.dart';
 import 'models/section.dart';
 import 'screens/saved_screen.dart';
+import 'screens/rosary_screen.dart';
+import 'screens/pray_with_me_screen.dart';
+import 'widgets/paywall_link_screen.dart';
+import 'data/guided_programmes.dart';
 import 'screens/section_detail_screen.dart';
 import 'data/app_storage.dart';
 import 'data/cloud_sync.dart';
@@ -90,6 +95,7 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
 
     final DateTime launchNow = DateTime.now();
     AppAnalytics.recordSession(launchNow);
+    GrowthSession.start();
     ReengagementService.recordActivity(launchNow);
     NotificationService.instance.onSelect = _openPrayer;
 
@@ -232,6 +238,11 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
 
   /// Opens a link while the app is running (warm start).
   void _openLink(DeepLink link) {
+    AppAnalytics.track(
+      'deep_link_open',
+      AnalyticsCategory.acquisition,
+      properties: <String, Object>{'route': link.kind.name},
+    );
     final NavigatorState? navigator = navigatorKey.currentState;
     if (navigator == null) return;
     final Route<void>? route = _routeFor(link);
@@ -302,10 +313,23 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
         );
       case LinkKind.programme:
         final String? pid = link.slug;
-        if (pid == null || pid.isEmpty) return ProgrammesScreen.route();
+        // An unknown programme falls back to the programmes list.
+        if (pid == null || GuidedProgrammes.byId(pid) == null) {
+          return ProgrammesScreen.route();
+        }
         return ProgrammeDetailScreen.route(pid);
       case LinkKind.intention:
         return PrayerJourneyScreen.route(focusIntention: link.slug);
+      case LinkKind.saint:
+        return SaintScreen.route(saintId: link.slug);
+      case LinkKind.rosary:
+        return RosaryScreen.route();
+      case LinkKind.prayWithMe:
+        return PrayWithMeScreen.route();
+      case LinkKind.paywall:
+        return PaywallLinkScreen.route();
+      case LinkKind.find:
+      case LinkKind.journal:
       case LinkKind.intentions:
       case LinkKind.saved:
       case LinkKind.today:
@@ -316,6 +340,7 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
   /// Tab changes are applied after the current frame, never during build.
   static void _requestTab(DeepLink link) {
     WidgetsBinding.instance.addPostFrameCallback((_) => _applyTab(link));
+    WidgetsBinding.instance.scheduleFrame();
   }
 
   static void _applyTab(DeepLink link) {
@@ -328,6 +353,12 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
         MainShell.tabRequest.value = MainShell.savedTab;
       case LinkKind.today:
         MainShell.tabRequest.value = MainShell.todayTab;
+      case LinkKind.find:
+        MainShell.tabRequest.value = MainShell.findTab;
+      // The Journal segment shows its existing Complete unlock when locked.
+      case LinkKind.journal:
+        SavedScreen.segmentRequest.value = 2;
+        MainShell.tabRequest.value = MainShell.savedTab;
       case LinkKind.advent:
       case LinkKind.lent:
       case LinkKind.need:
@@ -336,6 +367,10 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
       case LinkKind.prayer:
       case LinkKind.programme:
       case LinkKind.intention:
+      case LinkKind.rosary:
+      case LinkKind.prayWithMe:
+      case LinkKind.paywall:
+      case LinkKind.saint:
         break;
     }
   }
@@ -430,6 +465,11 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
                   ];
                   final DeepLink? link = DeepLinks.parseRoute(initialRoute);
                   if (link != null) {
+                    AppAnalytics.track(
+                      'deep_link_open',
+                      AnalyticsCategory.acquisition,
+                      properties: <String, Object>{'route': link.kind.name},
+                    );
                     final Route<void>? route = _routeFor(link);
                     if (route != null) {
                       routes.add(route);

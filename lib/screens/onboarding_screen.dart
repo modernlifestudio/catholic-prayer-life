@@ -11,11 +11,11 @@ import '../core/ui_copy.dart';
 import '../data/app_storage.dart';
 import '../data/app_analytics.dart';
 import '../data/notification_prompts.dart';
+import '../data/growth_session.dart';
 import '../data/notification_service.dart';
 import '../data/spiritual_days.dart';
 import '../widgets/primary_button.dart';
 import '../widgets/settings_row.dart';
-import '../widgets/soft_prompt_dialog.dart';
 
 /// How the first-run welcome ended.
 enum OnboardingResult { startPraying, seeComplete, skipped }
@@ -41,13 +41,19 @@ class OnboardingFlow extends StatefulWidget {
     BuildContext context, {
     required int count,
   }) async {
-    final OnboardingResult? r = await Navigator.of(context).push(
+    GrowthSession.onboardingVisible = true;
+    final OnboardingResult? r;
+    try {
+      r = await Navigator.of(context).push(
       MaterialPageRoute<OnboardingResult>(
         fullscreenDialog: true,
         settings: const RouteSettings(name: '/onboarding'),
         builder: (_) => OnboardingFlow(count: count),
       ),
     );
+    } finally {
+      GrowthSession.onboardingVisible = false;
+    }
     return r ?? OnboardingResult.skipped;
   }
 
@@ -99,44 +105,22 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
     if (t != null && mounted) setState(() => _time = t);
   }
 
+  /// Saves the chosen time only. Onboarding never shows the iOS permission
+  /// dialog: the reminder invitation comes later, after a prayer has been
+  /// marked prayed, and only a tap there asks iOS.
   Future<void> _remind() async {
     if (_busy) return;
     setState(() => _busy = true);
-    // The screen itself is the explanation, so iOS is asked straight away.
-    NotificationPrompts.recordRequestShown(
-      NotificationPromptPlacement.firstLaunch,
-    );
-    final bool granted = await SoftPromptDialog.ensurePermission(
-      context,
-      explained: true,
-    );
-    NotificationPrompts.recordOutcome(
-      placement: NotificationPromptPlacement.firstLaunch,
-      accepted: granted,
-      state: granted
-          ? NotificationPermissionState.authorized
-          : NotificationPermissionState.denied,
-    );
-    if (!mounted) return;
-    if (granted) {
-      AppStorage.setReminderTime(_time);
-      AppStorage.setDailyOn(true);
-      await NotificationService.instance.reschedule();
-    } else {
-      AppStorage.setDailyOn(false);
-    }
+    AppStorage.setReminderTime(_time);
+    NotificationPrompts.recordOnboardingChoice(wantsReminder: true);
+    AppStorage.setDailyOn(false);
     if (!mounted) return;
     setState(() => _busy = false);
     _finish(OnboardingResult.startPraying);
   }
 
   void _notNow() {
-    NotificationService.instance.declineForSession();
-    NotificationPrompts.recordOutcome(
-      placement: NotificationPromptPlacement.firstLaunch,
-      accepted: false,
-      state: NotificationPermissionState.notDetermined,
-    );
+    NotificationPrompts.recordOnboardingChoice(wantsReminder: false);
     AppStorage.setDailyOn(false);
     _finish(OnboardingResult.startPraying);
   }

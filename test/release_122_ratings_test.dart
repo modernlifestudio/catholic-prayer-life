@@ -8,6 +8,7 @@ import 'package:catholic_prayer/core/entitlement.dart';
 import 'package:catholic_prayer/core/ui_copy.dart';
 import 'package:catholic_prayer/data/app_storage.dart';
 import 'package:catholic_prayer/data/notification_service.dart';
+import 'package:catholic_prayer/data/growth_session.dart';
 import 'package:catholic_prayer/data/review_prompt.dart';
 import 'package:catholic_prayer/screens/settings_screen.dart';
 import 'package:catholic_prayer/v12/extras.dart';
@@ -34,6 +35,9 @@ void main() {
     NotificationService.instance.debugReset();
     UiCopy.debugSystemCode = 'en';
     reviewPending = false;
+    GrowthSession.debugReset();
+    // Past the first session, where the review prompt may be requested.
+    AppStorage.setInt(GrowthSession.countKey, 2);
   });
   tearDown(() {
     Entitlement.instance.debugReset();
@@ -44,6 +48,7 @@ void main() {
 
   final DateTime d1 = DateTime(2026, 12, 20, 9);
   final DateTime d2 = DateTime(2026, 12, 21, 9);
+  final DateTime d3 = DateTime(2026, 12, 22, 9);
 
   bool ask({
     required int completed,
@@ -62,14 +67,16 @@ void main() {
   );
 
   group('reviewShouldAsk', () {
-    test('ordinary prayers still need 3 completions on 2 days', () {
+    test('ordinary prayers need 3 completions on 3 distinct days', () {
       expect(ask(completed: 2, days: 2), isFalse);
       expect(ask(completed: 3, days: 1), isFalse);
-      expect(ask(completed: 3, days: 2), isTrue);
+      expect(ask(completed: 3, days: 2), isFalse);
+      expect(ask(completed: 3, days: 3), isTrue);
     });
 
-    test('a candle moment asks with 2 completions on 2 days', () {
-      expect(ask(completed: 2, days: 2, warm: true), isTrue);
+    test('a candle moment asks with 2 completions, but only on the 3rd day', () {
+      expect(ask(completed: 2, days: 2, warm: true), isFalse);
+      expect(ask(completed: 2, days: 3, warm: true), isTrue);
     });
 
     test('a candle moment does not ask on 1 day, or with 1 completion', () {
@@ -79,23 +86,25 @@ void main() {
     });
 
     test('never while speech is playing, never within 120 days', () {
-      expect(ask(completed: 2, days: 2, warm: true, speaking: true), isFalse);
+      expect(ask(completed: 2, days: 3, warm: true, speaking: true), isFalse);
       expect(
-        ask(completed: 2, days: 2, warm: true, last: d2.subtract(const Duration(days: 119))),
+        ask(completed: 2, days: 3, warm: true, last: d2.subtract(const Duration(days: 119))),
         isFalse,
       );
       expect(
-        ask(completed: 2, days: 2, warm: true, last: d2.subtract(const Duration(days: 120))),
+        ask(completed: 2, days: 3, warm: true, last: d2.subtract(const Duration(days: 120))),
         isTrue,
       );
     });
   });
 
   group('recording moments', () {
-    test('a candle on the second day sets the prompt pending', () {
+    test('a candle on the second day does not; the third day does', () {
       recordCompletion(d1, speaking: false);
       expect(reviewPending, isFalse);
       recordCandleLit(d2);
+      expect(reviewPending, isFalse);
+      recordCandleLit(d3);
       expect(reviewPending, isTrue);
     });
 
@@ -127,19 +136,21 @@ void main() {
       expect(AppStorage.reviewAskedAt, isNull);
     });
 
-    test('novena days 1 to 8 use the normal gate; day 9 uses the candle gate', () {
+    test('novena days need the 3rd distinct day, day 9 included', () {
       recordCompletion(d1, speaking: false);
       recordNovenaDayPrayed(d2, day: 4);
-      expect(reviewPending, isFalse); // 2 completions on 2 days: not enough for day 4
+      expect(reviewPending, isFalse); // 2 completions on 2 days: not enough
       reviewPending = false;
       recordNovenaDayPrayed(d2, day: 9);
-      expect(reviewPending, isTrue); // 3 completions, normal gate also met
+      expect(reviewPending, isFalse); // 3 completions, but only 2 days
+      recordNovenaDayPrayed(d3, day: 9);
+      expect(reviewPending, isTrue); // 3rd distinct day
     });
 
-    test('novena day 9 asks with 2 completions on 2 days', () {
+    test('novena day 9 does not ask with 2 completions on 2 days', () {
       recordCompletion(d1, speaking: false);
       recordNovenaDayPrayed(d2, day: 9);
-      expect(reviewPending, isTrue);
+      expect(reviewPending, isFalse);
     });
   });
 
@@ -199,7 +210,7 @@ void main() {
       expect(find.byKey(const Key('novena-prayed')), findsNothing);
     });
 
-    testWidgets('day 9 tap with 2 completions on 2 days sets the prompt pending', (
+    testWidgets('day 9 tap sets the prompt pending only on the 3rd distinct day', (
       WidgetTester tester,
     ) async {
       await tall(tester);
@@ -211,7 +222,9 @@ void main() {
       expect(find.text('Day 9 of 9'), findsOneWidget);
       await tester.tap(find.byKey(const Key('novena-prayed')));
       await tester.pump();
-      expect(reviewPending, isTrue);
+      expect(reviewPending, isFalse); // 2 distinct days only
+      recordCompletion(DateTime(2026, 12, 29, 9), speaking: false);
+      expect(reviewPending, isTrue); // 3rd distinct day
     });
 
     testWidgets('stopping or restarting clears the prayed days', (WidgetTester tester) async {

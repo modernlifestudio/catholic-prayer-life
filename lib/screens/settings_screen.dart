@@ -428,26 +428,28 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       key: const Key('settings-book-link'),
                       subtitle: V12.t('bookLinkSub'),
                       trailing: const SettingsChevron(),
-                      onTap: () =>
-                          MoreFromModernLife.open(MoreFromModernLife.bookUri),
+                      onTap: () {
+                          MoreFromModernLife.recordCrossLinkTap('book');
+                          MoreFromModernLife.open(MoreFromModernLife.bookUri);
+                        },
                     ),
                     SettingsRow(
                       V12.t('studioLink'),
                       key: const Key('settings-studio-link'),
                       subtitle: V12.t('studioLinkSub'),
                       trailing: const SettingsChevron(),
-                      onTap: () =>
-                          MoreFromModernLife.open(MoreFromModernLife.studioUri),
+                      onTap: () {
+                          MoreFromModernLife.recordCrossLinkTap('studio');
+                          MoreFromModernLife.open(MoreFromModernLife.studioUri);
+                        },
                     ),
-                    if (MoreFromModernLife.showCatholicFamily)
+                    for (final ({String id, String name, Uri uri}) app
+                        in MoreFromModernLife.appLinks)
                       SettingsRow(
-                        V12.t('familyLink'),
-                        key: const Key('settings-family-link'),
-                        subtitle: V12.t('familyLinkSub'),
+                        app.name,
+                        key: Key('settings-app-link-${app.id}'),
                         trailing: const SettingsChevron(),
-                        onTap: () => MoreFromModernLife.open(
-                          MoreFromModernLife.catholicFamilyUri,
-                        ),
+                        onTap: () => MoreFromModernLife.openApp(app.id, app.uri),
                       ),
                     Padding(
                       padding: const EdgeInsets.only(

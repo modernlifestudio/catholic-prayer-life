@@ -182,7 +182,30 @@ class AppAnalytics {
     }
   }
 
+  /// Standard cross-app event names, recorded on the device next to the
+  /// app's existing event names.
+  static const Map<String, String> standardNames = <String, String>{
+    'first_launch': 'first_open',
+    'onboarding_completed': 'onboarding_complete',
+    'paywall_viewed': 'paywall_view',
+    'purchase_completed': 'purchase',
+    'review_prompt_requested': 'review_prompt_shown',
+  };
+
   static void track(
+    String name,
+    AnalyticsCategory category, {
+    Map<String, Object> properties = const <String, Object>{},
+    DateTime? now,
+  }) {
+    _record(name, category, properties: properties, now: now);
+    final String? standard = standardNames[name];
+    if (standard != null) {
+      _record(standard, category, properties: properties, now: now);
+    }
+  }
+
+  static void _record(
     String name,
     AnalyticsCategory category, {
     Map<String, Object> properties = const <String, Object>{},

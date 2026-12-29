@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../data/store_links.dart';
 import '../data/unlock_moments.dart';
 
 import '../data/review_prompt.dart';
@@ -142,8 +143,9 @@ class _SavedScreenState extends State<SavedScreen> {
   }
 
   Future<void> _shareYouPrayed() async {
+    StoreLinks.recordShareTap('saved');
     await SharePlus.instance.share(
-      ShareParams(text: AppStrings.prayedShareText),
+      ShareParams(text: StoreLinks.applyTo(AppStrings.prayedShareText, 'saved')),
     );
   }
 

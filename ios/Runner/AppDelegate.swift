@@ -13,6 +13,7 @@ import WidgetKit
   private var audioBridge: AudioBridge?
   private var cloudBridge: CloudKeyValueBridge?
   private var widgetBridge: WidgetBridge?
+  private var storeProductBridge: StoreProductBridge?
 
   override func application(
     _ application: UIApplication,
@@ -46,6 +47,9 @@ import WidgetKit
     }
     if let registrar = engineBridge.pluginRegistry.registrar(forPlugin: "PrayerLifeWidgetBridge") {
       widgetBridge = WidgetBridge(messenger: registrar.messenger())
+    }
+    if let registrar = engineBridge.pluginRegistry.registrar(forPlugin: "PrayerLifeStoreProductBridge") {
+      storeProductBridge = StoreProductBridge(messenger: registrar.messenger())
     }
   }
 }
@@ -719,5 +723,76 @@ final class CloudKeyValueBridge: NSObject {
     DispatchQueue.main.async { [weak self] in
       self?.channel.invokeMethod("changed", arguments: ["reason": label, "keys": keys])
     }
+  }
+}
+
+/// Native App Store product sheet for Settings cross-links
+/// (channel "prayerlife/store", method "showProduct" with an App Store id).
+/// Only the Catholic apps from Modern Life Studio may be shown. If the sheet
+/// cannot be loaded, Dart falls back to opening the App Store link.
+final class StoreProductBridge: NSObject, SKStoreProductViewControllerDelegate {
+  static let allowedIDs: Set<String> = ["6846537971", "6846736972", "6827214727"]
+
+  private let channel: FlutterMethodChannel
+
+  init(messenger: FlutterBinaryMessenger) {
+    channel = FlutterMethodChannel(name: "prayerlife/store", binaryMessenger: messenger)
+    super.init()
+    channel.setMethodCallHandler { [weak self] call, result in
+      guard let bridge = self else {
+        result(FlutterMethodNotImplemented)
+        return
+      }
+      bridge.handle(call, result: result)
+    }
+  }
+
+  private func handle(_ call: FlutterMethodCall, result: @escaping FlutterResult) {
+    guard call.method == "showProduct" else {
+      result(FlutterMethodNotImplemented)
+      return
+    }
+    guard let args = call.arguments as? [String: Any],
+          let id = args["id"] as? String,
+          StoreProductBridge.allowedIDs.contains(id),
+          let item = Int64(id) else {
+      result(false)
+      return
+    }
+    DispatchQueue.main.async {
+      guard let top = StoreProductBridge.topViewController() else {
+        result(false)
+        return
+      }
+      let sheet = SKStoreProductViewController()
+      sheet.delegate = self
+      sheet.loadProduct(withParameters: [SKStoreProductParameterITunesItemIdentifier: NSNumber(value: item)]) { loaded, _ in
+        DispatchQueue.main.async {
+          guard loaded, top.presentedViewController == nil else {
+            result(false)
+            return
+          }
+          top.present(sheet, animated: true) {
+            result(true)
+          }
+        }
+      }
+    }
+  }
+
+  func productViewControllerDidFinish(_ viewController: SKStoreProductViewController) {
+    viewController.dismiss(animated: true)
+  }
+
+  @MainActor
+  private static func topViewController() -> UIViewController? {
+    let scenes = UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }
+    let scene = scenes.first { $0.activationState == .foregroundActive } ?? scenes.first
+    let window = scene?.windows.first { $0.isKeyWindow } ?? scene?.windows.first
+    var top = window?.rootViewController
+    while let presented = top?.presentedViewController {
+      top = presented
+    }
+    return top
   }
 }

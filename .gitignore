@@ -43,3 +43,9 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+# Local signing credentials; never publish.
+/credentials/
+/credentials.json
+*.p8
+*.p12
+*.mobileprovision

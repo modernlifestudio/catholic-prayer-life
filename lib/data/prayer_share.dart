@@ -8,6 +8,7 @@ import '../v12/strings.dart';
 import '../widgets/share_card.dart';
 import 'liturgical_calendar.dart';
 import 'rights_flags.dart';
+import 'store_links.dart';
 
 /// The one Share flow for a prayer: a branded image card (drawn on the
 /// device) together with the same text as before, which ends with the App
@@ -19,8 +20,9 @@ class PrayerShare {
   static String cardTitle(String title) =>
       title.replaceFirst(RegExp(r'^\s*\d+\.\s+'), '').trim();
 
-  static String shareText(Prayer shown) =>
-      AppStrings.shareText(shown.title, shown.attribution, shown.spokenText);
+  static String shareText(Prayer shown) => StoreLinks.applyTo(
+        AppStrings.shareText(shown.title, shown.attribution, shown.spokenText),
+      );
 
   static bool canDrawCard(Prayer shown) =>
       !isRightsFlagged(shown.bookId) && shown.spokenText.trim().isNotEmpty;
@@ -48,6 +50,7 @@ class PrayerShare {
   static Future<void> Function(ShareParams params)? debugSink;
 
   static Future<void> share(Prayer shown, {Rect? origin, DateTime? now}) async {
+    StoreLinks.recordShareTap('prayer');
     final String text = shareText(shown);
     final Uint8List? png = await cardPng(shown, now: now);
     final ShareParams params = png == null

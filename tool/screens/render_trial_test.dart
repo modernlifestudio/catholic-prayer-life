@@ -66,6 +66,8 @@ void main() {
   setUp(() {
     TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
         .setMockMethodCallHandler(channel, store);
+    // Local rendering test.
+    // ignore: invalid_use_of_visible_for_testing_member
     UiCopy.debugSystemCode = null;
   });
 
@@ -86,12 +88,12 @@ void main() {
     // Everything on the first view, no scrolling: the scroll extent is zero
     // and the lowest control ends inside the safe area.
     final ScrollableState s = t.state(find.byType(Scrollable).first);
-    expect(s.position.maxScrollExtent, 0, reason: name + ' needs scrolling');
+    expect(s.position.maxScrollExtent, 0, reason: '$name needs scrolling');
     await t.runAsync(() async {
       final RenderRepaintBoundary b = t.renderObject(find.byKey(const Key('rb')));
       final ui.Image img = await b.toImage(pixelRatio: 3);
       final ByteData? d = await img.toByteData(format: ui.ImageByteFormat.png);
-      File(outDir + '/' + name + '.png').writeAsBytesSync(d!.buffer.asUint8List());
+      File('$outDir/$name.png').writeAsBytesSync(d!.buffer.asUint8List());
     });
   }
 
@@ -120,6 +122,8 @@ void main() {
   });
 
   testWidgets('day-8 unlock screen 390x844', (WidgetTester t) async {
+    // Local rendering test.
+    // ignore: invalid_use_of_visible_for_testing_member
     Trial.instance.debugReset();
     final DateTime start = DateTime.utc(2026, 12, 14, 10, 30);
     Trial.instance.clock = () => start.add(const Duration(days: 8));

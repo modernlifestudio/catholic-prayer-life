@@ -4,6 +4,7 @@ import 'package:share_plus/share_plus.dart';
 import '../core/app_colors.dart';
 import '../core/app_text_styles.dart';
 import '../core/strings_127.dart';
+import '../data/store_links.dart';
 import '../data/referral.dart';
 import '../v12/hubs.dart';
 import '../widgets/primary_button.dart';
@@ -59,9 +60,12 @@ class _InviteScreenState extends State<InviteScreen> {
         PrimaryButton(
           key: const Key('invite-share'),
           label: S127.t('inviteShare'),
-          onPressed: () => SharePlus.instance.share(
-            ShareParams(text: S127.t('inviteText', <Object>[Referral.link(code), code])),
-          ),
+          onPressed: () {
+            StoreLinks.recordShareTap('invite');
+            SharePlus.instance.share(
+              ShareParams(text: S127.t('inviteText', <Object>[Referral.link(code), code])),
+            );
+          },
         ),
         GroupLabel(S127.t('inviteGot')),
         if (invited != null)

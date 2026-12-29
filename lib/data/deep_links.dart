@@ -13,6 +13,12 @@ enum LinkKind {
   prayer,
   programme,
   intention,
+  find,
+  journal,
+  rosary,
+  prayWithMe,
+  paywall,
+  saint,
 }
 
 /// A parsed app link, e.g. catholicprayerlife://need/healing.
@@ -157,10 +163,24 @@ class DeepLinks {
       case 'midday':
       case 'evening':
       case 'scripture':
-      case 'saint':
       case 'programmes':
       case 'journey':
         return DeepLink(LinkKind.page, head);
+      // Growth standard: planned Custom Product Page routes.
+      case 'saint':
+        if (seg.length >= 2) return DeepLink(LinkKind.saint, seg[1]);
+        return const DeepLink(LinkKind.page, 'saint');
+      case 'find':
+        return const DeepLink(LinkKind.find);
+      case 'journal':
+        return const DeepLink(LinkKind.journal);
+      case 'rosary':
+        return const DeepLink(LinkKind.rosary);
+      case 'pray-with-me':
+      case 'praywithme':
+        return const DeepLink(LinkKind.prayWithMe);
+      case 'paywall':
+        return const DeepLink(LinkKind.paywall);
       case 'programme':
         if (seg.length >= 2) return DeepLink(LinkKind.programme, seg[1]);
         return const DeepLink(LinkKind.page, 'programmes');

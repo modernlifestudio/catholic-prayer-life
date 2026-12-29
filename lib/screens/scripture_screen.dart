@@ -3,6 +3,7 @@ import 'package:share_plus/share_plus.dart';
 
 import '../core/app_colors.dart';
 import '../core/app_text_styles.dart';
+import '../data/store_links.dart';
 import '../data/app_analytics.dart';
 import '../data/scripture_daily.dart';
 import '../widgets/app_card.dart';
@@ -51,9 +52,15 @@ class _ScriptureScreenState extends State<ScriptureScreen> {
   }
 
   Future<void> _share(DailyScriptureEntry entry) async {
+    StoreLinks.recordShareTap('scripture');
     try {
       await SharePlus.instance.share(
-        ShareParams(text: DailyUseL10n.scriptureShareText(entry)),
+        ShareParams(
+          text: StoreLinks.applyTo(
+            DailyUseL10n.scriptureShareText(entry),
+            'scripture',
+          ),
+        ),
       );
     } catch (_) {}
   }

@@ -11,6 +11,7 @@ import 'package:catholic_prayer/data/app_analytics.dart';
 import 'package:catholic_prayer/data/app_storage.dart';
 import 'package:catholic_prayer/data/daily_prayer.dart';
 import 'package:catholic_prayer/data/deep_links.dart';
+import 'package:catholic_prayer/data/growth_session.dart';
 import 'package:catholic_prayer/data/guided_programmes.dart';
 import 'package:catholic_prayer/data/intention_reminders.dart';
 import 'package:catholic_prayer/data/notification_messages.dart';
@@ -57,6 +58,7 @@ void main() {
     NotificationService.instance.debugReset();
     Entitlement.instance.debugReset();
     GuidedProgrammes.clearExtras();
+    GrowthSession.debugReset();
     AppAnalytics.clearAll();
   });
 

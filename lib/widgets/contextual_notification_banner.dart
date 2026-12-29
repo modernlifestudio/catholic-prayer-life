@@ -4,6 +4,7 @@ import '../core/app_colors.dart';
 import '../core/app_text_styles.dart';
 import '../data/notification_prompts.dart';
 import '../data/notification_service.dart';
+import '../data/app_storage.dart';
 import 'app_card.dart';
 import '../data/daily_use_l10n.dart';
 
@@ -51,6 +52,7 @@ class _ContextualNotificationBannerState
       permissionGranted: granted,
     );
     if (!mounted) return;
+    if (show) NotificationPrompts.recordOfferShown(widget.placement);
     setState(() {
       _loading = false;
       _visible = show;
@@ -78,6 +80,9 @@ class _ContextualNotificationBannerState
           : NotificationPermissionState.denied,
     );
     if (granted) {
+      if (NotificationPrompts.reminderOptedInAtOnboarding) {
+        AppStorage.setDailyOn(true);
+      }
       await widget.onEnabled?.call();
       await n.reschedule();
     }

@@ -103,6 +103,8 @@ strings125 = <String, Map<String, String>>{
     'sanctuaryRowSub': 'A quiet light for the days you pray',
     'sanctuaryLight': 'Light a candle for today',
     'sanctuaryLit': 'Today’s light is here.',
+    'sanctuaryHeroInvite': 'Light a candle for today’s intention',
+    'sanctuaryHeroOpen': 'Open the Candle sanctuary',
   },
   'es': <String, String>{
     'calTabCalendar': 'Calendario',
@@ -190,6 +192,8 @@ strings125 = <String, Map<String, String>>{
     'sanctuaryRowSub': 'Una luz serena por los días en que rezas',
     'sanctuaryLight': 'Encender una vela por hoy',
     'sanctuaryLit': 'La luz de hoy está aquí.',
+    'sanctuaryHeroInvite': 'Enciende una vela por la intención de hoy',
+    'sanctuaryHeroOpen': 'Abrir el santuario de velas',
   },
   'fr': <String, String>{
     'calTabCalendar': 'Calendrier',
@@ -277,6 +281,8 @@ strings125 = <String, Map<String, String>>{
     'sanctuaryRowSub': 'Une douce lumière pour les jours où vous priez',
     'sanctuaryLight': 'Allumer une bougie pour aujourd’hui',
     'sanctuaryLit': 'La lumière d’aujourd’hui est là.',
+    'sanctuaryHeroInvite': 'Allumez une bougie pour l’intention du jour',
+    'sanctuaryHeroOpen': 'Ouvrir le sanctuaire des bougies',
   },
   'pt': <String, String>{
     'calTabCalendar': 'Calendário',
@@ -364,6 +370,8 @@ strings125 = <String, Map<String, String>>{
     'sanctuaryRowSub': 'Uma luz serena pelos dias em que você reza',
     'sanctuaryLight': 'Acender uma vela por hoje',
     'sanctuaryLit': 'A luz de hoje está aqui.',
+    'sanctuaryHeroInvite': 'Acenda uma vela pela intenção de hoje',
+    'sanctuaryHeroOpen': 'Abrir o santuário das velas',
   },
   'it': <String, String>{
     'calTabCalendar': 'Calendario',
@@ -451,5 +459,7 @@ strings125 = <String, Map<String, String>>{
     'sanctuaryRowSub': 'Una luce quieta per i giorni in cui preghi',
     'sanctuaryLight': 'Accendi una candela per oggi',
     'sanctuaryLit': 'La luce di oggi è qui.',
+    'sanctuaryHeroInvite': 'Accendi una candela per l’intenzione di oggi',
+    'sanctuaryHeroOpen': 'Apri il santuario delle candele',
   },
 };

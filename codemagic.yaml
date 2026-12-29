@@ -1,0 +1,107 @@
+# Codemagic free-plan build for Catholic Prayer Life (Flutter, App Store ID 6820480958).
+# Manual builds only. Uploads to App Store Connect for internal TestFlight; never submits to App Review.
+workflows:
+  ios-appstore:
+    name: Catholic Prayer Life iOS 1.2.8 (28) - Internal TestFlight
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    integrations:
+      app_store_connect: HKC ASC Key
+    environment:
+      xcode: '27.2'
+      flutter: 3.47.9
+      cocoapods: default
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.modernlife.catholicPrayer
+      vars:
+        TEAM_ID: S9T6GF59C6
+        BUNDLE_ID: com.modernlife.catholicPrayer
+        CI: '1'
+    scripts:
+    - name: Configure Flutter and verify release version
+      script: |
+        #!/bin/bash
+        set -euo pipefail
+        flutter config --no-analytics >/dev/null
+        xcodebuild -version
+        flutter --version
+        grep -qx 'version: 1.2.8+28' pubspec.yaml
+        flutter pub get
+        flutter precache --ios
+        flutter build ios --release --no-codesign --config-only --build-name=1.2.8 --build-number=28
+        grep -qx 'FLUTTER_BUILD_NAME=1.2.8' ios/Flutter/Generated.xcconfig
+        grep -qx 'FLUTTER_BUILD_NUMBER=28' ios/Flutter/Generated.xcconfig
+        URL_TYPES=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleURLTypes' ios/Runner/Info.plist)
+        case "$URL_TYPES" in
+          *catholicprayerlife*) ;;
+          *) echo "catholicprayerlife URL scheme is missing"; exit 1 ;;
+        esac
+    - name: Install pods
+      script: |
+        #!/bin/bash
+        set -euo pipefail
+        cd ios
+        pod install || pod install --repo-update
+        test -d Runner.xcworkspace
+    - name: Check watchOS SDK and runtime
+      script: |
+        #!/bin/bash
+        set -euo pipefail
+        WSDK=$(xcodebuild -showsdks | sed -n 's/.*-sdk watchsimulator\([0-9][0-9]*\).*/\1/p' | head -1)
+        [ -n "$WSDK" ] || { echo "watchOS SDK is missing"; exit 1; }
+        # actool needs a watchOS simulator runtime to compile Watch assets.
+        RUNTIMES=$(xcrun simctl list runtimes)
+        if echo "$RUNTIMES" | grep -qi "watchOS $WSDK"; then
+          echo "watchOS $WSDK runtime present"
+        else
+          echo "watchOS $WSDK runtime missing; downloading the watchOS platform"
+          xcodebuild -downloadPlatform watchOS
+        fi
+    - name: Configure App Store signing
+      script: |
+        #!/bin/bash
+        set -euo pipefail
+        python3 ci/codemagic_signing.py configure
+        ruby ci/set_release_signing.rb
+    - name: Build signed IPA
+      script: |
+        #!/bin/bash
+        set -euo pipefail
+        rm -rf "$HOME/Runner.xcarchive" build/ios/ipa
+        mkdir -p build/ios/ipa
+        if ! xcodebuild -workspace ios/Runner.xcworkspace -scheme Runner -configuration Release \
+          -destination 'generic/platform=iOS' -archivePath "$HOME/Runner.xcarchive" \
+          COMPILER_INDEX_STORE_ENABLE=NO archive > /tmp/prayer-life-build.log 2>&1; then
+          grep -nE 'error:|warning: .*(actool|sign|provision)|Command .* failed' /tmp/prayer-life-build.log | head -100 || true
+          tail -n 100 /tmp/prayer-life-build.log
+          exit 1
+        fi
+        tail -n 10 /tmp/prayer-life-build.log
+        if ! xcodebuild -exportArchive -archivePath "$HOME/Runner.xcarchive" \
+          -exportOptionsPlist "$HOME/export_options.plist" -exportPath build/ios/ipa >> /tmp/prayer-life-build.log 2>&1; then
+          grep -nE 'error:|Error' /tmp/prayer-life-build.log | tail -n 100 || true
+          tail -n 100 /tmp/prayer-life-build.log
+          exit 1
+        fi
+        tail -n 10 /tmp/prayer-life-build.log
+    - name: Verify IPA
+      script: |
+        #!/bin/bash
+        set -euo pipefail
+        shopt -s nullglob
+        IPAS=(build/ios/ipa/*.ipa)
+        if [ "$#" -ne 0 ]; then echo "Unexpected arguments"; exit 1; fi
+        COUNT=$(find build/ios/ipa -maxdepth 1 -type f -name '*.ipa' | wc -l | tr -d ' ')
+        if [ "$COUNT" -ne 1 ]; then echo "Expected exactly one IPA"; exit 1; fi
+        CHECK=$(mktemp -d /tmp/prayer-life-ipa.XXXXXX)
+        trap 'rm -rf "$CHECK"' EXIT
+        unzip -q "$IPAS" -d "$CHECK"
+        python3 ci/codemagic_signing.py verify "$CHECK"
+    artifacts:
+    - build/ios/ipa/*.ipa
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: false
+        submit_to_app_store: false
