@@ -1,3 +1,4 @@
+import '../widgets/continue_journey_card.dart';
 import 'dart:async';
 import '../core/strings_130.dart';
 import '../data/daily_prayer.dart';
@@ -265,6 +266,7 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
                             width: double.infinity,
                             child: _prayerOfTheDayFallback(),
                           ),
+                        ContinueJourneyCard(now: widget.now),
                         if (!_welcomeBack &&
                             FirstSteps.showOn(_now)) ...<Widget>[
                           const SizedBox(height: AppSpacing.gap12),
