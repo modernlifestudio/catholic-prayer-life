@@ -21,7 +21,9 @@ class PrayerStreak {
   final bool hasPrayed;
 
   static DateTime? _parse(String s) {
-    final RegExpMatch? m = RegExp(r'^(d{4})-(d{2})-(d{2})$').firstMatch(s);
+    final RegExpMatch? m = RegExp(
+      r'^([0-9]{4})-([0-9]{2})-([0-9]{2})$',
+    ).firstMatch(s);
     if (m == null) return null;
     final int y = int.parse(m.group(1)!);
     final int mo = int.parse(m.group(2)!);
@@ -98,12 +100,7 @@ class PrayerStreak {
       }
     } else if (sinceLast > 2) {
       count = 0;
-    } else if (sinceLast == 1 && days.length >= 2) {
-      // Prayed yesterday after using grace the day before.
-    } else if (sinceLast == 0 && days.length >= 2) {
-      graceRecent = _between(days[days.length - 2], days.last) == 2;
-    }
-    if (sinceLast == 1 && days.length >= 2 && count > 0) {
+    } else if (sinceLast <= 1 && days.length >= 2) {
       graceRecent = _between(days[days.length - 2], days.last) == 2;
     }
 

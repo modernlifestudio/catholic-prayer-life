@@ -11,6 +11,7 @@ import '../models/intention.dart';
 import '../widgets/app_card.dart';
 import '../widgets/intention_actions.dart';
 import '../widgets/primary_button.dart';
+import 'dart:async';
 
 class ExamenScreen extends StatefulWidget {
   const ExamenScreen({super.key, this.now});
@@ -43,7 +44,9 @@ class _ExamenScreenState extends State<ExamenScreen> {
   Future<void> _go(int step) async {
     if (step >= _count) {
       Examen.complete(_now);
-      await NotificationService.instance.reschedule(now: widget.now);
+      if (Examen.reminderOn) {
+        unawaited(NotificationService.instance.reschedule(now: widget.now));
+      }
     }
     if (!mounted) return;
     setState(() => _step = step);
@@ -132,10 +135,11 @@ class _ExamenScreenState extends State<ExamenScreen> {
                 child: Row(
                   children: <Widget>[
                     if (_step >= 0 && _step < _count) ...<Widget>[
-                      TextButton(
+                      IconButton(
                         key: const Key('examen-previous'),
+                        tooltip: S150.t('previous'),
                         onPressed: () => _go(_step - 1),
-                        child: Text(S150.t('previous')),
+                        icon: const Icon(Icons.arrow_back),
                       ),
                       const SizedBox(width: 12),
                     ],
