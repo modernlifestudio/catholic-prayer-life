@@ -1,5 +1,6 @@
 import '../models/section.dart';
 import '../novenas/novena_catalogue.dart';
+import 'candle_links.dart';
 import 'prayer_repository.dart';
 
 enum LinkKind {
@@ -22,6 +23,7 @@ enum LinkKind {
   prayWithMe,
   paywall,
   saint,
+  receivedCandle,
 }
 
 /// A parsed app link, e.g. catholicprayerlife://need/healing.
@@ -91,6 +93,16 @@ class DeepLinks {
       '${PrayerRepository.bookPayloadPrefix}$id';
 
   static DeepLink? parseUri(Uri uri) {
+    if (CandleLinks.isCandlePath(uri)) {
+      if (CandleLinks.decode(uri) == null) {
+        return const DeepLink(LinkKind.receivedCandle);
+      }
+      final String query = uri.query;
+      return DeepLink(
+        LinkKind.receivedCandle,
+        query.isEmpty ? '4' : query.substring(2),
+      );
+    }
     final String s = uri.scheme.toLowerCase();
     List<String> segments;
     if (s == scheme) {

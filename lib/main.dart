@@ -68,6 +68,7 @@ import 'v12/screenshot_hook.dart';
 import 'screens/examen_screen.dart';
 import 'screens/learn_prayers_screen.dart';
 import 'screens/custom_routines_screen.dart';
+import 'screens/send_candle_screen.dart';
 
 final GlobalKey<NavigatorState> navigatorKey = GlobalKey<NavigatorState>();
 
@@ -403,6 +404,8 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
         return RosaryScreen.route();
       case LinkKind.prayWithMe:
         return PrayWithMeScreen.route();
+      case LinkKind.receivedCandle:
+        return ReceivedCandleScreen.route(link.slug);
       case LinkKind.paywall:
         return PaywallLinkScreen.route();
       case LinkKind.find:
@@ -453,6 +456,7 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
       case LinkKind.prayWithMe:
       case LinkKind.paywall:
       case LinkKind.saint:
+      case LinkKind.receivedCandle:
         break;
     }
   }
