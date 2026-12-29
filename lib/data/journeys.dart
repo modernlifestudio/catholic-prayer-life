@@ -4,6 +4,8 @@ import 'dart:convert';
 import 'package:flutter/foundation.dart';
 
 import '../core/day_clock.dart';
+import '../core/entitlement.dart';
+import '../core/lent_journey.dart';
 import '../core/day_math.dart';
 import '../core/journey_text.dart';
 import '../core/ui_copy.dart';
@@ -38,7 +40,16 @@ class JourneySource {
 
 @immutable
 class JourneyDay {
-  const JourneyDay({required this.title, required this.prayer, this.source});
+  const JourneyDay({
+    required this.title,
+    required this.prayer,
+    this.source,
+    this.reflection,
+    this.label,
+  });
+
+  final LocalizedJourneyText? reflection;
+  final LocalizedJourneyText? label;
 
   final LocalizedJourneyText title;
   final LocalizedJourneyText prayer;
@@ -77,7 +88,27 @@ class JourneyDefinition {
     this.source,
     this.availableFrom,
     this.restWeekdays = const <int>{},
+    this.availableUntil,
+    this.offerFrom,
+    this.calendarBased = false,
+    this.freeDays,
+    this.restDays = const <JourneyDay>[],
+    this.additionalSources = const <JourneySource>[],
   });
+
+  /// Last calendar day of a seasonal journey, inclusive.
+  final DateTime? availableUntil;
+
+  /// First day on which a seasonal journey is announced.
+  final DateTime? offerFrom;
+
+  /// The day's content follows the date rather than the number of prayers.
+  final bool calendarBased;
+
+  /// Number of free prayer days; later days require Complete.
+  final int? freeDays;
+  final List<JourneyDay> restDays;
+  final List<JourneySource> additionalSources;
 
   /// Stable id, also used for storage and as `journeys/<id>`.
   final String id;
@@ -123,6 +154,43 @@ class JourneyDefinition {
   }
 
   bool isRestDay(DateTime day) => restWeekdays.contains(day.weekday);
+
+  bool isAfterEnd(DateTime day) =>
+      availableUntil != null && DayMath.daysBetween(availableUntil!, day) > 0;
+
+  bool isHidden(DateTime day) =>
+      offerFrom != null && DayMath.daysBetween(offerFrom!, day) < 0;
+
+  bool isLastDay(DateTime day) =>
+      availableUntil != null && DayMath.daysBetween(availableUntil!, day) == 0;
+
+  /// The content index for [day] in a calendar-based journey.
+  int calendarIndex(DateTime day) {
+    int index = -1;
+    final int span = DayMath.daysBetween(availableFrom!, day);
+    for (int i = 0; i <= span && index < length - 1; i++) {
+      final DateTime d = DayMath.addDays(availableFrom!, i);
+      if (isAfterEnd(d)) break;
+      if (!isRestDay(d)) index++;
+    }
+    return index < 0 ? 0 : index;
+  }
+
+  JourneyDay? restContent(DateTime day) {
+    if (availableFrom == null ||
+        restDays.isEmpty ||
+        !isRestDay(day) ||
+        isBeforeStart(day) ||
+        isAfterEnd(day)) {
+      return null;
+    }
+    int index = 0;
+    final int span = DayMath.daysBetween(availableFrom!, day);
+    for (int i = 0; i < span; i++) {
+      if (isRestDay(DayMath.addDays(availableFrom!, i))) index++;
+    }
+    return index < restDays.length ? restDays[index] : null;
+  }
 }
 
 @immutable
@@ -151,7 +219,17 @@ class JourneyProgress {
   final bool remindersOn;
 
   int get completed => prayedDays.length;
-  bool isComplete(JourneyDefinition d) => completed >= d.length;
+  bool isComplete(JourneyDefinition d) {
+    if (completed >= d.length) return true;
+    if (!d.calendarBased || prayedDays.isEmpty) return false;
+    final DateTime? end = d.availableUntil;
+    if (end == null) return false;
+    DateTime last = end;
+    while (d.restWeekdays.length < 7 && d.isRestDay(last)) {
+      last = DayMath.addDays(last, -1);
+    }
+    return prayedDays.last.compareTo(SpiritualDays.dayKey(last)) >= 0;
+  }
 
   /// True when this journey has already been prayed on [now]'s day (or the
   /// device clock has moved back before the last prayed day).
@@ -161,6 +239,7 @@ class JourneyProgress {
 
   /// Index of the day to show: the one prayed today, otherwise the next.
   int displayIndex(JourneyDefinition d, DateTime now) {
+    if (d.calendarBased) return d.calendarIndex(now);
     if (completed == 0) return 0;
     if (isComplete(d) || prayedOn(now)) return completed - 1;
     return completed;
@@ -233,8 +312,9 @@ class Journeys {
   static const int defaultReminderMinute = 7 * 60;
 
   /// Add new journeys here, each with its own reminder id range.
-  static const List<JourneyDefinition> all = <JourneyDefinition>[
+  static final List<JourneyDefinition> all = <JourneyDefinition>[
     JourneyContent.novena,
+    LentJourney.lent,
   ];
 
   static final ValueNotifier<int> changes = ValueNotifier<int>(0);
@@ -293,12 +373,62 @@ class Journeys {
   static List<JourneyProgress> get active {
     final List<JourneyProgress> out = <JourneyProgress>[
       for (final JourneyProgress p in _load().values)
-        if (!p.isComplete(byId(p.journeyId)!)) p,
+        if (_isActive(p)) p,
     ];
     out.sort(
       (JourneyProgress a, JourneyProgress b) => b.touched.compareTo(a.touched),
     );
     return out;
+  }
+
+  static bool _isActive(JourneyProgress p) {
+    final JourneyDefinition d = byId(p.journeyId)!;
+    final DateTime now = DayClock.instance.now();
+    if (d.isAfterEnd(now)) return false;
+    if (d.calendarBased && d.isLastDay(now)) return true;
+    return !p.isComplete(d);
+  }
+
+  static String _freeKey(String id) => 'prayer_journey_prayed_v1_$id';
+
+  /// Every day prayed in a gated journey, kept if the journey is ended so
+  /// that starting again does not give another set of free days.
+  static List<String> _usedDays(String id) {
+    final Set<String> used = <String>{};
+    final String? raw = AppStorage.getStr(_freeKey(id));
+    if (raw != null) {
+      try {
+        final Object? o = jsonDecode(raw);
+        if (o is List) used.addAll(o.whereType<String>());
+      } on FormatException {
+        // Fall back to the saved journey below.
+      }
+    }
+    final String? progressRaw = AppStorage.getStr(storageKey);
+    if (progressRaw != null) {
+      try {
+        final Object? o = jsonDecode(progressRaw);
+        if (o is Map && o[id] is Map && (o[id] as Map)['days'] is List) {
+          used.addAll(((o[id] as Map)['days'] as List).whereType<String>());
+        }
+      } on FormatException {
+        // No readable progress.
+      }
+    }
+    return used.toList()..sort();
+  }
+
+  /// True when today's content in a partly free journey needs Complete.
+  static bool isLocked(String id, {DateTime? now}) {
+    final JourneyDefinition? d = byId(id);
+    final int? free = d?.freeDays;
+    if (d == null || free == null) return false;
+    if (Entitlement.instance.isComplete) return false;
+    final DateTime at = now ?? DayClock.instance.now();
+    final List<String> used = _usedDays(id);
+    final int today = used.indexOf(SpiritualDays.dayKey(at));
+    if (today >= 0) return today >= free;
+    return used.length >= free;
   }
 
   /// The one active journey shown on Today, or null.
@@ -337,6 +467,8 @@ class Journeys {
     }
 
     final DateTime at = now ?? DayClock.instance.now();
+    if (d.isHidden(at) || d.isAfterEnd(at)) return false;
+    if (d.calendarBased && d.isLastDay(at)) return false;
     data[id] = JourneyProgress(
       journeyId: id,
       started: SpiritualDays.dayKey(at),
@@ -358,7 +490,9 @@ class Journeys {
     return !p.isComplete(d) &&
         !p.prayedOn(at) &&
         !d.isBeforeStart(at) &&
-        !d.isRestDay(at);
+        !d.isAfterEnd(at) &&
+        !d.isRestDay(at) &&
+        !isLocked(id, now: at);
   }
 
   /// Marks the current day as prayed and records today's date in
@@ -370,7 +504,16 @@ class Journeys {
     final JourneyDefinition d = byId(id)!;
     final Map<String, JourneyProgress> data = _load();
     final JourneyProgress p = data[id]!;
-    if (day != null && day != p.completed + 1) return false;
+    final int expected = d.calendarBased
+        ? d.calendarIndex(at) + 1
+        : p.completed + 1;
+    if (day != null && day != expected) return false;
+    if (d.freeDays != null) {
+      final List<String> used = _usedDays(id);
+      final String key = SpiritualDays.dayKey(at);
+      if (!used.contains(key)) used.add(key);
+      AppStorage.setStrQuiet(_freeKey(id), jsonEncode(used));
+    }
     final List<String> days = <String>[
       ...p.prayedDays,
       SpiritualDays.dayKey(at),
@@ -461,7 +604,16 @@ class Journeys {
     for (int i = 0; i <= windowDays; i++) {
       if (next > d.length || out.length >= d.reminderCapacity) break;
       final DateTime day = DayMath.addDays(now, i);
+      if (d.isAfterEnd(day)) break;
       if (d.isBeforeStart(day) || d.isRestDay(day)) continue;
+      if (d.calendarBased) {
+        if (p.isComplete(d)) break;
+        next = d.calendarIndex(day) + 1;
+      }
+      if (d.freeDays != null && !Entitlement.instance.isComplete) {
+        final int used = _usedDays(d.id).length;
+        if (used + out.length >= d.freeDays!) break;
+      }
       if (p.prayedOn(day)) continue;
       final DateTime at = DateTime(
         day.year,
