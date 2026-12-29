@@ -1,3 +1,5 @@
+import '../core/strings_guided_audio.dart';
+import '../screens/guided_audio_screen.dart';
 import '../screens/holy_hour_screen.dart';
 import '../core/strings_170.dart';
 import '../screens/divine_mercy_screen.dart';
@@ -296,6 +298,13 @@ class HubScreen extends StatelessWidget {
       subtitle: S170.t('holySub'),
       locked: !Entitlement.instance.isComplete,
       onTap: () => _push(context, HolyHourScreen.route()),
+    ),
+    HubRow(
+      key: const Key('guided-audio-card'),
+      title: SGA.t('title'),
+      subtitle: SGA.t('sub'),
+      locked: !Entitlement.instance.isComplete,
+      onTap: () => _push(context, GuidedAudioScreen.route(now: now)),
     ),
     HubRow(
       key: const Key('moment-row'),

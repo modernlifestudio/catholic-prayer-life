@@ -184,6 +184,17 @@ class DeepLinks {
       case 'my-routines':
         if (seg.length >= 2) return DeepLink(LinkKind.page, 'my-routines/${seg[1]}');
         return const DeepLink(LinkKind.page, 'my-routines');
+      // Guided audio (Complete): audio, audio/rosary, audio/night-prayer,
+      // audio/sleep.
+      case 'audio':
+        if (seg.length == 1) return const DeepLink(LinkKind.page, 'audio');
+        if (seg.length == 2 &&
+            (seg[1] == 'rosary' ||
+                seg[1] == 'night-prayer' ||
+                seg[1] == 'sleep')) {
+          return DeepLink(LinkKind.page, 'audio/${seg[1]}');
+        }
+        return null;
       case 'church':
       case 'moment':
       case 'routine':

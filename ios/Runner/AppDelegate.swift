@@ -1,5 +1,6 @@
 import AVFoundation
 import Flutter
+import MediaPlayer
 import Security
 import StoreKit
 import UIKit
@@ -14,6 +15,7 @@ import WidgetKit
   private var cloudBridge: CloudKeyValueBridge?
   private var widgetBridge: WidgetBridge?
   private var storeProductBridge: StoreProductBridge?
+  private var guidedAudioBridge: GuidedAudioBridge?
 
   override func application(
     _ application: UIApplication,
@@ -50,6 +52,9 @@ import WidgetKit
     }
     if let registrar = engineBridge.pluginRegistry.registrar(forPlugin: "PrayerLifeStoreProductBridge") {
       storeProductBridge = StoreProductBridge(messenger: registrar.messenger())
+    }
+    if let registrar = engineBridge.pluginRegistry.registrar(forPlugin: "PrayerLifeGuidedAudioBridge") {
+      guidedAudioBridge = GuidedAudioBridge(messenger: registrar.messenger())
     }
   }
 }
@@ -867,5 +872,86 @@ final class StoreProductBridge: NSObject, SKStoreProductViewControllerDelegate {
       top = presented
     }
     return top
+  }
+}
+
+/// Lock-screen and Control Centre controls for guided audio (channel
+/// "prayerlife/guided_audio"). Playback itself is done by just_audio; this
+/// only shows what is playing and passes play, pause, next and previous
+/// back to Dart.
+final class GuidedAudioBridge: NSObject {
+  private let channel: FlutterMethodChannel
+  private var commandsAdded = false
+
+  init(messenger: FlutterBinaryMessenger) {
+    channel = FlutterMethodChannel(name: "prayerlife/guided_audio", binaryMessenger: messenger)
+    super.init()
+    channel.setMethodCallHandler { [weak self] call, result in
+      guard let bridge = self else {
+        result(FlutterMethodNotImplemented)
+        return
+      }
+      switch call.method {
+      case "update":
+        let args = call.arguments as? [String: Any] ?? [:]
+        bridge.update(
+          title: args["title"] as? String ?? "",
+          subtitle: args["subtitle"] as? String ?? "",
+          playing: args["playing"] as? Bool ?? false)
+        result(nil)
+      case "clear":
+        bridge.clear()
+        result(nil)
+      default:
+        result(FlutterMethodNotImplemented)
+      }
+    }
+  }
+
+  private func update(title: String, subtitle: String, playing: Bool) {
+    addCommands()
+    var info = MPNowPlayingInfoCenter.default().nowPlayingInfo ?? [:]
+    info[MPMediaItemPropertyTitle] = title
+    info[MPMediaItemPropertyArtist] = subtitle
+    info[MPNowPlayingInfoPropertyPlaybackRate] = playing ? 1.0 : 0.0
+    MPNowPlayingInfoCenter.default().nowPlayingInfo = info
+    UIApplication.shared.beginReceivingRemoteControlEvents()
+  }
+
+  private func clear() {
+    MPNowPlayingInfoCenter.default().nowPlayingInfo = nil
+    removeCommands()
+  }
+
+  private func send(_ command: String) -> MPRemoteCommandHandlerStatus {
+    DispatchQueue.main.async { [weak self] in
+      self?.channel.invokeMethod("command", arguments: command)
+    }
+    return .success
+  }
+
+  private func addCommands() {
+    if commandsAdded { return }
+    commandsAdded = true
+    let c = MPRemoteCommandCenter.shared()
+    c.playCommand.isEnabled = true
+    c.pauseCommand.isEnabled = true
+    c.togglePlayPauseCommand.isEnabled = true
+    c.nextTrackCommand.isEnabled = true
+    c.previousTrackCommand.isEnabled = true
+    c.playCommand.addTarget { [weak self] _ in self?.send("play") ?? .commandFailed }
+    c.pauseCommand.addTarget { [weak self] _ in self?.send("pause") ?? .commandFailed }
+    c.togglePlayPauseCommand.addTarget { [weak self] _ in self?.send("toggle") ?? .commandFailed }
+    c.nextTrackCommand.addTarget { [weak self] _ in self?.send("next") ?? .commandFailed }
+    c.previousTrackCommand.addTarget { [weak self] _ in self?.send("previous") ?? .commandFailed }
+  }
+
+  private func removeCommands() {
+    if !commandsAdded { return }
+    commandsAdded = false
+    let c = MPRemoteCommandCenter.shared()
+    for command in [c.playCommand, c.pauseCommand, c.togglePlayPauseCommand, c.nextTrackCommand, c.previousTrackCommand] {
+      command.removeTarget(nil)
+    }
   }
 }

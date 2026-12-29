@@ -1,4 +1,6 @@
 import 'screens/prayer_year_screen.dart';
+import 'data/guided_audio.dart';
+import 'screens/guided_audio_screen.dart';
 import 'screens/holy_hour_screen.dart';
 import 'screens/divine_mercy_screen.dart';
 import 'screens/prayer_collections_screen.dart';
@@ -353,6 +355,14 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
           'holy-hour' => HolyHourScreen.route(),
           'divine-mercy' => DivineMercyScreen.route(),
           'collections' => PrayerCollectionsScreen.route(),
+          'audio' => GuidedAudioScreen.route(),
+          'audio/rosary' => GuidedAudioPlayerScreen.route(
+            GuidedAudioKind.rosary,
+          ),
+          'audio/night-prayer' => GuidedAudioPlayerScreen.route(
+            GuidedAudioKind.nightPrayer,
+          ),
+          'audio/sleep' => GuidedAudioPlayerScreen.route(GuidedAudioKind.sleep),
           'my-routines' => CustomRoutinesScreen.route(),
           String slug when slug.startsWith('my-routines/') =>
             CustomRoutinePlayerRoute.route(slug.substring('my-routines/'.length)),

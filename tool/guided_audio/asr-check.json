@@ -1,0 +1,152 @@
+{
+ "ga-rosary-intro": {
+  "ref": "Let us pray the Holy Rosary.",
+  "hyp": "Let us pray the holy rosary.",
+  "wer": 0.0
+ },
+ "ga-set-joyful": {
+  "ref": "The Joyful Mysteries.",
+  "hyp": "The Joyful Mysteries",
+  "wer": 0.0
+ },
+ "ga-set-luminous": {
+  "ref": "The Luminous Mysteries.",
+  "hyp": "The Luminous Mysteries",
+  "wer": 0.0
+ },
+ "ga-set-sorrowful": {
+  "ref": "The Sorrowful Mysteries.",
+  "hyp": "The sorrowful mysteries.",
+  "wer": 0.0
+ },
+ "ga-set-glorious": {
+  "ref": "The Glorious Mysteries.",
+  "hyp": "The Glorious Mysteries",
+  "wer": 0.0
+ },
+ "ga-j1": {
+  "ref": "The First Joyful Mystery: the Annunciation.",
+  "hyp": "The first joyful mystery, the Annunciation.",
+  "wer": 0.0
+ },
+ "ga-j2": {
+  "ref": "The Second Joyful Mystery: the Visitation.",
+  "hyp": "The second joyful mystery, the visitation.",
+  "wer": 0.0
+ },
+ "ga-j3": {
+  "ref": "The Third Joyful Mystery: the Nativity.",
+  "hyp": "The third joyful mystery, the Nativity.",
+  "wer": 0.0
+ },
+ "ga-j4": {
+  "ref": "The Fourth Joyful Mystery: the Presentation in the Temple.",
+  "hyp": "The fourth joyful mystery, the presentation in the temple.",
+  "wer": 0.0
+ },
+ "ga-j5": {
+  "ref": "The Fifth Joyful Mystery: the Finding in the Temple.",
+  "hyp": "The fifth joyful mystery, the finding in the temple.",
+  "wer": 0.0
+ },
+ "ga-l1": {
+  "ref": "The First Luminous Mystery: the Baptism of the Lord.",
+  "hyp": "The first luminous mystery, the baptism of the Lord.",
+  "wer": 0.0
+ },
+ "ga-l2": {
+  "ref": "The Second Luminous Mystery: the Wedding at Cana.",
+  "hyp": "The second luminous mystery, the wedding at Kana.",
+  "wer": 0.125
+ },
+ "ga-l3": {
+  "ref": "The Third Luminous Mystery: the Proclamation of the Kingdom.",
+  "hyp": "The third luminous mystery, the proclamation of the kingdom.",
+  "wer": 0.0
+ },
+ "ga-l4": {
+  "ref": "The Fourth Luminous Mystery: the Transfiguration.",
+  "hyp": "The fourth luminous mystery, the transfiguration.",
+  "wer": 0.0
+ },
+ "ga-l5": {
+  "ref": "The Fifth Luminous Mystery: the Institution of the Eucharist.",
+  "hyp": "The fifth luminous mystery, the institution of the Eucharist.",
+  "wer": 0.0
+ },
+ "ga-s1": {
+  "ref": "The First Sorrowful Mystery: the Agony in the Garden.",
+  "hyp": "The first sorrowful mystery, the agony in the garden.",
+  "wer": 0.0
+ },
+ "ga-s2": {
+  "ref": "The Second Sorrowful Mystery: the Scourging at the Pillar.",
+  "hyp": "The second sorrowful mystery, the scourging at the pillar.",
+  "wer": 0.0
+ },
+ "ga-s3": {
+  "ref": "The Third Sorrowful Mystery: the Crowning with Thorns.",
+  "hyp": "The third sorrowful mystery, the crowning with thorns.",
+  "wer": 0.0
+ },
+ "ga-s4": {
+  "ref": "The Fourth Sorrowful Mystery: the Carrying of the Cross.",
+  "hyp": "The fourth sorrowful mystery, the carrying of the cross.",
+  "wer": 0.0
+ },
+ "ga-s5": {
+  "ref": "The Fifth Sorrowful Mystery: the Crucifixion.",
+  "hyp": "The fifth sorrowful mystery, the crucifixion.",
+  "wer": 0.0
+ },
+ "ga-g1": {
+  "ref": "The First Glorious Mystery: the Resurrection.",
+  "hyp": "The first glorious mystery, the resurrection.",
+  "wer": 0.0
+ },
+ "ga-g2": {
+  "ref": "The Second Glorious Mystery: the Ascension.",
+  "hyp": "The second glorious mystery, the Ascension.",
+  "wer": 0.0
+ },
+ "ga-g3": {
+  "ref": "The Third Glorious Mystery: the Descent of the Holy Spirit.",
+  "hyp": "The third glorious mystery, the descent of the Holy Spirit.",
+  "wer": 0.0
+ },
+ "ga-g4": {
+  "ref": "The Fourth Glorious Mystery: the Assumption of Mary.",
+  "hyp": "The fourth glorious mystery, the assumption of Mary.",
+  "wer": 0.0
+ },
+ "ga-g5": {
+  "ref": "The Fifth Glorious Mystery: the Coronation of Mary.",
+  "hyp": "The fifth glorious mystery, the coronation of Mary.",
+  "wer": 0.0
+ },
+ "ga-night-intro": {
+  "ref": "Night Prayer. Let us end the day in the presence of God.",
+  "hyp": "Night prayer, let us end the day in the presence of God.",
+  "wer": 0.0
+ },
+ "ga-compline-responsory": {
+  "ref": "Into Your hands, O Lord, I commend my spirit. You have redeemed us, O Lord, God of truth. Keep us, O Lord, as the apple of Your eye; protect us under the shadow of Your wings. Save us, O Lord, while we are awake, and guard us while we sleep, that we may keep watch with Christ and rest in peace. Amen.",
+  "hyp": "into your hands, O Lord, I commend my spirit. You have redeemed us, O Lord, God of truth. Keep us, O Lord, as the apple of your eye, protect us under the shadow of your wings. Save us, O Lord, while we are awake and guard us while we sleep, that we may keep watch with Christ and rest in peace. Amen.",
+  "wer": 0.0
+ },
+ "ga-night-close": {
+  "ref": "May the Lord grant us a quiet night and a perfect end. Amen.",
+  "hyp": "May the Lord grant us a quiet night and a perfect end. Amen.",
+  "wer": 0.0
+ },
+ "ga-sleep-intro": {
+  "ref": "Prayers for sleep. Settle in, breathe slowly, and rest in God's care.",
+  "hyp": "Prayers for sleep, settle in, breathe slowly, and rest in God's care.",
+  "wer": 0.0
+ },
+ "ga-sleep-close": {
+  "ref": "Rest now in the peace of Christ. Amen.",
+  "hyp": "Rest now in the peace of Christ, Amen.",
+  "wer": 0.0
+ }
+}
