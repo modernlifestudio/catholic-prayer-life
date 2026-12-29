@@ -1,11 +1,19 @@
 import '../core/ui_copy.dart';
 import 'saintle_game.dart';
+import 'saintle_regions.dart';
+import 'saintle_translations.dart';
 
 class SaintleText {
   const SaintleText._();
 
   static String t(String key, [List<Object> args = const <Object>[]]) {
     String s = values[UiCopy.code]?[key] ?? values['en']?[key] ?? key;
+    if (key == 'centuryValue' &&
+        UiCopy.code == 'fr' &&
+        args.isNotEmpty &&
+        args.first == 1) {
+      return '1er siècle';
+    }
     for (int i = 0; i < args.length; i++) {
       s = s.replaceAll('{$i}', args[i].toString());
     }
@@ -54,13 +62,10 @@ class SaintleText {
   };
 
   static String content(String english) =>
-      phrases[UiCopy.code]?[english] ?? english;
-
-  static const Map<String, Map<String, String>> phrases =
-      <String, Map<String, String>>{};
+      saintleRegions[UiCopy.code]?[english] ?? english;
 
   static const Map<String, Map<String, String>> values =
-      <String, Map<String, String>>{'en': english};
+      <String, Map<String, String>>{'en': english, ...saintleTranslations};
 
   static const Map<String, String> english = <String, String>{
     'title': 'Saintle',
