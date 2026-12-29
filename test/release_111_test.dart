@@ -314,6 +314,7 @@ void main() {
     testWidgets('mark as answered moves it to the Answered group', (
       WidgetTester tester,
     ) async {
+      Entitlement.instance.debugSet(complete: true);
       final IntentionsController c = IntentionsController(
         initial: <Intention>[
           Intention(
@@ -336,6 +337,8 @@ void main() {
       await tester.tap(find.byKey(const Key('intention-options-Exam')));
       await tester.pumpAndSettle();
       await tester.tap(find.byKey(const Key('opt-answered')));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('OK'));
       await tester.pumpAndSettle();
       expect(c.items.single.answered, isTrue);
       expect(find.byKey(const Key('answered-group')), findsOneWidget);

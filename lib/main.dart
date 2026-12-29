@@ -116,7 +116,7 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
     _intentions.addListener(_pushWatch);
     Entitlement.instance.addListener(_pushWatch);
     _trialSignature =
-        '${Entitlement.instance.ownsForGood}|${Entitlement.instance.hasActiveSubscription}|${Trial.instance.reminderAt}';
+        '${Entitlement.instance.ownsForGood}|${Entitlement.instance.hasActiveSubscription}|${Entitlement.instance.isComplete}|${Trial.instance.reminderAt}';
     Entitlement.instance.addListener(_onTrialOrOwnership);
     CloudSync.instance.onApplied = _onCloudMerge;
     AppRefresh.tick.addListener(_onRefresh);
@@ -172,7 +172,7 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
   /// the trial starts, ends, or the unlock is bought, the schedule is rebuilt.
   void _onTrialOrOwnership() {
     final String sig =
-        '${Entitlement.instance.ownsForGood}|${Entitlement.instance.hasActiveSubscription}|${Trial.instance.reminderAt}';
+        '${Entitlement.instance.ownsForGood}|${Entitlement.instance.hasActiveSubscription}|${Entitlement.instance.isComplete}|${Trial.instance.reminderAt}';
     if (sig == _trialSignature) return;
     _trialSignature = sig;
     _topUpSchedule();

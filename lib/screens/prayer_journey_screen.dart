@@ -23,6 +23,9 @@ import '../widgets/eyebrow_label.dart';
 import '../widgets/primary_button.dart';
 import '../data/daily_use_l10n.dart';
 import '../core/ui_copy.dart';
+import '../core/strings_150.dart';
+import '../core/entitlement.dart';
+import '../widgets/intention_actions.dart';
 
 /// Personal Prayer Journey Dashboard (Phase 5).
 class PrayerJourneyScreen extends StatefulWidget {
@@ -44,6 +47,22 @@ class PrayerJourneyScreen extends StatefulWidget {
 
 class _PrayerJourneyScreenState extends State<PrayerJourneyScreen> {
   bool _justAddedIntention = false;
+
+  @override
+  void initState() {
+    super.initState();
+    Entitlement.instance.addListener(_onEntitlement);
+  }
+
+  void _onEntitlement() {
+    if (mounted) setState(() {});
+  }
+
+  @override
+  void dispose() {
+    Entitlement.instance.removeListener(_onEntitlement);
+    super.dispose();
+  }
 
   DateTime get _now => widget.now ?? DateTime.now();
 
@@ -87,28 +106,38 @@ class _PrayerJourneyScreenState extends State<PrayerJourneyScreen> {
 
   Future<void> _toggleIntentionReminder(String name, bool on) async {
     if (on) {
-      IntentionReminders.set(name);
+      await IntentionActions.chooseReminder(context, name, showExisting: false);
     } else {
-      IntentionReminders.remove(name);
+      await IntentionActions.turnOff(name);
     }
-    await NotificationService.instance.reschedule(now: _now);
     if (mounted) setState(() {});
   }
 
-  void _toggleAnswered(IntentionsController ctrl, Intention i) {
+  Future<void> _editReminder(String name) async {
+    await IntentionActions.chooseReminder(context, name);
+    if (mounted) setState(() {});
+  }
+
+  Future<void> _toggleAnswered(IntentionsController ctrl, Intention i) async {
+    String message;
     if (i.answered) {
       ctrl.setAnswered(i.name, false);
-      showAppSnackBar(
-        context,
-        DailyUseL10n.t('Returned to ongoing intentions.'),
-      );
+      message = 'Returned to ongoing intentions.';
     } else {
-      ctrl.setAnswered(i.name, true, at: _now);
-      showAppSnackBar(
+      final DateTime? at = await IntentionActions.answeredDate(
         context,
-        DailyUseL10n.t('Recorded in answered prayers with gratitude.'),
+        i,
+        now: _now,
       );
+      if (at == null || !mounted) return;
+      ctrl.setAnswered(i.name, true, at: at);
+      message = 'Recorded in answered prayers with gratitude.';
     }
+    if (IntentionReminders.isEnabled(i.name)) {
+      await NotificationService.instance.reschedule(now: _now);
+    }
+    if (!mounted) return;
+    showAppSnackBar(context, DailyUseL10n.t(message));
     setState(() {});
   }
 
@@ -119,9 +148,12 @@ class _PrayerJourneyScreenState extends State<PrayerJourneyScreen> {
     final List<Intention> ongoing = all
         .where((Intention i) => !i.answered)
         .toList();
-    final List<Intention> answered = all
-        .where((Intention i) => i.answered)
-        .toList();
+    final bool complete = Entitlement.instance.isComplete;
+    final List<Intention> answered =
+        all.where((Intention i) => i.answered).toList()..sort(
+          (Intention a, Intention b) => b.answeredAt!.compareTo(a.answeredAt!),
+        );
+    final List<Intention> listed = complete ? ongoing : all;
     final int daysPrayed = SpiritualDays.load().length;
     final int savedCount = SavedPrayersScope.of(context).saved.length;
     final List<PrayerCompletionRecord> history =
@@ -230,7 +262,7 @@ class _PrayerJourneyScreenState extends State<PrayerJourneyScreen> {
                     ]),
                   ),
                   const SizedBox(height: 8),
-                  if (ongoing.isEmpty)
+                  if (listed.isEmpty)
                     AppCard(
                       child: Text(
                         DailyUseL10n.t(
@@ -240,64 +272,104 @@ class _PrayerJourneyScreenState extends State<PrayerJourneyScreen> {
                       ),
                     )
                   else
-                    for (final Intention i in ongoing) ...<Widget>[
+                    for (final Intention i in listed) ...<Widget>[
                       _IntentionJourneyCard(
                         intention: i,
-                        createdLabel: _formatDate(i.addedAt),
+                        createdLabel: i.answered
+                            ? S150.t('answered')
+                            : _formatDate(i.addedAt),
                         reflection: IntentionExtras.reflection(i.name),
-                        reminderOn: IntentionReminders.isEnabled(i.name),
+                        reminderOn:
+                            complete && IntentionReminders.isEnabled(i.name),
+                        reminderLabel:
+                            complete &&
+                                IntentionReminders.forName(i.name) != null
+                            ? S150.t('reminderTime', <Object>[
+                                IntentionActions.time(
+                                  context,
+                                  IntentionReminders.forName(
+                                    i.name,
+                                  )!.minuteOfDay,
+                                ),
+                              ])
+                            : null,
+                        onReminderEdit: () => _editReminder(i.name),
                         highlighted:
                             widget.focusIntention != null &&
                             i.name.toLowerCase() ==
                                 widget.focusIntention!.toLowerCase(),
-                        onReminderToggle: (bool v) =>
-                            _toggleIntentionReminder(i.name, v),
+                        onReminderToggle: i.answered
+                            ? null
+                            : (bool v) => _toggleIntentionReminder(i.name, v),
                         onToggleAnswered: () => _toggleAnswered(ctrl, i),
                       ),
                       const SizedBox(height: 10),
                     ],
-                  const SizedBox(height: 16),
-                  EyebrowLabel(
-                    DailyUseL10n.f('ANSWERED PRAYERS ({0})', <Object>[
-                      answered.length,
-                    ]),
-                  ),
-                  const SizedBox(height: 4),
-                  Text(
-                    DailyUseL10n.t(
-                      'God hears every prayer in His wisdom, even when the answer comes in an unexpected form. Record moments of grace and gratitude here.',
-                    ),
-                    style: AppTextStyles.meta,
-                  ),
-                  const SizedBox(height: 8),
-                  if (answered.isEmpty)
+                  if (!complete) ...<Widget>[
+                    const SizedBox(height: 16),
                     AppCard(
-                      child: Text(
-                        DailyUseL10n.t(
-                          'Intentions you mark as answered will appear here as a quiet record of gratitude.',
-                        ),
-                        style: AppTextStyles.secondary,
+                      key: const Key('journey-answered-locked'),
+                      onTap: () => IntentionActions.ensureComplete(
+                        context,
+                        S150.t('historyLock'),
                       ),
-                    )
-                  else
-                    for (final Intention i in answered) ...<Widget>[
-                      _IntentionJourneyCard(
-                        intention: i,
-                        createdLabel: DailyUseL10n.f(
-                          'Added {0} · Noted {1}',
-                          <Object>[
-                            _formatDate(i.addedAt),
-                            _formatDate(i.answeredAt),
-                          ],
-                        ),
-                        reflection: IntentionExtras.reflection(i.name),
-                        reminderOn: false,
-                        highlighted: false,
-                        onReminderToggle: null,
-                        onToggleAnswered: () => _toggleAnswered(ctrl, i),
+                      child: Row(
+                        children: <Widget>[
+                          const Icon(Icons.lock_outline),
+                          const SizedBox(width: 12),
+                          Expanded(
+                            child: Text(
+                              S150.t('historyLock'),
+                              style: AppTextStyles.secondary,
+                            ),
+                          ),
+                        ],
                       ),
-                      const SizedBox(height: 10),
-                    ],
+                    ),
+                  ] else ...<Widget>[
+                    const SizedBox(height: 16),
+                    EyebrowLabel(
+                      DailyUseL10n.f('ANSWERED PRAYERS ({0})', <Object>[
+                        answered.length,
+                      ]),
+                    ),
+                    const SizedBox(height: 4),
+                    Text(
+                      DailyUseL10n.t(
+                        'God hears every prayer in His wisdom, even when the answer comes in an unexpected form. Record moments of grace and gratitude here.',
+                      ),
+                      style: AppTextStyles.meta,
+                    ),
+                    const SizedBox(height: 8),
+                    if (answered.isEmpty)
+                      AppCard(
+                        child: Text(
+                          DailyUseL10n.t(
+                            'Intentions you mark as answered will appear here as a quiet record of gratitude.',
+                          ),
+                          style: AppTextStyles.secondary,
+                        ),
+                      )
+                    else
+                      for (final Intention i in answered) ...<Widget>[
+                        _IntentionJourneyCard(
+                          intention: i,
+                          createdLabel: DailyUseL10n.f(
+                            'Added {0} · Noted {1}',
+                            <Object>[
+                              _formatDate(i.addedAt),
+                              _formatDate(i.answeredAt),
+                            ],
+                          ),
+                          reflection: IntentionExtras.reflection(i.name),
+                          reminderOn: false,
+                          highlighted: false,
+                          onReminderToggle: null,
+                          onToggleAnswered: () => _toggleAnswered(ctrl, i),
+                        ),
+                        const SizedBox(height: 10),
+                      ],
+                  ],
                   const SizedBox(height: 16),
                   EyebrowLabel(
                     DailyUseL10n.f('RECENT PRAYER HISTORY ({0})', <Object>[
@@ -383,7 +455,12 @@ class _IntentionJourneyCard extends StatelessWidget {
     required this.highlighted,
     required this.onReminderToggle,
     required this.onToggleAnswered,
+    this.reminderLabel,
+    this.onReminderEdit,
   });
+
+  final String? reminderLabel;
+  final VoidCallback? onReminderEdit;
 
   final Intention intention;
   final String createdLabel;
@@ -447,6 +524,15 @@ class _IntentionJourneyCard extends StatelessWidget {
                 ),
               ],
             ),
+            if (reminderOn && reminderLabel != null)
+              Align(
+                alignment: Alignment.centerLeft,
+                child: TextButton(
+                  key: Key('intention-rem-time-${intention.name}'),
+                  onPressed: onReminderEdit,
+                  child: Text(reminderLabel!),
+                ),
+              ),
           ],
         ],
       ),

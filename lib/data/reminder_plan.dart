@@ -1318,7 +1318,9 @@ class ReminderStore {
       lentMinute: lentOn ? lentMinute : null,
       easterMinute: easterOn ? easterMinute : null,
       devotionalMinute: devotionalOn ? devotionalMinute : null,
-      intentionReminders: IntentionReminders.loadAll(),
+      intentionReminders: Entitlement.instance.isComplete
+          ? IntentionReminders.active()
+          : const <IntentionReminderItem>[],
       reengagementOn: reengageOn,
       dailyCompletedToday: DailyPrayerService.isDailyCompleted(ref),
       morningCompletedToday: DailyPrayerService.isSlotCompleted(

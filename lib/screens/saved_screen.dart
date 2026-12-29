@@ -36,6 +36,10 @@ import 'candle_screen.dart';
 import 'find_screen.dart';
 import 'main_shell.dart';
 import 'prayer_detail_screen.dart';
+import '../core/strings_150.dart';
+import '../data/intention_reminders.dart';
+import '../data/notification_service.dart';
+import '../widgets/intention_actions.dart';
 
 enum SavedScreenMode { full, candles, savedOnly }
 
@@ -68,6 +72,7 @@ class _SavedScreenState extends State<SavedScreen> {
   @override
   void initState() {
     super.initState();
+    Entitlement.instance.addListener(_onSavedChanged);
     if (_listensToSegments) {
       SavedScreen.segmentRequest.addListener(_onSegmentRequest);
       _onSegmentRequest();
@@ -108,6 +113,7 @@ class _SavedScreenState extends State<SavedScreen> {
 
   @override
   void dispose() {
+    Entitlement.instance.removeListener(_onSavedChanged);
     SavedScreen.segmentRequest.removeListener(_onSegmentRequest);
     _listening?.removeListener(_onSavedChanged);
     _listeningIntentions?.removeListener(_onSavedChanged);
@@ -202,6 +208,37 @@ class _SavedScreenState extends State<SavedScreen> {
                 onTap: () =>
                     Navigator.pop(context, n.answered ? 'unanswer' : 'answer'),
               ),
+              if (!n.answered)
+                ListTile(
+                  key: const Key('opt-reminder'),
+                  leading: Icon(
+                    Entitlement.instance.isComplete
+                        ? Icons.notifications_none
+                        : Icons.lock_outline,
+                  ),
+                  title: Text(S150.t('reminder')),
+                  subtitle: Text(
+                    !Entitlement.instance.isComplete
+                        ? S150.t('complete')
+                        : IntentionReminders.forName(n.name) == null
+                        ? S150.t('chooseTime')
+                        : S150.t('reminderTime', <Object>[
+                            IntentionActions.time(
+                              context,
+                              IntentionReminders.forName(n.name)!.minuteOfDay,
+                            ),
+                          ]),
+                  ),
+                  onTap: () => Navigator.pop(context, 'reminder'),
+                ),
+              if (n.answered && Entitlement.instance.isComplete)
+                ListTile(
+                  key: const Key('opt-answered-date'),
+                  leading: const Icon(Icons.event_available_outlined),
+                  title: Text(S150.t('changeAnswered')),
+                  subtitle: Text(AppStrings.shortDate(n.answeredAt!)),
+                  onTap: () => Navigator.pop(context, 'answeredDate'),
+                ),
               ListTile(
                 key: const Key('opt-category'),
                 leading: const Icon(Icons.label_outline),
@@ -249,15 +286,32 @@ class _SavedScreenState extends State<SavedScreen> {
       case 'nodate':
         _intentionStore.setDate(n.name, null);
       case 'answer':
-        _intentionStore.setAnswered(n.name, true);
+      case 'answeredDate':
+        final DateTime? at = choice == 'answeredDate'
+            ? await IntentionActions.pickAnsweredDate(context, n)
+            : await IntentionActions.answeredDate(context, n);
+        if (at == null || !mounted) return;
+        _intentionStore.setAnswered(n.name, true, at: at);
+        if (IntentionReminders.isEnabled(n.name)) {
+          await NotificationService.instance.reschedule();
+        }
       case 'unanswer':
         _intentionStore.setAnswered(n.name, false);
+        if (IntentionReminders.isEnabled(n.name)) {
+          await NotificationService.instance.reschedule();
+        }
+      case 'reminder':
+        await IntentionActions.chooseReminder(context, n.name);
+        if (mounted) setState(() {});
       case 'category':
         await _pickCategory(n);
       case 'reflection':
         await _editReflection(n);
       case 'delete':
         IntentionExtras.forget(n.name);
+        if (IntentionReminders.isEnabled(n.name)) {
+          await IntentionActions.turnOff(n.name);
+        }
         _intentionStore.remove(n.name);
     }
   }
@@ -452,6 +506,7 @@ class _SavedScreenState extends State<SavedScreen> {
 
   List<Widget> _intentionList() {
     final DateTime now = DateTime.now();
+    final bool complete = Entitlement.instance.isComplete;
     return <Widget>[
       _addRow(),
       if (_intentions.isEmpty)
@@ -463,12 +518,15 @@ class _SavedScreenState extends State<SavedScreen> {
         )
       else ...<Widget>[
         for (final Intention n in _intentions.where(
-          (Intention i) => !i.answered,
+          (Intention i) => !i.answered || !complete,
         ))
           SwipeToRemove(
             itemKey: n.name,
             onRemoved: () {
               IntentionExtras.forget(n.name);
+              if (IntentionReminders.isEnabled(n.name)) {
+                IntentionActions.turnOff(n.name);
+              }
               _intentionStore.remove(n.name);
             },
             child: IntentionRow(
@@ -477,18 +535,22 @@ class _SavedScreenState extends State<SavedScreen> {
               lastLit: AppStrings.lastLitLabel(n.lastLitAt, now),
               meta: _metaWithReflection(
                 n.name,
-                IntentionExtras.category(n.name) == null
+                n.answered
+                    ? S150.t('answered')
+                    : IntentionExtras.category(n.name) == null
                     ? null
                     : '${S12.t(IntentionExtras.category(n.name)!)} · '
                           '${AppStrings.intentionMeta(n.litCount, AppStrings.lastLitLabel(n.lastLitAt, now))}',
               ),
-              onTap: () => _lightFor(n),
+              onTap: n.answered ? null : () => _lightFor(n),
               onOptions: () => _intentionOptions(n),
-              chipLabel: n.showLetThemKnow(now) ? AppStrings.letThemKnow : null,
+              chipLabel: !n.answered && n.showLetThemKnow(now)
+                  ? AppStrings.letThemKnow
+                  : null,
               onChip: _shareYouPrayed,
             ),
           ),
-        if (_intentions.any((Intention i) => i.answered))
+        if (complete && _intentions.any((Intention i) => i.answered))
           Theme(
             data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
             child: ExpansionTile(
@@ -499,9 +561,12 @@ class _SavedScreenState extends State<SavedScreen> {
                 style: AppTextStyles.labelStrong,
               ),
               children: <Widget>[
-                for (final Intention n in _intentions.where(
-                  (Intention i) => i.answered,
-                ))
+                for (final Intention n
+                    in (_intentions.where((Intention i) => i.answered).toList()
+                      ..sort(
+                        (Intention a, Intention b) =>
+                            b.answeredAt!.compareTo(a.answeredAt!),
+                      )))
                   IntentionRow(
                     name: n.name,
                     litCount: n.litCount,
@@ -516,6 +581,19 @@ class _SavedScreenState extends State<SavedScreen> {
                   ),
               ],
             ),
+          ),
+        if (!complete && _intentions.any((Intention i) => i.answered))
+          ListTile(
+            key: const Key('answered-locked'),
+            contentPadding: EdgeInsets.zero,
+            leading: const Icon(Icons.lock_outline),
+            title: Text(
+              AppStrings.answeredGroup,
+              style: AppTextStyles.labelStrong,
+            ),
+            subtitle: Text(S150.t('historyLock'), style: AppTextStyles.meta),
+            onTap: () =>
+                IntentionActions.ensureComplete(context, S150.t('historyLock')),
           ),
         _swipeHint(),
       ],

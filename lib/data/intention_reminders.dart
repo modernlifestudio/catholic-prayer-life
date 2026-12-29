@@ -3,22 +3,17 @@ import 'dart:convert';
 import 'package:flutter/foundation.dart';
 
 import 'app_storage.dart';
+import '../models/intention.dart';
 
 /// A per-intention daily reminder (Phase 5).
 @immutable
 class IntentionReminderItem {
-  const IntentionReminderItem({
-    required this.name,
-    required this.minuteOfDay,
-  });
+  const IntentionReminderItem({required this.name, required this.minuteOfDay});
 
   final String name;
   final int minuteOfDay;
 
-  Map<String, Object> toJson() => <String, Object>{
-    'n': name,
-    'm': minuteOfDay,
-  };
+  Map<String, Object> toJson() => <String, Object>{'n': name, 'm': minuteOfDay};
 
   static IntentionReminderItem? fromJson(Object? raw) {
     if (raw is! Map) return null;
@@ -63,6 +58,20 @@ class IntentionReminders {
     );
   }
 
+  /// Reminders for intentions that still exist and are not yet answered.
+  static List<IntentionReminderItem> active() {
+    final List<IntentionReminderItem> all = loadAll();
+    if (!AppStorage.isReady) return all;
+    final Set<String> open = <String>{
+      for (final Intention i in AppStorage.loadIntentions())
+        if (!i.answered) i.name.trim().toLowerCase(),
+    };
+    return <IntentionReminderItem>[
+      for (final IntentionReminderItem r in all)
+        if (open.contains(r.name.trim().toLowerCase())) r,
+    ];
+  }
+
   static IntentionReminderItem? forName(String name) {
     final String lower = name.trim().toLowerCase();
     for (final IntentionReminderItem r in loadAll()) {
@@ -88,9 +97,7 @@ class IntentionReminders {
   static void remove(String name) {
     final String lower = name.trim().toLowerCase();
     final List<IntentionReminderItem> list = loadAll()
-      ..removeWhere(
-        (IntentionReminderItem r) => r.name.toLowerCase() == lower,
-      );
+      ..removeWhere((IntentionReminderItem r) => r.name.toLowerCase() == lower);
     _saveAll(list);
   }
 }
