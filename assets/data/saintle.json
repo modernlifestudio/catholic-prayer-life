@@ -1,0 +1,3329 @@
+[
+  {
+    "id": "st-joseph",
+    "name": "St Joseph",
+    "century": 1,
+    "region": "Galilee",
+    "patronage": "Carpenters and fathers",
+    "symbol": "Carpenter's square",
+    "feastMonth": 3,
+    "fact": "Was warned in a dream to take Mary and the child Jesus to Egypt for safety.",
+    "source": "https://www.newadvent.org/cathen/08504a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "José de Nazaret",
+      "fr": "Joseph",
+      "pt": "São José",
+      "it": "Giuseppe"
+    }
+  },
+  {
+    "id": "blessed-virgin-mary",
+    "name": "Blessed Virgin Mary",
+    "century": 1,
+    "region": "Galilee",
+    "patronage": "The Universal Church",
+    "symbol": "A crown of twelve stars",
+    "feastMonth": 8,
+    "fact": "The angel Gabriel came to her home in Nazareth to announce that she would be the mother of Jesus.",
+    "source": "https://www.newadvent.org/cathen/15464b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Virgen María",
+      "fr": "Marie",
+      "pt": "Virgem Maria",
+      "it": "Maria"
+    },
+    "specialFeast": "assumption"
+  },
+  {
+    "id": "st-peter",
+    "name": "St Peter",
+    "century": 1,
+    "region": "Galilee and Rome",
+    "patronage": "Fishermen",
+    "symbol": "Two crossed keys",
+    "feastMonth": 6,
+    "fact": "A fisherman whom Christians honour as the leader of the apostles and the first bishop of Rome.",
+    "source": "https://www.newadvent.org/cathen/11744a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Pedro",
+      "fr": "Pierre",
+      "pt": "São Pedro",
+      "it": "Pietro"
+    }
+  },
+  {
+    "id": "st-paul-the-apostle",
+    "name": "St Paul the Apostle",
+    "century": 1,
+    "region": "Asia Minor and Rome",
+    "patronage": "Missionaries",
+    "symbol": "Sword",
+    "feastMonth": 6,
+    "fact": "Stopped persecuting Christians after encountering the risen Jesus on the road to Damascus.",
+    "source": "https://www.newadvent.org/cathen/11567b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Pablo de Tarso",
+      "fr": "Paul de Tarse",
+      "pt": "Paulo de Tarso",
+      "it": "Paolo di Tarso"
+    }
+  },
+  {
+    "id": "st-andrew",
+    "name": "St Andrew",
+    "century": 1,
+    "region": "Galilee and Greece",
+    "patronage": "Scotland and fishermen",
+    "symbol": "X-shaped cross",
+    "feastMonth": 11,
+    "fact": "Was fishing with his brother Simon when Jesus called them both.",
+    "source": "https://www.newadvent.org/cathen/01471a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Andrés el Apóstol",
+      "fr": "André",
+      "pt": "Santo André",
+      "it": "Andrea"
+    }
+  },
+  {
+    "id": "st-james-the-greater",
+    "name": "St James the Greater",
+    "century": 1,
+    "region": "Galilee and Spain",
+    "patronage": "Spain and pilgrims",
+    "symbol": "Scallop shell",
+    "feastMonth": 7,
+    "fact": "Pilgrims walk for weeks to reach the shrine associated with him in Santiago de Compostela.",
+    "source": "https://www.newadvent.org/cathen/08279b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Santiago el Mayor",
+      "fr": "Jacques de Zébédée",
+      "pt": "Santiago Maior",
+      "it": "Giacomo il Maggiore"
+    }
+  },
+  {
+    "id": "st-john-the-evangelist",
+    "name": "St John the Evangelist",
+    "century": 1,
+    "region": "Galilee and Asia Minor",
+    "patronage": "Theologians and writers",
+    "symbol": "Eagle",
+    "feastMonth": 12,
+    "fact": "According to tradition, he was sent into exile on the island of Patmos.",
+    "source": "https://www.newadvent.org/cathen/08492a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Juan el Evangelista",
+      "fr": "Jean l'Évangéliste",
+      "pt": "São João Evangelista",
+      "it": "Giovanni"
+    }
+  },
+  {
+    "id": "st-matthew",
+    "name": "St Matthew",
+    "century": 1,
+    "region": "Galilee",
+    "patronage": "Accountants and tax collectors",
+    "symbol": "Winged man",
+    "feastMonth": 9,
+    "fact": "Jesus called him while he was sitting at the tax collector's office.",
+    "source": "https://www.newadvent.org/cathen/10056b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "San Mateo",
+      "fr": "Matthieu",
+      "pt": "Mateus",
+      "it": "Matteo"
+    }
+  },
+  {
+    "id": "st-luke",
+    "name": "St Luke",
+    "century": 1,
+    "region": "Eastern Mediterranean",
+    "patronage": "Physicians and painters",
+    "symbol": "Winged ox",
+    "feastMonth": 10,
+    "fact": "Wrote a Gospel as well as the Acts of the Apostles.",
+    "source": "https://www.santiebeati.it/dettaglio/21800",
+    "sourceName": "Santi e Beati",
+    "names": {
+      "es": "Lucas el Evangelista",
+      "fr": "Luc",
+      "pt": "São Lucas",
+      "it": "Luca"
+    }
+  },
+  {
+    "id": "st-mark",
+    "name": "St Mark",
+    "century": 1,
+    "region": "Egypt",
+    "patronage": "Venice",
+    "symbol": "Winged lion",
+    "feastMonth": 4,
+    "fact": "The great basilica on Venice's main square is dedicated to him.",
+    "source": "https://www.newadvent.org/cathen/09672c.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Marcos el Evangelista",
+      "fr": "Marc",
+      "pt": "São Marcos",
+      "it": "Marco"
+    }
+  },
+  {
+    "id": "st-thomas-the-apostle",
+    "name": "St Thomas the Apostle",
+    "century": 1,
+    "region": "Palestine and India",
+    "patronage": "India",
+    "symbol": "Carpenter's square",
+    "feastMonth": 7,
+    "fact": "Refused to believe in the Resurrection until he could see the marks of the nails.",
+    "source": "https://www.newadvent.org/cathen/14658b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Tomás el Apóstol",
+      "fr": "Thomas",
+      "pt": "São Tomé",
+      "it": "Tommaso"
+    }
+  },
+  {
+    "id": "st-jude",
+    "name": "St Jude",
+    "century": 1,
+    "region": "Palestine",
+    "patronage": "People in desperate situations",
+    "symbol": "Medallion bearing the image of Christ",
+    "feastMonth": 10,
+    "fact": "A short New Testament letter warning believers to hold fast to the faith bears his name.",
+    "source": "https://www.santiebeati.it/dettaglio/21900",
+    "sourceName": "Santi e Beati",
+    "names": {
+      "es": "Judas Tadeo",
+      "fr": "Jude",
+      "pt": "São Judas Tadeu",
+      "it": "Giuda Taddeo"
+    }
+  },
+  {
+    "id": "st-bartholomew",
+    "name": "St Bartholomew",
+    "century": 1,
+    "region": "Palestine and Armenia",
+    "patronage": "Armenia",
+    "symbol": "Knife",
+    "feastMonth": 8,
+    "fact": "Tradition holds that he preached in Armenia and was martyred there.",
+    "source": "https://www.newadvent.org/cathen/02313c.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Bartolomé el Apóstol",
+      "fr": "Barthélemy",
+      "pt": "São Bartolomeu",
+      "it": "Bartolomeo"
+    }
+  },
+  {
+    "id": "st-philip-the-apostle",
+    "name": "St Philip the Apostle",
+    "century": 1,
+    "region": "Galilee and Asia Minor",
+    "patronage": "Pastry chefs and Uruguay",
+    "symbol": "Basket of loaves",
+    "feastMonth": 5,
+    "fact": "Was asked by Jesus where bread could be bought to feed the crowd.",
+    "source": "https://www.newadvent.org/cathen/11799a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Felipe el Apóstol",
+      "fr": "Philippe",
+      "pt": "Filipe",
+      "it": "Filippo"
+    }
+  },
+  {
+    "id": "st-mary-magdalene",
+    "name": "St Mary Magdalene",
+    "century": 1,
+    "region": "Galilee",
+    "patronage": "Converts and contemplatives",
+    "symbol": "Jar of ointment",
+    "feastMonth": 7,
+    "fact": "Went to the tomb early in the morning and met the risen Jesus, mistaking him at first for the gardener.",
+    "source": "https://www.santiebeati.it/dettaglio/23600",
+    "sourceName": "Santi e Beati",
+    "names": {
+      "es": "María Magdalena",
+      "fr": "Marie de Magdala",
+      "pt": "Maria Madalena",
+      "it": "Maria Maddalena"
+    }
+  },
+  {
+    "id": "st-john-the-baptist",
+    "name": "St John the Baptist",
+    "century": 1,
+    "region": "Judea",
+    "patronage": "Jordan",
+    "symbol": "Lamb",
+    "feastMonth": 6,
+    "fact": "Lived in the desert and baptised Jesus in the River Jordan.",
+    "source": "https://www.newadvent.org/cathen/08486b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Juan el Bautista",
+      "fr": "Jean le Baptiste",
+      "pt": "João Baptista",
+      "it": "Giovanni Battista"
+    },
+    "specialFeast": "nativity"
+  },
+  {
+    "id": "st-stephen",
+    "name": "St Stephen",
+    "century": 1,
+    "region": "Jerusalem",
+    "patronage": "Deacons",
+    "symbol": "Palm branch and stones",
+    "feastMonth": 12,
+    "fact": "While being stoned, he prayed that this sin would not be held against those who killed him.",
+    "source": "https://www.newadvent.org/cathen/14286b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Esteban",
+      "fr": "Étienne",
+      "pt": "Santo Estêvão",
+      "it": "Stefano"
+    }
+  },
+  {
+    "id": "st-anne",
+    "name": "St Anne",
+    "century": 1,
+    "region": "Palestine",
+    "patronage": "Grandparents and mothers",
+    "symbol": "Open book",
+    "feastMonth": 7,
+    "fact": "Christian tradition remembers her as the mother of the Virgin Mary.",
+    "source": "https://www.newadvent.org/cathen/01538a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Ana",
+      "fr": "Anne",
+      "pt": "Santa Ana",
+      "it": "Anna"
+    }
+  },
+  {
+    "id": "st-joachim",
+    "name": "St Joachim",
+    "century": 1,
+    "region": "Palestine",
+    "patronage": "Grandfathers",
+    "symbol": "Doves and a lamb",
+    "feastMonth": 7,
+    "fact": "Christian tradition remembers him as the father of the Virgin Mary.",
+    "source": "https://www.santiebeati.it/dettaglio/23650",
+    "sourceName": "Santi e Beati",
+    "names": {
+      "es": "San Joaquín",
+      "fr": "Joachim",
+      "pt": "São Joaquim",
+      "it": "Gioacchino"
+    }
+  },
+  {
+    "id": "st-martha",
+    "name": "St Martha",
+    "century": 1,
+    "region": "Bethany",
+    "patronage": "Cooks and homemakers",
+    "symbol": "Broom and keys",
+    "feastMonth": 7,
+    "fact": "Was busy serving guests while her sister Mary sat listening to Jesus.",
+    "source": "https://www.newadvent.org/cathen/09721b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Marta de Betania",
+      "fr": "Marthe de Béthanie",
+      "pt": "Santa Marta",
+      "it": "Marta di Betania"
+    }
+  },
+  {
+    "id": "st-lazarus-of-bethany",
+    "name": "St Lazarus of Bethany",
+    "century": 1,
+    "region": "Bethany",
+    "patronage": "People with leprosy",
+    "symbol": "Burial cloths",
+    "feastMonth": 7,
+    "fact": "Jesus wept at his tomb and then called him out after four days.",
+    "source": "https://www.newadvent.org/cathen/09097a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Lázaro de Betania",
+      "fr": "Lazare de Béthanie",
+      "pt": "Lázaro",
+      "it": "Lazzaro di Betania"
+    }
+  },
+  {
+    "id": "st-francis-of-assisi",
+    "name": "St Francis of Assisi",
+    "century": 13,
+    "region": "Italy",
+    "patronage": "Animals and ecology",
+    "symbol": "Birds",
+    "feastMonth": 10,
+    "fact": "Preached to birds and arranged a living nativity scene at Greccio.",
+    "source": "https://www.newadvent.org/cathen/06221a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Francisco de Asís",
+      "fr": "François d'Assise",
+      "pt": "Francisco de Assis",
+      "it": "Francesco d'Assisi"
+    }
+  },
+  {
+    "id": "st-clare-of-assisi",
+    "name": "St Clare of Assisi",
+    "century": 13,
+    "region": "Italy",
+    "patronage": "Television",
+    "symbol": "Monstrance",
+    "feastMonth": 8,
+    "fact": "Left a wealthy family to found a community of women now known as the Poor Clares.",
+    "source": "https://www.newadvent.org/cathen/04004a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Clara de Asís",
+      "fr": "Claire d'Assise",
+      "pt": "Clara de Assis",
+      "it": "Chiara d'Assisi"
+    }
+  },
+  {
+    "id": "st-therese-of-lisieux",
+    "name": "St Thérèse of Lisieux",
+    "century": 19,
+    "region": "France",
+    "patronage": "Missions and florists",
+    "symbol": "Roses",
+    "feastMonth": 10,
+    "fact": "Entered a Carmelite convent at fifteen and left behind the spiritual memoir Story of a Soul.",
+    "source": "https://www.newadvent.org/cathen/17721a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Santa Teresita del niño Jesús",
+      "fr": "Thérèse de Lisieux",
+      "pt": "Teresa de Lisieux",
+      "it": "Teresa di Lisieux"
+    }
+  },
+  {
+    "id": "st-anthony-of-padua",
+    "name": "St Anthony of Padua",
+    "century": 13,
+    "region": "Portugal and Italy",
+    "patronage": "People seeking lost things",
+    "symbol": "Lily",
+    "feastMonth": 6,
+    "fact": "Was born in Lisbon, joined the Franciscans and became a renowned preacher in northern Italy.",
+    "source": "https://www.newadvent.org/cathen/01556a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Antonio de Padua",
+      "fr": "Antoine de Padoue",
+      "pt": "Santo António de Lisboa",
+      "it": "Antonio di Padova"
+    }
+  },
+  {
+    "id": "st-augustine-of-hippo",
+    "name": "St Augustine of Hippo",
+    "century": 5,
+    "region": "North Africa",
+    "patronage": "Theologians",
+    "symbol": "Flaming heart",
+    "feastMonth": 8,
+    "fact": "Wrote Confessions, describing his search for God after a restless youth.",
+    "source": "https://www.newadvent.org/cathen/02084a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Agustín de Hipona",
+      "fr": "Augustin d’Hippone",
+      "pt": "Agostinho de Hipona",
+      "it": "Agostino d'Ippona"
+    }
+  },
+  {
+    "id": "st-monica",
+    "name": "St Monica",
+    "century": 4,
+    "region": "North Africa",
+    "patronage": "Married women and mothers",
+    "symbol": "Widow’s veil",
+    "feastMonth": 8,
+    "fact": "Prayed for many years for the conversion of her son, who later became a bishop in Hippo.",
+    "source": "https://www.newadvent.org/cathen/10482a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Mónica de Hipona",
+      "fr": "Monique d'Hippone",
+      "pt": "Santa Mónica",
+      "it": "Santa Monica"
+    }
+  },
+  {
+    "id": "st-benedict-of-nursia",
+    "name": "St Benedict of Nursia",
+    "century": 6,
+    "region": "Italy",
+    "patronage": "Europe and monks",
+    "symbol": "Book inscribed Ora et labora",
+    "feastMonth": 7,
+    "fact": "Wrote a rule for monastic life and founded the abbey of Monte Cassino.",
+    "source": "https://www.newadvent.org/cathen/02467b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Benito de Nursia",
+      "fr": "Benoît de Nursie",
+      "pt": "Bento de Núrsia",
+      "it": "Benedetto da Norcia"
+    }
+  },
+  {
+    "id": "st-scholastica",
+    "name": "St Scholastica",
+    "century": 6,
+    "region": "Italy",
+    "patronage": "People suffering from convulsions",
+    "symbol": "Dove",
+    "feastMonth": 2,
+    "fact": "Her twin brother wanted to end their last visit, but a sudden storm kept him talking with her.",
+    "source": "https://www.santiebeati.it/dettaglio/22750",
+    "sourceName": "Santi e Beati",
+    "names": {
+      "es": "Escolástica de Nursia",
+      "fr": "Scolastique",
+      "pt": "Santa Escolástica",
+      "it": "Scolastica da Norcia"
+    }
+  },
+  {
+    "id": "st-patrick",
+    "name": "St Patrick",
+    "century": 5,
+    "region": "Ireland",
+    "patronage": "Ireland",
+    "symbol": "Shamrock",
+    "feastMonth": 3,
+    "fact": "Was captured and taken into slavery as a young man, then later returned to that land as a missionary.",
+    "source": "https://www.newadvent.org/cathen/11554a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Patricio de Irlanda",
+      "fr": "Patrick d'Irlande",
+      "pt": "São Patrício",
+      "it": "San Patrizio"
+    }
+  },
+  {
+    "id": "st-brigid-of-kildare",
+    "name": "St Brigid of Kildare",
+    "century": 6,
+    "region": "Ireland",
+    "patronage": "Ireland and dairy workers",
+    "symbol": "Woven rush cross",
+    "feastMonth": 2,
+    "fact": "Founded a monastery at Kildare; woven crosses are still made in her honour.",
+    "source": "https://www.newadvent.org/cathen/02784b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Brígida de Irlanda",
+      "fr": "Brigitte d'Irlande",
+      "pt": "Brígida da Irlanda",
+      "it": "Brigida d'Irlanda"
+    }
+  },
+  {
+    "id": "st-columba",
+    "name": "St Columba",
+    "century": 6,
+    "region": "Ireland and Scotland",
+    "patronage": "Scotland and poets",
+    "symbol": "Dove",
+    "feastMonth": 6,
+    "fact": "Left Ireland and founded a monastery on the island of Iona.",
+    "source": "https://www.newadvent.org/cathen/04136a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Columba de Iona",
+      "fr": "Colomba d'Iona",
+      "pt": "São Columba",
+      "it": "Columba di Iona"
+    }
+  },
+  {
+    "id": "st-thomas-aquinas",
+    "name": "St Thomas Aquinas",
+    "century": 13,
+    "region": "Italy",
+    "patronage": "Students and universities",
+    "symbol": "Sun shining on the chest",
+    "feastMonth": 1,
+    "fact": "Wrote the Summa Theologiae and hymns about the Eucharist.",
+    "source": "https://www.newadvent.org/cathen/14663b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Tomás de Aquino",
+      "fr": "Thomas d’Aquin",
+      "pt": "Tomás de Aquino",
+      "it": "Tommaso d'Aquino"
+    }
+  },
+  {
+    "id": "st-ignatius-of-loyola",
+    "name": "St Ignatius of Loyola",
+    "century": 16,
+    "region": "Spain",
+    "patronage": "Soldiers and the Society of Jesus",
+    "symbol": "IHS monogram",
+    "feastMonth": 7,
+    "fact": "His leg was injured by a cannonball; while recovering, he read about Christ and the saints.",
+    "source": "https://www.newadvent.org/cathen/07639c.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Ignacio de Loyola",
+      "fr": "Ignace de Loyola",
+      "pt": "Inácio de Loyola",
+      "it": "Ignazio di Loyola"
+    }
+  },
+  {
+    "id": "st-francis-xavier",
+    "name": "St Francis Xavier",
+    "century": 16,
+    "region": "Spain, India and Japan",
+    "patronage": "Missionaries",
+    "symbol": "Crucifix",
+    "feastMonth": 12,
+    "fact": "Helped found the Jesuits and travelled as a missionary to India and Japan.",
+    "source": "https://www.newadvent.org/cathen/06233b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Francisco Javier",
+      "fr": "François Xavier",
+      "pt": "Francisco Xavier",
+      "it": "Francesco Saverio"
+    }
+  },
+  {
+    "id": "st-teresa-of-avila",
+    "name": "St Teresa of Ávila",
+    "century": 16,
+    "region": "Spain",
+    "patronage": "Spain and lacemakers",
+    "symbol": "Quill and heart pierced by an arrow",
+    "feastMonth": 10,
+    "fact": "Reformed the Carmelite order and wrote about the soul as an interior castle.",
+    "source": "https://www.newadvent.org/cathen/14515b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Teresa de Jesús",
+      "fr": "Thérèse d’Avila",
+      "pt": "Teresa de Ávila",
+      "it": "Teresa d'Ávila"
+    }
+  },
+  {
+    "id": "st-john-of-the-cross",
+    "name": "St John of the Cross",
+    "century": 16,
+    "region": "Spain",
+    "patronage": "Mystics and poets",
+    "symbol": "Cross",
+    "feastMonth": 12,
+    "fact": "Wrote the poem Dark Night after being imprisoned by members of his own order.",
+    "source": "https://www.newadvent.org/cathen/08480a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "San Juan de la Cruz",
+      "fr": "Jean de la Croix",
+      "pt": "João da Cruz",
+      "it": "Giovanni della Croce"
+    }
+  },
+  {
+    "id": "st-catherine-of-siena",
+    "name": "St Catherine of Siena",
+    "century": 14,
+    "region": "Italy",
+    "patronage": "Italy and nurses",
+    "symbol": "Lily and stigmata",
+    "feastMonth": 4,
+    "fact": "Wrote letters urging Pope Gregory XI to return from Avignon to Rome.",
+    "source": "https://www.newadvent.org/cathen/03447a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Catalina de Siena",
+      "fr": "Catherine de Sienne",
+      "pt": "Catarina de Siena",
+      "it": "Caterina da Siena"
+    }
+  },
+  {
+    "id": "st-joan-of-arc",
+    "name": "St Joan of Arc",
+    "century": 15,
+    "region": "France",
+    "patronage": "France and soldiers",
+    "symbol": "Banner and armour",
+    "feastMonth": 5,
+    "fact": "A teenage peasant who led French troops before she was burned at the stake; she was later cleared of the charges.",
+    "source": "https://www.newadvent.org/cathen/08409c.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Juana de Arco",
+      "fr": "Jeanne d'Arc",
+      "pt": "Joana d'Arc",
+      "it": "Giovanna d'Arco"
+    }
+  },
+  {
+    "id": "st-nicholas",
+    "name": "St Nicholas",
+    "century": 4,
+    "region": "Asia Minor",
+    "patronage": "Children and sailors",
+    "symbol": "Three gold coins",
+    "feastMonth": 12,
+    "fact": "Secretly gave gold to help a poor man provide dowries for his three daughters.",
+    "source": "https://www.newadvent.org/cathen/11063b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Nicolás de Bari",
+      "fr": "Nicolas de Myre",
+      "pt": "Nicolau de Mira",
+      "it": "Nicola di Bari"
+    }
+  },
+  {
+    "id": "st-george",
+    "name": "St George",
+    "century": 4,
+    "region": "Roman Empire",
+    "patronage": "England and soldiers",
+    "symbol": "Dragon",
+    "feastMonth": 4,
+    "fact": "A legend tells how this soldier saved a princess from a dragon.",
+    "source": "https://www.newadvent.org/cathen/06453a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "San Jorge",
+      "fr": "Georges de Lydda",
+      "pt": "São Jorge",
+      "it": "San Giorgio"
+    }
+  },
+  {
+    "id": "st-lawrence",
+    "name": "St Lawrence",
+    "century": 3,
+    "region": "Rome",
+    "patronage": "Cooks and deacons",
+    "symbol": "Gridiron",
+    "feastMonth": 8,
+    "fact": "When ordered to hand over the Church's treasures, he presented the poor of Rome.",
+    "source": "https://www.newadvent.org/cathen/09089a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Lorenzo de Roma",
+      "fr": "Laurent de Rome",
+      "pt": "São Lourenço",
+      "it": "San Lorenzo"
+    }
+  },
+  {
+    "id": "st-agnes",
+    "name": "St Agnes",
+    "century": 4,
+    "region": "Rome",
+    "patronage": "Young girls",
+    "symbol": "Lamb",
+    "feastMonth": 1,
+    "fact": "Lambs blessed on her feast day provide wool used to make the palliums worn by archbishops.",
+    "source": "https://www.newadvent.org/cathen/01214a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Inés de Roma",
+      "fr": "Agnès de Rome",
+      "pt": "Santa Inês",
+      "it": "Sant'Agnese"
+    }
+  },
+  {
+    "id": "st-lucy",
+    "name": "St Lucy",
+    "century": 4,
+    "region": "Sicily",
+    "patronage": "The blind",
+    "symbol": "Lamp or eyes on a dish",
+    "feastMonth": 12,
+    "fact": "Her name comes from the Latin word for light, and her feast is marked with lights in Scandinavia.",
+    "source": "https://www.newadvent.org/cathen/09414a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Lucía de Siracusa",
+      "fr": "Lucie de Syracuse",
+      "pt": "Lúcia de Siracusa",
+      "it": "Santa Lucia"
+    }
+  },
+  {
+    "id": "st-cecilia",
+    "name": "St Cecilia",
+    "century": 3,
+    "region": "Rome",
+    "patronage": "Musicians",
+    "symbol": "Organ",
+    "feastMonth": 11,
+    "fact": "Tradition says she heard heavenly music at her wedding.",
+    "source": "https://en.wikipedia.org/wiki/Cecilia",
+    "sourceName": "Wikipedia",
+    "names": {
+      "es": "Cecilia",
+      "fr": "Cecilia",
+      "pt": "Cecilia",
+      "it": "Cecilia"
+    }
+  },
+  {
+    "id": "st-sebastian",
+    "name": "St Sebastian",
+    "century": 3,
+    "region": "Rome",
+    "patronage": "Archers and athletes",
+    "symbol": "Arrows",
+    "feastMonth": 1,
+    "fact": "A soldier in the Roman army who was shot with arrows for refusing to abandon his faith.",
+    "source": "https://www.newadvent.org/cathen/13668a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Sebastián de Milán",
+      "fr": "Saint Sébastien",
+      "pt": "São Sebastião",
+      "it": "San Sebastiano"
+    }
+  },
+  {
+    "id": "st-christopher",
+    "name": "St Christopher",
+    "century": 3,
+    "region": "Asia Minor",
+    "patronage": "Travellers",
+    "symbol": "Child on his shoulders",
+    "feastMonth": 7,
+    "fact": "Legend says he carried a child across a river and discovered that the child was Christ.",
+    "source": "https://en.wikipedia.org/wiki/Christopher",
+    "sourceName": "Wikipedia",
+    "names": {
+      "es": "Christopher",
+      "fr": "Christopher",
+      "pt": "Christopher",
+      "it": "Christopher"
+    }
+  },
+  {
+    "id": "st-martin-of-tours",
+    "name": "St Martin of Tours",
+    "century": 4,
+    "region": "Gaul",
+    "patronage": "Soldiers and beggars",
+    "symbol": "Cloak cut in half",
+    "feastMonth": 11,
+    "fact": "As a soldier, he cut his cloak in half to share it with a freezing beggar.",
+    "source": "https://www.newadvent.org/cathen/09732b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Martín de Tours",
+      "fr": "Martin de Tours",
+      "pt": "Martinho de Tours",
+      "it": "Martino di Tours"
+    }
+  },
+  {
+    "id": "st-blaise",
+    "name": "St Blaise",
+    "century": 4,
+    "region": "Armenia",
+    "patronage": "People with throat illnesses",
+    "symbol": "Two crossed candles",
+    "feastMonth": 2,
+    "fact": "On his feast day, priests bless throats with two crossed candles.",
+    "source": "https://www.newadvent.org/cathen/02592a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Blas de Sebaste",
+      "fr": "Blaise de Sébaste",
+      "pt": "Brás de Sebaste",
+      "it": "Biagio di Sebaste"
+    }
+  },
+  {
+    "id": "st-apollonia",
+    "name": "St Apollonia",
+    "century": 3,
+    "region": "Egypt",
+    "patronage": "Dentists",
+    "symbol": "Dental forceps and a tooth",
+    "feastMonth": 2,
+    "fact": "Was tortured by having her teeth broken during an attack on Christians in Alexandria.",
+    "source": "https://www.newadvent.org/cathen/01617c.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Apolonia de Alejandría",
+      "fr": "Apolline d'Alexandrie",
+      "pt": "Apolónia de Alexandria",
+      "it": "Apollonia di Alessandria"
+    }
+  },
+  {
+    "id": "st-rita-of-cascia",
+    "name": "St Rita of Cascia",
+    "century": 15,
+    "region": "Italy",
+    "patronage": "Impossible causes",
+    "symbol": "Rose",
+    "feastMonth": 5,
+    "fact": "Was a wife and mother before becoming an Augustinian nun; a rose bloomed in winter at her request, according to tradition.",
+    "source": "https://www.newadvent.org/cathen/13064a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Rita de Cascia",
+      "fr": "Rita de Cascia",
+      "pt": "Santa Rita de Cássia",
+      "it": "Rita da Cascia"
+    }
+  },
+  {
+    "id": "st-pio-of-pietrelcina",
+    "name": "St Pio of Pietrelcina",
+    "century": 20,
+    "region": "Italy",
+    "patronage": "Civil defence volunteers",
+    "symbol": "Stigmata",
+    "feastMonth": 9,
+    "fact": "A Capuchin friar who bore the stigmata for fifty years and spent long hours hearing confessions.",
+    "source": "https://nominis.cef.fr/contenus/saint/9953/Saint-Pio-de-Pietrelcina.html",
+    "sourceName": "Nominis",
+    "names": {
+      "es": "Pío de Pietrelcina",
+      "fr": "Padre Pio",
+      "pt": "Padre Pio",
+      "it": "Pio da Pietrelcina"
+    }
+  },
+  {
+    "id": "st-john-bosco",
+    "name": "St John Bosco",
+    "century": 19,
+    "region": "Italy",
+    "patronage": "Young people",
+    "symbol": "Cassock",
+    "feastMonth": 1,
+    "fact": "Founded the Salesians to educate poor boys in Turin.",
+    "source": "https://www.newadvent.org/cathen/02689d.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Juan Bosco",
+      "fr": "Jean Bosco",
+      "pt": "João Bosco",
+      "it": "Giovanni Bosco"
+    }
+  },
+  {
+    "id": "st-dominic",
+    "name": "St Dominic",
+    "century": 13,
+    "region": "Spain and France",
+    "patronage": "Astronomers and the Dominican Republic",
+    "symbol": "Dog carrying a torch",
+    "feastMonth": 8,
+    "fact": "Founded the Order of Preachers, a religious order devoted to preaching and study.",
+    "source": "https://www.newadvent.org/cathen/05106a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Domingo de Guzmán",
+      "fr": "Dominique de Guzmán",
+      "pt": "Domingos de Gusmão",
+      "it": "Domenico di Guzmán"
+    }
+  },
+  {
+    "id": "st-albert-the-great",
+    "name": "St Albert the Great",
+    "century": 13,
+    "region": "Germany",
+    "patronage": "Scientists",
+    "symbol": "Book and mitre",
+    "feastMonth": 11,
+    "fact": "Taught philosophy and natural science and was a teacher of Thomas Aquinas.",
+    "source": "https://www.newadvent.org/cathen/01264a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Alberto Magno",
+      "fr": "Albert le Grand",
+      "pt": "Alberto Magno",
+      "it": "Alberto Magno"
+    }
+  },
+  {
+    "id": "st-bernard-of-clairvaux",
+    "name": "St Bernard of Clairvaux",
+    "century": 12,
+    "region": "France",
+    "patronage": "Beekeepers",
+    "symbol": "White Cistercian habit and a book",
+    "feastMonth": 8,
+    "fact": "Joined the Cistercians and founded the abbey of Clairvaux; he is known as the honey-tongued doctor.",
+    "source": "https://www.newadvent.org/cathen/02498d.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Bernardo de Claraval",
+      "fr": "Bernard de Clairvaux",
+      "pt": "Bernardo de Claraval",
+      "it": "Bernardo di Chiaravalle"
+    }
+  },
+  {
+    "id": "st-jerome",
+    "name": "St Jerome",
+    "century": 5,
+    "region": "Holy Land",
+    "patronage": "Translators and librarians",
+    "symbol": "Lion",
+    "feastMonth": 9,
+    "fact": "Translated much of the Bible into Latin; a legend says he removed a thorn from a lion's paw.",
+    "source": "https://www.newadvent.org/cathen/08341a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Jerónimo",
+      "fr": "Jérôme de Stridon",
+      "pt": "Jerónimo",
+      "it": "San Girolamo"
+    }
+  },
+  {
+    "id": "st-ambrose",
+    "name": "St Ambrose",
+    "century": 4,
+    "region": "Italy",
+    "patronage": "Beekeepers",
+    "symbol": "Beehive",
+    "feastMonth": 12,
+    "fact": "A governor of Milan who was chosen as bishop while not yet baptised, and later baptised Augustine.",
+    "source": "https://www.newadvent.org/cathen/01383c.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Ambrosio de Milán",
+      "fr": "Ambroise de Milan",
+      "pt": "Ambrósio de Milão",
+      "it": "Sant'Ambrogio"
+    }
+  },
+  {
+    "id": "st-gregory-the-great",
+    "name": "St Gregory the Great",
+    "century": 7,
+    "region": "Italy",
+    "patronage": "Singers and musicians",
+    "symbol": "Dove",
+    "feastMonth": 9,
+    "fact": "Sent Augustine of Canterbury to preach to the Anglo-Saxons; a style of chant bears his name.",
+    "source": "https://www.newadvent.org/cathen/06780a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Gregorio Magno",
+      "fr": "Grégoire Ier",
+      "pt": "Papa Gregório I",
+      "it": "Papa Gregorio I"
+    }
+  },
+  {
+    "id": "st-bede-the-venerable",
+    "name": "St Bede the Venerable",
+    "century": 8,
+    "region": "England",
+    "patronage": "Historians",
+    "symbol": "Book",
+    "feastMonth": 5,
+    "fact": "A monk who wrote the Ecclesiastical History of the English People.",
+    "source": "https://www.newadvent.org/cathen/02384a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Beda",
+      "fr": "Bède le Vénérable",
+      "pt": "Beda",
+      "it": "Beda il Venerabile"
+    }
+  },
+  {
+    "id": "st-thomas-becket",
+    "name": "St Thomas Becket",
+    "century": 12,
+    "region": "England",
+    "patronage": "Secular clergy",
+    "symbol": "Sword",
+    "feastMonth": 12,
+    "fact": "Archbishop of Canterbury who quarrelled with King Henry II and was killed inside his cathedral.",
+    "source": "https://www.newadvent.org/cathen/14676a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Tomás Becket",
+      "fr": "Thomas Becket",
+      "pt": "Tomás Becket",
+      "it": "Tommaso Becket"
+    }
+  },
+  {
+    "id": "st-thomas-more",
+    "name": "St Thomas More",
+    "century": 16,
+    "region": "England",
+    "patronage": "Lawyers and politicians",
+    "symbol": "Chancellor's chain",
+    "feastMonth": 6,
+    "fact": "Refused to recognise Henry VIII as head of the Church in England and was executed.",
+    "source": "https://www.newadvent.org/cathen/14689c.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Tomás Moro",
+      "fr": "Thomas More",
+      "pt": "Thomas More",
+      "it": "Tommaso Moro"
+    }
+  },
+  {
+    "id": "st-john-fisher",
+    "name": "St John Fisher",
+    "century": 16,
+    "region": "England",
+    "patronage": "Rochester",
+    "symbol": "Bishop’s vestments and a cardinal’s hat",
+    "feastMonth": 6,
+    "fact": "The only English bishop to refuse openly the oath recognising Henry VIII as supreme head of the Church.",
+    "source": "https://www.newadvent.org/cathen/08462b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Juan Fisher",
+      "fr": "John Fisher",
+      "pt": "John Fisher",
+      "it": "John Fisher"
+    }
+  },
+  {
+    "id": "st-margaret-of-scotland",
+    "name": "St Margaret of Scotland",
+    "century": 11,
+    "region": "Scotland",
+    "patronage": "Scotland and queens",
+    "symbol": "Crown",
+    "feastMonth": 11,
+    "fact": "A Scottish queen who herself served meals to poor people and orphans.",
+    "source": "https://www.newadvent.org/cathen/09655c.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Margarita de Escocia",
+      "fr": "Marguerite d'Écosse",
+      "pt": "Santa Margarida da Escócia",
+      "it": "Margherita di Scozia"
+    }
+  },
+  {
+    "id": "st-edward-the-confessor",
+    "name": "St Edward the Confessor",
+    "century": 11,
+    "region": "England",
+    "patronage": "England",
+    "symbol": "Ring",
+    "feastMonth": 10,
+    "fact": "An English king who rebuilt Westminster Abbey, where he is buried.",
+    "source": "https://www.newadvent.org/cathen/05322a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Eduardo el Confesor",
+      "fr": "Édouard le Confesseur",
+      "pt": "Eduardo, o Confessor",
+      "it": "Edoardo il Confessore"
+    }
+  },
+  {
+    "id": "st-elizabeth-of-hungary",
+    "name": "St Elizabeth of Hungary",
+    "century": 13,
+    "region": "Hungary and Germany",
+    "patronage": "Bakers and hospitals",
+    "symbol": "Roses",
+    "feastMonth": 11,
+    "fact": "Legend says the bread she secretly carried to the poor turned into roses.",
+    "source": "https://www.newadvent.org/cathen/05389a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Isabel de Hungría",
+      "fr": "Élisabeth de Hongrie",
+      "pt": "Santa Isabel da Hungria",
+      "it": "Elisabetta d'Ungheria"
+    }
+  },
+  {
+    "id": "st-louis-ix",
+    "name": "St Louis IX",
+    "century": 13,
+    "region": "France",
+    "patronage": "France",
+    "symbol": "Crown of thorns",
+    "feastMonth": 8,
+    "fact": "A French king who brought what he believed to be Christ's crown of thorns to Paris.",
+    "source": "https://www.newadvent.org/cathen/09368a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Luis IX de Francia",
+      "fr": "Louis IX de France",
+      "pt": "Luís IX de França",
+      "it": "Luigi IX di Francia"
+    }
+  },
+  {
+    "id": "st-vincent-de-paul",
+    "name": "St Vincent de Paul",
+    "century": 17,
+    "region": "France",
+    "patronage": "Charitable works",
+    "symbol": "Flaming heart",
+    "feastMonth": 9,
+    "fact": "Organised care for poor people in France and helped found the Daughters of Charity.",
+    "source": "https://www.newadvent.org/cathen/15434c.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Vicente de Paúl",
+      "fr": "Vincent de Paul",
+      "pt": "Vicente de Paulo",
+      "it": "Vincenzo de' Paoli"
+    }
+  },
+  {
+    "id": "st-louise-de-marillac",
+    "name": "St Louise de Marillac",
+    "century": 17,
+    "region": "France",
+    "patronage": "Social workers",
+    "symbol": "Widow’s clothing",
+    "feastMonth": 5,
+    "fact": "A widow who helped establish a community of women serving poor and sick people in their homes.",
+    "source": "https://www.newadvent.org/cathen/09133b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Luisa de Marillac",
+      "fr": "Louise de Marillac",
+      "pt": "Luísa de Marillac",
+      "it": "Luisa di Marillac"
+    }
+  },
+  {
+    "id": "st-francis-de-sales",
+    "name": "St Francis de Sales",
+    "century": 17,
+    "region": "Savoy and Switzerland",
+    "patronage": "Journalists and writers",
+    "symbol": "Heart pierced by two arrows",
+    "feastMonth": 1,
+    "fact": "Wrote Introduction to the Devout Life to help lay people grow in holiness.",
+    "source": "https://www.newadvent.org/cathen/06220a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Francisco de Sales",
+      "fr": "François de Sales",
+      "pt": "Francisco de Sales",
+      "it": "Francesco di Sales"
+    }
+  },
+  {
+    "id": "st-jane-frances-de-chantal",
+    "name": "St Jane Frances de Chantal",
+    "century": 17,
+    "region": "France",
+    "patronage": "Widows",
+    "symbol": "Silver cross necklace",
+    "feastMonth": 8,
+    "fact": "Widowed young, she founded the Visitation order with the bishop of Geneva.",
+    "source": "https://www.newadvent.org/cathen/08282c.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Juana Francisca Frémyot de Chantal",
+      "fr": "Jeanne de Chantal",
+      "pt": "Joana de Chantal",
+      "it": "Giovanna Francesca Frémiot de Chantal"
+    }
+  },
+  {
+    "id": "st-philip-neri",
+    "name": "St Philip Neri",
+    "century": 16,
+    "region": "Italy",
+    "patronage": "Rome",
+    "symbol": "Flaming heart",
+    "feastMonth": 5,
+    "fact": "Known for his humour, he founded the Oratory in Rome.",
+    "source": "https://www.newadvent.org/cathen/12018b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Felipe Neri",
+      "fr": "Philippe Néri",
+      "pt": "Filipe Néri",
+      "it": "Filippo Neri"
+    }
+  },
+  {
+    "id": "st-ignatius-of-antioch",
+    "name": "St Ignatius of Antioch",
+    "century": 2,
+    "region": "Syria",
+    "patronage": "The Church in the eastern Mediterranean",
+    "symbol": "Chains",
+    "feastMonth": 10,
+    "fact": "Wrote seven letters on his way to Rome, where he expected to be killed by wild beasts.",
+    "source": "https://www.newadvent.org/cathen/07644a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Ignacio de Antioquía",
+      "fr": "Ignace d'Antioche",
+      "pt": "Inácio de Antioquia",
+      "it": "Ignazio di Antiochia"
+    }
+  },
+  {
+    "id": "st-polycarp",
+    "name": "St Polycarp",
+    "century": 2,
+    "region": "Asia Minor",
+    "patronage": "People with earaches",
+    "symbol": "Book",
+    "feastMonth": 2,
+    "fact": "Bishop of Smyrna who, at about eighty-six, was burned to death after refusing to deny Christ.",
+    "source": "https://www.newadvent.org/cathen/12219b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Policarpo de Esmirna",
+      "fr": "Polycarpe de Smyrne",
+      "pt": "Policarpo de Esmirna",
+      "it": "Policarpo di Smirne"
+    }
+  },
+  {
+    "id": "st-justin-martyr",
+    "name": "St Justin Martyr",
+    "century": 2,
+    "region": "Samaria and Rome",
+    "patronage": "Philosophers",
+    "symbol": "Philosopher's cloak",
+    "feastMonth": 6,
+    "fact": "A philosopher who wrote defences of Christianity to the Roman emperor.",
+    "source": "https://www.newadvent.org/cathen/08580c.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Justino Mártir",
+      "fr": "Justin de Naplouse",
+      "pt": "Justino",
+      "it": "Giustino"
+    }
+  },
+  {
+    "id": "st-perpetua",
+    "name": "St Perpetua",
+    "century": 3,
+    "region": "North Africa",
+    "patronage": "Mothers",
+    "symbol": "Palm",
+    "feastMonth": 3,
+    "fact": "A young noblewoman and nursing mother martyred in the arena at Carthage alongside her enslaved companion.",
+    "source": "https://www.newadvent.org/cathen/06029a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Perpetua y Felicidad",
+      "fr": "Perpétue et Félicité",
+      "pt": "Perpétua e Felicidade",
+      "it": "Perpetua e Felicita"
+    }
+  },
+  {
+    "id": "st-felicity",
+    "name": "St Felicity",
+    "century": 3,
+    "region": "North Africa",
+    "patronage": "Expectant mothers",
+    "symbol": "Palm",
+    "feastMonth": 3,
+    "fact": "An enslaved pregnant woman who gave birth shortly before her martyrdom in Carthage.",
+    "source": "https://www.newadvent.org/cathen/06029a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Perpetua y Felicidad",
+      "fr": "Perpétue et Félicité",
+      "pt": "Perpétua e Felicidade",
+      "it": "Perpetua e Felicita"
+    }
+  },
+  {
+    "id": "st-anthony-the-great",
+    "name": "St Anthony the Great",
+    "century": 4,
+    "region": "Egypt",
+    "patronage": "Animals",
+    "symbol": "Pig and bell",
+    "feastMonth": 1,
+    "fact": "Gave away his possessions and withdrew to the Egyptian desert, becoming a father of monasticism.",
+    "source": "https://www.newadvent.org/cathen/01553d.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Antonio Abad",
+      "fr": "Antoine le Grand",
+      "pt": "Antão do Deserto",
+      "it": "Antonio abate"
+    }
+  },
+  {
+    "id": "st-basil-the-great",
+    "name": "St Basil the Great",
+    "century": 4,
+    "region": "Cappadocia",
+    "patronage": "Hospital administrators",
+    "symbol": "Book",
+    "feastMonth": 1,
+    "fact": "Built a complex outside Caesarea that provided care for the poor and the sick.",
+    "source": "https://www.newadvent.org/cathen/02330b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Basilio el Grande",
+      "fr": "Basile de Césarée",
+      "pt": "Basílio de Cesareia",
+      "it": "San Basilio"
+    }
+  },
+  {
+    "id": "st-john-chrysostom",
+    "name": "St John Chrysostom",
+    "century": 5,
+    "region": "Syria and Constantinople",
+    "patronage": "Preachers",
+    "symbol": "Gospel book",
+    "feastMonth": 9,
+    "fact": "His eloquent preaching earned him the nickname Golden Mouth.",
+    "source": "https://www.newadvent.org/cathen/08452b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Juan Crisóstomo",
+      "fr": "Jean Chrysostome",
+      "pt": "João Crisóstomo",
+      "it": "Giovanni Crisostomo"
+    }
+  },
+  {
+    "id": "st-catherine-of-alexandria",
+    "name": "St Catherine of Alexandria",
+    "century": 4,
+    "region": "Egypt",
+    "patronage": "Philosophers and students",
+    "symbol": "Breaking wheel",
+    "feastMonth": 11,
+    "fact": "Tradition says the wheel prepared to torture her broke apart.",
+    "source": "https://www.newadvent.org/cathen/03445a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Catalina de Alejandría",
+      "fr": "Catherine d'Alexandrie",
+      "pt": "Catarina de Alexandria",
+      "it": "Caterina d'Alessandria"
+    }
+  },
+  {
+    "id": "st-helena",
+    "name": "St Helena",
+    "century": 4,
+    "region": "Holy Land",
+    "patronage": "Archaeologists",
+    "symbol": "Cross",
+    "feastMonth": 8,
+    "fact": "Mother of the emperor Constantine who travelled to the Holy Land as an old woman.",
+    "source": "https://www.newadvent.org/cathen/07202b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Helena de Constantinopla",
+      "fr": "Hélène de Constantinople",
+      "pt": "Helena de Constantinopla",
+      "it": "Flavia Giulia Elena"
+    }
+  },
+  {
+    "id": "st-cyril",
+    "name": "St Cyril",
+    "century": 9,
+    "region": "Greece and Moravia",
+    "patronage": "Europe and translators",
+    "symbol": "Model of a church",
+    "feastMonth": 2,
+    "fact": "With his brother, devised an alphabet to bring the Scriptures to the Slavic peoples.",
+    "source": "https://nominis.cef.fr/contenus/saint/638/Saints-Cyrille-et-Methode.html",
+    "sourceName": "Nominis",
+    "names": {
+      "es": "Cirilo y Metodio",
+      "fr": "Cyrille et Méthode",
+      "pt": "Cirilo e Metódio",
+      "it": "Cirillo e Metodio"
+    }
+  },
+  {
+    "id": "st-methodius",
+    "name": "St Methodius",
+    "century": 9,
+    "region": "Greece and Moravia",
+    "patronage": "Europe",
+    "symbol": "Model of a church",
+    "feastMonth": 2,
+    "fact": "Became an archbishop and carried on the missionary work he had begun with his brother among the Slavs.",
+    "source": "https://nominis.cef.fr/contenus/saint/638/Saints-Cyrille-et-Methode.html",
+    "sourceName": "Nominis",
+    "names": {
+      "es": "Cirilo y Metodio",
+      "fr": "Cyrille et Méthode",
+      "pt": "Cirilo e Metódio",
+      "it": "Cirillo e Metodio"
+    }
+  },
+  {
+    "id": "st-boniface",
+    "name": "St Boniface",
+    "century": 8,
+    "region": "England and Germany",
+    "patronage": "Germany",
+    "symbol": "Oak tree",
+    "feastMonth": 6,
+    "fact": "An English missionary known as the apostle of the Germans, said to have cut down an oak sacred to Thor.",
+    "source": "https://www.newadvent.org/cathen/02656a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Bonifacio",
+      "fr": "Boniface de Mayence",
+      "pt": "São Bonifácio",
+      "it": "Bonifacio"
+    }
+  },
+  {
+    "id": "st-cuthbert",
+    "name": "St Cuthbert",
+    "century": 7,
+    "region": "England",
+    "patronage": "Northumbria",
+    "symbol": "Seabirds",
+    "feastMonth": 3,
+    "fact": "Lived as a hermit on the Farne Islands; his shrine is in Durham Cathedral.",
+    "source": "https://www.newadvent.org/cathen/04578a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Cuthbert de Lindisfarne",
+      "fr": "Cuthbert",
+      "pt": "Cuteberto",
+      "it": "Cutberto di Lindisfarne"
+    }
+  },
+  {
+    "id": "st-charles-borromeo",
+    "name": "St Charles Borromeo",
+    "century": 16,
+    "region": "Italy",
+    "patronage": "Bishops and seminarians",
+    "symbol": "Rope around his neck",
+    "feastMonth": 11,
+    "fact": "As archbishop of Milan, he stayed to care for the sick during the plague.",
+    "source": "https://www.newadvent.org/cathen/03619a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Carlos Borromeo",
+      "fr": "Charles Borromée",
+      "pt": "Carlos Borromeu",
+      "it": "Carlo Borromeo"
+    }
+  },
+  {
+    "id": "st-camillus-de-lellis",
+    "name": "St Camillus de Lellis",
+    "century": 17,
+    "region": "Italy",
+    "patronage": "Nurses and the sick",
+    "symbol": "Red cross",
+    "feastMonth": 7,
+    "fact": "A former soldier and gambler who founded a religious order to care for the sick.",
+    "source": "https://www.newadvent.org/cathen/03217b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Camilo de Lelis",
+      "fr": "Camille de Lellis",
+      "pt": "Camilo de Lellis",
+      "it": "Camillo de Lellis"
+    }
+  },
+  {
+    "id": "st-john-of-god",
+    "name": "St John of God",
+    "century": 16,
+    "region": "Portugal and Spain",
+    "patronage": "Booksellers and the sick",
+    "symbol": "Crown of thorns",
+    "feastMonth": 3,
+    "fact": "Started a hospital in Granada after a conversion; his followers became the Brothers Hospitallers.",
+    "source": "https://www.newadvent.org/cathen/08472c.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Juan de Dios",
+      "fr": "Jean de Dieu",
+      "pt": "João de Deus",
+      "it": "Giovanni di Dio"
+    }
+  },
+  {
+    "id": "st-alphonsus-liguori",
+    "name": "St Alphonsus Liguori",
+    "century": 18,
+    "region": "Italy",
+    "patronage": "Moral theologians and lawyers",
+    "symbol": "Book",
+    "feastMonth": 8,
+    "fact": "Left a legal career to become a priest and founded the Redemptorists.",
+    "source": "https://www.newadvent.org/cathen/01334a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Alfonso María de Ligorio",
+      "fr": "Alphonse de Liguori",
+      "pt": "Afonso de Ligório",
+      "it": "Alfonso Maria de' Liguori"
+    }
+  },
+  {
+    "id": "st-john-vianney",
+    "name": "St John Vianney",
+    "century": 19,
+    "region": "France",
+    "patronage": "Parish priests",
+    "symbol": "Stole",
+    "feastMonth": 8,
+    "fact": "The parish priest of Ars, who spent many hours each day hearing confessions.",
+    "source": "https://www.newadvent.org/cathen/08326c.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Juan María Vianney",
+      "fr": "Jean-Marie Vianney",
+      "pt": "João Maria Vianney",
+      "it": "Giovanni Maria Vianney"
+    }
+  },
+  {
+    "id": "st-bernadette-soubirous",
+    "name": "St Bernadette Soubirous",
+    "century": 19,
+    "region": "France",
+    "patronage": "Shepherdesses and the sick",
+    "symbol": "Candle",
+    "feastMonth": 4,
+    "fact": "A poor girl who reported eighteen visions of the Virgin Mary at Lourdes.",
+    "source": "https://nominis.cef.fr/contenus/saint/662/Sainte-Bernadette-Soubirous.html",
+    "sourceName": "Nominis",
+    "names": {
+      "es": "Bernadette Soubirous",
+      "fr": "Bernadette Soubirous",
+      "pt": "Bernadette Soubirous",
+      "it": "Bernadette Soubirous"
+    }
+  },
+  {
+    "id": "st-maria-goretti",
+    "name": "St Maria Goretti",
+    "century": 20,
+    "region": "Italy",
+    "patronage": "Teenagers",
+    "symbol": "Lily",
+    "feastMonth": 7,
+    "fact": "An eleven-year-old who forgave the man who attacked her before she died.",
+    "source": "https://nominis.cef.fr/contenus/saint/1454/Sainte-Maria-Goretti.html",
+    "sourceName": "Nominis",
+    "names": {
+      "es": "María Goretti",
+      "fr": "Maria Goretti",
+      "pt": "Maria Goretti",
+      "it": "Maria Goretti"
+    }
+  },
+  {
+    "id": "st-maximilian-kolbe",
+    "name": "St Maximilian Kolbe",
+    "century": 20,
+    "region": "Poland",
+    "patronage": "Journalists and prisoners",
+    "symbol": "Prison uniform",
+    "feastMonth": 8,
+    "fact": "A Franciscan who took the place of a condemned prisoner at Auschwitz.",
+    "source": "https://nominis.cef.fr/contenus/saint/1669/Saint-Maximilien-Kolbe.html",
+    "sourceName": "Nominis",
+    "names": {
+      "es": "Maximiliano Kolbe",
+      "fr": "Maximilien Kolbe",
+      "pt": "Maximiliano Maria Kolbe",
+      "it": "Massimiliano Maria Kolbe"
+    }
+  },
+  {
+    "id": "st-teresa-of-calcutta",
+    "name": "St Teresa of Calcutta",
+    "century": 20,
+    "region": "Albania and India",
+    "patronage": "World Youth Day",
+    "symbol": "White sari with blue border",
+    "feastMonth": 9,
+    "fact": "Founded the Missionaries of Charity to serve the poorest people, beginning in Calcutta.",
+    "source": "https://nominis.cef.fr/contenus/saint/9931/Sainte-Teresa-de-Calcutta.html",
+    "sourceName": "Nominis",
+    "names": {
+      "es": "Teresa de Calcuta",
+      "fr": "Mère Teresa",
+      "pt": "Madre Teresa de Calcutá",
+      "it": "Madre Teresa di Calcutta"
+    }
+  },
+  {
+    "id": "st-john-paul-ii",
+    "name": "St John Paul II",
+    "century": 21,
+    "region": "Poland",
+    "patronage": "Young people and World Youth Day",
+    "symbol": "Papal cross",
+    "feastMonth": 10,
+    "fact": "The first Polish pope, who began World Youth Day and travelled widely.",
+    "source": "https://nominis.cef.fr/contenus/saint/12423/Saint-Jean-Paul-II.html",
+    "sourceName": "Nominis",
+    "names": {
+      "es": "Juan Pablo II",
+      "fr": "Jean-Paul II",
+      "pt": "Papa João Paulo II",
+      "it": "Papa Giovanni Paolo II"
+    }
+  },
+  {
+    "id": "st-john-xxiii",
+    "name": "St John XXIII",
+    "century": 20,
+    "region": "Italy",
+    "patronage": "Papal delegates and Venice",
+    "symbol": "Papal vestments",
+    "feastMonth": 10,
+    "fact": "Opened the Second Vatican Council.",
+    "source": "https://nominis.cef.fr/contenus/saint/1265/Saint-Jean-XXIII.html",
+    "sourceName": "Nominis",
+    "names": {
+      "es": "Juan XXIII",
+      "fr": "Jean XXIII",
+      "pt": "Papa João XXIII",
+      "it": "Papa Giovanni XXIII"
+    }
+  },
+  {
+    "id": "st-paul-vi",
+    "name": "St Paul VI",
+    "century": 20,
+    "region": "Italy",
+    "patronage": "Milan",
+    "symbol": "Papal vestments",
+    "feastMonth": 5,
+    "fact": "The first pope to visit the Holy Land in modern times; he completed the Second Vatican Council.",
+    "source": "https://nominis.cef.fr/contenus/saint/12868/Bienheureux-Paul-VI.html",
+    "sourceName": "Nominis",
+    "names": {
+      "es": "Pablo VI",
+      "fr": "Paul VI",
+      "pt": "Papa Paulo VI",
+      "it": "Papa Paolo VI"
+    }
+  },
+  {
+    "id": "st-pius-x",
+    "name": "St Pius X",
+    "century": 20,
+    "region": "Italy",
+    "patronage": "First communicants",
+    "symbol": "Host",
+    "feastMonth": 8,
+    "fact": "Encouraged children to receive First Communion and urged frequent reception of the Eucharist.",
+    "source": "https://www.newadvent.org/cathen/12137a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Pío X",
+      "fr": "Pie X",
+      "pt": "Papa Pio X",
+      "it": "Papa Pio X"
+    }
+  },
+  {
+    "id": "st-kateri-tekakwitha",
+    "name": "St Kateri Tekakwitha",
+    "century": 17,
+    "region": "North America",
+    "patronage": "Native Americans and ecology",
+    "symbol": "Turtle or lily",
+    "feastMonth": 4,
+    "fact": "A Mohawk-Algonquian woman known as the Lily of the Mohawks.",
+    "source": "https://www.newadvent.org/cathen/14471a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Kateri Tekakwitha",
+      "fr": "Kateri Tekakwitha",
+      "pt": "Kateri Tekakwitha",
+      "it": "Kateri Tekakwitha"
+    }
+  },
+  {
+    "id": "st-juan-diego",
+    "name": "St Juan Diego",
+    "century": 16,
+    "region": "Mexico",
+    "patronage": "Indigenous peoples of the Americas",
+    "symbol": "Cloak with roses",
+    "feastMonth": 12,
+    "fact": "Saw the Virgin Mary at Tepeyac, and her image appeared on his cloak.",
+    "source": "https://nominis.cef.fr/contenus/saint/10107/Saint-Juan-Diego.html",
+    "sourceName": "Nominis",
+    "names": {
+      "es": "Juan Diego Cuauhtlatoatzin",
+      "fr": "Juan Diego Cuauhtlatoatzin",
+      "pt": "Juan Diego Cuauhtlatoatzin",
+      "it": "Juan Diego Cuauhtlatoatzin"
+    }
+  },
+  {
+    "id": "st-rose-of-lima",
+    "name": "St Rose of Lima",
+    "century": 17,
+    "region": "Peru",
+    "patronage": "Latin America and gardeners",
+    "symbol": "Crown of roses",
+    "feastMonth": 8,
+    "fact": "The first person born in the Americas to be canonised.",
+    "source": "https://www.newadvent.org/cathen/13192c.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Rosa de Lima",
+      "fr": "Rose de Lima",
+      "pt": "Rosa de Lima",
+      "it": "Rosa da Lima"
+    }
+  },
+  {
+    "id": "st-martin-de-porres",
+    "name": "St Martin de Porres",
+    "century": 17,
+    "region": "Peru",
+    "patronage": "Hairdressers and public health",
+    "symbol": "Broom",
+    "feastMonth": 11,
+    "fact": "A Dominican lay brother in Lima who cared for the sick and was known for feeding animals of different kinds from one dish.",
+    "source": "https://nominis.cef.fr/contenus/saint/42/Saint-Martin-de-Porres.html",
+    "sourceName": "Nominis",
+    "names": {
+      "es": "Martín de Porres",
+      "fr": "Martín de Porres",
+      "pt": "Martinho de Porres",
+      "it": "Martino de Porres"
+    }
+  },
+  {
+    "id": "st-peter-claver",
+    "name": "St Peter Claver",
+    "century": 17,
+    "region": "Spain and Colombia",
+    "patronage": "Enslaved people",
+    "symbol": "Cross",
+    "feastMonth": 9,
+    "fact": "Met slave ships arriving in Cartagena and cared for the Africans brought there.",
+    "source": "https://www.newadvent.org/cathen/11763a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Pedro Claver",
+      "fr": "Pierre Claver",
+      "pt": "São Pedro Claver",
+      "it": "Pietro Claver"
+    }
+  },
+  {
+    "id": "st-elizabeth-ann-seton",
+    "name": "St Elizabeth Ann Seton",
+    "century": 19,
+    "region": "United States",
+    "patronage": "American Catholic schools",
+    "symbol": "Book",
+    "feastMonth": 1,
+    "fact": "A widow who founded a religious community and schools; she was the first person born in the United States to be canonised.",
+    "source": "https://www.newadvent.org/cathen/13739a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Isabel Ana Bayley",
+      "fr": "Elizabeth Ann Seton",
+      "pt": "Isabel Ana Bayley Seton",
+      "it": "Elizabeth Ann Bayley Seton"
+    }
+  },
+  {
+    "id": "st-john-neumann",
+    "name": "St John Neumann",
+    "century": 19,
+    "region": "Bohemia and United States",
+    "patronage": "Catholic education",
+    "symbol": "Redemptorist habit and a pectoral cross",
+    "feastMonth": 1,
+    "fact": "Born in Bohemia, he became bishop of Philadelphia and expanded Catholic schools.",
+    "source": "https://nominis.cef.fr/contenus/saint/375/Saint-Jean-Nepomucene-Neumann.html",
+    "sourceName": "Nominis",
+    "names": {
+      "es": "Juan Neumann",
+      "fr": "John Neumann",
+      "pt": "John Neumann",
+      "it": "Giovanni Nepomuceno Neumann"
+    }
+  },
+  {
+    "id": "st-katharine-drexel",
+    "name": "St Katharine Drexel",
+    "century": 20,
+    "region": "United States",
+    "patronage": "Philanthropists",
+    "symbol": "Book",
+    "feastMonth": 3,
+    "fact": "Used her inherited wealth to found schools and a religious congregation serving Black and Native American communities.",
+    "source": "https://nominis.cef.fr/contenus/saint/5971/Sainte-Catherine-Marie-Drexel.html",
+    "sourceName": "Nominis",
+    "names": {
+      "es": "Katharine Drexel",
+      "fr": "Catherine Drexel",
+      "it": "Katharine Mary Drexel"
+    }
+  },
+  {
+    "id": "st-frances-cabrini",
+    "name": "St Frances Cabrini",
+    "century": 20,
+    "region": "Italy and United States",
+    "patronage": "Immigrants",
+    "symbol": "Ship",
+    "feastMonth": 11,
+    "fact": "An Italian sister who established institutions for immigrants in the United States.",
+    "source": "https://nominis.cef.fr/contenus/saint/297/Sainte-Francoise-Xaviere-Cabrini.html",
+    "sourceName": "Nominis",
+    "names": {
+      "es": "Francisca Javiera Cabrini",
+      "fr": "Françoise-Xavière Cabrini",
+      "pt": "Francisca Xavier Cabrini",
+      "it": "Francesca Saverio Cabrini"
+    }
+  },
+  {
+    "id": "st-carlo-acutis",
+    "name": "St Carlo Acutis",
+    "century": 21,
+    "region": "Italy",
+    "patronage": "Young people and the Internet",
+    "symbol": "Laptop",
+    "feastMonth": 10,
+    "fact": "A teenager who built a website cataloguing Eucharistic miracles and died of leukaemia at fifteen.",
+    "source": "https://www.santiebeati.it/dettaglio/93910",
+    "sourceName": "Santi e Beati",
+    "names": {
+      "es": "Carlo Acutis",
+      "fr": "Carlo Acutis",
+      "pt": "Carlo Acutis",
+      "it": "Carlo Acutis"
+    }
+  },
+  {
+    "id": "st-john-henry-newman",
+    "name": "St John Henry Newman",
+    "century": 19,
+    "region": "England",
+    "patronage": "Poets",
+    "symbol": "Cardinal’s attire",
+    "feastMonth": 10,
+    "fact": "An Anglican priest and leader of the Oxford Movement who became a Catholic priest and later a cardinal.",
+    "source": "https://www.newadvent.org/cathen/10794a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "John Henry Newman",
+      "fr": "John Henry Newman",
+      "pt": "John Henry Newman",
+      "it": "John Henry Newman"
+    }
+  },
+  {
+    "id": "st-teresa-benedicta-of-the-cross",
+    "name": "St Teresa Benedicta of the Cross",
+    "century": 20,
+    "region": "Germany",
+    "patronage": "Europe",
+    "symbol": "Carmelite habit",
+    "feastMonth": 8,
+    "fact": "A Jewish-born philosopher who converted, became a Carmelite and died at Auschwitz.",
+    "source": "https://nominis.cef.fr/contenus/saint/11045/Sainte-Edith-Stein.html",
+    "sourceName": "Nominis",
+    "names": {
+      "es": "Teresa Benedicta de la Cruz",
+      "fr": "Thérèse-Bénédicte de la Croix",
+      "pt": "Teresa Benedita da Cruz",
+      "it": "Teresa Benedetta della Croce"
+    }
+  },
+  {
+    "id": "st-angela-merici",
+    "name": "St Angela Merici",
+    "century": 16,
+    "region": "Italy",
+    "patronage": "People who have lost parents",
+    "symbol": "Ladder",
+    "feastMonth": 1,
+    "fact": "Founded the Ursulines, a company of women dedicated to educating girls.",
+    "source": "https://www.newadvent.org/cathen/01481a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Santa Ángela de Mérici",
+      "fr": "Angèle Mérici",
+      "pt": "Angela Merici",
+      "it": "Angela Merici"
+    }
+  },
+  {
+    "id": "st-john-baptist-de-la-salle",
+    "name": "St John Baptist de La Salle",
+    "century": 18,
+    "region": "France",
+    "patronage": "Teachers",
+    "symbol": "Book",
+    "feastMonth": 4,
+    "fact": "Founded the Brothers of the Christian Schools and trained teachers to instruct poor boys.",
+    "source": "https://www.newadvent.org/cathen/08444a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Juan Bautista de La Salle",
+      "fr": "Jean-Baptiste de La Salle",
+      "pt": "João Batista de La Salle",
+      "it": "Jean-Baptiste de La Salle"
+    }
+  },
+  {
+    "id": "st-robert-bellarmine",
+    "name": "St Robert Bellarmine",
+    "century": 17,
+    "region": "Italy",
+    "patronage": "Catechists",
+    "symbol": "Book",
+    "feastMonth": 9,
+    "fact": "A Jesuit cardinal who wrote a widely used catechism.",
+    "source": "https://nominis.cef.fr/contenus/saint/1148/Saint-Robert-Bellarmin.html",
+    "sourceName": "Nominis",
+    "names": {
+      "es": "Roberto Belarmino",
+      "fr": "Robert Bellarmin",
+      "pt": "Roberto Belarmino",
+      "it": "Roberto Bellarmino"
+    }
+  },
+  {
+    "id": "st-peter-canisius",
+    "name": "St Peter Canisius",
+    "century": 16,
+    "region": "Netherlands and Germany",
+    "patronage": "Germany and Austria",
+    "symbol": "Book",
+    "feastMonth": 12,
+    "fact": "A Jesuit who wrote catechisms and worked to strengthen the Catholic faith in German-speaking lands.",
+    "source": "https://www.newadvent.org/cathen/11756c.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Pedro Canisio",
+      "fr": "Pierre Canisius",
+      "pt": "Pedro Canísio",
+      "it": "Pietro Canisio"
+    }
+  },
+  {
+    "id": "st-isidore-the-farmer",
+    "name": "St Isidore the Farmer",
+    "century": 12,
+    "region": "Spain",
+    "patronage": "Farmers and Madrid",
+    "symbol": "Plough",
+    "feastMonth": 5,
+    "fact": "A farm labourer near Madrid; legend says angels ploughed his fields while he prayed.",
+    "source": "https://www.newadvent.org/cathen/08189a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Isidro Labrador",
+      "fr": "Isidore le Laboureur",
+      "pt": "Isidoro, o Lavrador",
+      "it": "Isidoro l'Agricoltore"
+    }
+  },
+  {
+    "id": "st-isidore-of-seville",
+    "name": "St Isidore of Seville",
+    "century": 7,
+    "region": "Spain",
+    "patronage": "Internet and computer users",
+    "symbol": "Book",
+    "feastMonth": 4,
+    "fact": "A bishop who compiled the Etymologies, an encyclopaedia covering the knowledge of his time.",
+    "source": "https://www.newadvent.org/cathen/08186a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Isidoro de Sevilla",
+      "fr": "Isidore de Séville",
+      "pt": "Isidoro de Sevilha",
+      "it": "Isidoro di Siviglia"
+    }
+  },
+  {
+    "id": "st-zita",
+    "name": "St Zita",
+    "century": 13,
+    "region": "Italy",
+    "patronage": "Domestic workers",
+    "symbol": "Keys and a bag",
+    "feastMonth": 4,
+    "fact": "Worked as a servant for the same family in Lucca for nearly fifty years.",
+    "source": "https://www.newadvent.org/cathen/15762a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Zita de Lucca",
+      "fr": "Zita de Lucques",
+      "pt": "Zita de Lucca",
+      "it": "Santa Zita"
+    }
+  },
+  {
+    "id": "st-aloysius-gonzaga",
+    "name": "St Aloysius Gonzaga",
+    "century": 16,
+    "region": "Italy",
+    "patronage": "Young students",
+    "symbol": "Crucifix and lily",
+    "feastMonth": 6,
+    "fact": "Gave up his family's title and died after caring for plague victims in Rome.",
+    "source": "https://www.newadvent.org/cathen/01331c.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Luis Gonzaga",
+      "fr": "Louis de Gonzague",
+      "pt": "Luís de Gonzaga",
+      "it": "Luigi Gonzaga"
+    }
+  },
+  {
+    "id": "st-dominic-savio",
+    "name": "St Dominic Savio",
+    "century": 19,
+    "region": "Italy",
+    "patronage": "Choirboys and young people",
+    "symbol": "Crucifix",
+    "feastMonth": 5,
+    "fact": "A pupil of John Bosco who died at fourteen.",
+    "source": "https://nominis.cef.fr/contenus/saint/776/Saint-Dominique-Savio.html",
+    "sourceName": "Nominis",
+    "names": {
+      "es": "Domingo Savio",
+      "fr": "Dominique Savio",
+      "pt": "Domingos Sávio",
+      "it": "Domenico Savio"
+    }
+  },
+  {
+    "id": "st-cosmas",
+    "name": "St Cosmas",
+    "century": 4,
+    "region": "Syria",
+    "patronage": "Physicians and surgeons",
+    "symbol": "Medicine box",
+    "feastMonth": 9,
+    "fact": "With his twin brother, practised medicine and refused payment from patients.",
+    "source": "https://nominis.cef.fr/contenus/saint/1921/Saints-Come-et-Damien.html",
+    "sourceName": "Nominis",
+    "names": {
+      "es": "Cosme y Damián",
+      "fr": "Côme et Damien",
+      "pt": "Cosme e Damião",
+      "it": "Cosma e Damiano"
+    }
+  },
+  {
+    "id": "st-damian",
+    "name": "St Damian",
+    "century": 4,
+    "region": "Syria",
+    "patronage": "Pharmacists and surgeons",
+    "symbol": "Medicine box",
+    "feastMonth": 9,
+    "fact": "A physician martyred with his twin brother; both are remembered in the Roman Canon.",
+    "source": "https://nominis.cef.fr/contenus/saint/1921/Saints-Come-et-Damien.html",
+    "sourceName": "Nominis",
+    "names": {
+      "es": "Cosme y Damián",
+      "fr": "Côme et Damien",
+      "pt": "Cosme e Damião",
+      "it": "Cosma e Damiano"
+    }
+  },
+  {
+    "id": "st-vitus",
+    "name": "St Vitus",
+    "century": 4,
+    "region": "Sicily",
+    "patronage": "Dancers and actors",
+    "symbol": "Cauldron",
+    "feastMonth": 6,
+    "fact": "Tradition says this young Sicilian was martyred with his nurse and his foster father.",
+    "source": "https://www.santiebeati.it/dettaglio/57300",
+    "sourceName": "Santi e Beati",
+    "names": {
+      "es": "Vito de Lucania",
+      "fr": "Guy",
+      "pt": "São Vito",
+      "it": "San Vito"
+    }
+  },
+  {
+    "id": "st-gerard-majella",
+    "name": "St Gerard Majella",
+    "century": 18,
+    "region": "Italy",
+    "patronage": "Expectant mothers and childbirth",
+    "symbol": "Cross",
+    "feastMonth": 10,
+    "fact": "A Redemptorist lay brother; mothers have long prayed to him for safe childbirth.",
+    "source": "https://www.newadvent.org/cathen/06467c.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Gerardo Mayela",
+      "fr": "Gérard Majella",
+      "pt": "Gerardo Magela",
+      "it": "Gerardo Maiella"
+    }
+  },
+  {
+    "id": "st-raymond-of-penafort",
+    "name": "St Raymond of Peñafort",
+    "century": 13,
+    "region": "Spain",
+    "patronage": "Canon lawyers",
+    "symbol": "Book",
+    "feastMonth": 1,
+    "fact": "Compiled a major collection of Church laws at the request of Pope Gregory IX.",
+    "source": "https://www.newadvent.org/cathen/12671c.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Raimundo de Peñafort",
+      "fr": "Raymond de Peñafort",
+      "pt": "Raimundo de Penaforte",
+      "it": "Raimondo di Peñafort"
+    }
+  },
+  {
+    "id": "st-barnabas",
+    "name": "St Barnabas",
+    "century": 1,
+    "region": "Cyprus",
+    "patronage": "Cyprus and peacemakers",
+    "symbol": "Pilgrim’s staff and an olive branch",
+    "feastMonth": 6,
+    "fact": "Sold a field and gave the money to the apostles, and introduced the newly converted Saul to them.",
+    "source": "https://www.newadvent.org/cathen/02300a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Bernabé",
+      "fr": "Barnabé",
+      "pt": "Barnabé",
+      "it": "Barnaba"
+    }
+  },
+  {
+    "id": "st-matthias",
+    "name": "St Matthias",
+    "century": 1,
+    "region": "Palestine",
+    "patronage": "Carpenters and tailors",
+    "symbol": "Axe",
+    "feastMonth": 5,
+    "fact": "Was chosen by lot to replace Judas among the twelve apostles.",
+    "source": "https://www.newadvent.org/cathen/10066a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Matías el Apóstol",
+      "fr": "Matthias",
+      "pt": "Matias",
+      "it": "Mattia"
+    }
+  },
+  {
+    "id": "st-simon-the-zealot",
+    "name": "St Simon the Zealot",
+    "century": 1,
+    "region": "Palestine",
+    "patronage": "Tanners and curriers",
+    "symbol": "Saw",
+    "feastMonth": 10,
+    "fact": "Is distinguished from another apostle by the title the Zealot.",
+    "source": "https://www.newadvent.org/cathen/13796b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Simón el Zelote",
+      "fr": "Simon le Zélote",
+      "pt": "Simão, o Zelote",
+      "it": "Simone il Cananeo"
+    }
+  },
+  {
+    "id": "st-clement-of-rome",
+    "name": "St Clement of Rome",
+    "century": 1,
+    "region": "Rome",
+    "patronage": "Mariners and stonecutters",
+    "symbol": "Anchor",
+    "feastMonth": 11,
+    "fact": "An early bishop of Rome who wrote a letter to the church in Corinth.",
+    "source": "https://www.newadvent.org/cathen/04012c.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Clemente de Roma",
+      "fr": "Clément de Rome",
+      "pt": "Papa Clemente I",
+      "it": "Papa Clemente I"
+    }
+  },
+  {
+    "id": "st-cyprian",
+    "name": "St Cyprian",
+    "century": 3,
+    "region": "North Africa",
+    "patronage": "North Africa",
+    "symbol": "Book",
+    "feastMonth": 9,
+    "fact": "Bishop of Carthage who wrote on the unity of the Church and was beheaded under Valerian.",
+    "source": "https://www.newadvent.org/cathen/04583b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Cipriano de Cartago",
+      "fr": "Cyprien de Carthage",
+      "pt": "Cipriano de Cartago",
+      "it": "Tascio Cecilio Cipriano"
+    }
+  },
+  {
+    "id": "st-agatha",
+    "name": "St Agatha",
+    "century": 3,
+    "region": "Sicily",
+    "patronage": "Breast cancer patients",
+    "symbol": "Pincers",
+    "feastMonth": 2,
+    "fact": "A young martyr of Catania whose intercession is also sought against fire.",
+    "source": "https://www.newadvent.org/cathen/01203c.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Águeda de Catania",
+      "fr": "Agathe de Catane",
+      "pt": "Águeda de Catânia",
+      "it": "Sant'Agata"
+    }
+  },
+  {
+    "id": "st-margaret-clitherow",
+    "name": "St Margaret Clitherow",
+    "century": 16,
+    "region": "England",
+    "patronage": "Businesswomen and converts",
+    "symbol": "Rosary and Bible",
+    "feastMonth": 10,
+    "fact": "A butcher's wife in York who was executed for harbouring Catholic priests.",
+    "source": "https://www.newadvent.org/cathen/04059b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Margarita Clitherow",
+      "fr": "Marguerite Clitherow",
+      "it": "Margaret Clitherow"
+    }
+  },
+  {
+    "id": "st-oliver-plunkett",
+    "name": "St Oliver Plunkett",
+    "century": 17,
+    "region": "Ireland",
+    "patronage": "Peace and reconciliation in Ireland",
+    "symbol": "Palm",
+    "feastMonth": 7,
+    "fact": "Archbishop of Armagh who was executed in London after being falsely accused of treason.",
+    "source": "https://www.newadvent.org/cathen/12169b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Oliverio Plunkett",
+      "fr": "Olivier Plunket",
+      "it": "Oliviero Plunkett"
+    }
+  },
+  {
+    "id": "st-jean-de-brebeuf",
+    "name": "St Jean de Brébeuf",
+    "century": 17,
+    "region": "France and Canada",
+    "patronage": "Canada",
+    "symbol": "Pyx",
+    "feastMonth": 10,
+    "fact": "A Jesuit missionary who learned the Huron language and was killed in what is now Canada.",
+    "source": "https://www.newadvent.org/cathen/02751b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Juan de Brébeuf",
+      "fr": "Jean de Brébeuf",
+      "pt": "Jean de Brébeuf",
+      "it": "Jean de Brébeuf"
+    }
+  },
+  {
+    "id": "st-edmund-campion",
+    "name": "St Edmund Campion",
+    "century": 16,
+    "region": "England",
+    "patronage": "The United Kingdom",
+    "symbol": "Palm",
+    "feastMonth": 12,
+    "fact": "A Jesuit who secretly returned to England and was executed for treason.",
+    "source": "https://www.newadvent.org/cathen/05293c.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Edmundo Campion",
+      "fr": "Edmond Campion",
+      "pt": "Edmundo Campion",
+      "it": "Edmund Campion"
+    }
+  },
+  {
+    "id": "st-charles-lwanga",
+    "name": "St Charles Lwanga",
+    "century": 19,
+    "region": "Uganda",
+    "patronage": "Young Catholics in Africa",
+    "symbol": "Palm",
+    "feastMonth": 6,
+    "fact": "Led a group of young converts at the royal court of Uganda who were burned to death for their faith.",
+    "source": "https://nominis.cef.fr/contenus/saint/7140/Saint-Charles-Lwanga.html",
+    "sourceName": "Nominis",
+    "names": {
+      "es": "Carlos Lwanga",
+      "fr": "Charles Lwanga",
+      "pt": "Carlos Lwanga",
+      "it": "Carlo Lwanga"
+    }
+  },
+  {
+    "id": "st-paul-miki",
+    "name": "St Paul Miki",
+    "century": 16,
+    "region": "Japan",
+    "patronage": "Japan",
+    "symbol": "Cross",
+    "feastMonth": 2,
+    "fact": "A Japanese Jesuit crucified at Nagasaki with twenty-five other Christians.",
+    "source": "https://nominis.cef.fr/contenus/saint/580/Saint-Paul-Miki.html",
+    "sourceName": "Nominis",
+    "names": {
+      "es": "Pablo Miki",
+      "fr": "Paul Miki",
+      "pt": "Paulo Miki",
+      "it": "Paolo Miki"
+    }
+  },
+  {
+    "id": "st-andrew-kim-taegon",
+    "name": "St Andrew Kim Taegon",
+    "century": 19,
+    "region": "Korea",
+    "patronage": "Korean clergy",
+    "symbol": "Martyr’s palm",
+    "feastMonth": 9,
+    "fact": "The first native Korean Catholic priest, executed at the age of twenty-five.",
+    "source": "https://nominis.cef.fr/contenus/saint/12210/Saint-Andre-Kim-Taegon.html",
+    "sourceName": "Nominis",
+    "names": {
+      "es": "Andrés Kim Taegon",
+      "fr": "André Kim Taegon",
+      "pt": "André Kim Taegon",
+      "it": "Andrea Kim Taegon"
+    }
+  },
+  {
+    "id": "st-josephine-bakhita",
+    "name": "St Josephine Bakhita",
+    "century": 20,
+    "region": "Sudan and Italy",
+    "patronage": "Sudan and South Sudan",
+    "symbol": "Broken chains",
+    "feastMonth": 2,
+    "fact": "Was kidnapped and enslaved as a child in Sudan, later gained her freedom and became a religious sister in Italy.",
+    "source": "https://nominis.cef.fr/contenus/saint/9941/Sainte-Josephine-Bakhita.html",
+    "sourceName": "Nominis",
+    "names": {
+      "es": "Josefina Bakhita",
+      "fr": "Joséphine Bakhita",
+      "pt": "Josefina Bakhita",
+      "it": "Giuseppina Bakhita"
+    }
+  },
+  {
+    "id": "st-turibius-of-mogrovejo",
+    "name": "St Turibius of Mogrovejo",
+    "century": 17,
+    "region": "Peru",
+    "patronage": "Latin American bishops",
+    "symbol": "Mitre",
+    "feastMonth": 3,
+    "fact": "A lawyer who became archbishop of Lima and travelled widely through Peru.",
+    "source": "https://www.newadvent.org/cathen/14781a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Toribio de Mogrovejo",
+      "fr": "Turibe de Mongrovejo",
+      "pt": "Toríbio de Mongrovejo",
+      "it": "Turibio de Mogrovejo"
+    }
+  },
+  {
+    "id": "st-francis-solanus",
+    "name": "St Francis Solanus",
+    "century": 17,
+    "region": "Spain and South America",
+    "patronage": "Peru and Argentina",
+    "symbol": "Violin",
+    "feastMonth": 7,
+    "fact": "A Franciscan missionary said to have played a violin to help teach people in South America.",
+    "source": "https://www.newadvent.org/cathen/06233a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Francisco Solano",
+      "fr": "François Solano",
+      "pt": "São Francisco Solano",
+      "it": "Francesco Solano"
+    }
+  },
+  {
+    "id": "st-elizabeth-of-portugal",
+    "name": "St Elizabeth of Portugal",
+    "century": 14,
+    "region": "Portugal",
+    "patronage": "Peacemakers",
+    "symbol": "Roses",
+    "feastMonth": 7,
+    "fact": "A queen of Portugal known for making peace between warring relatives.",
+    "source": "https://www.newadvent.org/cathen/05391a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Isabel de Portugal",
+      "fr": "Élisabeth d'Aragon",
+      "pt": "Isabel de Aragão",
+      "it": "Isabella d'Aragona"
+    }
+  },
+  {
+    "id": "st-ferdinand-iii",
+    "name": "St Ferdinand III",
+    "century": 13,
+    "region": "Spain",
+    "patronage": "Seville",
+    "symbol": "Sword and crown",
+    "feastMonth": 5,
+    "fact": "A king of Castile and León who took Córdoba and Seville.",
+    "source": "https://www.newadvent.org/cathen/06042a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Fernando III de Castilla",
+      "fr": "Ferdinand III de Castille",
+      "pt": "Fernando III de Leão e Castela",
+      "it": "Ferdinando III di Castiglia"
+    }
+  },
+  {
+    "id": "st-hedwig-of-silesia",
+    "name": "St Hedwig of Silesia",
+    "century": 13,
+    "region": "Germany and Poland",
+    "patronage": "Silesia and the poor",
+    "symbol": "Shoes carried in her hand",
+    "feastMonth": 10,
+    "fact": "A duchess who founded a monastery and cared for the poor and sick.",
+    "source": "https://www.newadvent.org/cathen/07189a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Eduviges de Andechs",
+      "fr": "Edwige de Silésie",
+      "pt": "Edviges da Silésia",
+      "it": "Edvige di Andechs"
+    }
+  },
+  {
+    "id": "st-casimir",
+    "name": "St Casimir",
+    "century": 15,
+    "region": "Poland and Lithuania",
+    "patronage": "Poland and Lithuania",
+    "symbol": "Lily",
+    "feastMonth": 3,
+    "fact": "A prince of Poland who gave up worldly ambitions and died young.",
+    "source": "https://www.newadvent.org/cathen/03402a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Casimiro el Santo",
+      "fr": "Saint Casimir",
+      "pt": "São Casimiro",
+      "it": "Casimiro di Cracovia"
+    }
+  },
+  {
+    "id": "st-stanislaus-of-krakow",
+    "name": "St Stanislaus of Kraków",
+    "century": 11,
+    "region": "Poland",
+    "patronage": "Poland",
+    "symbol": "Sword and episcopal insignia",
+    "feastMonth": 4,
+    "fact": "Bishop of Kraków who was killed during a conflict with King Bolesław II.",
+    "source": "https://www.newadvent.org/cathen/14246a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Estanislao de Cracovia",
+      "fr": "Stanislas de Szczepanów",
+      "pt": "Estanislau de Szczepanów",
+      "it": "Stanislao di Cracovia"
+    }
+  },
+  {
+    "id": "st-wenceslaus",
+    "name": "St Wenceslaus",
+    "century": 10,
+    "region": "Bohemia",
+    "patronage": "Czech Republic",
+    "symbol": "Crown and armour",
+    "feastMonth": 9,
+    "fact": "A duke of Bohemia murdered by his brother's followers; an English carol remembers his kindness in the snow.",
+    "source": "https://www.newadvent.org/cathen/15587b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Venceslao I de Bohemia",
+      "fr": "Venceslas Ier de Bohême",
+      "pt": "Venceslau I",
+      "it": "Venceslao I"
+    }
+  },
+  {
+    "id": "st-olaf",
+    "name": "St Olaf",
+    "century": 11,
+    "region": "Norway",
+    "patronage": "Norway",
+    "symbol": "Axe",
+    "feastMonth": 7,
+    "fact": "A king of Norway who promoted Christianity and died at the Battle of Stiklestad.",
+    "source": "https://nominis.cef.fr/contenus/saint/1590/Saint-Olav-II-Haraldsson.html",
+    "sourceName": "Nominis",
+    "names": {
+      "es": "Olaf II el Santo",
+      "fr": "Olaf II de Norvège",
+      "pt": "Olavo II da Noruega",
+      "it": "Olav II di Norvegia"
+    }
+  },
+  {
+    "id": "st-ansgar",
+    "name": "St Ansgar",
+    "century": 9,
+    "region": "Germany and Scandinavia",
+    "patronage": "Scandinavia",
+    "symbol": "Church model",
+    "feastMonth": 2,
+    "fact": "A missionary known as the apostle of the North for his work in Denmark and Sweden.",
+    "source": "https://www.newadvent.org/cathen/01544c.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Ascario de Amiens",
+      "fr": "Anschaire de Brême",
+      "pt": "Ansgário de Hamburgo",
+      "it": "Oscar di Brema"
+    }
+  },
+  {
+    "id": "st-stephen-of-hungary",
+    "name": "St Stephen of Hungary",
+    "century": 11,
+    "region": "Hungary",
+    "patronage": "Hungary",
+    "symbol": "Crown",
+    "feastMonth": 8,
+    "fact": "The first king of Hungary, crowned around the year 1000.",
+    "source": "https://www.newadvent.org/cathen/14287a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Esteban I de Hungría",
+      "fr": "Étienne Ier de Hongrie",
+      "pt": "Estêvão I da Hungria",
+      "it": "Stefano I d'Ungheria"
+    }
+  },
+  {
+    "id": "st-clotilde",
+    "name": "St Clotilde",
+    "century": 6,
+    "region": "France",
+    "patronage": "Widows and brides",
+    "symbol": "Crown",
+    "feastMonth": 6,
+    "fact": "A Christian queen whose husband Clovis became the first Frankish king to accept Catholic Christianity.",
+    "source": "https://www.newadvent.org/cathen/04066a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Clotilde",
+      "fr": "Sainte Clotilde de Burgondie, reine des Francs",
+      "pt": "Clotilde da Borgonha",
+      "it": "Clotilde"
+    }
+  },
+  {
+    "id": "st-genevieve",
+    "name": "St Genevieve",
+    "century": 6,
+    "region": "France",
+    "patronage": "Paris",
+    "symbol": "Candle",
+    "feastMonth": 1,
+    "fact": "Encouraged the people of Paris to pray when Attila's forces approached the city.",
+    "source": "https://www.newadvent.org/cathen/06413f.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Genoveva",
+      "fr": "Geneviève de Paris",
+      "pt": "Santa Genoveva",
+      "it": "Genoveffa di Parigi"
+    }
+  },
+  {
+    "id": "st-denis",
+    "name": "St Denis",
+    "century": 3,
+    "region": "France",
+    "patronage": "Paris",
+    "symbol": "Head carried in his hands",
+    "feastMonth": 10,
+    "fact": "The first bishop of Paris; legend says he carried his own head after being beheaded.",
+    "source": "https://www.newadvent.org/cathen/04721a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Dionisio de París",
+      "fr": "Denis de Paris",
+      "pt": "São Denis",
+      "it": "Dionigi di Parigi"
+    }
+  },
+  {
+    "id": "st-remigius",
+    "name": "St Remigius",
+    "century": 6,
+    "region": "France",
+    "patronage": "France",
+    "symbol": "Dove",
+    "feastMonth": 10,
+    "fact": "Bishop of Reims who baptised Clovis, king of the Franks.",
+    "source": "https://www.newadvent.org/cathen/12763b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Remigio de Reims",
+      "fr": "Remi de Reims",
+      "pt": "Remi de Reims",
+      "it": "Remigio di Reims"
+    }
+  },
+  {
+    "id": "st-david",
+    "name": "St David",
+    "century": 6,
+    "region": "Wales",
+    "patronage": "Wales",
+    "symbol": "Dove and leek",
+    "feastMonth": 3,
+    "fact": "The patron saint of Wales, who founded a monastery in Pembrokeshire.",
+    "source": "https://www.newadvent.org/cathen/04640b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "David",
+      "fr": "David de Ménevie",
+      "pt": "São David",
+      "it": "Davide di Menevia"
+    }
+  },
+  {
+    "id": "st-aidan-of-lindisfarne",
+    "name": "St Aidan of Lindisfarne",
+    "century": 7,
+    "region": "Ireland and England",
+    "patronage": "Northumbria and firefighters",
+    "symbol": "Flaming torch",
+    "feastMonth": 8,
+    "fact": "An Irish monk who founded the monastery of Lindisfarne.",
+    "source": "https://www.newadvent.org/cathen/01233d.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Aidan",
+      "fr": "Aidan",
+      "pt": "Aidan de Lindisfarne",
+      "it": "Aidano di Lindisfarne"
+    }
+  },
+  {
+    "id": "st-kevin",
+    "name": "St Kevin",
+    "century": 7,
+    "region": "Ireland",
+    "patronage": "Blackbirds and Glendalough",
+    "symbol": "Blackbird",
+    "feastMonth": 6,
+    "fact": "Lived as a hermit at Glendalough; a story says a blackbird laid an egg in his outstretched hand.",
+    "source": "https://www.newadvent.org/cathen/04092c.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Kevin de Glendalough",
+      "fr": "Kevin de Glendalough",
+      "it": "Kevin di Glendalough"
+    }
+  },
+  {
+    "id": "st-brendan-the-navigator",
+    "name": "St Brendan the Navigator",
+    "century": 6,
+    "region": "Ireland",
+    "patronage": "Sailors and travellers",
+    "symbol": "Small boat",
+    "feastMonth": 5,
+    "fact": "An Irish monk traditionally said to have made long sea voyages in search of a promised land.",
+    "source": "https://www.newadvent.org/cathen/02758c.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Brandán",
+      "fr": "Brendan de Clonfert",
+      "pt": "São Brandão",
+      "it": "Brendano di Clonfert"
+    }
+  },
+  {
+    "id": "st-frumentius",
+    "name": "St Frumentius",
+    "century": 4,
+    "region": "Ethiopia",
+    "patronage": "The Kingdom of Aksum",
+    "symbol": "Cross",
+    "feastMonth": 7,
+    "fact": "A captive who helped bring Christianity to the kingdom of Aksum.",
+    "source": "https://nominis.cef.fr/contenus/saint/8725/Saint-Frumence.html",
+    "sourceName": "Nominis",
+    "names": {
+      "es": "Frumencio de Aksum",
+      "fr": "Frumence d'Aksoum",
+      "pt": "Frumêncio",
+      "it": "Frumenzio d'Etiopia"
+    }
+  },
+  {
+    "id": "st-mary-of-egypt",
+    "name": "St Mary of Egypt",
+    "century": 5,
+    "region": "Egypt and Palestine",
+    "patronage": "People struggling against temptation",
+    "symbol": "Long hair",
+    "feastMonth": 4,
+    "fact": "Repented in Jerusalem and spent decades as a hermit in the desert beyond the Jordan.",
+    "source": "https://www.newadvent.org/cathen/09763a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "María de Egipto",
+      "fr": "Marie l'Égyptienne",
+      "pt": "Maria do Egito",
+      "it": "Maria Egiziaca"
+    }
+  },
+  {
+    "id": "st-ephrem-the-syrian",
+    "name": "St Ephrem the Syrian",
+    "century": 4,
+    "region": "Mesopotamia",
+    "patronage": "Spiritual directors",
+    "symbol": "Lyre",
+    "feastMonth": 6,
+    "fact": "Wrote hymns in Syriac to teach the Christian faith.",
+    "source": "https://www.newadvent.org/cathen/05498a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Efrén de Siria",
+      "fr": "Éphrem le Syriaque",
+      "pt": "Efrém da Síria",
+      "it": "Efrem il Siro"
+    }
+  },
+  {
+    "id": "st-macrina-the-younger",
+    "name": "St Macrina the Younger",
+    "century": 4,
+    "region": "Cappadocia",
+    "patronage": "Monastics and educators",
+    "symbol": "Book",
+    "feastMonth": 7,
+    "fact": "Led her family towards a religious life; two of her brothers became well-known bishops.",
+    "source": "https://www.newadvent.org/cathen/09508c.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Macrina la Joven",
+      "fr": "Macrine la Jeune",
+      "pt": "Macrina, a Jovem",
+      "it": "Macrina la Giovane"
+    }
+  },
+  {
+    "id": "st-john-of-damascus",
+    "name": "St John of Damascus",
+    "century": 8,
+    "region": "Syria and Palestine",
+    "patronage": "Pharmacists",
+    "symbol": "Icon",
+    "feastMonth": 12,
+    "fact": "Defended the use of sacred images when they were under attack.",
+    "source": "https://www.newadvent.org/cathen/08459b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Juan Damasceno",
+      "fr": "Jean Damascène",
+      "pt": "João Damasceno",
+      "it": "Giovanni Damasceno"
+    }
+  },
+  {
+    "id": "st-bruno",
+    "name": "St Bruno",
+    "century": 12,
+    "region": "Germany and France",
+    "patronage": "Calabria",
+    "symbol": "Skull",
+    "feastMonth": 10,
+    "fact": "Founded the Carthusian order, whose monks live largely in silence.",
+    "source": "https://www.newadvent.org/cathen/03014b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Bruno de Colonia",
+      "fr": "Bruno le Chartreux",
+      "pt": "Bruno de Colônia",
+      "it": "Bruno di Colonia"
+    }
+  },
+  {
+    "id": "st-norbert",
+    "name": "St Norbert",
+    "century": 12,
+    "region": "Germany",
+    "patronage": "Bohemia",
+    "symbol": "Monstrance",
+    "feastMonth": 6,
+    "fact": "Founded the Premonstratensian order and later became archbishop of Magdeburg.",
+    "source": "https://www.newadvent.org/cathen/11100b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Norberto de Xanten",
+      "fr": "Norbert de Xanten",
+      "pt": "Norberto de Xanten",
+      "it": "Norberto di Prémontré"
+    }
+  },
+  {
+    "id": "st-francis-of-paola",
+    "name": "St Francis of Paola",
+    "century": 16,
+    "region": "Italy",
+    "patronage": "Calabria",
+    "symbol": "Word charity",
+    "feastMonth": 4,
+    "fact": "Founded the Minims and was said to have crossed the Strait of Messina on his cloak.",
+    "source": "https://www.newadvent.org/cathen/06231a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Francisco de Paula",
+      "fr": "François de Paule",
+      "pt": "Francisco de Paula",
+      "it": "Francesco da Paola"
+    }
+  },
+  {
+    "id": "st-catherine-of-genoa",
+    "name": "St Catherine of Genoa",
+    "century": 16,
+    "region": "Italy",
+    "patronage": "Italian hospitals",
+    "symbol": "Cross",
+    "feastMonth": 9,
+    "fact": "Cared for patients in a hospital in Genoa and wrote on purgatory.",
+    "source": "https://www.newadvent.org/cathen/03446b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Catalina de Génova",
+      "fr": "Catherine de Gênes",
+      "pt": "Catarina de Gênova",
+      "it": "Caterina da Genova"
+    }
+  },
+  {
+    "id": "st-charbel-makhlouf",
+    "name": "St Charbel Makhlouf",
+    "century": 19,
+    "region": "Lebanon",
+    "patronage": "Lebanon",
+    "symbol": "Prayer rope",
+    "feastMonth": 7,
+    "fact": "A Maronite monk who spent the last twenty-three years of his life as a hermit.",
+    "source": "https://nominis.cef.fr/contenus/saint/9754/Saint-Charbel-Makhlouf.html",
+    "sourceName": "Nominis",
+    "names": {
+      "es": "Chárbel Makhlouf",
+      "fr": "Charbel Makhlouf",
+      "pt": "São Charbel",
+      "it": "Charbel Makhluf"
+    }
+  },
+  {
+    "id": "st-joseph-vaz",
+    "name": "St Joseph Vaz",
+    "century": 18,
+    "region": "India and Sri Lanka",
+    "patronage": "Sri Lanka",
+    "symbol": "Crucifix and the sun",
+    "feastMonth": 1,
+    "fact": "A priest from Goa who entered Ceylon in disguise to minister to Catholics forbidden to practise their faith.",
+    "source": "https://www.newadvent.org/cathen/15317b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Joseph Vaz",
+      "fr": "Joseph Vaz",
+      "pt": "José Vaz",
+      "it": "Giuseppe Vaz"
+    }
+  },
+  {
+    "id": "st-lorenzo-ruiz",
+    "name": "St Lorenzo Ruiz",
+    "century": 17,
+    "region": "Philippines",
+    "patronage": "Filipinos and altar servers",
+    "symbol": "Cross",
+    "feastMonth": 9,
+    "fact": "The first Filipino saint, a layman martyred in Japan.",
+    "source": "https://www.santiebeati.it/dettaglio/90886",
+    "sourceName": "Santi e Beati",
+    "names": {
+      "es": "Lorenzo Ruiz",
+      "fr": "Lorenzo Ruiz",
+      "it": "Lorenzo Ruiz"
+    }
+  },
+  {
+    "id": "st-peter-chanel",
+    "name": "St Peter Chanel",
+    "century": 19,
+    "region": "France and Oceania",
+    "patronage": "Oceania",
+    "symbol": "Book",
+    "feastMonth": 4,
+    "fact": "A Marist missionary killed on the island of Futuna.",
+    "source": "https://www.newadvent.org/cathen/11769a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Pedro Chanel",
+      "fr": "Pierre Chanel",
+      "pt": "Pedro Chanel",
+      "it": "Pietro Chanel"
+    }
+  },
+  {
+    "id": "st-pius-v",
+    "name": "St Pius V",
+    "century": 16,
+    "region": "Italy",
+    "patronage": "Malta",
+    "symbol": "Rosary",
+    "feastMonth": 4,
+    "fact": "Urged Christians to pray the Rosary during the Battle of Lepanto.",
+    "source": "https://www.newadvent.org/cathen/12130a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Pío V",
+      "fr": "Pie V",
+      "pt": "Papa Pio V",
+      "it": "Papa Pio V"
+    }
+  },
+  {
+    "id": "st-celestine-v",
+    "name": "St Celestine V",
+    "century": 13,
+    "region": "Italy",
+    "patronage": "Bookbinders",
+    "symbol": "Papal vestments",
+    "feastMonth": 5,
+    "fact": "A hermit who became pope in old age and resigned after a few months.",
+    "source": "https://www.newadvent.org/cathen/03479b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Celestino V",
+      "fr": "Célestin V",
+      "pt": "Papa Celestino V",
+      "it": "Papa Celestino V"
+    }
+  },
+  {
+    "id": "st-sylvester-i",
+    "name": "St Sylvester I",
+    "century": 4,
+    "region": "Italy",
+    "patronage": "The Silvestrine order",
+    "symbol": "Papal vestments",
+    "feastMonth": 12,
+    "fact": "Was pope during the First Council of Nicaea.",
+    "source": "https://www.newadvent.org/cathen/14370a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Silvestre I",
+      "fr": "Sylvestre Ier",
+      "pt": "Papa Silvestre I",
+      "it": "Papa Silvestro I"
+    }
+  },
+  {
+    "id": "st-damasus-i",
+    "name": "St Damasus I",
+    "century": 4,
+    "region": "Rome",
+    "patronage": "Archaeologists",
+    "symbol": "Papal vestments",
+    "feastMonth": 12,
+    "fact": "Commissioned Jerome to revise the Latin Gospels and restored the tombs of martyrs.",
+    "source": "https://www.newadvent.org/cathen/04613a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Dámaso I",
+      "fr": "Damase Ier",
+      "pt": "Papa Dâmaso I",
+      "it": "Papa Damaso I"
+    }
+  },
+  {
+    "id": "st-thomas-of-villanova",
+    "name": "St Thomas of Villanova",
+    "century": 16,
+    "region": "Spain",
+    "patronage": "A university community in Pennsylvania",
+    "symbol": "A bishop giving alms",
+    "feastMonth": 10,
+    "fact": "Archbishop of Valencia known for giving almost all his income to the poor.",
+    "source": "https://www.newadvent.org/cathen/14696a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Tomás de Villanueva",
+      "fr": "Thomas de Villeneuve",
+      "pt": "Tomás de Vilanova",
+      "it": "Tommaso di Villanova"
+    }
+  },
+  {
+    "id": "st-francis-borgia",
+    "name": "St Francis Borgia",
+    "century": 16,
+    "region": "Spain",
+    "patronage": "Portugal",
+    "symbol": "Crown beside a skull",
+    "feastMonth": 9,
+    "fact": "A duke who joined the Jesuits after seeing the remains of the empress and later became head of the order.",
+    "source": "https://www.newadvent.org/cathen/06213a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Francisco de Borja",
+      "fr": "François Borgia",
+      "pt": "Francisco de Borja",
+      "it": "Francesco Borgia"
+    }
+  },
+  {
+    "id": "st-john-of-avila",
+    "name": "St John of Ávila",
+    "century": 16,
+    "region": "Spain",
+    "patronage": "Andalusia and Spanish secular clergy",
+    "symbol": "Book",
+    "feastMonth": 5,
+    "fact": "A travelling preacher known as the apostle of Andalusia.",
+    "source": "https://www.newadvent.org/cathen/08469a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Juan de Ávila",
+      "fr": "Jean d'Avila",
+      "pt": "São João de Ávila",
+      "it": "Giovanni d'Ávila"
+    }
+  },
+  {
+    "id": "st-louis-de-montfort",
+    "name": "St Louis de Montfort",
+    "century": 18,
+    "region": "France",
+    "patronage": "Preachers and people devoted to the Rosary",
+    "symbol": "Rosary",
+    "feastMonth": 4,
+    "fact": "Wrote True Devotion to Mary and preached parish missions across western France.",
+    "source": "https://www.newadvent.org/cathen/09384a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Luis María Grignion de Montfort",
+      "fr": "Louis-Marie Grignion de Montfort",
+      "pt": "São Luís Maria Grignion de Montfort",
+      "it": "Luigi Maria Grignion de Montfort"
+    }
+  },
+  {
+    "id": "st-john-eudes",
+    "name": "St John Eudes",
+    "century": 17,
+    "region": "France",
+    "patronage": "Priests and missionaries of the congregation he founded",
+    "symbol": "Two hearts",
+    "feastMonth": 8,
+    "fact": "Composed liturgical services in honour of the hearts of Jesus and Mary.",
+    "source": "https://www.newadvent.org/cathen/05596a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Juan Eudes",
+      "fr": "Jean Eudes",
+      "pt": "João Eudes",
+      "it": "Giovanni Eudes"
+    }
+  },
+  {
+    "id": "st-benedict-joseph-labre",
+    "name": "St Benedict Joseph Labre",
+    "century": 18,
+    "region": "France and Italy",
+    "patronage": "Homeless people",
+    "symbol": "Three-cornered hat",
+    "feastMonth": 4,
+    "fact": "Lived as a poor pilgrim, walking between shrines across Europe.",
+    "source": "https://www.newadvent.org/cathen/02442a.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Benito José Labre",
+      "fr": "Benoît-Joseph Labre",
+      "pt": "São Benedito José Labre",
+      "it": "Benedetto Giuseppe Labre"
+    }
+  },
+  {
+    "id": "st-benedict-the-moor",
+    "name": "St Benedict the Moor",
+    "century": 16,
+    "region": "Sicily",
+    "patronage": "African missions and Palermo",
+    "symbol": "Franciscan habit",
+    "feastMonth": 4,
+    "fact": "Son of enslaved Africans, he became a Franciscan friar and superior of his community in Palermo.",
+    "source": "https://www.newadvent.org/cathen/02472b.htm",
+    "sourceName": "Catholic Encyclopedia",
+    "names": {
+      "es": "Benito de Palermo",
+      "fr": "Benoît le More",
+      "pt": "São Benedito",
+      "it": "Benedetto da San Fratello"
+    }
+  },
+  {
+    "id": "st-gemma-galgani",
+    "name": "St Gemma Galgani",
+    "century": 20,
+    "region": "Italy",
+    "patronage": "Students and people with back pain",
+    "symbol": "Crucifix",
+    "feastMonth": 4,
+    "fact": "An Italian laywoman devoted to the Passion of Christ who died at twenty-five.",
+    "source": "https://nominis.cef.fr/contenus/saint/954/Sainte-Gemma-Galgani.html",
+    "sourceName": "Nominis",
+    "names": {
+      "es": "Gema Galgani",
+      "fr": "Gemma Galgani",
+      "pt": "Gemma Galgani",
+      "it": "Gemma Galgani"
+    }
+  },
+  {
+    "id": "st-pier-giorgio-frassati",
+    "name": "St Pier Giorgio Frassati",
+    "century": 20,
+    "region": "Italy",
+    "patronage": "Mountaineers and students",
+    "symbol": "Mountains",
+    "feastMonth": 7,
+    "fact": "A young man who loved mountaineering and secretly helped poor families in Turin.",
+    "source": "https://nominis.cef.fr/contenus/saint/10039/Bienheureux-Pier-Giorgio-Frassati.html",
+    "sourceName": "Nominis",
+    "names": {
+      "es": "Pier Giorgio Frassati",
+      "fr": "Pier Giorgio Frassati",
+      "pt": "Pier Giorgio Frassati",
+      "it": "Pier Giorgio Frassati"
+    }
+  },
+  {
+    "id": "st-damien-of-molokai",
+    "name": "St Damien of Molokai",
+    "century": 19,
+    "region": "Belgium and Hawaii",
+    "patronage": "People with leprosy",
+    "symbol": "Cross",
+    "feastMonth": 5,
+    "fact": "A Belgian priest who lived among people with leprosy on Molokai and contracted the disease himself.",
+    "source": "https://www.santiebeati.it/dettaglio/52750",
+    "sourceName": "Santi e Beati",
+    "names": {
+      "fr": "Père Damien",
+      "es": "Damián de Molokai",
+      "it": "Damiano de Veuster",
+      "pt": "Damião de Veuster"
+    }
+  }
+]
