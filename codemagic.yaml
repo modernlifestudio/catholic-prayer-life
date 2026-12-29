@@ -2,7 +2,7 @@
 # Manual builds only. Uploads to App Store Connect for internal TestFlight; never submits to App Review.
 workflows:
   ios-appstore:
-    name: Catholic Prayer Life iOS 1.2.9 (29) - Internal TestFlight
+    name: Catholic Prayer Life iOS 1.3.0 (30) - Internal TestFlight
     instance_type: mac_mini_m2
     max_build_duration: 60
     integrations:
@@ -26,12 +26,12 @@ workflows:
         flutter config --no-analytics >/dev/null
         xcodebuild -version
         flutter --version
-        grep -qx 'version: 1.2.9+29' pubspec.yaml
+        grep -qx 'version: 1.3.0+30' pubspec.yaml
         flutter pub get
         flutter precache --ios
-        flutter build ios --release --no-codesign --config-only --build-name=1.2.9 --build-number=29
-        grep -qx 'FLUTTER_BUILD_NAME=1.2.9' ios/Flutter/Generated.xcconfig
-        grep -qx 'FLUTTER_BUILD_NUMBER=29' ios/Flutter/Generated.xcconfig
+        flutter build ios --release --no-codesign --config-only --build-name=1.3.0 --build-number=30
+        grep -qx 'FLUTTER_BUILD_NAME=1.3.0' ios/Flutter/Generated.xcconfig
+        grep -qx 'FLUTTER_BUILD_NUMBER=30' ios/Flutter/Generated.xcconfig
         URL_TYPES=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleURLTypes' ios/Runner/Info.plist)
         case "$URL_TYPES" in
           *catholicprayerlife*) ;;
