@@ -38,7 +38,6 @@ import '../data/review_prompt.dart';
 import '../widgets/email_updates.dart';
 import '../data/app_update.dart';
 import '../data/intentions_feed.dart';
-import '../widgets/paywall_sheet.dart';
 import 'onboarding_screen.dart';
 import 'trial_ended_screen.dart';
 import 'trial_welcome_screen.dart';
@@ -175,27 +174,18 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
       return true;
     }
     AppStorage.setOnboardSeen();
-    // 1.2.5: the 7-day free trial is offered once, before anything else.
-    if (await TrialWelcomeScreen.shouldOffer()) {
-      if (!mounted) return false;
-      await TrialWelcomeScreen.show(context);
-    }
+    // 1.3.0: the first open starts with a 30-second prayer. The trial or
+    // upgrade offer is shown by the flow only after that prayer.
+    final bool offerTrial = await TrialWelcomeScreen.shouldOffer();
     if (!mounted) return false;
-    final OnboardingResult result = await OnboardingFlow.show(
+    await OnboardingFlow.show(
       context,
       count: PrayerRepository.uniquePrayerCount,
+      offerTrial: offerTrial,
     );
     FirstSteps.start(_now);
     if (!mounted) return true;
     setState(() {});
-    switch (result) {
-      case OnboardingResult.seeComplete:
-        await PaywallSheet.show(context);
-      case OnboardingResult.startPraying:
-        _openPrayerOfTheDay();
-      case OnboardingResult.skipped:
-        break;
-    }
     return true;
   }
 

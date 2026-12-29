@@ -2,55 +2,68 @@ import 'package:flutter/material.dart';
 
 import '../core/app_colors.dart';
 import '../core/app_strings.dart';
+import '../core/entitlement.dart';
+import '../core/trial.dart';
 import '../core/app_text_styles.dart';
 import '../core/app_refresh.dart';
 import '../core/strings_123.dart';
 import '../core/strings_124.dart';
 import '../core/strings_128.dart';
+import '../core/strings_130.dart';
 import '../core/ui_copy.dart';
 import '../data/app_storage.dart';
 import '../data/app_analytics.dart';
 import '../data/notification_prompts.dart';
 import '../data/growth_session.dart';
 import '../data/notification_service.dart';
+import '../data/personalisation.dart';
 import '../data/spiritual_days.dart';
+import '../widgets/paywall_sheet.dart';
 import '../widgets/primary_button.dart';
-import '../widgets/settings_row.dart';
+import 'trial_welcome_screen.dart';
 
 /// How the first-run welcome ended.
 enum OnboardingResult { startPraying, seeComplete, skipped }
 
-/// The first-run welcome (1.2.3): three short screens, each skippable.
+/// The first open (1.3.0):
 ///
-/// 1. A prayer for every moment, with exactly what is free. The main
-///    button is "Start praying"; nothing here asks for money.
-/// 2. A prayer for every need. "See Prayer Life Complete" is a quiet link.
-/// 3. Everyday prayer: a gentle morning reminder, explained before iOS asks
-///    for permission, at a time the person can change. "Not now" leaves
-///    every reminder off.
+/// 1. A 30-second guided first prayer, before any offer or question.
+/// 2. Three quick questions: what is on your heart, the preferred time of
+///    day, and the favourite prayer type. Answers stay on the phone.
+/// 3. "When will you pray?": the daily reminder is set at the chosen time,
+///    and the notification permission is asked at that moment.
+/// 4. Only then the existing trial offer (or the upgrade offer when the
+///    trial is not available), which can always be closed.
+///
+/// Every step can be skipped. Skipping before the first prayer never leads
+/// to an offer.
 class OnboardingFlow extends StatefulWidget {
-  const OnboardingFlow({super.key, required this.count});
+  const OnboardingFlow({super.key, required this.count, this.offerTrial});
 
-  /// Every prayer in the book (for the free-tier line).
+  /// Every prayer in the book (kept for callers; no longer shown here).
   final int count;
 
-  static const int pageCount = 3;
+  /// Whether the 7-day trial can be offered (checked before the flow).
+  final bool? offerTrial;
+
+  static const int pageCount = 5;
 
   /// Shown as a full-screen page; system back counts as Skip.
   static Future<OnboardingResult> show(
     BuildContext context, {
     required int count,
+    bool? offerTrial,
   }) async {
     GrowthSession.onboardingVisible = true;
     final OnboardingResult? r;
     try {
       r = await Navigator.of(context).push(
-      MaterialPageRoute<OnboardingResult>(
-        fullscreenDialog: true,
-        settings: const RouteSettings(name: '/onboarding'),
-        builder: (_) => OnboardingFlow(count: count),
-      ),
-    );
+        MaterialPageRoute<OnboardingResult>(
+          fullscreenDialog: true,
+          settings: const RouteSettings(name: '/onboarding'),
+          builder: (_) => OnboardingFlow(count: count, offerTrial: offerTrial),
+        ),
+      );
     } finally {
       GrowthSession.onboardingVisible = false;
     }
@@ -61,22 +74,24 @@ class OnboardingFlow extends StatefulWidget {
   State<OnboardingFlow> createState() => _OnboardingFlowState();
 }
 
-class _OnboardingFlowState extends State<OnboardingFlow> {
-  final PageController _pages = PageController();
-  int _page = 0;
-  TimeOfDay _time =
-      AppStorage.reminderTime ?? NotificationService.defaultReminderTime;
-  bool _busy = false;
+enum _Step { prayer, heart, timeOfDay, prayerType, when }
 
-  @override
-  void dispose() {
-    _pages.dispose();
-    super.dispose();
-  }
+class _OnboardingFlowState extends State<OnboardingFlow> {
+  _Step _step = _Step.prayer;
+  bool _prayed = false;
+  bool _busy = false;
+  bool _finished = false;
+
+  String? _heart;
+  String? _timeOfDay;
+  String? _type;
+  String? _when;
+  TimeOfDay _customTime =
+      AppStorage.reminderTime ?? const TimeOfDay(hour: 20, minute: 0);
 
   void _finish(OnboardingResult r) {
-    // Nothing is switched on by default: only "Remind me" turns on the
-    // morning reminder.
+    if (_finished) return;
+    _finished = true;
     if (AppStorage.dailyOn == null) AppStorage.setDailyOn(false);
     AppAnalytics.trackOnce(
       'onboarding_completed',
@@ -86,43 +101,157 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
     Navigator.of(context).pop(r);
   }
 
-  void _next() {
-    if (MediaQuery.of(context).disableAnimations) {
-      _pages.jumpToPage(_page + 1);
-      return;
+  void _go(_Step s) => setState(() => _step = s);
+
+  /// Skip: after the first prayer the gentle offer may still be shown;
+  /// before it, nothing is offered.
+  Future<void> _skip() async {
+    if (_busy) return;
+    if (_prayed) {
+      await _offerThenFinish(OnboardingResult.skipped);
+    } else {
+      NotificationPrompts.recordOnboardingChoice(
+        wantsReminder: NotificationPrompts.reminderOptedInAtOnboarding,
+      );
+      _finish(OnboardingResult.skipped);
     }
-    _pages.nextPage(
-      duration: const Duration(milliseconds: 280),
-      curve: Curves.easeOut,
-    );
   }
 
-  Future<void> _pickTime() async {
+  void _prayWithMe() {
+    if (_prayed) return;
+    SpiritualDays.record(DateTime.now());
+    Personalisation.setFirstPrayerDone();
+    setState(() => _prayed = true);
+  }
+
+  void _chooseHeart(String v) {
+    Personalisation.setHeart(v);
+    _heart = v;
+    _go(_Step.timeOfDay);
+  }
+
+  void _chooseTimeOfDay(String v) {
+    Personalisation.setTimeOfDay(v);
+    _timeOfDay = v;
+    _when ??= Personalisation.suggestedWhen(v);
+    _go(_Step.prayerType);
+  }
+
+  void _chooseType(String v) {
+    Personalisation.setPrayerType(v);
+    _type = v;
+    _go(_Step.when);
+  }
+
+  Future<void> _chooseCustomTime() async {
     final TimeOfDay? t = await showTimePicker(
       context: context,
-      initialTime: _time,
+      initialTime: _customTime,
     );
-    if (t != null && mounted) setState(() => _time = t);
+    if (!mounted) return;
+    setState(() {
+      if (t != null) _customTime = t;
+      _when = 'custom';
+    });
   }
 
-  /// Saves the chosen time only. Onboarding never shows the iOS permission
-  /// dialog: the reminder invitation comes later, after a prayer has been
-  /// marked prayed, and only a tap there asks iOS.
-  Future<void> _remind() async {
-    if (_busy) return;
+  TimeOfDay get _chosenTime => _when == 'custom' || _when == null
+      ? _customTime
+      : Personalisation.prayWhenTimes[_when]!;
+
+  String get _pledge {
+    switch (_when) {
+      case 'breakfast':
+        return S130.t('pledge_breakfast');
+      case 'lunch':
+        return S130.t('pledge_lunch');
+      case 'bed':
+        return S130.t('pledge_bed');
+      default:
+        return S130.t('pledge_custom', <Object>[
+          AppStrings.timeLabel(_customTime.hour, _customTime.minute),
+        ]);
+    }
+  }
+
+  /// Saves the chosen time as the daily reminder and asks for notification
+  /// permission now, from this tap.
+  Future<void> _saveWhen() async {
+    if (_busy || _when == null) return;
     setState(() => _busy = true);
-    AppStorage.setReminderTime(_time);
+    Personalisation.setPrayWhen(_when!);
+    AppStorage.setReminderTime(_chosenTime);
     NotificationPrompts.recordOnboardingChoice(wantsReminder: true);
-    AppStorage.setDailyOn(false);
+    final NotificationService n = NotificationService.instance;
+    NotificationPrompts.recordRequestShown(
+      NotificationPromptPlacement.firstLaunch,
+    );
+    bool granted = false;
+    try {
+      granted = await n.requestPermission();
+    } catch (_) {
+      granted = false;
+    }
+    NotificationPrompts.recordOutcome(
+      placement: NotificationPromptPlacement.firstLaunch,
+      accepted: granted,
+    );
+    AppStorage.setDailyOn(granted);
+    if (granted) {
+      try {
+        await n.reschedule();
+      } catch (_) {
+        // The schedule is rebuilt on the next launch or day change.
+      }
+    }
     if (!mounted) return;
     setState(() => _busy = false);
-    _finish(OnboardingResult.startPraying);
+    await _offerThenFinish(OnboardingResult.startPraying);
   }
 
-  void _notNow() {
+  Future<void> _notNow() async {
+    if (_busy) return;
+    if (_when != null) {
+      Personalisation.setPrayWhen(_when!);
+      AppStorage.setReminderTime(_chosenTime);
+    }
     NotificationPrompts.recordOnboardingChoice(wantsReminder: false);
     AppStorage.setDailyOn(false);
-    _finish(OnboardingResult.startPraying);
+    await _offerThenFinish(OnboardingResult.startPraying);
+  }
+
+  /// The existing trial offer, or the upgrade offer when the trial cannot
+  /// be offered. Shown only after the first prayer, and skippable.
+  Future<void> _offerThenFinish(OnboardingResult r) async {
+    if (_prayed && mounted && !Entitlement.instance.isComplete) {
+      if (widget.offerTrial ?? await TrialWelcomeScreen.shouldOffer()) {
+        if (!mounted) return;
+        await TrialWelcomeScreen.show(context);
+      } else if (mounted && await _upgradeDue()) {
+        if (!mounted) return;
+        await PaywallSheet.show(context);
+      }
+    }
+    if (!mounted) return;
+    _finish(r);
+  }
+
+  Future<bool> _upgradeDue() async {
+    // Only when the trial was never offered on this device, so nobody sees
+    // two offers in a row.
+    if (Trial.instance.offerSeen) return false;
+    if (AppStorage.getFlag(_upgradeOfferedKey)) return false;
+    AppStorage.setFlag(_upgradeOfferedKey, true);
+    return true;
+  }
+
+  static const String _upgradeOfferedKey = 'cpl_onb_upgrade_offered_v1';
+
+  void _chooseLanguage(String code) {
+    if (UiCopy.code == code && AppStorage.uiLanguage == code) return;
+    AppStorage.setUiLanguage(code);
+    AppRefresh.bump();
+    setState(() {});
   }
 
   Widget _quiet(String label, VoidCallback onTap, {required Key key}) {
@@ -140,153 +269,186 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
     );
   }
 
-  /// 1.2.4: the app language, chosen on the first screen. Saved the same
-  /// way as Settings > Language, and the whole app switches at once.
-  void _chooseLanguage(String code) {
-    if (UiCopy.code == code && AppStorage.uiLanguage == code) return;
-    AppStorage.setUiLanguage(code);
-    AppRefresh.bump();
-    setState(() {});
-  }
-
-  /// 1.2.3: the first screen is a short prayer and the first candle in
-  /// the Candle sanctuary, before Prayer Life Complete is ever mentioned.
-  bool _lit = false;
-
-  void _lightFirstCandle() {
-    if (_lit) return;
-    SpiritualDays.record(DateTime.now());
-    setState(() => _lit = true);
-  }
-
-  Widget _firstPrayer() => Column(
-    crossAxisAlignment: CrossAxisAlignment.start,
-    children: <Widget>[
-      _LanguagePicker(selected: UiCopy.code, onSelected: _chooseLanguage),
-      const SizedBox(height: AppSpacing.gap16),
-      Container(
-        key: const Key('onboarding-prayer'),
-        width: double.infinity,
-        padding: const EdgeInsets.all(AppSpacing.gap16),
-        decoration: BoxDecoration(
-          border: Border.all(color: AppColors.hairline),
-          borderRadius: BorderRadius.circular(AppSpacing.radiusCard),
-        ),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: <Widget>[
-            Text(
-              S128.t('obPrayerName').toUpperCase(),
-              style: AppTextStyles.label.copyWith(color: AppColors.gilt),
-            ),
-            const SizedBox(height: AppSpacing.gap8),
-            Text(S128.t('obPrayer'), style: AppTextStyles.prayerBody),
-          ],
-        ),
-      ),
-      if (_lit) ...<Widget>[
-        const SizedBox(height: AppSpacing.gap16),
-        Row(
-          key: const Key('onboarding-lit'),
-          children: <Widget>[
-            const _FirstCandle(),
-            const SizedBox(width: AppSpacing.gap12),
-            Expanded(
-              child: Text(S128.t('obLit'), style: AppTextStyles.body),
-            ),
-          ],
-        ),
-      ],
-    ],
-  );
-
-  Widget _page1() => _Page(
+  Widget _prayerStep() => _Page(
     key: const Key('onboarding-page-1'),
     icon: Icons.wb_sunny_outlined,
-    title: S128.t('obFirstTitle'),
-    body: S128.t('obFirstBody'),
-    extra: _firstPrayer(),
+    eyebrow: S130.t('firstEyebrow'),
+    title: S130.t('firstTitle'),
+    body: S130.t('firstBody'),
+    extra: Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: <Widget>[
+        _LanguagePicker(selected: UiCopy.code, onSelected: _chooseLanguage),
+        const SizedBox(height: AppSpacing.gap16),
+        Container(
+          key: const Key('onboarding-prayer'),
+          width: double.infinity,
+          padding: const EdgeInsets.all(AppSpacing.gap16),
+          decoration: BoxDecoration(
+            border: Border.all(color: AppColors.hairline),
+            borderRadius: BorderRadius.circular(AppSpacing.radiusCard),
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: <Widget>[
+              Text(
+                S128.t('obPrayerName').toUpperCase(),
+                style: AppTextStyles.label.copyWith(color: AppColors.gilt),
+              ),
+              const SizedBox(height: AppSpacing.gap8),
+              Text(S128.t('obPrayer'), style: AppTextStyles.prayerBody),
+            ],
+          ),
+        ),
+        if (_prayed) ...<Widget>[
+          const SizedBox(height: AppSpacing.gap16),
+          Row(
+            key: const Key('onboarding-lit'),
+            children: <Widget>[
+              const _FirstCandle(),
+              const SizedBox(width: AppSpacing.gap12),
+              Expanded(
+                child: Text(
+                  '${S130.t('prayedThanks')} ${S128.t('obLit')}',
+                  style: AppTextStyles.body,
+                ),
+              ),
+            ],
+          ),
+        ],
+      ],
+    ),
     actions: <Widget>[
-      if (!_lit)
+      if (!_prayed)
         PrimaryButton(
-          key: const Key('onboarding-light'),
+          key: const Key('onboarding-pray'),
           expand: true,
-          label: S128.t('obLight'),
-          onPressed: _lightFirstCandle,
+          label: S130.t('prayWithMe'),
+          onPressed: _prayWithMe,
         )
       else
         PrimaryButton(
           key: const Key('onboarding-continue'),
           expand: true,
-          label: S128.t('obContinue'),
-          onPressed: _next,
+          label: S130.t('continueLabel'),
+          onPressed: () => _go(_Step.heart),
         ),
-      _quiet(S123.t('obNext'), _next, key: const Key('onboarding-next-1')),
     ],
   );
 
-  Widget _page2() => _Page(
-    key: const Key('onboarding-page-2'),
-    icon: Icons.menu_book_outlined,
-    title: S123.t('ob2Title'),
-    body: S123.t('ob2Body'),
-    extra: Text(
-      AppStrings.onboardBody(widget.count),
-      key: const Key('onboarding-free'),
-      style: AppTextStyles.secondary,
+  Widget _question({
+    required Key key,
+    required IconData icon,
+    required String title,
+    String? body,
+    required List<String> options,
+    required String prefix,
+    required String? selected,
+    required ValueChanged<String> onChoose,
+    required int step,
+  }) => _Page(
+    key: key,
+    icon: icon,
+    eyebrow: S130.t('stepOf', <Object>[step, 3]),
+    title: title,
+    body: body,
+    extra: Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: <Widget>[
+        for (final String o in options)
+          _Choice(
+            key: Key('onboarding-$prefix-$o'),
+            label: S130.t('${prefix}_$o'),
+            selected: selected == o,
+            onTap: () => onChoose(o),
+          ),
+      ],
     ),
-    actions: <Widget>[
-      PrimaryButton(
-        key: const Key('onboarding-next-2'),
-        expand: true,
-        label: S123.t('obNext'),
-        onPressed: _next,
-      ),
-      _quiet(
-        AppStrings.onboardStart,
-        () => _finish(OnboardingResult.startPraying),
-        key: const Key('onboarding-start'),
-      ),
-      _quiet(
-        AppStrings.onboardSee,
-        () => _finish(OnboardingResult.seeComplete),
-        key: const Key('onboarding-see'),
-      ),
-    ],
+    actions: const <Widget>[],
   );
 
-  Widget _page3() => _Page(
-    key: const Key('onboarding-page-3'),
+  Widget _whenStep() => _Page(
+    key: const Key('onboarding-when'),
     icon: Icons.notifications_none,
-    title: S123.t('ob3Title'),
-    body: S123.t('ob3Body'),
+    title: S130.t('whenTitle'),
+    body: S130.t('whenBody'),
     bodyKey: const Key('onboarding-reminder-explainer'),
-    extra: SettingsRow(
-      AppStrings.rowReminder,
-      key: const Key('onboarding-time'),
-      onTap: _pickTime,
-      trailing: SettingsValue(
-        AppStrings.timeLabel(_time.hour, _time.minute),
-        chevron: true,
-      ),
+    extra: Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: <Widget>[
+        for (final String o in Personalisation.prayWhens)
+          _Choice(
+            key: Key('onboarding-when-$o'),
+            label: o == 'custom' && _when == 'custom'
+                ? '${S130.t('when_custom')} · ${AppStrings.timeLabel(_customTime.hour, _customTime.minute)}'
+                : S130.t('when_$o'),
+            selected: _when == o,
+            onTap: o == 'custom'
+                ? _chooseCustomTime
+                : () => setState(() => _when = o),
+          ),
+        if (_when != null) ...<Widget>[
+          const SizedBox(height: AppSpacing.gap8),
+          Text(
+            _pledge,
+            key: const Key('onboarding-pledge'),
+            style: AppTextStyles.body.copyWith(color: AppColors.gilt),
+          ),
+        ],
+      ],
     ),
     actions: <Widget>[
       PrimaryButton(
         key: const Key('onboarding-remind'),
         expand: true,
-        label: S123.t('obRemindYes'),
-        onPressed: _busy ? null : _remind,
+        label: S130.t('saveTime'),
+        onPressed: _when == null || _busy ? null : _saveWhen,
       ),
-      _quiet(
-        AppStrings.prePromptNo,
-        _notNow,
-        key: const Key('onboarding-not-now'),
-      ),
+      _quiet(S130.t('notNow'), _notNow, key: const Key('onboarding-not-now')),
     ],
   );
 
   @override
   Widget build(BuildContext context) {
+    // Keep the stored answers in view if the person steps back.
+    _heart ??= Personalisation.heart;
+    _timeOfDay ??= Personalisation.timeOfDay;
+    _type ??= Personalisation.prayerType;
+    final Widget page = switch (_step) {
+      _Step.prayer => _prayerStep(),
+      _Step.heart => _question(
+        key: const Key('onboarding-heart'),
+        icon: Icons.favorite_border,
+        title: S130.t('heartTitle'),
+        body: S130.t('heartBody'),
+        options: Personalisation.hearts,
+        prefix: 'heart',
+        selected: _heart,
+        onChoose: _chooseHeart,
+        step: 1,
+      ),
+      _Step.timeOfDay => _question(
+        key: const Key('onboarding-time-of-day'),
+        icon: Icons.schedule,
+        title: S130.t('timeTitle'),
+        options: Personalisation.timesOfDay,
+        prefix: 'time',
+        selected: _timeOfDay,
+        onChoose: _chooseTimeOfDay,
+        step: 2,
+      ),
+      _Step.prayerType => _question(
+        key: const Key('onboarding-prayer-type'),
+        icon: Icons.menu_book_outlined,
+        title: S130.t('typeTitle'),
+        options: Personalisation.prayerTypes,
+        prefix: 'type',
+        selected: _type,
+        onChoose: _chooseType,
+        step: 3,
+      ),
+      _Step.when => _whenStep(),
+    };
     return Scaffold(
       key: const Key('onboarding'),
       backgroundColor: AppColors.paper,
@@ -301,7 +463,7 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
                 ),
                 child: TextButton(
                   key: const Key('onboarding-skip'),
-                  onPressed: () => _finish(OnboardingResult.skipped),
+                  onPressed: _skip,
                   style: TextButton.styleFrom(minimumSize: const Size(48, 48)),
                   child: Text(
                     S123.t('obSkip'),
@@ -313,15 +475,67 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
               ),
             ),
             Expanded(
-              child: PageView(
-                controller: _pages,
-                onPageChanged: (int p) => setState(() => _page = p),
-                children: <Widget>[_page1(), _page2(), _page3()],
+              child: AnimatedSwitcher(
+                duration: MediaQuery.of(context).disableAnimations
+                    ? Duration.zero
+                    : const Duration(milliseconds: 220),
+                child: page,
               ),
             ),
-            _Dots(index: _page, count: OnboardingFlow.pageCount),
+            _Dots(index: _step.index, count: _Step.values.length),
             const SizedBox(height: AppSpacing.gap16),
           ],
+        ),
+      ),
+    );
+  }
+}
+
+class _Choice extends StatelessWidget {
+  const _Choice({
+    super.key,
+    required this.label,
+    required this.selected,
+    required this.onTap,
+  });
+
+  final String label;
+  final bool selected;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final BorderRadius radius = BorderRadius.circular(AppSpacing.radiusCard);
+    return Padding(
+      padding: const EdgeInsets.only(bottom: AppSpacing.gap8),
+      child: Semantics(
+        button: true,
+        selected: selected,
+        child: Material(
+          color: Colors.transparent,
+          shape: RoundedRectangleBorder(
+            borderRadius: radius,
+            side: BorderSide(
+              color: selected ? AppColors.gilt : AppColors.hairline,
+            ),
+          ),
+          child: InkWell(
+            onTap: onTap,
+            borderRadius: radius,
+            child: ConstrainedBox(
+              constraints: const BoxConstraints(minHeight: 52),
+              child: Padding(
+                padding: const EdgeInsets.symmetric(
+                  horizontal: AppSpacing.gap16,
+                  vertical: AppSpacing.gap12,
+                ),
+                child: Align(
+                  alignment: Alignment.centerLeft,
+                  child: Text(label, style: AppTextStyles.body),
+                ),
+              ),
+            ),
+          ),
         ),
       ),
     );
@@ -333,15 +547,17 @@ class _Page extends StatelessWidget {
     super.key,
     required this.icon,
     required this.title,
-    required this.body,
     required this.actions,
+    this.eyebrow,
+    this.body,
     this.bodyKey,
     this.extra,
   });
 
   final IconData icon;
+  final String? eyebrow;
   final String title;
-  final String body;
+  final String? body;
   final Key? bodyKey;
   final Widget? extra;
   final List<Widget> actions;
@@ -366,9 +582,20 @@ class _Page extends StatelessWidget {
                       const SizedBox(height: AppSpacing.gap24),
                       Icon(icon, size: 32, color: AppColors.gilt),
                       const SizedBox(height: AppSpacing.gap16),
+                      if (eyebrow != null) ...<Widget>[
+                        Text(
+                          eyebrow!.toUpperCase(),
+                          style: AppTextStyles.label.copyWith(
+                            color: AppColors.greyWarm,
+                          ),
+                        ),
+                        const SizedBox(height: AppSpacing.gap8),
+                      ],
                       Text(title, style: AppTextStyles.title),
-                      const SizedBox(height: AppSpacing.gap12),
-                      Text(body, key: bodyKey, style: AppTextStyles.body),
+                      if (body != null) ...<Widget>[
+                        const SizedBox(height: AppSpacing.gap12),
+                        Text(body!, key: bodyKey, style: AppTextStyles.body),
+                      ],
                       if (extra != null) ...<Widget>[
                         const SizedBox(height: AppSpacing.gap16),
                         extra!,
@@ -379,9 +606,7 @@ class _Page extends StatelessWidget {
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: <Widget>[
                       const SizedBox(height: AppSpacing.gap24),
-                      actions.first,
-                      const SizedBox(height: AppSpacing.gap8),
-                      ...actions.skip(1),
+                      ...actions,
                       const SizedBox(height: AppSpacing.gap8),
                     ],
                   ),
@@ -389,6 +614,64 @@ class _Page extends StatelessWidget {
               ),
             ),
           ),
+    );
+  }
+}
+
+class _Dots extends StatelessWidget {
+  const _Dots({required this.index, required this.count});
+
+  final int index;
+  final int count;
+
+  @override
+  Widget build(BuildContext context) {
+    return Semantics(
+      label: S123.t('obPage', <Object>[index + 1, count]),
+      child: ExcludeSemantics(
+        child: Row(
+          key: const Key('onboarding-dots'),
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: <Widget>[
+            for (int i = 0; i < count; i++)
+              Container(
+                width: 6,
+                height: 6,
+                margin: const EdgeInsets.symmetric(horizontal: 4),
+                decoration: BoxDecoration(
+                  shape: BoxShape.circle,
+                  color: i == index ? AppColors.gilt : AppColors.hairline,
+                ),
+              ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// A small lit candle, drawn quietly in the app's colours.
+class _FirstCandle extends StatelessWidget {
+  const _FirstCandle();
+
+  @override
+  Widget build(BuildContext context) {
+    return ExcludeSemantics(
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: <Widget>[
+          Icon(Icons.local_fire_department, size: 22, color: AppColors.gilt),
+          Container(
+            width: 10,
+            height: 26,
+            decoration: BoxDecoration(
+              color: AppColors.paper,
+              border: Border.all(color: AppColors.hairline),
+              borderRadius: BorderRadius.circular(2),
+            ),
+          ),
+        ],
+      ),
     );
   }
 }
@@ -450,64 +733,6 @@ class _LanguagePicker extends StatelessWidget {
                   ),
                 ),
             ],
-          ),
-        ],
-      ),
-    );
-  }
-}
-
-class _Dots extends StatelessWidget {
-  const _Dots({required this.index, required this.count});
-
-  final int index;
-  final int count;
-
-  @override
-  Widget build(BuildContext context) {
-    return Semantics(
-      label: S123.t('obPage', <Object>[index + 1, count]),
-      child: ExcludeSemantics(
-        child: Row(
-          key: const Key('onboarding-dots'),
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: <Widget>[
-            for (int i = 0; i < count; i++)
-              Container(
-                width: 6,
-                height: 6,
-                margin: const EdgeInsets.symmetric(horizontal: 4),
-                decoration: BoxDecoration(
-                  shape: BoxShape.circle,
-                  color: i == index ? AppColors.gilt : AppColors.hairline,
-                ),
-              ),
-          ],
-        ),
-      ),
-    );
-  }
-}
-
-/// A small lit candle, drawn quietly in the app's colours.
-class _FirstCandle extends StatelessWidget {
-  const _FirstCandle();
-
-  @override
-  Widget build(BuildContext context) {
-    return ExcludeSemantics(
-      child: Column(
-        mainAxisSize: MainAxisSize.min,
-        children: <Widget>[
-          Icon(Icons.local_fire_department, size: 22, color: AppColors.gilt),
-          Container(
-            width: 10,
-            height: 26,
-            decoration: BoxDecoration(
-              color: AppColors.paper,
-              border: Border.all(color: AppColors.hairline),
-              borderRadius: BorderRadius.circular(2),
-            ),
           ),
         ],
       ),
