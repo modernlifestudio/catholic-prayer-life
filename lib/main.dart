@@ -1,4 +1,6 @@
 import 'screens/prayer_year_screen.dart';
+import 'data/guided_audio.dart';
+import 'screens/guided_audio_screen.dart';
 import 'screens/holy_hour_screen.dart';
 import 'screens/divine_mercy_screen.dart';
 import 'screens/prayer_collections_screen.dart';
@@ -67,6 +69,7 @@ import 'v12/screenshot_hook.dart';
 import 'screens/examen_screen.dart';
 import 'screens/learn_prayers_screen.dart';
 import 'screens/custom_routines_screen.dart';
+import 'screens/send_candle_screen.dart';
 
 final GlobalKey<NavigatorState> navigatorKey = GlobalKey<NavigatorState>();
 
@@ -353,6 +356,14 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
           'holy-hour' => HolyHourScreen.route(),
           'divine-mercy' => DivineMercyScreen.route(),
           'collections' => PrayerCollectionsScreen.route(),
+          'audio' => GuidedAudioScreen.route(),
+          'audio/rosary' => GuidedAudioPlayerScreen.route(
+            GuidedAudioKind.rosary,
+          ),
+          'audio/night-prayer' => GuidedAudioPlayerScreen.route(
+            GuidedAudioKind.nightPrayer,
+          ),
+          'audio/sleep' => GuidedAudioPlayerScreen.route(GuidedAudioKind.sleep),
           'my-routines' => CustomRoutinesScreen.route(),
           String slug when slug.startsWith('my-routines/') =>
             CustomRoutinePlayerRoute.route(slug.substring('my-routines/'.length)),
@@ -394,6 +405,8 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
         return RosaryScreen.route();
       case LinkKind.prayWithMe:
         return PrayWithMeScreen.route();
+      case LinkKind.receivedCandle:
+        return ReceivedCandleScreen.route(link.slug);
       case LinkKind.paywall:
         return PaywallLinkScreen.route();
       case LinkKind.novenaCircle:
@@ -447,6 +460,7 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
       case LinkKind.paywall:
       case LinkKind.saint:
       case LinkKind.novenaCircle:
+      case LinkKind.receivedCandle:
         break;
     }
   }

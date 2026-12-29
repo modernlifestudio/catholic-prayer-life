@@ -1,5 +1,6 @@
 import '../models/section.dart';
 import '../novenas/novena_catalogue.dart';
+import 'candle_links.dart';
 import 'prayer_repository.dart';
 
 enum LinkKind {
@@ -23,6 +24,7 @@ enum LinkKind {
   paywall,
   novenaCircle,
   saint,
+  receivedCandle,
 }
 
 /// A parsed app link, e.g. catholicprayerlife://need/healing.
@@ -129,6 +131,16 @@ class DeepLinks {
   static DeepLink? parseUri(Uri uri) {
     final DeepLink? circle = _circle(uri, _segments(uri));
     if (circle != null) return circle;
+    if (CandleLinks.isCandlePath(uri)) {
+      if (CandleLinks.decode(uri) == null) {
+        return const DeepLink(LinkKind.receivedCandle);
+      }
+      final String query = uri.query;
+      return DeepLink(
+        LinkKind.receivedCandle,
+        query.isEmpty ? '4' : query.substring(2),
+      );
+    }
     final String s = uri.scheme.toLowerCase();
     List<String> segments;
     if (s == scheme) {
@@ -210,6 +222,17 @@ class DeepLinks {
       case 'my-routines':
         if (seg.length >= 2) return DeepLink(LinkKind.page, 'my-routines/${seg[1]}');
         return const DeepLink(LinkKind.page, 'my-routines');
+      // Guided audio (Complete): audio, audio/rosary, audio/night-prayer,
+      // audio/sleep.
+      case 'audio':
+        if (seg.length == 1) return const DeepLink(LinkKind.page, 'audio');
+        if (seg.length == 2 &&
+            (seg[1] == 'rosary' ||
+                seg[1] == 'night-prayer' ||
+                seg[1] == 'sleep')) {
+          return DeepLink(LinkKind.page, 'audio/${seg[1]}');
+        }
+        return null;
       case 'church':
       case 'moment':
       case 'routine':
