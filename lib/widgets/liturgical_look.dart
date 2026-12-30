@@ -343,23 +343,62 @@ class ChainLegend extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Row(
-      children: <Widget>[
-        for (int i = 0; i < labels.length; i++) ...<Widget>[
-          if (i > 0) const SizedBox(width: 14),
-          _dot(i),
-          const SizedBox(width: 5),
-          Flexible(
-            child: Text(
-              labels[i],
-              maxLines: 1,
-              overflow: TextOverflow.ellipsis,
-              style: LookText.style(11.5, color: palette.muted),
+    final TextStyle style = LookText.style(11.5, color: palette.muted);
+    return LayoutBuilder(
+      builder: (BuildContext context, BoxConstraints c) {
+        final TextScaler scaler = MediaQuery.textScalerOf(context);
+        double measure(String text) {
+          final TextPainter painter = TextPainter(
+            text: TextSpan(
+              text: text,
+              style: DefaultTextStyle.of(context).style.merge(style),
             ),
-          ),
-        ],
-        if (trailing != null) ...<Widget>[const Spacer(), trailing!],
-      ],
+            textDirection: Directionality.of(context),
+            textScaler: scaler,
+            maxLines: 1,
+          )..layout();
+          final double width = painter.width;
+          painter.dispose();
+          return width;
+        }
+
+        double needed = 0;
+        for (int i = 0; i < labels.length; i++) {
+          needed += 14 + measure(labels[i]) + (i > 0 ? 14 : 0);
+        }
+        final Widget? trail = trailing;
+        if (trail is Text) needed += 8 + measure(trail.data ?? '');
+        if (needed <= c.maxWidth) {
+          return Row(
+            children: <Widget>[
+              for (int i = 0; i < labels.length; i++) ...<Widget>[
+                if (i > 0) const SizedBox(width: 14),
+                _dot(i),
+                const SizedBox(width: 5),
+                Text(labels[i], style: style),
+              ],
+              if (trail != null) ...<Widget>[const Spacer(), trail],
+            ],
+          );
+        }
+        return Wrap(
+          spacing: 14,
+          runSpacing: 4,
+          crossAxisAlignment: WrapCrossAlignment.center,
+          children: <Widget>[
+            for (int i = 0; i < labels.length; i++)
+              Row(
+                mainAxisSize: MainAxisSize.min,
+                children: <Widget>[
+                  _dot(i),
+                  const SizedBox(width: 5),
+                  Flexible(child: Text(labels[i], style: style)),
+                ],
+              ),
+            ?trail,
+          ],
+        );
+      },
     );
   }
 }

@@ -357,7 +357,7 @@ void main() {
         tester
             .widget<Text>(find.byKey(const Key('prayer-chain-headline')))
             .data,
-        '2 days of prayer',
+        '2 days',
       );
       await tester.tap(find.byKey(const Key('journey-mark-prayed')));
       await tester.pumpAndSettle();
