@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../core/app_colors.dart';
 import '../core/app_text_styles.dart';
+import 'liturgical_look.dart';
 
 class AppSwitch extends StatelessWidget {
   const AppSwitch({super.key, required this.value, required this.onChanged});
@@ -13,6 +14,7 @@ class AppSwitch extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final look = LookScope.maybeOf(context);
     return Semantics(
       toggled: value,
       child: GestureDetector(
@@ -29,7 +31,9 @@ class AppSwitch extends StatelessWidget {
               height: AppSpacing.switchTrackHeight,
               padding: const EdgeInsets.all(AppSpacing.switchThumbInset),
               decoration: BoxDecoration(
-                color: value ? AppColors.seasonOrdinary : AppColors.hairline,
+                color: value
+                    ? (look?.accent ?? AppColors.seasonOrdinary)
+                    : (look?.line ?? AppColors.hairline),
                 borderRadius: BorderRadius.circular(AppSpacing.switchRadius),
               ),
               child: AnimatedAlign(
@@ -40,7 +44,9 @@ class AppSwitch extends StatelessWidget {
                   width: AppSpacing.switchThumbSize,
                   height: AppSpacing.switchThumbSize,
                   decoration: BoxDecoration(
-                    color: AppColors.paper,
+                    color: look == null
+                        ? AppColors.paper
+                        : (value ? look.card : look.muted),
                     shape: BoxShape.circle,
                   ),
                 ),

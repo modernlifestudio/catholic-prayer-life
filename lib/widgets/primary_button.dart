@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../core/app_colors.dart';
 import '../core/app_text_styles.dart';
+import 'liturgical_look.dart';
 
 class PrimaryButton extends StatelessWidget {
   const PrimaryButton({
@@ -23,6 +24,17 @@ class PrimaryButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final look = LookScope.maybeOf(context);
+    if (look != null) {
+      return LookButton(
+        palette: look,
+        label: label,
+        onPressed: onPressed,
+        icon: icon,
+        quiet: quiet,
+        height: large ? 56 : 48,
+      );
+    }
     final bool enabled = onPressed != null;
     final Color foreground = quiet
         ? (enabled ? AppColors.ink : AppColors.greyWarm)

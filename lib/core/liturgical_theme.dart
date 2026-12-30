@@ -65,6 +65,10 @@ class LiturgicalPalette {
   final Color idleLine;
 
   Color get beadMid => accent;
+
+  /// Quiet destructive actions, such as ending a journey.
+  Color get destructive =>
+      dark ? const Color(0xFFE39A92) : const Color(0xFF9A4E47);
 }
 
 class LiturgicalTheme {

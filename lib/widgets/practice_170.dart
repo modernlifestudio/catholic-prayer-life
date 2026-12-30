@@ -8,6 +8,7 @@ import '../core/s12.dart';
 import '../core/strings_170.dart';
 import '../core/ui_copy.dart';
 import 'practice_common.dart';
+import 'liturgical_look.dart';
 
 /// Shows [child] only while Complete is unlocked, including when the screen
 /// is opened by a deep link or a subscription ends.
@@ -199,40 +200,72 @@ class Entry170 extends StatelessWidget {
   final bool locked;
 
   @override
-  Widget build(BuildContext context) => InkWell(
-    onTap: onTap,
-    child: Container(
-      width: double.infinity,
-      constraints: const BoxConstraints(minHeight: 52),
-      padding: const EdgeInsets.symmetric(vertical: AppSpacing.gap12),
-      decoration: BoxDecoration(
-        border: Border(bottom: BorderSide(color: AppColors.hairline)),
-      ),
-      child: Row(
-        children: <Widget>[
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: <Widget>[
-                Text(title, style: AppTextStyles.heading),
-                if (subtitle != null && subtitle!.isNotEmpty)
-                  Text(
-                    subtitle!,
-                    style: AppTextStyles.label.copyWith(
-                      color: AppColors.greyWarm,
-                    ),
-                  ),
-              ],
+  Widget build(BuildContext context) {
+    final look = LookScope.maybeOf(context);
+    if (look != null) {
+      final LookStyles styles = LookStyles(look);
+      return LookCard(
+        palette: look,
+        onTap: onTap,
+        child: Row(
+          children: <Widget>[
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: <Widget>[
+                  Text(title, style: styles.heading),
+                  if (subtitle != null && subtitle!.isNotEmpty) ...<Widget>[
+                    const SizedBox(height: 4),
+                    Text(subtitle!, style: styles.secondary),
+                  ],
+                ],
+              ),
             ),
-          ),
-          const SizedBox(width: AppSpacing.gap8),
-          Icon(
-            locked ? Icons.lock_outline : Icons.chevron_right,
-            size: 18,
-            color: locked ? AppColors.gilt : AppColors.greyWarm,
-          ),
-        ],
+            const SizedBox(width: 8),
+            Icon(
+              locked ? Icons.lock_outline : Icons.chevron_right,
+              size: 20,
+              color: locked ? look.accent : look.muted,
+            ),
+          ],
+        ),
+      );
+    }
+    return InkWell(
+      onTap: onTap,
+      child: Container(
+        width: double.infinity,
+        constraints: const BoxConstraints(minHeight: 52),
+        padding: const EdgeInsets.symmetric(vertical: AppSpacing.gap12),
+        decoration: BoxDecoration(
+          border: Border(bottom: BorderSide(color: AppColors.hairline)),
+        ),
+        child: Row(
+          children: <Widget>[
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: <Widget>[
+                  Text(title, style: AppTextStyles.heading),
+                  if (subtitle != null && subtitle!.isNotEmpty)
+                    Text(
+                      subtitle!,
+                      style: AppTextStyles.label.copyWith(
+                        color: AppColors.greyWarm,
+                      ),
+                    ),
+                ],
+              ),
+            ),
+            const SizedBox(width: AppSpacing.gap8),
+            Icon(
+              locked ? Icons.lock_outline : Icons.chevron_right,
+              size: 18,
+              color: locked ? AppColors.gilt : AppColors.greyWarm,
+            ),
+          ],
+        ),
       ),
-    ),
-  );
+    );
+  }
 }

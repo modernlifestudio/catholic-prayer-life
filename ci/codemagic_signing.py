@@ -304,7 +304,7 @@ def verify(check):
         info = plistlib.loads(info_path.read_bytes())
         assert info.get("CFBundleIdentifier") == bundle, f"{target}: wrong bundle identifier"
         assert info.get("CFBundleShortVersionString") == "1.7.1", f"{target}: wrong version"
-        assert str(info.get("CFBundleVersion")) == "35", f"{target}: wrong build number"
+        assert str(info.get("CFBundleVersion")) == "36", f"{target}: wrong build number"
         check_profile((b / "embedded.mobileprovision").read_bytes(), target)
 
         ent = subprocess.run(["codesign", "-d", "--entitlements", "-", "--xml", str(b)], capture_output=True, check=True).stdout
@@ -337,7 +337,7 @@ def verify(check):
             assert e.get("keychain-access-groups") == [f"{TEAM}.{BUNDLE}.shared"]
         elif target == "PrayerLifeWatch":
             assert info.get("WKCompanionAppBundleIdentifier") == BUNDLE
-        print(f"Verified {bundle} 1.7.1 (35)")
+        print(f"Verified {bundle} 1.7.1 (36)")
     print("Signed IPA verified")
 
 

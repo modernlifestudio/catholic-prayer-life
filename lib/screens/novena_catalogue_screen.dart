@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
-import '../core/app_colors.dart';
-import '../core/app_text_styles.dart';
+import '../core/liturgical_theme.dart';
+import '../widgets/liturgical_look.dart';
 import '../core/day_clock.dart';
 import '../core/day_math.dart';
 import '../core/journey_text.dart';
@@ -15,6 +15,7 @@ import '../novenas/novena_strings.dart';
 import '../widgets/app_card.dart';
 import '../widgets/eyebrow_label.dart';
 import 'journey_screen.dart';
+import '../widgets/app_switch.dart';
 
 class NovenaCatalogueScreen extends StatefulWidget {
   const NovenaCatalogueScreen({super.key});
@@ -29,107 +30,131 @@ class NovenaCatalogueScreen extends StatefulWidget {
 }
 
 class _NovenaCatalogueScreenState extends State<NovenaCatalogueScreen> {
+  LiturgicalPalette get _p =>
+      LiturgicalTheme.paletteFor(DayClock.instance.now());
+  LookStyles get _s => LookStyles(_p);
   bool _byFeast = false;
   String? _intention;
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      backgroundColor: AppColors.paper,
-      appBar: AppBar(
-        backgroundColor: AppColors.paper,
-        foregroundColor: AppColors.ink,
-        elevation: 0,
-        scrolledUnderElevation: 0,
-        title: Text(NovenaStrings.t('catalogue')),
-      ),
-      body: SafeArea(
-        child: Center(
-          child: ConstrainedBox(
-            constraints: const BoxConstraints(maxWidth: 640),
-            child: ListenableBuilder(
-              listenable: Listenable.merge(<Listenable>[
-                Journeys.changes,
-                DayClock.instance.tick,
-              ]),
-              builder: (BuildContext context, _) {
-                final DateTime now = DayClock.instance.now();
-                final List<NovenaEntry> list = _byFeast
-                    ? NovenaCatalogue.byFeast(now)
-                    : <NovenaEntry>[
-                        for (final NovenaEntry n in NovenaCatalogue.entries)
-                          if (_intention == null ||
-                              n.intentions.contains(_intention))
-                            n,
-                      ];
-                return ListView(
-                  padding: const EdgeInsets.fromLTRB(16, 12, 16, 32),
-                  children: <Widget>[
-                    SegmentedButton<bool>(
-                      key: const Key('novena-browse-mode'),
-                      showSelectedIcon: false,
-                      segments: <ButtonSegment<bool>>[
-                        ButtonSegment<bool>(
-                          value: false,
-                          label: Text(NovenaStrings.t('intention')),
-                        ),
-                        ButtonSegment<bool>(
-                          value: true,
-                          label: Text(NovenaStrings.t('feast')),
-                        ),
-                      ],
-                      selected: <bool>{_byFeast},
-                      onSelectionChanged: (Set<bool> s) =>
-                          setState(() => _byFeast = s.single),
-                    ),
-                    const SizedBox(height: 12),
-                    if (!_byFeast) ...<Widget>[
-                      DropdownButtonFormField<String>(
-                        key: const Key('novena-intention'),
-                        initialValue: _intention ?? '',
-                        isExpanded: true,
-                        decoration: const InputDecoration(
-                          border: OutlineInputBorder(),
-                        ),
-                        items: <DropdownMenuItem<String>>[
-                          DropdownMenuItem<String>(
-                            value: '',
-                            child: Text(NovenaStrings.t('all')),
+    return LookScope(
+      palette: _p,
+      child: Scaffold(
+        backgroundColor: _p.background,
+        appBar: AppBar(
+          backgroundColor: _p.background,
+          foregroundColor: _p.ink,
+          elevation: 0,
+          scrolledUnderElevation: 0,
+          surfaceTintColor: Colors.transparent,
+          title: Text(NovenaStrings.t('catalogue'), style: _s.heading),
+        ),
+        body: SafeArea(
+          child: Center(
+            child: ConstrainedBox(
+              constraints: const BoxConstraints(maxWidth: 640),
+              child: ListenableBuilder(
+                listenable: Listenable.merge(<Listenable>[
+                  Journeys.changes,
+                  DayClock.instance.tick,
+                ]),
+                builder: (BuildContext context, _) {
+                  final DateTime now = DayClock.instance.now();
+                  final List<NovenaEntry> list = _byFeast
+                      ? NovenaCatalogue.byFeast(now)
+                      : <NovenaEntry>[
+                          for (final NovenaEntry n in NovenaCatalogue.entries)
+                            if (_intention == null ||
+                                n.intentions.contains(_intention))
+                              n,
+                        ];
+                  return ListView(
+                    padding: const EdgeInsets.fromLTRB(16, 12, 16, 32),
+                    children: <Widget>[
+                      SegmentedButton<bool>(
+                        key: const Key('novena-browse-mode'),
+                        showSelectedIcon: false,
+                        segments: <ButtonSegment<bool>>[
+                          ButtonSegment<bool>(
+                            value: false,
+                            label: Text(NovenaStrings.t('intention')),
                           ),
-                          for (final String i in NovenaCatalogue.intentions)
-                            DropdownMenuItem<String>(
-                              value: i,
-                              child: Text(NovenaStrings.t(i)),
-                            ),
+                          ButtonSegment<bool>(
+                            value: true,
+                            label: Text(NovenaStrings.t('feast')),
+                          ),
                         ],
-                        onChanged: (String? v) => setState(
-                          () => _intention = v == null || v.isEmpty ? null : v,
+                        style: SegmentedButton.styleFrom(
+                          backgroundColor: _p.card,
+                          foregroundColor: _p.ink,
+                          selectedBackgroundColor: _p.accent,
+                          selectedForegroundColor: _p.onAccent,
+                          side: BorderSide(color: _p.line),
+                          textStyle: _s.label,
                         ),
+                        selected: <bool>{_byFeast},
+                        onSelectionChanged: (Set<bool> s) =>
+                            setState(() => _byFeast = s.single),
+                      ),
+                      const SizedBox(height: 12),
+                      if (!_byFeast) ...<Widget>[
+                        DropdownButtonFormField<String>(
+                          key: const Key('novena-intention'),
+                          initialValue: _intention ?? '',
+                          isExpanded: true,
+                          style: _s.body,
+                          dropdownColor: _p.card,
+                          iconEnabledColor: _p.muted,
+                          decoration: const InputDecoration(
+                            border: OutlineInputBorder(),
+                          ),
+                          items: <DropdownMenuItem<String>>[
+                            DropdownMenuItem<String>(
+                              value: '',
+                              child: Text(NovenaStrings.t('all')),
+                            ),
+                            for (final String i in NovenaCatalogue.intentions)
+                              DropdownMenuItem<String>(
+                                value: i,
+                                child: Text(NovenaStrings.t(i)),
+                              ),
+                          ],
+                          onChanged: (String? v) => setState(
+                            () =>
+                                _intention = v == null || v.isEmpty ? null : v,
+                          ),
+                        ),
+                        const SizedBox(height: 8),
+                      ],
+                      const SizedBox(height: 4),
+                      LookGroup(
+                        palette: _p,
+                        children: <Widget>[
+                          LookRow(
+                            key: const Key('novena-circles-row'),
+                            palette: _p,
+                            title: CircleStrings.t('title'),
+                            subtitle: CircleStrings.t('rowSub'),
+                            onTap: () => Navigator.of(
+                              context,
+                            ).push(NovenaCirclesScreen.route()),
+                          ),
+                          NovenaFeastReminderSwitch(
+                            key: const Key('novena-all-feast-reminders'),
+                          ),
+                        ],
                       ),
                       const SizedBox(height: 8),
+                      for (final NovenaEntry n in list)
+                        Padding(
+                          padding: const EdgeInsets.only(bottom: 8),
+                          child: _entry(context, n, now),
+                        ),
                     ],
-                    ListTile(
-                      key: const Key('novena-circles-row'),
-                      contentPadding: EdgeInsets.zero,
-                      title: Text(CircleStrings.t('title')),
-                      subtitle: Text(CircleStrings.t('rowSub')),
-                      trailing: const Icon(Icons.chevron_right),
-                      onTap: () => Navigator.of(
-                        context,
-                      ).push(NovenaCirclesScreen.route()),
-                    ),
-                    NovenaFeastReminderSwitch(
-                      key: const Key('novena-all-feast-reminders'),
-                    ),
-                    const SizedBox(height: 8),
-                    for (final NovenaEntry n in list)
-                      Padding(
-                        padding: const EdgeInsets.only(bottom: 8),
-                        child: _entry(context, n, now),
-                      ),
-                  ],
-                );
-              },
+                  );
+                },
+              ),
             ),
           ),
         ),
@@ -166,12 +191,9 @@ class _NovenaCatalogueScreenState extends State<NovenaCatalogueScreen> {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: <Widget>[
-                Text(
-                  JourneyText.resolve(n.journey.title),
-                  style: AppTextStyles.rowTitle,
-                ),
+                Text(JourneyText.resolve(n.journey.title), style: _s.rowTitle),
                 const SizedBox(height: 4),
-                Text(subtitle, style: AppTextStyles.secondary),
+                Text(subtitle, style: _s.secondary),
                 if (p != null) ...<Widget>[
                   const SizedBox(height: 4),
                   Text(
@@ -181,14 +203,14 @@ class _NovenaCatalogueScreenState extends State<NovenaCatalogueScreen> {
                             p.displayIndex(n.journey, now) + 1,
                             n.journey.length,
                           ]),
-                    style: AppTextStyles.meta,
+                    style: _s.meta,
                   ),
                 ],
               ],
             ),
           ),
           const SizedBox(width: 8),
-          Icon(Icons.chevron_right, color: AppColors.inkSoft),
+          Icon(Icons.chevron_right, color: _p.muted),
         ],
       ),
     );
@@ -250,23 +272,41 @@ class _NovenaFeastReminderSwitchState extends State<NovenaFeastReminderSwitch> {
         final bool on = n == null
             ? NovenaCatalogue.allReminders
             : NovenaCatalogue.reminderOn(n.key);
+        final LiturgicalPalette look =
+            LookScope.maybeOf(context) ??
+            LiturgicalTheme.paletteFor(DayClock.instance.now());
+        final LookStyles styles = LookStyles(look);
         return Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: <Widget>[
-            SwitchListTile.adaptive(
-              contentPadding: EdgeInsets.zero,
-              title: Text(
-                NovenaStrings.t(n == null ? 'general' : 'remind'),
-                style: AppTextStyles.body,
+            MergeSemantics(
+              child: Padding(
+                padding: const EdgeInsets.symmetric(vertical: 8),
+                child: Row(
+                  children: <Widget>[
+                    Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: <Widget>[
+                          Text(
+                            NovenaStrings.t(n == null ? 'general' : 'remind'),
+                            style: styles.body.copyWith(height: 1.3),
+                          ),
+                          const SizedBox(height: 2),
+                          Text(
+                            NovenaStrings.t('remindHelp'),
+                            style: styles.meta,
+                          ),
+                        ],
+                      ),
+                    ),
+                    const SizedBox(width: 8),
+                    AppSwitch(value: on, onChanged: _busy ? null : _change),
+                  ],
+                ),
               ),
-              subtitle: Text(
-                NovenaStrings.t('remindHelp'),
-                style: AppTextStyles.meta,
-              ),
-              value: on,
-              onChanged: _busy ? null : _change,
             ),
-            if (_error != null) Text(_error!, style: AppTextStyles.secondary),
+            if (_error != null) Text(_error!, style: styles.secondary),
           ],
         );
       },
@@ -284,24 +324,36 @@ class NovenaFeastDetails extends StatelessWidget {
     final NovenaFeast? f = novena.feast;
     if (f == null) return const SizedBox.shrink();
     final DateTime now = DayClock.instance.now();
+    final LiturgicalPalette look = LiturgicalTheme.paletteFor(now);
+    final LookStyles styles = LookStyles(look);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: <Widget>[
         const SizedBox(height: 16),
-        EyebrowLabel(NovenaStrings.t('feastDay')),
-        const SizedBox(height: 4),
-        Text(journeyDate(f.nextFeast(now)), style: AppTextStyles.body),
-        const SizedBox(height: 8),
-        Text(
-          [
-            NovenaStrings.t('start'),
-            journeyDate(DayMath.addDays(f.nextFeast(now), -9)),
-          ].join(': '),
-          style: AppTextStyles.secondary,
-        ),
-        NovenaFeastReminderSwitch(
-          key: Key('novena-feast-reminder-${novena.key}'),
-          novena: novena,
+        LookGroup(
+          palette: look,
+          children: <Widget>[
+            Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: <Widget>[
+                EyebrowLabel(NovenaStrings.t('feastDay')),
+                const SizedBox(height: 4),
+                Text(journeyDate(f.nextFeast(now)), style: styles.body),
+                const SizedBox(height: 8),
+                Text(
+                  [
+                    NovenaStrings.t('start'),
+                    journeyDate(DayMath.addDays(f.nextFeast(now), -9)),
+                  ].join(': '),
+                  style: styles.secondary,
+                ),
+              ],
+            ),
+            NovenaFeastReminderSwitch(
+              key: Key('novena-feast-reminder-${novena.key}'),
+              novena: novena,
+            ),
+          ],
         ),
       ],
     );

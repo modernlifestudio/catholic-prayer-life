@@ -3,10 +3,10 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
 
-import '../core/app_colors.dart';
+import '../core/liturgical_theme.dart';
 import '../core/app_refresh.dart';
 import '../core/app_strings.dart';
-import '../core/app_text_styles.dart';
+import '../widgets/liturgical_look.dart';
 import '../core/day_clock.dart';
 import '../core/entitlement.dart';
 import '../widgets/paywall_sheet.dart';
@@ -66,6 +66,10 @@ class _JourneyScreenState extends State<JourneyScreen> {
     AppRefresh.tick,
     Entitlement.instance,
   ]);
+
+  LiturgicalPalette get _p =>
+      LiturgicalTheme.paletteFor(DayClock.instance.now());
+  LookStyles get _s => LookStyles(_p);
 
   JourneyDefinition get d => Journeys.byId(widget.journeyId)!;
   String _t(String key, [List<Object> args = const <Object>[]]) =>
@@ -177,18 +181,22 @@ class _JourneyScreenState extends State<JourneyScreen> {
     final bool? yes = await showDialog<bool>(
       context: context,
       builder: (BuildContext dialog) => AlertDialog(
-        backgroundColor: AppColors.paper,
-        title: Text(_t('endQuestion'), style: AppTextStyles.heading),
-        content: Text(_t('endBody'), style: AppTextStyles.body),
+        backgroundColor: _p.card,
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+        title: Text(_t('endQuestion'), style: _s.heading),
+        content: Text(_t('endBody'), style: _s.body),
         actions: <Widget>[
           TextButton(
             onPressed: () => Navigator.of(dialog).pop(false),
-            child: Text(_t('cancel')),
+            child: Text(_t('cancel'), style: _s.labelStrong),
           ),
           TextButton(
             key: const Key('journey-end-confirm'),
             onPressed: () => Navigator.of(dialog).pop(true),
-            child: Text(_t('endConfirm')),
+            child: Text(
+              _t('endConfirm'),
+              style: LookText.style(13, color: _p.destructive, weight: 600),
+            ),
           ),
         ],
       ),
@@ -219,7 +227,7 @@ class _JourneyScreenState extends State<JourneyScreen> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: <Widget>[
-        if (quote.isNotEmpty) Text(quote, style: AppTextStyles.secondary),
+        if (quote.isNotEmpty) Text(quote, style: _s.secondary),
         TextButton(
           style: TextButton.styleFrom(
             padding: EdgeInsets.zero,
@@ -229,8 +237,8 @@ class _JourneyScreenState extends State<JourneyScreen> {
           onPressed: () => _openSource(source),
           child: Text(
             JourneyText.resolve(source.reference),
-            style: AppTextStyles.meta.copyWith(
-              color: AppColors.inkSoft,
+            style: _s.meta.copyWith(
+              color: _p.muted,
               decoration: TextDecoration.underline,
             ),
           ),
@@ -258,10 +266,10 @@ class _JourneyScreenState extends State<JourneyScreen> {
                       ? Icons.radio_button_checked
                       : Icons.radio_button_unchecked,
                   size: 22,
-                  color: selected ? AppColors.ink : AppColors.greyWarm,
+                  color: selected ? _p.ink : _p.muted,
                 ),
                 const SizedBox(width: 12),
-                Expanded(child: Text(label, style: AppTextStyles.body)),
+                Expanded(child: Text(label, style: _s.body)),
               ],
             ),
           ),
@@ -276,50 +284,50 @@ class _JourneyScreenState extends State<JourneyScreen> {
     final String hours = two(minute ~/ 60);
     final String minutes = two(minute % 60);
     final String time = '$hours:$minutes';
+    final bool needsNote = _denied || !ReminderStore.masterOn;
     return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
+      crossAxisAlignment: CrossAxisAlignment.stretch,
       children: <Widget>[
         MergeSemantics(
-          child: Row(
-            children: <Widget>[
-              Expanded(
-                child: Text(
-                  _t('reminder', <Object>[time]),
-                  style: AppTextStyles.body,
+          child: Padding(
+            padding: const EdgeInsets.symmetric(vertical: 4),
+            child: Row(
+              children: <Widget>[
+                Expanded(
+                  child: Text(
+                    _t('reminder', <Object>[time]),
+                    style: _s.body.copyWith(height: 1.3),
+                  ),
                 ),
-              ),
-              const SizedBox(width: 8),
-              AppSwitch(
-                key: const Key('journey-reminder'),
-                value: on,
-                onChanged: _busy ? null : _setReminder,
-              ),
-            ],
+                const SizedBox(width: 8),
+                AppSwitch(
+                  key: const Key('journey-reminder'),
+                  value: on,
+                  onChanged: _busy ? null : _setReminder,
+                ),
+              ],
+            ),
           ),
         ),
-        if (_denied)
+        if (needsNote)
           Padding(
-            padding: const EdgeInsets.only(top: 4),
-            child: Text(_t('denied'), style: AppTextStyles.meta),
+            padding: const EdgeInsets.only(bottom: 4),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: <Widget>[
+                if (_denied) Text(_t('denied'), style: _s.meta),
+                if (!ReminderStore.masterOn) Text(_t('paused'), style: _s.meta),
+              ],
+            ),
           ),
-        if (!ReminderStore.masterOn)
-          Padding(
-            padding: const EdgeInsets.only(top: 4),
-            child: Text(_t('paused'), style: AppTextStyles.meta),
-          ),
-        TextButton(
-          style: TextButton.styleFrom(
-            padding: EdgeInsets.zero,
-            minimumSize: const Size(44, 44),
-          ),
-          onPressed: () async {
+        Divider(height: 1, thickness: 1, color: _p.line),
+        LookRow(
+          palette: _p,
+          title: _t('settings'),
+          onTap: () async {
             await Navigator.of(context).push(RemindersScreen.route());
             if (mounted) await _loadPermission();
           },
-          child: Text(
-            _t('settings'),
-            style: AppTextStyles.label.copyWith(color: AppColors.ink),
-          ),
         ),
       ],
     );
@@ -331,14 +339,11 @@ class _JourneyScreenState extends State<JourneyScreen> {
       child: Text(
         _t('lockedTitle'),
         key: const Key('journey-locked'),
-        style: AppTextStyles.title,
+        style: _s.title,
       ),
     ),
     const SizedBox(height: 12),
-    Text(
-      _t('lockedBody', <Object>[d.freeDays ?? 0]),
-      style: AppTextStyles.body,
-    ),
+    Text(_t('lockedBody', <Object>[d.freeDays ?? 0]), style: _s.body),
     const SizedBox(height: 16),
     PrimaryButton(
       key: const Key('journey-unlock'),
@@ -352,28 +357,55 @@ class _JourneyScreenState extends State<JourneyScreen> {
   ];
 
   List<Widget> _content(JourneyDay day) => <Widget>[
-    if (day.label != null) ...<Widget>[
-      Text(
-        JourneyText.resolve(day.label),
-        key: const Key('journey-label'),
-        style: AppTextStyles.label.copyWith(color: AppColors.inkSoft),
+    LookCard(
+      palette: _p,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: <Widget>[
+          if (day.label != null) ...<Widget>[
+            Text(
+              JourneyText.resolve(day.label),
+              key: const Key('journey-label'),
+              style: LookText.style(13, color: _p.accent, weight: 600),
+            ),
+            const SizedBox(height: 8),
+          ],
+          Semantics(
+            header: true,
+            child: Text(
+              JourneyText.resolve(day.title),
+              style: LookText.style(
+                21,
+                color: _p.ink,
+                serifFace: true,
+                weight: 500,
+                height: 1.25,
+              ),
+            ),
+          ),
+          const SizedBox(height: 16),
+          if (day.reflection != null) ...<Widget>[
+            Text(
+              JourneyText.resolve(day.reflection),
+              key: const Key('journey-reflection'),
+              style: _s.body,
+            ),
+            const SizedBox(height: 16),
+          ],
+          Divider(height: 1, thickness: 1, color: _p.line),
+          const SizedBox(height: 12),
+          Text(
+            JourneyText.resolve(day.prayer),
+            style: LookText.style(
+              17,
+              color: _p.ink,
+              serifFace: true,
+              height: 1.5,
+            ),
+          ),
+        ],
       ),
-      const SizedBox(height: 8),
-    ],
-    Semantics(
-      header: true,
-      child: Text(JourneyText.resolve(day.title), style: AppTextStyles.title),
     ),
-    const SizedBox(height: 16),
-    if (day.reflection != null) ...<Widget>[
-      Text(
-        JourneyText.resolve(day.reflection),
-        key: const Key('journey-reflection'),
-        style: AppTextStyles.body,
-      ),
-      const SizedBox(height: 16),
-    ],
-    Text(JourneyText.resolve(day.prayer), style: AppTextStyles.prayerBody),
   ];
 
   /// Before the journey is started, the daily Lent reflection still opens
@@ -409,7 +441,7 @@ class _JourneyScreenState extends State<JourneyScreen> {
               ? _t('ended')
               : _t('begins', <Object>[journeyDate(d.availableFrom!)]),
           key: const Key('journey-status'),
-          style: AppTextStyles.body,
+          style: _s.body,
         ),
       ];
     }
@@ -425,22 +457,19 @@ class _JourneyScreenState extends State<JourneyScreen> {
       ];
     }
     return <Widget>[
-      Text(JourneyText.resolve(d.intro), style: AppTextStyles.body),
+      Text(JourneyText.resolve(d.intro), style: _s.body),
       if (d.isBeforeStart(now)) ...<Widget>[
         const SizedBox(height: 12),
         Text(
           _t('begins', <Object>[journeyDate(d.availableFrom!)]),
-          style: AppTextStyles.labelStrong,
+          style: LookText.style(12, color: _p.accent, weight: 600),
         ),
       ],
       const SizedBox(height: 24),
       if (d.optionPrompt != null) ...<Widget>[
         Semantics(
           header: true,
-          child: Text(
-            JourneyText.resolve(d.optionPrompt),
-            style: AppTextStyles.heading,
-          ),
+          child: Text(JourneyText.resolve(d.optionPrompt), style: _s.heading),
         ),
         const SizedBox(height: 12),
       ],
@@ -455,7 +484,7 @@ class _JourneyScreenState extends State<JourneyScreen> {
           minLines: 1,
           maxLines: 3,
           textCapitalization: TextCapitalization.sentences,
-          style: AppTextStyles.body,
+          style: _s.body,
           decoration: InputDecoration(
             hintText: _t('ownHint'),
             border: const OutlineInputBorder(),
@@ -465,11 +494,11 @@ class _JourneyScreenState extends State<JourneyScreen> {
         const SizedBox(height: 8),
       ],
       if (d.needsOption) ...<Widget>[
-        Text(_t('private'), style: AppTextStyles.meta),
+        Text(_t('private'), style: _s.meta),
         const SizedBox(height: 16),
       ],
-      _reminder(_newReminders),
-      const SizedBox(height: 12),
+      LookGroup(palette: _p, children: <Widget>[_reminder(_newReminders)]),
+      const SizedBox(height: 16),
       Semantics(
         button: true,
         enabled: _canStart && !_busy,
@@ -482,7 +511,7 @@ class _JourneyScreenState extends State<JourneyScreen> {
       ),
       if (d.source != null) ...<Widget>[
         const SizedBox(height: 16),
-        _source(d.source!),
+        LookCard(palette: _p, child: _source(d.source!)),
       ],
       if (_restarting)
         TextButton(
@@ -500,19 +529,15 @@ class _JourneyScreenState extends State<JourneyScreen> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: <Widget>[
-        Text(
-          label,
-          key: const Key('journey-day'),
-          style: AppTextStyles.labelStrong,
-        ),
+        Text(label, key: const Key('journey-day'), style: _s.labelStrong),
         const SizedBox(height: 8),
         LinearProgressIndicator(
           key: const Key('journey-progress'),
           value: p.completed / d.length,
           minHeight: 6,
           borderRadius: BorderRadius.circular(3),
-          color: AppColors.gilt,
-          backgroundColor: AppColors.hairline,
+          color: _p.accent,
+          backgroundColor: _p.soft,
           semanticsLabel: label,
         ),
       ],
@@ -523,23 +548,22 @@ class _JourneyScreenState extends State<JourneyScreen> {
     final String label = Journeys.intentionLabel(p);
     if (label.isEmpty) return const SizedBox.shrink();
     return Padding(
-      padding: const EdgeInsets.only(bottom: 24),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: <Widget>[
-          Text(
-            d.id == Journeys.novenaId
-                ? _t('yourIntention')
-                : JourneyText.resolve(d.optionPrompt),
-            style: AppTextStyles.meta.copyWith(color: AppColors.inkSoft),
-          ),
-          const SizedBox(height: 4),
-          Text(
-            label,
-            key: const Key('journey-intention'),
-            style: AppTextStyles.body,
-          ),
-        ],
+      padding: const EdgeInsets.only(bottom: 12),
+      child: LookCard(
+        palette: _p,
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: <Widget>[
+            Text(
+              d.id == Journeys.novenaId
+                  ? _t('yourIntention')
+                  : JourneyText.resolve(d.optionPrompt),
+              style: _s.meta.copyWith(color: _p.muted),
+            ),
+            const SizedBox(height: 4),
+            Text(label, key: const Key('journey-intention'), style: _s.body),
+          ],
+        ),
       ),
     );
   }
@@ -573,12 +597,20 @@ class _JourneyScreenState extends State<JourneyScreen> {
 
     return <Widget>[
       if (rest == null) _progress(p, index + 1),
-      if (rest == null) const SizedBox(height: 24),
+      if (rest == null) const SizedBox(height: 16),
       _intention(p),
       if (locked) ..._locked() else if (!waiting) ..._content(day),
       if (!locked && !waiting && intention.isNotEmpty) ...<Widget>[
         const SizedBox(height: 16),
-        Text(intention, style: AppTextStyles.prayerBody),
+        Text(
+          intention,
+          style: LookText.style(
+            17,
+            color: _p.ink,
+            serifFace: true,
+            height: 1.5,
+          ),
+        ),
       ],
       if (!locked && !waiting && day.source != null) ...<Widget>[
         const SizedBox(height: 8),
@@ -595,10 +627,13 @@ class _JourneyScreenState extends State<JourneyScreen> {
       if (status != null)
         Semantics(
           liveRegion: true,
-          child: Text(
-            status,
-            key: const Key('journey-status'),
-            style: AppTextStyles.body,
+          child: LookCard(
+            palette: _p,
+            child: Text(
+              status,
+              key: const Key('journey-status'),
+              style: _s.body,
+            ),
           ),
         ),
       if (prayed &&
@@ -619,39 +654,41 @@ class _JourneyScreenState extends State<JourneyScreen> {
               ),
             ],
           ),
-          style: AppTextStyles.secondary,
+          style: _s.secondary,
         ),
       ],
       const SizedBox(height: 24),
-      const Divider(),
-      const SizedBox(height: 8),
-      _reminder(p.remindersOn),
-      Material(
-        type: MaterialType.transparency,
-        child: ExpansionTile(
-          tilePadding: EdgeInsets.zero,
-          shape: const Border(),
-          collapsedShape: const Border(),
-          expandedCrossAxisAlignment: CrossAxisAlignment.start,
-          title: Text(_t('about'), style: AppTextStyles.label),
-          children: <Widget>[
-            Text(JourneyText.resolve(d.intro), style: AppTextStyles.secondary),
-            if (d.source != null) _source(d.source!),
-            for (final JourneySource source in d.additionalSources)
-              _source(source),
-            const SizedBox(height: 12),
-          ],
-        ),
+      LookGroup(
+        palette: _p,
+        children: <Widget>[
+          _reminder(p.remindersOn),
+          LookExpandRow(
+            palette: _p,
+            title: _t('about'),
+            children: <Widget>[
+              Text(JourneyText.resolve(d.intro), style: _s.secondary),
+              if (d.source != null) _source(d.source!),
+              for (final JourneySource source in d.additionalSources)
+                _source(source),
+              const SizedBox(height: 12),
+            ],
+          ),
+        ],
       ),
+      const SizedBox(height: 8),
       Align(
         alignment: Alignment.centerLeft,
         child: TextButton(
           key: const Key('journey-end'),
-          style: TextButton.styleFrom(padding: EdgeInsets.zero),
+          style: TextButton.styleFrom(
+            padding: const EdgeInsets.symmetric(horizontal: 4),
+            minimumSize: const Size(44, 44),
+            foregroundColor: _p.destructive,
+          ),
           onPressed: _end,
           child: Text(
             _t('end'),
-            style: AppTextStyles.label.copyWith(color: AppColors.inkSoft),
+            style: LookText.style(13, color: _p.destructive),
           ),
         ),
       ),
@@ -663,7 +700,7 @@ class _JourneyScreenState extends State<JourneyScreen> {
     const SizedBox(height: 24),
     Align(
       alignment: Alignment.centerLeft,
-      child: Icon(Icons.check_circle_outline, size: 40, color: AppColors.gilt),
+      child: Icon(Icons.check_circle_outline, size: 40, color: _p.accent),
     ),
     const SizedBox(height: 16),
     Semantics(
@@ -671,11 +708,14 @@ class _JourneyScreenState extends State<JourneyScreen> {
       child: Text(
         _t('completed'),
         key: const Key('journey-completed'),
-        style: AppTextStyles.title,
+        style: _s.title,
       ),
     ),
     const SizedBox(height: 16),
-    Text(JourneyText.resolve(d.completion), style: AppTextStyles.prayerBody),
+    Text(
+      JourneyText.resolve(d.completion),
+      style: LookText.style(17, color: _p.ink, serifFace: true, height: 1.5),
+    ),
     const SizedBox(height: 24),
     _intention(p),
     if (Navigator.of(context).canPop()) ...<Widget>[
@@ -719,31 +759,37 @@ class _JourneyScreenState extends State<JourneyScreen> {
     } else {
       body = _active(p, now);
     }
-    return Scaffold(
-      backgroundColor: AppColors.paper,
-      appBar: AppBar(
-        backgroundColor: AppColors.paper,
-        foregroundColor: AppColors.ink,
-        elevation: 0,
-        scrolledUnderElevation: 0,
-        title: Text(JourneyText.resolve(d.title)),
-      ),
-      body: SafeArea(
-        child: Center(
-          child: ConstrainedBox(
-            constraints: const BoxConstraints(maxWidth: 640),
-            child: SingleChildScrollView(
-              controller: _scroll,
-              keyboardDismissBehavior: ScrollViewKeyboardDismissBehavior.onDrag,
-              padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: <Widget>[
-                  ...body,
-                  if (d.id == 'lent') const LentPracticesTracker(),
-                  if (NovenaCatalogue.forJourney(d.id) case final NovenaEntry n)
-                    NovenaFeastDetails(novena: n),
-                ],
+    return LookScope(
+      palette: _p,
+      child: Scaffold(
+        backgroundColor: _p.background,
+        appBar: AppBar(
+          backgroundColor: _p.background,
+          foregroundColor: _p.ink,
+          surfaceTintColor: Colors.transparent,
+          elevation: 0,
+          scrolledUnderElevation: 0,
+          title: Text(JourneyText.resolve(d.title), style: _s.heading),
+        ),
+        body: SafeArea(
+          child: Center(
+            child: ConstrainedBox(
+              constraints: const BoxConstraints(maxWidth: 640),
+              child: SingleChildScrollView(
+                controller: _scroll,
+                keyboardDismissBehavior:
+                    ScrollViewKeyboardDismissBehavior.onDrag,
+                padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: <Widget>[
+                    ...body,
+                    if (d.id == 'lent') const LentPracticesTracker(),
+                    if (NovenaCatalogue.forJourney(d.id)
+                        case final NovenaEntry n)
+                      NovenaFeastDetails(novena: n),
+                  ],
+                ),
               ),
             ),
           ),

@@ -117,16 +117,29 @@ class LookButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final Color fg = quiet ? palette.accent : palette.onAccent;
+    final bool disabled = onPressed == null;
+    final Color fg = disabled
+        ? palette.muted
+        : quiet
+        ? palette.accent
+        : palette.onAccent;
     final BorderRadius r = BorderRadius.circular(height / 2);
     return SizedBox(
       width: double.infinity,
       child: Material(
-        color: quiet ? Colors.transparent : palette.accent,
+        color: disabled
+            ? (quiet ? Colors.transparent : palette.soft)
+            : quiet
+            ? Colors.transparent
+            : palette.accent,
         shape: RoundedRectangleBorder(
           borderRadius: r,
           side: quiet
-              ? BorderSide(color: palette.accent.withValues(alpha: 0.7))
+              ? BorderSide(
+                  color: disabled
+                      ? palette.line
+                      : palette.accent.withValues(alpha: 0.7),
+                )
               : BorderSide.none,
         ),
         clipBehavior: Clip.antiAlias,
@@ -463,4 +476,232 @@ class LookStarArt extends CustomPainter {
   @override
   bool shouldRepaint(covariant LookStarArt oldDelegate) =>
       oldDelegate.palette != palette;
+}
+
+/// The home type scale, shared by screens that use the Liturgical look.
+class LookStyles {
+  const LookStyles(this.p);
+  final LiturgicalPalette p;
+
+  TextStyle get title => LookText.style(
+    25,
+    color: p.ink,
+    serifFace: true,
+    weight: 500,
+    height: 1.25,
+  );
+  TextStyle get heading => LookText.style(
+    17,
+    color: p.ink,
+    serifFace: true,
+    weight: 500,
+    height: 1.3,
+  );
+  TextStyle get rowTitle => heading;
+  TextStyle get body => LookText.style(14, color: p.ink, height: 1.5);
+  TextStyle get prayerBody => LookText.style(15, color: p.ink, height: 1.5);
+  TextStyle get secondary => LookText.style(13, color: p.muted, height: 1.4);
+  TextStyle get meta => LookText.style(12, color: p.muted, height: 1.4);
+  TextStyle get label => LookText.style(13, color: p.ink, weight: 500);
+  TextStyle get labelStrong => LookText.style(13, color: p.accent, weight: 600);
+}
+
+class _LookScopeData extends InheritedWidget {
+  const _LookScopeData({required this.palette, required super.child});
+  final LiturgicalPalette palette;
+
+  @override
+  bool updateShouldNotify(_LookScopeData oldWidget) =>
+      oldWidget.palette.look != palette.look ||
+      oldWidget.palette.dark != palette.dark;
+}
+
+/// Applies the Liturgical look to the shared cards, buttons and switches
+/// inside a screen.
+class LookScope extends StatelessWidget {
+  const LookScope({super.key, required this.palette, required this.child});
+
+  final LiturgicalPalette palette;
+  final Widget child;
+
+  static LiturgicalPalette? maybeOf(BuildContext context) =>
+      context.dependOnInheritedWidgetOfExactType<_LookScopeData>()?.palette;
+
+  @override
+  Widget build(BuildContext context) {
+    final LiturgicalPalette p = palette;
+    final LookStyles s = LookStyles(p);
+    final ThemeData base = Theme.of(context);
+    final ColorScheme scheme = base.colorScheme.copyWith(
+      primary: p.accent,
+      onPrimary: p.onAccent,
+      secondary: p.accent,
+      onSecondary: p.onAccent,
+      error: p.destructive,
+      surface: p.card,
+      onSurface: p.ink,
+    );
+    return _LookScopeData(
+      palette: p,
+      child: Theme(
+        data: base.copyWith(
+          colorScheme: scheme,
+          dividerColor: p.line,
+          dividerTheme: DividerThemeData(color: p.line, thickness: 1, space: 1),
+          textTheme: base.textTheme.copyWith(
+            bodyLarge: s.prayerBody,
+            bodyMedium: s.body,
+            bodySmall: s.secondary,
+            titleMedium: s.heading,
+            labelLarge: s.label,
+          ),
+          textButtonTheme: TextButtonThemeData(
+            style: TextButton.styleFrom(
+              foregroundColor: p.accent,
+              textStyle: LookText.style(13, color: p.accent, weight: 600),
+            ),
+          ),
+          inputDecorationTheme: base.inputDecorationTheme.copyWith(
+            hintStyle: s.body.copyWith(color: p.muted),
+            enabledBorder: OutlineInputBorder(
+              borderRadius: BorderRadius.circular(16),
+              borderSide: BorderSide(color: p.line),
+            ),
+            border: OutlineInputBorder(
+              borderRadius: BorderRadius.circular(16),
+              borderSide: BorderSide(color: p.line),
+            ),
+            focusedBorder: OutlineInputBorder(
+              borderRadius: BorderRadius.circular(16),
+              borderSide: BorderSide(color: p.accent, width: 1.5),
+            ),
+          ),
+        ),
+        child: DefaultTextStyle.merge(style: s.body, child: child),
+      ),
+    );
+  }
+}
+
+/// A grouped card of settings-style rows, separated by fine dividers.
+class LookGroup extends StatelessWidget {
+  const LookGroup({super.key, required this.palette, required this.children});
+
+  final LiturgicalPalette palette;
+  final List<Widget> children;
+
+  @override
+  Widget build(BuildContext context) => LookCard(
+    palette: palette,
+    child: Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: <Widget>[
+        for (int i = 0; i < children.length; i++) ...<Widget>[
+          if (i > 0) Divider(height: 1, thickness: 1, color: palette.line),
+          children[i],
+        ],
+      ],
+    ),
+  );
+}
+
+class LookRow extends StatelessWidget {
+  const LookRow({
+    super.key,
+    required this.palette,
+    required this.title,
+    this.subtitle,
+    this.onTap,
+    this.trailing,
+    this.external = false,
+  });
+
+  final LiturgicalPalette palette;
+  final String title;
+  final String? subtitle;
+  final VoidCallback? onTap;
+  final Widget? trailing;
+  final bool external;
+
+  @override
+  Widget build(BuildContext context) {
+    final LookStyles s = LookStyles(palette);
+    return Semantics(
+      button: onTap != null,
+      link: external ? true : null,
+      child: InkWell(
+        onTap: onTap,
+        borderRadius: BorderRadius.circular(8),
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(minHeight: 48),
+          child: Padding(
+            padding: const EdgeInsets.symmetric(vertical: 8),
+            child: Row(
+              children: <Widget>[
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: <Widget>[
+                      Text(title, style: s.body.copyWith(height: 1.3)),
+                      if (subtitle != null) ...<Widget>[
+                        const SizedBox(height: 2),
+                        Text(subtitle!, style: s.secondary),
+                      ],
+                    ],
+                  ),
+                ),
+                const SizedBox(width: 8),
+                trailing ??
+                    Icon(
+                      external ? Icons.open_in_new : Icons.chevron_right,
+                      size: external ? 16 : 20,
+                      color: palette.muted,
+                    ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class LookExpandRow extends StatefulWidget {
+  const LookExpandRow({
+    super.key,
+    required this.palette,
+    required this.title,
+    required this.children,
+  });
+
+  final LiturgicalPalette palette;
+  final String title;
+  final List<Widget> children;
+
+  @override
+  State<LookExpandRow> createState() => _LookExpandRowState();
+}
+
+class _LookExpandRowState extends State<LookExpandRow> {
+  bool _open = false;
+
+  @override
+  Widget build(BuildContext context) => ExpansionTile(
+    tilePadding: EdgeInsets.zero,
+    childrenPadding: EdgeInsets.zero,
+    shape: const Border(),
+    collapsedShape: const Border(),
+    expandedCrossAxisAlignment: CrossAxisAlignment.start,
+    onExpansionChanged: (bool open) => setState(() => _open = open),
+    trailing: AnimatedRotation(
+      turns: _open ? .25 : 0,
+      duration: const Duration(milliseconds: 150),
+      child: Icon(Icons.chevron_right, size: 20, color: widget.palette.muted),
+    ),
+    title: Text(
+      widget.title,
+      style: LookStyles(widget.palette).body.copyWith(height: 1.3),
+    ),
+    children: widget.children,
+  );
 }

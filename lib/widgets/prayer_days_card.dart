@@ -6,6 +6,8 @@ import '../data/cloud_sync.dart';
 import '../data/prayer_streak.dart';
 import '../data/spiritual_days.dart';
 import 'app_card.dart';
+import '../core/liturgical_theme.dart';
+import 'liturgical_look.dart';
 
 class PrayerDaysCard extends StatefulWidget {
   const PrayerDaysCard({super.key, required this.now, this.onChanged});
@@ -36,6 +38,7 @@ class _PrayerDaysCardState extends State<PrayerDaysCard> {
 
   @override
   Widget build(BuildContext context) {
+    final LiturgicalPalette? look = LookScope.maybeOf(context);
     final PrayerStreak s = PrayerStreak.current(widget.now);
     final String title = s.days == 1
         ? S150.t('daysOne')
@@ -51,13 +54,28 @@ class _PrayerDaysCardState extends State<PrayerDaysCard> {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: <Widget>[
             if (s.days > 0) ...<Widget>[
-              Text(title, style: AppTextStyles.heading),
+              Text(
+                title,
+                style: (look == null
+                    ? AppTextStyles.heading
+                    : LookStyles(look).heading),
+              ),
               const SizedBox(height: 4),
             ],
-            Text(note, style: AppTextStyles.secondary),
+            Text(
+              note,
+              style: (look == null
+                  ? AppTextStyles.secondary
+                  : LookStyles(look).secondary),
+            ),
             const SizedBox(height: 4),
             if (s.prayedToday)
-              Text(S150.t('prayedToday'), style: AppTextStyles.meta)
+              Text(
+                S150.t('prayedToday'),
+                style: (look == null
+                    ? AppTextStyles.meta
+                    : LookStyles(look).meta),
+              )
             else
               TextButton(
                 key: const Key('journey-mark-prayed'),
@@ -67,7 +85,10 @@ class _PrayerDaysCardState extends State<PrayerDaysCard> {
                   setState(() {});
                   widget.onChanged?.call();
                 },
-                child: Text(S150.t('markPrayed')),
+                child: Text(
+                  S150.t('markPrayed'),
+                  style: look == null ? null : LookStyles(look).labelStrong,
+                ),
               ),
           ],
         ),

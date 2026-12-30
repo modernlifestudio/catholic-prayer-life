@@ -164,7 +164,9 @@ class LentPracticesTracker extends StatelessWidget {
               onChanged: (bool? v) => LentPractices.set(practice, v ?? false),
               title: Text(
                 LentPractices.t(key),
-                style: LookText.style(15, color: p.ink, weight: 500),
+                style: LookStyles(
+                  p,
+                ).body.copyWith(height: 1.3, fontWeight: FontWeight.w500),
               ),
               subtitle: Text(
                 LentPractices.t(
@@ -178,26 +180,19 @@ class LentPracticesTracker extends StatelessWidget {
           );
         }
 
-        Widget link(String key, VoidCallback onPressed, Color color) =>
-            TextButton(
-              key: Key('lent-track-$key'),
-              style: TextButton.styleFrom(
-                padding: EdgeInsets.zero,
-                minimumSize: const Size(44, 44),
-                foregroundColor: color,
-              ),
-              onPressed: onPressed,
-              child: Text(
-                LentPractices.t(key == 'chain' ? 'viewChain' : 'source'),
-              ),
-            );
+        Widget link(String key, VoidCallback onPressed) => LookRow(
+          key: Key('lent-track-$key'),
+          palette: p,
+          title: LentPractices.t(key == 'chain' ? 'viewChain' : 'source'),
+          onTap: onPressed,
+          external: key == 'source',
+        );
 
         return Padding(
           padding: const EdgeInsets.only(top: 24),
           child: LookCard(
             key: const Key('lent-tracker'),
             palette: p,
-            padding: const EdgeInsets.all(15),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: <Widget>[
@@ -224,7 +219,9 @@ class LentPracticesTracker extends StatelessWidget {
                       style: LookText.style(13, color: p.muted),
                     ),
                   ),
+                Divider(height: 1, thickness: 1, color: p.line),
                 check(LentPractice.almsgiving),
+                Divider(height: 1, thickness: 1, color: p.line),
                 const SizedBox(height: 6),
                 Text(
                   LentPractices.t('totals', <Object>[
@@ -238,32 +235,30 @@ class LentPracticesTracker extends StatelessWidget {
                   const SizedBox(height: 4),
                   Text(
                     LentPractices.t('chain'),
-                    style: LookText.style(13, color: p.muted, height: 1.35),
+                    style: LookStyles(p).secondary,
                   ),
                 ],
-                Wrap(
-                  spacing: 16,
-                  children: <Widget>[
-                    if (PrayerChain.shown)
-                      link(
-                        'chain',
-                        () => Navigator.of(
-                          context,
-                        ).push(PrayerChainDetailScreen.route()),
-                        p.accent,
-                      ),
-                    link('source', () async {
-                      try {
-                        await launchUrl(
-                          Uri.parse(sourceUrl),
-                          mode: LaunchMode.externalApplication,
-                        );
-                      } catch (_) {
-                        // The link could not be opened.
-                      }
-                    }, p.muted),
-                  ],
-                ),
+                const SizedBox(height: 8),
+                Divider(height: 1, thickness: 1, color: p.line),
+                if (PrayerChain.shown) ...<Widget>[
+                  link(
+                    'chain',
+                    () => Navigator.of(
+                      context,
+                    ).push(PrayerChainDetailScreen.route()),
+                  ),
+                  Divider(height: 1, thickness: 1, color: p.line),
+                ],
+                link('source', () async {
+                  try {
+                    await launchUrl(
+                      Uri.parse(sourceUrl),
+                      mode: LaunchMode.externalApplication,
+                    );
+                  } catch (_) {
+                    // The link could not be opened.
+                  }
+                }),
               ],
             ),
           ),
