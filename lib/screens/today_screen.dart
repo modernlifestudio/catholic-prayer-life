@@ -3,9 +3,8 @@ import '../core/strings_171.dart';
 import '../data/prayer_chain.dart';
 import '../widgets/home_calendar_card.dart';
 import '../widgets/liturgical_look.dart';
-import '../widgets/lent_offer_card.dart';
+import '../widgets/lent_daily.dart';
 import '../saintle/saintle_entries.dart';
-import '../widgets/continue_journey_card.dart';
 import 'dart:async';
 import '../core/strings_130.dart';
 import '../data/daily_prayer.dart';
@@ -261,8 +260,7 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
                   width: double.infinity,
                   child: _prayerOfTheDayFallback(),
                 ),
-              ContinueJourneyCard(now: widget.now),
-              LentOfferCard(now: widget.now),
+              HomeJourneyCards(now: widget.now),
               if (!_welcomeBack && FirstSteps.showOn(_now)) ...<Widget>[
                 const SizedBox(height: 12),
                 _firstStepsHint(),

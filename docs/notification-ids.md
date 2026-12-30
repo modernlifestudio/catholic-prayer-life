@@ -37,6 +37,7 @@ Reminder identifiers are defined in `lib/data/reminder_plan.dart` (`ReminderIds`
 | Nightly Examen bedtime reminder (1.5.0) | **14000–14099** |
 | Learn prayers by heart practice reminder (1.6.0) | 15000–15099 |
 | Custom prayer routine reminders (1.6.0) | 16000–16099 |
+| Lent Friday abstinence and Stations of the Cross reminders (1.7.1) | 18000–18099 |
 
 The bedtime reminder is off until the user turns it on in Pray → Nightly Examen. The fourteen-day rolling planner uses 14000–14014. Finishing the Examen removes that day's bedtime reminder. Tapping the notification opens `open:examen`. The master reminder switch, pauses and the existing notification limits still apply. Because the user chooses this bedtime specifically, quiet hours do not move or skip it.
 
@@ -45,3 +46,5 @@ Individual intention reminders stop when the intention is answered or deleted, a
 The practice reminder for Pray → Learn prayers by heart is off until the user turns it on. The rolling planner uses 15000–15014. Practising removes that day's reminder. Tapping the notification opens `open:learn-by-heart`. The master switch, pauses, quiet hours and notification limits apply.
 
 Each custom prayer routine can have an optional reminder, off until the user turns it on. These reminders require Prayer Life Complete and use 16000–16099 within the existing notification limits, quiet hours, master switch and pauses. Finishing a routine removes that day's reminder for it. Tapping the notification opens `open:my-routines/<id>`. The lock screen shows a generic message rather than the routine's name.
+
+The Lent Friday reminders are off until the user turns them on in Settings. On the Fridays of Lent they remind the user at 08:00 about abstinence and at 15:00 about the Stations of the Cross. The abstinence reminder is skipped on a solemnity. Tapping either notification opens open:journeys/lent. The master switch, pauses, quiet hours and notification limits apply.

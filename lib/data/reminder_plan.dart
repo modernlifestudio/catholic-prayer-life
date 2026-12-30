@@ -19,6 +19,7 @@ import 'daily_prayer.dart';
 import 'guided_programmes.dart';
 import 'intention_reminders.dart';
 import 'journeys.dart';
+import 'lent_practices.dart';
 import 'novena_circles.dart';
 import 'spiritual_days.dart';
 import '../core/circle_strings.dart';
@@ -70,6 +71,7 @@ enum ReminderKind {
   bedtime,
   prayerPractice,
   customRoutine,
+  lentFriday,
   reengage,
   gentle,
 }
@@ -137,6 +139,8 @@ class ReminderIds {
 
   static const int customRoutine = 16000;
 
+  static const int lentFriday = 18000;
+
   /// Size of every id range.
   static const int rangeSize = 100;
 
@@ -166,6 +170,7 @@ class ReminderIds {
     ReminderKind.bedtime => bedtime,
     ReminderKind.prayerPractice => prayerPractice,
     ReminderKind.customRoutine => customRoutine,
+    ReminderKind.lentFriday => lentFriday,
     ReminderKind.reengage => reengage,
     ReminderKind.journey => journey,
     ReminderKind.novenaStart => novenaStartOverflow,
@@ -355,6 +360,7 @@ class ReminderSettings {
     this.practisedDay,
     this.customRoutines = const <CustomRoutine>[],
     this.customRoutinesCompleted = const <String, String>{},
+    this.lentFridayOn = false,
   });
 
   final int? morningMinute;
@@ -405,6 +411,7 @@ class ReminderSettings {
   final String? practisedDay;
   final List<CustomRoutine> customRoutines;
   final Map<String, String> customRoutinesCompleted;
+  final bool lentFridayOn;
   final bool dailyCompletedToday;
   final bool morningCompletedToday;
   final bool middayCompletedToday;
@@ -470,6 +477,7 @@ class ReminderSettings {
           bedtimeMinute != null,
           practiceMinute != null,
           customRoutines.isNotEmpty,
+          lentFridayOn,
         ].where((bool b) => b).length;
 }
 
@@ -959,6 +967,34 @@ class ReminderPlanner {
         o.payload,
       );
     }
+    if (s.lentFridayOn) {
+      // Opt-in Friday reminders. If the person opts in before Lent, keep the
+      // first Friday scheduled even when it is beyond the rolling window.
+      int upcoming = 0;
+      for (final DateTime day in LentPractices.fridays()) {
+        final DateTime last = at(day, 15 * 60);
+        if (!last.isAfter(now)) continue;
+        upcoming++;
+        if (day.isAfter(windowEnd) && upcoming > 1) break;
+        final String payload = LentPractices.journey.payload;
+        if (LentPractices.abstinenceRequired(day)) {
+          add(
+            ReminderKind.lentFriday,
+            at(day, 8 * 60),
+            LentPractices.t('abstinenceTitle'),
+            LentPractices.t('abstinenceBody'),
+            payload,
+          );
+        }
+        add(
+          ReminderKind.lentFriday,
+          last,
+          LentPractices.t('stationsTitle'),
+          LentPractices.t('stationsBody'),
+          payload,
+        );
+      }
+    }
     for (final JourneyReminder j in s.journeys) {
       for (final ({DateTime when, int day}) e in Journeys.reminderTimes(
         j,
@@ -1036,7 +1072,8 @@ class ReminderPlanner {
         }
         if (movedAway) continue;
       }
-      if (r.kind == ReminderKind.novenaStart &&
+      if ((r.kind == ReminderKind.novenaStart ||
+              r.kind == ReminderKind.lentFriday) &&
           !DayMath.sameDay(when, r.when)) {
         continue;
       }
@@ -1472,6 +1509,7 @@ class ReminderStore {
       sundayMinute: sundayOn ? sundayMinute : null,
       adventMinute: adventOn ? adventMinute : null,
       lentMinute: lentOn ? lentMinute : null,
+      lentFridayOn: AppStorage.getFlag(LentPractices.fridayReminderKey),
       easterMinute: easterOn ? easterMinute : null,
       devotionalMinute: devotionalOn ? devotionalMinute : null,
       intentionReminders: Entitlement.instance.isComplete
@@ -1533,6 +1571,7 @@ class ReminderStore {
       sundayOnKey,
       adventOnKey,
       lentOnKey,
+      LentPractices.fridayReminderKey,
       easterOnKey,
       devotionalOnKey,
       reengageOnKey,

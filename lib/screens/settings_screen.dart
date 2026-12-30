@@ -35,6 +35,7 @@ import '../core/strings_126.dart';
 import '../core/strings_127.dart';
 import 'invite_screen.dart';
 import '../data/widget_sync.dart';
+import '../widgets/lent_daily.dart';
 import 'info_screen.dart';
 import 'plans_screen.dart';
 import '../widgets/app_switch.dart';
@@ -272,6 +273,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                         chevron: true,
                       ),
                     ),
+                    LentFridayReminderSetting(onChanged: _readReminders),
                     // 1.3.0: hide the gentle prayer chain on Today.
                     SettingsRow(
                       S130b.t('chainShow'),

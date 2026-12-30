@@ -13,6 +13,8 @@ import '../widgets/paywall_sheet.dart';
 import '../core/day_math.dart';
 import '../core/journey_text.dart';
 import '../data/journeys.dart';
+import '../data/lent_practices.dart';
+import '../widgets/lent_daily.dart';
 import '../data/notification_service.dart';
 import '../data/reminder_plan.dart';
 import '../widgets/app_card.dart';
@@ -374,6 +376,31 @@ class _JourneyScreenState extends State<JourneyScreen> {
     Text(JourneyText.resolve(day.prayer), style: AppTextStyles.prayerBody),
   ];
 
+  /// Before the journey is started, the daily Lent reflection still opens
+  /// first, followed by the usual choice to start the journey.
+  List<Widget> _lentSetup(DateTime now) {
+    final List<Widget> setup = _setup(now);
+    if (d.id != 'lent' || !LentPractices.inSeason(now) || d.isLastDay(now)) {
+      return setup;
+    }
+    final JourneyDay day = LentPractices.content(now);
+    return <Widget>[
+      if (Journeys.isLocked(d.id, now: now))
+        ..._locked()
+      else ...<Widget>[
+        ..._content(day),
+        if (day.source != null) ...<Widget>[
+          const SizedBox(height: 8),
+          _source(day.source!),
+        ],
+      ],
+      const SizedBox(height: 24),
+      const Divider(),
+      const SizedBox(height: 24),
+      ...setup,
+    ];
+  }
+
   List<Widget> _setup(DateTime now) {
     if (d.isAfterEnd(now) || d.isHidden(now)) {
       return <Widget>[
@@ -683,7 +710,7 @@ class _JourneyScreenState extends State<JourneyScreen> {
     if (d.calendarBased && d.isAfterEnd(now)) {
       body = _setup(now);
     } else if (p == null || (_restarting && p.isComplete(d))) {
-      body = _setup(now);
+      body = _lentSetup(now);
     } else if (d.calendarBased &&
         (d.isLastDay(now) || (p.isComplete(d) && p.prayedOn(now)))) {
       body = _active(p, now);
@@ -713,6 +740,7 @@ class _JourneyScreenState extends State<JourneyScreen> {
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: <Widget>[
                   ...body,
+                  if (d.id == 'lent') const LentPracticesTracker(),
                   if (NovenaCatalogue.forJourney(d.id) case final NovenaEntry n)
                     NovenaFeastDetails(novena: n),
                 ],
