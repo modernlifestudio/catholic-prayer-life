@@ -1,13 +1,39 @@
 import 'package:flutter/foundation.dart';
-import 'package:url_launcher/url_launcher.dart';
 
 import '../core/entitlement.dart';
 import 'app_analytics.dart';
 import 'app_storage.dart';
 import 'growth_session.dart';
+import 'newsletter.dart';
 import 'review_prompt.dart';
 
-enum EmailSubscribeResult { success, invalid, failed }
+enum EmailSubscribeResult {
+  success,
+  alreadySubscribed,
+  invalid,
+  rateLimited,
+  failed,
+  rejected,
+}
+
+extension EmailSubscribeResultState on EmailSubscribeResult {
+  bool get accepted =>
+      this == EmailSubscribeResult.success ||
+      this == EmailSubscribeResult.alreadySubscribed;
+
+  static EmailSubscribeResult? from(NewsletterResult? result) =>
+      switch (result) {
+        NewsletterResult.pending => EmailSubscribeResult.success,
+        NewsletterResult.alreadySubscribed =>
+          EmailSubscribeResult.alreadySubscribed,
+        NewsletterResult.invalid => EmailSubscribeResult.invalid,
+        NewsletterResult.rateLimited => EmailSubscribeResult.rateLimited,
+        NewsletterResult.failed ||
+        NewsletterResult.busy => EmailSubscribeResult.failed,
+        NewsletterResult.rejected => EmailSubscribeResult.rejected,
+        null => null,
+      };
+}
 
 class EmailUpdates {
   const EmailUpdates._();
@@ -22,11 +48,17 @@ class EmailUpdates {
   /// The Today tab may remain mounted behind another tab.
   static bool todayTabVisible = true;
 
-  @visibleForTesting
-  static Future<bool> Function(Uri uri)? debugOpen;
+  static const String newsletterKey = 'cpl_email_newsletter_v2';
 
-  static bool _inFlight = false;
-  static bool get inFlight => _inFlight;
+  static final Newsletter newsletter = Newsletter(
+    source: 'prayer-life-app',
+    read: () => AppStorage.getStr(newsletterKey),
+    write: (String? value) => AppStorage.writeTypedQuiet(newsletterKey, value),
+    onSuccess: (NewsletterResult result) =>
+        AppStorage.setFlag(subscribedKey, true),
+  )..addListener(changed);
+
+  static bool get inFlight => newsletter.busy;
 
   static bool get subscribed => AppStorage.getFlag(subscribedKey);
 
@@ -37,29 +69,7 @@ class EmailUpdates {
     ...AppAnalytics.activeDays(),
   };
 
-  static bool isValidEmail(String input) {
-    final String email = input.trim();
-    if (email.isEmpty || email.length > 254) return false;
-    final List<String> parts = email.split('@');
-    if (parts.length != 2) return false;
-    final String local = parts[0];
-    final String domain = parts[1];
-    if (local.isEmpty ||
-        local.length > 64 ||
-        local.startsWith('.') ||
-        local.endsWith('.') ||
-        local.contains('..') ||
-        !RegExp(r"^[A-Za-z0-9.!#$%&'*+/=?^_{}|~-]+$").hasMatch(local)) {
-      return false;
-    }
-    final List<String> labels = domain.split('.');
-    if (labels.length < 2) return false;
-    final RegExp label = RegExp(
-      r'^[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?$',
-    );
-    if (labels.any((String l) => !label.hasMatch(l))) return false;
-    return RegExp(r'^[A-Za-z]{2,63}$').hasMatch(labels.last);
-  }
+  static bool isValidEmail(String input) => Newsletter.isValidEmail(input);
 
   static DateTime? get dismissedAt {
     final int ms = AppStorage.getInt(dismissedKey);
@@ -110,6 +120,7 @@ class EmailUpdates {
   }
 
   static void dismiss(DateTime now, {String placement = 'today'}) {
+    if (!newsletter.accepted) newsletter.cancel();
     AppStorage.setInt(dismissedKey, now.millisecondsSinceEpoch);
     AppAnalytics.track(
       'email_signup_dismissed',
@@ -120,18 +131,14 @@ class EmailUpdates {
     changed();
   }
 
-  static Uri subscribeUri(String email) => Uri.parse(
-    'https://modernlifemagazine.substack.com/subscribe?email=${Uri.encodeComponent(email.trim())}',
-  );
-
-  /// Opens the Modern Life subscription page with the address filled in.
-  /// Only a page that opened successfully marks this device as subscribed.
   static Future<EmailSubscribeResult> subscribe(
     String input, {
     required String placement,
+    String? firstName,
   }) async {
     final String email = input.trim();
     if (!isValidEmail(email)) {
+      await newsletter.cancel();
       AppAnalytics.track(
         'email_signup_failed',
         AnalyticsCategory.engagement,
@@ -142,49 +149,51 @@ class EmailUpdates {
       );
       return EmailSubscribeResult.invalid;
     }
-    if (subscribed) return EmailSubscribeResult.success;
-    if (_inFlight) return EmailSubscribeResult.failed;
-    _inFlight = true;
+    if (subscribed) {
+      return EmailSubscribeResultState.from(newsletter.result) ==
+              EmailSubscribeResult.success
+          ? EmailSubscribeResult.success
+          : EmailSubscribeResult.alreadySubscribed;
+    }
+    if (inFlight) return EmailSubscribeResult.failed;
+    AppAnalytics.track(
+      'email_signup_submitted',
+      AnalyticsCategory.engagement,
+      properties: <String, Object>{'placement': placement},
+    );
+    final EmailSubscribeResult result = EmailSubscribeResultState.from(
+      await newsletter.subscribe(email, firstName: firstName),
+    )!;
+    trackResult(result, placement);
     changed();
-    try {
+    return result;
+  }
+
+  static void trackResult(EmailSubscribeResult result, String placement) {
+    if (result.accepted) {
       AppAnalytics.track(
-        'email_signup_submitted',
+        'email_signup_subscribed',
         AnalyticsCategory.engagement,
-        properties: <String, Object>{'placement': placement},
+        properties: <String, Object>{
+          'placement': placement,
+          'method': 'website',
+        },
       );
-      bool opened = false;
-      try {
-        final Uri uri = subscribeUri(email);
-        opened = debugOpen != null
-            ? await debugOpen!(uri)
-            : await launchUrl(uri, mode: LaunchMode.inAppBrowserView);
-      } catch (_) {
-        opened = false;
-      }
-      if (opened) {
-        AppStorage.setFlag(subscribedKey, true);
-        AppAnalytics.track(
-          'email_signup_subscribed',
-          AnalyticsCategory.engagement,
-          properties: <String, Object>{
-            'placement': placement,
-            'method': 'browser',
-          },
-        );
-        return EmailSubscribeResult.success;
-      }
+    } else {
       AppAnalytics.track(
         'email_signup_failed',
         AnalyticsCategory.engagement,
         properties: <String, Object>{
           'placement': placement,
-          'reason': 'browser_failed',
+          'reason': result.name,
         },
       );
-      return EmailSubscribeResult.failed;
-    } finally {
-      _inFlight = false;
-      changed();
     }
+  }
+
+  static void resetSubscription() {
+    AppStorage.setFlag(subscribedKey, false);
+    newsletter.cancel();
+    changed();
   }
 }

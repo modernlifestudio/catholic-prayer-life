@@ -175,9 +175,43 @@ class _EmailUpdatesFormState extends State<EmailUpdatesForm> {
 
   bool get _home => widget.placement == 'today';
   DateTime get _now => widget.now ?? DayClock.instance.now();
+  String _lastSaved = '';
+
+  @override
+  void initState() {
+    super.initState();
+    _lastSaved = EmailUpdates.newsletter.savedEmail ?? '';
+    _email.text = _lastSaved;
+    _result = EmailSubscribeResultState.from(EmailUpdates.newsletter.result);
+    EmailUpdates.changes.addListener(_sync);
+  }
+
+  void _sync() {
+    if (!mounted) return;
+    final String saved = EmailUpdates.newsletter.savedEmail ?? '';
+    final EmailSubscribeResult? result = EmailSubscribeResultState.from(
+      EmailUpdates.newsletter.result,
+    );
+    setState(() {
+      if (!_busy && !EmailUpdates.inFlight) {
+        if (EmailUpdates.subscribed) {
+          _email.clear();
+          _lastSaved = '';
+          _result = result;
+        } else {
+          if (saved != _lastSaved) {
+            _email.text = saved;
+            _lastSaved = saved;
+          }
+          if (result != null) _result = result;
+        }
+      }
+    });
+  }
 
   @override
   void dispose() {
+    EmailUpdates.changes.removeListener(_sync);
     _email.dispose();
     super.dispose();
   }
@@ -194,7 +228,6 @@ class _EmailUpdatesFormState extends State<EmailUpdatesForm> {
       _email.text,
       placement: widget.placement,
     );
-    widget.onRetainResult?.call(result == EmailSubscribeResult.success);
     if (!mounted) {
       EmailUpdates.changed();
       return;
@@ -202,7 +235,8 @@ class _EmailUpdatesFormState extends State<EmailUpdatesForm> {
     setState(() {
       _busy = false;
       _result = result;
-      if (result == EmailSubscribeResult.success) _email.clear();
+      _lastSaved = EmailUpdates.newsletter.savedEmail ?? '';
+      if (result.accepted) _email.clear();
     });
     EmailUpdates.changed();
   }
@@ -219,20 +253,40 @@ class _EmailUpdatesFormState extends State<EmailUpdatesForm> {
   @override
   Widget build(BuildContext context) {
     if (EmailUpdates.subscribed) {
-      final String text = _result == EmailSubscribeResult.success
-          ? EmailStrings.t('success')
-          : EmailStrings.t('subscribed');
+      final EmailSubscribeResult? saved = EmailSubscribeResultState.from(
+        EmailUpdates.newsletter.result,
+      );
+      final String key = switch (saved) {
+        EmailSubscribeResult.success => 'success',
+        EmailSubscribeResult.alreadySubscribed => 'alreadySubscribed',
+        _ => 'subscribed',
+      };
       return Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: <Widget>[
           Semantics(
             liveRegion: true,
             child: Text(
-              text,
+              EmailStrings.t(key),
               key: const Key('email-updates-success'),
               style: AppTextStyles.body,
             ),
           ),
+          if (!_home)
+            TextButton(
+              key: const Key('email-updates-another'),
+              onPressed: EmailUpdates.inFlight
+                  ? null
+                  : () {
+                      EmailUpdates.resetSubscription();
+                      setState(() {
+                        _email.clear();
+                        _lastSaved = '';
+                        _result = null;
+                      });
+                    },
+              child: Text(EmailStrings.t('another'), style: AppTextStyles.meta),
+            ),
           if (_home)
             Align(
               alignment: Alignment.centerRight,
@@ -245,9 +299,15 @@ class _EmailUpdatesFormState extends State<EmailUpdatesForm> {
       );
     }
 
-    final String? error = _result == EmailSubscribeResult.failed
-        ? EmailStrings.t('error')
-        : null;
+    final bool busy = _busy || EmailUpdates.inFlight;
+    final String? error = switch (_result) {
+      EmailSubscribeResult.failed => EmailStrings.t(
+        EmailUpdates.newsletter.retryPending ? 'error' : 'retryFailed',
+      ),
+      EmailSubscribeResult.rateLimited => EmailStrings.t('rateLimited'),
+      EmailSubscribeResult.rejected => EmailStrings.t('retryFailed'),
+      _ => null,
+    };
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
@@ -261,7 +321,7 @@ class _EmailUpdatesFormState extends State<EmailUpdatesForm> {
         TextField(
           key: const Key('email-updates-field'),
           controller: _email,
-          enabled: !_busy,
+          enabled: !busy,
           keyboardType: TextInputType.emailAddress,
           textInputAction: TextInputAction.done,
           autocorrect: false,
@@ -276,8 +336,10 @@ class _EmailUpdatesFormState extends State<EmailUpdatesForm> {
                 : null,
             errorMaxLines: 3,
           ),
-          onChanged: (_) {
-            if (_result == EmailSubscribeResult.invalid) {
+          onChanged: (String value) {
+            EmailUpdates.newsletter.edited(value);
+            _lastSaved = EmailUpdates.newsletter.savedEmail ?? '';
+            if (_result != null) {
               setState(() => _result = null);
             }
           },
@@ -308,7 +370,7 @@ class _EmailUpdatesFormState extends State<EmailUpdatesForm> {
           children: <Widget>[
             TextButton(
               key: const Key('email-updates-subscribe'),
-              onPressed: _busy ? null : _submit,
+              onPressed: busy ? null : _submit,
               style: TextButton.styleFrom(
                 backgroundColor: AppColors.gilt.withValues(alpha: 0.14),
                 foregroundColor: AppColors.ink,
@@ -318,14 +380,32 @@ class _EmailUpdatesFormState extends State<EmailUpdatesForm> {
                 ),
               ),
               child: Text(
-                EmailStrings.t(_busy ? 'sending' : 'subscribe'),
+                EmailStrings.t(busy ? 'sending' : 'subscribe'),
                 style: AppTextStyles.label,
               ),
             ),
+            if (!_home && EmailUpdates.newsletter.retryPending)
+              TextButton(
+                key: const Key('email-updates-cancel'),
+                onPressed: busy
+                    ? null
+                    : () {
+                        EmailUpdates.newsletter.cancel();
+                        setState(() {
+                          _email.clear();
+                          _lastSaved = '';
+                          _result = null;
+                        });
+                      },
+                child: Text(
+                  EmailStrings.t('cancel'),
+                  style: AppTextStyles.meta,
+                ),
+              ),
             if (_home)
               TextButton(
                 key: const Key('email-updates-dismiss'),
-                onPressed: _busy
+                onPressed: busy
                     ? null
                     : () {
                         FocusScope.of(context).unfocus();

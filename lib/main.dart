@@ -36,6 +36,7 @@ import 'widgets/paywall_link_screen.dart';
 import 'data/guided_programmes.dart';
 import 'screens/section_detail_screen.dart';
 import 'data/app_storage.dart';
+import 'data/email_updates.dart';
 import 'data/cloud_sync.dart';
 import 'data/journal.dart';
 import 'data/notification_service.dart';
@@ -118,6 +119,7 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
     NotificationService.instance.onSelect = _openPrayer;
 
     WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) unawaited(EmailUpdates.newsletter.start());
       final String? pending = NotificationService.instance.takePendingPayload();
       if (pending != null) _openPrayer(pending);
       ScreenshotHook.open(navigatorKey.currentState);
@@ -229,7 +231,12 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
 
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state == AppLifecycleState.paused ||
+        state == AppLifecycleState.hidden) {
+      EmailUpdates.newsletter.pause();
+    }
     if (state == AppLifecycleState.resumed) {
+      unawaited(EmailUpdates.newsletter.opened());
       Entitlement.instance.checkSubscriptionClock();
       unawaited(Entitlement.instance.refresh());
       // 1.2.5: tells everything when the 7-day free trial has just ended.
@@ -250,6 +257,7 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
 
   @override
   void dispose() {
+    EmailUpdates.newsletter.stop();
     if (CloudSync.instance.onApplied == _onCloudMerge) {
       CloudSync.instance.onApplied = null;
     }

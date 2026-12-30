@@ -45,6 +45,7 @@ import '../widgets/settings_row.dart';
 import '../widgets/email_updates.dart';
 import '../core/email_strings.dart';
 import '../data/email_updates.dart';
+import '../data/newsletter.dart';
 import '../widgets/text_size_stepper.dart';
 import '../v12/extras.dart';
 import '../v12/strings.dart';
@@ -381,7 +382,14 @@ class _SettingsScreenState extends State<SettingsScreen> {
                                 EmailStrings.t('title'),
                                 key: const Key('email-updates-row'),
                                 subtitle: EmailUpdates.subscribed
-                                    ? EmailStrings.t('subscribed')
+                                    ? EmailStrings.t(switch (EmailUpdates
+                                          .newsletter
+                                          .result) {
+                                        NewsletterResult.pending => 'success',
+                                        NewsletterResult.alreadySubscribed =>
+                                          'alreadySubscribed',
+                                        _ => 'subscribed',
+                                      })
                                     : null,
                                 trailing: const SettingsChevron(),
                                 onTap: () => Navigator.of(context).push(
