@@ -1,8 +1,12 @@
+import '../core/day_math.dart';
+import 'prayer_chain.dart';
 import 'spiritual_days.dart';
 
-/// Days prayed in the current run. One day away is allowed; seven further
-/// days of prayer make that grace day available again. Only days actually
-/// prayed are counted.
+/// Days prayed in the current run, as shown on the Journey screen.
+///
+/// 1.7.1: uses the same rules as the home prayer chain ([PrayerChain]):
+/// any SpiritualDays day counts, Saintle does not, and up to two mercy days
+/// are allowed in any rolling seven days. The third miss ends the chain.
 class PrayerStreak {
   const PrayerStreak({
     required this.days,
@@ -11,104 +15,27 @@ class PrayerStreak {
     required this.hasPrayed,
   });
 
-  static const int renewGraceAfter = 7;
-
   final int days;
   final bool prayedToday;
 
-  /// True when yesterday was a grace day and the run continues.
+  /// True when a recent mercy day kept the chain going.
   final bool graceRecent;
   final bool hasPrayed;
-
-  static DateTime? _parse(String s) {
-    final RegExpMatch? m = RegExp(
-      r'^([0-9]{4})-([0-9]{2})-([0-9]{2})$',
-    ).firstMatch(s);
-    if (m == null) return null;
-    final int y = int.parse(m.group(1)!);
-    final int mo = int.parse(m.group(2)!);
-    final int d = int.parse(m.group(3)!);
-    final DateTime day = DateTime.utc(y, mo, d);
-    if (day.year != y || day.month != mo || day.day != d) return null;
-    return day;
-  }
-
-  static int _between(DateTime a, DateTime b) => b.difference(a).inDays;
 
   static PrayerStreak current(DateTime now) =>
       fromDays(SpiritualDays.load(), now);
 
   static PrayerStreak fromDays(Iterable<String> stored, DateTime now) {
-    final DateTime today = DateTime.utc(now.year, now.month, now.day);
-    final Set<DateTime> unique = <DateTime>{};
-    for (final String s in stored) {
-      final DateTime? d = _parse(s);
-      if (d != null && !d.isAfter(today)) unique.add(d);
-    }
-    final List<DateTime> days = unique.toList()..sort();
-    if (days.isEmpty) {
-      return const PrayerStreak(
-        days: 0,
-        prayedToday: false,
-        graceRecent: false,
-        hasPrayed: false,
-      );
-    }
-
-    int count = 0;
-    bool graceUsed = false;
-    int sinceGrace = 0;
-
-    void prayed() {
-      count++;
-      if (graceUsed) {
-        sinceGrace++;
-        if (sinceGrace >= renewGraceAfter) {
-          graceUsed = false;
-          sinceGrace = 0;
-        }
-      }
-    }
-
-    for (int i = 0; i < days.length; i++) {
-      if (i == 0) {
-        prayed();
-        continue;
-      }
-      final int gap = _between(days[i - 1], days[i]) - 1;
-      if (gap == 0) {
-        prayed();
-      } else if (gap == 1 && !graceUsed) {
-        graceUsed = true;
-        sinceGrace = 0;
-        prayed();
-      } else {
-        count = 0;
-        graceUsed = false;
-        sinceGrace = 0;
-        prayed();
-      }
-    }
-
-    final int sinceLast = _between(days.last, today);
-    bool graceRecent = false;
-    if (sinceLast == 2) {
-      if (graceUsed) {
-        count = 0;
-      } else {
-        graceRecent = true;
-      }
-    } else if (sinceLast > 2) {
-      count = 0;
-    } else if (sinceLast <= 1 && days.length >= 2) {
-      graceRecent = _between(days[days.length - 2], days.last) == 2;
-    }
-
+    final DateTime today = DayMath.dateOnly(now);
+    final PrayerChainHistory h = PrayerChain.history(
+      now,
+      prayed: PrayerChain.prayedDays(stored.toSet()),
+    );
     return PrayerStreak(
-      days: count,
-      prayedToday: sinceLast == 0,
-      graceRecent: graceRecent && count > 0,
-      hasPrayed: true,
+      days: h.current,
+      prayedToday: h.prayed.contains(today),
+      graceRecent: h.state.mercyUsedRecently,
+      hasPrayed: h.state.everPrayed,
     );
   }
 }

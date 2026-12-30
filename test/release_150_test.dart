@@ -333,10 +333,13 @@ void main() {
       expect(on(<int>[7, 8, 10], 10).graceRecent, isTrue);
     });
 
-    test('two days away or a second single day away starts afresh', () {
-      expect(on(<int>[7, 8], 11).days, 0);
+    test('two mercy days keep the count and a third ends it', () {
+      expect(on(<int>[7, 8], 11).days, 2);
       expect(on(<int>[7, 8], 11).hasPrayed, isTrue);
-      expect(on(<int>[6, 8, 10], 10).days, 1);
+      expect(on(<int>[7, 8], 12).days, 0);
+      expect(on(<int>[7, 8], 12).hasPrayed, isTrue);
+      expect(on(<int>[6, 8, 10], 10).days, 3);
+      expect(on(<int>[6, 8, 10, 12], 12).days, 1);
       expect(on(<int>[1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 13], 13).days, 11);
     });
 
@@ -636,11 +639,7 @@ void main() {
       for (final String k in keys) {
         final String v = lang.value[k]!;
         expect(v.trim(), isNotEmpty, reason: '${lang.key} $k');
-        expect(
-          banned.hasMatch(v),
-          isFalse,
-          reason: '${lang.key} $k: $v',
-        );
+        expect(banned.hasMatch(v), isFalse, reason: '${lang.key} $k: $v');
         for (final String ph in <String>['{0}', '{1}']) {
           expect(
             v.contains(ph),

@@ -182,6 +182,7 @@ class _CatholicPrayerAppState extends State<CatholicPrayerApp>
       'reminders',
       'intentionreminders',
       'candledays',
+      'prayerchainbest',
       'favouritesaints',
       'journeys',
       'learnprayers',

@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'personal_dates.dart';
 import 'spiritual_days.dart';
+import 'prayer_chain.dart';
 import 'pray_with_me.dart';
 import 'referral.dart';
 import 'dart:convert';
@@ -386,6 +387,32 @@ class _StringMapCollection extends SyncCollection {
   }
 }
 
+/// 1.7.1: the best prayer chain, in its own iCloud key beside candledays.
+/// Older app versions neither read nor write this key.
+class _BestChainCollection extends SyncCollection {
+  const _BestChainCollection();
+
+  @override
+  String get name => 'prayerchainbest';
+
+  @override
+  Map<String, String> read() {
+    final int best = PrayerChain.storedBest;
+    return best > 0 ? <String, String>{'best': '$best'} : <String, String>{};
+  }
+
+  @override
+  void write(Map<String, String> records, List<String> order) {
+    final int? value = int.tryParse(records['best'] ?? '');
+    final int current = PrayerChain.storedBest;
+    if (value != null && value > current) {
+      AppStorage.applyingCloud(
+        () => AppStorage.writeTypedQuiet(PrayerChain.bestKey, value),
+      );
+    }
+  }
+}
+
 /// The native side (ios/Runner/AppDelegate.swift, "prayerlife/icloud").
 abstract class CloudStore {
   /// Values for [keys]; a missing key is absent. Throws if unavailable.
@@ -484,10 +511,13 @@ class CloudSync extends ChangeNotifier {
       final Object? id = d['id'];
       return id is String && id.isNotEmpty ? id : null;
     }),
-    _JsonListCollection('candledays', SpiritualDays.key, (Map<String, dynamic> d) {
+    _JsonListCollection('candledays', SpiritualDays.key, (
+      Map<String, dynamic> d,
+    ) {
       final Object? day = d['day'];
       return day is String ? day : null;
     }),
+    const _BestChainCollection(),
     _JsonListCollection('praywithme', PrayWithMe.key, (Map<String, dynamic> d) {
       final Object? id = d['id'];
       return id is String && id.isNotEmpty ? id : null;
@@ -502,16 +532,20 @@ class CloudSync extends ChangeNotifier {
     const _PreferencesCollection('reminders', SyncedPreferences.reminders),
     const _FavouriteSaintsCollection(),
     const _JourneysCollection(),
-    _JsonListCollection('customroutines', CustomRoutines.storageKey, (
-      Map<String, dynamic> r,
-    ) => CustomRoutine.fromJson(r)?.id),
-    const _StringMapCollection('customroutinedays', CustomRoutines.completedKey),
-    const _StringMapCollection('learnprayers', LearnPrayers.progressKey),
-    const _KeyValueCollection(
-      'learnreminders',
-      <String>[],
-      <String>[LearnPrayers.reminderKey, LearnPrayers.practisedKey],
+    _JsonListCollection(
+      'customroutines',
+      CustomRoutines.storageKey,
+      (Map<String, dynamic> r) => CustomRoutine.fromJson(r)?.id,
     ),
+    const _StringMapCollection(
+      'customroutinedays',
+      CustomRoutines.completedKey,
+    ),
+    const _StringMapCollection('learnprayers', LearnPrayers.progressKey),
+    const _KeyValueCollection('learnreminders', <String>[], <String>[
+      LearnPrayers.reminderKey,
+      LearnPrayers.practisedKey,
+    ]),
     _JsonListCollection('journal', 'journal_v1', (Map<String, dynamic> e) {
       final Object? at = e['at'];
       final Object? text = e['text'];
@@ -543,6 +577,7 @@ class CloudSync extends ChangeNotifier {
 
   /// Keys whose writes should be synced.
   static bool isSyncedKey(String key) =>
+      key == PrayerChain.bestKey ||
       key == AppStorage.savedKey ||
       key == AppStorage.intentionsKey ||
       key == 'journal_v1' ||
@@ -682,6 +717,32 @@ class CloudSync extends ChangeNotifier {
         pruneBefore: prune,
         protectA: base == null,
       );
+
+      // A best chain only grows: two devices keep the larger of the two.
+      if (c.name == 'prayerchainbest') {
+        int highest = 0;
+        int time = 0;
+        for (final SyncDoc? doc in <SyncDoc?>[mine, remote]) {
+          final SyncRecord? r = doc?.records['best'];
+          final int value = int.tryParse(r?.value ?? '') ?? 0;
+          if (r != null && value > highest) {
+            highest = value;
+            time = r.t;
+          }
+          if (r != null && r.t > time) time = r.t;
+        }
+        final int deleted =
+            merged.tombstones['best'] ?? mine.tombstones['best'] ?? 0;
+        final int deletedRemote = remote?.tombstones['best'] ?? 0;
+        // Data is never reset by this app; keep any positive best chain.
+        if (highest > 0) {
+          int t = time;
+          if (deleted >= t) t = deleted + 1;
+          if (deletedRemote >= t) t = deletedRemote + 1;
+          merged.records['best'] = SyncRecord(t, '$highest');
+          merged.tombstones.remove('best');
+        }
+      }
 
       if (!mapEquals(_values(merged), local)) {
         c.write(_values(merged), _order(c, local, merged));

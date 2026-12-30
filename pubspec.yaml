@@ -96,6 +96,14 @@ flutter:
         - asset: assets/fonts/EBGaramond-Variable.ttf
         - asset: assets/fonts/EBGaramond-Italic-Variable.ttf
           style: italic
+    - family: Lora
+      fonts:
+        - asset: assets/fonts/Lora-Variable.ttf
+        - asset: assets/fonts/Lora-Italic-Variable.ttf
+          style: italic
+    - family: Manrope
+      fonts:
+        - asset: assets/fonts/Manrope-Variable.ttf
 
 # Build input only — the source PNG lives in assets/icon/ and is deliberately
 # NOT registered under flutter/assets, so it never ships inside the app.
