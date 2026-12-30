@@ -297,7 +297,7 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
               const SizedBox(height: 20),
               PrayerChainSlot(now: _now),
               if (PrayerChain.shown) const SizedBox(height: 20),
-              const SaintleEntry.today(),
+              SaintleEntry.today(now: _now),
               if (_tomorrow case final Prayer tomorrow) ...<Widget>[
                 const SizedBox(height: 16),
                 Text(

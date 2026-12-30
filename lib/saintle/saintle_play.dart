@@ -1,3 +1,4 @@
+import '../core/strings_171.dart';
 import 'saintle_game.dart';
 
 class SaintleGame {
@@ -31,8 +32,6 @@ class SaintleGame {
     }
     return (maxClues + 1 - clues) * 100;
   }
-
-  int get number => SaintleDaily.number(SaintleDaily.parseDay(day));
 
   bool alreadyGuessed(String id) =>
       _turns.any((SaintleTurn t) => t.guessId == id);
@@ -78,7 +77,8 @@ class SaintleGame {
     final String result = status == SaintleStatus.won
         ? '$revealedCount/$maxClues'
         : 'X/$maxClues';
-    return 'Saintle #$number $result\n$grid\n$appStoreUrl';
+    final String date = S171.shortDate(SaintleDaily.parseDay(day));
+    return 'Saintle · $date $result\n$grid\n$appStoreUrl';
   }
 
   Map<String, Object> toJson() => <String, Object>{

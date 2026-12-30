@@ -195,7 +195,7 @@ void main() {
       g.guess(g.answer.id);
       expect(
         g.shareText(),
-        'Saintle #5 3/6\n🟥🟨🟩⬜⬜⬜\nhttps://apps.apple.com/app/id6820480958',
+        'Saintle · 2 Jan 3/6\n🟥🟨🟩⬜⬜⬜\nhttps://apps.apple.com/app/id6820480958',
       );
       expect(g.shareText(), isNot(contains(g.answer.name)));
     });
@@ -207,7 +207,7 @@ void main() {
       }
       expect(
         g.shareText(),
-        'Saintle #5 X/6\n🟥🟥🟥🟥🟥🟥\nhttps://apps.apple.com/app/id6820480958',
+        'Saintle · 2 Jan X/6\n🟥🟥🟥🟥🟥🟥\nhttps://apps.apple.com/app/id6820480958',
       );
     });
   });

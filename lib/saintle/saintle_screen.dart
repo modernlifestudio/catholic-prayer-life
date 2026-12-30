@@ -11,6 +11,7 @@ import '../core/day_clock.dart';
 import '../core/ui_copy.dart';
 import '../widgets/app_card.dart';
 import 'saintle_controller.dart';
+import 'saintle_entries.dart';
 import 'saintle_game.dart';
 import 'saintle_leaderboard.dart';
 import 'saintle_play.dart';
@@ -142,7 +143,6 @@ class _SaintleScreenState extends State<SaintleScreen>
   @override
   Widget build(BuildContext context) {
     final SaintleGame? game = _loaded ? _c.game : null;
-    final int number = game?.number ?? 0;
     return Scaffold(
       key: const Key('saintle-screen'),
       backgroundColor: AppColors.paper,
@@ -152,7 +152,11 @@ class _SaintleScreenState extends State<SaintleScreen>
         elevation: 0,
         centerTitle: true,
         title: Text(
-          game == null ? 'Saintle' : 'Saintle #$number',
+          game == null
+              ? 'Saintle'
+              : saintleTitle(SaintleDaily.parseDay(game.day)),
+          maxLines: 2,
+          textAlign: TextAlign.center,
           style: AppTextStyles.heading,
         ),
       ),
