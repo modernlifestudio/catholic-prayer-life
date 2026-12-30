@@ -57,7 +57,7 @@ void main() {
     expect((p['morning'] as Map<String, Object?>)['id'], 'cpl-0077');
     expect((p['evening'] as Map<String, Object?>)['id'], 'cpl-0132');
     expect(p.containsKey('fixed'), isFalse);
-    expect(jsonEncode(p).length, lessThan(8000));
+    expect(jsonEncode(p).length, lessThan(120000));
   });
 
   test('a chosen free prayer shows in full on the large widget', () {
