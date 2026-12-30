@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 
 import '../core/app_assets.dart';
-import '../core/app_colors.dart';
+import '../core/day_clock.dart';
+import '../core/liturgical_theme.dart';
+import 'liturgical_look.dart';
 import '../core/app_strings.dart';
 import '../core/app_text_styles.dart';
 import '../core/strings_130.dart';
@@ -41,12 +43,15 @@ class AppTabBar extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final LiturgicalPalette look = LiturgicalTheme.paletteFor(
+      DayClock.instance.now(),
+    );
     return DecoratedBox(
       decoration: BoxDecoration(
-        color: AppColors.paper,
+        color: look.background,
         border: Border(
           top: BorderSide(
-            color: AppColors.hairline,
+            color: look.line,
             width: AppSpacing.hairlineWidth,
           ),
         ),
@@ -61,9 +66,7 @@ class AppTabBar extends StatelessWidget {
               child: Row(
                 children: List<Widget>.generate(_tabs.length, (int i) {
                   final bool active = i == currentIndex;
-                  final Color tint = active
-                      ? AppColors.gilt
-                      : AppColors.greyWarm;
+                  final Color tint = active ? look.accent : look.muted;
 
                   return Expanded(
                     child: InkWell(
@@ -81,6 +84,7 @@ class AppTabBar extends StatelessWidget {
                               maxLines: 1,
                               style: AppTextStyles.tabLabel.copyWith(
                                 color: tint,
+                                fontFamily: LookText.sans,
                               ),
                             ),
                           ),

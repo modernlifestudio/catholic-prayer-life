@@ -120,7 +120,6 @@ class LookButton extends StatelessWidget {
     final Color fg = quiet ? palette.accent : palette.onAccent;
     final BorderRadius r = BorderRadius.circular(height / 2);
     return SizedBox(
-      height: height,
       width: double.infinity,
       child: Material(
         color: quiet ? Colors.transparent : palette.accent,
@@ -131,27 +130,30 @@ class LookButton extends StatelessWidget {
               : BorderSide.none,
         ),
         clipBehavior: Clip.antiAlias,
-        child: InkWell(
-          onTap: onPressed,
-          child: Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 10),
-            child: Row(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: <Widget>[
-                if (icon != null) ...<Widget>[
-                  Icon(icon, size: 18, color: fg),
-                  const SizedBox(width: 7),
-                ],
-                Flexible(
-                  child: Text(
-                    label,
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                    textAlign: TextAlign.center,
-                    style: LookText.style(15, color: fg, weight: 600),
+        child: Semantics(
+          button: true,
+          enabled: onPressed != null,
+          child: InkWell(
+            onTap: onPressed,
+            child: Container(
+              constraints: BoxConstraints(minHeight: height),
+              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+              child: Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: <Widget>[
+                  if (icon != null) ...<Widget>[
+                    Icon(icon, size: 18, color: fg),
+                    const SizedBox(width: 7),
+                  ],
+                  Flexible(
+                    child: Text(
+                      label,
+                      textAlign: TextAlign.center,
+                      style: LookText.style(15, color: fg, weight: 600),
+                    ),
                   ),
-                ),
-              ],
+                ],
+              ),
             ),
           ),
         ),

@@ -83,6 +83,6 @@ void main() {
     await tester.pumpAndSettle();
     expect(tester.takeException(), isNull);
     expect(find.byKey(const Key('today-focus-card')), findsOneWidget);
-    expect(find.text(S130.t('todaysPrayer')), findsOneWidget);
+    expect(find.textContaining(S130.t('todaysPrayer')), findsOneWidget);
   });
 }

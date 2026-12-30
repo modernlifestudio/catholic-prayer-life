@@ -1,6 +1,6 @@
+import '../core/liturgical_theme.dart';
 import 'package:flutter/material.dart';
 
-import '../core/app_colors.dart';
 import '../core/app_refresh.dart';
 import '../core/app_text_styles.dart';
 import '../core/day_clock.dart';
@@ -8,7 +8,7 @@ import '../core/lent_journey.dart';
 import '../core/journey_text.dart';
 import '../data/journeys.dart';
 import '../screens/journey_screen.dart';
-import 'app_card.dart';
+import 'liturgical_look.dart';
 
 /// Invites people to the seasonal Lent journey until they begin it.
 class LentOfferCard extends StatelessWidget {
@@ -37,11 +37,13 @@ class LentOfferCard extends StatelessWidget {
         final JourneyDefinition d = LentJourney.lent;
         final bool before = d.isBeforeStart(at);
         final bool easter = d.isLastDay(at);
+        final LiturgicalPalette p = LiturgicalTheme.paletteFor(at);
         return Padding(
-          padding: const EdgeInsets.only(top: AppSpacing.gap16),
+          padding: const EdgeInsets.only(top: 20),
           child: Semantics(
             button: true,
-            child: AppCard(
+            child: LookCard(
+              palette: p,
               key: Key(before ? 'today-lent-offer' : 'today-lent-start'),
               onTap: () => JourneyScreen.open(context, d.id),
               child: Row(
@@ -56,7 +58,12 @@ class LentOfferCard extends StatelessWidget {
                               : JourneyStrings.t(
                                   before ? 'offerTitle' : 'offerOpen',
                                 ),
-                          style: AppTextStyles.rowTitle,
+                          style: LookText.style(
+                            17,
+                            color: p.ink,
+                            serifFace: true,
+                            weight: 500,
+                          ),
                         ),
                         const SizedBox(height: AppSpacing.gap4),
                         if (!easter)
@@ -67,13 +74,17 @@ class LentOfferCard extends StatelessWidget {
                                     d.freeDays!,
                                   ])
                                 : JourneyStrings.t('offerOpenBody'),
-                            style: AppTextStyles.secondary,
+                            style: LookText.style(
+                              13,
+                              color: p.muted,
+                              height: 1.35,
+                            ),
                           ),
                       ],
                     ),
                   ),
                   const SizedBox(width: AppSpacing.gap8),
-                  Icon(Icons.chevron_right, color: AppColors.inkSoft),
+                  Icon(Icons.chevron_right, color: p.muted),
                 ],
               ),
             ),

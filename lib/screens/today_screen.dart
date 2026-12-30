@@ -1,3 +1,8 @@
+import '../core/liturgical_theme.dart';
+import '../core/strings_171.dart';
+import '../data/prayer_chain.dart';
+import '../widgets/home_calendar_card.dart';
+import '../widgets/liturgical_look.dart';
 import '../widgets/lent_offer_card.dart';
 import '../saintle/saintle_entries.dart';
 import '../widgets/continue_journey_card.dart';
@@ -6,11 +11,9 @@ import '../core/strings_130.dart';
 import '../data/daily_prayer.dart';
 import '../data/spiritual_days.dart';
 import '../widgets/prayer_chain_slot.dart';
-import '../widgets/primary_button.dart';
 
 import 'package:flutter/material.dart';
 
-import '../core/app_colors.dart';
 import '../core/app_strings.dart';
 import '../core/app_text_styles.dart';
 import '../core/day_clock.dart';
@@ -20,9 +23,6 @@ import '../data/liturgical_calendar.dart';
 import '../data/prayer_repository.dart';
 import '../models/need.dart';
 import '../models/prayer.dart';
-import '../widgets/app_card.dart';
-import '../widgets/eyebrow_label.dart';
-import '../widgets/season_ribbon.dart';
 import '../core/ui_copy.dart';
 import 'main_shell.dart';
 import 'prayer_detail_screen.dart';
@@ -232,174 +232,168 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
 
   LiturgicalSeason get _season => LiturgicalCalendar.seasonFor(_now);
 
-  Color get _seasonColor => AppColors.seasonColor(_season.key);
-
   Prayer? get _prayerOfDay => PrayerRepository.prayerForDay(_now);
+
+  LiturgicalPalette get _palette => LiturgicalTheme.paletteFor(_now);
 
   @override
   Widget build(BuildContext context) {
+    final LiturgicalPalette p = _palette;
     return Scaffold(
-      backgroundColor: AppColors.paper,
+      backgroundColor: p.background,
       body: SafeArea(
-        child: Stack(
-          children: <Widget>[
-            SeasonRibbon(color: _seasonColor),
-            Column(
-              children: <Widget>[
-                Expanded(
-                  child: SingleChildScrollView(
-                    padding: const EdgeInsets.fromLTRB(
-                      AppSpacing.pagePadding,
-                      AppSpacing.scrollTopPadding,
-                      AppSpacing.pagePadding,
-                      0,
+        child: SingleChildScrollView(
+          padding: const EdgeInsets.fromLTRB(
+            18,
+            AppSpacing.scrollTopPadding,
+            18,
+            0,
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: <Widget>[
+              _header(),
+              const SizedBox(height: 20),
+              if (_prayerOfDay case final Prayer prayer)
+                _todayFocusCard(prayer)
+              else
+                SizedBox(
+                  width: double.infinity,
+                  child: _prayerOfTheDayFallback(),
+                ),
+              ContinueJourneyCard(now: widget.now),
+              LentOfferCard(now: widget.now),
+              if (!_welcomeBack && FirstSteps.showOn(_now)) ...<Widget>[
+                const SizedBox(height: 12),
+                _firstStepsHint(),
+              ],
+              if (_welcomeBack) ...<Widget>[
+                const SizedBox(height: 12),
+                InkWell(
+                  key: const Key('welcome-back'),
+                  borderRadius: BorderRadius.circular(16),
+                  onTap: () {
+                    setState(() => _welcomeBack = false);
+                    _openPrayerOfTheDay();
+                  },
+                  child: Container(
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 15,
+                      vertical: 12,
                     ),
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: <Widget>[
-                        _header(),
-                        // 1.3.0: one focus, today's prayer. Everything else
-                        // lives in the Pray and Candles tabs.
-                        const SizedBox(height: AppSpacing.gap24),
-                        if (_prayerOfDay case final Prayer prayer)
-                          _todayFocusCard(prayer)
-                        else
-                          SizedBox(
-                            width: double.infinity,
-                            child: _prayerOfTheDayFallback(),
-                          ),
-                        ContinueJourneyCard(now: widget.now),
-                        LentOfferCard(now: widget.now),
-                        const SaintleEntry.today(),
-                        if (!_welcomeBack &&
-                            FirstSteps.showOn(_now)) ...<Widget>[
-                          const SizedBox(height: AppSpacing.gap12),
-                          _firstStepsHint(),
-                        ],
-                        if (_welcomeBack) ...<Widget>[
-                          const SizedBox(height: AppSpacing.gap12),
-                          InkWell(
-                            key: const Key('welcome-back'),
-                            onTap: () {
-                              setState(() => _welcomeBack = false);
-                              _openPrayerOfTheDay();
-                            },
-                            child: Padding(
-                              padding: const EdgeInsets.symmetric(
-                                vertical: AppSpacing.gap8,
-                              ),
-                              child: Text(
-                                AppStrings.welcomeBack,
-                                style: AppTextStyles.body.copyWith(
-                                  color: AppColors.gilt,
-                                ),
-                              ),
-                            ),
-                          ),
-                        ],
-                        if (_tomorrow case final Prayer tomorrow) ...<Widget>[
-                          const SizedBox(height: AppSpacing.gap12),
-                          Text(
-                            S130.t('tomorrow', <Object>[
-                              PrayerL10n.title(tomorrow),
-                            ]),
-                            key: const Key('today-tomorrow'),
-                            style: AppTextStyles.label.copyWith(
-                              color: AppColors.greyWarm,
-                            ),
-                          ),
-                        ],
-                        const SizedBox(height: AppSpacing.gap24),
-                        // Reserved for the prayer chain (added next).
-                        PrayerChainSlot(now: _now),
-                        const SizedBox(height: AppSpacing.gap24),
-                      ],
+                    decoration: BoxDecoration(
+                      color: p.soft,
+                      borderRadius: BorderRadius.circular(16),
+                    ),
+                    child: Text(
+                      AppStrings.welcomeBack,
+                      style: LookText.style(14, color: p.accent, weight: 600),
                     ),
                   ),
                 ),
               ],
-            ),
-          ],
+              const SizedBox(height: 20),
+              HomeCalendarCard(now: _now, onTap: _openCalendar),
+              const SizedBox(height: 20),
+              PrayerChainSlot(now: _now),
+              if (PrayerChain.shown) const SizedBox(height: 20),
+              const SaintleEntry.today(),
+              if (_tomorrow case final Prayer tomorrow) ...<Widget>[
+                const SizedBox(height: 16),
+                Text(
+                  S130.t('tomorrow', <Object>[PrayerL10n.title(tomorrow)]),
+                  key: const Key('today-tomorrow'),
+                  style: LookText.style(13, color: p.muted, height: 1.35),
+                ),
+              ],
+              const SizedBox(height: AppSpacing.gap24),
+            ],
+          ),
         ),
       ),
     );
   }
 
   Widget _header() {
-    return Row(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      mainAxisAlignment: MainAxisAlignment.spaceBetween,
-      children: <Widget>[
-        Expanded(
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: <Widget>[
-              // 1.2.4: the date opens the Catholic calendar. A small
-              // chevron is the only visual cue; the label says where it goes.
-              Semantics(
-                button: true,
-                label:
-                    '${AppStrings.dateEyebrow(_now, _season.label)}. ${S124.t('todayDateHint')}',
-                excludeSemantics: true,
-                child: InkWell(
-                  key: const Key('today-date'),
-                  onTap: _openCalendar,
-                  child: ConstrainedBox(
-                    constraints: const BoxConstraints(minHeight: 32),
-                    child: Row(
-                      children: <Widget>[
-                        Container(
-                          width: AppSpacing.seasonDotSize,
-                          height: AppSpacing.seasonDotSize,
-                          decoration: BoxDecoration(
-                            color: _seasonColor,
-                            shape: BoxShape.circle,
-                          ),
-                        ),
-                        const SizedBox(width: AppSpacing.gap6),
-                        Flexible(
-                          child: EyebrowLabel(
-                            AppStrings.dateEyebrow(_now, _season.label),
-                          ),
-                        ),
-                        Icon(
-                          Icons.chevron_right,
-                          size: 14,
-                          color: AppColors.greyWarm,
-                        ),
-                      ],
-                    ),
-                  ),
-                ),
-              ),
-              const SizedBox(height: AppSpacing.gap8),
-              Text(
-                AppStrings.greetingFor(_now.hour),
-                style: AppTextStyles.title,
-              ),
-            ],
-          ),
-        ),
-        Transform.translate(
-          offset: const Offset(AppSpacing.gearOffsetX, -AppSpacing.gearOffsetY),
-          child: SizedBox(
-            width: AppSpacing.hitTarget,
-            height: AppSpacing.hitTarget,
-            child: IconButton(
-              onPressed: () => Navigator.of(context, rootNavigator: true).push(
-                MaterialPageRoute<void>(builder: (_) => const SettingsScreen()),
-              ),
-              tooltip: AppStrings.settingsTooltip,
-              padding: EdgeInsets.zero,
-              icon: Icon(
-                Icons.settings_outlined,
-                size: AppSpacing.iconSize,
-                color: AppColors.greyWarm,
-              ),
+    final LiturgicalPalette p = _palette;
+    final Widget greeting = Semantics(
+      header: true,
+      child: Text(
+        AppStrings.greetingFor(_now.hour),
+        style: LookText.style(25, color: p.ink, serifFace: true, weight: 500),
+      ),
+    );
+    final Widget pill = Semantics(
+      button: true,
+      label:
+          '${AppStrings.dateEyebrow(_now, _season.label)}. ${S124.t('todayDateHint')}',
+      onTap: _openCalendar,
+      excludeSemantics: true,
+      child: InkWell(
+        key: const Key('today-date'),
+        onTap: _openCalendar,
+        borderRadius: BorderRadius.circular(20),
+        child: Padding(
+          padding: const EdgeInsets.symmetric(vertical: 6),
+          child: Container(
+            padding: const EdgeInsets.symmetric(horizontal: 11, vertical: 6),
+            decoration: BoxDecoration(
+              color: p.soft,
+              borderRadius: BorderRadius.circular(20),
+              border: Border.all(color: p.heroLine),
+            ),
+            child: Text(
+              _season.label,
+              style: LookText.style(12, color: p.accent, weight: 600),
             ),
           ),
         ),
-      ],
+      ),
+    );
+    final Widget settings = Transform.translate(
+      offset: const Offset(8, 0),
+      child: SizedBox(
+        width: AppSpacing.hitTarget,
+        height: AppSpacing.hitTarget,
+        child: IconButton(
+          onPressed: () => Navigator.of(context, rootNavigator: true).push(
+            MaterialPageRoute<void>(builder: (_) => const SettingsScreen()),
+          ),
+          tooltip: AppStrings.settingsTooltip,
+          padding: EdgeInsets.zero,
+          icon: Icon(Icons.settings_outlined, size: 23, color: p.muted),
+        ),
+      ),
+    );
+    final bool large = MediaQuery.textScalerOf(context).scale(14) > 20;
+    if (large) {
+      return Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: <Widget>[
+          Row(
+            children: <Widget>[
+              Expanded(
+                child: Align(alignment: Alignment.centerLeft, child: pill),
+              ),
+              settings,
+            ],
+          ),
+          greeting,
+        ],
+      );
+    }
+    return LayoutBuilder(
+      builder: (BuildContext context, BoxConstraints constraints) => Row(
+        children: <Widget>[
+          Expanded(child: greeting),
+          const SizedBox(width: 8),
+          ConstrainedBox(
+            constraints: BoxConstraints(maxWidth: constraints.maxWidth * 0.45),
+            child: pill,
+          ),
+          settings,
+        ],
+      ),
     );
   }
 
@@ -429,51 +423,120 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
   bool get _prayedToday =>
       DailyPrayerService.isDailyCompleted(_now) || SpiritualDays.prayedOn(_now);
 
-  /// 1.3.0: the one focus card on Today.
+  /// Today's prayer, in the colours of the liturgical season.
   Widget _todayFocusCard(Prayer prayer) {
     final bool done = _prayedToday;
-    return AppCard(
+    final LiturgicalPalette p = _palette;
+    final String fragment = PrayerL10n.shown(prayer).openingFragment;
+    final bool large = MediaQuery.textScalerOf(context).scale(14) > 20;
+    return Material(
       key: const Key('today-focus-card'),
-      onTap: _openPrayerOfTheDay,
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: <Widget>[
-          EyebrowLabel(S130.t('todaysPrayer'), color: _seasonColor),
-          const SizedBox(height: AppSpacing.gap8),
-          Text(PrayerL10n.title(prayer), style: AppTextStyles.heading),
-          const SizedBox(height: AppSpacing.gap6),
-          Text(
-            PrayerL10n.shown(prayer).openingFragment,
-            style: AppTextStyles.excerpt,
-            maxLines: 2,
-            overflow: TextOverflow.ellipsis,
+      color: Colors.transparent,
+      clipBehavior: Clip.antiAlias,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(20),
+        side: BorderSide(color: p.heroLine),
+      ),
+      child: Ink(
+        decoration: BoxDecoration(
+          gradient: LinearGradient(
+            begin: Alignment.topLeft,
+            end: Alignment.bottomRight,
+            colors: <Color>[p.heroStart, p.heroEnd],
           ),
-          if (done) ...<Widget>[
-            const SizedBox(height: AppSpacing.gap8),
-            Text(
-              S130.t('prayedToday'),
-              key: const Key('today-focus-done'),
-              style: AppTextStyles.body.copyWith(color: AppColors.gilt),
+        ),
+        child: InkWell(
+          onTap: _openPrayerOfTheDay,
+          child: Padding(
+            padding: const EdgeInsets.all(14),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: <Widget>[
+                Row(
+                  children: <Widget>[
+                    Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: <Widget>[
+                          LookEyebrow(
+                            S171.t('todaysPrayerMin', <Object>[
+                              prayer.readingMinutes,
+                            ]),
+                            color: p.accent,
+                          ),
+                          const SizedBox(height: 6),
+                          Text(
+                            PrayerL10n.title(prayer),
+                            style: LookText.style(
+                              21,
+                              color: p.ink,
+                              serifFace: true,
+                              weight: 500,
+                              height: 1.15,
+                            ),
+                          ),
+                          if (fragment.isNotEmpty) ...<Widget>[
+                            const SizedBox(height: 5),
+                            Text(
+                              '$fragment…',
+                              style: LookText.style(
+                                13,
+                                color: p.muted,
+                                height: 1.35,
+                              ),
+                              maxLines: large ? 4 : 2,
+                              overflow: TextOverflow.ellipsis,
+                            ),
+                          ],
+                        ],
+                      ),
+                    ),
+                    if (!large &&
+                        MediaQuery.sizeOf(context).width >= 340) ...<Widget>[
+                      const SizedBox(width: 10),
+                      ExcludeSemantics(
+                        child: SizedBox(
+                          width: 80,
+                          height: 92,
+                          child: CustomPaint(painter: LookStarArt(p)),
+                        ),
+                      ),
+                    ],
+                  ],
+                ),
+                if (done) ...<Widget>[
+                  const SizedBox(height: 10),
+                  Row(
+                    children: <Widget>[
+                      Icon(
+                        Icons.check_circle_outline,
+                        size: 18,
+                        color: p.accent,
+                      ),
+                      const SizedBox(width: 6),
+                      Expanded(
+                        child: Text(
+                          S130.t('prayedToday'),
+                          key: const Key('today-focus-done'),
+                          style: LookText.style(13, color: p.ink, weight: 600),
+                        ),
+                      ),
+                    ],
+                  ),
+                ],
+                const SizedBox(height: 10),
+                LookButton(
+                  key: const Key('today-focus-pray'),
+                  palette: p,
+                  height: 40,
+                  quiet: done,
+                  label: done ? S130.t('prayAgain') : S130.t('pray'),
+                  onPressed: _openPrayerOfTheDay,
+                ),
+              ],
             ),
-          ],
-          const SizedBox(height: AppSpacing.gap16),
-          PrimaryButton(
-            key: const Key('today-focus-pray'),
-            expand: true,
-            quiet: done,
-            label: done ? S130.t('prayAgain') : S130.t('pray'),
-            onPressed: _openPrayerOfTheDay,
           ),
-          const SizedBox(height: AppSpacing.gap6),
-          Center(
-            child: Text(
-              AppStrings.potdDuration(
-                prayer.readingMinutes,
-              ).replaceFirst('· ', ''),
-              style: AppTextStyles.label.copyWith(color: AppColors.greyWarm),
-            ),
-          ),
-        ],
+        ),
       ),
     );
   }
@@ -494,7 +557,12 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
               padding: const EdgeInsets.symmetric(vertical: AppSpacing.gap8),
               child: Text(
                 S123.t('firstStepsHint'),
-                style: AppTextStyles.body.copyWith(color: AppColors.gilt),
+                style: LookText.style(
+                  14,
+                  color: _palette.accent,
+                  weight: 600,
+                  height: 1.35,
+                ),
               ),
             ),
           ),
@@ -502,7 +570,7 @@ class _TodayScreenState extends State<TodayScreen> with RouteAware {
         IconButton(
           key: const Key('first-steps-dismiss'),
           tooltip: S123.t('firstStepsDismiss'),
-          icon: Icon(Icons.close, size: 18, color: AppColors.greyWarm),
+          icon: Icon(Icons.close, size: 18, color: _palette.muted),
           onPressed: () {
             FirstSteps.dismiss();
             setState(() {});
