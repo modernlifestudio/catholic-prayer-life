@@ -1,0 +1,101 @@
+{
+  "info": {
+    "author": "xcode",
+    "version": 1
+  },
+  "properties": {
+    "grid-size": "regular"
+  },
+  "stickers": [
+    {
+      "filename": "01-st-joseph.sticker"
+    },
+    {
+      "filename": "02-our-lady.sticker"
+    },
+    {
+      "filename": "03-holy-family.sticker"
+    },
+    {
+      "filename": "04-st-francis.sticker"
+    },
+    {
+      "filename": "05-st-patrick.sticker"
+    },
+    {
+      "filename": "06-st-michael.sticker"
+    },
+    {
+      "filename": "07-st-therese.sticker"
+    },
+    {
+      "filename": "08-st-anthony.sticker"
+    },
+    {
+      "filename": "09-st-peter.sticker"
+    },
+    {
+      "filename": "10-st-paul.sticker"
+    },
+    {
+      "filename": "11-st-cecilia.sticker"
+    },
+    {
+      "filename": "12-guardian-angel.sticker"
+    },
+    {
+      "filename": "13-sacred-heart.sticker"
+    },
+    {
+      "filename": "14-advent-wreath.sticker"
+    },
+    {
+      "filename": "15-christmas-star.sticker"
+    },
+    {
+      "filename": "16-nativity.sticker"
+    },
+    {
+      "filename": "17-epiphany.sticker"
+    },
+    {
+      "filename": "18-lent.sticker"
+    },
+    {
+      "filename": "19-palm-sunday.sticker"
+    },
+    {
+      "filename": "20-good-friday.sticker"
+    },
+    {
+      "filename": "21-easter-sunrise.sticker"
+    },
+    {
+      "filename": "22-easter-lilies.sticker"
+    },
+    {
+      "filename": "23-lamb-of-god.sticker"
+    },
+    {
+      "filename": "24-pentecost.sticker"
+    },
+    {
+      "filename": "25-rosary.sticker"
+    },
+    {
+      "filename": "26-prayer-candle.sticker"
+    },
+    {
+      "filename": "27-chi-rho.sticker"
+    },
+    {
+      "filename": "28-praying-for-you.sticker"
+    },
+    {
+      "filename": "29-peace-be-with-you.sticker"
+    },
+    {
+      "filename": "30-god-bless-you.sticker"
+    }
+  ]
+}

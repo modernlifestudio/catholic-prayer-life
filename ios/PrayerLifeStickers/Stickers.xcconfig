@@ -1,0 +1,2 @@
+// Keep the sticker extension version and build number aligned with Runner.
+#include? "../Flutter/Generated.xcconfig"

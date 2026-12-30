@@ -40,6 +40,12 @@
 		E8D1B7CF41D53D870E230664 /* WatchStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B04E688B300FF3F1A33371F4 /* WatchStore.swift */; };
 		EC7796FACD651C771E34CDAB /* Pods_Runner.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 81FA24D8E0CE0976AF2AE4EA /* Pods_Runner.framework */; };
 		FFDF23D1DB20F9D78B201F48 /* RosaryCounterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1777A990804A068F638CA647 /* RosaryCounterView.swift */; };
+		CB6D9C9881C29A2DD0AC0AC4 /* Stickers.xcstickers in Resources */ = {
+			isa = PBXBuildFile; fileRef = FCABAD7B1871D2DA9271CAD1 /* Stickers.xcstickers */;
+		};
+		F99DDFB5C783D1F595FABA9B /* PrayerLifeStickers.appex in Embed Foundation Extensions */ = {
+			isa = PBXBuildFile; fileRef = 42F1B1AAA8C18F050553FCB1 /* PrayerLifeStickers.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); };
+		};
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -70,6 +76,13 @@
 			proxyType = 1;
 			remoteGlobalIDString = 2B0CC80FA3BB36F55D7D65AF;
 			remoteInfo = PrayerLifeComplications;
+		};
+		080E0399BB386A3714B25230 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 97C146E61CF9000F007C117D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 00B59BD06E2FA12011E1F39C;
+			remoteInfo = PrayerLifeStickers;
 		};
 /* End PBXContainerItemProxy section */
 
@@ -113,6 +126,7 @@
 			dstSubfolderSpec = 13;
 			files = (
 				66779E982D87B08E159E8434 /* PrayerLifeWidget.appex in Embed Foundation Extensions */,
+				F99DDFB5C783D1F595FABA9B /* PrayerLifeStickers.appex in Embed Foundation Extensions */,
 			);
 			name = "Embed Foundation Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -185,6 +199,18 @@
 		F891C84D37EE80EB83C33EC4 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		FEF85B9F9F52181C73118D4C /* pt */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = pt; path = pt.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		FFEEB257D25BF76C302D7B1F /* CandleTimerView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CandleTimerView.swift; sourceTree = "<group>"; };
+		42F1B1AAA8C18F050553FCB1 /* PrayerLifeStickers.appex */ = {
+			isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = PrayerLifeStickers.appex; sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		FCABAD7B1871D2DA9271CAD1 /* Stickers.xcstickers */ = {
+			isa = PBXFileReference; lastKnownFileType = folder.stickers; path = Stickers.xcstickers; sourceTree = "<group>";
+		};
+		655C5BFD1836D6E39602AEC5 /* Info.plist */ = {
+			isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>";
+		};
+		F454CC034077049C882C1F27 /* Stickers.xcconfig */ = {
+			isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Stickers.xcconfig; sourceTree = "<group>";
+		};
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -323,6 +349,7 @@
 				AE08317A8C4736753064F299 /* PrayerLifeWatch */,
 				1485C723044BCB1577E1764E /* PrayerLifeWidget */,
 				5CD29B531417404468F45734 /* PrayerLifeComplications */,
+				133FB9771E7D78232998EB60 /* PrayerLifeStickers */,
 			);
 			sourceTree = "<group>";
 		};
@@ -334,6 +361,7 @@
 				5252C2028D1BA955EBC82179 /* PrayerLifeWatch.app */,
 				5DA7A512D0E6B1DF578D788E /* PrayerLifeWidget.appex */,
 				A60526C3990363377A3C3C72 /* PrayerLifeComplications.appex */,
+				42F1B1AAA8C18F050553FCB1 /* PrayerLifeStickers.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -381,6 +409,16 @@
 				8C62E2A8EAB2AC1F872E2818 /* iOS */,
 			);
 			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		133FB9771E7D78232998EB60 /* PrayerLifeStickers */ = {
+			isa = PBXGroup;
+			children = (
+				655C5BFD1836D6E39602AEC5 /* Info.plist */,
+				FCABAD7B1871D2DA9271CAD1 /* Stickers.xcstickers */,
+				F454CC034077049C882C1F27 /* Stickers.xcconfig */,
+			);
+			path = PrayerLifeStickers;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -462,6 +500,7 @@
 			dependencies = (
 				47912D826113FAC934DA8289 /* PBXTargetDependency */,
 				FB5E94AB676F7D6292100523 /* PBXTargetDependency */,
+				DE6EACA26E4177FC84DDAC19 /* PBXTargetDependency */,
 			);
 			name = Runner;
 			productName = Runner;
@@ -484,6 +523,21 @@
 			productName = PrayerLifeWidget;
 			productReference = 5DA7A512D0E6B1DF578D788E /* PrayerLifeWidget.appex */;
 			productType = "com.apple.product-type.app-extension";
+		};
+		00B59BD06E2FA12011E1F39C /* PrayerLifeStickers */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C6C74BFD9A54E3413A3E4285 /* Build configuration list for PBXNativeTarget "PrayerLifeStickers" */;
+			buildPhases = (
+				3AE1BE28D0F54D54034211B7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PrayerLifeStickers;
+			productName = PrayerLifeStickers;
+			productReference = 42F1B1AAA8C18F050553FCB1 /* PrayerLifeStickers.appex */;
+			productType = "com.apple.product-type.app-extension.messages-sticker-pack";
 		};
 /* End PBXNativeTarget section */
 
@@ -527,6 +581,7 @@
 				223BAB37D000CBFF24AC27EF /* PrayerLifeWatch */,
 				A57E051CE0247441D04336FD /* PrayerLifeWidget */,
 				2B0CC80FA3BB36F55D7D65AF /* PrayerLifeComplications */,
+				00B59BD06E2FA12011E1F39C /* PrayerLifeStickers */,
 			);
 		};
 /* End PBXProject section */
@@ -572,6 +627,14 @@
 			files = (
 				E268394004995C805B5FC367 /* InfoPlist.strings in Resources */,
 				3D9EC57393959154A2D6CE8C /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3AE1BE28D0F54D54034211B7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CB6D9C9881C29A2DD0AC0AC4 /* Stickers.xcstickers in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -773,6 +836,11 @@
 			name = PrayerLifeComplications;
 			target = 2B0CC80FA3BB36F55D7D65AF /* PrayerLifeComplications */;
 			targetProxy = D152E83A0EAD696411171CB4 /* PBXContainerItemProxy */;
+		};
+		DE6EACA26E4177FC84DDAC19 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 00B59BD06E2FA12011E1F39C /* PrayerLifeStickers */;
+			targetProxy = 080E0399BB386A3714B25230 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -1391,6 +1459,69 @@
 			};
 			name = Release;
 		};
+		0EEF70A15E629249C259E6C3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F454CC034077049C882C1F27 /* Stickers.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "iMessage App Icon";
+				CODE_SIGN_STYLE = "Automatic";
+				CURRENT_PROJECT_VERSION = "$(FLUTTER_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = "S9T6GF59C6";
+				GENERATE_INFOPLIST_FILE = "NO";
+				INFOPLIST_FILE = "PrayerLifeStickers/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = "16.0";
+				MARKETING_VERSION = "$(FLUTTER_BUILD_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.modernlife.catholicPrayer.Stickers;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = "iphoneos";
+				SKIP_INSTALL = "YES";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Debug;
+		};
+		25A9E7B5C96B11ACA6E9EC9C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F454CC034077049C882C1F27 /* Stickers.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "iMessage App Icon";
+				CODE_SIGN_STYLE = "Automatic";
+				CURRENT_PROJECT_VERSION = "$(FLUTTER_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = "S9T6GF59C6";
+				GENERATE_INFOPLIST_FILE = "NO";
+				INFOPLIST_FILE = "PrayerLifeStickers/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = "16.0";
+				MARKETING_VERSION = "$(FLUTTER_BUILD_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.modernlife.catholicPrayer.Stickers;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = "iphoneos";
+				SKIP_INSTALL = "YES";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Release;
+		};
+		533A16C2405310A459A82F8A /* Profile */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F454CC034077049C882C1F27 /* Stickers.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "iMessage App Icon";
+				CODE_SIGN_STYLE = "Automatic";
+				CURRENT_PROJECT_VERSION = "$(FLUTTER_BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = "S9T6GF59C6";
+				GENERATE_INFOPLIST_FILE = "NO";
+				INFOPLIST_FILE = "PrayerLifeStickers/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = "16.0";
+				MARKETING_VERSION = "$(FLUTTER_BUILD_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.modernlife.catholicPrayer.Stickers;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = "iphoneos";
+				SKIP_INSTALL = "YES";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Profile;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -1450,6 +1581,16 @@
 				36891973482F4BDCF8545FCF /* Release */,
 				158E8A4C58C79D3F6BE81F16 /* Debug */,
 				252B96AE8719E5F0C707DE98 /* Profile */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C6C74BFD9A54E3413A3E4285 /* Build configuration list for PBXNativeTarget "PrayerLifeStickers" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0EEF70A15E629249C259E6C3 /* Debug */,
+				25A9E7B5C96B11ACA6E9EC9C /* Release */,
+				533A16C2405310A459A82F8A /* Profile */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

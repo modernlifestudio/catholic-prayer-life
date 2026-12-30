@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Configure and verify manual signing for the four Prayer Life App Store targets.
+"""Configure and verify manual signing for the five Prayer Life App Store targets.
 
 Uses profiles installed by Codemagic Code signing identities when present, and
 falls back to downloading any missing active profile (such as the Game Center
@@ -28,6 +28,7 @@ BUNDLE = "com.modernlife.catholicPrayer"
 CERT_SHA256 = "6c2926bdf7d1597f3fa93a0dc9d0805b46596c491bceab11511be3596bb11659"
 TARGETS = {
     "Runner": (BUNDLE, "GHA Prayer Life AppStore GameCenter", "52784911-b410-4ecf-992c-fbe3d9246090", ""),
+    "PrayerLifeStickers": (BUNDLE + ".Stickers", "GHA Prayer Life Stickers AppStore", "7886eaee-b54f-4d88-a67f-6524190dc627", "PlugIns/PrayerLifeStickers.appex"),
     "PrayerLifeWidget": (BUNDLE + ".widget", "GHA Prayer Life Widget AppStore", "54108a00-e6c3-4a79-9207-6ad2aab715e2", "PlugIns/PrayerLifeWidget.appex"),
     "PrayerLifeWatch": (BUNDLE + ".watchkitapp", "GHA Prayer Life Watch AppStore", "e671fa94-ff41-40ed-aab3-b2fe32df3596", "Watch/PrayerLifeWatch.app"),
     "PrayerLifeComplications": (BUNDLE + ".watchkitapp.complications", "GHA Prayer Life Watch Complications AppStore", "23690102-8668-445a-bb30-e50e26888659", "Watch/PrayerLifeWatch.app/PlugIns/PrayerLifeComplications.appex"),
@@ -302,8 +303,8 @@ def verify(check):
         info_path = b / "Info.plist"
         info = plistlib.loads(info_path.read_bytes())
         assert info.get("CFBundleIdentifier") == bundle, f"{target}: wrong bundle identifier"
-        assert info.get("CFBundleShortVersionString") == "1.7.0", f"{target}: wrong version"
-        assert str(info.get("CFBundleVersion")) == "34", f"{target}: wrong build number"
+        assert info.get("CFBundleShortVersionString") == "1.7.1", f"{target}: wrong version"
+        assert str(info.get("CFBundleVersion")) == "35", f"{target}: wrong build number"
         check_profile((b / "embedded.mobileprovision").read_bytes(), target)
 
         ent = subprocess.run(["codesign", "-d", "--entitlements", "-", "--xml", str(b)], capture_output=True, check=True).stdout
@@ -329,11 +330,14 @@ def verify(check):
             assert "catholicprayerlife" in schemes, "catholicprayerlife URL scheme missing"
             assert (b / "Frameworks/App.framework/flutter_assets").is_dir()
             assert (b / "Assets.car").is_file()
+        elif target == "PrayerLifeStickers":
+            assert info.get("NSExtension", {}).get("NSExtensionPointIdentifier") == "com.apple.message-payload-provider", "Sticker extension point missing"
+            assert info.get("CFBundleDisplayName") == "Prayer Life Stickers", "Wrong sticker extension display name"
         elif target == "PrayerLifeWidget":
             assert e.get("keychain-access-groups") == [f"{TEAM}.{BUNDLE}.shared"]
         elif target == "PrayerLifeWatch":
             assert info.get("WKCompanionAppBundleIdentifier") == BUNDLE
-        print(f"Verified {bundle} 1.7.0 (34)")
+        print(f"Verified {bundle} 1.7.1 (35)")
     print("Signed IPA verified")
 
 

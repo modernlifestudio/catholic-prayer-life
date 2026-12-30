@@ -16,6 +16,8 @@
 	<dict>
 		<key>com.modernlife.catholicPrayer</key>
 		<string>GHA Prayer Life AppStore GameCenter</string>
+		<key>com.modernlife.catholicPrayer.Stickers</key>
+		<string>GHA Prayer Life Stickers AppStore</string>
 		<key>com.modernlife.catholicPrayer.widget</key>
 		<string>GHA Prayer Life Widget AppStore</string>
 		<key>com.modernlife.catholicPrayer.watchkitapp</key>

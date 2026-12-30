@@ -2,7 +2,7 @@
 # Manual builds only. Uploads to App Store Connect for internal TestFlight; never submits to App Review.
 workflows:
   ios-appstore:
-    name: Catholic Prayer Life iOS 1.7.0 (34) - Internal TestFlight
+    name: Catholic Prayer Life iOS 1.7.1 (35) - Internal TestFlight
     instance_type: mac_mini_m2
     max_build_duration: 60
     integrations:
@@ -26,12 +26,12 @@ workflows:
         flutter config --no-analytics >/dev/null
         xcodebuild -version
         flutter --version
-        grep -qx 'version: 1.7.0+34' pubspec.yaml
+        grep -qx 'version: 1.7.1+35' pubspec.yaml
         flutter pub get
         flutter precache --ios
-        flutter build ios --release --no-codesign --config-only --build-name=1.7.0 --build-number=34
-        grep -qx 'FLUTTER_BUILD_NAME=1.7.0' ios/Flutter/Generated.xcconfig
-        grep -qx 'FLUTTER_BUILD_NUMBER=34' ios/Flutter/Generated.xcconfig
+        flutter build ios --release --no-codesign --config-only --build-name=1.7.1 --build-number=35
+        grep -qx 'FLUTTER_BUILD_NAME=1.7.1' ios/Flutter/Generated.xcconfig
+        grep -qx 'FLUTTER_BUILD_NUMBER=35' ios/Flutter/Generated.xcconfig
         URL_TYPES=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleURLTypes' ios/Runner/Info.plist)
         case "$URL_TYPES" in
           *catholicprayerlife*) ;;
@@ -64,6 +64,8 @@ workflows:
         set -euo pipefail
         python3 ci/codemagic_signing.py configure
         ruby ci/set_release_signing.rb
+        # Runner, widget, watch, complications and the free iMessage sticker pack.
+        /usr/libexec/PlistBuddy -c 'Print :provisioningProfiles:com.modernlife.catholicPrayer.Stickers' "$HOME/export_options.plist" | grep -qx 'GHA Prayer Life Stickers AppStore'
     - name: Build signed IPA
       script: |
         #!/bin/bash

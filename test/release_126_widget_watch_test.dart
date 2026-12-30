@@ -169,6 +169,8 @@ void main() {
       // 1.2.4: the watch face complications extension.
       'com.modernlife.catholicPrayer.watchkitapp.complications',
       'com.modernlife.catholicPrayer.widget',
+      // 1.7.1: the free iMessage sticker pack.
+      'com.modernlife.catholicPrayer.Stickers',
     });
     final String app = File('ios/Runner/AppDelegate.swift').readAsStringSync();
     expect(app, contains('"prayerlife/widget"'));

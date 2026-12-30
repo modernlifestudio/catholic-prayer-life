@@ -1,4 +1,4 @@
-# Sets manual App Store signing on the Release configuration of the four
+# Sets manual App Store signing on the Release configuration of the five
 # shipping targets, for the GitHub Actions build. Not used by local builds.
 #
 # Watch face complications (1.2.3 build 23): PrayerLifeComplications is a
@@ -21,6 +21,7 @@ proj = Xcodeproj::Project.open(File.join(__dir__, '..', 'ios', 'Runner.xcodeproj
 profiles = {
   'Runner' => 'GHA Prayer Life AppStore GameCenter',
   'PrayerLifeWidget' => 'GHA Prayer Life Widget AppStore',
+  'PrayerLifeStickers' => 'GHA Prayer Life Stickers AppStore',
   'PrayerLifeWatch' => 'GHA Prayer Life Watch AppStore',
   'PrayerLifeComplications' => 'GHA Prayer Life Watch Complications AppStore',
 }
